@@ -39,7 +39,7 @@ Cloudflare Pages が `main` への変更を受け取り、自動でビルドし�
 
 ## データの作り直し
 
-毎月27日に GitHub Actions(`.github/workflows/data.yml`)が新しい版を取り込みます。`scripts/check_data.py` の検査、テスト、ビルドのすべてに通ったときだけ `main` に入ります。GitHub の Actions の画面から手動でも動かせます。手元で行うときは次の順です。
+配信元のリポジトリでは、毎月27日に GitHub Actions(`.github/workflows/data.yml`。公開版には含めていません)が新しい版を取り込みます。`scripts/check_data.py` の検査、テスト、ビルドのすべてに通ったときだけ `main` に入ります。GitHub の Actions の画面から手動でも動かせます。手元で行うときは次の順です。
 
 ```bash
 pip install -r scripts/requirements.txt
