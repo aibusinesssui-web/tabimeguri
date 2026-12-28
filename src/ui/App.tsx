@@ -11,7 +11,8 @@ import type { Hit } from '../lib/search';
 import { isShopKind, type Shop } from '../lib/shops';
 import { minutesOf, showNav, useNavView, useRoads, type Want } from '../lib/nav';
 import type { Move } from '../lib/road';
-import { localFirst, minutes, useRail, type RailAsk } from '../lib/rail';
+import { localFirst, minutes, unpack, useFares, useRailSorted, type RailAsk } from '../lib/rail';
+import { stationPlace } from '../lib/search';
 import { toDay } from '../lib/suggest';
 import { addDays, duration, PACE_KMH, pointOf, realMode, type RoadLookup, type Trip } from '../lib/trip';
 import { tidyKept, useOnline } from '../lib/offline';
@@ -25,8 +26,8 @@ import { Filters } from './Filters';
 import { OwnCard, OwnDot, OwnHead } from './Own';
 import { PLAIN } from './plain';
 import { GroupIcon, IconBack, IconClose, IconFilter, IconFlag, IconFold, IconGear, IconLayers, IconLocate, IconMap, IconMinus, IconPin, IconPlan, IconPlus, IconRoute, ShopIcon } from './icons';
-import { MapView, START, type Chosen, type Fly, type Me, type RoutePart, type RouteStop, type View } from './MapView';
-import { pickTrip as pickRail, RailHead } from './RailPanel';
+import { MapView, START, type Chosen, type Fly, type Me, type RoutePart, type RouteStop, type Via, type View } from './MapView';
+import { pickTrip as pickRail, RailHead, useStep } from './RailPanel';
 import { located, NavPanel, RailNav, RouteBar, RouteHead, RoutePicker, startNav, type NavState } from './NavPanel';
 import { MyList, type ListTab } from './MyList';
 import { Settings } from './Settings';
@@ -35,6 +36,7 @@ import { GooglePanel } from './GooglePanel';
 import { GuideHead, say, TurnBar, useGuide } from './Guide';
 import { startSuggest, Suggest, type SuggestState } from './Suggest';
 import { ShopCard, ShopHead } from './ShopCard';
+import { StationCard } from './Station';
 import { SpotRow } from './SpotRow';
 import { Trips, type TripSel } from './Trips';
 import { useEat } from './useEat';
@@ -44,7 +46,7 @@ import { again, checkShows, newsKey, stale, useShowBox } from '../lib/shows';
 import { SHOP_COLOR } from './colors';
 
 type Tab = 'map' | 'trip' | 'list' | 'set';
-const NO_SPOTS: Spot[] = []; const NO_ROUTE: RouteStop[] = []; const NO_MARKS = {}; const NO_OWN: Own[] = [];
+const NO_SPOTS: Spot[] = []; const NO_ROUTE: RouteStop[] = []; const NO_MARKS = {}; const NO_OWN: Own[] = []; const NO_VIA: Via[] = [];
 const useMedia = (q: string) => {
   const [m, set] = useState(() => matchMedia(q).matches);
   useEffect(() => { const l = matchMedia(q); const f = () => set(l.matches); f(); l.addEventListener('change', f); return () => l.removeEventListener('change', f); }, [q]);
@@ -289,6 +291,7 @@ export function App() {
     setSelId(null); setShop(null); setTrail([]); setSnap(lastSnap.current);
   };
   const pick = (id: string | null) => {
+    if (over) { if (!id) closeOver(); return; }
     if (navView) { if (!wide && !id) { if (snap !== 'peek') setSnap('peek'); else setBare(!bare); } return; }
     if (id) open(id, true);
     else if (selId || card) closeAll();
@@ -307,15 +310,21 @@ export function App() {
   const editNav = (f: (s: NavState) => NavState) => setNav((x) => (x ? f(x) : x));
   useEffect(() => { if (navView) { navSnap.current = snap; setNav(startNav(navView, me)); setFolded(false); setBare(false); if (!me && !navView.from) locate((m) => editNav((x) => located(x, m)), true); } else setNav(null); }, [navView]);
   useEffect(() => { if (nav && !wide) setSnap(nav.edit ? 'full' : byRail ? 'half' : 'peek'); }, [nav?.edit, !nav, wide, byRail]);
+  // 経路を見ているまま駅を開く。閉じると、もとの経路に戻る
+  const [over, setOver] = useState<{ shop: Shop | null; own: Own | null; snap: Snap } | null>(null); const under = () => { if (over) { setShop(over.shop); if (over.own) setOwnAt(over.own); setOver(null); } };
+  useEffect(() => { under(); framed.current = ''; }, [navView]);
+  const closeOver = () => { if (over) { setSnap(over.snap); under(); } };
+  const openStation = (raw: string, p: LatLon) => { const s = stationPlace({ name: raw.replace(/駅$/, ''), lat: p.lat, lon: p.lon, pref: '', ferry: false }); if (!navView) { openShop(s); return; } if (going) return; if (!over) setOver({ shop, own: ownAt, snap }); setShop(s); setBare(false); if (!wide) setSnap('half'); };
   const closeNav = () => { showNav(null); if (!wide) setSnap(tab === 'map' && !selId && !card ? 'peek' : navSnap.current === 'peek' ? 'half' : navSnap.current); };
   const navWants = useMemo<Record<Move, Want> | null>(() => (nav?.from && nav.to && !nav.edit ? { walk: { from: nav.from, to: nav.to, mode: 'walk' }, car: { from: nav.from, to: nav.to, mode: 'car', toll: nav.toll } } : null), [nav?.from, nav?.to, nav?.edit, nav?.toll]); const navWant = navWants && nav && !byRail ? navWants[roadMode] : null;
   const railAsk = useMemo<RailAsk | null>(() => { if (!byRail || !nav?.from || !nav.to || nav.edit) return null; const secret = (p: LatLon) => (st.own ?? []).some((o) => PRIVATE.includes(o.kind) && distanceKm(o, p) < 0.05);
     return { from: nav.from, to: nav.to, at: nav.when.at, by: nav.when.by, local: nav.local ?? localFirst(nav.from, nav.to), kmh, blur: { from: secret(nav.from), to: secret(nav.to) } }; }, [byRail, nav?.from, nav?.to, nav?.edit, nav?.when, nav?.local, kmh, st.own]);
-  const rail = useRail(railAsk); const trainTrip = byRail && nav ? pickRail(rail.answer, nav.when.by, nav.trip) : undefined;
+  const rail = useRailSorted(railAsk, nav?.sort ?? 'dep'); const railFares = useFares(typeof rail.answer === 'object' ? rail.answer.trips : undefined); const trainTrip = byRail && nav ? pickRail(rail.answer, nav.when, nav.trip, nav.sort ?? 'dep', railFares) : undefined;
+  const stepRail = useStep(rail, trainTrip, useCallback((id: string) => setNav((x) => (x ? { ...x, trip: id } : x)), []));
   const onTrip = tab === 'trip' && !!day && !navView;
   const legs = useMemo(() => (onTrip ? day!.stops.slice(1).flatMap((s, i) => {
     const a = pointOf(day!.stops[i]!); const b = pointOf(s); if (!a || !b) return []; const km = distanceKm(a, b); const mode = realMode(s.leg, km);
-    return [{ a, b, want: mode === 'transit' || km < 0.02 ? null : { from: a, to: b, mode, toll: s.leg.toll } as Want }];
+    return [{ a, b, way: mode === 'transit' ? s.leg.way : undefined, rides: s.leg.rides, want: mode === 'transit' || km < 0.02 ? null : { from: a, to: b, mode, toll: s.leg.toll } as Want }];
   }) : []), [onTrip, day?.stops]);
   const wants = useMemo(() => (navWants && nav ? [navWants[roadMode], ...(nav.go ? [] : [navWants[roadMode === 'car' ? 'walk' : 'car']])] : legs.flatMap((l) => (l.want ? [l.want] : []))) , [navWants, nav?.mode, legs]);
   const answer = useRoads(wants); const navAnswer = navWant ? answer(navWant) : undefined;
@@ -333,9 +342,19 @@ export function App() {
     if (guide) return guide.arrived ? [] : [{ kind: roadMode, line: guide.rest }];
     if (trainTrip) return trainTrip.legs.map((l, i) => l.walk ? { kind: 'step', line: [...(i === 0 && nav?.from ? [[nav.from.lon, nav.from.lat] as [number, number]] : []), ...l.path, ...(i === trainTrip.legs.length - 1 && nav?.to ? [[nav.to.lon, nav.to.lat] as [number, number]] : [])] } : { kind: 'rail', line: l.path, color: l.color });
     if (navView && !navWant) return []; if (navWant) return typeof navAnswer === 'object' ? [draw(navWant, navAnswer.line)] : [];
-    return legs.map(({ a, b, want: w }) => { const p = w ? answer(w) : undefined; return w && typeof p === 'object' ? draw(w, p.line) : { kind: 'guess', line: [[a.lon, a.lat], [b.lon, b.lat]] }; });
+    return legs.flatMap(({ a, b, want: w, way }) => {
+      const l = way?.map((x) => ({ c: x.c, line: unpack(x.p, 5) })).filter((x) => x.line.length > 1) ?? []; const [p0, p1] = [l[0]?.line[0], l.at(-1)?.line.at(-1)];
+      // 取り込んだ便の線路と歩く道。場所を入れ替えたあとの古い線は使わない
+      if (p0 && p1 && distanceKm(a, { lon: p0[0], lat: p0[1] }) < 5 && distanceKm(b, { lon: p1[0], lat: p1[1] }) < 5) return l.map((x, i): RoutePart => (x.c ? { kind: 'rail', line: x.line, color: x.c } : { kind: 'step', line: [...(i ? [] : [[a.lon, a.lat] as [number, number]]), ...x.line, ...(i === l.length - 1 ? [[b.lon, b.lat] as [number, number]] : [])] })); 
+      const p = w ? answer(w) : undefined; return [w && typeof p === 'object' ? draw(w, p.line) : { kind: 'guess', line: [[a.lon, a.lat], [b.lon, b.lat]] }]; });
   }, [navWant, navAnswer, legs, answer, guide, trainTrip?.id]);
-  useEffect(() => { if (byRail && nav?.from && nav.to && !nav.edit) { const a = nav.from; const b = nav.to; const l = trainTrip?.legs.flatMap((x) => x.path.map(([lon, lat]) => ({ lat, lon }))) ?? []; setTimeout(() => flyTo(b, { fit: [a, b, ...l] }), 0); } }, [byRail, trainTrip?.id, nav?.from, nav?.to, nav?.edit]);
+  const vias = useMemo<Via[]>(() => {
+    if (trainTrip) return trainTrip.legs.flatMap((l) => l.mid.map((m) => ({ lat: m.lat, lon: m.lon, name: m.name }))); if (!onTrip) return NO_VIA;
+    return legs.flatMap(({ way, rides }) => { let i = 0; return (way ?? []).flatMap((x): Via[] => { if (!x.c) return []; const p = unpack(x.p, 5); const r = rides?.[i++]; const a = p[0]; const b = p.at(-1); return a && b ? [{ lon: a[0], lat: a[1], name: r?.from ?? '', big: true }, { lon: b[0], lat: b[1], name: r?.to ?? '', big: true }] : []; }); });
+  }, [trainTrip?.id, legs, onTrip]);
+  // 便を変えただけで、線がもう画面に入っているときは、地図を動かさない
+  const framed = useRef('');
+  useEffect(() => { if (byRail && nav?.from && nav.to && !nav.edit) { const ends = `${nav.from.lat},${nav.from.lon}|${nav.to.lat},${nav.to.lon}`; const v = view?.bounds; if (trainTrip && framed.current === ends && v && trainTrip.legs.every((l) => l.path.every(([x, y]) => x > v.west && x < v.east && y > v.south && y < v.north))) return; if (trainTrip) framed.current = ends; const a = nav.from; const b = nav.to; const l = trainTrip?.legs.flatMap((x) => x.path.map(([lon, lat]) => ({ lat, lon }))) ?? []; setTimeout(() => flyTo(b, { fit: [a, b, ...l] }), 0); } }, [byRail, trainTrip?.id, nav?.from, nav?.to, nav?.edit]);
   useEffect(() => { if (navWant && !going) { const l = typeof navAnswer === 'object' ? navAnswer.line.map(([lon, lat]) => ({ lat, lon })) : []; setTimeout(() => flyTo(navWant.to, { fit: [navWant.from, navWant.to, ...l] }), 0); } }, [navWant, navAnswer, going]);
   const route = useMemo<RouteStop[]>(() => (navView ? [...(nav?.from && !nav.go ? [{ ...nav.from, id: 'from', n: '出', name: nav.fromName }] : []), ...(nav?.to ? [{ ...nav.to, id: 'to', n: '着', name: nav.toName }] : []), ...(trainTrip?.legs.flatMap((l, i) => (l.walk ? [] : [{ lat: l.from.lat, lon: l.from.lon, id: `r${i}`, n: '', name: l.from.name }, ...(trainTrip.legs[i + 1]?.walk !== false ? [{ lat: l.to.lat, lon: l.to.lon, id: `s${i}`, n: '', name: l.to.name }] : [])])) ?? [])] : onTrip || (eat?.target && tripDay) ? (onTrip ? day! : tripDay!).stops.flatMap((s, i) => { const p = pointOf(s); return p ? [{ ...p, id: s.id, n: i + 1, name: s.name }] : []; }) : NO_ROUTE), [onTrip, day?.stops, navView, nav?.from, nav?.to, nav?.go, eat?.target, tripDay, trainTrip?.id]);
   const routeKey = route.map((s) => `${s.lat},${s.lon}`).sort().join('|');
@@ -394,7 +413,7 @@ export function App() {
     </div>
   );
 
-  const chosen = useMemo<Chosen | null>(() => (shop ? { id: shop.id, name: shop.name, lat: shop.lat, lon: shop.lon, group: shop.kind } : own ? { id: `o:${own.id}`, name: ownSaved || own.name ? ownName(own) : '', lat: own.lat, lon: own.lon, group: `own-${own.kind}` } : selected), [shop, own, ownSaved, selected]);
+  const chosen = useMemo<Chosen | null>(() => (shop ? { id: shop.id, name: shop.name, lat: shop.lat, lon: shop.lon, group: shop.label === '駅' ? 'station' : shop.kind } : own ? { id: `o:${own.id}`, name: ownSaved || own.name ? ownName(own) : '', lat: own.lat, lon: own.lon, group: `own-${own.kind}` } : selected), [shop, own, ownSaved, selected]);
   const ownHits = q.text.trim() ? sortOwn(st.own ?? []).filter((o) => plainName(ownName(o)).includes(plainName(q.text))).slice(0, 3) : [];
   const hitSpots = useMemo(() => (searching ? hits.flatMap((h) => (h.spot ? [h.spot] : [])) : NO_SPOTS), [searching, hits]);
   const wishes = useMemo(() => { const inRoute = new Set(day?.stops.map((s) => s.spot?.id)); return Object.fromEntries(Object.entries(marks).filter(([id, m]) => m.want && !inRoute.has(id))); }, [marks, day?.stops]);
@@ -403,14 +422,14 @@ export function App() {
   const rows = (l: Spot[]) => <ul className="rows">{l.map((s) => <SpotRow key={s.id} spot={s} genre={ds!.genreOf.get(s.genre)?.label ?? ''} mark={marks[s.id]} from={sort === 'near' ? origin ?? center : origin} onOpen={open} />)}</ul>;
   const hitRow = (h: Hit) => h.spot ? <SpotRow key={h.key} spot={h.spot} genre={ds!.genreOf.get(h.spot.genre)?.label ?? ''} mark={marks[h.spot.id]} from={askAt?.center ?? null} via={h.via} onOpen={() => openHit(h)} /> : <ShopRow key={h.key} s={h.place!} via={h.via} from={found3.ask?.at ?? askAt?.center ?? null} onOpen={() => openHit(h)} />;
   const inOrder = useMemo(() => (sort === 'near' ? [...hits].sort((a, b) => (a.km ?? 0) - (b.km ?? 0)).map((h) => ({ ...h, main: true })) : hits), [hits, sort]); const mainHits = inOrder.filter((h) => h.main).slice(0, limit); const restHits = inOrder.filter((h) => !h.main); const pins = useMemo(() => (searching ? hits.flatMap((h) => (h.place ? [h.place] : [])) : null), [searching, hits]);
-  if (navView && nav && ds) {
+  if (navView && nav && ds && !over) {
     label = nav.toName ? `${nav.toName}への経路` : '経路をさがす'; page = `nav:${nav.edit ?? nav.toName}`;
-    header = going ? <GuideHead g={guide} onEnd={endGuide} /> : byRail && !nav.edit ? <RailHead state={rail} trip={trainTrip} /> : <RouteHead s={nav} answer={navAnswer} kmh={kmh} onGo={startGuide} />;
-    body = nav.edit ? <RoutePicker s={nav} set={editNav} ds={ds} stations={stations} marks={marks} me={me} center={view?.center ?? null} locating={locating} onLocate={locate} /> : byRail ? <RailNav s={nav} set={editNav} state={rail} trip={trainTrip} /> : <NavPanel s={nav} set={editNav} want={navWant} answer={navAnswer} me={me} />;
+    header = going ? <GuideHead g={guide} onEnd={endGuide} /> : byRail && !nav.edit ? <RailHead state={rail} trip={trainTrip} fares={railFares} onStep={stepRail} /> : <RouteHead s={nav} answer={navAnswer} kmh={kmh} onGo={startGuide} />;
+    body = nav.edit ? <RoutePicker s={nav} set={editNav} ds={ds} stations={stations} marks={marks} me={me} center={view?.center ?? null} locating={locating} onLocate={locate} /> : byRail ? <RailNav s={nav} set={editNav} state={rail} trip={trainTrip} fares={railFares} onStep={stepRail} /> : <NavPanel s={nav} set={editNav} want={navWant} answer={navAnswer} me={me} />;
   } else if (shop) {
     label = shop.name; page = `spot:${shop.id}`;
-    header = <div className="bar card"><ShopHead shop={shop} me={me} /><button className="round" aria-label="閉じる" onClick={() => closeAll()}><IconClose size={18} /></button></div>;
-    body = <ShopCard key={shop.id} shop={shop} mark={marks[shop.id]} target={eat?.target} stay={eat?.what === 'inn' && eat.vacant ? { date: eat.date, out: addDays(eat.date, 1), adults: eat.adults } : undefined} onGo={goTrip} />;
+    header = <div className="bar card"><ShopHead shop={shop} me={me} /><button className="round" aria-label={over ? '経路に戻る' : '閉じる'} onClick={() => (over ? closeOver() : closeAll())}><IconClose size={18} /></button></div>;
+    body = shop.label === '駅' ? <StationCard key={shop.id} shop={shop} mark={marks[shop.id]} onGo={goTrip} /> : <ShopCard key={shop.id} shop={shop} mark={marks[shop.id]} target={eat?.target} stay={eat?.what === 'inn' && eat.vacant ? { date: eat.date, out: addDays(eat.date, 1), adults: eat.adults } : undefined} onGo={goTrip} />;
   } else if (own) {
     label = ownSaved ? ownName(own) : 'ピンを立てた場所'; page = `own:${own.id}`; const id = own.id;
     header = <div className="bar card"><OwnHead own={own} saved={!!ownSaved} me={me} /><button className="round" aria-label="閉じる" onClick={() => closeAll()}><IconClose size={18} /></button></div>;
@@ -470,7 +489,7 @@ export function App() {
 
   return (
     <div className={`app${kb ? ' kb' : ''}${full ? ' typing' : ''}${wide ? ' wide' : ''}${folded ? ' folded' : ''}${bare ? ' bare' : ''} snap-${snap} tab-${tab}`} style={{ '--side': `${sideW}px`, '--sheet': `${sheetH}px`, '--kb': `${kb}px` } as React.CSSProperties}>
-      <MapView base={st.settings.base} dark={dark} spots={onTrip || navView || eat ? NO_SPOTS : searching ? hitSpots : filtered} eats={navView ? null : eat ? found2.list : tab === 'map' ? pins : null} onEat={(id) => { const s = (eat ? found2.list : pins ?? []).find((x) => x.id === id); if (s) openShop(s); }} marks={navView || eat ? NO_MARKS : onTrip ? wishes : shownMarks} selected={navView ? null : chosen} route={route} parts={parts} own={navView ? NO_OWN : st.own ?? NO_OWN} onOwn={(id) => { const o = st.own?.find((x) => `o:${x.id}` === id); if (o) openOwn(o); }} onHold={hold} placing={moving} onDrag={own && (!ownSaved || moving) ? (p) => changeOwn(own.id, { ...p, ...(own.addr && distanceKm(own, p) < 0.3 ? {} : { addr: undefined }) }) : undefined} shops={(plain || onTrip) && !navView && !eat} quiet={plain} circle={circle} me={going && me && onRoad ? { ...me, ...onRoad } : me} course={course} fly={fly} pad={pad} onPick={pick} onShop={openShop} onStop={(id) => { const s = day?.stops.find((x) => x.id === id); if (s?.spot) open(s.spot.id, true); }} onView={onView} zoomer={zoomer} onMove={() => { if (typing) (document.activeElement as HTMLElement | null)?.blur(); setFollow(false); if (!wide) setSnap('peek'); }} />
+      <MapView base={st.settings.base} dark={dark} spots={onTrip || navView || eat ? NO_SPOTS : searching ? hitSpots : filtered} eats={navView ? null : eat ? found2.list : tab === 'map' ? pins : null} onEat={(id) => { const s = (eat ? found2.list : pins ?? []).find((x) => x.id === id); if (s) openShop(s); }} marks={navView || eat ? NO_MARKS : onTrip ? wishes : shownMarks} selected={navView && !over ? null : chosen} vias={vias} onStation={openStation} route={route} parts={parts} own={navView ? NO_OWN : st.own ?? NO_OWN} onOwn={(id) => { const o = st.own?.find((x) => `o:${x.id}` === id); if (o) openOwn(o); }} onHold={hold} placing={moving} onDrag={own && (!ownSaved || moving) ? (p) => changeOwn(own.id, { ...p, ...(own.addr && distanceKm(own, p) < 0.3 ? {} : { addr: undefined }) }) : undefined} shops={(plain || onTrip) && !navView && !eat} quiet={plain} circle={circle} me={going && me && onRoad ? { ...me, ...onRoad } : me} course={course} fly={fly} pad={pad} onPick={pick} onShop={openShop} onStop={(id) => { const s = day?.stops.find((x) => x.id === id); if (s?.spot) open(s.spot.id, true); }} onView={onView} zoomer={zoomer} onMove={() => { if (typing) (document.activeElement as HTMLElement | null)?.blur(); setFollow(false); if (!wide) setSnap('peek'); }} />
       {!wide && (routeBar ? <header className="top route-top">{routeBar}</header> : tab === 'map' && !navView && <header className="top">{search}{chips}</header>)}
       <div className="tools">
         <button className={`tool base${st.settings.base === 'photo' ? ' photo' : ''}`} aria-label={st.settings.base === 'map' ? '航空写真に切り替える' : '地図に切り替える'} aria-pressed={st.settings.base === 'photo'} onClick={() => actions.setting({ base: st.settings.base === 'map' ? 'photo' : 'map' })}><IconLayers size={23} /></button>

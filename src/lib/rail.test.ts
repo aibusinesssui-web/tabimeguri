@@ -1,6 +1,8 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { atMinute, bestOf, dayOf, edgeOf, fromField, hm, inkOn, lineFinder, railUrl, readPlan, tagsOf, toField, toMove, trainName, unpack, type Lines, type RawLeg, type RawPlan } from './rail';
+import { tripLink } from './share';
+import { parseTrips } from './trip';
+import { atMinute, beside, bestOf, dayOf, edgeOf, fromField, hm, inkOn, lineFinder, pack, railUrl, readBoard, readPlan, sortTrips, tagsOf, toField, toMove, trainName, unpack, type Lines, type RawLeg, type RawPlan } from './rail';
 
 const find = lineFinder(JSON.parse(readFileSync('public/data/lines.json', 'utf8')) as Lines);
 const T = (h: string) => new Date(Date.parse(`2027-01-12T${h}:00+09:00`)).toISOString();
@@ -52,3 +54,25 @@ describe('問い合わせ', () => {
   it('新幹線を外す、到着時刻で探す', () => { const q = new URL(railUrl({ ...ask, by: 'arr', local: true }, 'NEXT')).searchParams; expect(q.get('arriveBy')).toBe('true'); expect(q.get('transitModes')).not.toContain('HIGHSPEED'); expect(q.get('pageCursor')).toBe('NEXT'); });
 });
 it('線の座標と文字の色', () => { expect(unpack('_p~iF~ps|U_ulLnnqC_mqNvxq`@', 5)).toEqual([[-120.2, 38.5], [-120.95, 40.7], [-126.453, 43.252]]); expect(inkOn('#ffcc00')).toBe('#1b1b1d'); expect(inkOn('#0000cd')).toBe('#ffffff'); });
+
+describe('並べ替えと前後の便', () => {
+  const r = readPlan(plan([leg(P.京都, P.新大阪, '10:08', '10:22', { routeType: 101, routeShortName: 'のぞみ327号' })], [leg(P.京都, at('大阪', 34.7, 135.5), '10:05', '10:40')], [leg(P.京都, P.奈良, '10:30', '11:20')]), find); const f = new Map(r.map((t, i) => [t.id, { yen: [580, 1450, 400][i]!, miss: false }]));
+  it('最短、最安で並ぶ。特急料金のかかる便は、最安では後ろ', () => { expect(sortTrips(r, 'fast', f)[0]!.paid).toBe(true); expect(sortTrips(r, 'cheap', f).map((t) => f.get(t.id)!.yen)).toEqual([400, 580, 1450]); expect(sortTrips(r, 'cheap', new Map([[r[2]!.id, { yen: 100, miss: true }], [r[0]!.id, { yen: 580, miss: false }]]))[0]!.id).toBe(r[0]!.id); });
+  it('並べ方によらず、時刻の順で前後に動く', () => { expect(beside(r, r[1]!.id, 'next')!.id).toBe(r[2]!.id); expect(beside(r, r[0]!.id, 'prev')).toBeUndefined(); expect(beside(r, undefined, 'next')).toBeUndefined(); });
+  it('前の便を足しても、はじめの便は変わらない', () => { expect(hm(bestOf(r, 'dep', Date.parse(T('10:20')))!.dep)).toBe('10:30'); });
+});
+describe('線の記録', () => {
+  it('座標を文字列にして戻せる', () => { const p: [number, number][] = [[135.7584, 34.9846], [135.70001, 34.98], [-0.5, -12.34567]]; expect(unpack(pack(p), 5)).toEqual(p); });
+  it('旅程に線を残し、読み直しても消えない。壊れた線は捨てる。共有のリンクには入れない', async () => {
+    const t = readPlan(plan([walk(at('START', 34.98, 135.75), P.京都, '10:01', '10:04'), leg(P.京都, P.奈良, '10:04', '10:51')]), find)[0]!; const m = toMove(t, '2027-01-12', { yen: 720, miss: false }); expect(m.fare).toBe(720); expect(m.way!.map((w) => !!w.c)).toEqual([false, true]);
+    const stop = (id: string, leg: unknown) => ({ id, name: id, lat: 35, lon: 135, stay: 0, leg }); const trip = (leg: unknown) => ({ id: 't', title: 'x', date: '2027-01-12', days: [{ id: 'd', start: 540, stops: [stop('a', { mode: 'auto' }), stop('b', leg)] }] });
+    const kept = parseTrips([trip(m)])[0]!; expect(kept.days[0]!.stops[1]!.leg.way).toEqual(m.way); expect(parseTrips([trip({ ...m, way: [{ c: 'red', p: 'x' }, { c: '', p: '<b>' }] })])[0]!.days[0]!.stops[1]!.leg.way).toBeUndefined();
+    const { readLink } = await import('./share'); expect((await readLink(await tripLink(kept, true, () => false, 'https://x/')))!.days[0]!.stops[1]!.leg.way).toBeUndefined();
+  });
+});
+describe('駅の発車案内', () => {
+  it('同じ路線と行き先をまとめ、早い順に並べる。この駅止まりは出さない', () => {
+    const x = (h: string, to: { name: string; lat: number; lon: number }, more = {}) => ({ place: { ...P.京都, departure: T(h) }, tripTo: to, mode: 'REGIONAL_RAIL', headsign: to.name, agencyName: 'JR', routeType: 106, routeShortName: '1', ...more });
+    const b = readBoard({ stopTimes: [x('10:30', P.奈良), x('10:05', P.奈良), x('10:01', P.京都), x('10:02', P.大阪, { cancelled: true }), x('10:20', P.大阪)] }, find); expect(b.map((r) => [r.head, r.times.length])).toEqual([['奈良', 2], ['大阪', 1]]); expect(hm(b[0]!.times[0]!)).toBe('10:05'); expect(readBoard({}, null)).toEqual([]);
+  });
+});

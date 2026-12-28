@@ -1,5 +1,6 @@
-import { useCallback, useEffect, useState, useSyncExternalStore } from 'react';
+import { useCallback, useEffect, useMemo, useState, useSyncExternalStore } from 'react';
 import { distanceKm } from './geo';
+import { loadFares, type Fare, type FareRide } from './fare';
 import { addDays, type Leg } from './trip';
 import type { LatLon } from './types';
 
@@ -7,11 +8,11 @@ import type { LatLon } from './types';
 export interface RailStop extends LatLon { name: string; t: number }
 export interface RailLeg {
   walk: boolean; from: RailStop; to: RailStop; line: string; /** 種別や列車名 */ sub: string; head: string; color: string; icon: 'train' | 'bus' | 'ferry' | 'walk';
-  /** 特急料金など、乗車券のほかにお金がかかる */ paid: boolean; mid: { name: string; t: number }[]; path: [number, number][]; metres: number;
+  /** 特急料金など、乗車券のほかにお金がかかる */ paid: boolean; agency: string; /** 新幹線 */ fast: boolean; mid: RailStop[]; path: [number, number][]; metres: number;
 }
 export interface RailTrip { id: string; dep: number; arr: number; changes: number; walk: number; paid: boolean; legs: RailLeg[] }
 export interface RailAsk { from: LatLon; to: LatLon; at: number; by: 'dep' | 'arr'; /** 新幹線・特急を使わない */ local: boolean; kmh: number; /** 自宅などの場所は、番地までは送らない */ blur?: { from?: boolean; to?: boolean } }
-export type RailFail = 'net' | 'none' | 'out';
+export type RailFail = 'net' | 'none' | 'out' | /** 問い合わせが多すぎて断られた */ 'busy';
 export interface RailAnswer { trips: RailTrip[]; prev?: string; next?: string; /** つながらず、前に調べた結果を出している */ old?: boolean; /** 特急を使わない便がなかった */ onlyPaid?: boolean; /** 近くに駅がなく、歩く範囲を何段階広げて探したか */ wide?: number }
 
 const API = 'https://api.transitous.org/api/v5/plan'; const JST = 9 * 3_600_000; const MIN = 60_000;
@@ -40,8 +41,13 @@ export function unpack(s: string, precision = 6): [number, number][] {
   while (i < s.length) { y += next(); x += next(); if (!Number.isFinite(y + x)) break; out.push([Math.round((x / f) * 1e5) / 1e5, Math.round((y / f) * 1e5) / 1e5]); }
   return out;
 }
+/** 座標を折れ線の文字列にする(約1m単位)。旅程に線を残すときに使う */
+export function pack(p: [number, number][]): string {
+  let out = ''; let y = 0; let x = 0; const put = (n: number) => { let v = n < 0 ? -n * 2 - 1 : n * 2; while (v >= 32) { out += String.fromCharCode((v % 32) + 32 + 63); v = Math.floor(v / 32); } out += String.fromCharCode(v + 63); };
+  for (const [lon, lat] of p) { const b = Math.round(lat * 1e5); const a = Math.round(lon * 1e5); put(b - y); put(a - x); y = b; x = a; } return out;
+}
 /** 見た目の変わらない点を間引く(約15m) */
-function thin(p: [number, number][], eps = 0.00014): [number, number][] {
+export function thin(p: [number, number][], eps = 0.00014): [number, number][] {
   if (p.length < 3) return p; const keep = new Uint8Array(p.length); keep[0] = keep[p.length - 1] = 1; const todo: [number, number][] = [[0, p.length - 1]];
   while (todo.length) {
     const [a, b] = todo.pop()!; const [ax, ay] = p[a]!; const [bx, by] = p[b]!; const dx = bx - ax; const dy = by - ay; const q = dx * dx + dy * dy; let far = 0; let at = 0;
@@ -95,8 +101,8 @@ function toLeg(l: RawLeg, find: Finder | null): RailLeg {
   const stop = (s: RawStop, t: string): RailStop => ({ name: bare(s.name ?? ''), lat: s.lat, lon: s.lon, t: Date.parse(t) });
   const from = stop(l.from, l.startTime); const to = stop(l.to, l.endTime); const walk = l.mode === 'WALK'; const drawn = l.legGeometry?.points ? thin(unpack(l.legGeometry.points, l.legGeometry.precision)) : [];
   const path: [number, number][] = drawn.length > 1 ? drawn : [[from.lon, from.lat], [to.lon, to.lat]]; const base = { walk, from, to, path, metres: Math.round(l.distance ?? 0) };
-  if (walk) return { ...base, line: '', sub: '', head: '', color: '', icon: 'walk', paid: false, mid: [] };
-  const mid = (l.intermediateStops ?? []).map((s) => ({ name: bare(s.name ?? ''), t: Date.parse(s.departure ?? s.arrival ?? l.startTime) }));
+  if (walk) return { ...base, line: '', sub: '', head: '', color: '', icon: 'walk', paid: false, agency: '', fast: false, mid: [] };
+  const mid = (l.intermediateStops ?? []).map((s) => stop(s, s.departure ?? s.arrival ?? l.startTime));
   const sign = (l.headsign ?? '').normalize('NFKC'); const kind = /^【(.+?)】/.exec(sign)?.[1] ?? ''; const head = sign.replace(/【[^】]*】|\([^()]*\)/g, '').replace(/\s+/g, ' ').trim(); const agency = (l.agencyName ?? '').replace(/株式会社|有限会社/g, '').trim(); const type = l.routeType ?? 0;
   const short = (l.routeShortName ?? '').trim(); const name = /^\d{4,}$/.test(short) || l.routeLongName ? '' : trainName(short, l.from.name ?? ''); const icon = /BUS|COACH/.test(l.mode) && type !== 900 && !/電車|電鉄/.test(agency) ? 'bus' : l.mode === 'FERRY' ? 'ferry' : 'train';
   let line = (l.routeLongName ?? '').trim(); let sub = kind.replace(/^有料/, '');
@@ -107,7 +113,7 @@ function toLeg(l: RawLeg, find: Finder | null): RailLeg {
     // 列車名があれば、それを主に出す(のぞみ23号)。快速の名前は路線の横に添える
     if (name && !/快速/.test(name)) { line = name; sub = type === 101 ? '新幹線' : type === 103 ? '特急' : hit ? where : ''; } else { line = where || '電車'; sub = name || (type === 103 ? '特急' : ''); }
   }
-  return { ...base, line, sub, head, color: safeColor(l.routeColor), icon, paid: needsExtra(type, agency, kind, name), mid };
+  return { ...base, line, sub, head, color: safeColor(l.routeColor), icon, paid: needsExtra(type, agency, kind, name), agency, fast: type === 101, mid };
 }
 
 const rides = (t: RailTrip) => t.legs.filter((l) => !l.walk);
@@ -125,8 +131,13 @@ export function readPlan(d: RawPlan, find: Finder | null): RailTrip[] {
     return [{ id: r.map((l) => `${l.from.t}${l.from.name}${l.to.name}`).join('|'), dep, arr, changes: r.length - 1, walk: legs.reduce((n, l) => n + (l.walk ? minutes(l.from.t, l.to.t) : 0), 0), paid: r.some((l) => l.paid), legs }];
   }));
 }
+/** 前の便や次の便を足しても、はじめに選んだ便が変わらないよう、頼まれた時刻に合う便だけにする */
+export function inTime(all: readonly RailTrip[], by: 'dep' | 'arr', at?: number): readonly RailTrip[] {
+  const fit = at === undefined ? [] : all.filter((t) => (by === 'dep' ? t.dep >= at - MIN : t.arr <= at + MIN)); return fit.length ? fit : all;
+}
 /** はじめに開いておく便。着く早さに、乗り換えと歩く長さの負担を足して選ぶ */
-export function bestOf(trips: readonly RailTrip[], by: 'dep' | 'arr'): RailTrip | undefined {
+export function bestOf(all: readonly RailTrip[], by: 'dep' | 'arr', at?: number): RailTrip | undefined {
+  const trips = inTime(all, by, at);
   const cost = (t: RailTrip) => (by === 'dep' ? t.arr / MIN : -t.dep / MIN) + t.changes * 4 + t.walk * 0.6 + (t.paid ? 8 : 0); return [...trips].sort((a, b) => cost(a) - cost(b))[0];
 }
 /** 比べやすいように、いちばんの便へ付ける短い言葉 */
@@ -134,10 +145,33 @@ export function tagsOf(trips: readonly RailTrip[]): Map<string, string> {
   const out = new Map<string, string>(); if (trips.length < 2) return out; const only = (f: (t: RailTrip) => number, label: string) => { const m = Math.min(...trips.map(f)); const l = trips.filter((t) => f(t) === m); if (l.length <= Math.min(2, trips.length - 1) && !l.some((t) => out.has(t.id))) out.set(l[0]!.id, label); };
   only((t) => minutes(t.dep, t.arr), 'いちばん短い'); only((t) => t.changes, '乗り換えが少ない'); only((t) => t.walk, '歩くのが少ない'); return out;
 }
+export type RailSort = 'dep' | 'fast' | 'cheap' | 'few' | 'walk';
+/** 運賃の分からない乗り物や別料金がある便は、分かっている便のあとに並べる */
+const priceOf = (t: RailTrip, fares: ReadonlyMap<string, Fare>) => { const f = fares.get(t.id); return (f?.yen ?? 0) + (!f || !f.yen ? 2e6 : f.miss ? 1e6 : 0) + (t.paid ? 1e5 : 0); };
+export function sortTrips(trips: readonly RailTrip[], by: RailSort, fares: ReadonlyMap<string, Fare>): RailTrip[] {
+  const long = (t: RailTrip) => minutes(t.dep, t.arr); const key: Record<RailSort, (t: RailTrip) => number[]> = { dep: (t) => [t.dep], fast: (t) => [long(t), t.changes], cheap: (t) => [priceOf(t, fares), long(t)], few: (t) => [t.changes, long(t)], walk: (t) => [t.walk, long(t)] };
+  return [...trips].sort((a, b) => { const x = key[by](a); const y = key[by](b); return x[0]! - y[0]! || (x[1] ?? 0) - (y[1] ?? 0) || a.dep - b.dep; });
+}
+const rideOf = (l: RailLeg): FareRide => ({ stops: [l.from, ...l.mid, l.to], agency: l.agency, shinkansen: l.fast, train: l.icon === 'train' });
+const fares = new Map<string, Fare>(); const NONE: RailTrip[] = [];
+/** 便ごとの運賃。表を読み込めないうちは空 */
+export function useFares(trips: readonly RailTrip[] = NONE): ReadonlyMap<string, Fare> {
+  const [got, set] = useState<ReadonlyMap<string, Fare>>(() => new Map(trips.flatMap((t) => { const f = fares.get(t.id); return f ? [[t.id, f] as const] : []; }))); const key = trips.map((t) => t.id).join();
+  useEffect(() => {
+    if (!key) return; let on = true;
+    void loadFares().then((book) => { if (!on || !book) return; for (const t of trips) if (!fares.has(t.id)) fares.set(t.id, book.fare(rides(t).map(rideOf))); set(new Map(trips.map((t) => [t.id, fares.get(t.id)!]))); });
+    return () => { on = false; };
+  }, [key]); return got;
+}
+/** 時刻の順で、ひとつ前か次の便 */
+export function beside(trips: readonly RailTrip[], id: string | undefined, dir: 'prev' | 'next'): RailTrip | undefined {
+  const i = trips.findIndex((t) => t.id === id); return i < 0 ? undefined : trips[i + (dir === 'next' ? 1 : -1)];
+}
 /** 旅程の移動に入れる形 */
-export function toMove(t: RailTrip, date: string): Leg {
+export function toMove(t: RailTrip, date: string, fare?: Fare): Leg {
   const zero = atMinute(date, 0); const m = (x: number) => Math.round((x - zero) / MIN); const r = rides(t); const first = t.legs[0]!; const last = t.legs.at(-1)!;
-  return { mode: 'transit', rides: r.map((l) => ({ line: [l.line, l.sub].filter(Boolean).join(' '), from: l.from.name, to: l.to.name, dep: m(l.from.t), arr: m(l.to.t) })), access: first.walk ? minutes(first.from.t, first.to.t) : 0, egress: last.walk ? minutes(last.from.t, last.to.t) : 0 };
+  return { mode: 'transit', rides: r.map((l) => ({ line: [l.line, l.sub].filter(Boolean).join(' '), from: l.from.name, to: l.to.name, dep: m(l.from.t), arr: m(l.to.t) })), access: first.walk ? minutes(first.from.t, first.to.t) : 0, egress: last.walk ? minutes(last.from.t, last.to.t) : 0, ...(fare?.yen ? { fare: fare.yen } : {}),
+    way: t.legs.map((l) => ({ c: l.walk ? '' : l.color, p: pack(thin(l.path, l.walk ? 0.0002 : l.metres > 60_000 ? 0.0012 : 0.0005)) })) };
 }
 
 /** 近場では、新幹線や特急をはじめから外しておく */
@@ -145,7 +179,7 @@ export const localFirst = (a: LatLon, b: LatLon) => distanceKm(a, b) < 50;
 const GROUND = 'TRAM,SUBWAY,FERRY,BUS,COACH,REGIONAL_RAIL,REGIONAL_FAST_RAIL,SUBURBAN,LONG_DISTANCE,FUNICULAR,AERIAL_LIFT,OTHER';
 const spot = (p: LatLon, blur?: boolean) => `${p.lat.toFixed(blur ? 3 : 4)},${p.lon.toFixed(blur ? 3 : 4)}`;
 /** 駅やバス停まで歩く上限(秒)。広げるほど、乗り換えを減らす代わりに長く歩く案が前に出るので、まず25分までで探し、なければ広げる */
-const REACH = [1500, 2100, 2700];
+const REACH = [1500, 2700];
 export function railUrl(a: RailAsk, page?: string, reach = REACH[0]!): string {
   const q = new URLSearchParams({ fromPlace: spot(a.from, a.blur?.from), toPlace: spot(a.to, a.blur?.to), time: new Date(a.at).toISOString().slice(0, 19) + 'Z', numItineraries: '8', language: 'ja', pedestrianSpeed: (a.kmh / 3.6).toFixed(2), maxPreTransitTime: String(reach), maxPostTransitTime: String(reach) });
   if (a.by === 'arr') q.set('arriveBy', 'true'); if (a.local) q.set('transitModes', GROUND); if (page) q.set('pageCursor', page); return `${API}?${q}`;
@@ -156,7 +190,7 @@ const KEY = 'tabimeguri:rail'; const ROOM = 350_000; const place = (a: RailAsk) 
 const keyOf = (a: RailAsk) => `${place(a)}|${Math.floor(a.at / MIN)}|${a.by}|${a.local ? 1 : 0}|${a.kmh}`;
 type Known = RailAnswer | RailFail; const known = new Map<string, Known>(); const busy = new Set<string>();
 let version = 0; const subs = new Set<() => void>(); const emit = () => { version++; subs.forEach((f) => f()); }; const subscribe = (f: () => void) => { subs.add(f); return () => { subs.delete(f); }; };
-type Saved = [string, RailTrip[]]; const good = (t: RailTrip) => Array.isArray(t?.legs) && t.legs.every((l) => Array.isArray(l.path) && Array.isArray(l.mid) && Number.isFinite(l.from?.t)) && Number.isFinite(t.dep + t.arr);
+type Saved = [string, RailTrip[]]; const good = (t: RailTrip) => Array.isArray(t?.legs) && t.legs.every((l) => Array.isArray(l.path) && Array.isArray(l.mid) && l.mid.every((m) => Number.isFinite(m?.lat)) && typeof l.agency === 'string' && Number.isFinite(l.from?.t)) && Number.isFinite(t.dep + t.arr);
 function saved(): Saved[] { try { const j: unknown = JSON.parse(localStorage.getItem(KEY) ?? '[]'); return Array.isArray(j) ? j.filter((x): x is Saved => typeof x?.[0] === 'string' && Array.isArray(x[1]) && x[1].length > 0 && x[1].every(good)) : []; } catch { return []; } }
 /** 地下や山あいでも見返せるよう、最近の結果を端末に残す */
 function keep(a: RailAsk, trips: RailTrip[]) {
@@ -168,13 +202,13 @@ const loadFinder = () => (finder ??= fetch('/data/lines.json').then((r) => { if 
 type Got = { plan: RawPlan; trips: RailTrip[]; wide: number } | RailFail;
 async function call(a: RailAsk, page?: string, wide = 0): Promise<Got> {
   try {
-    const find = loadFinder(); const r = await fetch(railUrl(a, page, REACH[wide]), { signal: AbortSignal.timeout(25_000), credentials: 'omit' }); const plan = (await r.json()) as RawPlan;
+    const find = loadFinder(); const r = await fetch(railUrl(a, page, REACH[wide]), { signal: AbortSignal.timeout(25_000), credentials: 'omit' }); if (r.status === 429 || r.status === 503) return 'busy'; const plan = (await r.json()) as RawPlan;
     if (!r.ok) return /outside of loaded timetable/.test(plan.error ?? '') ? 'out' : 'net'; const trips = readPlan(plan, await find); return trips.length || page || wide === REACH.length - 1 ? { plan, trips, wide } : await call(a, undefined, wide + 1);
   } catch { return 'net'; }
 }
 function settle(a: RailAsk, k: string, got: Got, dir?: 'prev' | 'next') {
   const was = known.get(k); const old = typeof was === 'object' ? was : null;
-  if (typeof got === 'string') { if (!old) { const past = got === 'net' ? saved().find((x) => x[0] === place(a))?.[1] : undefined; known.set(k, past ? { trips: past, old: true } : got); } }
+  if (typeof got === 'string') { if (!old) { const past = got === 'net' || got === 'busy' ? saved().find((x) => x[0] === place(a))?.[1] : undefined; known.set(k, past ? { trips: past, old: true } : got); } }
   else {
     const free = a.local ? got.trips.filter((t) => !t.paid) : got.trips; const onlyPaid = a.local && !free.length && got.trips.length > 0 && !old; const trips = tidyMore(old?.trips ?? [], onlyPaid ? got.trips : free);
     if (!trips.length) known.set(k, 'none'); else { known.set(k, { trips, wide: got.wide, onlyPaid: onlyPaid || old?.onlyPaid || undefined, prev: dir === 'next' ? old?.prev : got.plan.previousPageCursor, next: dir === 'prev' ? old?.next : got.plan.nextPageCursor }); if (!dir) keep(a, trips); }
@@ -188,11 +222,58 @@ async function look(a: RailAsk, dir?: 'prev' | 'next') {
   busy.add(k); emit(); const got = await call(a, page, typeof was === 'object' ? was.wide : undefined); busy.delete(k); settle(a, k, got, dir); emit();
 }
 export interface RailState { answer: RailAnswer | RailFail | undefined; busy: boolean; more: (dir: 'prev' | 'next') => void; again: () => void }
+/** 同じ区間を少しあとの時刻で開き直したときは、もう調べてある便で足りれば、それを使う */
+function reuse(a: RailAsk): boolean {
+  if (a.by !== 'dep') return false; const head = `${place(a)}|`; const tail = `|dep|${a.local ? 1 : 0}|${a.kmh}`;
+  for (const [k, v] of known) {
+    if (typeof v !== 'object' || v.old || !k.startsWith(head) || !k.endsWith(tail)) continue; const from = Number(k.slice(head.length, -tail.length)) * MIN; if (!(from <= a.at && a.at - from < 3 * 3_600_000)) continue;
+    if (v.trips.filter((t) => t.dep >= a.at).length >= 4) { known.set(keyOf(a), v); return true; }
+  }
+  return false;
+}
 export function useRail(ask: RailAsk | null): RailState {
   useSyncExternalStore(subscribe, () => version); const k = ask ? keyOf(ask) : '';
-  useEffect(() => { if (ask && !known.has(k)) void look(ask); }, [k]);
+  useEffect(() => { if (ask && !known.has(k)) { if (reuse(ask)) emit(); else void look(ask); } }, [k]);
   const more = useCallback((dir: 'prev' | 'next') => { if (ask) void look(ask, dir); }, [k]); const again = useCallback(() => { if (ask) { known.delete(k); void look(ask); } }, [k]);
   return { answer: k ? known.get(k) : undefined, busy: busy.has(k), more, again };
 }
 /** 30秒ごとの今。もう出た便を薄くするのに使う */
 export function useNow(): number { const [n, set] = useState(() => Date.now()); useEffect(() => { const t = setInterval(() => set(Date.now()), 30_000); return () => clearInterval(t); }, []); return n; }
+
+/** 新幹線や特急を使わない便も調べてあれば、いっしょに並べる */
+function joined(a: RailState, b: RailState): RailState {
+  const x = a.answer; const y = b.answer; return typeof x !== 'object' || typeof y !== 'object' ? { ...a, busy: a.busy || b.busy } : { ...a, busy: a.busy || b.busy, answer: { ...x, trips: tidyMore(x.trips, y.trips) } };
+}
+/** 最安を選んだときだけ、新幹線や特急を使わない便も調べて比べる */
+export function useRailSorted(ask: RailAsk | null, sort: RailSort): RailState {
+  const main = useRail(ask); const both = sort === 'cheap' && !!ask && !ask.local; const slow = useRail(both ? { ...ask, local: true } : null); return useMemo(() => (both ? joined(main, slow) : main), [main.answer, main.busy, main.more, slow.answer, slow.busy, both]);
+}
+
+// ───────── 駅の発車案内
+export interface Board { key: string; line: string; sub: string; head: string; color: string; agency: string; times: number[] }
+interface RawTime { place?: RawStop; mode?: string; headsign?: string; tripTo?: RawStop; agencyName?: string; routeType?: number; routeShortName?: string; routeLongName?: string; routeColor?: string; cancelled?: boolean }
+const TRAINS = 'HIGHSPEED_RAIL,LONG_DISTANCE,NIGHT_RAIL,REGIONAL_RAIL,REGIONAL_FAST_RAIL,SUBURBAN,SUBWAY,TRAM,FUNICULAR,AERIAL_LIFT,FERRY';
+/** 同じ路線、同じ行き先の便をまとめ、早く出る順に並べる */
+export function readBoard(d: { stopTimes?: RawTime[] }, find: Finder | null): Board[] {
+  const by = new Map<string, Board>();
+  for (const s of d.stopTimes ?? []) {
+    const at = s.place?.departure; if (!at || !s.place || !s.tripTo || s.cancelled || bare(s.tripTo.name ?? '') === bare(s.place.name ?? '')) continue; const t = Date.parse(at); if (!Number.isFinite(t)) continue;
+    const l = toLeg({ mode: s.mode ?? '', from: s.place, to: s.tripTo, startTime: at, endTime: at, headsign: s.headsign, routeColor: s.routeColor, routeType: s.routeType, agencyName: s.agencyName, routeShortName: s.routeShortName, routeLongName: s.routeLongName }, find);
+    const named = /\d+号$/.test(l.line); const line = named ? l.line.replace(/\s*\d+号$/, '') : l.line; const head = l.head || l.to.name; const key = `${line}|${l.sub}|${head}`; const old = by.get(key);
+    if (old) { if (!old.times.includes(t)) old.times.push(t); } else by.set(key, { key, line, sub: l.sub, head, color: l.color, agency: l.agency, times: [t] });
+  }
+  return [...by.values()].map((b) => ({ ...b, times: b.times.sort((x, y) => x - y) })).sort((a, b) => a.times[0]! - b.times[0]!);
+}
+const boards = new Map<string, { at: number; list: Board[] }>();
+/** この駅からこれから出る電車。2分以内に調べたものは使い回す */
+export async function board(p: LatLon): Promise<Board[]> {
+  const k = spot(p); const old = boards.get(k); if (old && Date.now() - old.at < 2 * MIN) return old.list;
+  const q = new URLSearchParams({ center: spot(p), radius: '260', time: new Date().toISOString().slice(0, 16) + ':00Z', n: '60', language: 'ja', mode: TRAINS });
+  const r = await fetch(`https://api.transitous.org/api/v5/stoptimes?${q}`, { signal: AbortSignal.timeout(20_000), credentials: 'omit' }); if (!r.ok) throw new Error(String(r.status));
+  const list = readBoard((await r.json()) as { stopTimes?: RawTime[] }, await loadFinder()); boards.set(k, { at: Date.now(), list }); return list;
+}
+/** その名前の駅を通る路線 */
+export async function linesAt(name: string): Promise<string[]> {
+  const d = await fetch('/data/lines.json').then((r) => (r.ok ? (r.json() as Promise<Lines>) : null)).catch(() => null); if (!d) return []; const k = bare(name).replace(/駅$/, '');
+  return [...new Set(d.l.filter(([, , s]) => s.some((n) => bare(d.s[n]!) === k)).map(([op, line]) => (op === 'JR' ? `JR${line}` : line.startsWith(op) ? line : `${op} ${line}`)))];
+}

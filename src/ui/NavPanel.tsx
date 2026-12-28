@@ -2,7 +2,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Dataset } from '../lib/data';
 import { distanceKm, formatDistance } from '../lib/geo';
 import { addRecent, ask, farWay, minutesOf, recentPlaces, setFarWay, useToll, type Answer, type NavView, type Want, type Way } from '../lib/nav';
-import { localFirst, type RailState, type RailTrip } from '../lib/rail';
+import type { Fare } from '../lib/fare';
+import { localFirst, type RailSort, type RailState, type RailTrip } from '../lib/rail';
 import { LocalSwitch, nowWhen, RailCredit, RailList, RailWhenBar, type RailWhen } from './RailPanel';
 import { placedAt } from '../lib/address';
 import { plainName, useAddress } from '../lib/places';
@@ -17,7 +18,7 @@ import { sameWord, useFound } from './useFound';
 import { IconBack, IconClock, IconFlag, IconLocate, IconMap, IconPin, IconSwap, IconTrain, OwnIcon, ShopIcon } from './icons';
 
 export type End = 'from' | 'to';
-export interface NavState { from: LatLon | null; fromName: string; to: LatLon | null; toName: string; mode: Way; chose?: boolean; /** 電車で行く時刻。なければ今 */ when: RailWhen; /** 新幹線・特急を使わない。選んでいなければ近場だけ外す */ local?: boolean; /** 選んでいる便 */ trip?: string; toll?: boolean; edit: End | null; text: string; /** 案内中 */ go?: boolean }
+export interface NavState { from: LatLon | null; fromName: string; to: LatLon | null; toName: string; mode: Way; chose?: boolean; /** 電車で行く時刻。なければ今 */ when: RailWhen; /** 新幹線・特急を使わない。選んでいなければ近場だけ外す */ local?: boolean; /** 選んでいる便 */ trip?: string; sort?: RailSort; toll?: boolean; edit: End | null; text: string; /** 案内中 */ go?: boolean }
 const LIVE = '現在地';
 /** 移動手段を選んでいなければ、近ければ徒歩、遠ければ前に使った手段(はじめは電車)にする */
 const settle = (s: NavState): NavState => ({ ...s, mode: !s.chose && s.from && s.to ? (distanceKm(s.from, s.to) > 2 ? farWay() : 'walk') : s.mode });
@@ -90,11 +91,11 @@ export function RouteHead({ s, answer, kmh, onGo }: { s: NavState; answer: Answe
   if (s.mode === 'rail') return null; const min = minutesOf(answer, s.mode, kmh); return <div className="count route-head"><h1>{s.mode === 'car' ? '約' : ''}{duration(min)}</h1><p><b>{formatDistance(answer.km)}</b>、いま出ると{clock(now.getHours() * 60 + now.getMinutes() + min)}ごろ着</p><button className="end-guide go" onClick={onGo}>案内</button></div>;
 }
 /** 電車で行くとき。時刻の決め方、便の一覧、乗り換えの順 */
-export function RailNav({ s, set, state, trip }: { s: NavState; set: Set; state: RailState; trip: RailTrip | undefined }) {
+export function RailNav({ s, set, state, trip, fares, onStep }: { s: NavState; set: Set; state: RailState; trip: RailTrip | undefined; fares: ReadonlyMap<string, Fare>; onStep: (dir: 'prev' | 'next') => void }) {
   if (!s.from || !s.to) return null; const local = s.local ?? localFirst(s.from, s.to);
   return <div className="nav">
     <RailWhenBar when={s.when} onWhen={(when) => set((x) => ({ ...x, when, trip: undefined }))} />
-    <RailList state={state} trip={trip} tools={<LocalSwitch on={local} set={(v) => set((x) => ({ ...x, local: v, trip: undefined }))} />} start={s.fromName} goal={s.toName} onPick={(id) => set((x) => ({ ...x, trip: id }))} />
+    <RailList state={state} when={s.when} trip={trip} fares={fares} onStep={onStep} sort={s.sort ?? 'dep'} onSort={(sort) => set((x) => ({ ...x, sort, trip: undefined }))} tools={<LocalSwitch on={local} set={(v) => set((x) => ({ ...x, local: v, trip: undefined }))} />} start={s.fromName} goal={s.toName} onPick={(id) => set((x) => ({ ...x, trip: id }))} />
     <GoogleLink className="textlink" v={{ view: 'route', to: s.to, name: s.toName, from: s.from, fromName: s.fromName, mode: 'transit' }}>同じ区間をGoogleで見る</GoogleLink>
     <RailCredit />
   </div>;

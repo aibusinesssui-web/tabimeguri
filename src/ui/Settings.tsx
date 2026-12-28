@@ -77,7 +77,8 @@ export function Settings({ ds, offered, onUsed, me, locating, onLocate, onOwn, o
         <li><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap contributors</a> 地図、駅、自然物、店、営業時間、支払い方法(ODbL)</li>
         <li><a href="https://openfreemap.org" target="_blank" rel="noreferrer">OpenFreeMap</a> 地図の配信</li>
         <li><a href="https://transitous.org/sources/" target="_blank" rel="noreferrer">Transitous</a> 電車とバスの時刻表、経路。調べるときに、出発地と目的地の位置を送ります(自宅などは約100mの範囲にぼかします)</li>
-        <li><a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html" target="_blank" rel="noreferrer">国土数値情報(鉄道データ)</a>(国土交通省)を加工 鉄道の路線名(CC BY 4.0)</li>
+        <li><a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html" target="_blank" rel="noreferrer">国土数値情報(鉄道データ)</a>(国土交通省)を加工 鉄道の路線名、駅の間の距離(CC BY 4.0)</li>
+        <li><a href="https://github.com/Subara3/manabi-no-unchin" target="_blank" rel="noreferrer">まなびの運賃</a>(Subara3、CC BY 4.0)を加工 私鉄や地下鉄の運賃表。<a href="https://www.swa785.net/pub/mars/" target="_blank" rel="noreferrer">MARS for Windows</a>(SWA) JRの営業キロ。運賃はこれらをもとに計算した目安です</li>
         <li><a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noreferrer">国土地理院</a> 航空写真、住所の検索</li>
         <li><a href="https://github.com/geolonia/japanese-addresses-v2" target="_blank" rel="noreferrer">Geolonia 住所データ</a> 番号までの住所の位置(アドレス・ベース・レジストリ(デジタル庁)をもとに株式会社Geoloniaが作成、CC BY 4.0)</li>
         <li><a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noreferrer">Terrain Tiles</a> 山の起伏(<a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noreferrer">もとの標高データ</a>)</li>

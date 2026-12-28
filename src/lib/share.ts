@@ -13,7 +13,7 @@ const r5 = (n: number) => Math.round(n * 1e5) / 1e5;
 
 /** notes を外すと、予約番号などを書いたメモを含めない */
 export async function tripLink(trip: Trip, notes: boolean, /** 位置を外す場所。自宅など */ secret: (s: Stop) => boolean = () => false, base = `${location.origin}${location.pathname}`): Promise<string> {
-  const slim = { ...trip, days: trip.days.map((d) => ({ start: d.start, stops: d.stops.map(({ id: _, note, spot, lat, lon, ...s }) => ({ ...s, ...(secret({ ...s, lat, lon } as Stop) ? {} : lat !== undefined && lon !== undefined ? { lat: r5(lat), lon: r5(lon) } : {}), ...(notes && note ? { note } : {}), ...(spot ? { spot: { ...spot, ...(spot.name === s.name ? { name: undefined } : {}), lat: spot.lat === lat ? undefined : spot.lat, lon: spot.lon === lon ? undefined : spot.lon } } : {}) })) })) };
+  const slim = { ...trip, days: trip.days.map((d) => ({ start: d.start, stops: d.stops.map(({ id: _, note, spot, lat, lon, ...s }) => ({ ...s, /* 線には自宅の場所が残るので入れない */ leg: { ...s.leg, way: undefined }, ...(secret({ ...s, lat, lon } as Stop) ? {} : lat !== undefined && lon !== undefined ? { lat: r5(lat), lon: r5(lon) } : {}), ...(notes && note ? { note } : {}), ...(spot ? { spot: { ...spot, ...(spot.name === s.name ? { name: undefined } : {}), lat: spot.lat === lat ? undefined : spot.lat, lon: spot.lon === lon ? undefined : spot.lon } } : {}) })) })) };
   return `${base}#${MARK}${to64(await pipe(new TextEncoder().encode(JSON.stringify(slim)), new CompressionStream('deflate-raw')))}`;
 }
 /** 届いたリンク(またはリンクを含む文)から旅程を取り出す。読めなければ null */

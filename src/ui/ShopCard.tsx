@@ -17,12 +17,12 @@ import { Visits } from './Visits';
 import { Credit, type EatTarget } from './EatPanel';
 import { GoogleLink } from './GooglePanel';
 import { HoursTable } from './Hours';
-import { IconCheck, IconFlag, IconOut, IconPlan, IconRoute, IconStreet, IconTel, ShopIcon } from './icons';
+import { IconCheck, IconFlag, IconOut, IconPlan, IconRoute, IconStreet, IconTel, IconTrain, ShopIcon } from './icons';
 
 const tel = (t: string) => (/^(0[5789]0|0120)/.test(t) ? t.replace(/^(0120|\d{3})(\d{3,4})(\d{3,4})$/, '$1-$2-$3') : /^0[36]/.test(t) ? t.replace(/^(\d\d)(\d{4})(\d{4})$/, '$1-$2-$3') : t);
 
 export function ShopHead({ shop, me }: { shop: Shop; me: LatLon | null }) {
-  return <div className="head"><h1>{shop.name}</h1><p><span className="kind" style={{ '--c': SHOP_COLOR[shop.kind] } as React.CSSProperties}><ShopIcon k={shop.kind} size={15} />{shop.label}{shop.chain && '(チェーン店)'}</span>{shop.area && <span>{shop.area}</span>}{me && <span>{formatDistance(distanceKm(me, shop))}</span>}</p></div>;
+  return <div className="head"><h1>{shop.name}</h1><p><span className="kind" style={{ '--c': SHOP_COLOR[shop.kind] } as React.CSSProperties}>{shop.label === '駅' ? <IconTrain size={15} /> : <ShopIcon k={shop.kind} size={15} />}{shop.label}{shop.chain && '(チェーン店)'}</span>{shop.area && <span>{shop.area}</span>}{me && <span>{formatDistance(distanceKm(me, shop))}</span>}</p></div>;
 }
 
 export function ShopCard({ shop: given, mark, stay, target, onGo }: { shop: Shop; mark?: Mark; stay?: Stay; target?: EatTarget; onGo: (trip: string, day: string) => void }) {

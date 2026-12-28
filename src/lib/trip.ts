@@ -7,7 +7,7 @@ import { GROUPS, type LatLon } from './types';
 export interface Ride { line: string; from: string; to: string; dep: number; arr: number }
 export type LegMode = 'auto' | 'walk' | 'transit' | 'car';
 /** 前の場所からの移動。rides があれば実際の便の時刻で、なければ所要時間の目安で計算する */
-export interface Leg { mode: LegMode; min?: number; rides?: Ride[]; access?: number; egress?: number; accessRide?: boolean; egressRide?: boolean; fare?: number; toll?: boolean }
+export interface Leg { mode: LegMode; min?: number; rides?: Ride[]; access?: number; egress?: number; accessRide?: boolean; egressRide?: boolean; fare?: number; toll?: boolean; /** 選んだ便の線路と、駅まで歩く道。c は路線の色で、歩く区間は空 */ way?: { c: string; p: string }[] }
 export interface Stop {
   id: string; name: string; lat?: number; lon?: number; spot?: SpotCopy;
   stay: number; at?: number; cost?: number; note?: string; leg: Leg;
@@ -148,7 +148,8 @@ function parseLeg(x: unknown): Leg {
     const dep = num(r.dep, 0, T_MAX); const arr = num(r.arr, 0, T_MAX);
     return dep === undefined || arr === undefined ? [] : [{ line: str(r.line), from: str(r.from), to: str(r.to), dep, arr }];
   });
-  return defined({ mode: MODES.includes(x.mode as LegMode) ? (x.mode as LegMode) : 'auto', min: num(x.min, 0, DAY), rides: rides.length ? rides : undefined, access: num(x.access, 0, 600), egress: num(x.egress, 0, 600), accessRide: x.accessRide === true || undefined, egressRide: x.egressRide === true || undefined, fare: num(x.fare, 0, 1e7), toll: typeof x.toll === 'boolean' ? x.toll : undefined });
+  const way = Array.isArray(x.way) && x.way.length <= 24 ? x.way.flatMap((w) => (isObj(w) && typeof w.p === 'string' && w.p.length <= 8000 && /^[?-~]*$/.test(w.p) && typeof w.c === 'string' && /^(#[0-9a-f]{6})?$/.test(w.c) ? [{ c: w.c, p: w.p }] : [])) : [];
+  return defined({ way: rides.length && way.length ? way : undefined, mode: MODES.includes(x.mode as LegMode) ? (x.mode as LegMode) : 'auto', min: num(x.min, 0, DAY), rides: rides.length ? rides : undefined, access: num(x.access, 0, 600), egress: num(x.egress, 0, 600), accessRide: x.accessRide === true || undefined, egressRide: x.egressRide === true || undefined, fare: num(x.fare, 0, 1e7), toll: typeof x.toll === 'boolean' ? x.toll : undefined });
 }
 export function parseSpotCopy(id: string, s: unknown): SpotCopy | null {
   if (!isObj(s) || typeof s.name !== 'string' || !Number.isFinite(s.lat) || !Number.isFinite(s.lon) || typeof s.genre !== 'string') return null;

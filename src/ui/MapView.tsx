@@ -14,16 +14,18 @@ import { buildStyle, type Base } from './mapStyle';
 export interface View { bounds: Bounds; center: LatLon; zoom: number }
 export interface Fly { jump?: boolean; /** 案内中の追従。進む向きを上にし、現在地を下寄りに置く */ course?: number; lat: number; lon: number; zoom?: number; radiusKm?: number; fit?: LatLon[]; key: number }
 export interface Me extends LatLon { accuracy: number }
-const GUESS = ['in', ['get', 'k'], ['literal', ['guess', 'step']]]; const SOLID = ['!', GUESS]; const RAIL = ['==', ['get', 'k'], 'rail'];
+const GUESS = ['in', ['get', 'k'], ['literal', ['guess']]]; const FOOT = ['==', ['get', 'k'], 'step']; const SOLID = ['!', ['in', ['get', 'k'], ['literal', ['guess', 'step']]]]; const RAIL = ['==', ['get', 'k'], 'rail'];
 export interface RouteStop extends LatLon { id: string; n: number | string; name: string }
 export interface RoutePart { line: [number, number][]; kind: 'walk' | 'car' | 'guess' | 'step' | 'rail'; /** 電車の路線の色 */ color?: string }
+/** 乗っている電車が通る駅。big は乗り降りする駅 */
+export interface Via extends LatLon { name: string; big?: boolean }
 export interface Chosen extends LatLon { id: string; name: string; group: string }
 interface Props {
   base: Base; dark: boolean; spots: Spot[]; marks: Record<string, Mark>; selected: Chosen | null; route: RouteStop[]; parts: RoutePart[]; shops: boolean; quiet: boolean;
   circle: { center: LatLon; km: number } | null; me: Me | null; course: number | null; fly: Fly | null; pad: { bottom: number; left: number; top: number };
   own: Own[]; onOwn: (id: string) => void; /** 地図を長く押した所 */ onHold: (p: LatLon) => void;
   eats: Shop[] | null; onEat: (id: string) => void;
-  onPick: (id: string | null) => void; onShop: (s: Shop) => void; onStop: (id: string) => void; onView: (v: View) => void; onMove: () => void; /** 選んだピンを指で動かした先。渡さなければ動かせない */ onDrag?: (p: LatLon) => void; /** 位置を直している間。地図を押した所へもピンを動かす */ placing?: boolean; zoomer: React.RefObject<((d: number) => void) | null>;
+  onPick: (id: string | null) => void; onShop: (s: Shop) => void; onStop: (id: string) => void; vias: Via[]; /** 駅の印を押した */ onStation: (name: string, p: LatLon) => void; onView: (v: View) => void; onMove: () => void; /** 選んだピンを指で動かした先。渡さなければ動かせない */ onDrag?: (p: LatLon) => void; /** 位置を直している間。地図を押した所へもピンを動かす */ placing?: boolean; zoomer: React.RefObject<((d: number) => void) | null>;
 }
 
 const EMPTY: GeoJSON.FeatureCollection = { type: 'FeatureCollection', features: [] };
@@ -51,18 +53,24 @@ function badge(color: string, path: string, size: number, shape: 'dot' | 'pin', 
   const g = size * 0.62; x.translate(c - g / 2, c - g / 2); x.scale(g / 24, g / 24); x.fillStyle = o.ink ?? '#fff'; x.fill(new Path2D(path), 'evenodd');
   return x.getImageData(0, 0, cv.width, cv.height);
 }
+const TRAIN = 'M6.600 4h4.800a1.600 1.600 0 0 1 1.600 1.600v4.800a1.600 1.600 0 0 1-1.300 1.570l1.100 1.530h-1.500L10.300 12H7.700l-1 1.500H5.200l1.100-1.530A1.600 1.600 0 0 1 5 10.400V5.600A1.600 1.600 0 0 1 6.600 4zM6.300 5.500v2.600h5.400V5.500zM7.100 9.400a.8.8 0 1 0 0 1.600.8.8 0 0 0 0-1.600zm3.800 0a.8.8 0 1 0 0 1.600.8.8 0 0 0 0-1.600z';
 /** 駅の印。角の丸い四角にして、場所の丸い印と見分ける */
 function station(dark: boolean): ImageData {
   const cv = document.createElement('canvas'); cv.width = cv.height = 54; const x = cv.getContext('2d')!; x.scale(3, 3);
   x.beginPath(); x.roundRect(1, 1, 16, 16, 4.5); x.fillStyle = dark ? '#1a1d1f' : '#fff'; x.fill(); x.beginPath(); x.roundRect(2, 2, 14, 14, 3.6); x.fillStyle = '#2f68b0'; x.fill();
-  x.fillStyle = '#fff'; x.fill(new Path2D('M6.600 4h4.800a1.600 1.600 0 0 1 1.600 1.600v4.800a1.600 1.600 0 0 1-1.300 1.570l1.100 1.530h-1.500L10.300 12H7.700l-1 1.500H5.200l1.100-1.530A1.600 1.600 0 0 1 5 10.400V5.600A1.600 1.600 0 0 1 6.600 4zM6.300 5.500v2.600h5.400V5.500zM7.100 9.400a.8.8 0 1 0 0 1.600.8.8 0 0 0 0-1.600zm3.800 0a.8.8 0 1 0 0 1.600.8.8 0 0 0 0-1.600z'), 'evenodd');
+  x.fillStyle = '#fff'; x.fill(new Path2D(TRAIN), 'evenodd');
   return x.getImageData(0, 0, 54, 54);
 }
 const PINS: Record<string, [string, string]> = Object.fromEntries([...GROUPS.map((g) => [g.id, [GROUP_COLOR[g.id], GROUP_PATH[g.id]]]), ...SHOPS.map((k) => [k.id, [SHOP_COLOR[k.id], SHOP_PATH[k.id]]]), ...OWN.map((o) => [`own-${o.id}`, [OWN_COLOR[o.id], OWN_PATH[o.id]]])] as [string, [string, string]][]);
 /** 選んだ場所の大きなピン。上から落ちてくるように、地図の絵とは別に重ねる */
 function pinElement(group: string): HTMLDivElement {
-  const el = document.createElement('div'); el.className = 'drop'; const [color, path] = PINS[group] ?? [BRAND, ''];
-  el.innerHTML = `<i></i><svg viewBox="0 0 52 66" width="52" height="66" aria-hidden="true"><path d="M26 63 12.600 44.600a23 23 0 1 1 26.800 0z" fill="#fff"/><circle cx="26" cy="26" r="20.500" fill="${color}"/><path transform="translate(11.600 11.600) scale(1.2)" d="${path}" fill="#fff" fill-rule="evenodd"/></svg>`; return el;
+  const el = document.createElement('div'); el.className = 'drop'; const rail = group === 'station'; const [color, path] = rail ? ['#2f68b0', TRAIN] : PINS[group] ?? [BRAND, ''];
+  el.innerHTML = `<i></i><svg viewBox="0 0 52 66" width="52" height="66" aria-hidden="true"><path d="M26 63 12.600 44.600a23 23 0 1 1 26.800 0z" fill="#fff"/><circle cx="26" cy="26" r="20.500" fill="${color}"/><path transform="${rail ? 'translate(5.750 6.600) scale(2.250)' : 'translate(11.600 11.600) scale(1.2)'}" d="${path}" fill="#fff" fill-rule="evenodd"/></svg>`; return el;
+}
+/** 歩く道に並べる点 */
+function footDot(): ImageData {
+  const cv = document.createElement('canvas'); cv.width = cv.height = 36; const x = cv.getContext('2d')!; x.scale(3, 3); x.beginPath(); x.arc(6, 6, 5.2, 0, 7); x.fillStyle = '#fff'; x.shadowColor = 'rgba(10,30,60,.45)'; x.shadowBlur = 2; x.fill(); x.shadowColor = 'transparent';
+  x.beginPath(); x.arc(6, 6, 3.9, 0, 7); x.fillStyle = '#1f6fea'; x.fill(); return x.getImageData(0, 0, 36, 36);
 }
 const FLAG = 'M5 22V3.500c4.500-2.300 8 2.300 14 0V14c-6 2.300-9.500-2.300-11.500-.6V22z';
 
@@ -72,7 +80,7 @@ function decorate(map: MlMap, dark: boolean) {
   const night = dark && !map.getSource('photo');
   // 普通の店は白地に色の記号。色で塗った見どころより、一段控えめに見せる
   const soft = (k: ShopKind) => (night ? { fill: '#3b4046', ring: '#555c63', ink: '#d5dade' } : { fill: '#fff', ring: '#fff', ink: SHOP_COLOR[k] });
-  map.addImage('station', station(night), { pixelRatio: 3 }); map.addImage('space', new ImageData(46, 58)); // 選んだピンの分だけ、ほかの地名をよける透明な印
+  map.addImage('station', station(night), { pixelRatio: 3 }); map.addImage('foot', footDot(), { pixelRatio: 3 }); map.addImage('space', new ImageData(46, 58)); // 選んだピンの分だけ、ほかの地名をよける透明な印
   for (const g of GROUPS) {
     map.addImage(`s-${g.id}`, badge(GROUP_COLOR[g.id], GROUP_PATH[g.id], 22, 'dot'), { pixelRatio: 3 });
     map.addImage(`l-${g.id}`, badge(GROUP_COLOR[g.id], GROUP_PATH[g.id], 32, 'dot'), { pixelRatio: 3 });
@@ -89,7 +97,7 @@ function decorate(map: MlMap, dark: boolean) {
   const photo = !!map.getSource('photo');
   const text = { 'text-color': photo || dark ? '#ffffff' : '#222b28', 'text-halo-color': photo || dark ? 'rgba(8,16,20,.85)' : 'rgba(255,255,255,.95)', 'text-halo-width': 1.6 };
   const gj = (tolerance = 0) => ({ type: 'geojson' as const, data: EMPTY, tolerance, buffer: 64, maxzoom: 15 });
-  map.addSource('circle', gj()); map.addSource('open', gj()); map.addSource('cur', gj()); map.addSource('marks', gj()); map.addSource('eat', gj()); map.addSource('own', gj()); map.addSource('sel', gj()); map.addSource('route', gj()); map.addSource('route-line', gj());
+  map.addSource('circle', gj()); map.addSource('open', gj()); map.addSource('cur', gj()); map.addSource('marks', gj()); map.addSource('eat', gj()); map.addSource('own', gj()); map.addSource('sel', gj()); map.addSource('route', gj()); map.addSource('route-line', gj()); map.addSource('via', gj());
   const color = ['match', ['get', 'g'], ...GROUPS.flatMap((g) => [g.id, GROUP_COLOR[g.id]]), '#666'];
   const label = (from: number, size: number) => ({
     'text-field': ['step', ['zoom'], '', from, ['get', 'n']], 'text-font': ['Noto Sans Bold'], 'text-size': size, 'text-max-width': 8,
@@ -104,6 +112,8 @@ function decorate(map: MlMap, dark: boolean) {
     { id: 'route-edge', type: 'line', source: 'route-line', layout: { 'line-cap': 'round', 'line-join': 'round' }, filter: SOLID, paint: { 'line-color': ['case', RAIL, 'rgba(18,26,38,.62)', '#0b47a1'], 'line-width': ['interpolate', ['linear'], ['zoom'], 9, 5.5, 14, 9.5, 18, 15] } },
     { id: 'route-road', type: 'line', source: 'route-line', layout: { 'line-cap': 'round', 'line-join': 'round' }, filter: SOLID, paint: { 'line-color': ['get', 'c'], 'line-width': ['interpolate', ['linear'], ['zoom'], 9, 3.8, 14, 6.8, 18, 11.5] } },
     { id: 'route-guess', type: 'line', source: 'route-line', layout: { 'line-join': 'round', 'line-cap': 'round' }, filter: GUESS, paint: { 'line-color': photo || dark ? '#e4eefc' : '#4a6fa5', 'line-width': 3.2, 'line-opacity': 0.85, 'line-dasharray': [0.1, 2.2] } },
+    // 駅まで歩く道は、白いふちの付いた青い点を並べる。線の点線だと、曲がり角でつぶれて見える
+    { id: 'route-foot', type: 'symbol', source: 'route-line', filter: FOOT, layout: { 'symbol-placement': 'line', 'symbol-spacing': ['interpolate', ['linear'], ['zoom'], 9, 8, 14, 12, 18, 17], 'icon-image': 'foot', 'icon-size': ['interpolate', ['linear'], ['zoom'], 9, 0.62, 14, 0.9, 18, 1.25], 'icon-rotation-alignment': 'viewport', 'icon-allow-overlap': true, 'icon-ignore-placement': true, 'icon-padding': 0 } },
     // 普通の店は、街なかまで拡大したときだけ出す。見どころの印と重なるときは見どころを優先する
     { id: 'shop', type: 'symbol', source: 'omt', 'source-layer': 'poi', minzoom: 15.4,
       filter: SHOP_FILTER,
@@ -122,6 +132,8 @@ function decorate(map: MlMap, dark: boolean) {
     { id: 'cur', type: 'symbol', source: 'cur', layout: { 'icon-image': ['concat', 'l-', ['get', 'g']], 'icon-size': ['interpolate', ['linear'], ['zoom'], 5, 0.66, 9, 1], 'icon-padding': 1, 'symbol-sort-key': ['get', 'k'], ...label(8, 12.5) }, paint: text },
     { id: 'marks', type: 'symbol', source: 'marks', layout: { 'icon-image': ['get', 'm'], 'icon-anchor': ['match', ['get', 'm'], 'want', 'bottom', 'center'], 'icon-allow-overlap': true, 'icon-size': ['interpolate', ['linear'], ['zoom'], 5, 0.7, 10, 1], 'text-field': ['step', ['zoom'], '', 9, ['get', 'n']], 'text-font': ['Noto Sans Bold'], 'text-size': 12, 'text-anchor': 'top', 'text-offset': ['match', ['get', 'm'], 'want', ['literal', [0, 0.2]], ['literal', [0, 1.2]]], 'text-max-width': 8, 'text-optional': true }, paint: text },
     { id: 'own', type: 'symbol', source: 'own', layout: { 'icon-image': ['concat', 'own-', ['get', 'g']], 'icon-anchor': 'bottom', 'icon-allow-overlap': true, 'icon-size': ['interpolate', ['linear'], ['zoom'], 5, 0.7, 10, 1], 'text-field': ['step', ['zoom'], '', 9, ['get', 'n']], 'text-font': ['Noto Sans Bold'], 'text-size': 12, 'text-anchor': 'top', 'text-offset': [0, 0.2], 'text-max-width': 8, 'text-optional': true }, paint: text },
+    { id: 'via-dot', type: 'circle', source: 'via', minzoom: 8, paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 8, ['case', ['has', 'b'], 3.5, 1.4], 12, ['case', ['has', 'b'], 5.5, 3], 16, ['case', ['has', 'b'], 6.5, 4.5]], 'circle-color': '#ffffff', 'circle-stroke-color': '#2a2f36', 'circle-stroke-width': ['interpolate', ['linear'], ['zoom'], 8, ['case', ['has', 'b'], 2, 0.6], 12, ['case', ['has', 'b'], 2.5, 1.4]] } },
+    { id: 'via-name', type: 'symbol', source: 'via', minzoom: 10.5, layout: { 'text-field': ['get', 'n'], 'text-font': ['Noto Sans Bold'], 'text-size': 11, 'text-variable-anchor': ['right', 'left', 'top', 'bottom'], 'text-radial-offset': 0.9, 'text-justify': 'auto', 'text-max-width': 9 }, paint: { ...text, 'text-halo-width': 2 } },
     { id: 'route-dot', type: 'circle', source: 'route', layout: { 'circle-sort-key': ['length', ['get', 't']] }, paint: { 'circle-radius': ['step', ['length', ['get', 't']], 5.5, 1, 14, 3, 17], 'circle-color': ['case', ['==', ['get', 't'], ''], '#ffffff', BRAND], 'circle-stroke-color': ['case', ['==', ['get', 't'], ''], '#2a2f36', '#ffffff'], 'circle-stroke-width': 2.5 } },
     { id: 'route', type: 'symbol', source: 'route', layout: { 'text-field': ['get', 't'], 'text-font': ['Noto Sans Bold'], 'text-size': ['step', ['length', ['get', 't']], 14, 3, 12, 4, 10], 'text-allow-overlap': true, 'text-ignore-placement': true }, paint: { 'text-color': '#ffffff' } },
     { id: 'route-name', type: 'symbol', source: 'route', layout: { 'text-field': ['get', 'n'], 'text-font': ['Noto Sans Bold'], 'text-size': 13, 'text-variable-anchor': ['top', 'bottom', 'right', 'left'], 'text-radial-offset': 1.5, 'text-justify': 'auto', 'text-max-width': 9 }, paint: { ...text, 'text-halo-width': 2.2 } },
@@ -233,6 +245,9 @@ export function MapView(props: Props) {
       const stop = hit(e.point, 6 * k, 'route-dot'); if (stop) return cb.current.onStop(String(stop.properties.i));
       const eat = hit(e.point, 11 * k, 'eat') ?? hit(e.point, 7 * k, 'eat-dot'); if (eat) return cb.current.onEat(String(eat.properties.i));
       const mine = hit(e.point, 13 * k, 'own'); if (mine) return cb.current.onOwn(String(mine.properties.i));
+      // 駅。すぐ近くに見どころの印があれば、そちらを優先する
+      const st = at(e.point, 5) ? undefined : hit(e.point, 6 * k, 'via-dot') ?? hit(e.point, 7 * k, 't-station');
+      if (st) { const [lon, lat] = (st.geometry as GeoJSON.Point).coordinates as [number, number]; const n = [st.properties.n, st.properties['name:ja'], st.properties.name].find((x): x is string => typeof x === 'string' && !!x.trim()); if (n) return cb.current.onStation(n, { lat, lon }); }
       const spot = at(e.point, 13 * k); const f = at(e.point, 4) ? undefined : hit(e.point, 7 * k, 'shop');
       if (f) {
         const [lon, lat] = (f.geometry as GeoJSON.Point).coordinates as [number, number]; const s = toShop(f.properties, lat, lon);
@@ -240,7 +255,7 @@ export function MapView(props: Props) {
       }
       cb.current.onPick((spot?.properties.i as string | undefined) ?? null);
     });
-    map.on('mousemove', (e) => { map.getCanvas().style.cursor = at(e.point, 5) || hit(e.point, 4, 'shop') || hit(e.point, 4, 'eat-dot') || hit(e.point, 4, 'route-dot') || hit(e.point, 6, 'own') ? 'pointer' : ''; });
+    map.on('mousemove', (e) => { map.getCanvas().style.cursor = at(e.point, 5) || hit(e.point, 4, 'shop') || hit(e.point, 4, 'eat-dot') || hit(e.point, 4, 'route-dot') || hit(e.point, 6, 'own') || hit(e.point, 5, 't-station') || hit(e.point, 5, 'via-dot') ? 'pointer' : ''; });
     return () => { watch?.disconnect(); mapRef.current = null; map.remove(); };
   }, []);
 
@@ -291,7 +306,8 @@ export function MapView(props: Props) {
     m.getElement().classList.toggle('movable', drag); m.on('dragend', () => { const p = m.getLngLat(); cb.current.onDrag?.({ lat: p.lat, lon: p.lng }); });
     return () => { pin.current?.remove(); pin.current = null; };
   }, [sid, sg, slat, slon, drag]);
-  const { route, shops, parts, eats, quiet } = props;
+  const { route, shops, parts, eats, quiet, vias } = props;
+  useEffect(() => { if (ready) setData('via', { type: 'FeatureCollection', features: vias.map((v) => ({ type: 'Feature', geometry: { type: 'Point', coordinates: [v.lon, v.lat] }, properties: { n: v.name, ...(v.big ? { b: 1 } : {}) } })) }); }, [ready, vias]);
   useEffect(() => {
     if (!ready) return; const n = (s: Shop) => (s.rk?.price || s.rk?.min ? `${s.name}\n${(s.rk.price ?? s.rk.min)!.toLocaleString('ja-JP')}円〜` : s.name);
     setData('eat', eats ? { type: 'FeatureCollection', features: eats.slice(0, 4000).map((s) => ({ type: 'Feature', geometry: { type: 'Point', coordinates: [s.lon, s.lat] }, properties: { i: s.id, g: s.kind, n: n(s), k: (s.chain ? 4 : 0) - (s.hp || s.rk ? 3 : 0) - (s.web ? 1 : 0) } })) } : EMPTY);

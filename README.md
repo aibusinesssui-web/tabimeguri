@@ -23,6 +23,8 @@ npm run dev
 - 特別展などの会期は、収録スポットの公式サイトを読んで取り出します。ドメインの一覧 `public/data/sites.txt` は、ビルドのたびに作り直します。
 - サーバー側の処理は、ホットペッパーへの取り次ぎ(`functions/api/hotpepper.js`)、公式サイトの取り次ぎ(`functions/api/site.js`)、同期の預かり(`functions/api/sync.js`)だけです(Cloudflare Pages Functions)。`npm run dev` では動きません。
 - 電車とバスの経路は、公開の時刻表を集めた [Transitous](https://transitous.org/sources/) に問い合わせます(`src/lib/rail.ts`)。非商用で、コードを公開しているアプリだけが使えます。路線名のない便には、国土数値情報から作った `public/data/lines.json` で名前を付けます。旅程には、選んだ便を取り込むか、乗換案内の結果を貼り付けるか、手で入力します。入れていない区間は距離からの目安です。
+- 運賃は、時刻表には入っていないため、`src/lib/fare.ts` が JR の営業キロと各社の運賃表(`public/data/fares.json`、`scripts/build_fares.py` で作成)から計算します。大人のきっぷの額の目安で、特急料金、バス、一部のケーブルカーは含みません。
+- 駅の画面の発車時刻も Transitous から取ります。遅れと運休は入りません。
 - 経路とストリートビューは Google Maps Embed API(無料)でアプリ内に開きます。設定画面でAPIキーを入れるまでは、Google マップを別に開きます。
 - 圏外で開くための処理は `src/sw.js`(ビルドのときにファイルの一覧を入れて `sw.js` として出力)。旅程ごとの保存は `src/lib/offline.ts`。開発中(`npm run dev`)は動きません。
 - 天気は Open-Meteo の予報です。場所は約5km四方に丸めて送ります。
@@ -69,5 +71,5 @@ python scripts/check_data.py <前の public/data>   # 大きく崩れていな�
 ## 使用許諾と連絡先
 
 - プログラムは MIT License です([LICENSE](LICENSE))。
-- `public/data/` のデータには、もとのデータの条件がそれぞれ適用されます。おもな出どころは Overture Maps Foundation と OpenStreetMap contributors(ODbL)、国土数値情報(鉄道データ、国土交通省、CC BY 4.0、加工して作成)です。全部の一覧はアプリの設定画面の「出典」にあります。
+- `public/data/` のデータには、もとのデータの条件がそれぞれ適用されます。おもな出どころは Overture Maps Foundation と OpenStreetMap contributors(ODbL)、国土数値情報(鉄道データ、国土交通省、CC BY 4.0、加工して作成)、運賃は[まなびの運賃](https://github.com/Subara3/manabi-no-unchin)(Subara3、CC BY 4.0、加工して作成)と [MARS for Windows](https://www.swa785.net/pub/mars/)(SWA)の営業キロです。全部の一覧はアプリの設定画面の「出典」にあります。
 - 連絡は、このリポジトリの Issues へお願いします。
