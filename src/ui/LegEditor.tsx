@@ -6,6 +6,7 @@ import { showNav, useToll } from '../lib/nav';
 import { atMinute, hm, localFirst, toMove, useFares, useRailSorted, type RailAsk, type RailSort, type RailTrip } from '../lib/rail';
 import { GoogleLink } from './GooglePanel';
 import type { Fare } from '../lib/fare';
+import { MissingBus } from './MissingBus';
 import { LocalSwitch, pickTrip, RailCredit, RailList, useStep } from './RailPanel';
 import { IconClose, IconOut } from './icons';
 import { PLAIN } from './plain';
@@ -25,7 +26,7 @@ function RailFor({ from, to, at, by, kmh, start, goal, onUse }: { from: LatLon; 
   const want = useMemo<RailAsk | null>(() => (on ? { from, to, at, by, local, kmh } : null), [on, from.lat, from.lon, to.lat, to.lon, at, by, local, kmh]); const state = useRailSorted(want, sort); useEffect(() => setId(undefined), [at, by, local]);
   const fares = useFares(typeof state.answer === 'object' ? state.answer.trips : undefined); const trip = pickTrip(state.answer, { by, at }, id, sort, fares); const step = useStep(state, trip, setId);
   if (!on) return <button className="solid" onClick={() => setOn(true)}>{hm(at)}{by === 'arr' ? 'までに着く便' : '以降の便'}を調べる</button>;
-  return <><RailList tools={<LocalSwitch on={local} set={setLocal} />} state={state} when={{ by, at }} trip={trip} fares={fares} sort={sort} onSort={(k) => { setSort(k); setId(undefined); }} onStep={step} start={start} goal={goal} onPick={setId} onUse={(t) => { onUse(t, fares.get(t.id)); setOn(false); }} useLabel="この便を旅程に入れる" /><RailCredit /></>;
+  return <><MissingBus from={from} to={to} fromName={start} toName={goal} answer={state.answer} /><RailList tools={<LocalSwitch on={local} set={setLocal} />} state={state} when={{ by, at }} trip={trip} fares={fares} sort={sort} onSort={(k) => { setSort(k); setId(undefined); }} onStep={step} start={start} goal={goal} onPick={setId} onUse={(t) => { onUse(t, fares.get(t.id)); setOn(false); }} useLabel="この便を旅程に入れる" /><RailCredit /></>;
 }
 
 export function LegEditor({ prev, slot, date, stations, kmh, onChange }: { prev: Slot; slot: Slot; date: string; stations: Station[]; kmh: number; onChange: (f: (l: Leg) => Leg) => void }) {

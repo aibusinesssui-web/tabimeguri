@@ -26,6 +26,7 @@ npm run dev
 - 運賃は、時刻表には入っていないため、`src/lib/fare.ts` が JR の営業キロと各社の運賃表(`public/data/fares.json`、`scripts/build_fares.py` で作成)から計算します。大人のきっぷの額の目安で、特急料金、バス、一部のケーブルカーは含みません。
 - 番線は時刻表に入っていないため、日本語版ウィキペディアの各駅の記事にある「のりば」の表から、路線と向きごとにふだん使われる番線を取り出しています(`public/data/platforms.json`、約6,100駅。`scripts/fetch_platforms.py` で記事を取り、`scripts/build_platforms.py` で作成)。どの便に当てはまるかは `src/lib/platform.ts` が決め、はっきりしないときは出しません。その日の変更は反映されません
 - 号車のメモ(`src/lib/cars.ts`)は、自分で書き残したものを、同じ路線・同じ向き・同じ乗り換えのときに出します。端末に保存し、同期とバックアップに含みます
+- まだ時刻表を載せていないバスは、国土数値情報のバス停留所データ(2022年、541の会社や市町村、約15万3千か所)から `public/data/nobus/` を作り(`scripts/build_nobus.py`)、同じ系統が出発地と目的地の近くを通るときなどに、便の一覧の上で知らせます(`src/lib/missing.ts`)。バスの時刻表を足したら作り直します
 - Transitous に入っていないバスと船は、[GTFSデータリポジトリ](https://gtfs-data.jp/)と、会社や都道府県のページ(`scripts/bus_sources.json`。場所を探すのに [Transitland Atlas](https://github.com/transitland/transitland-atlas) を使用)で公開されている時刻表を `scripts/fetch_bus.py` と `scripts/build_bus.py` で小さくまとめ(`public/data/bus/`)、`functions/api/bus.js` が頼まれた区間の便だけを返します。アプリ側の `src/lib/bus.ts` が電車の便とつなぎます。`scripts/check_bus.py` で元のデータと突き合わせてから入れます。会社ごとの使用条件は `public/data/bus/feeds.json` にあり、CC BY-SA 2.1 JP のもの(鳥取県の公開分)を加工した部分は、同じ CC BY-SA 2.1 JP で使えます。
 - 駅の画面の発車時刻も Transitous から取ります。遅れと運休は入りません。
 - 経路とストリートビューは Google Maps Embed API(無料)でアプリ内に開きます。設定画面でAPIキーを入れるまでは、Google マップを別に開きます。

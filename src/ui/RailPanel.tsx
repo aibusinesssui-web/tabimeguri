@@ -108,7 +108,7 @@ export function RailList({ state, when, trip, fares, sort, onSort, onStep, onPic
     {timed && more('next')}
     {tools}
     {guess && <p className="hint">運賃は大人1人の片道きっぷの目安です。乗り継ぎの割引や定期券は入っていません。</p>}
-    {trip && trip.walk >= 25 && <p className="hint">歩く時間が長い経路です。京都市バスなど、まだ時刻表に入っていないバスもあるので、下のGoogleの経路も見比べてください。</p>}
+    {trip && trip.walk >= 25 && <p className="hint">歩く時間が長い経路です。下のGoogleの経路も見比べてください。</p>}
   </div>;
 }
 /** 予約のいるバスの注意と、時刻表の出どころ。正しさの保証がないことも書く */

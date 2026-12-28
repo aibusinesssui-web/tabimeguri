@@ -13,6 +13,7 @@ import { useStore, type Mark } from '../lib/store';
 import { clock, duration } from '../lib/trip';
 import type { LatLon, Station } from '../lib/types';
 import { GoogleLink } from './GooglePanel';
+import { MissingBus } from './MissingBus';
 import { PLAIN } from './plain';
 import { sameWord, useFound } from './useFound';
 import { IconBack, IconClock, IconFlag, IconLocate, IconMap, IconPin, IconSwap, IconTrain, OwnIcon, ShopIcon } from './icons';
@@ -95,6 +96,7 @@ export function RailNav({ s, set, state, trip, fares, onStep }: { s: NavState; s
   if (!s.from || !s.to) return null; const local = s.local ?? localFirst(s.from, s.to);
   return <div className="nav">
     <RailWhenBar when={s.when} onWhen={(when) => set((x) => ({ ...x, when, trip: undefined }))} />
+    <MissingBus from={s.from} to={s.to} fromName={s.fromName} toName={s.toName} answer={state.answer} />
     <RailList state={state} when={s.when} trip={trip} fares={fares} onStep={onStep} sort={s.sort ?? 'dep'} onSort={(sort) => set((x) => ({ ...x, sort, trip: undefined }))} tools={<LocalSwitch on={local} set={(v) => set((x) => ({ ...x, local: v, trip: undefined }))} />} start={s.fromName} goal={s.toName} onPick={(id) => set((x) => ({ ...x, trip: id }))} />
     <GoogleLink className="textlink" v={{ view: 'route', to: s.to, name: s.toName, from: s.from, fromName: s.fromName, mode: 'transit' }}>同じ区間をGoogleで見る</GoogleLink>
     <RailCredit />
