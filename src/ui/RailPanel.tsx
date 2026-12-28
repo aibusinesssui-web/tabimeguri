@@ -15,7 +15,7 @@ const changes = (t: RailTrip) => (t.changes ? `乗り換え${t.changes}回` : '�
 
 type Fares = ReadonlyMap<string, Fare>;
 /** 約1,230円。バスのように運賃の分からない乗り物が混ざるときは、そのことも書く */
-export const fareText = (f: Fare | undefined) => (f?.yen ? `約${yen(f.yen)}${f.miss ? '〜(一部不明)' : ''}` : '');
+export const fareText = (f: Fare | undefined) => (f?.yen ? `約${yen(f.yen)}${f.miss ? '〜(一部不明)' : ''}` : f && !f.miss ? '無料' : '');
 
 /** 前の便、次の便へ1つずつ動く。端まで来たら続きを調べ、届いたらそのまま動く */
 export function useStep(state: RailState, trip: RailTrip | undefined, onPick: (id: string) => void): (dir: 'prev' | 'next') => void {

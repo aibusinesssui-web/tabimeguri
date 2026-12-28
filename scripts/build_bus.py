@@ -80,7 +80,8 @@ class Fares:
         return self.flat.get(route, self.flat.get(''))
     def table(self, route, zones):
         """1つの額ならその数。違うときは、額の一覧と、乗る所・降りる所の組を順に並べた文字列"""
-        l = [self.of(route, zones[i], zones[j]) for i in range(len(zones)) for j in range(i + 1, len(zones))]; v = sorted({x for x in l if x is not None})
+        # 一部の区間だけ0円なのは、書きもれとみて「分からない」にする
+        l = [self.of(route, zones[i], zones[j]) for i in range(len(zones)) for j in range(i + 1, len(zones))]; v = sorted({x for x in l if x}); l = [x or None for x in l] if v else l; v = v or sorted({x for x in l if x is not None})
         if not v: return None
         if len(v) == 1 and None not in l: return v[0]
         if len(v) > 5000: return None
@@ -115,10 +116,10 @@ def build(work, out):
         la, lo = int(p[1] * 100), int(p[0] * 100); l = [(metres(p, (s[1], s[2])), s) for a in (-1, 0, 1) for b in (-1, 0, 1) for s in stations.get((la + a, lo + b), [])]; l = [x for x in l if x[0] <= (600 if x[1][0] + '駅' in name else 220)]
         return min(l, key=lambda x: x[0] - (1000 if x[1][0] + '駅' in name else 0))[1] if l else None
     if out.exists(): shutil.rmtree(out)
-    (out / 't').mkdir(parents=True); (out / 'p').mkdir(); feeds = []; tiles = defaultdict(dict); files = 0; box = []; size = 0; total = [0, 0]
+    (out / 't').mkdir(parents=True); (out / 'p').mkdir(); feeds = []; tiles = defaultdict(dict); files = 0; box = []; books = []; places = []; size = 0; total = [0, 0]
     def flush():
         nonlocal box, size, files
-        if box: (out / f'p/{files}.json').write_text(json.dumps({'d': base.isoformat(), 'p': box}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8'); files += 1; box = []; size = 0
+        if box: books.append(box); files += 1; box = []; size = 0
     for m in meta['feeds']:
         fd = Feed(work / m['file']); cal = calendars(fd, base, *(dt.date.fromisoformat(m[k]) if m.get(k) else None for k in ('from', 'to')))
         if not cal: print('  期間外', m['name'], m['file']); continue
@@ -142,6 +143,7 @@ def build(work, out):
             prof = tuple(x[3] - s0 for x in l[:-1]) + (l[-1][2] - s0,)
             if any(b < a for a, b in zip(prof, prof[1:])): continue
             for s in [s0] if t['trip_id'] not in freq else [x // 60 for a, b, h in freq[t['trip_id']] for x in range(a * 60, b * 60, h)]: g.append((s, prof, t['service_id']))
+        if feeds and feeds[-1]['n'] == nfkc(m['name']): flush()  # 期間の違う版は、同じファイルに混ぜない
         i = len(feeds); feeds.append({'n': nfkc(m['name']), 'o': nfkc(m['org']), 'l': m['license'], 'u': m['url'], 'a': m['at'], 'e': max((base + dt.timedelta(len(v.rstrip('0')) - 1)).isoformat() for v in cal.values())})
         for (rid, head, sid, ids, flag), trips in sorted(groups.items(), key=lambda x: str(x[0])):
             if not trips: continue
@@ -157,18 +159,58 @@ def build(work, out):
             if m.get('book'): o['k'] = 1
             if any(pole): o['m'] = pole
             if g: o['l'], o['j'] = g
-            if ft is not None: o['f'] = ft
+            if ft is not None and (ft or '無料' in o['r']): o['f'] = ft
             if q: o['q'] = q
             t = len(json.dumps(o, ensure_ascii=False).encode())
             if size and size + t > ROOM: flush()
-            pid = files * 1000 + len(box); box.append(o); size += t; total[0] += len(trips); total[1] += 1
+            pid = files * 1000 + len(box); box.append(o); size += t; total[0] += len(trips); total[1] += 1; places.append((o, pos))
             for k, (p, n) in enumerate(zip(pos, names)): tiles[(math.floor(p[1] * 10), math.floor(p[0] * 10))].setdefault((n, *p), []).extend((pid, k))
-    flush()
+    flush(); far = link(places)
+    for k, b in enumerate(books): (out / f'p/{k}.json').write_text(json.dumps({'d': base.isoformat(), 'p': b}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     for (y, x), l in tiles.items(): (out / f't/{y}_{x}.json').write_text(json.dumps([[n, a, b, v] for (n, a, b), v in sorted(l.items())], ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-    (out / 'feeds.json').write_text(json.dumps({'at': meta['date'], 'cells': sorted(f'{y}_{x}' for y, x in tiles), 'feeds': feeds}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-    n = sum(f.stat().st_size for f in out.rglob('*.json')); print(f'会社や路線網 {len(feeds)} 便 {total[0]} まとまり {total[1]} バス停 {sum(map(len, tiles.values()))} 区画 {len(tiles)} 便のファイル {files} 合計 {n // 1024}KB 最大の区画 {max(f.stat().st_size for f in (out / "t").iterdir()) // 1024}KB')
+    (out / 'feeds.json').write_text(json.dumps({'at': meta['date'], 'd': base.isoformat(), 'days': [[min(x.find('1') for x in v), max(x.rfind('1') for x in v)] for v in ([x for o in b for x in o['s'] if '1' in x] for b in books)], 'cells': sorted(f'{y}_{x}' for y, x in tiles), 'feeds': feeds}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    n = sum(f.stat().st_size for f in out.rglob('*.json')); print(f'バスを1回乗り継いで駅と行き来できるまとまり {far}'); print(f'会社や路線網 {len(feeds)} 便 {total[0]} まとまり {total[1]} バス停 {sum(map(len, tiles.values()))} 区画 {len(tiles)} 便のファイル {files} 合計 {n // 1024}KB 最大の区画 {max(f.stat().st_size for f in (out / "t").iterdir()) // 1024}KB')
+
+def link(places):
+    """バス1本では駅と行き来できない停留所のために、ほかのバスを1本はさむと行き来できる駅を書いておく。v = [向き(0=駅から来る 1=駅へ行く), 乗り換える停留所, 駅名, lon, lat, 駅との所要分]"""
+    grid = defaultdict(list); key = lambda p: (round(p[1] / .002), round(p[0] / .0025)); count = 0; near = set(); days = {}
+    def flags(o): return o.get('b') or '0' * len(o['n'])
+    def meet(a, b):
+        k = (a, b)
+        if k not in days: days[k] = any(u == v == '1' for i in a for j in b for u, v in zip(i, j))
+        return days[k]
+    for o, pos in places:
+        b = flags(o); hs = [x[0] for x in o.get('q', [])]
+        for h in hs: near |= {(0, pos[h], o['n'][h]), (1, pos[h], o['n'][h])}
+        if not hs: continue
+        rec = (o['q'], b, o['o'][0], tuple(o['s']), len(o['t']), o)
+        for k, p in enumerate(pos):
+            grid[key(p)].append((rec, k, p))
+            if b[k] != '2' and any(h < k and b[h] != '1' for h in hs): near.add((0, p, o['n'][k]))
+            if b[k] != '1' and any(h > k and b[h] != '2' for h in hs): near.add((1, p, o['n'][k]))
+    for o, pos in places:
+        b = flags(o); sv = tuple(o['s']); last = len(pos) - 1
+        for side in (0, 1):
+            lone = [k for k, p in enumerate(pos) if (side, p, o['n'][k]) not in near and b[k] != ('2' if side == 0 else '1')]
+            if not lone: continue
+            # 0: 駅から来てここで乗り継ぎ、先へ行く 1: ここまで来て乗り継ぎ、駅へ行く
+            best = {}
+            for k in (range(0, max(lone)) if side == 0 else range(min(lone) + 1, last + 1)):
+                if b[k] == ('1' if side == 0 else '2'): continue
+                y, x = key(pos[k]); reach = sum(d > k if side == 0 else d < k for d in lone)
+                for c in (c for i in (-1, 0, 1) for j in (-1, 0, 1) for c in grid.get((y + i, x + j), ())):
+                    (q, cb, co, cs, ct, co_), m, s = c
+                    if co_ is o or cb[m] == ('2' if side == 0 else '1') or metres(pos[k], s) > 200 or not meet(sv, cs): continue
+                    for h, name, lon, lat in q:
+                        if (h >= m or cb[h] == '1') if side == 0 else (h <= m or cb[h] == '2'): continue
+                        ride = abs(co[m] - co[h]); e = best.setdefault(name, [(0, 0), None, 0]); e[2] += ct
+                        if (reach, -ride) > e[0] or not e[1]: e[0] = (reach, -ride); e[1] = [side, k, name, lon, lat, ride]
+            l = sorted(best.values(), key=lambda e: (-e[0][0], -e[2]))[:3]
+            if l: o.setdefault('v', []).extend(e[1] for e in l)
+        count += 'v' in o
+    return count
 
 def rail_stations():
     d = json.loads((HERE.parent / 'public/data/stations.json').read_text(encoding='utf-8'))
-    return [(n, x / 1e5, y / 1e5) for n, y, x in zip(d['n'], d['y'], d['x']) if not re.search('のりば|港|ターミナル|=', n)]
+    return [(n, x / 1e5, y / 1e5) for n, y, x, ship in zip(d['n'], d['y'], d['x'], d['k']) if not ship and not re.search('のりば|港|ターミナル|=', n)]
 if __name__ == '__main__': build(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else HERE.parent / 'public/data/bus')

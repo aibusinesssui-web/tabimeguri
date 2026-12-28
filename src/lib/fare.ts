@@ -96,7 +96,7 @@ export class FareBook {
   fare(rides: FareRide[]): Fare {
     let yen = 0; let miss = false; let run: [number, Edge][] = []; const close = () => { if (!run.length) return; const y = this.op(run[0]![0]) === 0 ? this.jr(run) : this.other(run); if (y === null) miss = true; else yen += y; run = []; };
     for (const r of rides) {
-      if (r.yen) { close(); yen += r.yen; continue; }
+      if (r.yen !== undefined) { close(); yen += r.yen; continue; }
       const t = r.train ? this.track(r) : null; if (!t) { close(); miss = true; continue; }
       for (const s of t) { const last = run.at(-1); if (last && (this.op(last[0]) !== this.op(s[0]) || last[1].to !== s[0])) close(); run.push(s); }
     }

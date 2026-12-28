@@ -149,12 +149,12 @@ export function tagsOf(trips: readonly RailTrip[]): Map<string, string> {
 }
 export type RailSort = 'dep' | 'fast' | 'cheap' | 'few' | 'walk';
 /** 運賃の分からない乗り物や別料金がある便は、分かっている便のあとに並べる */
-const priceOf = (t: RailTrip, fares: ReadonlyMap<string, Fare>) => { const f = fares.get(t.id); return (f?.yen ?? 0) + (!f || !f.yen ? 2e6 : f.miss ? 1e6 : 0) + (t.paid ? 1e5 : 0); };
+const priceOf = (t: RailTrip, fares: ReadonlyMap<string, Fare>) => { const f = fares.get(t.id); return (f?.yen ?? 0) + (!f || (!f.yen && f.miss) ? 2e6 : f.miss ? 1e6 : 0) + (t.paid ? 1e5 : 0); };
 export function sortTrips(trips: readonly RailTrip[], by: RailSort, fares: ReadonlyMap<string, Fare>): RailTrip[] {
   const long = (t: RailTrip) => minutes(t.dep, t.arr); const key: Record<RailSort, (t: RailTrip) => number[]> = { dep: (t) => [t.dep], fast: (t) => [long(t), t.changes], cheap: (t) => [priceOf(t, fares), long(t)], few: (t) => [t.changes, long(t)], walk: (t) => [t.walk, long(t)] };
   return [...trips].sort((a, b) => { const x = key[by](a); const y = key[by](b); return x[0]! - y[0]! || (x[1] ?? 0) - (y[1] ?? 0) || a.dep - b.dep; });
 }
-const rideOf = (l: RailLeg): FareRide => ({ stops: [l.from, ...l.mid, l.to], agency: l.agency, shinkansen: l.fast, train: l.icon === 'train', ...(l.yen ? { yen: l.yen } : {}) });
+const rideOf = (l: RailLeg): FareRide => ({ stops: [l.from, ...l.mid, l.to], agency: l.agency, shinkansen: l.fast, train: l.icon === 'train', ...(typeof l.yen === 'number' ? { yen: l.yen } : {}) });
 const fares = new Map<string, Fare>(); const NONE: RailTrip[] = [];
 /** 便ごとの運賃。表を読み込めないうちは空 */
 export function useFares(trips: readonly RailTrip[] = NONE): ReadonlyMap<string, Fare> {

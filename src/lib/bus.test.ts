@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 // @ts-expect-error 配信元で動くJavaScript
-import { direct, hubs, pack } from '../../functions/_lib/bus.js';
+import { direct, hubs, linked, pack } from '../../functions/_lib/bus.js';
 // @ts-expect-error 配信元で動くJavaScript
 import { onRequestGet } from '../../functions/api/bus.js';
 import { busJoined, merged, runsOf, tripOf, withAccess, withEgress, type BusAnswer } from './bus';
@@ -11,13 +11,17 @@ const T = (h: string, d = '2027-01-06') => Date.parse(`${d}T${h}:00+09:00`);
 // 駅前(35.00,135.00)、橋(35.01)、山(35.05)、寺(35.10)。寺では乗れず、駅前では降りられない
 const stops: [number, number][] = [[135, 35], [135, 35.01], [135, 35.05], [135, 35.1]];
 const DATA: Record<string, unknown> = {
-  'feeds.json': { at: '2027-01-05', cells: ['350_1350', '351_1350'], feeds: [{ n: '山の町バス', o: '山の町', a: '2027-01-05' }] },
+  'feeds.json': { at: '2027-01-05', d: '2027-01-05', days: [[1, 2], [3, 4]], cells: ['350_1350', '351_1350', '352_1350'], feeds: [{ n: '山の町バス', o: '山の町', a: '2027-01-05' }] },
   't/350_1350.json': [['駅前', 135, 35, [0, 0, 1, 0]], ['橋', 135, 35.01, [0, 1, 1, 1]], ['山', 135, 35.05, [0, 2]]],
-  't/351_1350.json': [['寺', 135, 35.1, [0, 3, 1, 2]]],
+  't/351_1350.json': [['寺', 135, 35.1, [0, 3, 1, 2]], ['寺前', 135, 35.101, [2, 0, 3, 0, 1000, 0]]],
+  't/352_1350.json': [['海', 135, 35.25, [2, 1, 3, 1, 1000, 1]]],
   'p/0.json': { d: '2027-01-05', p: [
     // 額は 駅前→橋150、駅前→山300、駅前→寺500、橋→山200、橋→寺不明、山→寺250
     { i: 0, r: '山線', g: '山の町', h: '寺', n: ['駅前', '橋', '山', '寺'], x: pack(stops), o: [[0, 5, 20, 40]], s: ['0110000', '0100000'], t: [[540, 0, 0], [600, 0, 0], [1430, 0, 0]], b: '2001', f: [[150, 300, 500, 200, 250], '#$%& \''], q: [[0, '町', 135, 35]], m: ['2', '', '', ''] },
     { i: 0, r: '予約便', g: '山の町', h: '寺', n: ['駅前', '橋', '寺'], x: pack([stops[0]!, stops[1]!, stops[3]!]), o: [[0, 5, 30]], s: ['0110000'], t: [[660, 0, 0]], k: 1 },
+    // 寺前から海へ。無料の便と、間に合わない便
+    { i: 0, r: '海線', g: '山の町', h: '海', n: ['寺前', '海'], x: pack([[135, 35.101], [135, 35.25]]), o: [[0, 20]], s: ['0110000'], t: [[584, 0, 0], [650, 0, 0], [760, 0, 0]], f: 0 },
+    { i: 0, r: '夏だけ', g: '山の町', h: '海', n: ['寺前', '海'], x: pack([[135, 35.101], [135, 35.25]]), o: [[0, 20]], s: ['0001000'], t: [[645, 0, 0]] },
   ] },
 };
 const load = async (p: string) => DATA[p] ?? null; const at = (lat: number) => ({ lat, lon: 135 });
@@ -40,11 +44,20 @@ describe('バスの便をさがす', () => {
     expect((await direct(load, { from: at(35), to: at(35.004), t0: T('06:00'), t1: T('23:00') })).trips).toEqual([]);
   });
   it('分からない運賃は null のままにする', async () => { expect((await direct(load, { from: at(35.012), to: at(35.1), t0: T('09:30'), t1: T('10:30') })).ways[0].y).toBeNull(); });
+  it('2本を乗り継ぐ便を返す。3分で乗り換えられない便と、1時間より長く待つ便は使わない', async () => {
+    const d = await linked(load, { from: at(35), to: at(35.25), t0: T('08:30'), t1: T('12:00') });
+    // 9:00発は寺に9:40着で9:44発に(歩き2分と3分の余裕がなく)間に合わない。11:00発は11:30着で、次は12:40発なので待ちすぎ
+    expect(d.joins.map((j: number[]) => [j[1], j[4]])).toEqual([[T('10:00'), T('10:50')]]); const [a, , , b, , , m] = d.joins[0]; expect([d.ways[a].r, d.ways[a].y, d.ways[b].r, d.ways[b].y, d.ways[b].n]).toEqual(['山線', 500, '海線', 0, ['寺前', '海']]); expect(m).toBeGreaterThan(100);
+  });
+  it('着く時刻で頼んでも、同じ乗り継ぎが見つかる', async () => {
+    expect((await linked(load, { from: at(35), to: at(35.25), t0: T('08:00'), t1: T('11:15'), by: 'arr' })).joins.map((j: number[]) => [j[1], j[4]])).toEqual([[T('10:00'), T('10:50')]]);
+    expect((await linked(load, { from: at(35), to: at(35.25), t0: T('08:00'), t1: T('11:05'), by: 'arr' })).joins).toEqual([]);
+  });
   it('バスで行ける駅を返す', async () => { expect((await hubs(load, { at: at(35.1), side: 'to', t0: T('09:00'), t1: T('13:00') }))[0]).toMatchObject({ name: '町', ride: 40 }); expect(await hubs(load, { at: at(35.1), side: 'from', t0: T('09:00'), t1: T('13:00') })).toEqual([]); });
   it('サーバーは、おかしな頼みを断る', async () => {
     const go = (q: string) => onRequestGet({ env: { ASSETS: { fetch: async () => new Response('', { status: 404 }) } }, request: new Request(`https://x.test/api/bus?${q}`) }) as Promise<Response>;
     for (const q of ['', 'from=35,135&to=35.1,135', 'from=1,2&to=35.1,135&t0=1&t1=2', 'from=35,135&to=35.1,135&t0=1&t1=999999999999', 'from=35,135&to=../x&t0=1&t1=2']) expect((await go(q)).status).toBe(400);
-    expect(await (await go(`from=35,135&to=35.1,135&t0=${T('09:00')}&t1=${T('10:00')}`)).json()).toEqual({ ways: [], trips: [], feeds: [] });
+    expect(await (await go(`from=35,135&to=35.1,135&t0=${T('09:00')}&t1=${T('10:00')}`)).json()).toEqual({ ways: [], trips: [], joins: [], feeds: [] });
   });
 });
 
@@ -71,6 +84,11 @@ describe('電車とバスをつなぐ', () => {
     expect(got.map((t) => t.legs.find((x) => !x.walk)!.line)).toEqual(['山線', '予約便']); expect(got[0]!.legs[0]).toMatchObject({ yen: 500, head: '寺' });
     // 同じ時刻に同じ停留所から出る別の便は、そのまま残す
     expect(merged([tripOf([{ ...l, to: stop('海', 34.9, T('10:40')) }])], own)).toHaveLength(3);
+  });
+  it('2本の乗り継ぎを、乗り換えの歩きを入れて1つの便にする', async () => {
+    const d = await linked(load, { from: at(35), to: at(35.25), t0: T('08:30'), t1: T('12:00') }); const [r] = runsOf({ ...d, trips: [] }, { ...at(35), name: 'START' }, { ...at(35.25), name: 'END' }); const t = tripOf(r!.legs);
+    expect(t.legs.map((l) => l.line || '歩く')).toEqual(['歩く', '山線', '歩く', '海線', '歩く']); expect([t.changes, t.dep, t.arr]).toEqual([1, T('10:00'), T('11:10')]); expect(t.legs[2]).toMatchObject({ from: { name: '寺' }, to: { name: '寺前' } });
+    expect(new FareBook({ n: [], s: [], e: [], c: {} } as never).fare(t.legs.filter((l) => !l.walk).map((l) => ({ stops: [], agency: '', shinkansen: false, train: false, yen: l.yen! })))).toEqual({ yen: 500, miss: false });
   });
   afterEach(() => vi.unstubAllGlobals());
   it('近くに駅がないときは、バスで行ける駅までの便を1回だけ調べてつなぐ', async () => {
