@@ -1,27 +1,33 @@
-"""経路検索のもとになる Transitous に入っていないバスの時刻表を、GTFSデータリポジトリ(gtfs-data.jp)から集める。
+"""経路検索のもとになる Transitous に入っていないバスと船の時刻表を集める。
 
-使い方: python fetch_bus.py <作業フォルダー>
+使い方: python fetch_bus.py <作業フォルダー> [控えのフォルダー]
+もとは2つ。
+- GTFSデータリポジトリ(gtfs-data.jp)  Transitous の一覧にないものをすべて
+- 会社や都道府県がそれぞれのページで公開しているもの  scripts/bus_sources.json に書いた分。ファイルの場所は Transitland の一覧の最新版を使う
 今使われている版と、これから切り替わる版の両方を取り、切り替わりの日で使い分けられるように feeds.json へ書く。
+控えのフォルダーを渡すと、取れなかった配布元の分は前に取ったファイルを使う
 """
-import datetime as dt, json, pathlib, re, sys, time, urllib.request
+import csv, datetime as dt, io, json, pathlib, re, sys, time, urllib.error, urllib.parse, urllib.request, zipfile
+from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 
-UA = {'User-Agent': 'data-build/1.0'}; REPO = 'https://api.gtfs-data.jp/v2'
+UA = {'User-Agent': 'data-build/1.0'}; REPO = 'https://api.gtfs-data.jp/v2'; HERE = pathlib.Path(__file__).resolve().parent
 KNOWN = 'https://raw.githubusercontent.com/public-transport/transitous/main/feeds/jp.json'
+ATLAS = [f'https://raw.githubusercontent.com/transitland/transitland-atlas/main/feeds/{n}.dmfr.json' for n in ('tshimada291.github.com', 'odpt-gtfs')]
 # 複製や加工、配布が認められている許諾だけを使う
-FREE = {'CC0 1.0': 'https://creativecommons.org/publicdomain/zero/1.0/deed.ja', 'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/deed.ja', 'CC BY 2.1 JP': 'https://creativecommons.org/licenses/by/2.1/jp/'}
+FREE = {'CC0 1.0': 'https://creativecommons.org/publicdomain/zero/1.0/deed.ja', 'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/deed.ja', 'CC BY 2.1 JP': 'https://creativecommons.org/licenses/by/2.1/jp/', 'CC BY-SA 2.1 JP': 'https://creativecommons.org/licenses/by-sa/2.1/jp/'}
 
-def get(url):
-    for n in range(4):
-        try: return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60).read()
+def get(url, tries=4, wait=60):
+    for n in range(tries):
+        try: return urllib.request.urlopen(urllib.request.Request(urllib.parse.quote(url, safe=':/?&=%#~+,;@()'), headers=UA), timeout=wait).read()
         except urllib.error.HTTPError as e:
-            if e.code < 500 or n == 3: raise
+            if e.code < 500 or n == tries - 1: raise
         except OSError:
-            if n == 3: raise
+            if n == tries - 1: raise
         time.sleep(2 ** n)
 
-def main():
-    work = pathlib.Path(sys.argv[1]); work.mkdir(parents=True, exist_ok=True); today = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=9)).date().isoformat()
+def shared(work, today):
+    """GTFSデータリポジトリにあって、Transitous にないもの"""
     known = {s.get('mdb-id', '') for s in json.loads(get(KNOWN))['sources']}; feeds = json.loads(get(f'{REPO}/feeds'))['body']
     if len(known) < 300 or len(feeds) < 300: raise SystemExit(f'一覧が短すぎます {len(known)} {len(feeds)}')
     miss = [f for f in feeds if f"jbda-{f['organization_id']}-{f['feed_id']}" not in known and not f['feed_is_discontinued'] and f['feed_license'] in FREE and (f['latest_feed_end_date'] or '') >= today]
@@ -36,5 +42,60 @@ def main():
             out.append({'file': name, 'name': f['feed_name'], 'org': f['organization_name'], 'license': f['feed_license'], 'url': u if re.match('https?://', u := f.get('organization_web_url') or '') else 'https://gtfs-data.jp/', 'at': today, 'from': x['from_date'], 'to': end, **({'book': 1} if 'デマンド' in f['feed_name'] else {})})
         return out
     with ThreadPoolExecutor(3) as e: got = [x for l in e.map(one, miss) for x in l]
-    (work / 'feeds.json').write_text(json.dumps({'date': today, 'feeds': got}, ensure_ascii=False, indent=1), encoding='utf-8'); print(f'リポジトリ {len(feeds)} Transitousにない {len(miss)} 取得 {len(got)}')
+    print(f'リポジトリ {len(feeds)} Transitousにない {len(miss)} 取得 {len(got)}'); return got
+
+def scattered(work, today, keep):
+    """会社や都道府県のページで公開されているもの。同じ配布元へは1つずつ順に取りに行く"""
+    want = json.loads((HERE / 'bus_sources.json').read_text(encoding='utf-8')); live = {}
+    for a in ATLAS:
+        for f in json.loads(get(a))['feeds']: live[f['id']] = (f.get('urls') or {}).get('static_current')
+    hosts = defaultdict(list); note = {}
+    if keep:
+        keep.mkdir(parents=True, exist_ok=True)
+        if (keep / 'dates.json').exists(): note = json.loads((keep / 'dates.json').read_text(encoding='utf-8'))
+    # 改正のたびにファイル名の変わる所は、ページから最新のものを見つける
+    pages = {u: '' for u in {s['page'] for s in want if s.get('page')}}
+    for u in pages:
+        try: pages[u] = get(u, 2, 40).decode('utf-8', 'replace').replace('&amp;', '&')
+        except Exception as e: print('  ページが開けない', u, str(e)[:60])
+    for s in want:
+        if s.get('page') and (l := sorted({urllib.parse.urljoin(s['page'], x) for x in re.findall(s['match'], pages[s['page']])}, key=lambda x: x.split('/')[-1])): live[s['id']] = l[-1]
+    for s in want: s['at_url'] = live.get(s['id']) or s['file']; hosts[urllib.parse.urlparse(s['at_url']).netloc].append(s)
+    def read(z, n):
+        m = [x for x in z.namelist() if x.split('/')[-1] == n]; return list(csv.DictReader(io.StringIO(z.read(m[0]).decode('utf-8-sig')))) if m else []
+    def one(host):
+        out = []; down = 0  # 続けて2回だめなら、その配布元は休みとみて控えだけを使う
+        for s in hosts[host]:
+            name = 'web__' + re.sub(r'[^\w\-~]', '_', s['id']) + '.zip'; at = today; why = '場所が分からない'
+            for u in [] if down > 1 else filter(None, dict.fromkeys((s['at_url'], s['file']))):
+                try:
+                    b = get(u, 2, 30); z = zipfile.ZipFile(io.BytesIO(b)); info = (read(z, 'feed_info.txt') or [{}])[0]; read(z, 'stops.txt')[0]; why = ''; down = 0; break
+                except Exception as e: why = str(e)[:60]
+            if why:
+                down += 'timed out' in why or 'refused' in why or 'reset' in why
+                if not keep or not (keep / name).exists(): print('  取れない', s['name'], why); continue
+                b = (keep / name).read_bytes(); info = (read(zipfile.ZipFile(io.BytesIO(b)), 'feed_info.txt') or [{}])[0]; at = note.get(name, today); print('  控えを使う', s['name'], at, why)
+            elif keep: (keep / name).write_bytes(b); note[name] = today
+            iso = lambda v: f'{v[:4]}-{v[4:6]}-{v[6:8]}' if re.fullmatch(r'20\d{6}', v := (v or '').strip()) else None
+            row = {'name': s['name'], 'org': s['org'], 'license': s['license'], 'url': s['url'], 'at': at, **({'by': s['by']} if s.get('by') else {})}; end = iso(info.get('feed_end_date')); later = None
+            # 公共交通オープンデータセンターは、次に切り替わる版を date=next で配っている。始まる日からはそちらを使う
+            if s['at_url'].endswith('date=current') and at == today and not why:
+                try:
+                    c = get(s['at_url'][:-7] + 'next', 1, 30); f = (read(zipfile.ZipFile(io.BytesIO(c)), 'feed_info.txt') or [{}])[0]; a, e = iso(f.get('feed_start_date')), iso(f.get('feed_end_date'))
+                    if a and a > today and c != b:
+                        later = {'file': name[:-4] + '__next.zip', **row, 'from': a, **({'to': e} if e else {})}; (work / later['file']).write_bytes(c); end = min(end or a, (dt.date.fromisoformat(a) - dt.timedelta(1)).isoformat())
+                except Exception: pass  # 次の版はないことの方が多い
+            if end and end < today: print('  期限切れ', s['name'], end)
+            else: (work / name).write_bytes(b); out.append({'file': name, **row, **({'to': end} if end else {})})
+            if later: out.append(later)
+            time.sleep(.2)
+        return out
+    with ThreadPoolExecutor(12) as e: got = {x['file']: x for l in e.map(one, sorted(hosts, key=lambda h: -len(hosts[h]))) for x in l}
+    if keep: (keep / 'dates.json').write_text(json.dumps(note, ensure_ascii=False), encoding='utf-8')
+    print(f'各社のページ {len(want)} 取得 {len(got)}'); return [got[k] for k in sorted(got)]
+
+def main():
+    work = pathlib.Path(sys.argv[1]); work.mkdir(parents=True, exist_ok=True); today = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=9)).date().isoformat()
+    with ThreadPoolExecutor(2) as e: a = e.submit(shared, work, today); b = e.submit(scattered, work, today, pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else None); got = a.result() + b.result()
+    (work / 'feeds.json').write_text(json.dumps({'date': today, 'feeds': got}, ensure_ascii=False, indent=1), encoding='utf-8')
 if __name__ == '__main__': main()

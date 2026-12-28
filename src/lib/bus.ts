@@ -3,8 +3,8 @@ import { minutes, unpack, type RailAsk, type RailLeg, type RailStop, type RailTr
 import type { LatLon } from './types';
 
 /** 経路検索(Transitous)に入っていないバス。自分のサーバーに頼まれた区間の便だけを聞き、電車の便とつなぐ */
-export interface BusWay { /** feeds の番号 */ i: number; r: string; g: string; h: string; c?: string; /** 予約がいる */ k?: number; y: number | null; n: string[]; x: string; p: string; /** 乗る所までと、降りてからの歩き(分、m) */ wa: number; wb: number; ma: number; mb: number; /** のりばの番号 */ m?: string }
-export interface BusAnswer { ways: BusWay[]; trips: [number, number, number[]][]; /** 2本の乗り継ぎ。[1本目, 出る時刻, 所要分, 2本目, 出る時刻, 所要分, 乗り換えの歩き(m)] */ joins?: [number, number, number[], number, number, number[], number][]; feeds: { n: string; o: string; a: string }[] }
+export interface BusWay { /** feeds の番号 */ i: number; r: string; g: string; h: string; c?: string; /** 予約がいる */ k?: number; /** バスでないとき */ w?: 'ferry' | 'train'; y: number | null; n: string[]; x: string; p: string; /** 乗る所までと、降りてからの歩き(分、m) */ wa: number; wb: number; ma: number; mb: number; /** のりばの番号 */ m?: string }
+export interface BusAnswer { ways: BusWay[]; trips: [number, number, number[]][]; /** 2本の乗り継ぎ。[1本目, 出る時刻, 所要分, 2本目, 出る時刻, 所要分, 乗り換えの歩き(m)] */ joins?: [number, number, number[], number, number, number[], number][]; feeds: { n: string; o: string; a: string; b?: string }[] }
 export interface Hub extends LatLon { name: string; n: number; ride: number; walk: number }
 const MIN = 60_000; const HOUR = 60 * MIN; /** 乗り換えに見ておく時間 */ const CHANGE = 3; /** これより長く歩くなら、バスがないか調べる(分) */ const LONG = 12;
 
@@ -18,7 +18,7 @@ export interface BusRun { dep: number; arr: number; legs: RailLeg[] }
 function rideOf(d: BusAnswer, w: number, t0: number, o: number[]): RailLeg | null {
   const b = d.ways[w]; if (!b) return null; const pos = unpack(b.x, 5); const stops: RailStop[] = b.n.flatMap((name, i) => { const p = pos[i]; const m = o[i]; return p && m !== undefined ? [{ name, lon: p[0], lat: p[1], t: t0 + m * MIN }] : []; }); if (stops.length < 2 || stops.length !== b.n.length) return null;
   const line = unpack(b.p, 5); const f = d.feeds[b.i];
-  return { walk: false, from: stops[0]!, to: stops.at(-1)!, line: b.r.startsWith(`${b.g} `) && b.r.length > b.g.length + 3 ? b.r.slice(b.g.length + 1) : b.r, sub: b.m ? `${b.m}${/のりば|乗り場|ホーム/.test(b.m) ? '' : 'のりば'}` : '', head: b.h, color: b.c ? `#${b.c}` : '#51657a', icon: 'bus', paid: false, agency: b.g, fast: false, mid: stops.slice(1, -1), path: line.length > 1 ? line : pos, metres: 0, yen: b.y, ...(b.k ? { book: true } : {}), ...(f ? { src: `${f.o}(${f.a.slice(5).replace('-', '/').replace(/\b0/g, '')}取得)` } : {}) };
+  return { walk: false, from: stops[0]!, to: stops.at(-1)!, line: b.r.startsWith(`${b.g} `) && b.r.length > b.g.length + 3 && !/ [\dA-Z-]+$/.test(b.r) ? b.r.slice(b.g.length + 1) : b.r, sub: b.m ? `${b.m}${/のりば|乗り場|ホーム/.test(b.m) ? '' : 'のりば'}` : '', head: b.h, color: b.c ? `#${b.c}` : '#51657a', icon: b.w ?? 'bus', paid: false, agency: b.g, fast: false, mid: stops.slice(1, -1), path: line.length > 1 ? line : pos, metres: 0, yen: b.y, ...(b.k ? { book: true } : {}), ...(f ? { src: `${f.o}(${f.b ? `${f.b}、` : ''}${f.a.slice(5).replace('-', '/').replace(/\b0/g, '')}取得)` } : {}) };
 }
 export function runsOf(d: BusAnswer, from: RailStop | (LatLon & { name: string }), to: LatLon & { name: string }): BusRun[] {
   const wrap = (rides: RailLeg[], a: BusWay, z: BusWay): BusRun => { const s = rides[0]!.from; const e = rides.at(-1)!.to; const dep = s.t - a.wa * MIN; const arr = e.t + z.wb * MIN; return { dep, arr, legs: [walkLeg({ ...from, t: dep }, { ...s }, a.ma), ...rides, walkLeg({ ...e }, { ...to, t: arr }, z.mb)] }; };
@@ -64,7 +64,7 @@ async function join(a: RailAsk, trips: RailTrip[], end: 'from' | 'to'): Promise<
 /** 同じバスか。同じころに同じ所を2か所以上通っていれば、そうみなす */
 const stopsOf = (l: RailLeg) => [l.from, ...l.mid, l.to];
 export function sameBus(a: RailLeg, b: RailLeg): boolean {
-  if (a.icon !== 'bus' || b.icon !== 'bus' || a.to.t < b.from.t - MIN || b.to.t < a.from.t - MIN) return false; const l = stopsOf(b); let n = 0;
+  if (a.icon !== b.icon || a.walk || a.to.t < b.from.t - MIN || b.to.t < a.from.t - MIN) return false; const l = stopsOf(b); let n = 0;
   for (const s of stopsOf(a)) if (l.some((x) => Math.abs(x.t - s.t) <= MIN && distanceKm(x, s) < 0.25) && ++n > 1) return true; return false;
 }
 /** 両方の時刻表にある便は1つにする。もとの便を残し、路線名と運賃を足りないぶんだけ補う */

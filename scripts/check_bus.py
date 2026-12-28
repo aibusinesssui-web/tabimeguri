@@ -40,7 +40,7 @@ for i, f in enumerate(src['feeds']):
             k = d.strftime('%Y%m%d'); e = ex.get((tr[t]['service_id'], k)); c = cal.get(tr[t]['service_id'])
             if e: return e == '1'
             return bool(c) and c['start_date'] <= k <= c['end_date'] and c[('monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday')[d.weekday()]] == '1'
-        lo, hi = D.date.fromisoformat(f['from']), D.date.fromisoformat(f['to']); today = D.date.fromisoformat(meta['at']); days = [today + D.timedelta(k) for k in range(90)]; run = [d for d in days if lo <= d <= hi and on(d)]
+        lo, hi = D.date.fromisoformat(f.get('from', '2000-01-01')), D.date.fromisoformat(f.get('to', '2099-12-31')); today = D.date.fromisoformat(meta['at']); days = [today + D.timedelta(k) for k in range(90)]; run = [d for d in days if lo <= d <= hi and on(d)]
         if not run: continue
         seen += 1; names = tuple(stops[r['stop_id']]['stop_name'].strip() for r in l); times = tuple(mins(r['departure_time'] or r['arrival_time']) for r in l[:-1]) + (mins(l[-1]['arrival_time'] or l[-1]['departure_time']),)
         hit = [x for (fi, nm, tm), v in by.items() if fi == i and len(nm) == len(names) and tm[0] == times[0] for x in v if all(abs(a - b) <= 1 for a, b in zip(tm, times))] if (i, names, times) not in by else by[(i, names, times)]

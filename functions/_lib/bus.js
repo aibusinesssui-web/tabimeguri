@@ -40,7 +40,7 @@ function* runs(p, k, t0, t1) {
 /** 乗る所から降りる所までを切り出す */
 function wayOf(p, i, j, walk) {
   const pos = unpack(p.x); const line = p.l ? unpack(p.l).slice(p.j[i], p.j[j] + 1) : pos.slice(i, j + 1);
-  return { i: p.i, r: p.r, g: p.g, h: p.h, ...(p.c ? { c: p.c } : {}), ...(p.k || (p.b && (p.b[i] === '3' || p.b[j] === '3')) ? { k: 1 } : {}), y: yen(p, i, j), n: p.n.slice(i, j + 1), x: pack(pos.slice(i, j + 1)), p: pack(line), ...walk, ...(p.m?.[i] ? { m: p.m[i] } : {}) };
+  return { i: p.i, r: p.r, g: p.g, h: p.h, ...(p.c ? { c: p.c } : {}), ...(p.w ? { w: p.w } : {}), ...(p.k || (p.b && (p.b[i] === '3' || p.b[j] === '3')) ? { k: 1 } : {}), y: yen(p, i, j), n: p.n.slice(i, j + 1), x: pack(pos.slice(i, j + 1)), p: pack(line), ...walk, ...(p.m?.[i] ? { m: p.m[i] } : {}) };
 }
 /** 乗り換えなしで行けるバス。t0 より前に出ず、t1 より後に着かない(by が dep のときは t1 までに出る) */
 export async function direct(load, { from, to, t0, t1, by = 'dep', kmh = 4.8, reach = 1000, most = 60 }) {
@@ -56,7 +56,7 @@ export async function direct(load, { from, to, t0, t1, by = 'dep', kmh = 4.8, re
   // あとから出て先に着き、歩く長さも変わらない便があるものは外す
   trips = trips.filter((x) => !trips.some((y) => y !== x && y.dep >= x.dep && y.arr <= x.arr && y.walk <= x.walk + 2 && (y.dep > x.dep || y.arr < x.arr || y.walk < x.walk || trips.indexOf(y) < trips.indexOf(x)))).sort((x, y) => x.dep - y.dep); trips = by === 'dep' ? trips.slice(0, most) : trips.slice(-most);
   const keep = [...new Set(trips.map((t) => t.w))]; const feeds = [...new Set(keep.map((w) => ways[w].i))];
-  return { ways: keep.map((w) => ({ ...ways[w], i: feeds.indexOf(ways[w].i) })), trips: trips.map((t) => [keep.indexOf(t.w), t.l[0], t.l.map((m) => Math.round((m - t.l[0]) / MIN))]), feeds: feeds.map((i) => { const f = meta.feeds[i]; return { n: f.n, o: f.o, a: f.a }; }) };
+  return { ways: keep.map((w) => ({ ...ways[w], i: feeds.indexOf(ways[w].i) })), trips: trips.map((t) => [keep.indexOf(t.w), t.l[0], t.l.map((m) => Math.round((m - t.l[0]) / MIN))]), feeds: feeds.map((i) => { const f = meta.feeds[i]; return { n: f.n, o: f.o, a: f.a, ...(f.b ? { b: f.b } : {}) }; }) };
 }
 /** 乗り継ぎに見ておく時間と、いちばん長く待つ時間(分)、乗り換えで歩く距離(m)、開く時刻表のファイルの数の上限 */
 const CHANGE = 3; const WAIT = 60; const HOP = 200; const BOOKS = 14;
@@ -99,15 +99,17 @@ export async function linked(load, { from, to, t0, t1, by = 'dep', kmh = 4.8, re
   got.sort((x, y) => y.dep - x.dep || x.arr - y.arr || x.walk - y.walk); const fine = []; for (const g of got) if (!fine.some((y) => y.arr <= g.arr && y.walk <= g.walk + 5)) fine.push(g); fine.reverse(); got = dep ? fine.slice(0, most) : fine.slice(-most);
   const ways = []; const index = new Map(); const put = (id, p, i, j, walk) => { const k = `${id}|${i}|${j}|${walk.wa}|${walk.wb}`; let n = index.get(k); if (n === undefined) { n = ways.length; index.set(k, n); ways.push(wayOf(p, i, j, walk)); } return n; }; const cut = (r, i, j) => [r.zero + r.o[i] * MIN, r.o.slice(i, j + 1).map((m) => m - r.o[i])];
   const joins = got.map(({ x, y, m }) => [put(x.id, x.p, x.g[0], x.k, { wa: x.w, wb: 0, ma: Math.round(x.g[1] * 1.3), mb: 0 }), ...cut(x.r, x.g[0], x.k), put(y.id, y.p, y.k, y.g[0], { wa: 0, wb: y.w, ma: 0, mb: Math.round(y.g[1] * 1.3) }), ...cut(y.r, y.k, y.g[0]), Math.round(m * 1.3)]);
-  const feeds = [...new Set(ways.map((w) => w.i))]; return { ways: ways.map((w) => ({ ...w, i: feeds.indexOf(w.i) })), joins, feeds: feeds.map((i) => { const f = meta.feeds[i]; return { n: f.n, o: f.o, a: f.a }; }) };
+  const feeds = [...new Set(ways.map((w) => w.i))]; return { ways: ways.map((w) => ({ ...w, i: feeds.indexOf(w.i) })), joins, feeds: feeds.map((i) => { const f = meta.feeds[i]; return { n: f.n, o: f.o, a: f.a, ...(f.b ? { b: f.b } : {}) }; }) };
 }
 /** その場所へ(その場所から)バスで行き来できる駅。便の多い順で、バスを乗り継ぐ駅は後ろにする */
 export async function hubs(load, { at, side, t0, t1, kmh = 4.8, reach = 1000 }) {
-  const meta = await load('feeds.json'); if (!meta) return []; const l = await near(load, at, reach, meta, t0, t1); const low = (x) => Math.min(...x.map((y) => y[1])); const ids = [...l.entries()].map(([k, x]) => [k, low(x)]).sort((x, y) => x[1] - y[1]).slice(0, MOST).map((x) => x[0]); const out = new Map();
+  const meta = await load('feeds.json'); if (!meta) return []; const l = await near(load, at, reach, meta, t0, t1); const low = (x) => Math.min(...x.map((y) => y[1])); const ids = [...l.entries()].map(([k, x]) => [k, low(x)]).sort((x, y) => x[1] - y[1]).slice(0, MOST).map((x) => x[0]); const out = new Map(); const tips = new Map();
   for (const [id, p] of await patterns(load, ids)) {
     const ks = l.get(id).filter(([k]) => (side === 'to' ? canLeave(p, k) : canRide(p, k))); if (!ks.length) continue; const [k, m] = ks.reduce((x, y) => (y[1] < x[1] ? y : x)); let n = 0; for (const _ of runs(p, k, t0, t1)) n++; if (!n) continue;
+    const z = side === 'to' ? 0 : p.n.length - 1; if (z !== k) { const [lon, lat] = unpack(p.x)[z]; const h = tips.get(p.n[z]); if (h) h.n += n; else tips.set(p.n[z], { name: p.n[z], lat, lon, n, ride: Math.abs(p.o[0][k] - p.o[0][z]), walk: walkMin(m, kmh) }); }
     for (const [e, i, name, lon, lat, ride] of p.v ?? []) if (e === (side === 'to' ? 0 : 1) && (side === 'to' ? i < k : i > k)) { const key = `${name}${lat.toFixed(1)}`; if (!out.has(key)) out.set(key, { name, lat, lon, n: n / 4, ride: ride + Math.abs(p.o[0][k] - p.o[0][i]) + 10, walk: walkMin(m, kmh) }); }
     for (const [i, name, lon, lat] of p.q ?? []) { if (side === 'to' ? i >= k || !canRide(p, i) : i <= k || !canLeave(p, i)) continue; const ride = Math.abs(p.o[0][k] - p.o[0][i]); const key = `${name}${lat.toFixed(1)}`; const h = out.get(key); if (h) { h.n += n; h.ride = Math.min(h.ride, ride); } else out.set(key, { name, lat, lon, n, ride, walk: walkMin(m, kmh) }); }
   }
-  return [...out.values()].sort((x, y) => y.n - x.n || x.ride - y.ride).slice(0, 6);
+  // 港や山の上のように駅とつながらないときは、反対側の端の停留所や港を代わりにする
+  return [...(out.size ? out : tips).values()].sort((x, y) => y.n - x.n || x.ride - y.ride).slice(0, 6);
 }

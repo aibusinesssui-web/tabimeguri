@@ -76,6 +76,7 @@ export const IconRoute = line(<><circle cx="6" cy="18.500" r="2.200" /><circle c
 export const IconStreet = line(<><circle cx="12" cy="5" r="2.300" /><path d="M9 10.500h6v4.500h-1.500V19h-3v-4H9z" /><path d="M7 17.500c-2.200.5-3.500 1.200-3.500 2 0 1.300 3.800 2 8.500 2s8.500-.7 8.500-2c0-.8-1.300-1.500-3.500-2" /></>);
 export const IconTrain = line(<><rect x="6" y="3.500" width="12" height="13" rx="3" /><path d="M6 10.500h12M8.500 20.500l1.700-4M15.500 20.500l-1.700-4M9.300 13.600h.01M14.700 13.600h.01" /></>);
 export const IconBus = line(<><rect x="4.500" y="5" width="15" height="12.500" rx="2.500" /><path d="M4.500 11.500h15M12 5v6.500M7.500 17.500v2M16.500 17.500v2M8 14.500h.01M16 14.500h.01" /></>);
+export const IconShip = line(<><path d="M4 13.500h16l-2 4.500H6zM7 13.500V9h10v4.500M10 9V5.500h4V9M3.500 21c1.400 0 1.400-1 2.800-1s1.400 1 2.900 1 1.400-1 2.800-1 1.400 1 2.900 1 1.400-1 2.800-1 1.400 1 2.800 1" /></>);
 export const IconPlan = line(<><rect x="4" y="5" width="16" height="15.500" rx="2.500" /><path d="M8 3v4M16 3v4M4 10h16M8 14h5M8 17h8" /></>);
 export const IconSwap = line(<path d="M19.500 8.500H6.500M10 5 6.500 8.500 10 12M4.500 15.500h13M14 12l3.500 3.500L14 19" />);
 export const IconLayers = line(<path d="m12 4 9 5-9 5-9-5zM4.500 13 12 17.200 19.500 13M4.500 16.800 12 21l7.500-4.200" />);

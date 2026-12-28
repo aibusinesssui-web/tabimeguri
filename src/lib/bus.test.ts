@@ -53,7 +53,10 @@ describe('バスの便をさがす', () => {
     expect((await linked(load, { from: at(35), to: at(35.25), t0: T('08:00'), t1: T('11:15'), by: 'arr' })).joins.map((j: number[]) => [j[1], j[4]])).toEqual([[T('10:00'), T('10:50')]]);
     expect((await linked(load, { from: at(35), to: at(35.25), t0: T('08:00'), t1: T('11:05'), by: 'arr' })).joins).toEqual([]);
   });
-  it('バスで行ける駅を返す', async () => { expect((await hubs(load, { at: at(35.1), side: 'to', t0: T('09:00'), t1: T('13:00') }))[0]).toMatchObject({ name: '町', ride: 40 }); expect(await hubs(load, { at: at(35.1), side: 'from', t0: T('09:00'), t1: T('13:00') })).toEqual([]); });
+  it('バスで行ける駅を返す', async () => { expect((await hubs(load, { at: at(35.1), side: 'to', t0: T('09:00'), t1: T('13:00') }))[0]).toMatchObject({ name: '町', ride: 40 }); expect((await hubs(load, { at: at(35.1), side: 'from', t0: T('09:00'), t1: T('13:00') })).map((x: { name: string }) => x.name)).toEqual(['海']); });
+  it('駅とつながらない所では、反対側の端の停留所を返す', async () => {
+    const h = await hubs(load, { at: at(35.25), side: 'to', t0: T('08:00'), t1: T('12:00') }); expect(h.map((x: { name: string; ride: number }) => [x.name, x.ride])).toEqual([['寺前', 20]]);
+  });
   it('サーバーは、おかしな頼みを断る', async () => {
     const go = (q: string) => onRequestGet({ env: { ASSETS: { fetch: async () => new Response('', { status: 404 }) } }, request: new Request(`https://x.test/api/bus?${q}`) }) as Promise<Response>;
     for (const q of ['', 'from=35,135&to=35.1,135', 'from=1,2&to=35.1,135&t0=1&t1=2', 'from=35,135&to=35.1,135&t0=1&t1=999999999999', 'from=35,135&to=../x&t0=1&t1=2']) expect((await go(q)).status).toBe(400);

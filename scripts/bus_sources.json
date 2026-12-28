@@ -1,0 +1,1808 @@
+[
+ {
+  "id": "f-14~jp",
+  "name": "江府町営バス",
+  "org": "江府町営バス",
+  "license": "CC BY-SA 2.1 JP",
+  "url": "https://www.town-kofu.jp/2/6/",
+  "file": "https://odp-pref-tottori.tori-info.co.jp/bus_data/14.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-1~jp",
+  "name": "日本交通",
+  "org": "日本交通",
+  "license": "CC BY-SA 2.1 JP",
+  "url": "http://www.nihonkotsu.jp/",
+  "file": "https://odp-pref-tottori.tori-info.co.jp/bus_data/1.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-2~jp",
+  "name": "日ノ丸自動車",
+  "org": "日ノ丸自動車",
+  "license": "CC BY-SA 2.1 JP",
+  "url": "https://hinomarubus.co.jp",
+  "file": "https://odp-pref-tottori.tori-info.co.jp/bus_data/2.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-342114~gtfs~02kuritani~jp",
+  "name": "大竹市のバス",
+  "org": "大竹市のバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.otake.hiroshima.jp/soshiki/shiminseikatsu/jichishinko/gyomu/1/1/otake-kuritanisenbu",
+  "file": "https://hiroshima-opendata.dataeye.jp/resource_download/10046"
+ },
+ {
+  "id": "f-4~jp",
+  "name": "岩美町営バス",
+  "org": "岩美町営バス",
+  "license": "CC BY-SA 2.1 JP",
+  "url": "http://www.iwami.gr.jp/1079.htm",
+  "file": "https://odp-pref-tottori.tori-info.co.jp/bus_data/4.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-abiracho~com~jp",
+  "name": "安平町コミュニティバス",
+  "org": "安平町コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.abira.lg.jp/chiikishinko/kokyo-kotsu",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/7f011237-1284-4063-8c55-ba4945031793/download/abiracho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-akaiwacity~alllines~jp",
+  "name": "赤磐市のバス",
+  "org": "赤磐市のバス",
+  "license": "CC0 1.0",
+  "url": "https://www.city.akaiwa.lg.jp/kurashi/kokyokotsu/bus/index.html",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/AkaiwaCity/AllLines.zip?date=current"
+ },
+ {
+  "id": "f-aomoricity~alllines~jp",
+  "name": "青森市営バス",
+  "org": "青森市営バス",
+  "license": "CC BY 4.0",
+  "url": "http://www.city.aomori.aomori.jp/koutsu/top.html",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/AomoriCity/AllLines.zip?date=current"
+ },
+ {
+  "id": "f-asahikawa~denki~jp",
+  "name": "旭川電気軌道",
+  "org": "旭川電気軌道",
+  "license": "CC BY 4.0",
+  "url": "http://www.asahikawa-denkikidou.jp/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/41ea2ac6-c6e4-47b2-9c1c-b482feaee17c/download/asahikawa_denki.zip"
+ },
+ {
+  "id": "f-bankei~bus~jp",
+  "name": "札幌ばんけい",
+  "org": "札幌ばんけい",
+  "license": "CC BY 4.0",
+  "url": "https://www.bankei.co.jp/access/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/889906b8-eb1a-41c3-a7b3-75cd69aa891f/download/bankei_bus.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-betsukaicho~com~jp",
+  "name": "別海町コミュニティバス",
+  "org": "別海町コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://betsukai.jp/kurashi/traffic/bus/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/469a1a00-020d-49f7-b5c1-e52dc9a6961e/download/betsukaicho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-bihoku~jp",
+  "name": "備北交通",
+  "org": "備北交通",
+  "license": "CC0 1.0",
+  "url": "http://bihoku.co.jp/about/local-bus/",
+  "file": "https://ajt-mobusta-gtfs.mcapps.jp/static/12/current_data.zip"
+ },
+ {
+  "id": "f-bonbus~jp",
+  "name": "ボンバス",
+  "org": "ボンバス",
+  "license": "CC0 1.0",
+  "url": "http://www.bonbus.co.jp/info/index.html",
+  "file": "https://ajt-mobusta-gtfs.mcapps.jp/static/13/current_data.zip"
+ },
+ {
+  "id": "f-bus~city~yuzawa01~jp",
+  "name": "湯沢市のバス",
+  "org": "湯沢市のバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.city-yuzawa.jp/soshiki/31/385.html",
+  "file": "https://www.akita-bus.or.jp/~akita-gtfs/bus-city-yuzawa01.zip"
+ },
+ {
+  "id": "f-bus~katagamicity~jp",
+  "name": "潟上市のバス",
+  "org": "潟上市のバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.katagami.lg.jp/gyosei/lifescene/chiiki_kotsu/3192.html",
+  "file": "https://www.akita-bus.or.jp/~akita-gtfs/bus-katagamicity.zip"
+ },
+ {
+  "id": "f-bus~ogacity~2~jp",
+  "name": "男鹿市のバス",
+  "org": "男鹿市のバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.oga.akita.jp/index.html",
+  "file": "https://www.city.oga.akita.jp/material/files/group/2/bus-ogacity-2.zip"
+ },
+ {
+  "id": "f-chugoku~jr~jp",
+  "name": "JRバス中国",
+  "org": "JRバス中国",
+  "license": "CC0 1.0",
+  "url": "http://www.chugoku-jrbus.co.jp/",
+  "file": "https://ajt-mobusta-gtfs.mcapps.jp/static/15/current_data.zip"
+ },
+ {
+  "id": "f-city~hatsukaichi~jp",
+  "name": "廿日市市のバス",
+  "org": "廿日市市のバス",
+  "license": "CC0 1.0",
+  "url": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/118/12398.html",
+  "file": "https://ajt-mobusta-gtfs.mcapps.jp/static/19/current_data.zip"
+ },
+ {
+  "id": "f-dohoku~bus~jp",
+  "name": "道北バス",
+  "org": "道北バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.dohokubus.com/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/a89a7707-f346-45e7-8f98-0da0f3332531/download/dohoku_bus.zip"
+ },
+ {
+  "id": "f-echigokotsu~jp",
+  "name": "越後交通",
+  "org": "越後交通",
+  "license": "CC BY 4.0",
+  "url": "http://www.echigo-kotsu.co.jp/",
+  "file": "https://loc.bus-vision.jp/gtfs_v2/echigokotsu/gtfsFeed"
+ },
+ {
+  "id": "f-echizensi~bus~jp",
+  "name": "越前市市民バス「のろっさ」",
+  "org": "越前市市民バス「のろっさ」",
+  "license": "CC BY 4.0",
+  "url": "http://www.city.echizen.lg.jp/office/030/015/shiminbasujikokuhyou.html",
+  "file": "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/gtfs_jp_d/fil/echizensi_bus.zip"
+ },
+ {
+  "id": "f-engan~bus~jp",
+  "name": "沿岸バス",
+  "org": "沿岸バス",
+  "license": "CC BY 4.0",
+  "url": "http://www.engan-bus.co.jp/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/0dd30c37-4d45-4a23-8f86-12b74f6e65e1/download/engan_bus.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-engarucho~com~jp",
+  "name": "遠軽町コミュニティバス",
+  "org": "遠軽町コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://engaru.jp/life/page.php?id=105",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/cc6d76a4-3576-480e-a073-ef1bfa62eafa/download/engarucho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-etajima~jp",
+  "name": "江田島バス",
+  "org": "江田島バス",
+  "license": "CC0 1.0",
+  "url": "https://etajimabus.jp",
+  "file": "https://gtfs-st.busit.jp/api/etajimabus",
+  "by": "タウンクリエーション作成"
+ },
+ {
+  "id": "f-fukagawashi~com~jp",
+  "name": "深川市コミュニティバス",
+  "org": "深川市コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.fukagawa.lg.jp/cms/section/kikaku/gm9h2g0000004qpn.html",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/2d439886-69ec-4bf9-9a12-9ee4014e3f3c/download/fukagawashi_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-furano~bus~jp",
+  "name": "ふらのバス",
+  "org": "ふらのバス",
+  "license": "CC BY 4.0",
+  "url": "http://www.furanobus.jp/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/3623aa5b-7d0b-4621-a3c8-b09e55863d27/download/furano_bus.zip"
+ },
+ {
+  "id": "f-geiyo~jp",
+  "name": "芸陽バス",
+  "org": "芸陽バス",
+  "license": "CC0 1.0",
+  "url": "https://www.geiyo.co.jp/route_bus.html",
+  "file": "https://ajt-mobusta-gtfs.mcapps.jp/static/11/current_data.zip"
+ },
+ {
+  "id": "f-gtfs~jp~akanbus~jp",
+  "name": "阿寒バス",
+  "org": "阿寒バス",
+  "license": "CC BY 4.0",
+  "url": "http://www.akanbus.co.jp",
+  "file": "http://www.akanbus.co.jp/gtfs/GTFS-JP-akanbus.zip"
+ },
+ {
+  "id": "f-gtfs~jp~kitamibus~jp",
+  "name": "北海道北見バス",
+  "org": "北海道北見バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.h-kitamibus.co.jp",
+  "file": "https://drive.google.com/uc?export=view&id=13MQ00Oq6pJgHpB2jz5nG1iay0fEyXpAj"
+ },
+ {
+  "id": "f-gtfs~katsuyamashi~jp",
+  "name": "勝山市コミュニティバス",
+  "org": "勝山市コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.katsuyama.fukui.jp/site/koukyou-koutsu/704.html",
+  "file": "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/gtfs_jp_d/fil/gtfs_katsuyamashi.zip"
+ },
+ {
+  "id": "f-gtfs~yonkoh~jp",
+  "name": "四国交通",
+  "org": "四国交通",
+  "license": "CC BY 4.0",
+  "url": "https://yonkoh.co.jp/",
+  "file": "https://yonkoh.co.jp/wp/gtfs/gtfs.zip"
+ },
+ {
+  "id": "f-gunmachuobus~alllines~jp",
+  "name": "群馬中央バス",
+  "org": "群馬中央バス",
+  "license": "CC BY 4.0",
+  "url": "https://gunmachuobus.co.jp/",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/GunmachuoBus/AllLines.zip?date=current"
+ },
+ {
+  "id": "f-haborocho~com~jp",
+  "name": "羽幌町コミュニティバス",
+  "org": "羽幌町コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.haboro.lg.jp/kurashi/kankyo/traffic/hot-go.html",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/635cdd26-246c-4bd7-a095-6705c1eebb91/download/haborocho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-hiroko~jp",
+  "name": "広島交通、広交観光",
+  "org": "広島交通、広交観光",
+  "license": "CC0 1.0",
+  "url": "https://www.hiroko-group.co.jp/kotsu/index.htm",
+  "file": "https://ajt-mobusta-gtfs.mcapps.jp/static/10/current_data.zip"
+ },
+ {
+  "id": "f-hodap~南富良野町コミュニティ",
+  "name": "南富良野町のバス",
+  "org": "南富良野町のバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.minamifurano.hokkaido.jp/kurashi-info/town-bus/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/eb0afab2-3be9-4a54-8e13-703a3952cd89/download/minamifuranocho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-hodap~占冠村コミュニティ",
+  "name": "占冠村のバス",
+  "org": "占冠村のバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.vill.shimukappu.lg.jp/shimukappu/section/kensetsu/nmudtq0000002zab.html?cp=nmudtq0000001o9t&cs=c2",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/03149b61-87e4-4b7c-b324-8421889a691f/download/shimukappumura_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-hokkaido~chuo~jp",
+  "name": "北海道中央バス",
+  "org": "北海道中央バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.chuo-bus.co.jp/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/dbadfccc-670e-49b9-be77-c3f346ee3160/download/hokkaido_chuo.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-hokkaido~express~bus~jp",
+  "name": "JR北海道バス、宗谷バス",
+  "org": "JR北海道バス、宗谷バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.jrhokkaidobus.com/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/ccfd2358-c804-4cfe-b4fe-278c3f035c64/download/hokkaido-express_bus.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-hokkaido~kamikawacho~com~jp",
+  "name": "上川町コミュニティバス",
+  "org": "上川町コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.hokkaido-kamikawa.lg.jp/section/kikakusoumu/chs812000000091t.html",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/59c9f350-2419-46ce-9bab-4e86e21f396b/download/hokkaido_kamikawacho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-hokumon~bus~jp",
+  "name": "北紋バス",
+  "org": "北紋バス",
+  "license": "CC BY 4.0",
+  "url": "http://www.hokumonbus.com/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/226fe0ae-79af-4971-b15f-332770cdc9c1/download/hokumon_bus.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-ikalliance~jp",
+  "name": "アイ・ケーアライアンス",
+  "org": "アイ・ケーアライアンス",
+  "license": "CC BY 4.0",
+  "url": "https://www.izumi-group.jp/expressbus_kennai/",
+  "file": "https://loc.bus-vision.jp/gtfs_v2/ikalliance/gtfsFeed"
+ },
+ {
+  "id": "f-iwanaicho~com~jp",
+  "name": "岩内町コミュニティバス",
+  "org": "岩内町コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.iwanai.hokkaido.jp/?page_id=32643",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/a3be17ab-40ab-4b7d-9051-03562baf2ed4/download/iwanaicho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-joutetsu~jp",
+  "name": "じょうてつ",
+  "org": "じょうてつ",
+  "license": "CC BY 4.0",
+  "url": "http://www.jotetsu.co.jp/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/fef98fef-6fe2-472f-bde3-9d4f0a509a4a/download/joutetsu.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-kibichuo~jp",
+  "name": "へそ8バス",
+  "org": "へそ8バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.kibichuo.lg.jp/",
+  "file": "https://loc.bus-vision.jp/gtfs_v2/kibichuo/gtfsFeed"
+ },
+ {
+  "id": "f-kimobetsucho~com~jp",
+  "name": "喜茂別町コミュニティバス",
+  "org": "喜茂別町コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.kimobetsu.hokkaido.jp/life/detail.php?content=98",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/7727a55e-856d-4a49-aaa4-4ae4a605ba47/download/kimobetsucho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-kubikijidosha~jp",
+  "name": "頸城自動車",
+  "org": "頸城自動車",
+  "license": "CC BY 4.0",
+  "url": "https://www.marukei-g.com/publics/index/61/",
+  "file": "https://loc.bus-vision.jp/gtfs_v2/kubikijidosha/gtfsFeed"
+ },
+ {
+  "id": "f-kuriyamacho~com~jp",
+  "name": "くりやまコミュニティバス",
+  "org": "くりやまコミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.kuriyama.hokkaido.jp/life/1/9/41/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/2365427f-ee06-40cc-a7d0-364a31d7afc8/download/kuriyamacho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-kushiro~bus~jp",
+  "name": "くしろバス",
+  "org": "くしろバス",
+  "license": "CC BY 4.0",
+  "url": "http://www.kushirobus.jp/index.html",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/dd2557d2-39f9-4e03-8703-117c64eaabe2/download/kushiro_bus.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-kutchancho~com~jp",
+  "name": "倶知安町のバス",
+  "org": "倶知安町のバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.kutchan.hokkaido.jp/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/bd408ce3-8910-48bc-bf4c-1135cac7070a/download/kutchancho_com.zip"
+ },
+ {
+  "id": "f-makubetsucho~com~jp",
+  "name": "幕別町コミュニティバス",
+  "org": "幕別町コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.makubetsu.lg.jp/kurashi/kotsu/bustaxi/komibasu/jikokuhyo.html",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/95c715ca-21de-4206-a345-b781e0952dd0/download/makubetsucho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-meishi~bus~jp",
+  "name": "名士バス",
+  "org": "名士バス",
+  "license": "CC BY 4.0",
+  "url": "http://meishibus.com/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/4bddd9a6-5edf-4887-82aa-b61cb93afc9e/download/meishi_bus.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-memurocho~com~jp",
+  "name": "芽室町コミュニティバス",
+  "org": "芽室町コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.memuro.net/administration/soshiki/seisaku/kotsu/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/2a15bf71-a472-4e7b-9722-1e304ba8e400/download/memurocho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-mikasashi~com~jp",
+  "name": "三笠市コミュニティバス",
+  "org": "三笠市コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.mikasa.hokkaido.jp/hotnews/detail_sp/00001690.html",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/b529697a-82c2-4f78-b6b1-19fce6c9c3dc/download/mikasashi_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-naiecho~com~jp",
+  "name": "奈井江町コミュニティバス",
+  "org": "奈井江町コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "http://www.town.naie.hokkaido.jp/kurashi/koukyoukoutu/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/af325038-7d05-485d-9b71-85c19a3d96e7/download/naiecho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-nakashibetsucho~com~jp",
+  "name": "中標津町コミュニティバス",
+  "org": "中標津町コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.nakashibetsu.jp/shisetsu_koutsu/access/bus/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/75e1e2db-ab48-4dfb-9514-1ebbc898791a/download/nakashibetsucho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-niigatakotsu~jp",
+  "name": "新潟交通",
+  "org": "新潟交通",
+  "license": "CC BY 4.0",
+  "url": "https://www.niigata-kotsu.co.jp/",
+  "file": "https://loc.bus-vision.jp/gtfs_v2/niigatakotsu/gtfsFeed"
+ },
+ {
+  "id": "f-niseko~bus~jp",
+  "name": "ニセコバス",
+  "org": "ニセコバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.nisekobus.co.jp/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/c46f9cd8-4c92-42eb-89a5-26e3fabb1dce/download/niseko_bus.zip"
+ },
+ {
+  "id": "f-nishiwaga~jp",
+  "name": "西和賀町のバス",
+  "org": "西和賀町のバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.nishiwaga.lg.jp/kurashi_tetsuzuki/doro_kotsu/2/2901.html",
+  "file": "https://mc.bus-vision.jp/gtfs/nishiwaga/gtfsFeed"
+ },
+ {
+  "id": "f-okoppecho~com~jp",
+  "name": "興部町コミュニティバス",
+  "org": "興部町コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.okoppe.lg.jp/cms/section/kikaku/nbm3tm0000001an1.html",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/9f741a86-60e2-42b2-89d8-384be8bf50ba/download/okoppecho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-onoshiei~bus~jp",
+  "name": "大野市のバス",
+  "org": "大野市のバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.ono.fukui.jp/kurashi/douro-kotsu/bus/index.html",
+  "file": "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/gtfs_jp_d/fil/onoshiei_bus.zip"
+ },
+ {
+  "id": "f-otofukecho~com~jp",
+  "name": "音更町コミュニティバス",
+  "org": "音更町コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.otofuke.hokkaido.jp/kurashi/kotsu/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/2d430e06-7e0b-4ef7-86f3-64ccb709d270/download/otofukecho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-rankoshicho~com~jp",
+  "name": "蘭越町のバス",
+  "org": "蘭越町のバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.rankoshi.hokkaido.jp/administration/life/detail.html?content=109",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/595f0db5-9e55-43a5-8b85-74c3edcd7da7/download/rankoshicho_com.zip"
+ },
+ {
+  "id": "f-sakaisi~bus~jp",
+  "name": "坂井市コミュニティバス",
+  "org": "坂井市コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.fukui-sakai.lg.jp/",
+  "file": "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/gtfs_jp_d/fil/sakaisi_bus.zip"
+ },
+ {
+  "id": "f-saromacho~com~zip~jp",
+  "name": "佐呂間町コミュニティバス",
+  "org": "佐呂間町コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.saroma.hokkaido.jp/shoukai/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/be66e348-db27-423f-8668-8b90b828c871/download/saromacho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-sasakikanko~jp",
+  "name": "ささき観光",
+  "org": "ささき観光",
+  "license": "CC0 1.0",
+  "url": "https://www.sasakikanko.co.jp/ono-heart-bus.html",
+  "file": "https://ajt-mobusta-gtfs.mcapps.jp/static/17/current_data.zip"
+ },
+ {
+  "id": "f-shibetsu~kido~jp",
+  "name": "士別軌道",
+  "org": "士別軌道",
+  "license": "CC BY 4.0",
+  "url": "http://www.s-kido.jp",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/a5702fbb-eac7-401c-8dff-e7675091fd26/download/shibetsu_kido.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-shihorocho~com~jp",
+  "name": "士幌町コミュニティバス",
+  "org": "士幌町コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.shihoro.jp/life/category/?category=58",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/3c8f82fe-c997-45c8-9307-c904b206a450/download/shihorocho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-shimokawacho~com~jp",
+  "name": "下川町コミュニティバス",
+  "org": "下川町コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.shimokawa.hokkaido.jp/shoukai/2020/01/post-12.html",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/fc98f52c-5dd9-4c55-b089-288eeba92044/download/shimokawacho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-shinshinotsu~kotsu~jp",
+  "name": "新篠津交通",
+  "org": "新篠津交通",
+  "license": "CC BY 4.0",
+  "url": "https://shinshinotsu-kotsu.com",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/ceb69900-431d-4bb7-9605-a3b74e829b56/download/shinshinotsu_kotsu.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-shiranukacho~com~jp",
+  "name": "白糠町コミュニティバス",
+  "org": "白糠町コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.shiranuka.lg.jp/section/hoken/qvum4j00000016wj.html",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/f4f6deb3-e9ad-469e-aa39-38279bdbfeb0/download/shiranukacho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-shodoshimaolivebus~alllines~jp",
+  "name": "小豆島オリーブバス",
+  "org": "小豆島オリーブバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.shodoshima-olive-bus.com/",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/ShodoshimaOliveBus/alllines.zip?date=current"
+ },
+ {
+  "id": "f-sorachi~chuo~bus~jp",
+  "name": "空知中央バス",
+  "org": "空知中央バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.sorachi.chuo-bus.co.jp/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/671debb1-44c5-4dea-99eb-be693911c50c/download/sorachi_chuo_bus.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-sorachi~kotsu~jp",
+  "name": "空知交通",
+  "org": "空知交通",
+  "license": "CC BY 4.0",
+  "url": "http://kirakirabus.sorachi-kotsu.com/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/9a28fbf9-69fe-4a5c-8d26-b12fc2440074/download/sorachi_kotsu.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-soya~bus~jp",
+  "name": "宗谷バス",
+  "org": "宗谷バス",
+  "license": "CC BY 4.0",
+  "url": "http://www.soyabus.co.jp/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/04e3efd7-29fd-4295-ab8d-d27933f94bbc/download/soya_bus.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-syari~bus~jp",
+  "name": "斜里バス",
+  "org": "斜里バス",
+  "license": "CC BY 4.0",
+  "url": "http://www.sharibus.co.jp/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/d93cb12c-390f-4215-891d-c250db8f26d0/download/syari_bus.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-taikicho~com~jp",
+  "name": "大樹町コミュニティバス",
+  "org": "大樹町コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.taiki.hokkaido.jp/soshiki/kikaku/kikaku/fureai-bus.html",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/aa50ca49-dc3b-4c34-89ca-79749aeaaa21/download/taikicho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-tobetsucho~com~jp",
+  "name": "当別町コミュニティバス",
+  "org": "当別町コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.tobetsu.hokkaido.jp/site/fureai-bus/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/a3603010-da90-4228-8095-a42a31adf855/download/tobetsucho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-tokyotaitocity~megurinccby40~jp",
+  "name": "台東区循環バスめぐりん",
+  "org": "台東区循環バスめぐりん",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.taito.lg.jp/kenchiku/kotsu/megurin/index.html",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/TokyoTaitoCity/megurinCCBY40.zip?date=current",
+  "by": "アチピレーションテクノロジー作成"
+ },
+ {
+  "id": "f-toyotetsu~jp",
+  "name": "豊鉄バス",
+  "org": "豊鉄バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.toyotetsu.jp/",
+  "file": "https://loc.bus-vision.jp/gtfs/toyotetsu/gtfsFeed"
+ },
+ {
+  "id": "f-toyouracho~com~jp",
+  "name": "豊浦町コミュニティバス",
+  "org": "豊浦町コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "http://www.town.toyoura.hokkaido.jp/hotnews/category/198.html",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/c9fe757b-0756-424b-a8da-e3438798dd55/download/toyouracho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-tsukigatacho~com~jp",
+  "name": "月形町コミュニティバス",
+  "org": "月形町コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "http://www.town.tsukigata.hokkaido.jp/6995.htm",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/d5e7795d-6c36-4468-ac2c-245e7f3378e1/download/tsukigatacho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-tsuruga~bus~jp",
+  "name": "敦賀市のコミュニティバス",
+  "org": "敦賀市のコミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "http://www.city.tsuruga.lg.jp/communitybus/",
+  "file": "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/gtfs_jp_d/fil/tsuruga_bus.zip"
+ },
+ {
+  "id": "f-wakasa~bus~jp",
+  "name": "若狭町営バス",
+  "org": "若狭町営バス",
+  "license": "CC BY 4.0",
+  "url": "http://www.town.fukui-wakasa.lg.jp/town/category/page.asp?Page=1231",
+  "file": "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/gtfs_jp_d/fil/wakasa_bus.zip"
+ },
+ {
+  "id": "f-yutetsu~bus~jp",
+  "name": "夕鉄バス",
+  "org": "夕鉄バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.yutetsu.co.jp/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/594c9dd3-d356-4445-98e2-c480d49c9d65/download/yutetsu_bus.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-ことでんバス",
+  "name": "ことでんバス",
+  "org": "ことでんバス",
+  "license": "CC BY 4.0",
+  "url": "http://www.kotoden.co.jp/",
+  "file": "https://www.kotoden.co.jp/publichtm/gtfs/gtfsdata/latest/gtfs_kb.zip"
+ },
+ {
+  "id": "f-三朝町営バス",
+  "name": "みさささんさんバス",
+  "org": "みさささんさんバス",
+  "license": "CC BY-SA 2.1 JP",
+  "url": "http://www.town.misasa.tottori.jp/315/319/1387/1715/29179.html",
+  "file": "https://odp-pref-tottori.tori-info.co.jp/bus_data/7.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-両備バス",
+  "name": "両備バス",
+  "org": "両備バス",
+  "license": "CC BY 4.0",
+  "url": "http://www.ryobi-holdings.jp/bus/",
+  "file": "https://loc.bus-vision.jp/gtfs/ryobi/gtfsFeed"
+ },
+ {
+  "id": "f-中国バス",
+  "name": "中国バス",
+  "org": "中国バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.chugokubus.jp/routebus",
+  "file": "https://bus-vision.jp/gtfs_v2/chugokubus/gtfsFeed"
+ },
+ {
+  "id": "f-中日本ツアーバス",
+  "name": "中日本ツアーバス",
+  "org": "中日本ツアーバス",
+  "license": "CC BY 4.0",
+  "url": "https://cjt-bus.jp/",
+  "file": "https://loc.bus-vision.jp/gtfs_v2/cjt-bus/gtfsFeed"
+ },
+ {
+  "id": "f-中鉄バス",
+  "name": "中鉄バス",
+  "org": "中鉄バス",
+  "license": "CC BY 4.0",
+  "url": "http://www.chutetsu-bus.co.jp",
+  "file": "https://loc.bus-vision.jp/gtfs_v2/chutetsu/gtfsFeed"
+ },
+ {
+  "id": "f-亀の井バス",
+  "name": "亀の井バス",
+  "org": "亀の井バス",
+  "license": "CC BY 4.0",
+  "url": "http://www.kamenoibus.com/",
+  "file": "https://data.bodik.jp/dataset/b9319381-3841-4a1c-a796-33e7953b193a/resource/8d18cbd7-eef0-48c6-9fa3-eae936d56f40/download/gtfs08_kamenoibus.zip"
+ },
+ {
+  "id": "f-井笠バスカンパニー",
+  "name": "井笠バスカンパニー",
+  "org": "井笠バスカンパニー",
+  "license": "CC BY 4.0",
+  "url": "https://www.ikasabusco.jp/routebus/",
+  "file": "https://bus-vision.jp/gtfs_v2/ikasabus/gtfsFeed"
+ },
+ {
+  "id": "f-備前市営バス",
+  "name": "備前市営バス",
+  "org": "備前市営バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.bizen.okayama.jp/soshiki/103/796.html",
+  "file": "https://loc.bus-vision.jp/gtfs_v2/bizen-city/gtfsFeed"
+ },
+ {
+  "id": "f-八頭町営バス",
+  "name": "やずバス",
+  "org": "やずバス",
+  "license": "CC BY-SA 2.1 JP",
+  "url": "http://www.town.yazu.tottori.jp/2037.htm",
+  "file": "https://odp-pref-tottori.tori-info.co.jp/bus_data/6.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-南部町営ふれあいバス",
+  "name": "南部町営ふれあいバス",
+  "org": "南部町営ふれあいバス",
+  "license": "CC BY-SA 2.1 JP",
+  "url": "https://www.town.nanbu.tottori.jp/admin/benri_menu/bus1/",
+  "file": "https://odp-pref-tottori.tori-info.co.jp/bus_data/11.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-和歌山バス",
+  "name": "和歌山バス",
+  "org": "和歌山バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.wakayamabus.co.jp/",
+  "file": "https://loc.bus-vision.jp/gtfs/wakayama/gtfsFeed"
+ },
+ {
+  "id": "f-国東観光バス",
+  "name": "国東観光バス",
+  "org": "国東観光バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.oitakotsu.co.jp/",
+  "file": "https://data.bodik.jp/dataset/53ed44a0-0507-4002-aa9e-c4421d290dd4/resource/5469eca7-e04b-4fba-8cdd-208a4538a7e9/download/gtfs05_kunisakikanko.zip"
+ },
+ {
+  "id": "f-大交北部バス",
+  "name": "大交北部バス",
+  "org": "大交北部バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.oitakotsu.co.jp/",
+  "file": "https://data.bodik.jp/dataset/1e5193a5-c771-419a-9e7a-903d45ced2f3/resource/dd886eca-3abb-4244-a866-a62f676ccb83/download/gtfs07_daikohokubu.zip"
+ },
+ {
+  "id": "f-大分バス",
+  "name": "大分バス、大分きゃんバス",
+  "org": "大分バス、大分きゃんバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.oitabus.co.jp/",
+  "file": "https://data.bodik.jp/dataset/6b8c3167-971c-4c3c-ab84-4eae561be553/resource/9c3c2dbb-493a-40be-991d-44923919908c/download/gtfs01_oitabus.zip"
+ },
+ {
+  "id": "f-大分バス~高速バス",
+  "name": "大分バス、近鉄バス",
+  "org": "大分バス、近鉄バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.oitabus.co.jp/",
+  "file": "https://data.bodik.jp/dataset/4e332c7a-3ac9-4c7a-a4b0-f78665e635da/resource/5713d7c2-b881-48e6-86b8-ed4eb0e9006f/download/gtfs10_highway01oitabus.zip"
+ },
+ {
+  "id": "f-大分交通",
+  "name": "大分交通、大分きゃんバス",
+  "org": "大分交通、大分きゃんバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.oitakotsu.co.jp/",
+  "file": "https://data.bodik.jp/dataset/09f3116a-418d-42be-9bd5-4d395c7b3467/resource/899d5ccc-75ee-48a8-bc96-e241a6a0c0cd/download/gtfs04_oitakotsu.zip"
+ },
+ {
+  "id": "f-大分交通~高速バス",
+  "name": "大分交通、西鉄バス",
+  "org": "大分交通、西鉄バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.oitakotsu.co.jp/",
+  "file": "https://data.bodik.jp/dataset/4e332c7a-3ac9-4c7a-a4b0-f78665e635da/resource/3ece7365-9739-4c5d-92a8-f008922325ff/download/gtfs10_highway02oitakotsu.zip"
+ },
+ {
+  "id": "f-大野竹田バス",
+  "name": "大野竹田バス",
+  "org": "大野竹田バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.oitabus.co.jp/",
+  "file": "https://data.bodik.jp/dataset/82f8e394-562d-4ccf-b279-cf31e2454d13/resource/c9321261-fa35-434a-8a6a-ad0c992b1194/download/gtfs02_oonotaketabus.zip"
+ },
+ {
+  "id": "f-岡山市支線バス~flat八晃運輸",
+  "name": "めぐりん(八晃運輸)",
+  "org": "めぐりん(八晃運輸)",
+  "license": "CC BY 4.0",
+  "url": "https://megurin-okayama.com/",
+  "file": "https://loc.bus-vision.jp/gtfs_v2/hakkou/gtfsFeed"
+ },
+ {
+  "id": "f-岡電バス岡山電気軌道",
+  "name": "岡電バス",
+  "org": "岡電バス",
+  "license": "CC BY 4.0",
+  "url": "http://www.okayama-kido.co.jp/bus/",
+  "file": "https://loc.bus-vision.jp/gtfs/okaden/gtfsFeed"
+ },
+ {
+  "id": "f-日南町~巡回バス",
+  "name": "日南町営バス",
+  "org": "日南町営バス",
+  "license": "CC BY-SA 2.1 JP",
+  "url": "https://www.town.nichinan.lg.jp/kurashi_kankyo/doro_kotsu/kotsu_choeibus/2192.html",
+  "file": "https://odp-pref-tottori.tori-info.co.jp/bus_data/12.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-日田バス",
+  "name": "日田バス、ひたはしり号",
+  "org": "日田バス、ひたはしり号",
+  "license": "CC BY 4.0",
+  "url": "https://hitabus.com/",
+  "file": "https://data.bodik.jp/dataset/2dcbcc0d-6fbb-4c6b-9790-2f54ed41bf4f/resource/e37c6f56-ed8b-4032-a91f-4fc24639a18e/download/gtfs09_hitabus.zip"
+ },
+ {
+  "id": "f-日田バス~高速バス",
+  "name": "日田バス、西鉄バス",
+  "org": "日田バス、西鉄バス",
+  "license": "CC BY 4.0",
+  "url": "https://hitabus.com/",
+  "file": "https://data.bodik.jp/dataset/4e332c7a-3ac9-4c7a-a4b0-f78665e635da/resource/17806124-f3bd-4146-b276-675133184953/download/gtfs10_highway04hita.zip"
+ },
+ {
+  "id": "f-日野町営バス",
+  "name": "日野町営バス",
+  "org": "日野町営バス",
+  "license": "CC BY-SA 2.1 JP",
+  "url": "https://www.town.hino.tottori.jp/1351.htm",
+  "file": "https://odp-pref-tottori.tori-info.co.jp/bus_data/13.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-本庄市はにぽんシャトル",
+  "name": "本庄市コミュニティバス",
+  "org": "本庄市コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.honjo.lg.jp/",
+  "file": "https://opendata.pref.saitama.lg.jp/resource_download/1684"
+ },
+ {
+  "id": "f-杉戸町町内巡回バスあいあい号",
+  "name": "杉戸町内巡回バス",
+  "org": "杉戸町内巡回バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.sugito.lg.jp/page/1501.html",
+  "file": "https://opendata.pref.saitama.lg.jp/resource_download/3750"
+ },
+ {
+  "id": "f-玖珠観光バス",
+  "name": "玖珠観光バス",
+  "org": "玖珠観光バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.oitakotsu.co.jp/",
+  "file": "https://data.bodik.jp/dataset/b90a15f4-9680-4b7c-bcf9-d510d426e210/resource/d99bc99a-4358-4eab-af68-b140c12477a0/download/gtfs06_kusukanko.zip"
+ },
+ {
+  "id": "f-琴浦町営バス",
+  "name": "琴浦町営バス",
+  "org": "琴浦町営バス",
+  "license": "CC BY-SA 2.1 JP",
+  "url": "https://www.town.kotoura.tottori.jp/docs/2017032400034/",
+  "file": "https://odp-pref-tottori.tori-info.co.jp/bus_data/8.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-由布市コミュニティバス",
+  "name": "由布市コミュニティバス",
+  "org": "由布市コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.yufu.oita.jp/kurashi/koutuu/bus",
+  "file": "https://data.bodik.jp/dataset/bf767ad7-4651-42f8-a9b1-78874542e046/resource/9b537213-f309-4116-9952-53050ea768ba/download/gtfs11_combus13_yufu.zip"
+ },
+ {
+  "id": "f-秋北バス",
+  "name": "秋北バス",
+  "org": "秋北バス",
+  "license": "CC BY 4.0",
+  "url": "https://shuhokubus-gr.co.jp/",
+  "file": "https://www.akita-bus.or.jp/~akita-gtfs/bus-shuhokubus.zip"
+ },
+ {
+  "id": "f-秋田中央交通~1",
+  "name": "秋田中央交通",
+  "org": "秋田中央交通",
+  "license": "CC BY 4.0",
+  "url": "https://www.akita-chuoukotsu.co.jp/",
+  "file": "https://ajt-mobusta-gtfs.mcapps.jp/static/52/latest.zip"
+ },
+ {
+  "id": "f-秋田市マイタウン~バス中心市街地循環バスぐるる県バス協会掲載版",
+  "name": "秋田市のバス",
+  "org": "秋田市のバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.akitainfo.jp/sp/bus/",
+  "file": "https://www.akita-bus.or.jp/~akita-gtfs/bus-akitacity.zip"
+ },
+ {
+  "id": "f-竹田市コミュニティバス",
+  "name": "竹田市コミュニティバス",
+  "org": "竹田市コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.taketa.oita.jp/",
+  "file": "https://data.bodik.jp/dataset/bf767ad7-4651-42f8-a9b1-78874542e046/resource/0f39370a-d524-43f1-998b-d59c87c4e9ae/download/gtfs11_combus08_taketa.zip"
+ },
+ {
+  "id": "f-米子市循環バス米子市淀江町循環バス",
+  "name": "米子市だんだんバス、どんぐりコロコロ",
+  "org": "米子市だんだんバス、どんぐりコロコロ",
+  "license": "CC BY-SA 2.1 JP",
+  "url": "https://www.city.yonago.lg.jp/5795.htm",
+  "file": "https://odp-pref-tottori.tori-info.co.jp/bus_data/9.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-臼杵市コミュニティバス",
+  "name": "臼杵市コミュニティバス",
+  "org": "臼杵市コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.usuki.oita.jp/",
+  "file": "https://data.bodik.jp/dataset/bf767ad7-4651-42f8-a9b1-78874542e046/resource/95513da5-7317-4b97-911a-5df29d387900/download/gtfs11_combus06_usuki.zip"
+ },
+ {
+  "id": "f-臼津交通",
+  "name": "臼津交通",
+  "org": "臼津交通",
+  "license": "CC BY 4.0",
+  "url": "https://www.oitabus.co.jp/",
+  "file": "https://data.bodik.jp/dataset/af52f355-1e78-405c-9d89-9df309bbb30f/resource/76e548c5-617e-4273-81f7-23499ec3aafe/download/gtfs03_kyushinkotsu.zip"
+ },
+ {
+  "id": "f-若桜町営バス",
+  "name": "若桜町営バス",
+  "org": "若桜町営バス",
+  "license": "CC BY-SA 2.1 JP",
+  "url": "https://www.town.wakasa.tottori.jp/kurashi_tetsuzuki/doro_kotsuu/2/2/1116.html",
+  "file": "https://odp-pref-tottori.tori-info.co.jp/bus_data/5.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-豊橋市地域生活バスコミュニティバス",
+  "name": "豊橋市の地域生活バス",
+  "org": "豊橋市の地域生活バス",
+  "license": "CC BY 4.0",
+  "url": "http://www.city.toyohashi.lg.jp/10273.htm",
+  "file": "https://loc.bus-vision.jp/gtfs_v2/toyohashishi/gtfsFeed"
+ },
+ {
+  "id": "f-越前町コミュニティバス~フレンドリー号",
+  "name": "池田町コミュニティバス",
+  "org": "池田町コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.ikeda.fukui.jp/",
+  "file": "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/gtfs_jp_d/fil/gtfs_fukui_ikedacho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-越前町コミュニティバス~フレンドリー号~1",
+  "name": "越前町コミュニティバス",
+  "org": "越前町コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.echizen.fukui.jp/",
+  "file": "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/gtfs_jp_d/fil/gtfs_echizenchou_com.zip"
+ },
+ {
+  "id": "f-越後交通長岡地区",
+  "name": "越後交通",
+  "org": "越後交通",
+  "license": "CC BY 4.0",
+  "url": "http://www.echigo-kotsu.co.jp/",
+  "file": "https://bus-vision.jp/gtfs_v2/nagaoka/gtfsFeed"
+ },
+ {
+  "id": "f-鞆鉄道トモテツバス",
+  "name": "鞆鉄道",
+  "org": "鞆鉄道",
+  "license": "CC BY 4.0",
+  "url": "https://www.tomotetsu.co.jp/?page_id=1288",
+  "file": "https://bus-vision.jp/gtfs_v2/tomotetsubus/gtfsFeed"
+ },
+ {
+  "id": "f-鳥取市~循環バスくる梨ループ麒麟獅子気高循環線絹見線らっちゃんバス",
+  "name": "鳥取市のバス(くる梨など)",
+  "org": "鳥取市のバス(くる梨など)",
+  "license": "CC BY-SA 2.1 JP",
+  "url": "https://www.city.tottori.lg.jp/www/genre/1000000000066/index.html",
+  "file": "https://odp-pref-tottori.tori-info.co.jp/bus_data/3.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "odpt-GunmaBus-AllLines",
+  "name": "群馬バス",
+  "org": "群馬バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.gunbus.co.jp/routebus/",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/GunmaBus/AllLines.zip?date=current"
+ },
+ {
+  "id": "odpt-HigashiMurayamaCity-Alllines",
+  "name": "東村山市グリーンバスほか",
+  "org": "東村山市グリーンバスほか",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.higashimurayama.tokyo.jp/kurashi/sumai/bus/",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/HigashiMurayamaCity/Alllines.zip?date=current"
+ },
+ {
+  "id": "odpt-HigashiyamatoCity-AllLines_CC0",
+  "name": "東大和市ちょこバス",
+  "org": "東大和市ちょこバス",
+  "license": "CC0 1.0",
+  "url": "https://www.city.higashiyamato.lg.jp/kurashi/dorokotsu/1002085/1002091.html",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/HigashiyamatoCity/AllLines_CC0.zip?date=current"
+ },
+ {
+  "id": "odpt-HitachiAutomobileTransportation-AllLines",
+  "name": "日立自動車交通",
+  "org": "日立自動車交通",
+  "license": "CC BY 4.0",
+  "url": "https://www.hitachi-gr.com/b-guru",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/HitachiAutomobileTransportation/AllLines.zip?date=current"
+ },
+ {
+  "id": "odpt-HitachiAutomobileTransportation-Chiyoda_ALLLINES",
+  "name": "日立自動車交通(千代田区 風ぐるま)",
+  "org": "日立自動車交通(千代田区 風ぐるま)",
+  "license": "CC BY 4.0",
+  "url": "https://www.hitachi-gr.com/kazaguruma",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/HitachiAutomobileTransportation/Chiyoda_ALLLINES.zip?date=current"
+ },
+ {
+  "id": "odpt-JoshinHire-AllLines",
+  "name": "上信ハイヤー",
+  "org": "上信ハイヤー",
+  "license": "CC BY 4.0",
+  "url": "https://jh.nolbe.net/buslocation/",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/JoshinHire/AllLines.zip?date=current"
+ },
+ {
+  "id": "odpt-JoshinKankoBus-AllLines",
+  "name": "上信観光バス",
+  "org": "上信観光バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.jkb.co.jp/rosenbus-noriai.html",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/JoshinKankoBus/AllLines.zip?date=current"
+ },
+ {
+  "id": "odpt-KagoshimaCityMaritimeBureau-AllLines",
+  "name": "桜島フェリー",
+  "org": "桜島フェリー",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.kagoshima.lg.jp/sakurajima-ferry/",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/KagoshimaCityMaritimeBureau/AllLines.zip?date=current"
+ },
+ {
+  "id": "odpt-Kan_etsuTransportation-AllLines",
+  "name": "関越交通",
+  "org": "関越交通",
+  "license": "CC BY 4.0",
+  "url": "https://kan-etsu.net/",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/Kan_etsuTransportation/AllLines.zip?date=current"
+ },
+ {
+  "id": "odpt-KeifukuBus-keifuku_rosen",
+  "name": "京福バス",
+  "org": "京福バス",
+  "license": "CC BY 4.0",
+  "url": "https://bus.keifuku.co.jp/",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/KeifukuBus/keifuku_rosen.zip?date=current"
+ },
+ {
+  "id": "odpt-KiyoseCity-KiyoBus",
+  "name": "清瀬市(きよバス)",
+  "org": "清瀬市(きよバス)",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.kiyose.lg.jp/kurashi/sumaidourokoutuu/communitybus/1003943.html",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/KiyoseCity/KiyoBus.zip?date=current"
+ },
+ {
+  "id": "odpt-KokubunjiCity-kokubunji_city_bunbus",
+  "name": "国分寺市ぶんバス",
+  "org": "国分寺市ぶんバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.kokubunji.tokyo.jp/kurashi/koutsuu/bus/index.html",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/KokubunjiCity/kokubunji_city_bunbus.zip?date=current"
+ },
+ {
+  "id": "odpt-MidoriCity-AllLines",
+  "name": "みどり市のバス",
+  "org": "みどり市のバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.midori.gunma.jp/kurashi/1001625/1001730/1002133.html",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/MidoriCity/AllLines.zip?date=current"
+ },
+ {
+  "id": "odpt-NagoyaHousingCityPlanningBureau-NagoyaSRT_AllLines",
+  "name": "名古屋SRT",
+  "org": "名古屋SRT",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/010/123/srt251024bukai_document.pdf",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/NagoyaHousingCityPlanningBureau/NagoyaSRT_AllLines.zip?date=current"
+ },
+ {
+  "id": "odpt-NishitokyoCity-AllLines",
+  "name": "西東京市はなバス",
+  "org": "西東京市はなバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.nishitokyo.lg.jp/kurasi/kotu/hanabus/unkouroot",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/NishitokyoCity/AllLines.zip?date=current"
+ },
+ {
+  "id": "odpt-TakasakiCity-yosiibus",
+  "name": "高崎市よしいバス",
+  "org": "高崎市よしいバス",
+  "license": "CC BY 4.0",
+  "url": "https://yoshii.nolbe.net/buslocation/",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/TakasakiCity/yosiibus.zip?date=current"
+ },
+ {
+  "id": "odpt-TokyoSuginamiCity-GreenSlowMobility",
+  "name": "杉並区グリーンスローモビリティ",
+  "org": "杉並区グリーンスローモビリティ",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.suginami.tokyo.jp/guide/machi/green_slow/index.html",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/TokyoSuginamiCity/GreenSlowMobility.zip?date=current"
+ },
+ {
+  "id": "odpt-UrbanDevelopment_AomoriCity-AllLines",
+  "name": "青森市市民バス",
+  "org": "青森市市民バス",
+  "license": "CC BY 4.0",
+  "url": "http://www.city.aomori.aomori.jp/kurashi_kankyo/koutsuu/1002259/index.html",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/UrbanDevelopment_AomoriCity/AllLines.zip?date=current"
+ },
+ {
+  "id": "f-unobus~alllines~jp",
+  "name": "宇野自動車",
+  "org": "宇野自動車",
+  "license": "CC0 1.0",
+  "url": "http://www.unobus.co.jp/",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/UnoBus/AllLines.zip?date=current"
+ },
+ {
+  "id": "f-おのみちバス20250924",
+  "name": "おのみちバス",
+  "org": "おのみちバス",
+  "license": "CC0 1.0",
+  "url": "https://onomichibus.jp/",
+  "file": "https://ajt-mobusta-gtfs.mcapps.jp/static/53/current_data.zip"
+ },
+ {
+  "id": "nagoya",
+  "name": "名古屋市バス",
+  "org": "名古屋市バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.kotsu.city.nagoya.jp/",
+  "file": "https://data.bodik.jp/dataset/c5794008-8053-42ab-99b9-ee7f6fdf9a9e/resource/125a1d12-7df6-489c-abde-911856e05d1b/download/20260328_bus-gtfs-jp.zip",
+  "page": "https://data.bodik.jp/api/3/action/package_show?id=c5794008-8053-42ab-99b9-ee7f6fdf9a9e",
+  "match": "https://data\\.bodik\\.jp/[^\"]*/\\d{8}_bus-gtfs-jp\\.zip"
+ },
+ {
+  "id": "tokachi",
+  "name": "十勝バス",
+  "org": "十勝バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.tokachibus.jp/",
+  "file": "https://www.tokachibus.jp/download/20261013GTFS-dia.zip",
+  "page": "https://www.tokachibus.jp/rosenbus/opendata/",
+  "match": "[^\"]*/\\d{8}GTFS-dia\\.zip"
+ },
+ {
+  "id": "tokachi-air",
+  "name": "十勝バス(空港連絡)",
+  "org": "十勝バス(空港連絡)",
+  "license": "CC BY 4.0",
+  "url": "https://www.tokachibus.jp/",
+  "file": "https://www.tokachibus.jp/download/20261201GTFS-airport.zip",
+  "page": "https://www.tokachibus.jp/rosenbus/opendata/",
+  "match": "[^\"]*/\\d{8}GTFS-airport\\.zip"
+ },
+ {
+  "id": "saga",
+  "name": "佐賀市営バス、昭和バス、祐徳バス",
+  "org": "佐賀市営バス、昭和バス、祐徳バス",
+  "license": "CC BY 4.0",
+  "url": "http://www.bus.saga.saga.jp/",
+  "file": "http://opendata.sagabus.info/saga-current.zip"
+ },
+ {
+  "id": "ottop-5000020473600",
+  "name": "フェリーいぜな尚円",
+  "org": "フェリーいぜな尚円",
+  "license": "CC BY 4.0",
+  "url": "https://vill.izena.okinawa.jp/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/5000020473600\\b"
+ },
+ {
+  "id": "ottop-4360001000835",
+  "name": "久米商船",
+  "org": "久米商船",
+  "license": "CC BY 4.0",
+  "url": "http://www.kumeline.com/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/4360001000835\\b"
+ },
+ {
+  "id": "ottop-6360002013009",
+  "name": "神谷観光",
+  "org": "神谷観光",
+  "license": "CC BY 4.0",
+  "url": "http://tsuken.shimatabi.jp/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/6360002013009\\b"
+ },
+ {
+  "id": "ottop-9360001013023",
+  "name": "東バス(石垣島)",
+  "org": "東バス(石垣島)",
+  "license": "CC BY 4.0",
+  "url": "http://www.azumabus.co.jp",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/9360001013023\\b"
+ },
+ {
+  "id": "ottop-4360002020964",
+  "name": "安栄観光",
+  "org": "安栄観光",
+  "license": "CC BY 4.0",
+  "url": "http://www.aneikankou.co.jp",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/4360002020964\\b"
+ },
+ {
+  "id": "ottop-2360001000457",
+  "name": "沖縄バス",
+  "org": "沖縄バス",
+  "license": "CC BY 4.0",
+  "url": "http://okinawabus.com/wp/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/2360001000457\\b"
+ },
+ {
+  "id": "ottop-8360003004772",
+  "name": "水納海運",
+  "org": "水納海運",
+  "license": "CC BY 4.0",
+  "url": "http://www7b.biglobe.ne.jp/~minna/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/8360003004772\\b"
+ },
+ {
+  "id": "ottop-7360003005301",
+  "name": "宮古協栄バス",
+  "org": "宮古協栄バス",
+  "license": "CC BY 4.0",
+  "url": "https://385kyoei.com",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/7360003005301\\b"
+ },
+ {
+  "id": "ottop-5360003005096",
+  "name": "福山海運",
+  "org": "福山海運",
+  "license": "CC BY 4.0",
+  "url": "https://www.yonakuni-ferry.com/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/5360003005096\\b"
+ },
+ {
+  "id": "ottop-2360003005256",
+  "name": "多良間海運",
+  "org": "多良間海運",
+  "license": "CC BY 4.0",
+  "url": "http://www.taramakaiun.com",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/2360003005256\\b"
+ },
+ {
+  "id": "ottop-9360001013238",
+  "name": "由布島の水牛車",
+  "org": "由布島の水牛車",
+  "license": "CC BY 4.0",
+  "url": "https://yubujima.com/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/9360001013238\\b"
+ },
+ {
+  "id": "ottop-5360001014132",
+  "name": "八千代バス・タクシー",
+  "org": "八千代バス・タクシー",
+  "license": "CC BY 4.0",
+  "url": "http://yachiyo-bus-taxi.jp/index.html",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/5360001014132\\b"
+ },
+ {
+  "id": "ottop-4000020473758",
+  "name": "多良間村有償バス",
+  "org": "多良間村有償バス",
+  "license": "CC BY 4.0",
+  "url": "http://www.vill.tarama.okinawa.jp/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/4000020473758\\b"
+ },
+ {
+  "id": "ottop-4360002021665",
+  "name": "竹富島交通",
+  "org": "竹富島交通",
+  "license": "CC BY 4.0",
+  "url": "https://takekou.info/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/4360002021665\\b"
+ },
+ {
+  "id": "ottop-3000020472158",
+  "name": "南城市Nバス",
+  "org": "南城市Nバス",
+  "license": "CC BY 4.0",
+  "url": "https://nbus-nanjo.jp/timetable/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/3000020472158\\b"
+ },
+ {
+  "id": "ottop-5000020473014",
+  "name": "国頭村営バス",
+  "org": "国頭村営バス",
+  "license": "CC BY 4.0",
+  "url": "http://www.vill.kunigami.okinawa.jp/access/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/5000020473014\\b"
+ },
+ {
+  "id": "ottop-4000020473618",
+  "name": "久米島町営バス",
+  "org": "久米島町営バス",
+  "license": "CC BY 4.0",
+  "url": "http://www.town.kumejima.okinawa.jp/docs/bus/timeline.html",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/4000020473618\\b"
+ },
+ {
+  "id": "ottop-2000020473537",
+  "name": "フェリーとかしき",
+  "org": "フェリーとかしき",
+  "license": "CC BY 4.0",
+  "url": "http://www.vill.tokashiki.okinawa.jp/ferry",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/2000020473537\\b"
+ },
+ {
+  "id": "ottop-5000020473286",
+  "name": "中城村 護佐丸バス",
+  "org": "中城村 護佐丸バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.vill.nakagusuku.okinawa.jp/detail.jsp?id=64245&menuid=13292&funcid=1",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/5000020473286\\b"
+ },
+ {
+  "id": "ottop-1360003002626",
+  "name": "とかしき観光バス",
+  "org": "とかしき観光バス",
+  "license": "CC BY 4.0",
+  "url": "http://www.tokashikibus.jp",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/1360003002626\\b"
+ },
+ {
+  "id": "ottop-9340001004024",
+  "name": "マリックスライン",
+  "org": "マリックスライン",
+  "license": "CC BY 4.0",
+  "url": "http://www.marixline.com/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/9340001004024\\b"
+ },
+ {
+  "id": "ottop-1000020472093",
+  "name": "名護市コミュニティバス(なご丸)",
+  "org": "名護市コミュニティバス(なご丸)",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.nago.okinawa.jp/soshiki/kikaku/seisakusuishin/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/1000020472093\\b"
+ },
+ {
+  "id": "ottop-9000020473596",
+  "name": "フェリーいへや、伊平屋村のバス",
+  "org": "フェリーいへや、伊平屋村のバス",
+  "license": "CC BY 4.0",
+  "url": "http://www.vill.iheya.okinawa.jp/index.jsp",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/9000020473596\\b"
+ },
+ {
+  "id": "ottop-1360001007585",
+  "name": "平安座総合開発",
+  "org": "平安座総合開発",
+  "license": "CC BY 4.0",
+  "url": "http://www.henza-sk.com",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/1360001007585\\b"
+ },
+ {
+  "id": "ottop-7360001012745",
+  "name": "中央交通(宮古島)",
+  "org": "中央交通(宮古島)",
+  "license": "CC BY 4.0",
+  "url": "http://ck-okinawa.com",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/7360001012745\\b"
+ },
+ {
+  "id": "ottop-2360001013046",
+  "name": "西表島交通",
+  "org": "西表島交通",
+  "license": "CC BY 4.0",
+  "url": "https://iriomote.com/top/routebus/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/2360001013046\\b"
+ },
+ {
+  "id": "ottop-6360001013190",
+  "name": "八重山観光フェリー",
+  "org": "八重山観光フェリー",
+  "license": "CC BY 4.0",
+  "url": "https://www.yaeyama.co.jp/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/6360001013190\\b"
+ },
+ {
+  "id": "ottop-1360003005018",
+  "name": "浦内川観光",
+  "org": "浦内川観光",
+  "license": "CC BY 4.0",
+  "url": "http://www.urauchigawa.com",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/1360003005018\\b"
+ },
+ {
+  "id": "ottop-2360003002575",
+  "name": "久高海運",
+  "org": "久高海運",
+  "license": "CC BY 4.0",
+  "url": "https://kudakakaiun.jimdo.com/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/2360003002575\\b"
+ },
+ {
+  "id": "ottop-9360003005217",
+  "name": "共和バス",
+  "org": "共和バス",
+  "license": "CC BY 4.0",
+  "url": "https://kyowabus.studio.site/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/9360003005217\\b"
+ },
+ {
+  "id": "ottop-6360003005178",
+  "name": "大神海運",
+  "org": "大神海運",
+  "license": "CC BY 4.0",
+  "url": "http://oogamikaiun.com/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/6360003005178\\b"
+ },
+ {
+  "id": "ottop-1360002020959",
+  "name": "船浮海運",
+  "org": "船浮海運",
+  "license": "CC BY 4.0",
+  "url": "https://funaukikaiun.wixsite.com/top-jp",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/1360002020959\\b"
+ },
+ {
+  "id": "ottop-2360001015810",
+  "name": "東陽バス",
+  "org": "東陽バス",
+  "license": "CC BY 4.0",
+  "url": "https://toyo-bus.com/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/2360001015810\\b"
+ },
+ {
+  "id": "ottop-7000020473821",
+  "name": "与那国町生活路線バス",
+  "org": "与那国町生活路線バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.yonaguni.okinawa.jp",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/7000020473821\\b"
+ },
+ {
+  "id": "ottop-7000020473243",
+  "name": "読谷村 鳳バス",
+  "org": "読谷村 鳳バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.vill.yomitan.okinawa.jp/soshiki/seikatsukankyo/gyomu/doro_kotsu/index.html",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/7000020473243\\b"
+ },
+ {
+  "id": "ottop-5000020472115",
+  "name": "沖縄市循環バス",
+  "org": "沖縄市循環バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.okinawa.okinawa.jp/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/5000020472115\\b"
+ },
+ {
+  "id": "ottop-2000020473545",
+  "name": "フェリーざまみ、座間味村営バス",
+  "org": "フェリーざまみ、座間味村営バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.vill.zamami.okinawa.jp/info/trans.html",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/2000020473545\\b"
+ },
+ {
+  "id": "ottop-7360001012407",
+  "name": "伊江島観光バス",
+  "org": "伊江島観光バス",
+  "license": "CC BY 4.0",
+  "url": "https://iejima-bus.com/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/7360001012407\\b"
+ },
+ {
+  "id": "ottop-4000020473031",
+  "name": "東村コミュニティバス",
+  "org": "東村コミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.vill.higashi.okinawa.jp/soshikikarasagasu/somuzaiseika/gyomuannai/11/468.html",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/4000020473031\\b"
+ },
+ {
+  "id": "ottop-2000020473553",
+  "name": "フェリー粟国、粟国村のバス",
+  "org": "フェリー粟国、粟国村のバス",
+  "license": "CC BY 4.0",
+  "url": "http://www.aguni-archive.jp/access/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/2000020473553\\b"
+ },
+ {
+  "id": "ottop-5000020472107",
+  "name": "糸満市いとちゃんmini",
+  "org": "糸満市いとちゃんmini",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.itoman.lg.jp/kankou-navi/docs-kankou/2018030600013/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/5000020472107\\b"
+ },
+ {
+  "id": "ottop-5340001010554",
+  "name": "マルエーフェリー",
+  "org": "マルエーフェリー",
+  "license": "CC BY 4.0",
+  "url": "https://www.aline-ferry.com/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/5340001010554\\b"
+ },
+ {
+  "id": "ottop-360005005779",
+  "name": "沖縄エアポートシャトル",
+  "org": "沖縄エアポートシャトル",
+  "license": "CC BY 4.0",
+  "url": "https://www.okinawa-shuttle.co.jp/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/360005005779\\b"
+ },
+ {
+  "id": "ottop-7011501003070",
+  "name": "東京バス(沖縄)",
+  "org": "東京バス(沖縄)",
+  "license": "CC BY 4.0",
+  "url": "http://www.tokyobus.jp/okinawa/",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/7011501003070\\b"
+ },
+ {
+  "id": "ottop-5000020472131",
+  "name": "うるま市のコミュニティバス",
+  "org": "うるま市のコミュニティバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.uruma.lg.jp/sp/town/132/22004/6781",
+  "file": "",
+  "by": "OTTOP公開",
+  "page": "https://www.ottop.org/gtfs-opendata",
+  "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/5000020472131\\b"
+ },
+ {
+  "id": "hoda-c84abf64",
+  "name": "網走バス",
+  "org": "網走バス",
+  "license": "CC BY 4.0",
+  "url": "http://www.abashiribus.com",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/c84abf64-f7ba-4d22-8cc1-acac7adbdc6f/download/abashiri_bus.zip"
+ },
+ {
+  "id": "odpt-HitachiAutomobileTransportation-KitaAllLines",
+  "name": "北区コミュニティバス(Kバス)",
+  "org": "北区コミュニティバス(Kバス)",
+  "license": "CC BY 4.0",
+  "url": "https://www.hitachi-gr.com/k-bus",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/HitachiAutomobileTransportation/KitaAllLines.zip?date=current"
+ },
+ {
+  "id": "odpt-MiyakeVill-AllLine",
+  "name": "三宅村営バス",
+  "org": "三宅村営バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.vill.miyake.tokyo.jp/kurashi/seikatsu_kankyou/koutsuu/bus.html",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/MiyakeVill/AllLine.zip?date=current"
+ },
+ {
+  "id": "odpt-SendaiMunicipal-bus_realtime_information",
+  "name": "仙台市バス",
+  "org": "仙台市バス",
+  "license": "CC BY 4.0",
+  "url": "https://www.kotsu.city.sendai.jp/bus/index.html",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/SendaiMunicipal/bus_realtime_information.zip?date=current"
+ }
+]
