@@ -1,0 +1,2599 @@
+たから屋	0y25515srr	7	cd
+タカラ屋	0w6ql0xnem	1f	16
+タカラ屋	0whrz108dr	3x	r5
+酒蔵 たから屋	0w6pe13mil	1m	1da
+たから屋グループ	0wmna109j8	5j	r8
+たから屋商店	0xf8x16250	4a	10c
+タカラ屋家具	0whrn108dp	4a	r5
+吉岡温泉 たから屋旅館	0x6rw0ua77	1t	1f8
+たから屋本店	0wk3j10atp	7	rf
+たから屋酒店	0w1760wfkr	5f	2f
+たから屋食堂	0r73x0nrje	8	yh
+宮地タカラ屋食料品店	0un4z0sa4e	5i	p6
+たから 岐阜本店	0wzfw0zwri	7	lx
+GAMEタカラ島	0x1ba10jod	2j	ll
+たから島	0tprp0n2xy	7	127
+アミューズメントパーク タカラ島	0xgd20wbrq	2j	x
+タカラ島	0wkru10ix5	2j	rq
+タカラ島	0xqnt12fa7	2j	1b2
+タカラ島	0yqkk17hlf	5i	182
+タカラ島 亀岡店	0w5j80xfxe	2j	v
+タカラ島大間々店	0z6je15bsg	2j	16a
+タカラ島 新村上店	131w615rz0	2j	tg
+タカラ工業	0xkxd16c1o	4a	v3
+タカラ工業所	1f1ah1c296	2t	65
+たから幼稚園	0rx0r0mdyj	49	12k
+たから幼稚園	0tv360s1mq	49	qw
+たから幼稚園	0uft00wixq	49	au
+たから幼稚園	0x3up10gwj	49	mc
+たから幼稚園	0xmyk166nb	49	u1
+たから幼稚園	0xn8l160ny	49	ur
+たから幼稚園	0y4an16ha1	49	cq
+たから幼稚園	0z90j14tz8	49	16g
+たから幼稚園	0zafd172zr	49	vy
+たから幼稚園	11aar17odm	49	15f
+やまだ たから店	0tsii0whj9	5i	ay
+たから庵	0ots20miah	1o	1gd
+タカラ建設	0vanb0xc3r	3d	ei
+タカラ建設	0vh5l0x92e	4a	eb
+たから弥吹田店	0vn4j0x9xy	3h	e0
+たから弥奈良店	0vh490xvay	55	gb
+たから弥姫路広畑店	0vppe0vdek	28	2r
+たから弥 社店	0vyu00w2dv	55	2m
+たから弥 福知山店	0wsd90we0n	55	1n
+たから接骨院	0xom516fqf	4f	u7
+タカラ整体	0w5i00zfey	4f	q
+タカラ整体・四日市店	0w2u60zm6c	4f	6
+タカラ整体 川越	0w7ko0zqw3	4f	b
+たから整体院	0x6b8162nu	4f	10t
+たから整骨院	0y5pu15mke	4f	de
+タカラ整骨院	0vcyo0x7yu	4f	eu
+タカラ整骨院	0vg1m0x8wm	4f	eb
+たから木	0ze401863m	7	17v
+タカラ 柳島点	0wgeh140wu	2j	1cj
+タカラ梱包輸送 本社	0vstm117yv	47	sm
+たから歯科	0dbsy0ghzn	4n	xe
+タカラ歯科	0xixg167v0	4n	v7
+目黒西口タカラ歯科	0xih31694y	4n	u8
+たから歯科クリニック	0xbzl166j3	4n	10b
+タカラ歯科クリニック	0xqsb169r8	4n	u5
+タカラ歯科 曳舟クリニック	0xop516h3k	4n	ub
+たから 河東店	0u3x80pbf2	5i	jb
+タカラ治療院	0x9gy162jo	50	10p
+たから泉大津	0v35q0x12z	8	fi
+たから洲 熊取町	0uv440wxge	3	fj
+たから流路工河川公園	0ytle11juj	3g	ml
+タカラ淀屋橋ビル	0vhoh0x869	3n	eb
+たから温泉	0sach0nxmj	1v	dg
+たから温泉	10dso11qxs	3z	iy
+たから湯	0yaf714wey	50	d1
+たから湯	0zs4y10wt7	4s	iv
+たから湯	10ji810csg	50	zd
+たから湯	1e0201itcw	50	6p
+タカラ湯	0xrqi16fc3	4s	vj
+人情酒場 たから湯	134fq17lqv	1j	k1
+タカラ牧場	1cs96190rw	5i	51
+タカラ理容室	0vpz40w43g	50	2e
+新タカラ理容所	0xko915jyv	50	up
+タカラ産商	0vhp40x9b8	4a	ee
+たから産婦人科	0dabp0gj4i	2h	xe
+タカラ産業	0w9qn0u39i	4a	n1
+タカラ産業	0xn8i16elq	28	u7
+タカラ直線工業所	0viar0xin5	3d	ea
+たから石	0v09c0zu5v	40	2
+タカラ石油 古渡SS	0wgxw107w9	2e	r5
+タカラ第三ビル	0xo3h16e0z	3n	u7
+たから第六天	0xmqj166o8	40	u1
+タカラ米穀 本社	13cnc18rnj	5i	hk
+タカラ総合事務機	0xjku16514	4a	tz
+たから美容室	0u3wv0pdea	50	jb
+たから美容室	0weuz1075e	50	rh
+たから美容室	145oc16ipn	50	ko
+タカラ美容室	0vbcz0xak3	50	ek
+タカラ美容室	0vhzz0x7ww	50	ee
+タカラ美容室	0vp2z0w6fe	50	2e
+タカラ美容室	0vs6d0xk12	50	fb
+タカラ美容室	0wf5y10pe3	50	sq
+タカラ美容室	0x1w517h9s	50	a8
+タカラ美容室	0x8mu0ui5x	50	1f8
+たから自動車	0t4b20mi60	59	13v
+タカラ自動車	102gn11cjx	59	j5
+たから舟	0vgon10gaq	7	r4
+たから舟	0xe4u164xi	3	107
+たから船	0rh580mxnl	7	yt
+たから茶屋	0x31x162jm	1c	10k
+たから荘	0viaa0xa1h	2n	ew
+たから荘	0xqbz16bhi	37	vi
+たから荘	1285e17txk	3z	15b
+たから荘	1377w18pzi	37	h7
+たから菓子店	0xrcj16fvn	5i	vj
+たから薬局	0t0bg0mf8g	54	12x
+たから薬局	0vh690x8vg	54	eb
+たから薬局	0wute15hck	54	10e
+たから薬局	0xhaj15y59	54	108
+たから薬局	0xiu81663d	54	tz
+たから薬局	0xok616fmv	54	u7
+たから薬局	0xs2t16l9u	54	vf
+たから薬局	0xy1916nss	54	9z
+たから薬局	10o67133wj	54	sw
+タカラ薬局	0t2630mcj2	54	137
+タカラ薬局	0t32l0m4ii	54	13c
+タカラ薬局	0t46f0m7e9	54	13a
+タカラ薬局	0t4kk0mbry	54	138
+タカラ薬局	0t6n60mch9	54	13b
+タカラ薬局	0t6pp0mcll	54	13b
+タカラ薬局	0t7be0mc31	54	13b
+タカラ薬局	0urvy0qpjv	54	p9
+タカラ薬局	0xgf216bu7	54	u8
+タカラ薬局	0xll116few	54	v0
+タカラ薬局	0yoh315nuh	54	d7
+タカラ薬局	11ibz16ped	54	147
+タカラ薬局	1an5p18epc	54	4h
+たから薬局さいたま新都心店	0y221163hq	54	bl
+タカラ薬局トピレック	0xl9416ill	54	v0
+タカラ薬局 ネクサス	0t9kb0md21	54	13b
+たから薬局 みなとみらい店	0x4tf162pm	54	10v
+たから薬局 ユーカリが丘店	0xpju176rw	54	91
+タカラ薬局 一本松調剤薬局	0t9r00n81j	54	13x
+タカラ薬局 七隈	0t1r90m7hx	54	139
+タカラ薬局 上大利	0syx50mgql	54	12l
+たから薬局 上福岡店	0y0om15tev	54	bq
+たから薬局中和泉店	0xj5i15xna	54	v4
+タカラ薬局 仲原	0t5w30mesz	54	12v
+たから薬局 伊勢原店	0x0t015etu	54	zy
+タカラ薬局 伊都	0t3r90lzma	54	13c
+タカラ薬局 伊都東	0t3r80lzs1	54	13c
+たから薬局 入曽店	0xx4515mt3	54	cx
+タカラ薬局 八田	0t85h0mez9	54	13b
+タカラ薬局 内橋	0t6y30mf2b	54	13k
+タカラ薬局 別府	0t3fd0m869	54	139
+たから薬局 北与野店	0y24y161tn	54	bf
+たから薬局北千住店	0xrp616fmk	54	vj
+たから薬局北総店	0xtwp17arr	54	9d
+タカラ薬局 千代	0t5j50mbep	54	138
+タカラ薬局 千早	0t8sp0mcxa	54	13b
+たから薬局 千歳烏山店	0xkwt160jp	54	tz
+タカラ薬局 南庄	0t3gj0m5ye	54	13a
+たから薬局南流山店	0xy1716nrz	54	9z
+タカラ薬局 博多駅前	0t4kb0mbs8	54	138
+タカラ薬局 原	0t3au0m6da	54	13a
+タカラ薬局 原中央	0t2k80m5xx	54	13a
+タカラ薬局原古賀	0siy10mivm	54	124
+たから薬局原山店	0y0bc165nk	54	bm
+たから薬局 向ヶ丘遊園	0xh3m15xpa	54	108
+たから薬局向ヶ丘遊園店	0xh3d15xm9	54	108
+タカラ薬局 向佐野	0sylc0mi9w	54	12m
+たから薬局 城山店	0xerg15dn1	54	116
+たから薬局 大枝店	0y5v016dsk	54	ck
+タカラ薬局 大楠	0t2y20mbl5	54	137
+タカラ薬局大橋	0t2670mcj5	54	137
+タカラ薬局 天神	0t4y80maag	54	136
+タカラ薬局 姪浜	0t3rq0m4uj	54	13c
+タカラ薬局 姪浜駅前	0t41p0m4q8	54	13c
+タカラ薬局 山田	0t18a0mg03	54	12l
+たから薬局 川口店	0xvs316b8i	54	cb
+タカラ薬局 平尾	0t3df0mb8n	54	137
+タカラ薬局 徳洲会病院前	0t12g0me6j	54	12x
+タカラ薬局 志免	0t4ez0mglz	54	12v
+たから薬局成増店	0xtby162m3	54	vc
+タカラ薬局 拾六町店	0t2vd0m40y	54	13c
+タカラ薬局 新宮駅前	0td4p0mdm6	54	12w
+タカラ薬局 春日原北	0t0h70mfwf	54	12x
+たから薬局本厚木店	0x3eu15hu0	54	100
+たから薬局 杉並和田店	0xmmh164pq	54	ur
+たから薬局 東中野店	0xnzu166pt	54	u1
+たから薬局東松山店	0yd9e15l2h	54	co
+タカラ薬局東陽	0xl7816h22	54	v0
+タカラ薬局 橋本	0t1vz0m4in	54	13c
+タカラ薬局 次郎丸	0t1gr0m4ws	54	13a
+たから薬局 江戸川橋店	0xo1t16axg	54	um
+たから薬局浅草店	0xokc16fmb	54	u7
+タカラ薬局 浜の町病院前	0t5180m9zv	54	136
+タカラ薬局 浜の町病院前店	0t5170m9zl	54	136
+たから薬局港南店	0x01u15z8i	54	10q
+たから薬局 狛江和泉店	0xic715yr1	54	v4
+たから薬局狛江店	0xj2715xsa	54	v4
+たから薬局狭山市店	0xzlb15m4t	54	cx
+たから薬局 砧店	0xis51616h	54	tz
+タカラ薬局 福大病院前	0t1d90m7j5	54	139
+タカラ薬局 福大筑紫病院前	0sw8s0mknr	54	13h
+タカラ薬局 福重	0t32b0m4ik	54	13c
+タカラ薬局 箱崎	0t6mv0mch4	54	13b
+たから薬局練馬春日町店	0xrdd1638g	54	vc
+タカラ薬局 舞の里	0tgpf0mhax	54	12d
+タカラ薬局 舞鶴	0t4xd0ma0r	54	136
+タカラ薬局 芝店	0xy37167zf	54	cb
+タカラ薬局 茶山	0t2rt0m7ul	54	139
+タカラ薬局 荒江	0t3410m747	54	13a
+タカラ薬局 薬院	0t3tr0m9zi	54	136
+タカラ薬局 西の丘	0t2xg0m3b7	54	13c
+タカラ薬局 西新	0t47o0m7e6	54	13a
+たから薬局 西調布店	0xk2s15uz4	54	vh
+タカラ薬局 豊洲	0xk8816f5t	54	v0
+タカラ薬局 豊洲店	0xk8816f5v	54	v0
+タカラ薬局 豊浜	0t4ff0m5ok	54	13c
+たから薬局 越谷店	0y6do16ebp	54	d9
+タカラ薬局 那珂	0t3cw0mdd0	54	138
+タカラ薬局 野多目	0t0ww0mci8	54	137
+タカラ薬局 金山	0t2780m7ig	54	139
+タカラ薬局 飯倉	0t29q0m6si	54	139
+タカラ薬局 香春口	0tqov0nbmc	54	128
+タカラ薬局 香椎	0ta2z0mdd2	54	13b
+タカラ薬局 香椎宮前	0t9jo0me9h	54	13b
+たから薬局高幡不動店	0xkew15m0e	54	up
+タカラ薬局 黒崎	0tpmi0n2xy	54	127
+タカラ製靴	0xqvz16fs1	28	vj
+たから診療所	0wcbh109d2	2h	ra
+たから調剤薬局	0wvyw10o0m	54	lq
+タカラ調剤薬局 加瀬沼店	139ms18yze	54	h8
+た・から農産物直売所	0xftv13pnp	48	kq
+た・から農産物直売所	0xfuz13os6	48	kq
+たから通り接骨院	0xovk16h69	4f	ub
+タカラ通商	0v9zc0x7du	47	e6
+タカラ通商	0w2e50xqdl	4b	15
+タカラ重機	138qr17hzi	4a	k1
+たから鍼灸整骨院	0vere0x7yy	4f	eo
+たから鍼灸整骨院	0xkou16cft	4f	v3
+たから鍼灸院	0dbbu0ggyf	4f	xe
+たから長生整骨院	0dalm0gh8w	2n	xe
+たから長生整骨院 トレーニング.治療メンテナンス	0dalj0gh8t	4f	xe
+タカラ防災用品	0xol216by3	3d	ul
+宝徳院 たから陵苑	0xpcy16h1k	4c	ub
+タカラ電器	0yxdv15hvf	3y	16l
+タカラ静岡出張所	0w1ur13gq8	5i	1dc
+タカラ食品	0tuz00vdh5	1o	qb
+タカラ食品工業	0x8d71793i	5i	9m
+タカラ食品工業	0xels167wv	47	ue
+タカラ食品 東京工場	0xyc416ia1	5i	by
+タカラ食器	0vjwp0x771	4a	ep
+たから食堂	0p5ri0muqa	8	1ft
+たから食堂	0sblz0lpe2	8	21
+たから食堂	0vl4e0xe5r	5j	ft
+たから食堂	0xgv6167z9	8	u8
+タカラ食堂	0rgy60n19e	8	ys
+タカラ食堂	0zdge12a57	8	19n
+たから餅	0x4pj0rzs0	5i	oj
+たから餅老舗	0w5vr0xqul	7	12
+タカラ鮮魚店本店	0wyap17n71	5i	8z
+タカリ	0x9vr167u5	17	10a
+たかりあるうどん	0tswl0nfww	1	12c
+タカ・リセントホーム	1dcyz19vuo	4a	6j
+タカリバンチャガル	0xnds16i06	17	v0
+タカリバンチャガル	0xor816k6y	1o	vf
+チュロ タカリバンチャガル	0xacn166vw	1o	10b
+タカレイパーク	0yzgm14qto	5k	178
+たかレディースクリニック	0vyfh10sdo	2h	rr
+たかれん	0we1i0ypu5	55	xm
+タカロク	1343118tlt	5f	h6
+寺田タカロン	0w4iy10n36	55	ro
+高和	0vliw0w6ft	31	3c	たかわ
+たかわし整骨院	0v87y0xe0p	4f	fm
+高和橋	0vlgc0w6ef	31	3c	たかわばし
+タカワ精密	11sqq18vn3	47	14a
+たかゑ	0vf4d0w4ni	1o	30
+隠屋 たかを	0vs7l0vhpc	1j	2r
+たかをや	0sdh50ovlm	7	dk
+鮨 たかん	1ar4718hff	3	4h
+たかんだ	0zg050zs8s	o	zu
+タカンナ	0ui760wiup	55	au
+タカンナ	0xlht15ni5	4a	ua
+デンタルクリニック タカンナ	0w5rp0xs0a	4n	12
+タカンボウ山	0z2mg1042c	45	iu
+たかん家のラーメン	0w6mc0zpkm	n	b
+タ・カーヴ	0z3ck17vvr	1k	17y
+麺食堂 たか丘	12t2k15ogf	8	tg
+ニューライフフジ たか丘店	0vnya11cmw	5i	sp
+たか丸	0w34u149ak	2t	1cu
+たか丸	0xm2y16wza	1j	a5
+たか丸くん	185qt17v0t	4c	1br
+たか丸食堂	0w3ds14x8b	8	1cc
+たか乃	0rqln0lb0q	7	18m
+中華蕎麦 たか乃	0xnwn1634b	0	ur
+天麩羅 たか乃	0zsty10w7u	a	iv
+たか乃家	0sl700n5la	1k	11y
+たか久	0vk7w11yw1	7	1cv
+たか久	14irl16jvm	5f	ki
+天坐 たか久	0p81s0n1yh	3	1gc
+たか久たか久総本店	18k8e18h9v	7	1c5
+たか久 ねぶたの國たか久	18n0318hcl	7	1c5
+たか久西バイパス店	18njk18csp	7	1c5
+たか井	12f4y14tn7	7	t7
+たか亭	0wuc315pyq	7	11d
+タカ住設	0xl8t16jt5	4a	uz
+たか信	0x8f815ptm	n	102
+たか倉	0xpv318ny0	1i	ac
+たか六ビル	1342y18tlt	4b	h6
+たか六ビル2	1342w18tlg	4b	h6
+たか兵衛	0vl0r0x9co	1o	em
+たか内科小児科クリニック	0uqoa0wot3	2h	fu
+たか動物病院	0ri2w0lehi	3k	18y
+タカ化成 秦野営業所	0wyuk156og	47	118
+たか升	0qsxh0mqvd	7	y3
+田舎料理 たか原	0vfea0wfm6	d	3e
+鮨割烹 たか友	0w6n613le0	3	1da
+和膳 たか吉	0y9x615l7h	7	co
+居酒家 たか吉	0x9nm175f8	7	9m
+たか味安曇川本店	0wuvy0ycbh	o	xy
+たか和 本店	0vn9t0ww3a	7	3j
+タカ商	0zluq12zyf	5i	1at
+九州タカ商	0pzmy0ofgr	59	ik
+タカ商フーズミーティング	0zhvv12vtt	4a	1at
+タカ商フーズミーティング	0zi5012w8e	5i	1at
+タカ商会	0xj4l167x9	36	v7
+菊地タカ商店	1525619e6s	4a	nq
+たか喜	0y0zi10vx3	3	lh
+たか嘉	0x0yw0zwg2	7	lx
+たか坂	0xo3415ytd	7	uy
+バー たか坂	0xlg316d7e	1k	u0
+串かつ たか坊	0vhzn0x7su	1o	ee
+居酒屋 たか坊	0vmzy0xa1b	1j	e0
+たか城	10hok18t5i	n	13y
+たか天	1bwic1924x	7	5e
+たか子	0zw6u161ro	1k	vw
+たか子クリニック	0xk2v1685x	2h	v2
+たか家	0rgpa0n31y	1k	ys
+たか家	0t4920m7fy	7	13a
+たか家	0w19m0xr1s	o	13
+食菜鮮魚 たか家	0dkhl0elb7	4	wf
+たか富	12en4173hc	n	ke
+たか寿司	0sr7t0lfaa	3	1y
+たか寿司	0y8nh16j83	3	ab
+たか寿司	0znr612zc9	3	1at
+こりょうり たか屋	0w4kh0xrwj	7	11
+たか屋	0e3w50h41u	l	wr
+たか屋	0vkvs0zdwv	5e	l
+たか屋	0vso10vflo	4a	2r
+たか屋	0vswy0vfe8	5i	2r
+たか屋伊勢酒場	0v1sh0ztim	1j	2
+たか屋大塚店	0pjzy0oevl	1o	i7
+たか屋津駅西口店	0vkvu0zdws	4a	l
+たか屋福津本店	0thg40mi0a	7	13e
+たか屋鎌田店	0v9f50zg7z	4a	j
+遊食酒房 たか屋 鎌田店	0v9ey0zg8a	5e	j
+たか屋魚町店	0vsfi0vhbn	5i	2r
+たか山	0wlib141iy	1k	1cj
+たか山	0xgss174sb	8	96
+たか山	0xh29174jl	8	96
+たか山	0ynny15w2r	3	d3
+たか山	1dqdq18zzq	1o	5i
+蕎麦切り たか山	11azh18yfu	0	14h
+鮨 たか山	0tnov0rd8m	3	qs
+炉ばた たか 山直中店	0uyba0x318	7	f5
+たか島	0xjhe161nk	7	tz
+たか嶋	0wbq214f4f	3	1cu
+どりーみんぐくいーん・たか工房	0xsxf169os	28	u5
+どりーみんぐくいーん・たか工房	0xtj5169ia	28	u5
+タカ工芸社	120p617to5	4a	15b
+タカ工芸社	122vy17v8s	55	15b
+たか幸食堂	0zcq314qkp	8	16x
+たか庄	0xnio16dvk	4a	u6
+たか庄ビル	0xnip16dvg	4b	u6
+たか庄肉店	0yuqw12jrz	5i	1ab
+たか庵	0tj780mzxc	7	127
+たか彦	0tqev0rc45	3	qs
+たか徳	0y9pu16g49	7	ck
+たか志	0wuu015khm	12	11b
+吟醸そば たか志	0xlm415t3g	0	uj
+和房 たか志	1368q18q5p	7	h7
+居酒屋 たか志	0vf0i0xa7g	1j	eh
+麺家 たか志	14lt519drs	7	nh
+たか扇	0ptrg0oiem	3	i7
+たか接骨院	0wh3h10gzl	4f	rb
+たか接骨院	0y56716mv4	50	ab
+たか接骨院	0yees1685i	4f	c5
+たか整体院	0xxau16p1h	4f	9v
+たか整体院	1867a19hxq	4f	1bk
+たか整骨院	0t18b0m4zu	4f	13a
+たか整骨院	0vapc0thn3	4f	mo
+たか整骨院	0vfne122wf	4f	1cv
+たか整骨院	0vtcf0vfpe	4f	2r
+たか整骨院	0xde61694j	4f	ue
+炉天酒 たか春	0v1ng0snos	7	po
+大タカ時計眼鏡店	0vo1b12l41	4y	1cp
+たか月	0vhsn0wk0e	7	36
+たか月	0vsf40vhgu	1k	2r
+WASHOKU たか木	0pjf30oh89	1o	i7
+たか木	0tdqv0x08x	1k	b7
+たか木	0wd2614f6e	1o	1cu
+たか木	0x0t60ywm0	o	xx
+たか木	0zj790zovg	7	zu
+蕎楽 たか木	0xv1j16tx9	7	9v
+たか木 京料理芦屋	0vl4a0wt53	5j	3i
+芦屋 たか木好日	0vl1v0wt1j	1o	3i
+たか村	0xuav1653r	1j	uv
+たか松	13c6b17nes	7	jx
+たか松	13cnz17ocy	5j	jx
+焼肉冷麺 たか松	0vklt0wyfi	o	3j
+焼肉割烹 たか松	0vehe0x913	o	eh
+麺匠 たか松	0w4az0xrw5	n	11
+麺匠 たか松	0xlso16e0s	7	u0
+麺匠 たか松 Kawaramachi	0w5un0xsr1	7	12
+麺匠 たか松 京都本店	0w5vx0xs45	5j	12
+たか松食堂	0tfpr0wyw3	8	b7
+たか柳	0wo53107hb	1h	r2
+多賀城やきとりタカ櫻	137371916a	p	hd
+たか橋	0vc6g0x98a	7	ex
+たか橋	0vpmp0xa53	5i	e0
+たか橋	0x0t81036s	1o	lm
+たか橋	0xrur16lkl	50	vf
+たか橋	11ebo14ekk	1k	tr
+中華蕎麦 たか橋	0yz1j16g9h	0	vu
+中華蕎麦 たか橋	1186k13sle	2y	th
+季肴房 たか橋	12a2514m7e	7	td
+料亭 たか橋	0yy2b0yysn	c	zg
+焼肉 たか橋	0vs6j0x7sh	o	fl
+焼肉割烹 たか橋	0xkbf169pq	o	v3
+生鮮専門店 たか橋	0vryf0x5vd	5i	fl
+蕎麦手打ち たか橋	0w5540xsev	0	11
+たか橋建具	1dnd619swb	4a	6b
+たか歯科	0xi8q13qae	4n	l5
+たか歯科クリニック	0syip0mfrn	4n	12x
+たか歯科クリニック	0yuba14vdj	4n	173
+たか歯科クリニック	1dhhs19loy	4n	6i
+たか歯科ファミリークリニック	0yhgh1751y	4n	17b
+たか歯科医院	0vi9d0tsn7	4n	mv
+タカ歯科医院	0vjog121y2	4n	1cv
+たか歯科・小児歯科	0wnyd10027	4n	sf
+浪花うどん たか水	0vjd10x8ty	1	ee
+たか沖	0w5s40xshp	1j	12
+タカ治療室	0y6j8163im	50	bo
+タカ治療室(鍼灸院)	0y6j3163ig	50	bo
+タカ沼	19o8x19vzp	46	1bu
+たか濱	0xev516ab9	1k	ue
+たか清	0xp6o13ku9	7	le
+たか瀬	0vz1k10glu	7	se
+たか瀬	0wied108an	7	r5
+たか瀬	0xfcd1626o	3	10c
+たか瀬	0xorm16fmc	7	u7
+たか瀬	0xpdx159p2	7	tw
+たか瀬	0xpzm1647c	7	vc
+たか炎	0zhr61060g	1k	iu
+たか爺	0wfv7109ld	o	ri
+たか理容室	0a9tx0bc1q	50	wy
+たか理容室	129kx151dg	50	tb
+タカ理容美容	148i419b3k	50	hs
+たか田	0wu0s10q7i	o	lq
+たか田	0x7c30xr9u	5j	11n
+たか田	0xi9c15oa0	7	uc
+たか田	0xnmo16hku	7	v0
+たか田	0xpht160g8	3	vc
+たか田	0yfmh0yqpb	55	11r
+たか田	1d9hi1g9n2	7	8k
+和食 たか田	0xlcm15qqh	7	uj
+貝刺身専門店 たか田	0xbd815ogx	4	v6
+銀座 たか田	0xl4w16cw2	1k	u0
+たか田八祥	0x1zn0zx5n	7	lx
+たか田商店大牟田店	0rxnl0mebt	u	12k
+たか田商店大牟田店	0rztb0mfgq	u	12k
+タカ畳店	0vuer0xhv8	4a	fv
+たか福	0vozc1249z	12	1cx
+瀬戸内料理 たか福	0uujm0qps5	3	p7
+たか福名古屋Jrセントラルタワーズ	0wioi106or	7	r7
+たか穂米穀	0vbln0xdzc	5i	dy
+タカ窓業	0vgxy0xibo	4a	f9
+たか笑	0vtd40xo25	1k	fb
+タカ精工	0veeu0xbwk	3n	er
+たか美	0u5ny0v6re	1o	pz
+たか美宅配センター	0sjz30m3yu	1a	1w
+たか美容室	0sz150szkj	50	1eo
+たか美容室	0vmyf0zdpe	50	l
+たか美容室	0vvng0xtgi	50	1j
+タカ 美容室	0w1zd0xno5	50	1f
+タカ美容室	0tc6w0y9eu	50	az
+タカ美容室	0uxkr0xcll	50	fe
+タカ美容室	0v4wn0x50k	50	e9
+タカ美容室	0vh1c0x5cw	50	en
+タカ美容室	0wj910w7jt	50	2h
+タカ美容室	0xo4n161dk	50	ur
+タカ美容室	13j1919pv6	50	hx
+タカ美容室	18n9518d7l	50	1c5
+たか美寿司	0ytth17zic	3	18c
+たか翔	0t1tl0lvir	7	13l
+食といなり たか翔	0wds90yppu	1o	xm
+食といなり たか翔	0we2u0ypv5	5e	xm
+たか耳鼻咽喉科	0x38915ych	2h	10j
+たか耳鼻咽喉科医院	0w4zt0y4nu	2h	xh
+たか耳鼻科	0x38j15ydz	2h	10j
+たか膳	11mik16qj1	7	147
+たか膳	11n9t16w4h	7	15a
+たか蔵	0xg6f16ayx	o	u8
+たか蔵	0y20917xnw	2c	aj
+タカ薬局	0w1xw13hy9	54	1dc
+たか西亭	168rj173de	7	164
+鮨庵 たか見	1dpmm190ar	3	5i
+タカ見の広場	0yj4a11v1y	3g	1ab
+船木タカ酒店	169by172q9	5i	164
+たか重	0wrkx10chn	7	rp
+たか野	0xkq816ajz	7	v3
+焼鳥九品寺 たか野	0rfjs0myuz	p	yp
+たか鍼灸整骨院	0vpwz0wyhx	4f	2t
+たか鍼灸院	0vp2c0x55v	4f	fq
+たか鍼灸院&美容サロンLa vita.	0sxo00mjhw	4f	13h
+たか陣	0xrb410ch7	1j	mg
+嬉楽酒家 たか陣堺駅前店	0v90q0x5j9	1k	e6
+タカ電設	0va2d0tw75	4b	mw
+タカ食品工業 関東支社	0z6sy16dbn	5i	vx
+タカ食堂	11unp171je	8	148
+タカ飯店	0wizp107e2	12	rk
+たか鮨	0vh9g11w1o	3	1cv
+たか鮨	0z06915pn5	3	w3
+たか鮨	1exkn1bycm	3	65
+たか鮨	1exvq1bykd	3	65
+たか鳥	0vfii0x8ag	5j	eb
+たか鳥	0viqv0x8x0	5e	ee
+備長炭焼鳥 たか鳥	0viky0x86y	p	ee
+たか鳥 お初天神店	0vi7u0x842	7	ee
+たか鳥 なんば座裏店	0vflz0x7y4	1k	eb
+たか鳥三宮駅前店	0vhpy0wk83	7	36
+たか鳥 中山手通店	0vhvb0wk8q	7	36
+たか鳥京橋店	0vi4f0xapg	7	ew
+備長炭焼鳥 たか鳥 十三店	0vjsu0x6lw	p	ep
+たか鳥天王寺店	0ve9h0x92r	7	eh
+たか鳥心斎橋店	0vg2r0x85o	7	eb
+たか鳥 新梅田食道街店	0vij90x7ty	1j	ee
+たか鳥 神戸三宮店	0vhof0wk4z	1j	36
+地鶏専門 たか鳥西梅田店	0vi3d0x7kr	u	ee
+たか鳥 難波千日前店	0vffx0x89c	7	eb
+たか鷹	0w71f0xrer	3	10
+多賀2号公園	0t25d0mbaq	3g	137	たが2ごこえん
+タガイト	0ucfv0wmj7	28	b5
+タガイ フィリピンスナックバー 別府	0sglz0onsf	5e	di
+たがき旅館	0xkft0vn3k	1s	3l
+多賀口	0vrs50xvnr	31	1h	たがぐち
+多賀佐目簡易郵便局	0wlge0z0do	5d	xg	たが さめ かんいゆうびんきょく
+酔処 たがし	1865l17x0v	7	1br
+たがしの ぷちや	136gk18rp7	1i	h7
+タガシラ	0vjvl0x302	4y	2v
+たがしらクリニック	0uvdo0qo5y	2h	pe
+タガシラデンキ	0uyu50sodl	59	po
+たがしらレディースクリニック	0x3mj0rze9	2h	oj
+たがしら歯科医院	0vacr0tpcb	4n	mw
+tekute たがじょう	137em190tn	2o	hd
+多賀城跡	138gg18zhd	3g	hd	たがじょうあと
+多賀城IC	137z918z6l	2b	hd	たがじょういんたーちぇんじ
+多賀城IC	138f118yrq	2b	hd	たがじょういんたーちぇんじ
+たがじょうグリーン歯科	1381u191kz	4n	hd
+多賀城公園	137m2191ho	3g	hd	たがじょうこうえん
+多賀城市文化センター	137nz190r0	3i	hd	たがじょうしぶんかせんたー
+多賀城市役所	137kp190pj	4c	hd	たがじょうしやくしょ
+多賀城消防署	136vq18zfq	4r	hd	たがじょうしょうぼうしょ
+多賀城市立多賀城八幡小学校	1371p18zwo	43	hd	たがじょうしりつ たがじょうやわた しょうがっこう
+多賀城市立第二中学校	1384z18yq0	3a	hd	たがじょうしりつ だいに ちゅうがっこう
+多賀城市立天真小学校	137rp191o4	43	hd	たがじょうしりつ てんしんしょうがっこう
+多賀城セントラルパーク	1384f18zl3	2s	hd	たがじょうせんとらるぱーく
+多賀城高橋郵便局	1379218z2p	5d	hd	たがじょう たかはし ゆうびんきょく
+多賀城明月郵便局	136uj191cs	5d	hd	たがじょう めいげつ ゆうびんきょく
+多賀城郵便局	137l2190pe	5d	hd	たがじょう ゆうびんきょく
+たがじょう動物病院	137lr191pd	3k	hd
+高瀬	0wdr413mos	31	1da	たがせ
+高瀬上	0wdu113moj	31	1da	たがせかみ
+たがた	0w33t13ebw	7	1db
+たがた	0w7if13hjl	7	1db
+たがた	0wa8a13pdx	5f	1da
+在来蕎麦 たがた	0w23i13flm	0	1dc
+田方	0uu5o0qkuu	31	pe	たがた
+田方が丘団地	0uuf70qkoi	31	pe	たがたがおかだんち
+田方東陽台	0uuyd0qkl0	31	pe	たがたとうようだい
+田方東陽台前	0uuyd0qkl1	31	pe	たがたとうようだいまえ
+田方西	0utwp0qkf8	31	pe	たがたにし
+多賀台郵便局	184fb19yiw	5d	1bh	たがだい ゆうびんきょく
+陸前高田のうまいもの たがだ屋	14qnb1ackw	28	ob
+たがねや	0wahw0zs64	1o	k
+たがねや	0waib0zs3r	5i	k
+たがねや	0y729184un	5i	180
+タガの柵	1382418yqy	1a	hd
+タガハウス	0y8df0yoqb	2a	11x
+川平タガバー	09la108v11	4q	x7
+タガプルコ	0sjt00mlw5	o	124
+たがへい	0ur3l0qdt5	5j	pi
+タガマヤ村	13a4e17ew2	21	js
+たがみ	0ou4t0ofki	7	id
+たがみ	0sj490mk9q	1k	124
+たがみ	0tfpx0wywl	4a	b7
+やきとり たがみ	0xo3d16ds7	p	u7
+ベッカライ タガミ	0yybp16frp	1f	vu
+レストラン タガミ	0vx2e0xlxf	w	1i
+田神	0um7d107h4	31	e	たがみ
+田頭	0d8kf0gf0a	31	xd	たがみ
+鮨 たがみ	0t4qx0mav4	3	138
+タガミEX	0z8wx0zd27	3d	zr
+タガミEX	0z9xz0zcxe	4b	zr
+タガミEX	0z9zv0zdev	47	zr
+たがみオーキッド	0ync3164nz	28	bz
+たがみオートサービス	0t11t0mh6a	59	12l
+たがみクリニック	0rsqi0n57q	3l	z5
+田上山	0x93g0yrwm	45	xx	たがみさん
+タガミ・サンビューティー	0xm1j168ek	4a	v2
+タガミ・サンビューティー	0xm7v16848	4a	v2
+タガミサンビューティー三鷹店	0xnm515xfe	4a	ty
+タガミ サンビューティ大宮店	0y38h161pt	4a	bi
+たがみさん家	0ys0w172zw	7	17b
+たがみの里	11vz414ujt	3c	tl
+たがみの里	11w6714ugw	3c	tl
+たがみ写真館	0otb00mkd5	4a	1gd
+たがみ医院	0sgxo0mmy3	2h	124
+真和会 たがみ医院	0sgwn0mmy1	2h	124
+たがみ台保育園	0ospi0mjst	49	1gd
+たがみ小児科	0xmg31607r	2h	ur
+たがみ整骨院	0xk9516kwh	4f	uz
+たがみ文具店	0xs0p16an1	4a	u5
+たがみ書店	0tl2j0ydw0	4k	d
+たがみ歯科クリニック	1390y18riv	4n	h5
+たがみ歯科医院	0r9zp0l77n	4n	190
+たがみ歯科医院	0v6hw0shmo	4n	po
+たがみ耳鼻咽喉科	0y3kf162sx	2h	bi
+タガミ花店 専用駐車場	0viw60xd41	5k	ey
+たがみ調剤薬局	11yqp14vpq	54	tl
+たがみ酒店	0ygli174g2	5f	17b
+たがみ陶苑	0xmos16737	3x	um
+タガミ電機	0xlvw16gye	59	v0
+たがみ食堂 おひるとおやつ	11xmq14uko	8	tl
+たがめ家	134iy18qt0	7	h7
+タガヤ	0vge90x86t	3d	eb
+タガヤ	0y6q8167wn	2e	bj
+中華そば たがや	0xk5m16zii	n	9a
+田ヶ谷	0w83c13hkh	31	1db	たがや
+たがやKids&Familyデンタルクリニック	0wvv50zyjc	4n	r0
+多賀谷町1番	0uhpy0r12j	31	p0	たがやいちばん
+田ヶ谷入口	0w83713hrm	31	1db	たがやいりぐち
+たがやガラス店	0xvwg15xnc	4a	ci
+たがやクリニック	0wf9410kxw	2y	rz
+たがやクリニック	0yli815kc9	2h	cw
+多賀谷町3番	0uhmk0r0rn	31	p0	たがやさんばん
+たがやす	0xm8r16ejo	1f	u0
+タガヤス電化	0vu5e0xfwc	3y	fv
+多賀谷町2番	0uhmi0r0wa	31	p0	たがやにばん
+たがや内科	0vgps0xalo	2h	eb
+中華そば たがや 幕張本郷店	0xl4z16yhu	n	9a
+タガヤ歯科クリニック	0xq5615pyl	4n	ug
+タガヤ美容室	0yy5e154nl	50	16f
+たがや酒店	13pkv18w9b	5f	hf
+たがゆうえん	167ns19c0j	3g	o0
+多賀郵便局	0wmvl0ywlw	5d	xg	たが ゆうびんきょく
+多賀郵便局	0zhca187ys	5d	17v	たが ゆうびんきょく
+田柄高等学校	0xsbg16315	5m	vc	たがらこうとうがっこう
+田烏簡易郵便局	0xatr0xxv1	5d	11n	たがらす かんいゆうびんきょく
+田柄梅林公園	0xroj162v4	3g	vc	たがらばいりんこうえん
+たがら公園	0xsqr163ol	2n	vc
+たがら小料理	0xs3i1639n	1o	vc
+たがら整骨院	0xssf163q7	4f	vc
+たがら眼科	0xs18162ri	4x	vc
+たがら薬局 光が丘店	0xs0j162ss	54	vc
+タガリ屋	0xq90164fv	1o	vc
+タガル	0xjg91685b	3d	v2
+たがわ	0wal20zrel	n	k
+たがわ	0xkjz16cf1	7	v3
+タガワ	0vlch0x7g0	55	ep
+割烹 たがわ	0rjjm0lgw7	c	18y
+割烹 たがわ	0zka40zocq	c	zu
+茶房 たがわ	0uqkl0uamc	1a	1dt
+都らいぶ タガワ	0vu5a0xts4	3y	1h
+タガワアニマルホームドクター	0vjb40xpao	3k	gt
+田川簡易郵便局	1427a16c1o	5d	ko	たがわ かんいゆうびんきょく
+タガワデンタルクリニック	0wjjk109m2	4n	rf
+田川橋	105fq17rzc	4m	158	たがわばし
+タガワビル	0vffa0x8c9	4b	eb
+タガワモータープール	0vfce0xciu	5k	f9
+たがわ内科	0rd880l55b	3l	190
+たがわ・呑と食	0rcl40lb0k	7	190
+タガワ工房	0rij70l5ry	3d	18z
+たがわ整体院	0un400uagf	4f	1dt
+たがわ整形外科	0vs660x8be	2h	e0
+タガワ機工	0xbsa16b9y	4a	ue
+たがわ炭都物語	0t8jn0n6f2	1d	134
+たがわ皮フ科形成外科クリニック	0wvfn15ouq	2h	11d
+たがわ眼科クリニック	0zgmf0zs2f	4x	zu
+たがわ龍泉閣	0z8yt0zgpz	1s	zr
+タガワ電気	0v4rf0xut6	3y	gq
+たが和	0vg5h0xwhe	7	gb
+たが和	0vgpw0xx35	5e	gb
+小料理 たが和	0vgpk0xx91	7	gb
+たが多賀町立多賀中学校	0wd5c0yqh6	3a	xm
+たが屋	0xmlc167xa	5e	um
+たが屋	0zhqo0zqwa	l	zu
+珍竹林 たが店	0zh4j187mz	7	17v
+たが整形外科クリニック	0zj840zpt4	2h	zu
+たが美容室	129so14klk	50	td
+おこのみタキ	0ugq90q785	7	p3
+たき	0xkrw13qr0	7	l7
+たき	136ql17key	7	k1
+ゲストハウス たき	0yevl0ys80	1y	11r
+タキ	0vhup0u4st	1b	mx
+タキ	0wetn10apv	1a	ri
+タキ	0xmnj16enx	2t	u0
+ヘアーサロン タキ	145i418xac	50	hs
+串かつ たき	0wphi0zoc1	o	m5
+洞窟酒庫タキ	0zobx12z7l	1j	1at
+滝合橋	0xjb415j8l	4m	up	たきあいはし
+たきあ胃腸科クリニック	0xr7d16nsf	2h	9n
+おもちゃのタキイ	0w3cq13e09	27	1db
+タキイ	0vq3p0xd2h	53	fo
+タキイ種苗	0w4bf0xrfi	3n	11	タキイ
+時計のタキイ	0v8rh0x7xd	4j	e4
+米のタキイ	0vkgq0xcep	5i	f1
+たきいクリニック	0vqbf135gc	2h	1d0
+タキイ・デンタル・アート	0wl3q0ypxu	4n	xj
+タキイのタネ 湖南種苗園	0w70e0y7pc	4a	xt
+タキイ住設	0vpza0ulbd	4a	mp
+たきい公園	0vkj00xcfx	3g	f1
+たきい旅館	0wnp914vo8	1s	119
+タキイ東京ビル	0xn5116cn6	4b	u6
+たきい歯科クリニック	0qlot0ov50	4n	ie
+たきい歯科医院	0wlqh0yoai	4n	xj
+タネのタキイ 河原町売店	0w5lf0xsru	4a	11
+たきい画廊	0vhnr0x8cg	4a	eb
+たきい畳店	0vn430x6xi	4a	fq
+タキイ研究農場付属園芸専門学校	0w4p00ygrx	41	xo
+タキイ研究農場 附属園芸専門学校	0w4o20ygrz	3u	xo
+タキイ種苗	0w4bf0xrfi	3n	11
+タキイ種苗	134q318ukg	4b	h6
+タキイ種苗 北海道支店	1dfmg19pyk	3d	6a
+タキイ種苗富士見試験農場	0y6aj135ft	4a	19h
+タキイ種苗 東北し	134q018uk2	3d	h6
+タキイ種苗 福岡支店	0t4t90mcjs	4a	138
+たきい耳鼻科クリニック	12dvq14rn2	2h	t7
+タキイ輪店	0w17m13c5e	52	1dc
+タキイ電化センター	0vpwz0w49r	3y	2e
+優会 たきうちクリニック泌尿器科	0vmr70wwvj	2h	3j
+たきうち整形外科スポーツクリニック	1df8h19rat	2h	6a
+たきうら医院	0xiwo15mat	2h	u3
+多気駅前郵便局	0v3yl0zic9	5d	7	たき えきまえ ゆうびんきょく
+たきえビューティーサロン	0x8jd0uhrc	50	1f8
+タキエンタープライズ	134zm18zft	3d	h4
+たきおか	0vfz90u71g	5e	n3
+たきおか	0xiy81602b	3c	tz
+たきおか	0xo3616dux	5e	u7
+タキオカ	0xo7j16dve	1o	u7
+立飲み たきおか	0xo7o16dvv	1j	u7
+たきおか 3号店	0xo6816dx5	1k	u7
+立飲み たきおか 3号店	0x27x15qew	1k	102
+フォトスタジオ タキオカ写真	0vd8k0x8ry	4a	ex
+タキオカ整骨院	0vt3b0xo7c	4f	fb
+たきおか歯科クリニック	0vb440yg2f	4n	5
+たきおか歯科クリニック	0w5bf0xq6r	4n	12
+滝尾郵便局	0wf000u5nu	5d	n1	たきお ゆうびんきょく
+滝尾郵便局	10ci91084m	5d	ze	たきお ゆうびんきょく
+タキオンエネルギー研究会	0xmlj1674p	4a	um
+タキオンシールド	0xmlj1674p	3y	um
+タキオ保養院	0sb680oxx2	2h	dk
+たきかわ	0ws5515827	7	105
+滝川IC	1ei851b20i	2b	7d	たきかわいんたーちぇんじ
+滝川IC	1eiml1b21m	2b	7d	たきかわいんたーちぇんじ
+滝川警察署	1ehmu1ayzk	58	7d	たきかわけいさつしょ
+滝川警察署浦臼駐在所	1e8971art2	58	77	たきかわけいさつしょうらうすちゅうざいしょ
+滝川公園	1eguj1azv4	3g	7o	たきかわこうえん
+滝川公証役場	1ehmn1aywq	3d	7d	たきかわこうしょうやくば
+滝川産経会館	1ehmx1ayx1	4b	7d	たきかわさんけいかいかん
+たきかわ歯科医院	1f8tg1gv9p	4n	5y	たきかわしかいいん
+滝川市民ゴルフ場	1ei9u1awsu	2l	7d	たきかわしみんごるふじょう
+滝川商工会議所	1ehmj1ayx4	3d	7d	たきかわしょうこうかいぎしょ
+滝川消防署 新十津川支署	1eh1q1aw0h	4r	61	たきかわしょうぼうしょ しんとつかわししょ
+たきかわスカイパーク	1egtx1axci	4z	7d
+滝川税務署	1eho61ayy9	3w	7d	たきかわぜいむしょ
+タキカワタイヤ	1doto1914v	47	5i
+滝川地区広域消防組合滝川消防署江竜支署	1envl1b0lv	4r	7d	たきかわちくこういきしょうぼうくみあいたきかわしょうぼうしょこうりゅうししょ
+たきかわの整骨院	1ehq71ayeq	4f	7d
+たきかわの森歯科クリニック	0wgq610czs	4n	re
+第2 タキカワ パーキング	1dfn219rjo	5k	6a
+タキカワビル	0xmo2166wi	3n	um
+滝川保健所	1ehom1az4q	3w	7d	たきかわほけんじょ
+滝川郵便局	1ehrw1ayrl	5d	7d	たきかわゆうびんきょく
+滝川労働基準監督署	1ehnk1az8l	3w	7d	たきかわろうどうきじゅんかんとくしょ
+北海道中央バス 滝川営業所	1eh5w1ayup	3b	7d	たきかわ号
+たきかわ循環器内科クリニック	0vmet0wzj9	2h	2v
+タキカワ整形外科クリニック	0vne411afr	2h	sp
+たきかわ文化センター	1eh851az1s	3h	7d
+たきかわ歯科医院	0pfyp0md45	4n	1fa
+たきかわ歯科医院	0pm0b0mh07	4n	1fa
+たきかわ歯科医院	0xcku15my2	4n	v6
+たきかわ歯科医院	0yxqm14vei	4n	178
+たきかわ歯科医院	1f8tg1gv9p	4n	5y
+たきかわ産科婦人科クリック	1ehyf1aya0	2h	7d
+タキカワ自動車整備工場	1dotm1914t	59	5i
+たきかわ観光協会	1ehqa1aym3	3d	7d
+たきかわ調剤薬局	1ehsd1ayjr	54	7d
+たきかわ農業協同組合(JAたきかわ) 本店	1ei0h1aykd	5g	7d
+たきかわ農業協同組合(JAたきかわ) 江部乙支店	1emxi1b0xv	5g	7d
+たきかわ農業協同組合(JAたきかわ) 滝の川支店	1ekfq1azuu	5g	7d
+たきかわ農業協同組合(JAたきかわ) 芦別支店	1ef6h1bjo6	5g	85
+たきかわ農業協同組合(JAたきかわ) 赤平支店	1ei9z1b8ue	5g	8g
+滝頭	0x1qt162a8	31	10s	たきがしら
+滝頭地域ケアプラザ前	0x1ug1622q	31	10s	たきがしらちいきけあぷらざまえ
+滝頭郵便局	0twud0wybo	5d	b0	たきがしら ゆうびんきょく
+たきがしら会館	0x1vn16269	2n	10s
+タイムズ たきがしら会館	0x1vu1629f	5k	10s
+たきがしら湿原	126rb14ir1	3g	td
+たきがしら芭蕉苑	0x1tw16232	3c	10s
+タキガミピアノ運送練馬支社	0xru6165vo	4a	vc
+滝上山	0xb7b0wjrv	45	1l	たきがみやま
+たきがみ歯科クリニック	0t04r0oaza	4n	dm
+たきがみ鍼灸整骨院	0se3z0oz6t	4f	dk
+たきがわクリニック	0xn1u15x7k	3l	ty
+たきがわクリニック	0y5n715mjg	3l	de
+滝川口	0w5bs16n0j	31	ai	たきがわぐち
+タキガワダンススクール川口	0xv9v169mn	2s	cb
+タキガワビル	0vi3y0x8vi	4b	ee
+タキガワメガネ	0uidc0wied	4y	au
+滝川郵便局	0varh0ygco	5d	5	たきがわ ゆうびんきょく
+たきがわ公園	0yyix14wri	3g	178
+たきがわ整体院	0ur940u43s	4f	1dt
+たきがわ歯科医院	0xl4r15r9a	4n	uj
+たきがわ矯正歯科	0wssr14lhp	4n	1co
+たきがわ製菓	0wuw80r61s	1g	od
+たきがわ酒店	0w6jk0xqg6	4a	12
+タキキタ	0vtom0v9bd	4a	2q
+たききた小児クリニック	0w4pi0xrpl	2h	11
+大島のサクラ株	0vn4t15n4r	3g	ud	タキギザクラ
+タキギヤ	0xmlf169rv	1o	um
+タキグサイ	0db3h0gj5y	40	xe
+たきぐち	0qz030p0e6	7	ia
+サイクルショップ タキグチ	0vo930xai6	52	e0
+ヘアーサロン タキグチ	0xqal1687l	50	vi
+レディースショップ タキグチ	0uw490wtql	55	fg
+割烹 たきぐち	0xkzv16cru	c	u0
+タキグチ・サイクル	0vo8w0xai2	4a	e0
+滝口寺	0w76o0xkub	40	16	たきぐちでら
+タキグチデンキ	0yt4515vi6	3y	176
+たきぐち内科クリニック	0xqsq15tgb	2h	us
+たきぐち医院	0vn7z0wxdz	2h	3j
+タキグチ商会	1diex19s66	28	6f
+たきぐち御食事処	0vdkl12ui2	8	1cn
+たきぐち整骨院	0sdmm0ouwp	4f	dk
+たきぐち果樹園	13gn017sj2	48	jx
+たきぐち歯科	0th2a0r7k9	4n	qh
+タキグチ自動車工業	1f2de1bzk5	59	65
+タキゲン	0x2go15ho1	3d	100
+タキゲン	0xhj9169ri	3d	u8
+東京タキゲン浦和	0y25v160yv	3d	bf
+タキゲン製造 仙台支店	12xgz18t4t	3d	hb
+タキゲン製造 名古屋支店	0wrd51070v	3d	rp
+タキゲン製造 大阪支店	0viay0xbyu	4a	ef
+タキゲン製造宇都宮	0zj3716mpr	3d	vt
+タキゲン製造 新潟支店	12drw14xhp	4b	ta
+タキゲン製造 浦和支店	0y25v160ys	3d	bf
+タキコウ縫製	0w36i10rn9	3d	rr
+タキコおやつ実験室	12f4y174fi	5i	ke
+たきこどもとアレルギーのクリニック	0wvij104i2	2h	s6
+タキ・コーポラス	1367y18s21	37	h7
+たきコーポレーション	0xkli16d6g	3d	u0
+たきこ歯科医院	0wg87109x6	4n	re
+タキコ美容室	14kvi1993u	50	nh
+たきこ美容院	16c6a170nm	50	164
+滝子山	0xi1n14ekd	45	kv	たきごやま
+タキサイクル 千葉ニュータウン印西牧の原More店	0xvkb177to	2t	9d
+滝里大橋	1e6901bvoq	4m	5f	たきさとおおはし
+滝郷郵便局	0xrv318c6t	5d	9r	たきさと ゆうびんきょく
+たきさわ	0xori16fdn	1j	u7
+滝沢鼻	0e2cq1bh8r	4q	uh	たきさわはな
+たきさわ歯科クリニック	18pbr18cpt	4n	1c5
+タキサワ自動車整備	157de17xkw	59	15z
+タキさんの焼とりハウス 小須戸店	121yf14vl1	p	tc
+たきさん幼稚園	0xr5y16ay3	49	u5
+タキサービス	0ww8t15hk9	4a	10e
+タキサーフショップ	0t26t0t1nk	2t	1eo
+記念植樹 タキザクラ	0zjek16sic	57	vt
+せともの たきざわ	0xs8q169pn	2w	u5
+カレーキッチン タキザワ	0xvgv15nz4	m	ch
+キッチン たきざわ	0vst50xfbu	7	fv
+タキザワ	0xkw6163au	50	ur
+ビューティーサロン タキザワ	0ypsq129qi	50	1ab
+寝具のタキザワ	18p671997p	3x	1c3
+手打ちそば たきざわ	0yw6w12m19	0	1ab
+文具館タキザワ	10psl147l6	3d	t2
+新潟タキザワ	12cmh14xcn	4b	ta
+理容タキザワ	0xl4y166tt	50	v2
+理容タキザワ	0ywwp15js3	50	16l
+外壁塗装 タキザワアートペイント	0xhjn15ish	2y	u3
+滝沢駅前郵便局	16foc19bdb	5d	ny	たきざわ えきまえ ゆうびんきょく
+滝沢大釜簡易郵便局	168d7195vg	5d	ny	たきざわ おおがま かんいゆうびんきょく
+タキザワガレージ	12f3k14tp9	5k	t7
+タキザワガレージ東堀	12f3g14tou	5k	t7
+たきざわキッチン	16ao1196fj	1a	ny
+たきざわキッチン(レストラン)	16apw196ew	5j	ny
+たきざわキッチン(産直・物販)	16apn196ez	5i	ny
+たきざわクリニック松浜	12h7h15161	2h	t8
+タキザワクレープ	0y59u17bc4	2c	18g
+タキザワサービス	0xakr15mo3	4a	115
+タキザワスポーツ	1327j17lbh	2p	k1
+たきざわタクシー	12bpr14pfi	2v	td
+タキザワテニスクラブ	0xmcc17954	2s	9f
+タキザワ デンタル クリニック	0xpss169pt	4n	vi
+タキザワデンタルクリニック	0y2oq166ny	4n	bo
+滝沢ニュータウン郵便局	16ao819764	5d	ny	たきざわ にゅーたうん ゆうびんきょく
+タキザワハム大谷天然熟成プラント	0zk6k16hj1	5i	vt
+タキザワビル	0xk7h168bb	4b	v2
+タキザワビル	0xn3q16gjd	4b	ub
+たきざわファミリー歯科	0z657132mi	4n	193
+たきざわベーカリー	1ap4b18imd	m	4h
+たきざわベーカリー	1ap4g18imb	5i	4h
+タキザワボクシンジジム	0w1u410nhb	3r	ro
+タキザワモータース	0vuwt0xtq0	59	1h
+滝沢郵便局	16a991966t	5d	ny	たきざわ ゆうびんきょく
+新潟タキザワ(事)	12clz14xen	4b	ta
+タキザワ住販	0xnvs16j5m	3d	uz
+文具館タキザワ 六日町店	10me514hdg	51	t3
+タキザワ化粧品店	0x0xc1602e	4a	10q
+たきざわ医院	0yx7115cq8	2h	16l
+たきざわ商店	0yvgm16mh8	4a	187
+たきざわ接骨院	0xlzt164sx	4f	ur
+たきざわ整骨院	0zkcy12xdj	4f	1at
+たきざわ整骨院	1anjo18fly	4f	4h
+九戸屋肉店 たきざわ日曜朝市店	16aqu196bm	7	ny
+タキザワ楽器店	0xgm914lie	4k	kv
+たきざわ模型	0xr5b16gj7	28	vj
+タキザワ歯科	0vfbf0xcu5	4n	f9
+たきざわ歯科クリニック	0y3ol162ce	4n	bi
+たきざわ歯科医院	0wy1r10df1	4n	sa
+たきざわ歯科医院	0z6w814s4b	4n	16j
+たきざわ歯科布施クリニック	0vfax0xcty	4n	f9
+タキザワ漢方廠	0y338166wa	3d	bo
+タキザワ美容室	0xyss15euj	50	db
+たきざわ耳鼻咽喉科めまいクリニック	0vj0r120gm	2h	1cv
+たきざわ胃腸科外科	0wcip10ldq	2h	qz
+タキザワ自動車	0xsxd16qva	59	9v
+タキザワ自動車	0xt6t16qmr	59	9v
+たきざわ茶寮	0x0wr16026	1c	10q
+タキザワ装飾	0xl9g16fhr	4a	v0
+タキザワ設計	12e6p14vf6	4b	t7
+姿勢はうす・たきざわ身体均整院	0xj5k15sij	4f	va
+タキザワ酒店	10o9p135ox	4f	sw
+文具館タキザワ長岡店	11fhh14cd1	4a	tr
+たきざわ陶苑	0xs8p169pm	4a	u5
+たきざわ駅前歯科医院	16fqy19blo	4n	ny
+海鮮串焼 たきざわ 高槻店	0vtns0xh3p	4	fv
+滝沢印刷文具館タキザワ魚沼店	10x1j14ngp	4g	tv
+たきした	0xifr167jd	7	v7
+たきしたデンタルクリニック	0ouep0mmd5	4n	1gd
+滝下橋	0y81g16rh3	4m	17q	たきしたばし
+滝下山	0pwkz0n0cs	45	i2	たきしたやま
+たきした歯科医院	0t2vr0m62t	4n	13a
+たきした耳鼻咽喉科	0tlw60re77	2h	qs
+瀬戸内麺業/たきしぶき	0tyc10pvrz	5i	jj
+タキシマ	0xzjx15lgc	28	cx
+たきしま歯科医院	0xo5k15j3t	4n	uq
+タキシマ 精肉店	0xy6u16rsa	5i	9w
+audio assist たきしょう	0w3ua0zk2n	3y	6
+タキショウ	0ybuj166df	28	cy
+滝新橋	1egfc1ax44	4m	7d	たきしんばし
+タキシンヤ	0zzp810k4y	55	j4
+タキシードアトリエ ロッソネロ	0xkn1169hi	55	v3
+タキシードステーション 横浜店	0x3qt163e4	55	10i
+タキシードパーク	0vi1w0x89l	1k	ee
+タキシード・ベア	0vgq70xh6s	4a	f9
+バルーンショップ タキシードベア Balloon Shop Tuxedobear	0xk9c169vl	55	v3
+タキシードムーン	0viqa1203r	1k	1cv
+セーラームーン&タキシード仮面	0xjzc16awl	3e	v3
+タキシード専門店 Yamadaya 南青山	0xmpv16drv	55	u6
+ファミリードラッグ たきじゅう	17je319oal	4f	nk
+滝尻	0tiw00x87g	31	b7	たきじり
+たきじり山葵園	0vw2c14kjo	5a	1ce
+たきじり治療院	0vj5u0xota	4f	gt
+滝神社	0who90uc8y	40	n1	たきじんじゃ
+瀧神社	0xhpl104wz	40	mi	タキジンジャ
+瀧神社(滝神社遥拝所)	0wfgp0uc9t	40	mt	たきじんじゃ
+タキス	0x8fc161ax	4a	10p
+多季 タキスイーツ	0y0bg104zd	1a	mg
+タキスタ	0vrzw0x7f1	55	fl
+タキスタイル	0qxr60mub1	3n	y3
+タキスポーツ	0ytlk15ulk	2t	176
+タキスポーツ	0z5x015fqf	2t	16u
+タキスポーツファクトリー店	0z4gk15fdk	2t	16u
+タキスポーツ太田店	0yxf515iwe	2t	16l
+たきせ	0xkii15lzu	4a	up
+リンク.タキセイ	0xn8j16gbd	55	ub
+タキゼン歯科	0v2l40xcma	4n	ez
+タキソウパルクス吉原店	0w6vl10n7p	4a	sq
+タキソウ家具	0w0gr10sm9	4a	rr
+タキソウ家具本店	0waqt10s3w	4a	sq
+タキソウ 西尾店	0vupr10iqe	4a	sj
+滝空山	0xati0s1ks	45	oj	たきぞらやま
+たきた	0zujd1673s	7	vw
+アートセンター タキタ	0z3tp17uu7	3i	17y
+タキタ	0whei107uh	36	r5
+タキタキ	0xl0a16ct0	1k	u0
+たきたて	0xq1g166n2	l	vi
+たきたて弁当	0t1kx0swtn	l	1eo
+たきたて弁当	0u6gk0v7mh	l	pz
+たきたて弁当	0vwoy0xt6p	2k	1j
+たきたて弁当 やなぎ	12bq714n29	l	td
+たきたて弁当やなぎ	12bq214n2a	5i	td
+たきたて弁当栄店	0vmhm0w9q2	l	3c
+たきたて弁当物部店	0wwub0wmh9	l	1q
+たきたて弁当西明石店	0vfkq0w2lf	l	30
+たきたて弁当雪ケ谷店	0xfkv166wh	l	ue
+たきたて江戸川中央店	0xoex16l9u	l	uz
+たきたて立花店	0xo9b16i2e	l	ub
+たきたて 高津店	0xg7j161vn	5j	10c
+タキタデンタルクリニック	0yph217g7l	4n	182
+たきたやわらぎ邸	0vx13103ci	3c	rt
+タキタヤ靴店	0xew115shh	5h	10d
+たきたろう	0xn8615xbb	n	ty
+タキタロウウッドハウス	0x4co17c0o	4a	ag
+タキタロウ公園オートキャンプ場	13lpt16cs4	2f	ko
+タキタロウ山荘	13d6116i2b	3z	ko
+タキタロウ館	13lm916cxz	4b	ko
+タキタロウ館	13lma16cxx	7	ko
+たきた動物病院	0y4ys15qw4	3k	cd
+いいづか たきた医院	0z26314mh3	3l	178
+たきた整骨院	0vgfd0xa8p	4f	eb
+タキタ文房具店	0w0iy104ct	4g	sc
+たきた歯科	12xjl18spa	4n	hb
+タキタ歯科医院	0xop015zv7	4n	ur
+たきた美容室	0xrlm15l1v	50	ux
+タキタ自工	11f6f17odq	59	15f
+タキタ酒店	168s6173wl	5f	164
+靴のタキタ 駅前店	133zw17kp5	55	k1
+たきだい歯科	0xes217jvb	4n	93
+たきだい歯科医院	0xe9917ifa	4n	93
+たきだい歯科医院	0xerz17jv6	4n	93
+タキダエンタープライズ	0yt3g0yn4q	5i	11l
+瀧谷高架橋	0wk7y0wx3q	4m	y	たきだにこうかきょう
+タキダニ動物病院	0v1810xcgi	3k	ez
+タキダニ動物病院	0v2cf0xcfy	3k	ez
+滝田郵便局	0wa6816nca	5d	9c	たきだ ゆうびんきょく
+滝田郵便局前	0wa6k16ncn	31	9c	たきだゆうびんきょくまえ
+たきち	0ttot0s7x6	o	qw
+たきち	0vnt012m27	18	1cp
+たきち	0vqxf0x7kz	7	fq
+たきち	0wqv10zkv2	7	mk
+たきち	0wr7j0zki1	o	mk
+たきちゃん うどん	0t2oo0mfil	1	12l
+たきちゃんラーメン	0xkwk16bxg	n	v3
+たきち 大道店	0u5cl0v6gu	7	pz
+たきち 駅前店	0u5us0v6y8	1j	pz
+たきっこ	0w0ps0w1h4	7	2m
+たきっコタン	1cigy192yg	7	4b
+タキツ電機	11t2u18xm1	3y	14a
+たきでん	0zv0n10hxy	3d	j4
+タキデン	0xtry13hif	3d	ks
+タキデンカ	0w0xw0xnay	3y	1s
+タキデンソー	1de8q19udy	59	6h
+ブーケ タキトV	16a071761l	37	164
+滝富大橋	1e5ld1bwa1	4m	5f	たきとみおおはし
+タキトミビルディング	0xmon16e96	3d	u0
+たきどぅん	09a5h08r9u	4a	x8
+滝戸橋	0wmgk13vjg	4m	1ci	たきどばし
+出嶋薬局 たきない店	0tdaa0x0gl	54	b7
+タキナミ	0yfmi0yrcg	4b	11r
+タキナミ	0yhm40yqrb	3d	11r
+たきなみ歯科クリニック	0yf3a0ysuh	4n	11r
+たきにくトッポギ	0uub00qpri	7	p7
+和酒 たきね	0wgof1083t	7	r5
+滝根郵便局	114l5189y4	5d	154	たきね ゆうびんきょく
+たきの	0s82r0mbf5	1k	130
+たきの	0w5sd0xte7	7	19
+ファッションギャラリー タキノ	0vtpo0xic1	55	fv
+田喜野井入口	0xnup16yww	31	a6	たきのいいりぐち
+船橋市立田喜野井小学校	0xnkx16yio	43	a6	たきのいしょうがっこう
+田喜野井四丁目	0xndv16y3r	31	a6	たきのいよんちょうめ
+たきのい幼稚園	0xnup16yu0	49	a6
+滝上町商工会	1fur21dgsu	3d	7c	たきのうえちょうしょうこうかい
+滝上町商工会館	1fuqo1dgsi	4b	7c	たきのうえちょうしょうこうかいかん
+たきのうえホテル渓谷	1fv5i1dhpl	1v	7c
+滝上郵便局	1fupu1dgt5	5d	7c	たきのうえゆうびんきょく
+たきのうえ市場	1fuvs1dg1j	5i	7c
+たきのうえ霊園	1fv9i1dfs4	3s	7c
+タキノオト	1526a17x61	5f	160
+滝の川	0v0pn0rm31	31	pj	たきのがわ
+滝野川警察署	0xr2a16b9s	58	u5	たきのがわけいさつしょ
+たきのがわ歯科	0xraw16af4	4n	u5
+たきのがわ泌尿器科内科	0xqr4169rp	2h	u5
+滝野河高郵便局	0vz7u0w0js	5d	2m	たきの こうたか ゆうびんきょく
+滝の沢	0w4e216q9q	31	9c	たきのさわ
+滝の下	0umyi0qaws	31	pi	たきのした
+滝野すずらん丘陵公園	1d3xo19tsl	3g	6c	たきのすずらんきゅうりょうこうえん
+タキノセ機工	0yxk915kyp	4a	16l
+一汁三菜 タキノツギ	0z4xq14v87	7	16g
+滝のパティオ	0vje50wk6a	3g	36	たき の パティオ
+たきのふとん店	0xqug15t22	4a	us
+タキノベーカリー	0x0xl0yc0a	5i	xy
+タキノベーカリー	0x0xm0yc0o	m	xy
+たきのぼり不動産	0uurx0qpng	3d	p7
+滝ノ澗	19rpc16g2z	4q	6m	たきのま
+滝の水橋	0wbk710do8	4m	rj	たきのみずはし
+滝宮郵便局	0ujl80tu2k	5d	1dr	たきのみや ゆうびんきょく
+たきのや	0wmqv14tt7	7	119
+たきのや	0yf4315tfu	8	dd
+滝ノ谷	0vrkf12m77	31	1cp	たきのや
+瀧の屋	13wdy1612w	3z	ko	たきのや
+滝野社IC	0w00u0w2by	2b	2m	たきのやしろいんたーちぇんじ
+滝野社IC	0w0460w2wy	2b	2m	たきのやしろいんたーちぇんじ
+建屋郵便局	0wsk10vlnx	5d	3n	たきのや ゆうびんきょく
+滝の湯	0xog516r4m	4s	a6	たきのゆ
+滝野郵便局	0w0vs0w29k	5d	2m	たきの ゆうびんきょく
+滝の湯橋	1evaj1e7oe	4m	4q	たきのゆばし
+平敷屋タキノー	0dikg0gyfi	3g	wb
+たきの内科循環器科クリニック	15kcf1990m	3l	o3
+タキノ加工材	0zoii16tub	4a	w9
+たきの家	1d9nd1g9cc	7	8k
+たきの家具	0xmkk16fnh	4a	v0
+ムッシュ タキの店	0vjzn11hs7	w	1cz
+たきの整形外科クリニック	0zl5v0zqk6	2h	zu
+たきの歯科	0y16b15ur7	4n	bq
+たきの歯科クリニック	0w7lq0xrzg	4n	10
+タキノ歯科医院	0wtuu0vwio	4n	31
+裕和会タキノ歯科医院	0w4jq0xpgn	4n	16
+たきの眼科クリニック	0w0ui0w26m	4x	2m
+たきの花マルシェ	1d4j519sh7	4a	6c
+たきの荘	1053j10eq2	1s	iz
+タキノ薬局	0vfy20w0it	54	30
+タキノ薬局	0vhbk0x7uw	54	et
+タキノ酒店	0w5sx0xs25	5i	12
+タキハウス	0zvc012yj7	1v	1b1
+たきはた	0vi640x8ci	7	ee
+タキハタ	0uk7j0wh0u	3d	au
+滝畑簡易郵便局	0uu3r0x9yu	5d	e1	たきはた かんいゆうびんきょく
+多喜浜郵便局	0tyah0sl8l	5d	qp	たきはま ゆうびんきょく
+滝原簡易郵便局	10mv8168iy	5d	149	たきはら かんいゆうびんきょく
+タキ・はり・灸治療院	1d93417ya0	4f	5k
+タキ バイクショップ	0v1ni0xesg	59	f2
+たきばら駅	0z1nl13h1w	5i	19w
+たきばる	0djnc0grrf	1k	x3
+岳原	0dabl0flrt	45	wz	たきばる
+タキヒョー犬山事業所	0ww5r10cs8	47	sa
+タキヒヨー	0wiws106k0	55	rk
+タキヒヨー大阪支店 テキスタイル駐在課	0vhgu0x80o	28	eb
+タキヒロデンキ店	0ui0z0wk1l	3y	au
+たきび	0xrhn15qh1	7	uu
+らーめん たきび	0xcsw15hid	n	114
+らーめん たきび	0xd6615hwp	n	114
+バー タキビ	0xkcs165jd	1k	tz
+タキビストア	0zo500zo3s	8	zf
+Takibic(たきびっく)アウトドアフィールド	1ct7619vim	25	4r
+ボールパーク タキビテラス オルパ	1d9rq1a6vu	1v	4n
+たきびの村だんろの家	10avr14cfw	1o	tj
+たきびの歌発祥の地	0xogf165yr	57	u1
+たきびや	0t3b80mau1	1o	136
+鎮座 タキビヤ	0t46m0maek	1k	136
+タキビューティーサロン	0vggv12by8	50	1d3
+タキビレッジ レポ	0wrwd17gz8	25	8y
+タキビ商店	0rfrg0mycu	1k	yp
+たきび炉端 ふく炉名駅	0wiv1106rm	1j	r7
+たきファミリークリニック	0uf4u0vaf8	2h	qd
+たきふく	0w38113fnq	7	1dc
+たきふじ	0xn5016u0s	7	a6
+タキフルリスト	0vfwu14lt8	28	1cb
+滝部郵便局	0umm60ngyn	5d	j9	たきべ ゆうびんきょく
+たきべん	0twec0o5pp	1a	je
+たきべ診療所	0um550nggv	2h	j9
+タキボクシングジム	1eyxp1byls	2s	65
+タキマテック	0y3bf187eh	3d	183
+たきみ	0qx5f0p0wb	7	ia
+滝見公園	10395169o3	3g	vw	たきみこうえん
+たきみち公園	137ew18p0i	3g	h7
+滝見沼	1emef1d45e	46	3z	たきみぬま
+滝見橋	0wz7u160hk	4m	10s	たきみはし
+タキミヤマンション	0v1zf0slwf	37	po
+たきむら	0t50p0maxi	1a	138
+たきむら歯科クリニック	0vgkd0w2i5	4n	30
+タキムラ理容	179tc1anmv	50	ni
+たきもと	0tg4u0wzor	3	b7
+たきもと	0vnom12m41	1o	1cp
+たきもと	0w9cu0xue1	4a	18
+たきもと	0wc260warj	4a	2h
+たきもと	0zxms17q71	7	17o
+たきもと	12lvc132gr	1v	sy
+タキモト	0w2k80v6hv	47	2s
+タキモト	0w4y30xs8k	5i	11
+タキモト	0wzzj1046z	1h	lm
+タキモト	0x08g103ys	1h	lm
+タキモト	0xars0vrwr	4a	3l
+タキモト	0ydrh16nf2	2e	17l
+タキモト	0yo7j1724c	4a	17b
+フレッシュ たきもと	0zn25109xt	5i	j1
+名酒館 タキモト	0w4xo0xs9u	5f	11
+散髪堂タキモト	1g6d81e1zz	50	7v
+民宿 たきもと	0xjzh0vho6	1x	3o
+酒酎屋 たきもと	0w9lb0y9j8	5f	xi
+雑貨屋タキモト	0xm7j16ao1	27	u6
+食事処 たきもと	0zol814tqe	8	16w
+滝本院	0uehs0wk0g	40	au	たきもといん
+タキモトインターナショナル	0vlal0x6wa	55	ep
+滝本局前	0weki0ucei	31	mt	たきもときょくまえ
+たきもとクリニック	0w5oa0y00k	2h	xh
+たきもとクリニック	0wyqi16218	2h	10s
+たきもとクリニック	0yjo7183w7	2h	18c
+たきもとこどもクリニック	0ta2g0mc22	42	13b
+滝本茣蓙店(たきもとござてん)	0z20g0z5yw	4a	zi
+滝本茣蓙店(たきもとござてん)	0z5la0z98b	4a	zi
+滝本茣蓙店(たきもとござてん)	0z5yr0z9hd	4a	zi
+たきもとサイクル	0s63b0l07f	2t	18j
+タキモトスポーツ	0uh6o0wihw	2t	au
+たきもとでんき	1199718xdu	3y	14h
+タキモトビル	1dfdg19r25	4b	6a
+たきもとや	0z6ik15fki	1k	16u
+滝本郵便局	0wejs0ucbq	5d	mt	たきもとゆうびんきょく
+たきもと内科クリニック	0voil0xjmg	2h	fb
+たきもと動物病院	0vnog0xgr7	3k	f3
+たきもと接骨院	0z35e14tvp	4f	16g
+たきもと接骨院・鍼灸院	0visx0xa18	50	ew
+タキモト(整備工場)	0yfuc16ly3	1o	17l
+たきもと整骨院	133ab17k9o	4f	k1
+たきもと歯科クリニック	0y04u160pe	4n	bk
+たきもと歯科医院	0xr2315xiz	4n	vg
+たきもと歯科医院	0zfpy0zi9o	4n	zn
+タキモト洋品店	0w4020xryu	55	15
+たきもと矯正歯科	0xgfm173wp	4n	96
+タキモト薬局	0x68c0wxk1	54	1r
+たきもと鍼灸整骨院	0v5n90tbrq	4f	mo
+たきもと鍼灸院・整骨院	0tbvx0y89c	4f	az
+たきもと食堂	0zodl14to7	8	16w
+たきもの ゑびす	0w7u90xqnf	7	10
+たきもの屋・薫る風	0dbjb0ggg2	4f	xe
+タキ・モータース	0ydx315jsd	59	co
+たきや	0swgm0xs2p	n	ap
+たきや	0t89f0mwhz	o	13w
+たきや	0x2h216s60	1k	a9
+たきや	0xjzl16aqq	7	v3
+タキヤ	0vhn611vwp	50	1cv
+中華そば たきや	0u59k0v9ss	n	pz
+洋装のタキヤ	0w2vc0zmm0	4a	6
+麻布十番 たきや	0xn1116czm	1o	u6
+タキヤproject	0zhbk16oqg	3h	vt
+タキヤス繊維	0v7aj0sg47	55	po
+滝山	0wibv0ubvu	45	n1	たきやま
+滝山簡易郵便局	0x7jk0uk71	5d	1f8	たきやま かんいゆうびんきょく
+滝山の滝(雄滝)	0whoo0uc8e	4u	n1	たきやまのたき
+滝山の滝(雌滝)	0whmk0ucaw	4u	mt	たきやまのたき
+滝山郵便局	132rl17lzi	5d	k1	たきやま ゆうびんきょく
+たきやま保育園	0xr0g15t6r	49	us
+たきやま台墓苑	0xnxo15dev	3s	u3
+たきやま小児クリニック	0xupj15xnj	2h	ci
+タキヤマ鳥栖店	0sm400mjcp	55	2b
+タキヤ十三薬局	0vjrt0x6it	54	ep
+タキヤ 大和郡山小泉店	0vcq30xrao	2y	g6
+たきや寿司	1ew5q1c0a8	3	65
+タキヤ整骨院	1d2we1dqo6	4f	5n
+たきや歯科	0ukhm0wkz1	4n	au
+たきや歯科医院	18mwg18ivw	4n	1c5
+たきや漁	0vihj11reu	7	1cv
+たきや漁乗船場	0vilc11rfm	57	1cv
+ドラッグストア タキヤ 相生店	0vr3k0v1vr	2y	35
+たきや菓子店	17axi16x75	1f	167
+たきや菓子店	17azm16xni	4a	167
+タキヤ薬局	0u5af0v6ns	54	pz
+タキヤ薬局	0vffi0xe8a	54	f9
+たきや西店	0zpli12z8m	28	1at
+タキヤ金物店	0vhv711mvq	4a	1cz
+たきや食堂	0r01z0p1oq	8	ia
+たきや鮨	0y2b9170x0	3	17i
+武生山	0zssx17uch	45	17u	たきゅうさん
+タキュール	0xxl616fx6	x	d4
+多気郵便局	0v30m0zgi8	5d	7	たき ゆうびんきょく
+酒楽亭 たきょう	0zddk12a33	7	19n
+タキ・リビング	0x9dd14d2u	4a	kw
+タキレイワ	136zj1905f	37	hd
+タキロンシーアイ	0vo610v8ba	47	2d	タキロン
+タキロンシーアイ	0vo610v8ba	47	2d
+タキロンシーアイアグリ	1dg0o19u9h	3d	6h
+タキロン・ローランド	0vo6z0v89d	4a	2d
+タキロン 八日市工場	0wd6v0yr3f	47	xm
+タキロン 東京工場	0ykaw17f27	47	179
+たきろ歯科医院	0wtq110rsz	4n	lq
+たきろ歯科医院	0wtyc10rae	4n	lq
+たきわ	18jp017b0x	4	1c7
+たきわき皮フ科クリニック	0unws0xdf3	3l	b4
+たきわや酒店	0xre016a01	5i	u5
+タキン	0xnjy16bkv	4a	u6
+タキンシャ	0gkqe0jama	57	1fw
+タキー理容室	0venr0xwmw	50	gb
+たき下	0xjyk16au0	7	v3
+たき井	0w5vf0xsvk	7	12
+たき保育園	0wrdj0r290	49	od
+タキ倉庫 1号・2号倉庫	0w6xz13juy	3d	1da
+タキ倉庫 5号倉庫	0w6rm13jnc	4a	1da
+たき八	0xgcf165of	7	v7
+たき八	0ykss0yqfp	1j	11l
+タキ動物病院	0vmwo0w7ox	3k	2e
+タキ化成	0vg7p0xem6	3d	f9
+タキ化成	0vhyv0xhud	4a	f9
+たき医院	0z2gj14uuf	2h	16g
+タキ商店	0vmox0xfby	4a	f1
+たき家	132ly18rhf	7	h3
+肉うどん たき家	0tpra0n2oa	1	127
+たき寿し	0x5i415r54	3	10r
+たき山	0x4em160k6	n	10j
+たき川	0t7k00y660	5i	bd
+たき川	0xcta1693q	4a	ue
+たき川	0xmrq1665h	7	u1
+たき川	10xgd190k4	1k	14p
+たき川寿し	0rgaa0l2tn	3	190
+たき川旅館本館	0w4vt0xs4e	1s	11
+たき心療内科クリニック	0p4iq0nqnb	3l	im
+タキ整体整骨院オフィス	0z1nn0z6p1	4f	zi
+たき整形外科	1ap3m18ioo	4v	4h
+たき整形外科クリニック	0x11f15vpa	2h	10l
+たき整形外科クリニック	1ap3m18iop	2h	4h
+タキ整骨院	0whkg108ho	4f	r5
+たき旅館	0wtug16233	1s	110
+タキ歯科クリニック	0wp7v152zd	4n	105
+たき歯科医院	0v2se0xfnb	4n	f2
+たき歯科医院	0xmoz16inn	4n	v0
+たき火	0vfii0tu6j	1j	mv
+たき火&ピザ もやし	0r8h30n5ns	y	yj
+たき火炉端 雨やどり	1cx731aebk	1j	4r
+タキ理容室	0w1zi10mh7	50	ro
+タキ理容室	0xxzh16nuw	50	9z
+タキ理髪館	0xiz2165sa	50	tz
+たき眼科	0vnf00wx38	4x	3j
+タキ磯山セルフステーション	0vriu0ziu6	2e	r
+タキ紙店	0ztdj10a96	55	j4
+たき美容室	0pbob0m2uw	50	1g7
+タキ美容室	0uv8i0wvvo	50	fj
+タキ美容室	0xr9o16048	50	vc
+タキ美容室	0ycnc164an	50	cy
+タキ美容室	1aqwe18fyf	50	4h
+タキ美容院	0uw1d0wtuc	50	fg
+たき肉居酒屋和っしょい	145u516ij6	1j	ko
+たき肉牛ちゃん	0rfs50my57	7	yp
+タキ自動車	0x3qu0ww4v	59	1r
+タキ自動車硝子	0xkta13zao	59	l9
+たき通り スナック蘭	0xk8e13sv9	1l	l7
+たき通り スナック蘭	0xkum13sn0	1l	l7
+たき道	0vetj0x8tu	3m	eo
+たき鍼灸接骨院	0u5ai0v6nv	50	pz
+たき鍼灸接骨院	0vaf80xo1i	4f	gs
+たぎつ屋	0xpwj16dcc	7	ve
+タギハイム	0y9w215k79	37	co
+タギミ	0vrm10xg00	4g	fv
+れすとらん たぎや	0vxlt0pwap	1o	om
+田木谷	0ynmh17m7d	31	17r	たぎや
+田儀郵便局	0wqab0qypf	5d	od	たぎ ゆうびんきょく
+肉工房 たぎり	0t8mi0n2lr	7	13m
+田切須崎	12dqn136dh	4q	sy	たぎりすざき
+たぎりの九すけ	0xji913qtl	1k	l7
+タギリホテル	0ojkc0od5c	1v	i4
+タギルバ	0xl3y16cbp	1j	u6
+タギーペルシア絨毯	0xgo9162bs	4a	tz
+Don-たく	0vj9n0wq6f	5e	3a
+うどん たく	0xg4f14pcb	1	kv
+たく	0x2gt10d8d	7	lo
+タク	0wgr814yo9	5i	113
+タク	1dcjw19y9n	50	6g
+四季味宴席 たく	0wyup16ptm	7	9s
+富タク	0zshl10w71	2v	iv
+深夜洋食 タク	0vg080x89n	v	eb
+煮込みうどん たく	0x2gq10d9a	1	lo
+肉焼処 たく	0tqzh0mz1f	7	127
+隠れが・たく	1by5y194qv	7	7i
+TAQUA [タクア]	0simi0lnn2	31	20
+たくあん	0rtvj0n6g1	1o	z5
+キッチン たくあん	0xk70165km	8	tz
+酒処 たくあん	12e3014uaj	1j	t7
+たくあん牡丹亭	0xmmn1674o	q	um
+タクイチロー	0x7wz0ui50	2s	1f8
+多久IC	0sh4s0lpbm	2b	20	たくいんたーちぇんじ
+多久IC	0shbs0lpyo	2b	20	たくいんたーちぇんじ
+たくうや亭	0v19v0xt8c	1o	gq
+タクエツ卓球	0y3zq15xox	2s	bn
+タクエツ技研	13sf418wre	3d	hf
+タクエースポーツ	14jfd16ixc	2t	ki
+たくお歯科医院	0yfz8166so	4n	bv
+たくぎんパーキング	0daz30ggge	5k	xe
+たくこどもクリニック	0xf2v15sk5	2h	10d
+タクコーポレーション	1arpz18cjv	59	4o
+タクサム	0vgsx0xg5i	3d	f9
+タクサム	0vhn40tx21	1k	mu
+肴菜 たくさん	0vho10wk32	7	36
+たくさんの失われた窓のために	10i8k142t0	3e	t2
+グ~たくさん炒飯店	0truf0n9jv	12	128
+沢岻	0ddb80girm	31	x4	たくし
+沢岻入口	0ddbw0gipe	31	x4	たくしいりぐち
+タクシェフ	0vgn20x8a3	1o	eb
+沢岻大橋	0dd4k0giyw	31	x4	たくしおおはし
+沢岻小学校入口	0dd1w0gjah	31	x4	たくししょうがっこういりぐち
+多久市中央公民館	0shah0lo1v	3h	20	たくしちゅうおうこうみんかん
+タクシマレーシングサービス	0xito175fo	59	9b
+たくしま整骨院	0vfkw0xd3r	4f	f9
+タクシム	0wh8r10dza	1o	r9
+たくしょく市場跡	1ext61bxce	48	65
+タクショー 赤堀店	0z3n31570m	55	16f
+タクショー 高崎店	0z0bk14r7r	55	178
+たくしよくだいがく ほつかいどうたんきだいがく	1eu0b1b76u	3t	78
+多久市立図書館	0shab0lo2f	3p	20	たくしりつとしょかん
+タクシン	0xsdj16gfg	3y	vj
+拓進小学校	1cl2z1afz6	43	88	たくしんしょうがっこう
+たくしん小児科	1cl1t1ag46	2h	88	たくしんしょうにか
+タクシンスポーツ	0wezv107rm	2t	rh
+タクシン不動産	0t3bv0t0k9	3d	1eo
+拓真会 たくしん会腎透析クリニック	0vn140xhds	2h	f3
+たくしん小児科	1cl1t1ag46	2h	88
+タクシン電材	0xrxr15yop	4a	vc
+KoiKoiタクシー	0v0p40p8k0	3d	ol
+MKタクシー	1dewk19v4n	3d	6h
+SKタクシー	1ch9v1a46b	3d	88
+あいかタクシー	0x7740rrw2	2v	oj
+あいづタクシー	11it116pzp	2v	147
+あさひタクシー	167z51740u	4b	164
+あさひタクシー	169iz173dl	3d	164
+あんしんタクシー	13fjq19dvq	3d	hp
+いづみタクシー	0v6930tazf	2v	mo
+いなりタクシー	12t5818qob	3d	hm
+いろはタクシー	0ukr00udba	2v	1dd
+えんざタクシー	0umge0u14i	2v	1dt
+おおすみタクシー	0ud310ok8i	2v	jf
+おきタクシー	0yr830sjlb	4b	ot
+おやしきタクシー	15p3r17w0t	3d	15u
+かなやタクシー	0z9hl0zmr5	4b	zn
+かねとタクシー	13gvm19sr1	2v	hx
+かもだタクシー	0uefw0te0t	3n	1dg
+きくやタクシー	12sut18rdo	47	hm
+きたかたタクシー	11v6016lbo	2v	14e
+さくら タクシー	0vi6s0x73o	2v	es
+さくらタクシー	0uw5v0qpaz	3d	pe
+さくらタクシー	0vk830x448	5k	ev
+さとみタクシー	15bc517ttm	3d	15z
+すみれタクシー	0sue40qmoe	2v	qj
+すみれタクシー	0suhe0qnkj	3d	qj
+せとうちタクシー	0ur2e0u4kb	2v	1dt
+ちどりタクシー	0x23d0se52	3n	oh
+つばめタクシー	0x0yq0zwr5	2v	lx
+つばめタクシー	0y00u165b2	2v	bl
+つばめタクシー	11gp714fhy	3b	tr
+つばめタクシー	12i9u18rot	3d	hl
+つばめタクシー	1deak19sab	2v	6a
+なすやタクシー	14ghh1a937	3d	ht
+はとタクシー	0vrz90vhk5	2v	2r
+ひしこタクシー	0za8z12yn8	3d	19j
+ひばりタクシー	13i0319l5i	3d	hx
+まきタクシー	122bf14hld	2v	te
+まるきタクシー	15fop1a575	2v	o7
+みどりタクシー	0sdp70m3h4	2v	1w
+みなとタクシー	0sgui0onsp	2v	di
+みやこタクシー	0zil816cvv	3d	wa
+むらさきタクシー	0oob10miqz	2v	1gd
+やまたけタクシー	13mwd19oqp	3d	hx
+やまとタクシー	1de1s19usx	3d	6h
+ゆうきタクシー	12bdh14not	2v	td
+よしじまタクシー	0usp90qo42	2v	p7
+タクシー	0vnny12m0x	5k	1cp
+タクシー	0voc00x8go	5k	e0
+タクシー	0vqaw0x95m	5k	e0
+タクシー	0y8i7175n2	47	181
+タクシー	0yiap171wr	3d	17b
+タクシー	0yk3c1601f	5k	bz
+タクシー	0z07v15p8l	5k	w3
+タクシー	0z8a416kvc	2v	vo
+タコタコ海上タクシー	0ur3k0u4ma	33	1dt
+一戸観光タクシー	17btt19nc3	3d	ng
+一畑タクシー	0x5kk0rzgc	2v	oj
+七福タクシー	0yrwd15j6n	2v	cw
+万代タクシー	12epj14uju	2v	t7
+三ヶ森タクシー	0tnfy0mzx9	3d	127
+三加茂タクシー	0u33w0turi	2v	q0
+三和タクシー	0vucz0vimh	2v	2r
+三和タクシー	13tw818wp6	3d	hf
+三妻タクシー	0yg6s16tv8	2v	17s
+三本木タクシー	13ph518w3p	3d	hf
+三条タクシー	11rba14m6w	2v	sv
+三次みどりタクシー	0vqg60rjmp	3d	ox
+三田タクシー	0vwi70wne4	3d	2f
+三矢タクシー	0us2v0qo0e	2v	p7
+三興タクシー	0t4ni0mctn	2v	138
+三重タクシー	0rtqf0otvh	2v	dv
+三重近鉄タクシー	0vr5q0zime	4b	r
+上士幌タクシー	1dso51dx2u	2v	3x
+上沼タクシー	1444819jci	3d	hv
+上野タクシー	0whuk0v67y	2v	2s
+下田タクシー	0sozg0mm55	4b	12r
+下関山電タクシー	0tymq0nglk	2v	j9
+中司タクシー	0ucxf0ok0e	2v	jf
+中国タクシー	0v7gs0seqg	2v	pg
+中央タクシー	0rtg80ofxg	2v	dt
+中央タクシー	0vxvs0pv6x	2v	om
+中央タクシー	12ohr18fos	3d	hg
+中央タクシー	12t4y16xy5	2v	kk
+中央タクシー	13dnz17ggp	2v	jy
+中山タクシー	1708a19i1y	3d	ng
+中山平タクシー	1451418bne	3d	hf
+中川タクシー	0v3u40xu9r	2v	gq
+中川タクシー	0wg99106mk	3d	r6
+中村タクシー	0p66n0n0nk	3d	1gc
+中紀河南タクシー	0tq2v0wie7	2v	ay
+中里タクシー	18xpy17t34	3d	1bc
+丸一タクシー	0uqio0u5fe	2v	1dt
+丸三タクシー	0siol0mlj6	2v	124
+丸川タクシー	0y9wf16j82	3d	ab
+丸由タクシー	178eo19o0d	3d	ng
+丸通タクシー	0y7h214od1	2v	d1
+乃木タクシー	0x3x60s031	2v	oj
+久大タクシー	0safq0oto7	2v	dk
+乗合タクシー	0rfic0mudz	2v	yt
+乗合タクシー	1078p155j8	31	16y
+九州観光タクシー	0tsr80nflz	3d	12c
+亀田タクシー	12agk14zce	2v	tb
+二宮タクシー	0z3l316sjo	2v	vz
+二枚橋タクシー	15o6m19a9z	2v	o3
+二葉観光タクシー	0vg410t4v8	2v	mn
+五十番タクシー	14j5u1a95f	3d	ht
+交通タクシー	0vm3f12f7l	4b	1d6
+京浜タクシー	0x19j1603w	2v	10q
+京王タクシー	0xu8x158hb	3d	vl
+京都タクシー	0w6xy0xcr3	47	v
+京都タクシー	0x6260wzup	2v	1r
+京都相互タクシー	0w69a0xoi1	47	16
+今村タクシー	12ekc173pd	2v	ke
+仙南タクシー	135rm18vk8	3d	h4
+仙南観光タクシー	12pg218g6f	3d	hg
+仙台タクシー	134j718x0n	3d	h6
+仙台中央タクシー	135nx18weh	2v	h4
+仙都タクシー	135ee18v4j	3d	h4
+伊予鉄タクシー	0tn760rbz2	2v	qs
+伊具タクシー	12iki18js8	3d	i1
+伊東観光タクシー	0w5ub14w9m	2v	1cc
+伊江タクシー	0edna0gq29	2v	wj
+佐久小諸観光タクシー	0yvxc13lt2	2v	199
+佐伯タクシー	0rrr00phqz	3d	dh
+佐藤タクシー	0yo9z172cm	3d	17b
+俄虫タクシー	1az5n17chv	4b	4w
+健軍タクシー	0rf000n255	2v	ys
+備北タクシー	0vg830tg3r	2v	n8
+光タクシー	0s0oa0pff1	2v	dq
+光タクシー	0vivx11yn9	3d	1cv
+光タクシー	0w0tf0sty1	2v	mz
+光タクシー	0yftx0yqcn	3d	11r
+光タクシー	129v514l7j	2v	td
+光タクシー	134rx18xat	3d	h4
+光泉タクシー	13aus18rgr	4b	h5
+八七一タクシー	11tvr16lco	3d	14e
+共和タクシー	0rj090l2vy	4b	18t
+共栄タクシー	0dkok0eiex	2v	wf
+円頓寺タクシー	0wj1110796	3d	rk
+円頓寺タクシー	0wmpo106cy	2v	rk
+別府大分合同タクシー	0si8h0ommr	2v	di
+前田観光タクシー	186p417rf0	4b	1br
+前谷地タクシー	13od019fb2	3d	hx
+北上タクシー	13izi19nvd	3d	hx
+北杜タクシー	0xx8k13d9b	4b	ks
+北福島タクシー	124io17umy	2v	15b
+北部タクシー	0xbtt12c2t	2v	1b4
+十和田タクシー	17g4k18ic0	3d	169
+千厩タクシー	14k6o19qui	3d	nh
+千屋タクシー	15q4k184zi	3d	15u
+千里丘タクシー	0vp530xc7z	2v	f8
+南予タクシー	0s4ob0qu4h	2v	qn
+南国タクシー	0osi10mmdg	2v	1gd
+南国タクシー	0osng0mmud	4b	1gd
+南国タクシー	0oue70mmac	2v	1gd
+南州タクシー	0oyxp0mnkj	2v	1gd
+南映タクシー	0otfz0mmuu	3d	1gd
+南洲タクシー	0oqxh0mjx2	2v	1gd
+南洲タクシー	0ov2m0mmvl	2v	1gd
+南福岡タクシー	0t0yh0mf4j	3d	138
+南邦タクシー	0oy4x0mnkb	2v	1gd
+南郷タクシー	13neb199qv	3d	hy
+南郷タクシー	13q0t19afp	3d	hu
+友井タクシー	0yyyh16g4r	2v	vu
+双葉タクシー	0v4460tw2b	3d	n4
+双葉タクシー	0x5ln0rznj	2v	oj
+古川タクシー	0ysrr10u8r	2v	mj
+古川タクシー	13tqe18x3m	3d	hf
+古江タクシー	0x6an0rv36	2v	oj
+古河合同タクシー	0ypko1690c	2v	17j
+只見町観光タクシー	116q915eei	2v	14d
+合同タクシー	0vvez0tssd	2v	mv
+合同タクシー	169is1725j	2v	164
+合名会社うらわタクシー	0dh3a0gnsc	2v	wx
+合名会社三交タクシー	0abph0bc5i	2v	wy
+合名会社世田米タクシー	151ah1a8yt	2v	nl
+合名会社共友タクシー	0dej80goni	3d	we
+合名会社明豊タクシー	0dms70gq4k	2v	x3
+合資会社よつやタクシー	15s1i17xn4	2v	15u
+合資会社広栄タクシー	0de830gl6q	2v	x4
+吉岡タクシー	13jfl18rf1	3d	he
+名鉄岡崎タクシー	0w08f10s3g	2v	rr
+君島タクシー	0q64f0mao3	3b	yl
+周山タクシー	0whe70xi4r	2v	16
+和田タクシー	0s98d0oqu4	2v	dk
+嘉川タクシー	0u5cd0od48	3d	jf
+国分寺タクシー	0z3fg16itt	4b	vo
+国産タクシー	0xpfj164dw	5k	u1
+国際タクシー	0t6db0mcqq	4b	13b
+国際興業タクシー	0toeu0ncz0	2v	129
+土柱タクシー	0u5vs0ufu0	3d	qc
+坂戸タクシー	0y7hg15kws	2v	c4
+坂本タクシー	18cv017uhm	3d	1bv
+坂町タクシー	12u5h15ols	3d	tg
+城南タクシー	0tle10rcm3	2v	qs
+城端タクシー	0zeuh1084a	4b	iu
+堀江タクシー	0vi7p0xa2m	3d	ew
+堺相互タクシー	0v7kl0x89m	3d	e4
+塩尻タクシー	0yj5k12h6z	3d	19k
+塩釜東光タクシー	1386a191n9	4b	hd
+境タクシー	0yil116fb7	2v	17n
+増位タクシー	0vujs0vhu9	2v	2r
+増留タクシー	0ouop0mknb	3d	1gd
+外崎タクシー	18lpn17tl5	3d	1be
+多治見タクシー	0wv1j10o13	2v	lq
+大井タクシー	0vrh412uj0	2v	1cl
+大和タクシー	117ri13twl	4b	th
+大和タクシー	13j8i18rgv	3d	he
+大学タクシー	0zngq0znix	3d	zf
+大屋タクシー	0uzvl0zuaj	2v	2
+大山タクシー	0yyix16idi	4b	vu
+大川タクシー	0ur850u3vu	2v	1dt
+大曽根タクシー	0wk9l10ayv	2v	rf
+大曽根タクシー	0yklh172a0	3b	17b
+大森タクシー	0x7no0uhxj	2v	1f8
+大森タクシー	15gou17rwa	3d	15z
+大池タクシー	0t0jr0m8yk	3d	139
+大淀タクシー	0utr40xu94	2v	g8
+大畑タクシー	19vhh19cws	2v	1b8
+大鉄タクシー	0vs0712vg8	4b	1cl
+大阪相互タクシー	0v5ou0x5d2	3d	e9
+天城タクシー	0vwx014k83	2v	1ce
+天神タクシー	0t5n70m9l1	3n	136
+天草安心福祉タクシー	0q86g0ljkd	2v	yc
+太子タクシー	0vsmf0v90r	3d	2q
+太宰府タクシー	0sz6z0mkmm	2v	12m
+太田タクシー	0yx5k15jhj	2v	16l
+奈良近鉄タクシー	0vfx20xwgy	4b	gb
+契約タクシー	0xo3c164ya	5k	u1
+姫戸タクシー	0qnn00mbau	2v	y0
+守山タクシー	0w9qt0y9ob	2v	xi
+安中タクシー	0yztu14i1e	2v	16n
+安全タクシー	0vxan10agk	2v	r3
+安全タクシー	0w6jj0ubtb	2v	n9
+安全タクシー	0wjg914j1b	5k	1d7
+安全タクシー	13sv118xxg	47	hf
+宝タクシー	0u6130v6ix	2v	pz
+宝タクシー	0wc4410f8o	5k	rj
+宝タクシー	0zjya0zpwb	2v	zu
+宝タクシー	134k418x27	3d	h6
+宮交タクシー	0qwul0p0ul	3d	ia
+宮交タクシー	0qzh40p0my	2v	ia
+宮交タクシー	0r8ot0o8mj	2v	ip
+宮崎タクシー	0pycj0ofwb	3d	ik
+宮崎タクシー	13w7w18hpa	3d	h9
+宮川タクシー	0yssl10udk	2v	mj
+富士タクシー	0vgza11z7t	47	1cv
+富士タクシー	0wmpt106oz	2v	rk
+富岡タクシー	18byj19shj	2v	1bb
+寺山タクシー	0w3ri14m8h	2v	1ce
+小俣タクシー	0z3i615ivk	2v	w3
+小名浜タクシー	10bv318t8o	4b	13y
+小松タクシー	0y3580ymnw	3d	11u
+小諸観光タクシー	0yzxy13hhj	2v	19w
+小野タクシー	0vtmu0w0f5	2v	2u
+小金井タクシー	0z3fx16iyk	4b	vo
+尾張介護タクシー	0wy1810bex	2v	sa
+尾瀬観光タクシー	0zz0c158w5	3d	16y
+尾花沢タクシー	13vau17q5p	3d	k0
+山下タクシー	12nmf18p8s	3d	h2
+山寺観光タクシー	136r717md1	2v	k1
+岡陸タクシー	0w1x210t7g	2v	rr
+岩井田タクシー	0xl8316ltm	2v	uz
+岩手観光タクシー	15kgd198wk	3d	o3
+岩槻タクシー	0y6j6167bl	2v	bj
+岸交タクシー	0v6210x50p	47	e9
+島鉄タクシー	0rei30m8i1	47	18p
+嵐山タクシー	0w66m0xlxz	2v	1a
+川島タクシー	0y9om15q7w	3d	cc
+川崎タクシー	12ygm188yv	3d	hn
+工業港タクシー	13hiq19m63	3d	hx
+平和タクシー	0pjqa0ohs3	3d	i7
+平和タクシー	0uoc50u3pf	3d	1dt
+平和タクシー	0uods0s6tq	2v	p6
+平和タクシー	0va6r0x60o	47	e6
+平和タクシー	0vfcq0tv4v	2v	mv
+平和タクシー	0wcyv14efw	2v	1cu
+平和タクシー	0x3xl163az	2v	10i
+平和タクシー	0xljv166tj	3d	v2
+平和タクシー	0zhwe16bfz	4b	wa
+平和タクシー	11sy318xwa	2v	14a
+平和タクシー	15cfo199et	2v	nn
+平和観光タクシー	0rudt0rpys	2v	1e0
+平和観光タクシー	0zm9b12yv6	2v	1at
+平成タクシー	131ro17l8z	3d	k1
+弥生タクシー	0t3iy0m5po	3d	13a
+彦崎タクシー	0v6ux0tniv	3d	mw
+御崎タクシー	0vmmh0uuxy	2v	3m
+御船タクシー	0r8xb0n51n	2v	yj
+徳永タクシー	0ovtz0mku9	2v	1gd
+忍野タクシー	0x4tn14da7	2v	l3
+志和地タクシー	0vlfc0rfv5	2v	ox
+志木合同タクシー	0xwmc15yx2	2v	cl
+恵タクシー	0vh410wfjo	2v	3d
+成広タクシー	0vig70tstm	2v	mv
+成田観光タクシー	18lqf17thl	3d	1be
+成長タクシー	18njw18alk	2v	1c5
+戸出タクシー	0zrcy10ecz	47	j4
+扇弘タクシー	0vfpy0wg0l	2v	3d
+扇興タクシー	0qxp10p1g4	3n	ia
+手取タクシー	0z9c80zgmd	2v	zr
+振興タクシー	1357y18vyr	47	h4
+揖斐タクシー	0x6zl0zit7	4a	m1
+敷浪タクシー	104a80zxwe	2v	zh
+文化タクシー	0t0s00m8jp	2v	139
+新光タクシー	0venb0u2u2	2v	mx
+新光タクシー	0za961724q	2v	vy
+新大阪タクシー	0vl860x8c0	2v	em
+新宮タクシー	0vz9r0v6e3	2v	2d
+新川タクシー	0wjtk1044u	2v	s8
+新星タクシー	0z39j17vud	2v	17y
+新発田観光タクシー	12i6q15fbf	4b	tf
+新盛堂タクシー	12pd118ihc	3d	hr
+日井タクシー	0uhrr0tjbs	2v	1di
+日交タクシー	0x62m0wzwk	2v	1r
+日光タクシー	0acdi0b2v5	3n	wy
+日本タクシー	0vf630ttgc	2v	mv
+日本タクシー	0x1bq0zxvg	3d	lx
+日本中央タクシー	0yub514hhz	4b	16o
+日本交通(タクシー)	0vlkc0x54b	3d	fq
+日本城タクシー	0va670xa9v	3b	fa
+日本城タクシー	0vba70x599	2v	ec
+早島タクシー	0vazy0tn74	3d	n0
+旭タクシー	0sau30m8ht	2v	12i
+旭タクシー	0sb400m8vo	4b	12i
+旭タクシー	0wvpf0vu25	2v	31
+旭タクシー	0ykfy16yph	2v	17b
+旭タクシー	0znow18ba7	3d	17v
+旭タクシー	168rd198hn	2v	o0
+昌栄タクシー	0zonf12zls	2v	1at
+明交タクシー	0vsnz0wn06	47	38
+明光タクシー	0tbyb0ww21	2v	b9
+明星タクシー	0t0sd0mcy3	3n	137
+明治タクシー	0sf3o0m1xt	2v	1w
+星野タクシー	0sej60n277	2v	125
+春吉タクシー	0t3aq0me8r	2v	138
+昭和タクシー	0rdon0lcra	2v	190
+昭和タクシー	0sstg0le5l	4b	1y
+昭和タクシー	13tzx18wcv	2v	hf
+昭和タクシー	13ucb18vw6	3d	hf
+昭和タクシー	17w831879e	3d	1bq
+更埴観光タクシー	0zfn512urm	3d	19d
+曽根タクシー	124yf14j8w	2v	te
+木更津合同タクシー	0wxwk16os8	3d	9s
+末広タクシー	15efv18307	3d	15z
+本庄タクシー	0x8w40s534	2v	oj
+本庄タクシー	0yssi154rw	2v	cm
+札幌団地タクシー	1dja919mxg	2v	6b
+東亜タクシー	133om18plq	4b	h3
+東交タクシー	13i2e19o5b	2v	hx
+東備タクシー	0vbwy0ucp8	3d	n3
+東宝タクシー	0x8s2166li	2v	10z
+東島タクシー	0dkub0gs1e	2v	x3
+東松島まるせんタクシー	13haz19gl1	3d	hp
+東栄タクシー	0w7nx11yqg	3n	s1
+東栄タクシー	0xet615xg8	2v	109
+東洋タクシー	0tngf0rc68	3d	qs
+東洋タクシー	0yf1215tja	2v	dd
+東邦タクシー	0xzzr16rd5	3d	9w
+東都城北タクシー	0xul9163fv	2v	uv
+東野タクシー	0zief16kpy	2v	vt
+松並タクシー	0yjm016t5e	2v	17s
+松代タクシー	0zlwm12ygc	3d	1at
+松元タクシー	0ovh80mdam	4b	1gd
+松前交通タクシー	0tjvh0r84r	2v	qr
+松永タクシー	0uz3n0sf4b	2v	po
+松竹タクシー	0vfcz0x4qm	3d	eq
+松竹タクシー	0vi3r0wk2c	2v	36
+松葉タクシー	0yz5j13nxn	3d	1a3
+柏原神姫タクシー	0wf8f0wbfi	3d	2h
+柳タクシー	0qwcq0mdg2	2v	y0
+柳川観光タクシー	0s7xs0mbsg	3d	130
+柳津タクシー	0wxn50zvdl	2v	lx
+柴田稲荷タクシー	12pyl18ilb	3d	hr
+柴田観光タクシー	12qu918lu4	2v	hr
+栃交タクシー	0zabi16l3s	2v	vo
+栃木合同タクシー	0z3bd16aek	4b	vx
+栄タクシー	0u5rf0v192	2v	pz
+栄タクシー	0wjmx10606	3d	rk
+栄協タクシー	0vgq714lst	4a	1cb
+栗原観光タクシー	1458u1922w	3d	hs
+栗駒タクシー	14d0s18zj3	3d	hs
+桂川タクシー	0t49w0mv7u	4b	131
+桜観光タクシー	0zp4g132w4	3n	1at
+梅林タクシー	0wo040s5dl	2v	oh
+梅田タクシー	0vgde0xgmm	47	f9
+植松タクシー	0yqjn171fa	4b	17b
+植田タクシー	109jt18kq6	3d	13y
+横浜タクシー	1973519jm3	2v	1bw
+横田タクシー	11a5e15nqr	2v	15g
+横須賀タクシー	0wqpk1666f	2v	110
+橘タクシー	0ttzj0vfbn	59	qb
+比内タクシー	17cyg183xw	3d	15w
+毛呂山タクシー	0y6gb15eb4	3d	ct
+気仙タクシー	14rsa1acrd	2v	ob
+水上タクシー	0vub80vi1p	2v	2r
+水鉄タクシー	0uzar0wwyv	3d	fs
+河芸タクシー	0vpxo0zhiy	2v	l
+沼田屋タクシー	0z7hp15bey	3d	16a
+沼館タクシー	15cn517s8z	3d	15z
+泉タクシー	0zi4116p4q	4b	vt
+泉タクシー	10c8w18p43	3d	13y
+泉中央タクシー	1399j18swl	3d	h5
+洛東タクシー	0w3ra0xw0b	2v	17
+津江タクシー	0s5gf0ni0w	3n	do
+浅白観光タクシー	0zmc813uqh	4b	172
+浅舞タクシー	15alm17x2h	3d	15z
+浜坂タクシー	0xhfh0uyt8	3d	2z
+浜松交通タクシー	0vi5g11xjk	47	1cv
+清水個人タクシー	0xdop15k0z	3b	114
+温泉タクシー	0sa7p0lh9g	2v	26
+温泉タクシー	0xclc0v1py	2v	2z
+港タクシー	12f2014xaw	2v	ta
+湯沢タクシー	152w617x10	3d	160
+湯田都タクシー	0udf20ojy4	2v	jf
+満濃タクシー	0ufby0tnrv	2v	1de
+滋賀タクシー	0w4530yjme	2v	xo
+滋賀中央タクシー	0x35n0z0ha	2v	xx
+瀬戸タクシー	0tlo60kwos	2v	18l
+瀬波タクシー	131wl15pv6	2v	tg
+烏山合同タクシー	0zos317757	3d	w6
+烏山合同タクシー	0zp8v172lp	3d	w6
+熊本交通タクシー	0repe0n1kh	2v	ys
+熊本駅構内タクシー	0redj0mwkk	2v	yt
+熊毛タクシー	0u4ff0png5	3d	jb
+熊谷タクシー	13tk719j50	3d	hv
+牛窓タクシー	0vbuc0uctc	3d	n3
+猪山タクシー	0vlei0x9yj	47	em
+玉名タクシー	0rq9q0mmf7	2v	yu
+玉林タクシー	0oh8g0mk06	3d	1gd
+玉造タクシー	0x1tq0rvth	2v	oj
+王塚タクシー	0t4mc0mvke	4b	131
+琉球交通タクシー	0dgwr0go0m	4b	wx
+田中タクシー	17ob619k3v	2v	1ba
+田野畑観光タクシー	16q9n1aydw	4b	nz
+由良タクシー	0uo0s0vzka	2v	32
+由良タクシー	0x79r0thc7	2v	1eu
+登坂タクシー	0yofz16yoy	3d	17b
+白井タクシー	0uhe20tjm0	3d	1di
+白岡タクシー	0yc2q165ej	2v	cy
+白鷹タクシー	12tmm16y96	2v	kk
+皆生タクシー	0x30y0sj0q	2v	1f6
+益田タクシー	0vgif0pd95	2v	oo
+相互タクシー	0uq1j0u5fj	2v	1dt
+相互タクシー	0vmza0wuub	5k	3j
+相互タクシー	0vp080x43l	47	fq
+相互タクシー	0y6h00yopf	2v	11x
+相互タクシー	1351q17l2w	2v	k1
+相山タクシー	12u0j18f6f	2v	ho
+相生タクシー	0tows0n0te	3d	127
+県都タクシー	1668t19c8m	2v	o0
+矢本タクシー	13h9r19glj	3d	hp
+矢野タクシー	0zhiu16kt1	2v	vt
+石原タクシー	0xuow16v35	3d	9v
+石和タクシー	0xk4x13ypb	2v	l9
+石塚タクシー	0yhvn0s2ew	3d	on
+石崎タクシー	0rls20napr	2v	yb
+石巻観光タクシー	13hgv19qz3	3d	hx
+磐梯観光タクシー	11l4h170yl	2v	152
+祐徳タクシー	0t73t0mds3	4b	13b
+神戸相互タクシー	0vka60wrkw	2v	3a
+福光タクシー	0zhnh106bn	2v	iu
+福原タクシー	0yoay17262	3d	17b
+福居タクシー	0yywz15ph0	2v	w3
+福島タクシー	0v5d30trfs	3d	n4
+秋南タクシー	156xb17zqo	3d	15z
+秋葉タクシー	11gzw14ph7	2v	tr
+立石タクシー	0obgl0nh31	2v	1g6
+竹田合同タクシー	0rsu80oew5	2v	dt
+第一タクシー	0udtq0vb7a	2v	qd
+第一タクシー	11eu214ejq	2v	tr
+第一タクシー	12cz714sfc	2v	t7
+第一構内タクシー	0xh0u17636	2v	96
+第一観光タクシー	0x94i127km	2v	1b0
+第三富士タクシー	0we2l10ha3	3d	rz
+簸上タクシー	0wj3r0s2g4	2v	og
+米山タクシー	13xh319flg	3d	hv
+米沢タクシー	12e08175no	2v	ke
+粟井タクシー	0tvoh0rd66	2v	qs
+糸魚川タクシー	10j7f12ab1	2v	tn
+紀北タクシー	0ul5f0x0l0	2v	ba
+網野タクシー	0xlx80w7rk	2v	x
+練馬タクシー	0xpqt15ylj	3n	vc
+美勢タクシー	0yj4312h7c	2v	19k
+美和タクシー	0zpq217il6	2v	17t
+美幸タクシー	0xhjq17277	3d	99
+美登タクシー	0ouvt0oegm	3d	id
+美鈴タクシー	0xn0b160b4	2v	ur
+羽山観光タクシー	12l71179sb	3d	km
+羽川タクシー	0z23k16i2x	4b	vu
+羽黒下タクシー	0yn3113mip	2v	19a
+能率タクシー	18hom17slc	2v	1c8
+能登観光タクシー	10xb6108gu	3d	zo
+臨港タクシー	0wr7n164w4	2v	110
+舞子タクシー	0tn9s0revr	2v	qs
+花園タクシー	0t2b10m5o2	3d	13a
+花岡タクシー	0u30p0pgmr	3d	j8
+花泉タクシー	14d4319ed2	2v	nh
+花輪タクシー	0xg1s13pod	4b	kq
+花鶴タクシー	0tfn30mfk2	2v	12d
+若柳中央タクシー	148ih199w2	3d	hs
+若柳観光タクシー	148fv19bbj	3d	hs
+若津タクシー	0sb4t0m8i8	4b	12i
+英田交通 タクシー	0w4x50uar6	4b	n9
+荒井タクシー	0vmr60vphn	2v	3p
+荒川タクシー	12rxj15x53	4b	ts
+菊川タクシー	0vkt112rtt	3d	1d4
+萬代観光タクシー	0u5m20uyht	2v	q5
+葵タクシー	11gq516otq	2v	147
+薗田タクシー	0viyx11xs0	3d	1cv
+藤田タクシー	0v9gb0trfz	3d	mw
+藤観光タクシー	12u0t15oux	3d	tg
+西会津タクシー	11pae163vy	3n	15d
+西大寺タクシー	0vepk0u2ry	2v	mx
+西宗タクシー	14jp019q0l	3d	nh
+西枇タクシー	0wkie105c2	4b	s8
+西海タクシー	0r7pp0iyg8	2v	18h
+西部タクシー	0vkz011zjw	2v	1cv
+親切タクシー	0xm8l164ce	2e	ur
+観光タクシー	0rb500l79t	2v	190
+観光タクシー	0ycv215le4	2v	co
+谷タクシー	0veb90uc96	2v	n3
+谷山タクシー	0oper0mj30	2v	1gd
+谷山タクシー	0opnm0mk00	2v	1gd
+豊中タクシー	0vora0x4bd	47	fq
+豊岡丸大タクシー	0xxev15jme	2v	bx
+豊川タクシー	0vsrl11aqr	2v	sm
+豊鉄タクシー	0vron119gr	3d	sm
+賀陽タクシー	0vura0tcky	2v	mr
+赤倉観光タクシー	147a217z6b	2v	k7
+足立タクシー	0xt3e16g0l	2v	vj
+輪島タクシー	119rn108jq	3n	zs
+辰巳タクシー	0w32t13e2v	2v	1db
+近畿タクシー	0vg3n0wgb2	2v	3d
+近鉄タクシー	0vezq0x9da	2v	eh
+近鉄タクシー	0zk0r0zonu	2v	zu
+近鉄東美タクシー	0x7zv11ijn	4b	li
+迫観光タクシー	141mi19fhv	3d	hv
+遊佐タクシー	14r9e16o49	4b	kh
+遠鉄タクシー	0vgom12k4s	3d	1cp
+遠鉄タクシー	0vlki11zmd	2v	1cv
+都タクシー	0vx2z0xlv6	2v	1i
+都タクシー	0w1z00xo4h	5k	1f
+都タクシー	0w2in0xrch	3d	15
+都タクシー	0w2pe0xra9	2v	15
+都タクシー	0wi33109vn	3d	r5
+都タクシー	12dnx14tna	2v	t7
+都タクシー	15c4l199zu	2v	nn
+都島タクシー	0vku40xcez	3d	f1
+酒田第一タクシー	14hmt16jp7	3n	ki
+酒田第一タクシー	14jzy16j8c	2v	ki
+酒田第一タクシー	14rbr16o3y	4b	kh
+野々市タクシー	0zfbk0zmby	3d	zt
+野本タクシー	0yl5e167n0	4b	bv
+金比羅タクシー	0u56r0v6il	2v	pz
+金津相互タクシー	0yqk30ysdq	3d	11h
+金津相互タクシー	0yr7j0ysna	2v	11h
+銀鈴タクシー	0w2zs0xroo	2v	15
+長与タクシー	0ri4n0l5i0	2v	18z
+長井タクシー	12t6616xth	2v	kk
+長野タクシー	0zocm1339r	3d	1at
+関東観光タクシー	0xz2h162l6	4b	bk
+関鉄タクシー	0y9cn175n6	4b	181
+阪急タクシー	0vki90wqr3	2v	3a
+阪急タクシー	0vqja0wwo5	47	2t
+阪神タクシー	0vij10wxh0	2v	3j
+阿南タクシー	0tuns0vgjh	2v	qb
+阿賀タクシー	11w1515p6j	4b	tt
+陸中観光タクシー	179x81and4	3n	ni
+雄勝タクシー	13nqf19oqs	3d	hx
+霧島タクシー	0oufn0mmj0	2v	1gd
+霧島タクシー	0ovjo0ml29	2v	1gd
+青山タクシー	0vtef0vdqn	2v	2r
+静鉄タクシー	0vv7b134t9	2v	1d5
+須玉三共タクシー	0xufs13hg0	2v	ks
+飯田タクシー	0x980127bo	2v	1b0
+飯田風越タクシー	0x9qc126hv	2v	1b0
+飾磨タクシー	0vvyk0vkjz	2v	2r
+駅前タクシー	0tw9t0shr1	3d	qp
+駒草観光タクシー	12suv18blm	3d	i0
+騎西タクシー	0yiin15yjo	3d	bz
+高千穂タクシー	0xog31740q	2v	92
+高松無線タクシー	0uqua0u4xa	2v	1dt
+高橋タクシー	0yry50ypnj	4b	11h
+高泉タクシー	13v5319262	3d	hf
+高砂タクシー	0t1qb0m98e	3d	139
+高砂タクシー	137fr18v3q	3d	h4
+高砂タクシー	138ee18grs	3b	h7
+高野タクシー	0rvxq0mwsp	2v	yi
+高陵タクシー	0zwzi10hoo	4b	j4
+高麗川タクシー	0y36415fun	3d	cj
+鰺ヶ沢観光タクシー	18jdh17b80	3d	1c7
+鳩タクシー	0vef70xbo6	2v	er
+鳴子タクシー	146kz18ev3	2v	hf
+鳴子中央タクシー	146co18elx	3d	hf
+鶴田タクシー	18hqw17sl8	2v	1c8
+鹿児島交通タクシー	0osny0mm8y	3d	1gd
+鹿又タクシー	13mfh19m7q	3d	hx
+鹿島台タクシー	13lbx197qz	3d	hf
+鹿島台タクシー	13lii197w1	3d	hf
+鹿角観光タクシー	179ae18jrz	2v	169
+鹿野タクシー	0xbnm176s3	2v	98
+麻生タクシー	0y9gb17ws8	2v	18a
+黒田原タクシー	10het174fm	2v	w7
+黒石タクシー	188mi185hz	3d	1c9
+黒磯観光タクシー	10ddi16zpa	2v	w5
+龍河洞観光タクシー	0t6kw0te98	2v	1em
+あわらぐるっとタクシー 19 十楽の森	0yt290ys9m	2v	11h
+岡崎市介護タクシー 24時間365日対応 (合) G-K Power	0w1o010q1j	2v	rr
+あわらぐるっとタクシー 6 OKAYU	0ysuj0yrre	2v	11h
+あわらぐるっとタクシー 8 農楽里	0yswj0yrvw	2v	11h
+旭交通タクシー/ASAHI KOTSU Co.,Ltd.	0osvp0mlcd	2v	1gd
+つばめタクシーLPGスタンド	0y0m6165hs	2e	bm
+沖縄観光タクシー|山下タクシー	0d92c0ggox	2y	xd
+介護タクシーアイフット	1dgex19pwl	2v	6a
+タクシーアシスト	0xnt116dy9	3d	u7
+介護タクシーあじさい	0velc0xaht	2v	er
+京成タクシーあたご 本社営業所	0y6o916kro	3d	ab
+介護タクシー ウィルサポート	12dg414v97	4b	t7
+福祉タクシー おでかけサポート	0vmvi120t4	2v	1cv
+介護タクシーお月さま	1381e193lo	2v	hd
+介護タクシーかいんど	0x2yh15kyp	2v	111
+介護タクシーかいんどりー	0vlbd0wvjw	2v	3j
+介護タクシーかるがも	14hzg1a993	3d	ht
+介護タクシーくま太郎	0xchw15kos	2v	114
+介護タクシーくりはら	14ah0194xo	2v	hs
+堺観光自転車タクシー「くるりん堺」	0v8pq0x5pl	52	e6
+堺観光自転車タクシー「くるりん堺」	0v8ug0x64w	52	e6
+安全タクシーグループ	0siy10mige	2v	124
+日本タクシーグループ 大阪運輸倉庫	0v7f50x3xm	2v	e9
+日豊タクシーグループ 日豊観光トラベル	0scuh0p1de	2v	dk
+岡山両備タクシー グレースタクシーカンパニー	0vg6f0tx42	2v	mu
+介護タクシーここふる	0vgwd0vz4c	2v	30
+介護タクシーコスモス	0wgl11093g	2v	re
+読谷介護タクシー コナケアタクシー&サービス	0dqtg0gkp7	3d	xc
+介護タクシー・コニーサポートキャブ	0vlm20vukl	2v	2l
+平和タクシーコーポレーション	0vd9a0tups	3d	mv
+平和タクシーコーポレーション 本社営業所	0vd8z0tupv	2v	mv
+タクシーサイト	0xnt116dy7	3d	u7
+介護タクシーさくら リムジン新潟	12bro14n5e	2v	td
+介護タクシーささき	14ccb1a81z	3d	ht
+介護タクシーさち	16aob19aia	2v	o0
+海上タクシーじゅうふく乗り場	0s89k0kk5o	33	18j
+タクシースクエアグッドラック 本社営業所	16bpl1710w	2v	164
+福祉タクシーすみれヶ丘	0t2bw0m38m	2v	13c
+大阪タクシーセンター	0viq20xcqm	3o	ey
+安芸津タクシーセンター	0uou80rh0d	2v	pj
+東京タクシーセンター	0xl0v16icw	2v	v0
+神奈川タクシーセンター	0x3ks162aw	2v	10i
+館林タクシーセンター	0yten15vcc	3d	176
+館林タクシーセンター	0ytix15ux7	2v	176
+両備タクシーセンター/Ryobi TAXI CENTER	0vcwz0tux1	2v	mw
+タクシーセンターあい配車専用	168qq171d7	2v	164
+東京タクシーセンター 運転者研修所	0xl0s16id1	2v	v0
+金沢文庫タクシータクシー乗り場	0wvwa1621q	2v	10x
+鳴門タクシータクシー予約	0uk3f0vjuc	2v	2o
+介護福祉タクシーたけのこ	110up13f1v	4b	sw
+浦安駅前タクシーターミナル	0xkrj16my2	2v	a0
+土浦タクシー つくば中央営業所	0yget17500	3n	17b
+つばめタクシー つばめケアセンター	0q6ge0n1uh	2v	y2
+福祉タクシーつむぐ	0rd0z0myog	2v	yr
+介護タクシーてぃーだ	0dptg0gmcu	3d	xc
+九州運輸局佐賀運輸支局本庁舎企画輸送関係バス·タクシー·トラック	0sgq60m1rb	4c	1w
+福祉タクシーないすらいふ	1fhc21g09m	2v	7w
+介護タクシーなごみ	0dqmj0gky5	2v	xc
+介護タクシー ねこのしっぽ	0voa3123x8	2v	1cv
+介護タクシー のぞみ	12nwx18oj6	3d	h2
+MKタクシーのりば	0vvq80xtgj	2v	1j
+MKタクシーのりば	0vwfw0xni1	4b	1c
+タクシーのりば	0t0x40mf5p	2v	138
+タクシーのりば	0vk0l11h4l	2v	1cz
+タクシーのりば	0vrm00xt01	2v	z
+タクシーのりば	0wr2l1653x	2v	110
+タクシーのりば	0xbzi16et3	2v	ue
+タクシーのりば	0xg6h16art	2v	u8
+タクシーのりば	0xni31727q	2v	92
+タクシーのりば	0xz2v15er3	2v	db
+タクシーのりば	0y7nk15d6t	2v	d8
+タクシーのりば	10c1u11mmg	4b	iy
+タクシーのりば	15zq71838t	2v	15q
+タクシーのりば	1dtl41egvm	2v	8h
+タクシー乗り場	1f6p81fs37	2v	58	たくしーのりば
+一般タクシーのりば	0vo290wwzo	2v	2t
+京成上野駅タクシーのりば	0xodi16e1x	3b	u7
+仙台駅東口タクシーのりば	134y818rey	3b	h4
+光タクシーのりば	0vivs11yni	2v	1cv
+別府駅タクシーのりば	0sgns0oneg	2v	di
+千里中央駅 タクシーのりば	0vqqs0x7m6	2v	fq
+南大沢駅前 タクシーのりば	0xgr815je2	3b	u3
+南洲タクシーのりば	0owzc0mlhi	2v	1gd
+名古屋城正門前 タクシーのりば	0wjj6107tc	3b	rk
+商店街・タクシーのりば	0wlor10n7c	31	s9
+宇都宮駅西口タクシーのりば	0zhol16nb8	3b	vt
+宝積寺駅前タクシーのりば	0zn9316tm5	3b	w9
+富士タクシーのりば	0vh0b11z7i	2v	1cv
+小形タクシーのりば	0w8ru14wd4	2v	1d1
+山陽タクシーのりば	0vctp0w9ou	2v	39
+山鹿市あいのりタクシーのりば	0rv7x0n4hr	2v	yi
+岡山駅西口 タクシーのりば	0vfn60ttvn	3b	mv
+川西池田駅 タクシーのりば	0vrsh0x0kf	3b	2w
+日本タクシーのりば	0vi4l1204w	2v	1cv
+橋本駅南口 タクシーのりば	0xf8u15go7	3b	116
+武蔵境駅南口 タクシーのりば	0xnjf15w2d	3b	uy
+浜松駅北口タクシーのりば	0vilq120e0	2v	1cv
+西鉄タクシーのりば	0s7cq0ma9q	2v	130
+近鉄タクシーのりば	0v1im0xulp	2v	gq
+遠鉄タクシーのりば	0vium11xqg	2v	1cv
+遠鉄タクシーのりば	0vk5611xgs	2v	1cv
+遠鉄タクシーのりば	0vn8211wal	2v	1cv
+遠鉄タクシーのりば	0voef120rh	2v	1cv
+阪急 タクシー のりば	0w1ro0xnse	2v	1f
+阪急タクシーのりば	0vjt30wnha	2v	3b
+阪急タクシーのりば	0vn7e0x8p5	2v	e0
+阪急タクシーのりば	0vo260wwz9	2v	2t
+阪急タクシーのりば	0vqm90x3tj	2v	fd
+飛騨タクシーのりば	0xvou10ygx	2v	lh
+香里園駅東口 タクシーのりば	0vou60xi6m	3b	f3
+タクシーのりば待合所	0vvq90xtg8	4b	1j
+粟島浦村乗合タクシーのりば 村上駅前	131wg15ptv	2v	tg
+第一交通タクシーのりば (近畿大学医学部附属病院)	0v10s0xbtj	3b	ez
+千葉構内タクシー ハイヤー部	0xfo5173vr	2v	96
+はとタクシー はまわき営業所	0sfs80oo61	2v	di
+介護タクシーはりま	0vjy10vuya	2v	2y
+介護タクシーはる	0xhcv1755l	2v	96
+介護タクシーハレノヒ	1114s17opl	2y	15i
+タクシー・バス待合所	0txvg0wf9e	4b	b8
+タクシー・バス待機場	131fy18qfw	5k	h3
+介護タクシーパワー	0dmvi0gvap	2v	wb
+介護 タクシー ひまわり	0w1oa0xnxy	3n	1f
+福祉タクシーひまわり	14bb3188ag	3d	hf
+南国タクシービル	0ouea0mmag	4b	1gd
+増留タクシービル	0ouoo0mkne	4b	1gd
+大川タクシービル	0urb10u3y1	4b	1dt
+介護タクシーピアノ	0v3v70x83u	2v	e3
+MKタクシーフィールドエキスポ	0vqae0xb0r	2s	e0
+介護タクシーフロイデ	0vk670wzva	3c	2v
+タクシープール	0vknx0wwjo	5k	3j
+タクシープール	0xbj816d8e	5k	ue
+タクシープール	0xjw215g6q	5k	u3
+タクシープール	0xngy15t4m	5k	ui
+タクシープール	0xnhj1727o	5k	92
+タクシープール	1exl21bx86	5k	65
+三鷹駅南口タクシープール	0xkv615vxa	2v	vh
+三鷹駅南口タクシープール	0xm4q15xss	2v	ty
+新小岩東北タクシープール	0xouq16kcy	5k	vf
+甲府駅南口タクシープール	0xkwq13sjd	5k	l7
+春日部駅西口タクシープール内駅前広場	0y8y116c5b	3g	ck
+春日部駅西口タクシープール内駅前広場	0y93s16bnc	3g	ck
+沖縄三越空港店琉風タクシープール店	0dalz0geii	4a	xe
+介護タクシーまるはま	0ut1u0qhdx	2v	p8
+介護タクシーミヤタニ	0vosb0x4h1	2y	fq
+介護タクシーみらい	0w4hc0q4dp	2v	ok
+東京都生活文化局計量検定所タクシーメーター港南検査場	0xhv716c85	4c	v3
+昭和タクシー ヨウタスカー	11p4o17riw	2v	143
+介護タクシーらっくり	12hgh15d7w	4b	tf
+介護福祉タクシールイール	1djf619s09	59	6f
+京阪大和田駅タクシーロータリー	0vllh0xfw2	3b	ft
+福祉タクシーわかば	0qwbj0p0ee	2v	ia
+栗原観光タクシー 一迫	145to18wuf	2v	hs
+錦タクシー 三国ヶ丘営業所	0v7iy0x7i1	3d	e6
+都タクシー 三国営業所	0yqka0ymbf	3d	11l
+秩父丸通タクシー三峰口営業所	0y7gy14oct	2v	d1
+大興タクシー 三河営業所	0w31x10jxd	3d	ro
+銀星タクシー 三股営業所	0p53s0ntxk	2v	i3
+吉野近鉄タクシー 下市営業所	0utuz0xu5t	2v	g8
+小田急交通 タクシー世田谷営業所	0xj5v161ez	2v	tz
+東都無線タクシー中井営業所	0xodb166wq	4b	um
+平和タクシー 中島営業所	0vh8s0tw0l	2v	mu
+東都無線タクシー 久我山営業所	0xmga160fk	3b	ur
+波根タクシー久手営業所	0wn4k0qt3s	2v	of
+イオン小牧 タクシー乗り場	0wrec10b2i	2u	rp
+タクシー乗り場	0db7o0gecq	2v	xe
+タクシー乗り場	0u7ht0of99	2v	jf
+タクシー乗り場	0v5j00x3hm	2v	fw
+タクシー乗り場	0vnnw12m0p	2v	1cp
+タクシー乗り場	0vog80x1ab	2v	2j
+タクシー乗り場	0w08b0xuv3	2v	1j
+タクシー乗り場	0x00f15q2j	2v	11d
+タクシー乗り場	0xe7j163j5	2v	107
+タクシー乗り場	0xftx169r7	2v	u8
+タクシー乗り場	0xh9d168dm	2v	u8
+タクシー乗り場	0xilj172cz	2v	97
+タクシー乗り場	0xqzu169lf	2v	u5
+タクシー乗り場	0z37t16ah3	2v	vx
+タクシー乗り場	1deys19o39	2v	6a
+タクシー乗り場	1f6p81fs37	2v	58
+トピレックプラザ タクシー乗り場	0xl9x16im3	2v	v0
+上北台駅前タクシー乗り場	0xr0015m5i	2v	ut
+下関駅東口タクシー乗り場	0twes0neuw	2v	j9
+下関駅西口タクシー乗り場	0twfi0neqo	2v	j9
+中河原駅タクシー乗り場	0xkc115pe0	2v	uj
+京王八王子駅タクシー乗り場	0xk6415ghn	2v	u3
+京都駅烏丸口 タクシー乗り場	0w4dr0xs1z	3b	11
+仙台駅西口タクシー乗り場	134z918r8v	2v	h7
+代々木駅前タクシー乗り場	0xm3t1687d	2v	v2
+保土ヶ谷駅西口タクシー乗り場	0x3qr15zyv	3b	10j
+保土ヶ谷駅西口タクシー乗り場	0x3v81607w	3b	10j
+信濃町駅前タクシー乗り場	0xlvu169kn	2v	um
+八幡山駅タクシー乗り場	0xl2v161ly	2v	tz
+八王子駅北口タクシー乗り場	0xk1z15g7z	2v	u3
+出雲大東駅前タクシー乗り場	0wui70rrvs	2v	ou
+刈谷駅南口タクシー乗り場	0w4o410gbb	2v	r1
+別大合同タクシー乗り場	0sgnx0onul	2v	di
+北上尾駅西口タクシー乗り場	0y9g315yje	2v	bt
+北信タクシー乗り場	0zp8r138gn	2v	1ax
+北口タクシー乗り場	0x8wd15qek	2v	v6
+千駄ヶ谷駅前タクシー乗り場	0xly8168y4	2v	v2
+南多摩駅北口タクシー乗り場	0xjij15rtq	2v	va
+南紀白浜空港タクシー乗り場	0ta5d0wx8f	4z	b9
+厳原港タクシー乗り場	0ufiv0jwx9	3d	18n
+古稀庵 タクシー乗り場	0ucur0ojvu	3d	jf
+吉祥寺駅前タクシー乗り場	0xno615yui	2v	uy
+吹田駅前タクシー乗り場	0vn470x9ve	2v	e0
+吹田駅北口タクシー乗り場	0vn8q0x9uh	2v	e0
+和泉多摩川駅タクシー乗り場	0xhs215y8o	2v	v4
+品川駅高輪口タクシー乗り場	0xhsm16ay8	2v	v3
+国際会館駅タクシー乗り場	0wab20xtz3	2v	18
+城南宮東鳥居前タクシー乗り場	0w1ko0xr5y	2v	13
+多摩川住宅タクシー乗り場	0xiqi15xao	2v	vh
+多磨霊園駅タクシー乗り場	0xksd15svk	2v	uj
+大和駅南口 タクシー乗り場	0x5ng15pm7	3b	102
+太平洋会館前タクシー乗り場	0xkft16fcl	2v	v0
+奥多摩駅前タクシー乗り場	0xvts14xic	2v	uf
+宮町タクシー乗り場	0y3v016261	2v	bi
+尾張一宮駅 タクシー乗り場	0wsqv1004x	2v	r0
+山水園 タクシー乗り場	0udfm0okf7	3b	jf
+岐阜駅北口 タクシー乗り場	0x11i0zwxy	3b	lx
+岩手県立大学前タクシー乗り場	16ful19b14	2v	ny
+川崎駅西口タクシー乗り場	0xadw167qp	3b	10b
+市川駅タクシー乗り場	0xppz16o38	3b	9n
+布田駅タクシー乗り場	0xjji15wli	2v	vh
+平和島駅 タクシー乗り場	0xe0f16are	3b	ue
+平塚駅北口タクシー乗り場	0wurq15h27	3b	10e
+平成駅前タクシー乗り場	0re7e0mxve	2v	yp
+庄内空港タクシー乗り場	14bur16eul	4z	ki
+御殿場駅富士山口タクシー乗り場	0wsli14kyq	2v	1co
+御殿場駅箱根乙女口タクシー乗り場	0wslb14l16	2v	1co
+恵比寿駅西口タクシー乗り場	0xjaz168se	2v	v2
+新代田駅タクシー乗り場	0xkjh1650f	2v	tz
+新富士駅富士山口タクシー乗り場	0wgfa1401l	2v	1cj
+新小岩駅南口タクシー乗り場	0xopq16kai	2v	vf
+新横浜駅(タクシー乗り場)	0x8lr161pv	3b	10p
+新橋駅汐留口前タクシー乗り場	0xkts16clh	2v	v3
+新橋駅烏森口タクシー乗り場	0xksg16chq	2v	v3
+新綱島駅タクシー乗り場	0xasu1635q	2v	10p
+日新タクシー乗り場	0ur0a0u45b	2v	1dt
+日野駅タクシー乗り場	0xltx15ke3	2v	up
+旭川駅北口タクシー乗り場	1exlg1bx7g	2v	65
+旭川駅南口タクシー乗り場	1exi21bx9n	2v	65
+木場駅タクシー乗り場	0xl1v16g54	2v	v0
+札幌駅北口 タクシー乗り場	1dg2419rea	3b	6b
+東久留米駅東口タクシー乗り場	0xr9q15sgb	2v	us
+東京女子医大病院 タクシー乗り場	0xn9f169kt	4v	um
+東加古川駅南口タクシー乗り場	0vlsc0vva8	2v	2l
+東尋坊タクシー乗り場	0ysro0ykle	2v	11l
+東岸和田駅東口タクシー乗り場	0uyvo0wz5x	2v	f5
+東村山駅東口タクシー乗り場	0xs4715q0r	2v	uu
+松江駅北口タクシー乗り場	0x5850s00c	2v	oj
+柏駅東口タクシー乗り場	0xzww16t1a	3b	9w
+桑名駅東口タクシー乗り場	0waig0zrdh	2v	k
+桑名駅西口タクシー乗り場	0waki0zr8n	2v	k
+武州長瀬駅南口タクシー乗り場	0y62q15f7a	2v	ct
+武蔵境駅北口タクシー乗り場	0xnlh15w0h	2v	uy
+武蔵境駅南口タクシー乗り場	0xnjd15w28	2v	uy
+武蔵小杉駅北口タクシー乗り場	0xdxv164xi	2v	107
+武蔵小杉駅新南口タクシー乗り場	0xdnu1657d	2v	107
+武蔵小杉駅東口タクシー乗り場	0xdv6164zo	2v	107
+浜松駅南口タクシー乗り場	0vij4120gg	2v	1cv
+浦賀タクシー乗り場	0woqb1698t	2v	110
+海浜幕張駅南口タクシー乗り場	0xjfa16ydw	2v	99
+深谷日赤 タクシー乗り場	0yopf15csc	2v	cu
+潮見駅前タクシー乗り場	0xk8s16h3g	2v	v0
+狛江駅北口タクシー乗り場	0xi8815yl5	2v	v4
+田園調布駅東側タクシー乗り場	0xfh5165k1	2v	ue
+田園調布駅西側タクシー乗り場	0xfhj165h3	2v	ue
+田町駅西口タクシー乗り場	0xja216bpc	2v	v3
+甲府駅南口タクシー乗り場	0xkur13srl	2v	l7
+盛岡駅タクシー乗り場	1686y19ayq	3b	o0
+直江津タクシー乗り場	10t5k133o0	2v	sw
+相互タクシー乗り場	0vky50wt2x	2v	3i
+矢野口駅タクシー乗り場	0xiwd15u7a	2v	va
+秋葉原駅東側タクシー乗り場	0xnaf16dvg	2v	u6
+秋葉原駅東側優良タクシー乗り場	0xnbi16dqt	2v	u6
+稲城市立病院タクシー乗り場	0xjby15rgd	2v	va
+稲城駅タクシー乗り場	0xihh15sos	2v	va
+第1タクシー乗り場	0xbor16enn	3b	ue
+経堂駅前タクシー乗り場	0xjnx1637i	2v	tz
+緑園都市駅タクシー乗り場	0x3ba15ucf	2v	10o
+聖蹟桜ヶ丘駅タクシー乗り場	0xjlr15oij	2v	uc
+若葉台駅タクシー乗り場	0xh9115qhw	2v	va
+荻窪駅北口タクシー乗り場	0xnsf161xq	2v	ur
+菱野団地タクシー乗り場	0wlom10n6t	2v	s9
+蒲田駅西口タクシー乗り場	0xct81698d	2v	ue
+蕨駅西口 タクシー乗り場	0xxa91678n	3b	d6
+西国分寺駅北口タクシー乗り場	0xnfi15pze	2v	u9
+西宮北口駅北東 タクシー乗り場	0vlu00wwyx	2v	3j
+西春駅東口タクシー乗り場	0woa0105tn	2v	r2
+西荻窪駅タクシー乗り場	0xnpt160db	2v	ur
+西鉄タクシー乗り場	0s8000mb32	2v	130
+足立区役所タクシー乗り場	0xt7p16g2i	2v	vj
+遠距離タクシー乗り場	0dat80gedd	2v	xe
+金沢駅東口タクシー乗り場	0zj5j0zomg	3b	zu
+鎌倉駅東口タクシー乗り場	0wu1815who	2v	11f
+長野駅東口 タクシー乗り場	0zo6912zk6	3b	1at
+関東労災病院タクシー乗り場	0xd89164qy	2v	107
+阪急茨木市駅前西口タクシー乗り場	0vr9h0xds5	3b	fo
+阪神タクシー乗り場	0vjp90x1nk	2v	2v
+阪神タクシー乗り場	0vky50wt3l	2v	3i
+青梅駅前タクシー乗り場	0xudo159zm	2v	vl
+静岡駅北口タクシー乗り場	0w39a13etc	2v	1db
+静岡駅南口タクシー乗り場	0w37013ex1	2v	1db
+飛田給駅北口タクシー乗り場	0xkdg15ufs	2v	vh
+飯山満駅前 タクシー乗り場	0xoih16ww9	3b	a6
+飯田橋駅前タクシー乗り場	0xnlh16bj7	2v	u6
+高井戸駅タクシー乗り場	0xm3p161ju	2v	ur
+高幡不動駅タクシー乗り場	0xkhc15lwx	2v	up
+高麗川タクシー乗り場	0y2ji15g3l	2v	cj
+鹿児島新港タクシー乗り場	0otjw0mnhq	3d	1gd
+タクシー乗り場3	0db2v0gecv	2v	xe
+鶴ヶ峰駅南口タクシー乗り場横	0x61015wem	2n	10m
+タクシー乗場	0x4sl15zvb	2v	10j
+タクシー乗場	1dpyr18zwb	2v	5i
+ヤマハスタジアム タクシー乗場	0vk3j12b7t	3b	1d3
+上松駅前タクシー乗場	0xtwl11x8u	2v	192
+和泉中央駅 タクシー乗場	0uztv0x4l3	3b	e1
+山都タクシー乗場	0ylh910zt9	2v	ml
+慈恵医大病院 タクシー乗場	0xkkv16c18	4v	v3
+立川駅南口タクシー乗場	0xn7315lya	3b	vb
+タクシー乗降場	0vn5c0x63j	2v	fq
+タクシー乗降場	0vzhm0xnjs	2v	1s
+あわらぐるっとタクシー乗降場所	0yt7f0yue5	2v	11h
+海上タクシー「亀島丸」	0xl2v0ws14	4b	1b
+55タクシー予約センター	0w2110xrl4	2v	13
+久留米タクシー 事務室	0sir00mhrx	2v	124
+北信タクシー 事務室	0zoqi138t3	2v	1ax
+上日向タクシー 事務所	0qmqu0ox59	2v	ie
+富良野タクシー 事務所	1e1gg1bzhv	2v	5f
+平タクシー 事務所	10jy018qyo	2v	13y
+田中タクシー事務所	0vf0c0xck0	2v	er
+秋北タクシー 事務所	17bxh16wgu	3d	167
+高砂タクシー 事務所代表	0t1rl0m9af	2v	139
+江戸川個人タクシー事業共同組合	0xns716nw6	3d	uz
+兵庫県タクシー事業協同組合	0vinr0wm2d	2v	3b
+大阪府タクシー事業協同組合	0vgfi0x8gs	2v	eb
+小倉タクシー事業組合	0tpvt0naqx	2e	128
+北恵那交通 タクシー事業部	0x8i211ixd	2v	li
+港交通 タクシー事業部	0v5i50tfs7	2v	mo
+ちょこっとタクシー 五箇荘駅	0whbc0yprx	2v	xm
+千代田タクシー 介護サービス事業部	0w5qp13g7p	2v	1db
+うだつタクシー介護センター	0u6zh0udk0	2v	q8
+函館タクシー 介護センター担当	1ao4618hdk	2v	4h
+岩国タクシー代行センター	0udba0q774	2v	jh
+赤穂タクシー 仲町営業所	0xq6t12fsm	2v	1b2
+三交タクシー 伊勢営業所	0v3az0zv5t	2v	2
+名鉄タクシー伊勢配車センター	0v2hw0zswc	2v	2
+日本中央タクシー 伊香保営業所	0zdpv14k5x	2v	16x
+タクシー会社	0t84k0mwti	3n	13w
+タクシー会館	1357u18rnw	3d	h4
+岩手タクシー会館	166or19bdp	4b	o0
+近江タクシー信楽	0vvwn0yf9x	2v	xq
+伊豆箱根交通 タクシー・修善寺配車センター	0w3so14m8l	2v	1ce
+乗合タクシー停留所	10398159dt	2v	16y
+乗合タクシー停留所	103c6158ye	2v	16y
+タクシー停車場	0ws8k0wei4	2v	1n
+介護タクシー 光	12auh14yms	2v	tb
+未来都タクシー 八尾営業所	0vc5n0xfjp	47	dy
+近鉄タクシー 八尾・山本地区無線センター	0vcue0xfyd	2v	dy
+近江タクシー八幡	0wdxi0yk2p	2v	xv
+美郷観光タクシー 六郷営業所	15mha1821f	3d	165
+黒銀タクシー 六郷営業所	15n1j181nv	3d	165
+長崎タクシー共同集金	0rb6b0l5tq	2v	190
+日本中央タクシー前	0z1d014to0	31	178
+朝日タクシー前	0ypl1168oq	31	17j
+はくろタクシー 加西北条営業所	0w0950vsfc	2v	2n
+山陽タクシー労働組合	0vdvt0wajz	2v	39
+仙都タクシー 労組事務所	135fd18v4g	3d	h4
+甲州タクシー 勝沼営業所	0xkdr145fo	2v	l6
+相互タクシー北新地のりば	0vhyh0x7vh	2v	ee
+近鉄タクシー北部無線配車センター・鈴鹿	0vr5v0zimm	2v	r
+東港タクシー(区バス)	12jfr156ki	31	t8
+東都タクシー 千住営業所	0xqma16fsi	3d	vj
+さいきタクシー 千同ビル	0utbh0qh7g	2v	p8
+北港タクシー千舟営業所	0visc0x4ep	2v	ev
+千葉県タクシー協会	0xh1c17173	2v	99
+名古屋タクシー協会	0wg8y109pt	2v	re
+宮城県タクシー協会	134j218vot	4b	h6
+岡山県タクシー協会	0vf430tz24	3d	mx
+日本福祉タクシー協会	0vlu70x00x	2v	2v
+栃木県タクシー協会	0zfo816kez	3d	vt
+社団法人兵庫県タクシー協会	0vhlp0wje3	2v	36
+社団法人岡山県タクシー協会	0vefj0tvbm	2v	mu
+社団法人神奈川県タクシー協会	0x3l0162a9	2v	10i
+福岡市タクシー協会	0t4640mcmu	2v	138
+高松タクシー協会	0ur960u62l	2v	1dt
+千葉タクシー協会 京葉支部	0xo1l16s0w	4b	a6
+タクシー協同チケット	0uuch0qpku	2v	p7
+個人タクシー協同組合	0xa91169vc	3d	10a
+千葉県東葛個人タクシー協同組合	0xtqp16otz	3d	9v
+和歌山県個人タクシー協同組合	0ujyf0whbr	2v	au
+土浦地区タクシー協同組合	0yheh17aoz	2v	17k
+板橋個人タクシー協同組合	0xs57165xi	3o	uv
+楽友個人タクシー協同組合	0w2xj0xroa	3b	15
+神奈川個人タクシー協同組合	0x0u5162ew	2v	10s
+福岡中央個人タクシー協同組合	0t1ds0md2g	3n	137
+秋田市個人タクシー協同組合	168p8173l6	2v	164
+福岡個人タクシー協同組合 事務所	0t7ox0mbuk	4b	13b
+東京都個人タクシー協同組合新宿支部	0xo4e167ov	4a	um
+東個人タクシー協同組合練馬事務所	0xpv815ymg	59	vc
+東京都個人タクシー協同組合足立オートガススタンド	0xtif16gfo	59	vj
+千葉県西部個人タクシー協同組合配車室	0xoty16rzz	2v	a6
+岐阜市個人タクシー協組	0x3g50zvw2	3d	lx
+にこにこタクシー 南営業所	1311h18pab	3d	h3
+みなとタクシー 南立石営業所	0shcp0okrd	59	di
+富士タクシー原町待機所	11s5118z71	3d	14a
+東鉄タクシー可児配車センター	0x26x10l3n	2v	ll
+黒田タクシー・可部交通・ダイエータクシー専用のりば	0v0b00qqsp	2v	pb
+東タクシー合名会社	0db9n0gg2r	2v	xe
+石川タクシー合名会社	0dp9b0gsbx	2v	wb
+米内沢タクシー合資会社	174go17npn	2v	15t
+米内沢タクシー合資会社 前田事務所	1701j17rf9	3d	15t
+よどりタクシー 吉野口駅	0uwq90xrct	2v	gj
+都タクシー 名古屋	0wi3d109vl	2v	r5
+名鉄タクシー名鉄東部交通 本社事務所	0wbss10pmj	2v	sq
+伏見タクシー向島(営)	0vzc80xt3x	4b	13
+備三タクシー向島(営)	0uvgp0saqc	2v	p6
+都タクシー 向日町営業所	0w1yv0xo5k	3b	1f
+熊谷構内タクシー 吹上営業所	0yipy15oqr	3d	dd
+日本タクシー 吹田営業所	0vner0xakl	3d	e0
+福祉タクシー和	0rt6q0n3k9	2v	z5
+中島 タクシー 営業所	0w1mx0xnun	3n	1f
+丸沼タクシー営業所	0zogt14tnr	2v	16w
+屋鋪タクシー営業所	0w0gv0xons	3d	1f
+湯野上タクシー営業所	1135j16n66	3d	141
+納庫タクシー営業所	0wh3811lc2	4b	sk
+開発タクシー営業所	0acdj0b2xq	3n	wy
+日交タクシー四辻営業所	0xa8h0wd01	2v	t
+三芳野タクシー 坂戸本社	0y8da15lus	2v	c4
+岐阜近鉄タクシー 垂井営業所	0wxza0zfl2	3d	lp
+新日本タクシー城東	0vi8f0xcew	3d	ef
+振興タクシー 多賀城営業所	136zx190to	3d	hd
+浪花タクシー大原営業所	0woni17p6k	2v	8y
+岩槻タクシー大和田営業所	0y54o1648b	2v	bo
+阪急タクシー 大阪営業所	0vkj10x4ef	47	ep
+富士タクシー 天神下営業所	168bl19d3u	3d	o0
+大原タクシー夷隅営業所	0wr2f17jf8	2v	8y
+温泉タクシー 嬉野営業所	0s3c50ldqz	2v	23
+大屋タクシー宇治営業所	0v0580zu93	3n	2
+未来都タクシー 守口営業所	0vk4o0xdnv	47	f1
+駒草観光タクシー 宮営業所	12ohr189jf	3d	i0
+石川タクシー富士 配車センター富士地区	0wi4r141k2	2v	1cj
+日本中央タクシー富岡営業所	0yug614h3n	31	16o
+大和タクシー 富谷営業所	13fq218rkg	3d	hk
+日本タクシー 寝屋川営業所	0vo370xh57	47	f3
+都タクシー寺尾営業所	12b7y14nx5	2v	td
+タクシー専用	0vpsj0uc10	5k	ms
+タクシー専用	0y6g815ee8	5k	ct
+那須合同タクシー専用	10dgp16zrs	5k	w5
+京王タクシー専用のりば	0xk8l15gh1	2v	u3
+長野タクシー専用乗り場	0zovi12zgg	2v	1at
+阪急タクシー専用乗り場	0vm940wzql	2v	2v
+タクシー専用待機所	0v4ih0x2vm	2v	fw
+タクシー専用駐機場	0sjty0micf	5k	124
+タクシー専用駐車場	0pkvq0ohiw	5k	i7
+タクシー専用駐車場	0zhno16nf7	5k	vt
+タクシー専用駐車場	0zhsb16nbt	5k	vt
+タクシー専用駐車場	1dsyu191bp	5k	5i
+ちょこっとタクシー 小幡	0whea0ypmm	2v	xm
+名鉄タクシー小牧車庫	0wrfm1077j	5k	rp
+あさひタクシー山王営業所	169ix173dh	2v	164
+介護タクシー山羊よしこ	0dq270gmi5	3d	xc
+富良野タクシー山部営業所	1dtkc1byyz	2v	5f
+沼田屋タクシー 岩宿営業所	0z53915cro	2v	16a
+鎮西タクシー 岩野営業所	0swzf0l964	2v	1y
+崎津タクシー (崎津タクシー)	0qed70lhi1	57	yc
+空港タクシー 川内営業所	0u9qg0v8i3	2v	pz
+中央タクシー 川副営業所	0s9pv0m4at	2v	1w
+介護タクシー川村	1aoty18get	2v	4h
+練馬タクシー 川越営業所	0y2et15p6h	2v	cd
+東栄タクシー市場待機所	0wb7911xzc	4b	s1
+名古屋近鉄タクシー弥富営業所	0we020zuk0	2v	rv
+近江タクシー彦根	0wq070ytim	2v	xj
+大森タクシー待合所	0wvo70ufuw	2v	1f8
+尾張タクシー 待合所	0wt13100dc	2v	r0
+新興タクシー待合所	0x8l8167h4	2v	10z
+都タクシー待合所	12eui14tz2	4b	t7
+タクシー待機エリア	0viio120gl	5k	1cv
+タクシー待機場	0p5k00nqix	5k	im
+タクシー待機場	0par80mynr	47	1gc
+タクシー待機場	0sugr0qnjy	5k	qj
+タクシー待機場	0ttj00s9je	5k	qw
+タクシー待機場	0uort0xgus	5k	b4
+タクシー待機場	0uqgh0ro4v	5k	pp
+タクシー待機場	0uv4d0s1k1	5k	ow
+タクシー待機場	0uzsy0x4ja	5k	e1
+タクシー待機場	0v56t0x7rq	2v	e3
+タクシー待機場	0vea30w4t8	5k	30
+タクシー待機場	0vgvg0w9si	5k	3c
+タクシー待機場	0vhaq0w8kc	5k	3c
+タクシー待機場	0vicc0x7mk	5k	ee
+タクシー待機場	0vjoa0x1it	5k	2v
+タクシー待機場	0vkop0x2n7	5k	2v
+タクシー待機場	0vks80x7z9	5k	ep
+タクシー待機場	0vkyj0wt3j	5k	3i
+タクシー待機場	0vlho0wupo	5k	3j
+タクシー待機場	0vlqm0wwxo	5k	3j
+タクシー待機場	0vo2r0wwzd	5k	2t
+タクシー待機場	0vqt10wvqy	5k	2t
+タクシー待機場	0vrmd0xszq	5k	z
+タクシー待機場	0vrn70x2ay	5k	fd
+タクシー待機場	0vsea0x765	5k	fl
+タクシー待機場	0vu0x0xh3f	5k	fv
+タクシー待機場	0vzh70xnjm	5k	1s
+タクシー待機場	0vzne10rt8	2v	rr
+タクシー待機場	0w69b0xqld	2v	12
+タクシー待機場	0wao60ycc7	5k	xw
+タクシー待機場	0wex20yih5	5k	xv
+タクシー待機場	0wvl415rpe	5k	11d
+タクシー待機場	0ww1n150ux	5k	10h
+タクシー待機場	0wxol0zm8q	5k	lr
+タクシー待機場	0x0560yd0p	5k	xy
+タクシー待機場	0x7jk0uhq4	5k	1f8
+タクシー待機場	0xmci16ahm	5k	u6
+タクシー待機場	0xw8316dhh	5k	vj
+タクシー待機場	0yfbc0yruw	47	11r
+タクシー待機場	18n5u18fy7	5k	1c5
+タクシー待機所	0v1vv0x257	2v	e1
+タクシー待機所	0v5bu0x4vr	47	e9
+タクシー待機所	0xpx215b0c	5k	tw
+タクシー待機用	0urbu0qol9	2v	p9
+軽井沢観光タクシー 御代田営業所	0yz5l13nzt	3d	1a3
+宝タクシー 徳重営業所	0wcc210fa5	3d	rj
+介護タクシー恵愛	1ef9u1bit7	2v	85
+京成タクシー成田営業所	0xuoh17jjc	3d	9p
+五戸タクシー戸来営業所	17vja19e3w	2v	1bk
+冨士タクシー 扇田待機所	17cql184c0	3d	15w
+北都交通タクシー 手配センター	1dfo319q8u	2v	6a
+指宿タクシー指宿営業所	0o31v0mt99	2v	1fy
+名鉄知多タクシー 採用担当	0vx4t10aar	2v	r3
+タクシー政和自動車	0xqxf16fgi	2v	vj
+みなとタクシー整備工場	0shcm0oksi	59	di
+光タクシー 整備工場	0w0tb0stzm	59	mz
+北九州個人タクシー整備工場	0tp6a0na2v	2v	128
+直江津タクシー 整備工場	10tew134y9	59	sw
+西鉄タクシー整備工場	0t5rr0m9o8	4b	136
+ちょこっとタクシー 文化学習センター前	0wh570yorl	2v	xm
+大興タクシー 新安城駅のりば	0w4ge10m9q	3d	ro
+佐土原みやこタクシー 新富営業所	0puwj0omkf	3d	ib
+はとタクシー 新潟整備工場	12chh14vhq	4b	t7
+日本タクシー日タク観光バス可児営業所	0x1lu10k5v	3b	ll
+宮交タクシー 日向営業所	0qmz30oxl9	2v	ie
+近江タクシー日野	0w6ct0yrig	2v	xl
+近鉄東美タクシー 春日井営業所	0wqew10i3m	2v	s0
+韮崎タクシー本町車庫	0xntk13ju9	2v	le
+丸和保原タクシー本社	1279218201	2v	144
+伊予鉄タクシー 本社	0tn780rbyo	4b	qs
+備三タクシー 本社	0uwqd0scwg	2v	p6
+十日町タクシー 本社	10ppr147jo	2v	t2
+合川タクシー本社	177le17kls	3d	15t
+山元タクシー 本社	12inw18qsc	3d	hl
+有交紀北タクシー本社	0umgy0x67q	2v	al
+東タクシー本社	12eu515031	4b	ta
+浜松タクシー本社	0vjkk122j6	2v	1cv
+神奈中タクシー 本社	0x3bx15hrk	2v	100
+遠鉄タクシー 本社	0vla6120vk	3n	1cv
+関西タクシー 本社	0uus30qrn2	2v	pd
+つばめタクシー 本社事務所	0x3tq0slfe	2v	1f6
+名鉄岡崎タクシー 本社事務所	0w08g10s3b	2v	rr
+さわやかタクシー 本社営業所	10xrc14me2	2v	tv
+一二三タクシー 本社営業所	0ypkm168u3	2v	17j
+上田タクシー 本社・営業所	0z52g135bi	2v	193
+多摩田園タクシー 本社営業所	0xeau160bj	47	109
+安田タクシー本社営業所	0p4z80msac	4b	1ft
+宮城タクシー 本社営業所	1318918p5d	3d	h3
+浜松日本タクシー 本社営業所	0vh1e11zx7	47	1cv
+都タクシー 本社営業所	0yrzw0yp9w	3d	11h
+銀座タクシー 本社営業所	0tm0w0rb8v	2v	qs
+武雄タクシー 本社総務部	0s9yi0lghx	2v	26
+みなとタクシー 本社配車センター	0tlic0mndm	2v	12o
+北海小型タクシー 本社(配車・予約)	1anws18g5o	2v	4h
+つばめタクシー 来迎寺営業所	11acp149b6	2v	tr
+介護タクシー 東大コーポレーション	0yjs215cwv	2v	cu
+介護タクシー 東大コーポレーション	0yke015dpv	2v	cu
+近鉄タクシー東大阪総合営業所	0veq80xf90	2v	f9
+Tohoタクシー 東邦無線センター	1dim819moa	2v	6i
+愛媛近鉄タクシー松山南営業所	0tl3b0reb7	2v	qs
+京成タクシー松戸東	0xv4016sis	3d	9v
+大和タクシー 松見公園営業所	0yhmh173mw	2v	17b
+加賀タクシー 根上テレホン	0z9yj0z9o9	2v	zr
+タクシー案内所	0udk00olu0	2v	jf
+岡山駅タクシー案内所	0vfk80ttw2	2v	mv
+金沢駅構内タクシー案内所	0zj5a0zoo5	2v	zu
+鶴来駅前タクシー案内所	0z9hk0zmr2	2v	zn
+更埴観光タクシー 森(営)	0zf5a12woj	3d	19d
+625タクシー横浜	0xbp0161ad	2n	10p
+川崎タクシー 武蔵小杉営業所	0xcna165px	47	107
+介護タクシー歩希	0vjps0x4mq	2v	ev
+八幡タクシー 永犬丸営業所事務所	0tn3w0n0qw	3n	127

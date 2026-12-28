@@ -1,0 +1,2594 @@
+高石パーキングエリア	0v62a0x2z1	32	fw
+高石ホンダ二輪	0v4vb0x2tx	59	fw
+高石マリーナ	0v5590x2k6	5b	fw
+朝日放送 高石ラジオ送信所	0v43f0x2x6	3q	fw
+毎日放送 高石ラジオ送信所	0v4850x3q1	3q	fw
+高石中央卸売市場	0v3yw0x2yp	l	fw
+高石中学校	0v4sn0x3we	3a	fw
+高石二丁目ゆり駐車場	0xgkh15tl4	5k	10d
+高石二輪	0v3k60x3ae	59	e1
+高石五丁目	0xg6l15u85	31	10d
+高石交通安全協会	0v5cr0x34c	58	fw
+高石保育園	0swwk0stbb	49	1e2
+高石保育園	0xghp15tq1	49	10d
+高石児童遊技場	0v5cy0x2xr	3g	fw
+高石公園	0xgg215ucc	3g	10d
+高石公園	12zzz18qsk	3g	h3
+高石六丁目	0xfzy15ugr	31	10d
+高石 内田呉服店	0v4f20x2x6	55	fw
+高石内科循環器クリニック	0viez0x8ki	2h	ee
+高石内科胃腸科	0xo8y16hgu	2h	ub
+高石出口	0v5g90x2kh	2b	fw
+高石割烹仕出し店	118by13s2u	c	th
+高石割烹仕出し店	118hw13vn8	4a	th
+高石割烹仕出し店	118lo13szn	c	th
+ドラッグセイムス高石加茂店	0v4mm0x38i	2y	fw
+高石加茂病院	0v4ka0x3oa	4v	fw
+高石加茂郵便局	0v4e20x38v	5d	fw
+高石動物病院	0wuba15qb6	3k	11d
+高石動物病院	0xmzj15y03	3k	ty
+高石医院	0xben0vru6	2h	3l
+もめんや高石千代田店	0v4fn0x2ei	2w	fw
+ディスカウントスーパー もめんや 高石千代田店	0v4fy0x2em	2u	fw
+高石千代田郵便局	0v4970x265	5d	fw
+大阪信用金庫 高石南支店	0v48p0x305	5g	fw
+セブンイレブン高石取石6丁目店	0v3rx0x3yq	2k	e1
+セブンイレブン 高石取石7丁目店	0v4ck0x4si	2k	fw
+高石司耳鼻咽喉科	0u5sr0v8hi	2h	pz
+高石呉服店	0r00f0lsvc	55	18k
+高石商会	0xxa5166md	28	d6
+高石商工会議所	0v4aw0x3ca	3o	fw
+高石団地入口	0xgh915ucw	31	10d
+高石団地前	0xgjj15uc8	31	10d
+高石土木	0xq0t16iv6	4a	vf
+高石地域包括支援センター	0xglz15te0	3c	10d
+高石垣ファーム	0u4mf0wkei	5a	b2
+高石大明神	0vl8r0x8qm	40	em
+高石大橋	0v4y90x275	4m	fw
+高石大神	0ve740w4pe	40	30
+高石富士見台緑地	0xg7815uff	3g	10d
+ホームセンターコーナン高石富木店	0v4dk0x4qi	36	fw
+高石富木郵便局	0v4iv0x48n	5d	fw
+高石寺前公園	0xgn715tu1	3g	10d
+高石小学校	0v4pe0x2tn	43	fw
+袴腰山	1090f15gzz	45	14x	高石山
+高石山公園	0x3qp16ydk	3g	9m
+高石峠	0yuh9144j2	45	16d
+ゆずからりん高石工場	0v40i0x3ii	47	fw
+高石工場夜景	0v5h30x174	4t	fw
+高石市ジョギング広場	0v4u10x3m1	3g	fw
+高石市ネイルサロン 美容爪クリニックサロン	0v5pl0x3hv	50	fw
+スポラたかいし (高石市ふれあい健康増進センター)	0v46l0x2uh	2s	fw
+高石市・ロミタ市姉妹都市宣言	0v47w0x311	3m	fw
+高石市営住宅	0xghe15udd	2n	10d
+高石市営浜墓地	0v4dt0x1t3	3s	fw
+高石市役所	0v4fc0x3jl	4c	fw
+高石市役所 別館	0v4eh0x3l6	4c	fw
+高石市社会福祉協議会	0v4e50x3ku	3c	fw
+高石市立ふれあいゾーン複合センター	0v46c0x2u6	3w	fw
+高石市立中央プール(市民プール)	0v4qh0x3cr	4b	fw
+高石市立中央公民館	0v4r30x3dc	3h	fw
+高石市立体育館	0v4vi0x2sy	2p	fw
+高石市立加茂保育所	0v4fk0x42r	49	fw
+高石市立加茂小学校	0v4ho0x3lv	43	fw
+高石市立取石保育所	0v48p0x47u	49	fw
+高石市立取石小学校	0v4690x41w	43	fw
+高石市立図書館	0v4hf0x2wr	3p	fw
+高石市立図書館分館	0v4910x4e5	3p	fw
+高石市立幼稚園高陽幼稚園	0v48v0x23s	49	fw
+高石市立教育研究センター	0v49z0x2c8	3d	fw
+高石市立東羽衣小学校	0v58o0x3lv	43	fw
+高石市立母子健康センター	0v5bc0x2yp	2h	fw
+高石市立清高小学校	0v43y0x3dv	43	fw
+高石市立綾園保育所	0v4750x2p8	49	fw
+カモンたかいし(高石市立総合体育館)	0v4el0x3o1	2n	fw
+高石市立総合保健センター	0v59c0x31h	4c	fw
+高石市立羽衣保育所	0v59d0x35b	49	fw
+高石市立羽衣小学校	0v5ax0x3ch	43	fw
+高石市立老人福祉センター 慶翠苑	0v5lj0x3ea	3c	fw
+高石市立診療センター	0v58t0x31r	2n	fw
+高石市立野外活動センター体力づくり広場	0v4i40x1zi	3g	fw
+高石市立高石中学校	0v4rg0x3u4	3a	fw
+高石市立高石保育所	0v4kn0x2et	49	fw
+高石市立高石小学校	0v4p30x2u3	43	fw
+高石市総合ライフケアセンター	0v5at0x2zs	3c	fw
+高石市 羽衣 美容室 Orange	0v4zo0x3qj	50	fw
+高石市 羽衣 美容室 Orange	0v5b80x3pu	50	fw
+高石市老人保健施設(きゃらの郷)	0v5bj0x311	4b	fw
+高石市 野外活動センター	0v4pk0x27b	3g	fw
+高石市高師浜グラウンド	0v4r00x279	2r	fw
+高石市高砂公園	0v5qv0x0rn	3g	fw
+高石幼稚園	0v4t50x2wh	49	fw
+高石店	0v3xf0x3cc	1p	fw
+高石建設	0xgts15uc0	3d	10d
+高石弥生公園	0xgvy15u98	3g	10d
+高石弦巻公園	0xgv915uc8	3g	10d
+高石接骨院	0xsvy16eq9	4f	vj
+高石整形外科医院	0xo9716hhn	2h	ub
+高石斎場	0v4ms0x2e7	3s	fw
+ウエルシア高石東羽衣店	0v51e0x3t0	2y	fw
+ウエルシア高石東羽衣店(保険調剤窓口)	0v5160x3t3	2y	fw
+高石東羽衣郵便局	0v4zj0x3fs	5d	fw
+高石松風マンション	0v4ls0x2xw	37	fw
+イング 高石校	0v4fl0x2sg	3u	fw
+高石桜ヶ丘公園	0xglw15u4c	3g	10d
+高石森下公園	0xgrv15u2o	3g	10d
+高石橋	0v4700x24v	4m	fw
+高石機械産業	0w05a0xrfw	47	13
+高石機械産業	0ye630ypm1	3d	11r
+高石機械産業亀岡営業所	0w7t40xbcy	4a	v
+高石次郎作品館・閑人館	100gt10560	2g	j4
+高石歩道橋	0xgt615ufm	4m	108
+高石歯科	0vs9b0vi0l	4n	2r
+高石歯科クリニック	0xo4116geu	4n	ub
+高石歯科医院	0vs950vi0c	4n	2r
+高石浦	0s7bl16d5d	4q	u2
+高石消防署 高師浜出張所	0v4w00x2hu	4r	fw
+高石漁港内砂浜(天然砂浜)	0v5880x2qn	4q	fw
+遺徳会 高石特別養護老人ホーム	0v3u40x3o3	3c	fw
+高石特養在宅介護支援センター	0v3u40x3o3	3c	fw
+高石石神公園	0xgsc15ucb	3g	10d
+高石神社	0v4yi0x2st	40	fw
+高石神社	0xgo815tx1	40	10d
+高石神社	0xnpx16qjz	40	9n
+高石神社 鳥居	0v4x70x2t9	4e	fw
+高石第2	0v4kj0x2v3	5k	fw
+高石第3公園	0xgbp15u8u	3g	10d
+高石米店	0vx27148n3	5i	1ce
+共和商事 高石給油所	0v4cb0x4ob	2e	fw
+府営住宅 高石綾井 1棟	0v4jg0x3iy	37	fw
+府営住宅 高石綾井 2棟	0v4kj0x3i8	37	fw
+府営住宅 高石綾井 3棟	0v4lj0x3j9	37	fw
+府営住宅 高石綾井 4棟	0v4kc0x3jn	37	fw
+府営住宅 高石綾井 専用公園	0v4m70x3j8	3g	fw
+タイムズ高石綾園	0v4820x2yi	5k	fw
+ファミリーマート 高石綾園一丁目店	0v4ie0x313	2k	fw
+業務スーパー 高石綾園店	0v3y90x2fh	2u	fw
+高石綾園郵便局	0v47j0x2og	5d	fw
+高石美容室	0v9ex0xgxl	50	fc
+タイムズ 高石羽衣	0v5hb0x38m	5k	fw
+高石羽衣5丁目	0v54e0x38r	5k	fw
+オークワ 高石羽衣店	0v5hc0x373	2u	fw
+サイゼリヤ 高石羽衣店	0v5hf0x39l	1o	fw
+高石胃腸病院	0xo9016hhg	4v	ub
+高石自動車スクール	0v3xs0x2bk	3r	fw
+サンドラッグ 高石薬局(調剤窓口)	0v4kf0x2yi	54	fw
+高石藤井心臓血管病院	0v4dm0x30y	2y	fw
+タイムズ 高石藤井病院	0v4c60x2wi	5k	fw
+高石藤井病院	0v4cp0x2xb	4v	fw
+高石藤井第二病院	0v4i90x2m2	4v	fw
+高石西第1公園	0xgw715tvh	3g	10d
+高石西第2公園	0xgqy15tra	3g	10d
+高石西第3公園	0xgr015tsa	3g	10d
+高石見晴し緑地	0xgma15txp	3g	10d
+高石見晴らし緑地	0xgnf15tvg	3g	10d
+高石記念プール	0xntm169i7	34	um
+高石警察署	0v5dg0x355	58	fw
+高石警察署千代田交番	0v4e00x2bx	58	fw
+高石警察署富木駅前交番	0v4jn0x46d	58	fw
+高石警察署 東羽衣交番	0v5jy0x3jj	58	fw
+高石警察署綾井交番	0v47g0x34d	58	fw
+高石警察署高石駅前交番	0v4jv0x2tx	58	fw
+高石農園	0unww0x2bs	4b	ba
+高石郵便局	0v4pi0x2no	5d	fw
+高石障害者作業所	0v55c0x3ad	3c	fw
+高石電気商会	0xpm415wi8	3y	vg
+ミスタードーナツ高石駅前ショップ	0v4i60x2wb	1p	fw
+高石駅前チャンスセンター	0v4i00x2w4	2j	fw
+てこや 高石駅前店	0v4lp0x2x5	7	fw
+サンディ 高石駅前店	0v4fh0x2v7	5i	fw
+スギドラッグ 高石駅前店	0v4d20x2wg	54	fw
+関西スーパー 高石駅前店	0v4m20x316	2u	fw
+魚民 高石駅前店	0v4gy0x2we	7	fw
+スギドラッグ高石駅前店(保険調剤窓口)	0v4cy0x2w7	2y	fw
+タイムズ 高石駅前第4	0v4na0x2uz	5k	fw
+高石駅前第二自転車駐車場	0v4fq0x2to	2n	fw
+高石駅前西商店街	0v4kf0x2vn	2o	fw
+高石駐在所	13zpi19c83	58	hv
+ウエルシア高石高師浜店	0v4vc0x2sr	2y	fw
+ファミリーマート 高石高師浜店	0v4rt0x2ph	2k	fw
+大阪府立高石高等学校	0v4cr0x20r	5m	fw	高石高校
+高石 高橋新聞店	13zpj19byu	4a	hv
+大阪府立高石高等学校	0v4cr0x20r	5m	fw	高石高等学校
+Stage 高砂	135x718xqe	37	h4
+auショップ 高砂	0xrbx16kzt	3y	vf
+あまのひ高砂	0vmfb0vpyd	4b	3p
+うらわ高砂	0xzpk164m5	5j	bl
+おでん高砂	0zhwq0zp0z	j	zu
+びぃぷらす高砂	0vlx00vq54	3h	3p
+ふぁーみんSHOP 高砂	0vnph0vp04	2u	3p
+アスパ高砂	0vnmb0vq6l	2o	3p
+アベニュー高砂	135y918y84	37	h4
+アヴァンセ高砂	135l118xx8	37	h4
+アーバンシティ高砂	135nz18y9x	37	h4
+イトーヨーカドー高砂	0xrc616l3d	2u	vf
+エムズクローゼット高砂	0t3t80mb1o	5k	136
+クリクラ・高砂	0vmfl0vpy3	5i	3p
+コープ 高砂	0vo8h0vof8	2u	3p
+サンヒルズ高砂	0xzit164eo	37	bl
+サンモール高砂	0vm4q0vq7o	2o	3p
+サーパス高砂	0u0wa0pfff	37	j8
+シャレード高砂	0vmbk0vq3b	4b	3p
+ジョイフィット高砂	0t3vl0mb2k	2p	136
+ソフトバンク高砂	0vnss0vq5n	3y	3p
+タック高砂	0xzma163yw	37	bl
+デイサービスセンター高砂	0wfhg14f29	3o	1cu
+トヨタレンタカー高砂	1364118yao	39	h4
+ドコモショップ 高砂	0vnse0vq80	4d	3p
+ドーミー高砂	1361l18xq9	37	h4
+ニュー高砂	0vbjf0xey3	7	dy
+ハイネス高砂	135v418xvh	37	h4
+パブ高砂	0xigl1698z	1k	u8
+パーク高砂	135im18pc7	37	h7
+ファイン高砂	1366e18xyr	37	h4
+ファミリエール高砂	136c918ykn	37	h4
+フォーブル高砂	135n418y23	37	h4
+フォーブル高砂	169yk1756d	37	164
+フロンティア高砂	135mm18y71	37	h4
+フローレンス高砂	136fv18y2b	37	h4
+ブランドール高砂	0xtep16afu	4b	u5
+プラテリア 高砂	1bykm19330	37	5e
+プルミエール高砂	135yh18y3v	37	h4
+プレステージ高砂	0vm1l0vq3o	4b	3p
+プロムナード高砂	135nj18ya8	37	h4
+ベルトピア高砂	0vmdc0vq3e	4b	3p
+ペルル高砂	136ry18y6o	37	hd
+ホテル高砂	0t2ms0t0zh	1v	1eo
+ホワイトキャッスル高砂	136yr18y6t	37	hd
+ボヌール高砂	135yy18xpb	37	h4
+マンション高砂	0vj2g0x9t0	37	ew
+マンション高砂	16926173xn	37	164
+メゾン高砂	0x2wi1621q	37	10k
+メゾン高砂	0xzjn163x8	37	bl
+ライオンズガーデン高砂	0xrdj16knl	37	vf
+ライオンズシティ高砂	0xrg916l8f	4b	vf
+ライフロハス高砂	0u7lw0otmd	2u	jo
+ライフロハス高砂	0u7lw0otme	1h	jo
+ラポール高砂	0xzfa163u7	37	bh
+リハビリパーク高砂	1361418xv4	3c	h4
+リヴィエール高砂	135ni18xzh	37	h4
+レンタルスペース高砂	0vmrc0vq6j	3i	3p
+ロイヤルコーポ 高砂	0vm8e0vq36	4b	3p
+ロイヤルヒルズ高砂	0xzn2163x5	37	bl
+和味や高砂	0t3ys0maxx	7	136
+大川産婦人科・高砂	0sdet0ov7b	2h	dk
+枡政 高砂	0vmvb0vq1x	8	3p
+製鉄記念室蘭病院サテライトクリニック高砂	1bx9g192tq	4v	5e
+飛騨中華そば 髙砂	0yjbe1106p	n	ml
+高砂	0t3tc0mb48	31	136
+高砂	0tguj0krms	1b	18l
+高砂	0uuy70qqpr	1o	p9
+高砂	0v61d0x14d	55	fw
+高砂	0vohv0x8pw	5i	e0
+高砂	0w8u60u5mp	1k	n1
+高砂	0wb9i0wmb5	1o	2i
+高砂	0wd881072q	7	rg
+高砂	0wtub15tvn	31	11f
+高砂	0wuoy15ol9	31	11d
+高砂	0wwwi10601	7	s6
+高砂	0wz1o15617	31	118
+高砂	0x0px15smr	7	10o
+高砂	0x5oy0voac	7	3l
+高砂	0xbaa15ouc	1k	v6
+高砂	0xf9v167pr	7	ue
+高砂	0xnjh15r3f	7	u9
+高砂	0xnwn12g0f	o	1b2
+高砂	0xo8312fd3	o	1b2
+高砂	0xxmd16b5k	12	cb
+高砂	0xzek18gbk	31	183
+高砂	0yahl15xlo	12	cr
+高砂	0yc5t16u7e	5j	17s
+高砂	0ygpy17atz	7	17k
+高砂	0zhp216mm6	7	vt
+高砂	12xh518ru6	7	hb
+高砂	14lnf16hs4	31	ki
+高砂	16a5s1994g	7	o0
+高砂	185o517vd9	7	1br
+ベルシーヌ 高砂 1	1bxqg1937h	37	5e
+高砂1丁目	1bx1m19324	31	5e
+高砂1丁目公園	0xziq164p9	3g	bl
+高砂1丁目公園	1bx5j192x6	3g	5e
+まいばすけっと 高砂1丁目店	0xqsw16kiw	5i	vf
+高砂1丁目第2	0t3td0mb21	5k	136
+高砂1丁目第3	0t3wz0mauw	5k	136
+高砂1丁目第5	0t3wg0mawu	5k	136
+高砂1丁目第7	0t3z80mavw	5k	136
+ネオハイツ高砂2	1362t18y77	37	h4
+ペルシーヌ 高砂 2	1bxqx1937n	37	5e
+高砂2丁目	1bxd61931s	31	5e
+NPC24H高砂2丁目パーキング	0xral16ky3	5k	vf
+高砂2丁目厨房三輪商店	0t3kp0mba7	1j	136
+高砂2丁目第1公園	0ve4x0xgqr	3g	dy
+高砂2丁目第3	0t3if0mb7d	5k	136
+高砂2丁目第4	0t3l60mb96	5k	136
+高砂3丁目	1bxr319364	31	5e
+高砂3丁目バル	0xzkm164bh	1k	bl
+高砂3丁目公園	1bxrq19397	3g	5e
+高砂3丁目第5	0xr8m16l6o	5k	vf
+高砂4丁目	1bxvk19368	31	5e
+高砂4丁目公園	1bxy11931f	3g	5e
+高砂5丁目	1bybr1934b	31	5e
+高砂5丁目公園	1byio192zx	3g	5e
+高砂5丁目第4公園	0ve9p0xgyc	3g	dy
+高砂8丁目	0xrlf16l3q	5k	vf
+ハイツ高砂A	135ng18y8v	37	h4
+フレンズ高砂A	135w918y7x	37	h4
+高砂・Area88	0vlkg0vqa7	2t	3p
+ハイツ高砂B	135n718y8j	37	h4
+フレンズ高砂B	135vx18y8i	37	h4
+ジュネス高砂 I	0vmf40vpzi	4b	3p
+アヴァンセ高砂II	135j118xwi	37	h4
+シャルマン高砂III	0xx7n16g5d	37	d4
+ジュネス高砂III	0vmt10vq4o	4b	3p
+高砂KURIYA	0t3zb0may2	5e	136
+高砂 SENKYAKU BANRAI	0t3kf0mb5l	23	136
+エネオス 高砂SS	0vmaw0vq9k	2e	3p
+高砂SS	0vpm80vo5d	2e	3p
+高砂SSビル	0xzm41648t	3n	bl
+読売新聞 高砂YC	0vmiv0vq1s	4a	3p
+高砂アスパ店	0vnnf0vq66	1p	3p
+高砂アパート	135in18pbt	37	h7
+高砂アラレ	0ujqg0wv1b	1o	aw
+高砂アーバンコンフォート	0vnxc0vqoa	4b	3p
+高砂イオンチャンスセンター	0vnld0vq5y	2j	3p
+高砂いっしょう	0t3qi0mb00	1j	136
+コイデカメラ高砂イトーヨーカドー店	0xrbt16l1n	28	vf
+高砂うたひの名所	0vlm80vrv6	3m	2l
+高砂えびそば	0t3jq0mb80	0	136
+高砂 かなえ	0t3xg0maur	1o	136
+高砂キッズ・スペース	0vnhu0vqnq	3o	3p
+高砂 クリエイト	0vo3r0vqgv	3d	3p
+みみはら高砂クリニック	0v7kr0x5ik	2h	e6
+フジ高砂クリニック	0wfhq14f22	2h	1cu
+高砂ケアセンター	0w6h70q6s3	3c	ok
+高砂ケミカル掛川工場	0veio12pj7	47	1cp
+葛飾区立小中一貫教育校 高砂けやき学園	0xqzd16l84	43	vf
+高砂コインパーキング	0xzk8164jk	5k	bl
+高砂コミュニティセンター	0vlwh0vq6f	3h	3p
+高砂コミュニティセンター	0wulo15l5l	3h	11b
+高砂コミュニティセンター	0wuvh15llo	3h	11b
+三陸運輸 高砂コンテナターミナル事業所	135d5192c2	3d	hd
+高砂コンベア	0y3771616c	2a	bi
+高砂 コート ヒルズ	1byci1933b	37	5e
+高砂ゴルフセンター	0voq90vozr	2l	3p
+高砂 (さいたま市)	0xzkj164k1	57	bl
+セルカ高砂・サカガミ高砂店	0xrdr16kxp	5i	vf
+高砂さつき園	0vnrs0vq6e	53	3p
+高砂さとう耳鼻咽喉科	136us18ymg	2h	hd
+高砂サニーコーポ	0xziz163z4	37	bl
+高砂シティハイツ	135uq18y6e	37	h4
+イオン・アイモール高砂ショッピングセンター	0vowo0vqge	2u	3p
+高砂スカイマンシヨン	0xrbd16l19	57	vf
+高砂すし	105im130pf	5j	t4
+高砂スタジオ	0xx8f16gb9	4a	d4
+高砂スパイス 秦野工場	0wyyz15608	47	118
+高砂センター街	0vlz30vq53	3i	3p
+高砂そば店	0wu5115jxe	0	11b
+高砂そば店	0xsja15vlp	0	us
+高砂タクシー	0t1qb0m98e	3d	139
+高砂タクシー	137fr18v3q	3d	h4
+高砂タクシー	138ee18grs	3b	h7
+高砂タクシー 事務所代表	0t1rl0m9af	2v	139
+高砂だるまや	0voqc0votk	55	3p
+高砂テニスコート	1bya71935i	2s	5e
+高砂デンタルクリニック	0y8tf16c0d	4n	ck
+高砂とうふ 菅野食品	1354a18zyr	1o	h4
+高砂トヨタ自動車サービス	0vnn80vqmp	59	3p
+高砂の松	0rr160ntpc	3g	za
+高砂の湯	0z7tv15b7b	2a	16a
+高砂の真砂	0vlnq0vq9a	4a	3p
+サンモール高砂ハイツ	0vm4u0vq6e	3n	3p
+高砂ハイツ	0zc5016kvo	4b	vt
+高砂ハイツ 大沢事務所	1bwaw1bxax	3d	5z
+高砂ハイツ専用駐車場	1bw9j1bxb5	5k	5z
+高砂ハイボールbocco	0xrfi16l1p	1k	vf
+高砂はげみホーム	136sg18y82	3c	hd
+ほねつぎ高砂はりきゅう接骨院	0vm480vpz4	4f	3p
+ほねつぎ高砂はりきゅう接骨院	0vnh00vpxn	4f	3p
+高砂バイク大栄駐車場	0xr8f16l9v	2n	vf
+高砂バッティングセンター	1d16d18h74	2s	4e
+高砂パンケーキ茶屋 パンドウィッチ	0vm950vq7q	5i	3p
+高砂パンケーキ茶屋 パンドウィッチ	0vm990vq7i	1h	3p
+高砂ビジネスホテル有宏	0vm7c0vq36	4b	3p
+高砂ビル	0sdid0ov1e	3d	dk
+高砂ビル	0vhed0wkey	57	36
+高砂ビル	0viz80x9zu	4b	ew
+高砂ビル	0vlpw0vq8x	4b	3p
+高砂ビル	0xn6x16e69	4b	u6
+高砂フィッシングセンター	0vlsh0vq8u	1v	3p
+高砂フイットネスクラブ	0vnnx0vp0d	2p	3p
+アスパ高砂 フードコート	0vnls0vq6q	1r	3p
+高砂ブックス	0xxcy16g3j	4k	d4
+高砂ベイビーカフェ	0vlxe0vq8e	1a	3p
+高砂ベルシュ	0wkm310ihd	1f	rq
+高砂ホルモン	0y9xw14we7	t	d1
+高砂ホルモンお花畑駅前	0ya0614wjk	t	d1
+高砂まるや	0t3k90mb5e	3	136
+高砂マンション	0t3oh0mb1v	57	136
+高砂マンション	0xzhb164dv	37	bl
+高砂みなとの丘公園	0vlvu0vp5r	3g	3p
+高砂ミューハイツ	1369z18xyy	37	h4
+髙砂モデレート	0t3rs0mb27	x	136
+高砂モータース	0vmh20vpx6	59	3p
+手打ちそば 高砂や	12zss17jqb	0	k1
+高砂や	0rf7e0mxmm	1i	yp
+高砂や	0vlww0vq53	4b	3p
+高砂や	0xzs4164q2	3n	bl
+高砂や	0y0a61647c	5i	bl
+高砂や Takasagoya	0vlx00vq53	3o	3p
+高砂やちよ公園	0xr5616l5w	3g	vf
+高砂やちよ公園	0xrhb16kqy	3g	vf
+高砂らぁめん房	0vm860vq7a	n	3p
+ライフケア高砂 ライフケア高砂	0u7x50ovgq	3c	jo
+高砂わた	0rfdm0mxlc	4a	yp
+高砂一の橋	0xi97170qj	4m	99
+高砂一丁目児童遊園	0xqti16kg2	3g	vf
+高砂一丁目公園	1bx5d192x2	3g	5e
+ファミリーマート 高砂一丁目店	0t3z50mayp	2k	136
+高砂一丁目西公園	0x11z16pun	3g	9s
+高砂一丁目西公園	135qt18y1h	3g	h4
+高砂 一本松	0vpb40vmkr	45	3p
+高砂七丁目公園	0xrqu16kn7	31	vf
+高砂三の橋	0xi2w170if	4m	99
+高砂三丁目バル	0y0a61647c	v	bl
+三峰神社 (高砂三峰神社)	0xx9b16gc8	40	d4
+ライファ高砂 / 三愛オブリガス播州	0vpqr0vp11	2u	3p
+高砂不動産	0t3gs0t8z8	3d	1dz
+高砂不動産	0uf3s0tndd	3d	1dp
+高砂不動産	0xkxd16fxq	3d	v0
+高砂不動産	0xl6416foz	3d	v0
+高砂不動産	136v918ykm	3d	hd
+ナイスステージ高砂中央	136ql18y6c	37	hd
+ライオンズマンション高砂中央	135ob18y37	37	h4
+高砂中央会館	1bxuf192wo	3h	5e
+高砂中央公園	135os18ywc	3g	h4
+高砂中央公園・仙台うみの杜水族館 駐車場	135nx18z0w	5k	h4
+但陽信用金庫 高砂中央支店	0vm5h0vq8w	5g	3p
+高砂中学校	0vlrw0vpvn	3a	3p
+高砂中学校	0xqyy16l54	3a	vf
+ローソン 高砂中島三丁目店	0vo120vq8a	2k	3p
+サンドラッグ 高砂中島店	0vnoq0vq33	54	3p
+兵庫日産自動車 高砂中島店	0vnq90vq5k	59	3p
+高砂中筋郵便局	0vp250voc5	5d	3p
+天然紀念物 高砂之松	0vlmo0vq9v	3m	3p
+NRS 高砂事業所群	0v5bk0x1ex	47	fw
+高砂二丁目	0t3m40mbai	31	136
+高砂二丁目	0xr7y16kt9	31	vf
+高砂二丁目	135md18y5w	31	h4
+高砂二丁目バス停	0t3my0mbau	31	136
+高砂二丁目向田公園	135kh18y2o	3g	h4
+高砂二丁目緑地	135rc18xx3	3g	h4
+ファミリーマート 高砂五丁目店	0xrfc16l1z	2n	vf
+高砂交流舎	0vlvd0vq5v	3h	3p
+仙台東警察署 高砂交番	135vk18xry	58	h4
+高砂亭	0w94q0xtb4	1o	18
+高砂今市郵便局	0vnko0vpo0	5d	3p
+高砂仕出し	16h2916yw9	5j	161
+ローソン 高砂伊保三丁目店	0vnx70vp6u	2k	3p
+高砂伊保崎郵便局	0vntz0vovr	5d	3p
+サンクス高砂伊保店	0vo6t0vpdl	4a	3p
+ザグザグ 高砂伊保店	0vns60vpcu	2y	3p
+ファミリーマート 高砂伊保店	0vo6x0vpdp	2k	3p
+ポプラ高砂伊保店	0vnn50vp0k	2k	3p
+高砂会計事務所	0vgo90xevt	3d	f9
+高砂会 飯田病院	0zi1316mj4	4v	vt
+高砂会館	1dosc1914a	4b	5i
+高砂住宅 停留所	0ve8u0xguw	31	dy
+高砂保育園	0xrh016l52	49	vf
+高砂保育園	0yjg914yq5	49	da
+高砂保育園	0z6fa15gis	49	16u
+高砂保育所	135pf18yco	49	h4
+高砂倉庫 那ノ津営業所 那の津事業所	0t5fo0m9ph	47	136
+高砂児童公園	0zc7116l1x	3g	vt
+高砂児童遊園	0rvv90mcfp	3c	12k
+高砂児童遊園	0xr1016kvc	3g	vf
+高砂児童館	0xrdw16kt6	3h	vf
+高砂八丁目	0xrot16kyw	31	vf
+高砂八丁目東	0xrj316l4f	31	vf
+高砂八幡神社	0xxct16gbw	40	d4
+高砂公園	0s8uy0ktlg	3g	18j
+高砂公園	0t3sr0mb0o	3g	136
+高砂公園	0u7cz0ofn6	3g	jf
+高砂公園	0v5td0x0rt	3g	fw
+高砂公園	0vht7120co	3g	1cv
+高砂公園	0vm040vpmi	31	3p
+高砂公園	0wcsr106ho	3g	rg
+高砂公園	0wv1c15rof	3g	11d
+高砂公園	0xgy8173bv	3g	96
+高砂公園	0xnx915mpq	3g	vb
+高砂公園	12p0q18h57	3g	hg
+高砂公園	135rm18y95	3g	h4
+高砂公園	135s118xur	3g	h4
+高砂公園	1fb5n1af9q	3g	7h
+高砂公園グランド	0v5ss0x0su	3g	fw
+高砂公園前	1bx7v192to	31	5e
+高砂公園歯科	1bx8o192to	4n	5e
+高砂典薬院薬局	0vj2l0x9sw	54	ew
+高砂内科・消化器内科クリニック	135mh18y77	2h	h4
+井原興材 高砂出張所	0vn6k0vnnr	4a	3p
+室蘭市消防署 高砂出張所	1bxw8192rk	4r	5e
+宮城野消防署 高砂分署	135lk18yb9	4r	h4
+江戸川病院・高砂分院	0xuu216kf6	4v	bs
+高砂北	14low16hk9	31	ki
+高砂北ランプ	0vpcg0vq7f	2b	3p
+高砂北公園	0xr5w16li1	3g	vf
+ローソン 高砂北浜店	0vog70vm61	2k	3p
+セブンイレブン 高砂北浜町店	0vp4o0vm7c	2k	3p
+高砂区民事務所	0xqyr16l23	4c	vf
+高砂区民館	0xzzy18gbo	4b	183
+高砂医科工業	0xnyj16d0n	3d	ul
+高砂医科工業 本郷営業所	0xnxk16d03	2h	ul
+高砂十字街	1bxem193it	31	5e
+協立医療生活協同組合 高砂協立病院	0xr4u16l66	2h	vf
+高砂南	0vlw50vq1f	31	3p
+高砂南	14leb16hnv	31	ki
+高砂南児童遊園	0xqzj16l2o	3g	vf
+高砂南公園	0xr0c16lf0	3g	vf
+高砂南堀川の港遺構	0vlre0vq84	57	3p
+高砂南町商友会	0xr8o16l41	2o	vf
+兵庫県立高砂南高等学校	0vm1c0vpqc	5m	3p	高砂南高校
+兵庫県立高砂南高等学校	0vm1c0vpqc	5m	3p	高砂南高等学校
+高砂南高等学校校舎	0vm1e0vpq4	3u	3p
+高砂古墳公園	0w8ki0xzhs	57	xh
+高砂台5丁目	1exfs1btnx	31	65
+高砂台6丁目	1exc11btrd	31	65
+高砂台7丁目	1ex9k1btto	31	65
+高砂台8丁目	1exa51bu5x	31	65
+TBC高砂台ボウリングクラブ	1exqd1btps	4b	65
+高砂台ボウリングクラブ	1expk1btq6	2s	65
+高砂台入口	1ey121btwd	31	65
+高砂名倉堂接骨院	0xsey16g6h	4f	vj
+高砂向島公園	0vm7f0vpxw	3g	3p
+高砂向島海浜公園	0vlx70vsaj	3g	2l
+高砂向田集会所	135hh18xzy	4b	h4
+高砂商工会議所	0vluq0vq5n	3m	3p
+高砂商工会議所会館	0vlup0vq67	3m	3p
+高砂商店	0turx0o55l	5i	je
+高砂商店	0wdeo0yjwz	4a	xv
+高砂商店大宮営業所	0y7ey161y2	4a	bt
+ミヤギオート 高砂営業所	1363818ybs	59	h4
+明治安田生命 高砂営業所	0vmwl0vq1y	4b	3p
+高砂団地	1f1mo1f89i	37	4q
+高砂団地西	0vm7o0vpj0	31	3p
+高砂園	0xnyc146m7	57	l6
+高砂園	0xune16jc0	3c	vf
+高砂園	0yyr515ywd	5i	vp
+ライフケア高砂在宅介護支援センター	0u7x50ovgq	3c	jo
+高砂地区センター	0xqyf16l2e	4c	vf
+葛飾警察署 高砂地域安全センター	0xr1l16lbr	58	vf
+高砂城址	0vlmh0vq8b	3m	3p
+モン高砂堂	16a08176g3	5i	164
+モン高砂堂	16a08176g5	1h	164
+高砂堂	0vgd40xajb	1f	eh
+高砂堂	0vgyr0x7qq	5i	et
+高砂堂	169d71756b	5i	164
+高砂堂	169nt174d4	1i	164
+秋田銘菓 高砂堂 本店	169nw174d5	5i	164
+高砂塩市郵便局	0vo5a0vqaq	5d	3p
+高砂大和会館	0vols0vovt	3d	3p
+高砂大橋	0vlgt0vq6e	57	3p
+高砂大橋	135aj18yr4	57	h4
+高砂大橋	135at18y7h	4m	h4
+高砂大橋	135j418yhh	4m	h4
+高砂天祖神社	0xraw16ks4	40	vf
+高砂子どもの広場	0xfkk15hea	3g	v6
+仙台市 高砂学校給食センター	135hw18yb6	3w	h4
+明治牛乳南加古川・高砂宅配センター	0vod70vnzg	5i	3p
+高砂宮前児童遊園	0xr9t16ksh	3g	vf
+おそば高砂家	0wv2016ke9	5j	9j
+らぁめん高砂家	0t2rz0m8r9	n	136
+高砂家	0xqfe16jce	7	vf
+高砂家	0xrdk16l31	1o	vf
+高砂家	0xvfo16ehh	7	vj
+高砂家	155by199e7	1k	o9
+高砂家そば店	0wv2216ke3	0	9j
+高砂家具センター	0xrq116lcw	4a	vf
+高砂寿司	0wfww0zyqy	3	si
+高砂寿司	0xuef164yd	3	uv
+高砂寿司	0zfnn12uj0	3	19d
+高砂寿司	0zod412zb0	3	1at
+高砂寿司	0zoes12z92	5j	1at
+高砂寿司	136j418yil	3	h4
+草加市高砂町歩道橋(高砂小学校前)	0xx5216gbn	4m	d4
+高砂小学校前	0wuhk15olb	31	11d
+高砂小学校南	0vlqi0vppw	31	3p
+スターバックス 高砂小松原店	0vnao0vq8k	2c	3p
+セブンイレブン 高砂小松原店	0vn0p0vpy2	2k	3p
+ローソン 高砂小松原店	0vnc10vq9r	2k	3p
+高砂小橋	0xr5j16kr1	31	vf
+FRENTE高砂小浦和	0xzft164qu	37	bl
+高砂尾上神社	0vlm30vrv3	3m	2l
+高砂局前	1bxlo193bo	31	5e
+ふとんの高砂屋	0xofe16kpe	4a	uz
+ゑりの高砂屋	0xocg16fd7	55	u7
+ビジネスホテル高砂屋	0v4e30xqpw	1v	g7
+兼六園本舗 高砂屋	0zhco0zqdi	7	zu
+海鮮割烹仕出し高砂屋	12zbm15nt3	4	tg
+貸衣装 高砂屋	0vsh60vhlt	55	2r
+高砂屋	0uvxo0qoub	7	pe
+高砂屋	0uxrs0vxmn	1i	33
+高砂屋	0v8m10x6qh	1o	e6
+高砂屋	0w9bb0vzib	4a	2p
+高砂屋	0wext1070s	1i	rh
+高砂屋	0xgjg169gj	5i	u8
+高砂屋	0xk790vn0r	5i	3l
+高砂屋	0xk7k0vn0q	1f	3l
+高砂屋	0xp651688q	7	um
+高砂屋	0z63u15ga9	1e	16u
+高砂屋	102mc18jw4	3	17h
+高砂屋	154s61990x	1k	o9
+高砂屋	1ao7u18m4z	4a	4h
+高砂屋けやき通り店	0sjxe0mihm	5i	124
+高砂屋ビル	0v8ls0x6qa	4b	e6
+高砂屋別館	138v417ssa	3z	k1
+高砂屋 北斗駅前店	1ay4a1899x	4a	4o
+高砂屋旅館	12bmr16zgp	1s	ke
+高砂屋旅館	12xu417pqp	1s	k1
+高砂屋旅館 (高砂屋旅館)	0qezd0lf6u	3z	yc
+高砂屋書店本社・教材部	0yama15xjx	4a	cr
+高砂屋本店	0z3d116sq9	5i	vz
+高砂屋本館	138x117sqf	1v	k1
+高砂屋池内	0x7w40uiig	4a	1f8
+高砂屋若竹店	0wrh7102ds	5i	r0
+高砂屋茶舗	0wuoy15li2	5i	11b
+高砂屋菓子店	12l5u17ae2	1h	km
+高砂屋菓子舗	0xzs4164q3	1f	bl
+高砂屋菓子舗	1fynd1duqr	1f	7v
+高砂屋製菓	0x2vz15emq	1g	100
+高砂屋製菓	0x6950vizn	5i	3l
+高砂屋製菓	0x6990vizo	1g	3l
+高砂山	0vg5u0u8tl	45	n3
+常滑市 高砂山公園	0vx8p1036e	3g	rt
+高砂山公園	0vtj61064q	3g	rt
+高砂島	0vkqx0vq6l	3g	3p
+高砂工場入口	0zpgt18bsj	31	17v
+高砂工業	0z04r14t2h	47	178
+高砂工業伊万里工場	0sghv0l463	47	1v
+カネカ高砂工業所	0vlge0vq17	2a	3p
+高砂市シルバー人材センター	0vovc0vnmh	3d	3p
+高砂市 ぼっくりん	0vlrp0vq5r	4c	3p
+高砂市 ぼっくりん	0vlzq0vqfv	4c	3p
+高砂市みのり会館	0vogz0vquc	2a	3p
+高砂市 中古車 「谷オートセンター」	0vnuq0vqsw	59	3p
+高砂市伊保スポーツ広場	0vmpx0vnl2	2s	3p
+高砂市立宝殿中学校	0vo1g0vril	3a	2l	高砂市加古川市組合立宝殿中学校
+高砂市勤労者体育センター	0volv0vpqb	2s	3p
+高砂市 向島公園	0vl090vq9w	3g	3p
+高砂市営住宅前	136r918y0c	31	hd
+高砂市営住宅東	136ke18yff	31	hd
+高砂市営住宅西	136um18xz1	31	hd
+高砂市営松波住宅	0vmbo0vpwa	4b	3p
+高砂市宝殿中学校来客用	0vo3u0vrjq	5k	2l
+高砂市役所	0vncp0vp9m	4c	3p
+高砂市役所下水道部下水道施設課高砂浄化センター	0vlby0vq72	4c	3p
+高砂市役所前	0vnat0vp7d	31	3p
+ガスト 高砂市役所前店	0vnba0vpf9	1o	3p
+高砂市役所工事検査室	0vnct0vp7v	4c	3p
+高砂市役所新分庁舎	0vncr0vp7y	4c	3p
+高砂市役所新庁舎	0vndn0vp8u	4c	3p
+高砂市役所高砂地区コミュニティセンター	0vlwj0vq69	3h	3p
+高砂市文化会館	0vmgo0vqct	3h	3p
+高砂市文化保健センター	0vmh70vqdd	3h	3p
+高砂市民センター	135r718yd7	3h	h4
+高砂市民センター前	135o218ych	31	h4
+高砂市民プール・夏期	0vmdw0vplr	34	3p
+高砂市民病院	0vmp00vpp1	31	3p
+高砂市民病院前	0vmpm0vpp9	4v	3p
+高砂市消防本部	0vo8a0vpaz	4r	3p
+高砂市消防本部訓練場	0vo8o0vp4k	4r	3p
+高砂市消防署	0vo8g0vpb2	4r	3p
+高砂市消防署高砂分署	0vmdf0vq9l	4r	3p
+高砂市社会福祉協議会	0vmas0vpql	3o	3p
+高砂市立きくなみ保育園	0vmd00vpl1	49	3p
+高砂市立さつき保育園	0vpbj0vnvw	49	3p
+高砂市立みどり丘保育園	0vn8h0vq0w	49	3p
+高砂市立中央公民館兼伊保公民館	0vnjh0vp9b	3h	3p
+高砂市立中筋小学校	0vgbx14m02	43	1cb
+高砂市立中筋小学校	0vp4a0vo1v	43	3p
+高砂市立伊保南小学校	0vnru0vogf	43	3p
+高砂市立伊保小学校	0vnjj0vp7f	43	3p
+高砂市立伊保幼稚園	0vnz60vpbi	49	3p
+高砂市立北浜保育園	0voz70vmjr	49	3p
+高砂市立北浜小学校	0vosh0vmaq	43	3p
+高砂市立図書館	0vo0n0vqqb	31	3p
+高砂市立宝殿中学校	0vo1g0vril	3a	2l
+高砂市立小学校高砂小学校	0vlr10vpun	43	3p
+高砂市立新井中学校	0vndq0vpk3	3a	3p
+高砂市立曽根保育園	0vo310vo1x	49	3p
+高砂市立曽根小学校	0vo500vnyj	43	3p
+高砂市立松陽中学校	0vo540vogp	3a	3p
+高砂市立梅井保育園	0vni60vogp	49	3p
+高砂市立竜山中学校	0vog90vovc	3a	3p
+高砂市立米田こども園	0voaz0vqon	49	3p
+高砂市立米田小学校	0vo940vql0	43	3p
+高砂市立米田幼稚園	0vo9z0vqov	49	3p
+高砂市立米田西保育園	0vohg0vqfp	49	3p
+高砂市立米田西小学校	0vogw0vq8r	43	3p
+高砂市立荒井中学校	0vndz0vpka	3a	3p
+高砂市立荒井保育園	0vmwi0vpwo	49	3p
+高砂市立荒井小学校	0vmx80vpqb	43	3p
+高砂市立阿弥陀保育園	0vpql0von4	49	3p
+高砂市立阿弥陀小学校	0vpsp0voik	43	3p
+高砂市立高砂中学校	0vlt60vpvu	3a	3p
+高砂市立高砂保育園	0vluh0vqd4	49	3p
+高砂市立高砂公民館	0vlue0vq54	3h	3p
+高砂市立高砂小学校	0vlpl0vpv1	43	3p
+高砂市立高砂西保育園	0vm7b0vpw7	49	3p
+高砂市立鹿島中学校	0vpiw0vnyg	3a	3p
+高砂市米田公民館	0vocg0vr2m	4c	3p
+高砂市総合体育館	0vokt0vpv8	2s	3p
+高砂市総合運動公園	0voio0vpzm	3g	3p
+高砂市職員駐車場	0vndq0vp73	5k	3p
+高砂市荒井ポンプ場	0vnda0vp6f	4b	3p
+高砂市野球場	0vogs0vpw6	2s	3p
+高砂市野球場 ハンカチメモリアルスタジアム	0vofs0vpvy	2r	3p
+高砂市阿弥陀町魚橋	0vppd0vpcu	1a	3p
+高砂市陸上競技場	0vokr0vpv6	2s	3p
+高砂市高砂町	0vm480vpz4	57	3p
+高砂市高砂町	0vnsp0vpwb	57	3p
+高砂幼稚園	0vly10vpvf	49	3p
+高砂幼稚園	0wuoh15lgk	49	11b
+アルカドラッグ高砂店調剤薬局	0vm4p0vq62	54	3p
+たなばたけ高砂店農産物直売所	1360m18y09	5i	h4
+高砂庭球場	135zm18xed	2s	h4
+高砂庵	0yzts14q9r	7	178
+高砂庵	0z1jh14uyr	7	178
+高砂建材工業	0uw1x0x6ev	3d	e1
+高砂建設	0xx6e1679n	3d	d6
+高砂建設工業	0xv9o15hia	47	bx
+セブンイレブン 高砂御旅1丁目店	0vn7l0vpkb	2k	3p
+高砂心斎橋	0vfyd0x899	7	eb
+高砂慶友整形外科	0xrbg16kyf	2h	vf
+県立加古川河川敷マラソンコース高砂折り返し地点	0vmja0vqem	2s	3p
+高砂拳ボクシングジム	0votg0vr0c	2s	3p
+高砂振興会館	1c97i17nys	3h	8m
+高砂接骨院	0xr9f16l46	50	vf
+高砂部屋	0xnmu16g2l	2r	ub	高砂改正組
+高砂文化会館	0vmi50vqca	3h	3p
+高砂文化保健センター	0vmgv0vqd5	3w	3p
+高砂 新地	1bxd9193lz	4b	5e
+高砂旅館	0uj1t0qwcn	1s	p0
+高砂旅館	0vq860rk2y	1s	ox
+高砂旅館	0z2ck173mh	1s	17x
+高砂旅館	12izk18jhu	3z	i1
+auショップ高砂明姫	0vnp70vq6m	3y	3p
+セブンイレブン 高砂春日野町店	0vp5y0vnr3	2k	3p
+ローソン 高砂曽根北店	0vowq0vnpq	2k	3p
+セブンイレブン高砂曽根町店	0vock0vnqh	47	3p
+ファミリーマート 高砂朝日町店	0vmcg0vq9p	2k	3p
+高砂本家本店	0wgqc10az1	7	re
+高砂来て民家(旧花井家住宅)	0vlx00vqel	3m	3p
+高砂東公園	1bxjy19398	3g	5e
+ローソン 高砂松波店	0vmbw0vpiq	2k	3p
+ファミリーマート 高砂松陽一丁目店	0vo8i0voke	2k	3p
+高砂松陽店	0vo9q0vofp	1p	3p
+高砂栄町郵便局	0vm3m0vq4c	5d	3p
+エディック 高砂校	0vmf90vpyt	3u	3p
+ウエルシア高砂梅井店	0vn9l0vo5e	2y	3p
+高砂横町郵便局	0vlth0vq56	5d	3p
+高砂橋	0va3y0timj	4m	mo
+高砂橋	0vwk90wmxf	4m	2f
+高砂橋	0wcn810fwn	4m	rj
+高砂橋	0xfqd15hf3	4m	v6
+高砂橋	0xm4616117	4m	ur
+高砂橋	0xmql165kx	4m	u1
+高砂橋	0xr6n16kl6	4m	vf
+高砂橋	0xxwq12pia	4m	198
+高砂橋	0yj1w14z22	57	da
+高砂橋	134uw18zjf	4m	h4
+高砂武蔵ビルディング	0xzhn1641p	4b	bl
+浦和駅西口 高砂歩道	0xzhz164ts	2n	bl
+高砂歩道橋	0wuls15okz	4m	11d
+高砂歯科	135xm18xvz	4n	h4
+高砂歯科	1dib21a61b	4n	6w
+高砂歯科クリニック	135xo18xw3	4n	h4
+高砂歯科医院	13h5t19suc	4n	hx
+高砂河川公園	0vnvb0vrgr	3g	3p
+ウエルシア 高砂浜田町店	0vm8b0vpxg	2y	3p
+ウエルシア高砂浜田町店 (調剤薬局)	0vm840vpx9	54	3p
+向島公園・高砂海浜公園	0vkyq0vqa8	31	3p
+高砂海浜公園	0vkz00vq8i	3g	3p
+高砂消防分署旧庁舎	0vlop0vq3r	58	3p
+高砂温泉	0ve9r0xgrf	4s	dy
+高砂温泉	0vn160xgrs	50	f3
+高砂温泉	1exb81bu6g	3z	65
+高砂湯	0t30o0t1eb	50	1eo
+高砂湯	0v42v0xqr8	4s	g7
+高砂湯	0xmq516gae	4s	ub
+高砂湯	0xn4k15lnr	50	vb
+高砂湯	0xnk1165pt	4s	u1
+高砂湯	0yxdk15isq	4s	16l
+高砂湯	11dnd113v3	50	zm
+高砂湯	17z9u1a65f	50	1bh
+高砂湯コインランドリー	0xnk0165pv	2i	u1
+高砂漁業協同組合	0vlry0vq8r	3o	3p
+高砂火力発電所	0vmef0vndp	47	3p
+高砂熱学工業	0xcu315y66	3d	10w
+高砂熱学工業	0xn2o16d3q	3d	u6
+高砂熱学工業	0xngr16djw	3d	u6
+高砂燃料	1eexj1bjwk	4a	85
+播州夢街道 高砂物語	0vm920vq8x	1j	3p
+高砂珈琲	0xyz118flh	47	183
+高砂珈琲 豊田工場	0vj9y12829	47	1d3
+高砂球場	0vhwu0vxkh	2s	30
+高砂理容	0vmbj0vq37	50	3p
+高砂産業	0vnow0vnow	4h	3p
+高砂産業	0wywg15jsq	4a	104
+高砂町	0v42m0xqql	31	g7
+高砂町	0v7nq0x5e0	31	e6
+高砂町	0wfko14f5q	31	1cu
+高砂町	0xsds16g50	31	vj
+高砂町	0yyqo15yud	31	vp
+高砂町	0z0al14qo1	31	178
+高砂町3丁目	1bwp01bxso	31	5z
+高砂町下	0wfeq14f7d	31	1cu
+高砂町中部屋台蔵	0vlx90vq7y	4b	3p
+高砂町会 会館	1byax1934z	3w	5e
+高砂町公会堂	0vsdj12yzc	3h	1cl
+高砂町公園	0tuju0nj1g	3g	12c
+高砂町公民館	0sc0j0ln6r	3h	26
+足利銀行 高砂町出張所/リテールセンター	0yyqb15ytm	5g	vp
+高砂町北	0wfqa14f4j	31	1cu
+高砂町商店連合	0vlxm0vq86	3d	3p
+高砂通運旧本店 高砂町歴史資料館	0vly00vq2g	51	3p
+高砂町町内会館	0x2v5161wr	3h	10k
+高砂町自治会館	1diif1a5z5	4c	6w
+高砂町西児童広場	0u12a0pf9t	3g	j8
+高砂町西公園	0u11b0pf9m	3g	j8
+介護老人保健施設 高砂白寿苑	0votf0vlz0	3c	3p
+高砂眼科	0xrf016l45	4x	vf
+高砂眼科南口クリニック	0xrao16l1b	4x	vf
+高砂眼科 柴又医院	0xrrs16lof	4x	vf
+高砂火力発電所	0vmef0vndp	47	3p	高砂石炭火力発電所
+高砂神社	0vakf0x6ac	40	ec
+高砂神社	0vlmo0vq92	3m	3p
+高砂神社	0xs7316g83	40	vj
+高砂神社	134kd190yf	40	h4
+高砂神社	134pz19131	4e	h4
+髙砂神社会館	0vlmy0vqae	4b	3p
+高砂神社前	0vliy0vq7n	31	3p
+髙砂神社社務所	0vlob0vq9s	4b	3p
+高砂神社 表門	0vllm0vq8i	4e	3p
+高砂稲荷大明神	0vf010tuiy	40	mv
+高砂稲荷大明神	0vm3u0vpyo	40	3p
+高砂稲荷神社	12efh14vos	40	t7
+高砂竜山2丁目	0voaf0vpc8	5k	3p
+兵庫日産自動車 高砂竜山店	0vobm0vpal	59	3p
+高砂第1自転車駐車場	0xzgn164vk	5k	bl
+TONEZ 高砂第2工場	0vp4v0vpsx	47	3p
+高砂第3ビル	0xzja1649y	3n	bl
+高砂第5	0t3ne0mb48	5k	136
+アリス高砂第一A	136h418y1p	37	h4
+アリス高砂第一B	136gs18y1r	37	h4
+高砂第一会館	1bxib193jt	3h	5e
+東洋金属熱錬工業所 高砂第一工場	0vozs0vnsq	47	3p
+アリス高砂第二	136fm18y1k	37	h4
+BOOKOFF 高砂米田店	0voby0vqis	4k	3p
+TSUTAYA 高砂米田店	0vovd0vqld	4k	3p
+しまむら 高砂米田店	0vnmd0vqkk	55	3p
+ウエルシア高砂米田店	0vnny0vqjy	2y	3p
+ピザハット 高砂米田店	0vojq0vqq5	y	3p
+ファッションセンターしまむら 高砂米田店	0vnme0vqke	55	3p
+ファミリーマート 高砂米田店	0vo6m0vqyx	2k	3p
+ブックオフ 高砂米田店	0voc10vqio	4k	3p
+モリス ホームセンター 高砂米田店	0votg0vqi9	36	3p
+エネオス 高砂給油所	136c118ysl	2e	h4
+カネカ 高砂総合グラウンド	0vlo00vprr	2r	3p
+ローソン 高砂緑丘一丁目店	0vnbm0vpvu	2k	3p
+カメラのキタムラ 高砂・緑丘店	0vnge0vpyk	3y	3p
+高砂緑地	0wcve0zq3u	3g	k
+高砂緑地	0wuk215ldu	3g	11b
+高砂緑地	135no18yag	3g	h4
+高砂 美容室	1byl81932d	50	5e
+高砂美容室	0vf5r0u0xf	50	mx
+高砂美容室	13zi918pwj	50	hf
+高砂脳神経外科クリニック	0torv0n1on	2h	127
+高砂自動車	0xigi168se	2v	v7
+高砂自治会館	0x0ij15sw6	3h	10o
+髙砂舎	0xko215bp7	7	u3
+れすとらん高砂舞鶴郷	0x44t0wto6	1k	1r
+高砂苑前	0x0f015srr	31	10o
+高砂茶寮	0zevt0zhw9	1c	zn
+デイリーヤマザキ 高砂荒井店	0vmtm0vq5l	2k	3p
+焼肉だるま 高砂・荒井店	0vn780vq4l	5i	3p
+焼肉だるま 高砂荒井店	0vn7c0vq49	o	3p
+高砂荒井郵便局	0vmue0vpew	5d	3p
+高砂荘	0y3zo162dy	37	bi
+高砂荘	0yvx915k1y	3c	16l
+高砂菱光コンクリート工業	0vksy0vr9k	4a	2l
+第1 高砂菱興ビル	0vmio0vp7i	4b	3p
+第3 高砂菱興ビル	0vmjo0vp60	4b	3p
+セイムス高砂薬局	0xzjr164hk	54	bl
+日本調剤 高砂薬局	135mv18xwf	54	h4
+高砂製菓	0yei91656g	5i	bv
+高砂製菓	0yeim1656q	1g	bv
+高砂製菓本舗	0yn7j17ix2	1g	182
+エネオス 高砂西SS	0voxu0vo6i	2e	3p
+うかいや 高砂西インター給油所	0vp3b0vnqj	2e	3p
+高砂西ランプ	0vpcf0vngf	2b	3p
+但陽信用金庫 高砂西支店	0vo9m0vobk	5g	3p
+高砂西部病院	0vp5g0vntd	4v	3p
+高砂観光バス 下越営業所	12h0p159rt	3b	tf
+高砂診療所	0xr7c16l3j	2h	vf
+仙台市宮城野区 高砂証明発行センター	135mw18xcf	4c	h4
+仙台市宮城野区役所 高砂証明発行センター	135mw18xch	3w	h4
+高砂証明発行センター	135mw18xcg	4b	h4
+高砂諏訪橋	0xqvj16kou	4m	vf
+高砂警察前	0vmw80vps1	31	3p
+高砂警察署	0vmwf0vptk	58	3p
+高砂警察署伊保交番	0vnxs0voz6	58	3p
+高砂警察署曽根交番	0vocl0vns7	58	3p
+高砂警察署米田交番	0vo1l0vqup	58	3p
+高砂警察署荒井交番	0vmst0vpqf	58	3p
+高砂警察署阿弥陀交番	0vpm70voev	58	3p
+高砂警察署高砂駅前交番	0vm8z0vq64	58	3p
+高砂貝塚	1cbr018iny	3m	71
+入江・高砂貝塚館	1cblh18ist	51	71
+日本経済新聞 高砂販売所	0vm3g0vq0y	4a	3p
+髙砂/貸衣裳髙砂	0rwwk0mdmh	3i	12k
+高砂車庫	0wyi6156ra	3b	118
+高砂車庫	0wywh155vx	3b	118
+高砂車庫前	0wywd155uh	31	118
+高砂車輌整備工業所	0vm180vq8d	59	3p
+高砂軒	0xnq916hod	5i	v0
+高砂輪業	1exi11bvay	2t	65
+ハセガワストア 高砂通り店	1aonc18g24	2k	4h
+高砂通り記念碑	0xu3p16nii	57	9v
+高砂道路	0xu3q16nih	3m	9v
+高砂部屋	0xnmu16g2l	2r	ub
+高砂郵便局	0vnay0vpgo	5d	3p
+高砂郵便局	0xreu16kxa	5d	vf
+高砂酒造	1excu1by9p	5f	65
+高砂酒造資料館	0uzaa0p83f	5i	ol
+高砂醤油本店	0x24w0rfpz	1m	od
+高砂野球場	0xs2t16g3e	2r	vj
+高砂鐵工	0xujy165tv	47	uv
+県公営住宅 高砂鉄筋団地 1	0vm6p0vpjt	4b	3p
+県公営住宅 高砂鉄筋団地 2	0vm5v0vplu	4b	3p
+県公営住宅 高砂鉄筋団地 3	0vm630vpjg	4b	3p
+県公営住宅 高砂鉄筋団地 4	0vm590vplh	4b	3p
+高砂銀座商店街	0vlxx0vq2i	28	3p
+高砂鍼灸接骨院	0t30p0t1eh	50	1eo
+高砂長寿味噌本舗	13h5r19stn	1i	hx
+高砂長屋手前	0t3sr0mb2o	7	136
+高砂防犯ステーション	0xzmv164ec	58	bl
+ジョイフル高砂阿弥陀店	0vplp0vo5v	1o	3p
+ローソン 高砂阿弥陀店	0vpkw0vo1p	2k	3p
+セブンイレブン 高砂阿弥陀町店	0vpks0vop1	2k	3p
+腰痛専門整体まつのき 高砂院	0vmp20vq2q	4f	3p
+高砂陸上競技場	0voel0vqj4	2s	3p
+高砂集会所	1bxse19387	3h	5e
+高砂電子機器製作所	1471d16jbp	47	ko
+高砂電機	1dere19qvz	59	6a
+高砂電気工事	136bk18y2u	4b	h4
+高砂電気工事	136eh18y95	4b	h4
+高砂電気工業	0wcy210c0k	47	rc
+高砂青年会議所	0vlxg0vq87	3o	3p
+高砂青松ロータリークラブ	0vm480vpz4	3o	3p
+高砂食品	0tj620wugy	7	an
+高砂食品	0vm1b0vpyc	1f	3p
+高砂食品	186oo17zze	3d	1bq
+高砂食堂	0wype15qrv	8	11d
+高砂食堂	0z89e16kof	8	vo
+高砂食堂	119u717mld	8	15f
+高砂食堂	1556d199jc	8	o9
+高砂餅 れんが通り店	0uj7a0qxk7	1i	p0
+高砂館	0zmll13v2j	1v	172
+高砂香料創業の地	0xcpj169id	57	ue
+高砂香料工業	0xcoq169h0	2a	ue
+高砂香料工業	0xyul18fqv	47	183
+高砂香料工業 磐田工場	0vjfa128dq	47	1d3
+高砂駅	0xras16kyg	31	vf
+エバーホテル 高砂駅前	0vmas0vqaz	1v	3p
+グランジュールマンション高砂駅前	135uf18xoc	37	h4
+デュオプレステージ高砂駅前	0vmar0vq5s	4b	3p
+高砂駅前	1dicz1a5vy	31	6w
+エコハイツ高砂駅前1	0vmah0vq3g	4b	3p
+デュオプレステージ高砂駅前アバンセ	0vmbg0vq6s	4b	3p
+高砂駅前クリニックモール	0xrbh16kxx	4b	vf
+デュオプレステージ高砂駅前スカイテラス	0vmc10vq74	4b	3p
+高砂駅前パーキング&レンタサイクル	0vm8k0vq3z	5k	3p
+高砂駅前わくわく整骨院	0xrdt16kxv	4f	vf
+高砂駅前わくわく整骨院	0xs6c16jjk	4f	vf
+葛飾警察署 高砂駅前交番	0xrd416l0y	58	vf
+SEIYU 高砂駅前店	135so18y0z	5i	h4
+うみぼうず 高砂駅前店	0xrdv16l4y	1j	vf
+みやぎ生協 高砂駅前店	135l618y6v	2u	h4
+チケットクラブ 高砂駅前店	0vm8y0vq8o	4a	3p
+高砂駅前歯科	0xral16kys	4n	vf
+高砂駅前消化器内科・外科クリニック	0xrbg16kxx	3l	vf
+高砂駅前生協チャンスセンター	135km18y5y	2j	h4
+ネオハイツ高砂駅東	1361i18y35	37	h4
+兵庫県立高砂高等学校	0vmic0vq6k	5m	3p	高砂高校
+高砂高校南	0vmg60vpxb	31	3p
+兵庫県立高砂高等学校	0vmic0vq6k	5m	3p	高砂高等学校
+高砂魚橋郵便局	0vpc60vplp	5d	3p
+少林寺拳法 高砂鹿島道院	0vpg90vojg	4h	3p
+高研	0xnp516bvv	2h	ul
+高研工業	0ve8h0xfp6	47	dy
+シリカ高研 藤島工場	147ou16ne6	47	ko
+高研鶴岡工場	146g716ix3	47	ko
+高研鶴岡東工場	146ew16iyl	47	ko
+高碕記念館	0vs690x09z	57	2t
+高碕達之助顕彰碑	1e4ey1jbyd	57	6p
+高磯	0u3o80nlxg	31	j9
+高磯の湯	0vrcw14vt0	4s	1cq
+高磯ふとん工場	0vp990vad8	59	2r
+高磯一の橋	0xi29170hn	4m	99
+高磯公園	0wgxf17j3p	3g	94
+高磯台	0znc918c36	31	17v
+高磯山	0tk0m0uq21	45	qa
+高磯崎	1a58y18szh	4q	1bn
+高磯時計店	0void0v9nf	4j	2r
+高礼所跡	0x6yn1285c	57	1b0
+高社1丁目	0wijn10f6l	5k	rb
+高社1丁目第2	0wike10f9r	5k	rb
+高社2丁目	0wimn10fbk	5k	rb
+高社2丁目第2	0wign10fh9	5k	rb
+中野市立 高社中学校	0zybq13cte	3a	197
+高社中学校南	0zy3a13cxu	3b	197
+高社大橋	0zya913drz	4m	197
+中野市立 高社小学校	0zxtg13dg0	43	197
+高社山	0wvhe10kn5	45	s0
+高社山	0ww5j10lbt	45	lq
+高社山	0ww5v10l26	45	lq
+高社山 元昌寺	0wx1610lsh	3m	lq
+高社楼	0xklr15ft1	12	u3
+高社楼	0xmg915xl0	12	ty
+高社珈琲	0zzba13df0	1b	197
+高社神社	0wwcq10lcn	40	lq
+スペース 高社第1	0wigv10f87	5k	rb
+中華料理 高社郷	0xr6p168ih	12	uv
+高社郷	0xr1e169hh	18	uv
+高社郷	0xspo15tus	12	v1
+高祖	0uk710qkoa	31	pk
+高祖佛壇佛具店	0s9pj0m48r	4a	1w
+高祖城跡	0t1e30m0c7	3m	13l
+高祖堂	0veox0u359	40	mx
+高祖寺	0x76t0rrjk	40	oj
+高祖寺下	0x75z0rrgm	31	oj
+高祖山	0t1dm0m0bx	45	13l
+高祖整形外科医院	0vq670vadh	2h	2r
+高祖神社 女池	0t15q0lzot	4e	13l
+高祖神社 社務所	0t12e0lzja	4e	13l
+高祖稲荷大社	0t2ln0lzux	40	13c
+高祖酒造	0vc3q0ubm9	47	n3
+高祖酒造 本社千寿蔵	0vc3p0ubmd	5i	n3
+高祖鮮魚店	0vbnz0ud18	5i	n3
+高神原	0xox918off	31	ac
+高神坂上	0xoas18op9	31	ac
+高神札場	0xo8218onj	31	ac
+一等三角点「高神村」	0xnww18p2q	57	ac
+高神様	0svju0qwc2	40	qm
+高神社	0vrbd0xw7a	40	w
+高神社 鳥居	0vrco0xw4i	4e	w
+高神西町	0xo3818onm	31	ac
+高禅寺	0wgp60s1x9	40	og
+中華菜 髙福	0t3xo0m75c	12	13a
+高福タイヤ商會	0zubg10c2s	59	j4
+高福ライナー	0vgj90v4yi	4a	2r
+高福レストラン・えいぶる	0zvx810fuu	7	j4
+摩尼山 高福寺	0wna70u9gh	40	n1
+高福寺	0so170qmnz	40	qv
+高福寺	0vexz0wh50	40	3d
+高福寺	0vx7x0u1vf	40	nc
+高福寺	0waki0u21p	40	n1
+高福寺	0x5760vvpb	40	3l
+高福寺	0x8r711kqh	40	li
+高福寺	0xoal18ouy	40	ac
+高福寺	0xzeb138bw	40	ks
+高福寺	0y6as15ddy	40	ct
+高福寺	0z0p015op6	4e	w3
+高福寺	10evy170e7	40	w7
+高福寺	1246f1821f	40	144
+高福寺	12nxf175ut	40	jt
+高福寺	12oey16yv3	40	kk
+高福寺	13g0o17kc6	40	kb
+高福寺	13li819egu	40	hx
+高福寺	187pu17xon	40	1br
+髙福寺	0vxnh0xosb	40	13
+高福寺入口	0vgob121nu	31	1cv
+高福寺墓地	10dr916zxr	3s	w5
+高福寺跡	0y5ng15j37	57	de
+高福山 道寧寺	0wvwl0st6l	40	1er
+高福山 高福院 雪蹊寺 (第33番札所)	0sxr50t10a	40	1eo
+高福荘	169at173z6	37	164
+高福院	0xicm169f8	40	u8
+高福 高瀬石材店	0pfac0oekl	4a	i7
+高福 高瀬石材店	0pfck0of1i	4a	i7
+高秀	0w25j13fsn	7	1dc
+高秀コーポ	135uk18tdc	37	h4
+高秀マンション	135u718tdn	37	h4
+高秀工務店	0w7ob10gne	4b	r1
+高秀文具店	13ehn195q0	4g	hq
+高秀牧場	0wu3f17htm	5a	8y
+高秀牧場	0xqz11722h	5a	92
+高秀苑	0vdxq0xgse	3c	dy
+高秀荘	0vdxn0xgsw	3c	dy
+高秀電気	13ksr19mrt	3d	hx
+AREA高秀館	1382l18rqi	37	h5
+高秋屋	171yf172a1	5j	15m
+高称寺	0x5v10s1wa	40	oj
+高稜高等学校	0trv20n15b	5m	12b	高稜高校
+若松学園 高稜高等学校	0tru30n14h	5m	12b
+高稜高等学校	0trv20n15b	5m	12b
+高稲荷公園	0xr6i164us	3g	vc
+高稲荷橋	0xr7z164yg	4m	vc
+高稲荷神社	0xr77164ud	40	vc
+高穂	0xkzb15fy1	4a	u3
+高穂中学校	0w5az0y7va	3a	xt
+高穂住宅	0pj3j0ogrr	3d	i7
+高穂宮本殿	0p4rm0mqtj	40	1ft
+高穂神社	1aodw18ln3	40	4h
+高積山	115ed15avg	45	14d
+高積神社	0uidf0wpl7	40	au
+高積神社上ノ宮	0uicx0wpl3	4e	au
+高穴穂神社	0w9qx0y0aq	40	xh
+高穴穂神社御旅所	0w9mc0y0as	4e	xh
+高突山	0ybyy14mqd	45	c9
+高窪本家	0ze6j0zqox	7	zu
+高窪温泉	0zhxq0zq1c	1v	zu
+高立ハイム	136zz18q4h	37	h7
+高立山	11zls14yqg	45	sx
+高立山	125sh15wry	45	tt
+高立跨線橋	0w7p610dzt	4m	rm
+ラーメンの高龍	1apcs18h26	n	4h
+高龍商店	0w45a0w2zt	55	3k
+甲山会 高竜園	0v9pc0rznp	3c	oy
+高龍寺	0ua8k0rxzq	40	qg
+高龍寺	1anoe18d6x	40	4h
+高竜寺ヶ岳	0x9re0w36e	45	3l
+高竜寺ヶ岳山頂	0x9rg0w371	45	3l
+高龍寺宝蔵	1anow18d6b	4e	4h
+高龍寺梁川町法務所	1apce18gzy	40	4h
+高龍寺集会所	0x8lt0w3gq	3h	3l
+高龍寺音羽ホール	1ans218fbs	40	4h
+高龍工務店	15pyu199q5	2a	o3
+高龍神社	0zgem16qzm	40	vt
+高龍神社	10jju140ly	40	ti
+高龍神社	1188y14i21	40	tr
+高龍神社 中社	118k614iua	40	tr
+高龍神社 奥之院	118it14j4n	40	tr
+高龍神社連絡所	1181u14hvx	3o	tr
+高龍軒	0xkzk16ird	n	v0
+高章	15bz5199mt	55	nn
+高章クリーニング アピア店	15dmm199dl	2i	nn
+高章洗染	15cab199bx	2i	nn
+高端歯科	0vju20wncd	4n	3b
+高竹橋	0zepb15mgw	4m	16a
+高竹衣料店	155hs17qea	55	166
+高竹製麺所	0xjdo1660c	n	tz
+焼肉 高笑	0vfpc0xaes	o	eh
+高筈岳	0sac40kspj	45	18j
+YS高等予備校高麗川校	0y2kr15g39	3r	cj
+山脇学園中学校高等学校	0xlf816akf	5m	v3	高等女子實脩学校
+高等学問所	1c5a419cqr	4b	7i
+ほしみ高等学園	1dluj19fqh	31	5i
+埼玉県立特別支援学校羽生ふじ高等学園	0ynm415wo3	3u	d3
+マイン高等学園 大分キャンパス	0sdc10ovaa	3u	dk
+AICJ中・高等学校	0uycf0qps5	5m	pb
+KTC学園屋久島おおぞら高等学校	0uuqe0qq2v	5m	p7
+Ktc学園屋久島おおぞら高等学校	0vsbf0vhmj	5m	2r
+Ktc学園屋久島おおぞら高等学校	0w1r410snq	5m	rr
+Ktc学園屋久島おおぞら高等学校	0xn26167i0	5m	um
+Ktc学園屋久島おおぞら高等学校	0zho316n8u	5m	vt
+N高等学校	0vllr0wx07	5m	3j
+N高等学校	0y3mt162os	5m	bi
+PL学園中学校・高等学校	0v4lq0xfgz	5m	f2
+いわき秀英中学校・高等学校	10bt518o45	5m	13y
+かえつ有明中学・高等学校	0xivz16fmb	5m	v0
+さいたま市立浦和中学校・高等学校	0y0lu164rz	5m	bl
+みえ大台おおぞら高等学校	0uqw00ywmz	5m	j
+わせがく高等学校	0xrys17u6v	5m	9g
+エクセラン高等学校	0ysfh12k0f	5m	1ab
+オイスカ高等学校	0vmue11u4d	5m	1cv
+キラリ高等学校	0vp58133to	5m	1ch
+サビエル高等学校	0u1gl0nz8t	5m	jg
+サレジオ学院中学校・高等学校	0xcbq15zxi	5m	10w
+セントヨゼフ女子学園中学校•高等学校	0vijm0zcxv	5m	l
+ダルトン東京学園中学校・高等学校	0xjlg15zd4	5m	vh
+ニセコ高等学校	1cvnd18ctc	41	3t
+ノートルダム清心中・高等学校	0uvc20qn8y	5m	pe
+ヒューマンキャンパス高等学校	1dfr119rlu	5m	6a
+フェリシア高等学校	0xe9w15sab	5m	v6
+フェリス女学院中学校・高等学校	0x37c1641s	5m	10i
+ラ・サール中学校・高等学校	0opot0mkd6	5m	1gd
+ルネサンス 高等学校	0t4n30ma6n	5m	136
+ルネサンス高等学校	100dy17kzd	5m	17o
+ルネサンス高等学校	103j917mff	5m	17o
+ルーテル学院中学・高等学校	0rh710mzbm	5m	yp
+三田国際学園中学校 高等学校	0xhtp163a3	5m	tz
+上野学園中学校・高等学校	0xolf16edw	5m	u7
+不二聖心女子学院中学校・高等学校	0wjco14hz6	5m	1d7
+世田谷学園中学校・高等学校	0xjft16651	5m	tz
+中央大学付属中学・高等学校	0xo3i15sbi	31	ui
+中央大学附属横浜中学校・高等学校	0xbz015z6s	5m	10w
+中村学園 三陽中学校・高等学校	0t2t40m24r	5m	13c
+中部大学春日丘中学校・高等学校	0wqtj10gx3	5m	s0
+二松學舎大学附属柏中学校・高等学校	0xz5416w3t	5m	9w
+京華中学校・高等学校	0xs23168gm	5m	uv
+京華女子中学・高等学校	0xp8m16bq0	5m	ul
+京都光華中学校・高等学校	0w52g0xovf	5m	16
+京都女子中学校・高等学校	0w4mg0xt6l	5m	19
+京都府立京都すばる高等学校	0vyo60xsek	5m	1j
+京都文教中学校・高等学校	0w6a50xtkr	5m	19
+京都橘中学校・高等学校	0w08n0xsg6	5m	13
+京都産業大学 附属中学校・高等学校	0w59n0xquy	5m	11
+京都精華学園中学校・高等学校	0w3zn0xyu9	5m	xh
+京都精華学園中学校・高等学校	0w7bt0xt1x	5m	18
+京都聖カタリナ高等学校	0wddy0x5yx	5m	1d
+京都聖母学院中学校・高等学校	0w27v0xsyf	5m	13
+仙台白百合学園中学校・高等学校	13bod18nnm	5m	h5
+佐久長聖中学・高等学校	0yvy713ldj	5m	199
+佐賀清和中学校・高等学校	0sg2e0m3jx	5m	1w
+佐野日本大学中等教育学校・高等学校	0z1v715www	5m	vp
+佼成学園女子中学校・高等学校	0xkra1602r	5m	tz
+信濃むつみ高等学校	0yqxf12ih0	5m	1ab
+光泉中学・高等学校	0w6110y69k	5m	xt
+八千代松陰中学校・高等学校	0xqm6174y3	5m	92
+八女学院中学・高等学校	0sbkp0mmfy	5m	125
+六甲学院中学校・高等学校	0vkey0wmxe	5m	3b
+兵庫県立大学附属中学校・高等学校	0vzi30uytr	5m	2g
+函館白百合学園中学校・高等学校	1aqa718j76	5m	4h
+加藤学園御儀秀中学校・高等学校	0wfti14fn0	5m	1cu
+北嶺中・高等学校	1d8hv19x9z	5m	6g
+北嶺中学校・高等学校	1d8hu19x77	5m	6g
+北海道えりも高等学校	1b5zp1dmrw	5m	3q
+北海道札幌あすかぜ高等学校	1dm1219hoh	5m	6e
+北鎌倉女子学園中学校・高等学校	0wves15vuz	5m	11f
+十文字中学・高等学校	0xpye16aon	5m	vi
+千葉国際中学校・高等学校	0wuh116qnb	5m	9e
+千葉県立東葛飾中学校・高等学校	0xzvh16shw	5m	9w
+南山国際中学校・高等学校	0wggf10swx	5m	sq
+古川学園中学校・高等学校	13sut18xpa	5m	hf
+吉祥女子中学・高等学校	0xnti15zu1	5m	uy
+同志社中学校・高等学校	0waix0xu25	5m	18
+同志社国際中学校・高等学校	0vq1e0xt4l	5m	z
+同志社香里中学校・高等学校	0vnyz0xigr	5m	f3
+名古屋中学校・高等学校	0wjzy10cfa	5m	rf
+名古屋国際中学校・高等学校	0wgtn10b3s	5m	re
+名古屋国際中学校・高等学校	0whbh10az1	5m	re
+名古屋大学教育学部附属中・高等学校	0whky10cug	5m	r9
+名古屋大学教育学部附属中学校・高等学校	0whim10ctq	5m	r9
+名古屋経済大学 市邨中学校・高等学校	0wj6910bim	5m	r9
+呉青山中学・高等学校	0uitz0qxm8	5m	p0
+和光中学・高等学校	0xfja15pgh	5m	v6
+和歌山信愛中学校・高等学校	0uhxc0wj7j	5m	au
+和歌山県立向陽中学校・高等学校	0uht50wktm	5m	au
+和洋国府台女子中学校・高等学校	0xqtq16nsa	5m	9n
+品川女子学院中学校・高等学校	0xhbg16b39	5m	u8
+品川昭栄中学校・高等学校	0xfv516a3l	5m	u8
+唐津東中学校・高等学校	0sspv0lfin	5m	1y
+国本女子中学校・高等学校	0xig515zgq	5m	tz
+国立広島大学附属中学校・高等学校	0usyj0qpuy	5m	p9
+国立音楽大学附属中学校・高等学校	0xmyc15nrh	5m	ua
+土佐中学校・高等学校	0t1dx0t0wc	5m	1eo
+土佐塾中学・高等学校	0t0es0szsz	5m	1eo
+城北つばさ高等学校	0wloy1085u	5m	r8
+城北埼玉中学・高等学校	0y1pl15ubd	31	bq
+城北埼玉中学・高等学校	0y1rf15uyo	5m	cd
+城南学園中学校・高等学校	0vflz0x6el	5m	eg
+城南静岡中学校・高等学校	0w2lc13ftg	5m	1dc
+埼玉県立いずみ高等学校	0y2ex1617v	5m	bf
+埼玉県立八潮フロンティア高等学校	0xw9y16kbp	5m	by
+報徳学園中学校・高等学校	0vnhq0wy3p	5m	3j
+夙川学院中学校・高等学校	0vgph0whs0	5m	37
+夙川学院中学校・高等学校	0vmga0wuvp	5m	3j
+多摩大学目黒中学・高等学校	0xi4d168ft	5m	v7
+大分県立大分豊府中学校・高等学校	0sb080ovgr	5m	dk
+大多和学園 開星中学校・高等学校	0x4ak0s0mn	5m	oj
+大妻中野中学校・高等学校	0xo7u165v6	5m	u1
+大妻嵐山中学校・高等学校	0ydi615era	5m	ca
+大手前丸亀中学・高等学校	0umkk0tkxb	5m	1dh
+大手前高松中学・高等学校	0upgm0u2u4	5m	1dt
+大谷中学校・高等学校	0vdjg0x8gt	5m	ex
+大阪国際中学校 高等学校	0vkes0xd52	5m	f1
+大阪国際中学校・高等学校	0vlxy0xfym	5m	f1
+大阪府立いちりつ高等学校	0vpn60xi6z	5m	fb
+大阪府立北摂つばさ高等学校	0vq1s0xei1	5m	fo
+大阪府立咲くやこの花中学校・高等学校	0vgqf0x50q	5m	en
+大阪府立大阪わかば高等学校	0vefw0xcl0	5m	f9
+大阪府立大阪ビジネスフロンティア高等学校	0vev20x9vz	5m	eh
+大阪府立枚方なぎさ高等学校	0vrvh0xjdu	5m	fb
+大阪府立枚方なぎさ高等学校	0vs2n0xjot	5m	fb
+大阪府立水都国際中学校・高等学校	0vcno0x2bn	5m	ec
+大阪府立門真なみはや高等学校	0vkgi0xggp	5m	ft
+大阪星光学院中学・高等学校	0vew40x8y0	5m	eh
+大阪青凌中学校・高等学校	0vt4h0xj5s	5m	fv
+大阪青凌中学校・高等学校	0vwpo0xkfq	5m	f6
+奈良学園中学校・高等学校	0vd7s0xq9f	5m	g6
+奈良県立国際中学校・高等学校	0vjve0xqnu	5m	gb
+奈良県立青翔中学校・高等学校	0uzog0xpzz	5m	gj
+姫路女学院中学校・高等学校	0vrsl0vhj1	5m	2r
+宇部学園慶進中学校 高等学校	0twto0o46s	5m	je
+宇都宮短期大学附属 高等学校	0zhtg16ksv	5m	vt
+宝仙学園 中学校・高等学校	0xncc166kd	5m	u1
+実践学園中学・高等学校	0xnfm166hp	5m	u1
+宮城県仙台二華中学校・高等学校	134ex18ro4	5m	h6
+宮城県古川黎明中学校・高等学校	13top18wgo	5m	hf
+宮城県田尻さくら高等学校	13uzm194h3	5m	hf
+富士見丘学園中学・高等学校	0xlma165hj	5m	v2
+富山県立富山いずみ高等学校	0zqnl10wqz	5m	iv
+専修大学松戸中学校・高等学校	0xv1n16p1n	5m	9v
+小田原総合ビジネス高等学校	0wpi6153wa	5m	105
+尚絅学院中学校・高等学校	135k318p7u	5m	h7
+尾道中学校・高等学校	0uuvb0sa77	5m	p6
+尾道学園尾道中学校・高等学校	0uuw00sa6m	5m	p6
+屋久島おおぞら高等学校	0lxci0mhm0	5m	1fv
+屋久島おおぞら高等学校	0wiet106dw	5m	r7
+山形県立東桜学館中学校・高等学校	13i0o17pbg	5m	ka
+山陽学園 山陽女子中学校・高等学校	0vetg0tvod	5m	mu
+山陽学園中学校・高等学校	0vet80tvno	5m	mu
+岐阜県立東濃フロンティア高等学校	0wyh610vub	5m	ln
+岡山中学校・高等学校	0vbng0tpb6	5m	mw
+岡山県立岡山操山中学校・高等学校	0vg6t0tvnc	5m	mu
+岡山県立津山中学校・高等学校	0wamh0u0b8	5m	n1
+岩手中学校・高等学校	168qb19b26	5m	o0
+岩手県立南昌みらい高等学校	1611m19ceq	5m	o1
+岩田中学校・高等学校	0sde90ox1m	5m	dk
+崇徳中学校・高等学校	0uw7c0qpcu	5m	pe
+川島中学校・高等学校	0u4u50upa4	5m	px
+川島学園 れいめい高等学校	0p9xw0m38e	5m	1g7
+川村中学校・高等学校	0xp26168oq	5m	vi
+工学院大学附属中学・高等学校	0xm2x15epm	5m	u3
+市立六甲アイランド高等学校	0vh1k0wqc8	5m	3a
+帝塚山中学校・高等学校	0vhvj0xr3m	5m	gb
+帝塚山学院中学校・高等学校	0vc2i0x7ue	5m	ed
+常翔啓光学園中学校・高等学校	0vrc10xk65	5m	fb
+常翔学園中学校・高等学校	0vkny0xbjb	5m	ej
+常葉大学立花中学校・高等学校	0w6hc13h4v	5m	1db
+常葉大学附属常葉中学校・高等学校	0w3yw13etm	5m	1db
+常葉大学附属橘中・高等学校	0w6in13h5q	2n	1db
+常葉大学附属菊川中学校・高等学校	0vmo612r83	5m	1d4
+広尾学園中学校・高等学校	0xjzg169uh	5m	v3
+広尾学園小石川中学校・高等学校	0xpnb16bo3	5m	ul
+広島なぎさ中学校・高等学校	0uryw0qi95	5m	p8
+広島修道中学校・高等学校	0uv400qonc	5m	p7
+広島修道中学校・高等学校	0uvff0qp5k	5m	p7
+広島修道大学ひろしま協創中学校・高等学校	0usw30qinm	5m	p8
+広島修道大学ひろしま協創中学校・高等学校	0utfs0qhq1	5m	p8
+広島大学附属中学校・高等学校	0usx30qptj	5m	p9
+広島大学附属福山中・高等学校	0v33e0sqrl	5m	po
+広島学院中学校・高等学校	0uunf0qlif	5m	pe
+広島新庄中学・高等学校	0vn5q0qrx6	5m	oz
+広島県立 三次中学校・高等学校	0vni80rrnp	5m	ox
+広島県立広島中・高等学校	0uyrf0rf55	5m	pj
+府立京都すばる高等学校	0vyok0xsf9	5m	1j
+府立枚方なぎさ高等学校	0vrv90xjed	5m	fb
+弘学館中学校・高等学校	0skmf0m2y0	5m	1w
+徳島文理中学・高等学校	0u3yv0v75u	5m	pz
+徳島県立つるぎ高等学校	0u3f60u4km	5m	pq
+徳島県立富岡東中学校・高等学校	0tu7g0vfiv	5m	qb
+徳島県立川島中学校・高等学校	0u4sc0upbm	5m	px
+恵泉女学園中学・高等学校	0xjxx162lb	5m	tz
+恵泉女学園中学校・高等学校	0xjxw162l5	5m	tz
+愛光中学校・高等学校	0tod60rao1	5m	qs
+愛国中学校 高等学校	0xqjh16m3v	5m	uz
+愛知中学校・高等学校	0wjg610e11	5m	r9
+愛知淑徳中学校・高等学校	0wi8i10etc	5m	r9
+愛知県立城北つばさ高等学校	0wlpa10849	5m	r8
+慶進中学校・高等学校	0twtj0o47w	5m	je
+成城中学校・高等学校	0xnbn169ux	5m	um
+成立学園中学・高等学校	0xsxp169yk	5m	u5
+折尾愛真中学校・高等学校	0tpgz0myew	5m	127
+攻玉社中学校・高等学校	0xibh1698a	5m	u8
+文京学院大学女子中学校・高等学校	0xq2o16blc	5m	ul
+文化学園大学 杉並中学・高等学校	0xnqo162j1	5m	ur
+文化学園長野中学・高等学校	0zndf130j0	5m	1at
+新島学園中学校・高等学校	0yzos14id5	5m	16n
+新潟明訓中学校・高等学校	12brl14yna	5m	tb
+新潟清心女子中学 高等学校	12bn714mq4	41	td
+新潟第一中学校・高等学校	12dml14rgw	5m	t7
+日出学園中学校・高等学校	0xpxg16ovf	5m	9n
+日向学院中学校・高等学校	0peea0oeom	5m	i7
+日本ウェルネス高等学校	0uh2t0rshl	5m	qg
+日本ウェルネス高等学校	0z2au17e75	5m	185
+日本体育大学桜華中学校・高等学校	0xqne15p33	5m	uu
+日本大学第一中学校・高等学校	0xn7t16fjy	5m	ub
+日本大学第三中学校・高等学校	0xf3j15mgs	5m	v6
+日本大学第二中学校・高等学校	0xo8d162i9	5m	ur
+日本学園中学校・高等学校	0xkqd1646d	5m	tz
+日章学園 鹿児島育英館中学・高等学校	0ox7a0mb33	5m	1fz
+日章学園中学校・高等学校	0pq0e0ois0	5m	i7
+旧・ルネサンス高等学校	100dx17kzh	5m	17o
+早稲田佐賀中学校・高等学校	0su2d0ldrv	5m	1y
+明星中学校・高等学校	0vg4w0x9zi	5m	eh
+明星中学校・高等学校	0xmee15r7e	5m	uj
+明治大学付属 世田谷中学校・高等学校	0xkq716452	5m	tz
+明治大学付属 中野中学・高等学校	0xnze166gl	5m	u1
+明法中学・高等学校	0xqsq15p4u	5m	uu
+明豊中学校・高等学校	0sh0a0om5g	5m	di
+星の杜中学校・高等学校	0zf5m16tbk	5m	vt
+星槎中学校・高等学校	0x8db15s2v	5m	10m
+昭和学院中学校・高等学校	0xpzq16pv4	5m	9n
+昭和学院秀英中学・高等学校	0xjze16ywi	31	9a
+晃華学園中学校・高等学校	0xkj915x7a	5m	vh
+普蓮土学園中学校・高等学校	0xjat16b9h	5m	v3
+智辯学園中学校・高等学校	0uqm20xnu7	5m	g3
+暁中学校・高等学校	0w7st0zkq4	5m	6
+暁星中学・高等学校	0xn5o16bqm	5m	u6
+札幌光星中学校・高等学校	1dgt719sne	5m	6f
+札幌日本大学中学校・高等学校	1dc671a29a	5m	4n
+札幌聖心女子学院 中学校・高等学校	1decr19msg	5m	6a
+東京大学附属中学校・高等学校	0xmac1661i	5m	u1
+東京女学館中学校・高等学校	0xk0a169ec	5m	v2
+東京成徳大学中学・高等学校	0xsld16b2i	5m	u5
+東京立正中学校・高等学校	0xmq4163yn	5m	ur
+東京都市大学 付属中学校・高等学校	0xi9u1647c	5m	tz
+東京都市大学 付属中学校・高等学校	0xibs160kn	5m	tz
+東京都市大学等々力中学校・高等学校	0xgr9164cw	5m	tz
+東北学院中学・高等学校	1366n18w1u	5m	h4
+東北学院中学校・高等学校	1369818w1z	5m	h4
+東大寺学園中・高等学校	0vjab0xu7q	5m	gb
+東奥義塾中学校・高等学校	181zv17zqe	5m	1br
+東明館中学校・高等学校	0ss8p0mjsg	5m	1z
+東洋大学附属牛久中学校・高等学校	0y8yz177k5	5m	181
+東海中学校・高等学校	0wja610aaq	5m	rf
+東濃フロンティア高等学校	0wyi810vy6	5m	ln
+松山東雲中学・高等学校	0to810rdf6	5m	qs
+松蔭中学校・高等学校	0vjb70wlp4	5m	36
+桐朋女子中学校・高等学校	0xk9u15z6h	5m	vh
+桜華女学院中学・高等学校	0xqo515p1t	5m	uu
+梅光学院中・高等学校	0twzd0nfo7	5m	j9
+椙山女学園中学校・高等学校	0whwo10bzb	5m	r9
+樟蔭中学校・高等学校	0vfbw0xe09	5m	f9
+横浜女学院中学・高等学校	0x32n163ig	5m	10i
+横浜女学院中学校 高等学校	0x31v163gx	5m	10i
+横浜学園中学・高等学校	0x1lj161i3	5m	10s
+横浜富士見丘学園中学校・高等学校	0x5t915uu5	5m	10m
+横浜市立横浜サイエンスフロンティア高等学校	0x7tb166er	5m	10z
+横浜翠陵中学・高等学校	0x8x815tf3	5m	10u
+武庫川女子中・高等学校	0vj740wxl0	5m	3j
+武庫川女子大付属中学校・高等学校	0vj610wxk6	5m	3j
+武相中学・高等学校	0x7rb162at	5m	10p
+江戸川女子中学校・高等学校	0xpwv16mn1	5m	uz
+池田学園 池田中学・高等学校	0ov460mgya	5m	1gd
+沖学園 中学校・高等学校	0t3d30mctf	5m	138
+沖縄県立コザ高等学校	0dkkn0grdu	5m	x3
+沖縄県立開邦中学校・高等学校	0dbp30gkn7	5m	xe
+法政大学第二中・高等学校	0xdiw164bd	5m	107
+洛星中学・高等学校	0w7n90xpmz	5m	14
+津田学園中学校・高等学校	0wbpt0zmre	5m	k
+活水中学校・高等学校	0rdbh0l4ss	5m	190
+浜松修学舎中学校・高等学校	0vior121uu	5m	1cv
+浜松学院中学校・高等学校	0vkfb1200d	5m	1cv
+浜松日体中・高等学校	0vnzm120v3	5m	1cv
+浜松日体中学校・高等学校	0vnxq120wf	5m	1cv
+海星中学校・高等学校	0w0cb0zkxx	5m	6
+淑徳巣鴨中学・高等学校	0xqkx16a3e	5m	vi
+清風南海中学校・高等学校	0v44y0x2g8	5m	fw
+渋谷教育学園渋谷中学校・高等学校	0xkme168au	5m	v2
+湯梨浜中学校・高等学校	0x4vr0tt32	5m	1f4
+滝川中学校・高等学校	0vffn0wfkt	5m	3e
+熊本県立宇土中学校・高等学校	0r6g10mu55	5m	yd
+片山学園中学校・高等学校	0zl1s10ztl	5m	iv
+片山学園中学校・高等学校	0zrai10wh0	5m	iv
+片山学園中学校・高等学校	0zrhi10ygc	5m	iv
+独協中学・高等学校	0xogk16a5q	5m	ul
+獨協埼玉中学・高等学校	0y5wl16cq9	31	ck
+甲子園学院中学校・高等学校	0vln50wxwy	5m	3j
+白百合学園中学校・高等学校	0xn2w16bho	5m	u6
+皇學館中学校・高等学校	0v1qx0zuu9	5m	2
+目白研心中学校・高等学校	0xou7166lk	5m	um
+目黒日本大学中学校・高等学校	0xiel168yz	5m	v7
+相愛学園中学校・高等学校	0vh0c0x7y6	5m	eb
+県立 桑名北 高等学校	0wclg0zpg1	5m	k
+県立ひびき高等学校	0trs50n7t3	5m	12a
+県立三次中学校・高等学校	0vqbg0rl4f	5m	ox
+県立伊勢まなび高等学校	0v20u0zuwc	5m	2
+県立水口東中学・高等学校	0w3eb0yoto	5m	xq
+県立致遠館中学校・高等学校	0sg5o0m2z8	5m	1w
+県立華陽フロンティア高等学校	0wyl70zu1r	5m	lx
+県立高知南中学校・高等学校	0t0y60t1we	5m	1eo
+磐城緑蔭中学校・高等学校	10j4x18tf6	5m	13y
+磐田東中学校・高等学校	0vjwq12ahe	5m	1d3
+神奈川大学附属中・高等学校	0x8g515v44	5m	10u
+神奈川学園中学校・高等学校	0x5ss161oz	5m	10t
+神戸国際中学校・高等学校	0veyw0wcyt	5m	3e
+神戸学院大学附属中学校・高等学校	0vfr80wll1	5m	36
+神戸市立六甲アイランド高等学校	0vh340wqcj	5m	3a
+神戸海星女子学院中学校・高等学校	0vj780wlqn	5m	36
+福山暁の星女子中学・高等学校	0v2jb0soqa	5m	po
+福岡大学附属大濠中学校・高等学校	0t3x80m8qh	5m	136
+福岡女学院中学・高等学校	0t0a70mdxa	5m	12x
+福岡県立宗像中学校・高等学校	0tkx80mlbs	5m	12o
+福島県立ふたば未来学園中学校・高等学校	10w5e18zgv	5m	14p
+秀明八千代中学・高等学校	0xrkq171yw	5m	92
+秀明八千代中学校・高等学校	0xrjg171yr	5m	92
+私立 三輪田学園中学校 高等学校	0xmzh16b7l	5m	u6
+私立 中村中学校 高等学校	0xlz916fif	5m	v0
+私立 京華女子中学校 高等学校	0xp8o16bqq	5m	ul
+私立 修徳学園中学校 高等学校	0xrtw16jr8	5m	vf
+私立 共栄学園中学校・高等学校	0xrbk16iwu	5m	vf
+私立 北豊島中学校 高等学校	0xr7i16dra	5m	ve
+私立 十文字中学 高等学校	0xpxj16apd	5m	vi
+私立 和洋九段女子中学校 高等学校	0xn5r16but	5m	u6
+私立 大妻中学校 高等学校	0xmng16bf6	5m	u6
+私立 女子学院中学校 高等学校	0xmgh16b1n	5m	u6
+私立 実践女子学園中学校 高等学校	0xk46168th	5m	v2
+私立 巣鴨中学校 高等学校	0xq73169pu	5m	vi
+私立 成城中学校 高等学校	0xnb3169v7	5m	um
+私立 成女学園中学校 高等学校	0xmrz169d9	5m	um
+私立 日本大学豊山中学校 高等学校	0xozk16a2e	5m	ul
+私立 早稲田中学校 高等学校	0xnyl169lz	5m	um
+私立 暁星中学校 高等学校	0xn7m16bqv	5m	u6
+私立 本郷中学校・高等学校	0xq8216b6x	5m	vi
+私立 東京家政大学附属女子中学校 高等学校	0xrpv169qc	5m	uv
+私立 東京家政学院中学校 高等学校	0xmqw16bb3	5m	u6
+私立 東京成徳大学 高等学校	0xsb116b9k	5m	u5
+私立 桜丘中学校 高等学校	0xr5116asg	5m	u5
+私立 桜蔭中学校 高等学校	0xnoy16cff	5m	ul
+私立 淑徳学園中学校 高等学校	0xodq16bqc	5m	ul
+私立 淑徳巣鴨中学 高等学校	0xqlk16a3p	5m	vi
+私立 潤徳女子 高等学校	0xr8s16ftk	5m	vj
+私立 獨協中学校・高等学校	0xoh216a69	5m	ul
+私立 神田女学園中学校 高等学校	0xne116cjs	5m	u6
+私立 芝中学校 高等学校	0xkdf16bnr	5m	v3
+私立 跡見学園中学校 高等学校	0xorv16aqr	5m	ul
+私立 青稜中学校・高等学校	0xgdf16a7e	5m	u8
+私立 順天中学校 高等学校	0xrjl16aqy	5m	u5
+私立 駿台学園中学校 高等学校	0xs2j16b33	5m	u5
+私立れいめい高等学校	0p9y50m361	5m	1g7
+私立わせがく高等学校	0xryx17u6u	5m	9g
+私立サビエル高等学校	0u1g00nz85	5m	jg
+私立デネブ高等学校	0uuat0qorr	5m	p7
+私立ラ・サール高等学校	0opop0mkbe	5m	1gd
+私立ワオ高等学校	0vfgh0tuf8	5m	mv
+私立上宮太子中学校・高等学校	0v4120xik8	5m	ff
+私立京都聖カタリナ高等学校	0wddi0x5ys	5m	1d
+私立京都聖母学院中学校・高等学校	0w2570xt0i	5m	13
+私立佐賀清和中学校・高等学校	0sg0k0m3jk	5m	1w
+私立初芝富田林中学校・高等学校	0v0ly0xeyi	5m	f2
+私立初芝橋本中学校・高等学校	0uri50xi3e	5m	b4
+私立利晶学園中学校・高等学校	0v0ma0xexh	5m	f2
+私立利晶学園大阪立命館中学校・高等学校	0v3tf0xb97	5m	ez
+私立加藤学園暁秀中学校・高等学校	0wfrx14flt	5m	1cu
+私立取手聖徳女子中学校・高等学校	0y53y170zw	5m	17i
+私立国士舘中学校・高等学校	0xjf3164ka	5m	tz
+私立土佐女子中学・高等学校	0t2fs0t0dz	5m	1eo
+私立城北埼玉中学校・高等学校	0y1qf15uxv	5m	cd
+私立奈良学園中学校・高等学校	0vd9u0xqam	5m	g6
+私立奈良学園登美ヶ丘中学校・高等学校	0vjwq0xr3t	5m	gb
+私立女子聖学院中学校 高等学校	0xqlt16c11	5m	u5
+私立姫路女学院中学校・高等学校	0vrr30vhir	5m	2r
+私立安部学院 高等学校	0xrb116bc0	5m	u5
+私立屋久島おおぞら高等学校	0lxd60mhkb	5m	1fv
+私立市川中学校・高等学校	0xpw916r42	5m	9n
+私立常総学院中学校・高等学校	0yf02177t3	5m	17k
+私立弘学館中学校・高等学校	0skns0m30b	5m	1w
+私立成立学園 中学校 高等学校	0xsxm169zk	5m	u5
+私立文華女子中学校・高等学校	0xqd115uyd	5m	vg
+私立日向学院 中学校・高等学校	0pjjv0oigv	5m	i7
+私立日本ウェルネス高等学校	0uh2b0rsi0	5m	qg
+私立昌平中学・高等学校	0yf0g1684f	5m	cn
+私立東山中学・高等学校	0w6g70xunq	5m	18
+私立横浜隼人中学校・高等学校	0x3ug15t96	5m	10r
+私立江戸川女子中学・高等学校	0xpxi16mna	5m	uz
+私立江戸川学園取手中学校・高等学校	0y33n16yew	5m	17i
+私立浦和実業学園 中学校 高等学校	0xy631668z	5m	cb
+私立浦和明の星女子中学校・高等学校	0y0i8168ol	5m	bm
+私立淑徳与野中学・高等学校	0y2lz162ic	5m	bi
+私立淳心学院中学校・高等学校	0vstl0vi4e	5m	2r
+私立清教学園中学校・高等学校	0uymt0xdwn	5m	fe
+私立片山学園中学校・高等学校	0zl1d10zto	5m	iv
+私立盛岡スコーレ高等学校	166hv19b5h	5m	o0
+私立翔凜中学校・高等学校	0wuh016qmz	5m	9e
+私立聖学院中学校 高等学校	0xqjc16bys	5m	u5
+私立育英西中学校・高等学校	0vigh0xpl3	5m	gb
+私立興南中学校・高等学校	0dclj0gieu	5m	xe
+私立開智中学・高等学校	0ukak0wlns	5m	au
+私立静岡サレジオ高等学校	0w5mf13ir9	5m	1da
+私立駒込中学校 高等学校	0xpd616cg2	5m	ul
+私立龍谷中学校・高等学校	0se2y0m37f	5m	1w
+秋田県立大館国際情報学院中学校・高等学校	17hnf1820v	5m	15w
+秋田県立横手清陵学院中学校・高等学校	15dq9184ch	5m	15z
+穎明館中学・高等学校	0xhj215co0	5m	u3
+立命館中学校・高等学校	0vyrt0xn2c	5m	1s
+立命館宇治中学校・高等学校	0vvaq0xuvk	5m	1j
+立命館守山中学校・高等学校	0wa9e0y8rs	5m	xi
+立命館慶祥中学校・高等学校	1dc7q1a4kz	5m	4n
+立命館慶翔中学校・高等学校	1dcnu1a185	5m	6d
+立教女学院中学・高等学校	0xmy315zh5	5m	ty
+立教新座中学校・高等学校	0xwbv15xrg	5m	ci
+立正大学付属立正中学校・高等学校	0xezi168n2	5m	ue
+筑波大学附属 駒場中学校,高等学校	0xjwf166lk	5m	tz
+筑紫女学園中学・高等学校	0t3z20m9nb	5m	136
+筑陽学園中学校・高等学校	0syfz0mjh9	5m	12m
+米子北斗中学校・高等学校	0x4mn0siln	5m	1f6
+美濃加茂中学校・高等学校	0x52p10iwe	5m	mc
+群馬県立太田フレックス高等学校	0yv0o15eem	5m	16l
+羽衣学園 中学校・高等学校	0v5i10x3ta	5m	fw
+翔凜中学校・高等学校	0wuhb16qn2	5m	9e
+聖和女子学院中学校・高等学校	0s9ua0ku77	5m	18j
+聖和学院中学校・髙等学校	0wsqf15ymk	5m	11e
+聖徳大学附属女子中学校・高等学校	0xs6k16pdb	5m	9v
+聖徳学園中学・高等学校	0xnd315w55	5m	uy
+聖望学園 中学校・高等学校	0xzr315f3j	5m	db
+聖母被昇天学院中学校・高等学校	0vstg0x6ea	5m	fl
+育徳館中学校・高等学校	0taw50niwh	5m	11z
+茗渓学園中学校・高等学校	0yejg1751x	5m	17b
+茨城県立つくばサイエンス高等学校	0ycfl17111	5m	17b
+蓬莱中学・高等学校	0umpj0tjux	5m	1dh
+藤嶺学園藤沢中学・高等学校	0wwbr15rll	5m	11d
+藤嶺学園藤沢中学校・高等学校	0wwcn15rma	5m	11d
+藤村女子中学・高等学校	0xnsg15yht	5m	uy
+西南女学院中学校・高等学校	0tahv0mbub	5m	13b
+西南女学院中学校・高等学校	0tqyw0n9bd	5m	128
+西南学院中学校・高等学校	0t4kk0m798	5m	13a
+西武台千葉中学校・高等学校	0y9x816im4	5m	ab
+豊島岡女子学園 中学校・高等学校	0xplp169bt	5m	vi
+追手門学院中・高等学校	0vt0s0xdzn	5m	fo
+追手門学院大手前中学校・高等学校	0vhg70x9n3	5m	ew
+逗子開成中学・高等学校	0ws3h15y9j	5m	11e
+遺愛女子中学校・高等学校	1ap2t18hn5	5m	4h
+金光八尾中学校・高等学校	0vbkp0xhgq	5m	dy
+金光大阪中学校・高等学校	0vvdu0xklm	5m	fv
+金蘭千里中学校・高等学校	0vryp0x95w	5m	fl
+鈴鹿中学校・高等学校	0vw9q0zfjh	5m	r
+銀河学院中・高等学校	0v2x10ssor	5m	po
+鎌倉学園中学校・高等学校	0wuyd15wqb	5m	11f
+長崎南山中学校・高等学校	0re3r0l5d6	5m	190
+長崎日本大学中学校・高等学校	0riur0lgiz	5m	18y
+長崎県立長崎東中学校・高等学校	0rcia0l648	5m	190
+長野日本大学中学校・高等学校	0zpb713223	5m	1at
+長野清泉女学院中学・高等学校	0zoef12xsc	5m	1at
+長野清泉女学院中学・高等学校	0zprm12ztf	5m	1at
+開明中学校・高等学校	0vi460xao3	5m	ew
+開明中学校・高等学校	0vici0xaxl	5m	ef
+開明中学校・高等学校	0vnq70xhqa	5m	f3
+開星中学・高等学校	0x4aw0s0ml	5m	oj
+開智中学・高等学校	0y3fe161re	5m	bi
+開智未来中学校・高等学校	0ypgl164it	5m	bz
+関西創価中学校・高等学校	0vory0xn7j	5m	dx
+関西大倉中学校・高等学校	0vto60xbcm	5m	fo
+青丘学院つくば中学校・高等学校	0ytjk179de	5m	182
+青森明の星中学・高等学校	18mt318jjc	5m	1c5
+青稜中学校・高等学校	0xgdz16a7l	5m	u8
+青翔開智中学校・高等学校	0x6kq0uk0e	5m	1f8
+静岡大成中学・高等学校	0w3qn13ev2	5m	1db
+静岡学園中学校・高等学校	0w44i13fbo	5m	1db
+静岡聖光学院中学校・高等学校	0w38713iav	5m	1dc
+静岡聖光学院中学校・高等学校	0w5bx13hcb	5m	1db
+静岡英和女学院中学校・高等学校	0w3zj13e6c	5m	1db
+順天中学校・高等学校	0xrk416aqk	5m	u5
+飛鳥未来きずな高等学校	0xny716d4n	5m	ul
+飛鳥未来きずな高等学校	0xpgb1695g	5m	vi
+飛鳥未来きずな高等学校	0zhw316lxm	5m	vt
+香ヶ丘リベルテ高等学校	0v9b30x7ru	5m	e6
+香川県大手前中学・高等学校	0umk40tkvo	5m	1dh
+香川県立高松北中学校・高等学校	0uqw30ubbs	5m	1dt
+香川誠陵中学校・高等学校	0upuc0tz71	5m	1dt
+駿台学園中学校・高等学校	0xs3v16b3x	5m	u5
+高崎商科大学附属 高等学校	0z0mu14pyj	5m	178
+高知中学校・高等学校	0t2c80syc3	5m	1eo
+高知県立中村中学校・高等学校	0ruy00rpvp	5m	1e0
+高知県立安芸中・高等学校	0sxmr0tsll	5m	1e9
+高等学校	0vgex0xeaj	5m	f9
+鶯谷中学・高等学校	0x2560zxro	5m	lx
+鶴見大学附属中学校・高等学校	0x8ef165gm	5m	10z
+鹿児島修学館中学校・高等学校	0ovbx0mkvw	5m	1gd
+鹿児島市立鹿児島玉龍中学校・高等学校	0ovun0mmyg	5m	1gd
+麗澤中学・高等学校	0xxjg16rfc	5m	9w
+麗澤瑞浪中学・高等学校	0wxa1112az	5m	m6
+麗澤瑞浪中学・高等学校	0wxh3112pp	5m	m6
+龍谷中学校・高等学校	0se3r0m39m	5m	1w
+龍谷大学付属平安中学 高等学校	0w4og0xr4r	5m	11
+龍谷大学付属平安中学校・高等学校	0w4o20xr5j	5m	11
+渋谷教育学園渋谷中学校・高等学校 2号館	0xkm0168be	3a	v2
+N高等学校・S高等学校・R高等学校 名古屋栄キャンパス	0wiim108vm	3u	r5
+N高等学校・S高等学校 ところざわサクラタウンキャンパス	0xux415t5a	5m	ch
+N高等学校/S高等学校 名古屋千種キャンパス	0wiky109uj	3u	r5
+N高等学校/S高等学校 綾瀬キャンパス	0xsiq16hy3	3u	vj
+N高等学校/S高等学校 長野キャンパス	0zooz12zi1	3u	1at
+コードアカデミー高等学校|通信制高校	0z5cu1348v	5m	193
+多摩大学目黒中学校・高等学校 あざみ野セミナーハウス	0xd8f15us5	3u	10y
+中学校・高等学校グラウンド	0v3sw0xb8o	2s	ez
+本郷中学校・高等学校 グラウンド	0xq6l16b6k	2s	vi
+六甲アイランド高等学校グランド	0vh6c0wqgm	2s	3a
+私立 郁文館中学校 高等学校 グローバル高等学校	0xp3f16ci2	5m	ul
+高等学校コンソーシアム京都	0w4zy0xqis	5m	11
+藤嶺学園藤沢中学・高等学校サブグラウンド	0wwab15rn3	2s	11d
+東京立正中学校・高等学校 ソフトボールグラウンド	0xmnm163xr	3u	ur
+府立富田林中学校・高等学校テニスコート	0v2l30xfob	2s	f2
+県立広島中学校・高等学校テニスコート	0uyue0rf31	2s	pj
+府立富田林中学校・高等学校ハンドボールコート	0v2mg0xfqd	2s	f2
+中央大学付属中学・高等学校バス停	0xo9715sfk	31	ui
+鶯谷中学・高等学校 ミレニアムグラウンド	0x2550zxqd	2s	lx
+ラ・サール高等学校・中学校	0opop0mkcp	3a	1gd
+近畿大学附属 高等学校・中学校	0vehm0xfbb	3a	f9
+東京成徳大学中学・高等学校(中高一貫部)	0xskx16b3l	3u	u5
+飛鳥未来きぼう高等学校 京都キャンパス	0w5m50xsjy	3u	11
+高水学園(高等学校/付属中学校)	0uayk0q5ry	3u	jh
+N高等学校 仙台キャンパス	134p018rkh	5m	h4
+クラークネクスト高等学校 仙台キャンパス	134n418rjq	3u	h4
+飛鳥未来きずな高等学校 仙台キャンパス	135bw18rir	3u	h4
+N高等学校 仙台新寺通キャンパス	134p018rkd	3u	h4
+N高等学校 代々木キャンパス	0xmaw167ug	5m	v2
+向陽中・高等学校体育館	0uhut0wkvd	4b	au
+大多和学園 開星中学校・高等学校 体育館	0x48x0s0kx	2s	oj
+智辯学園和歌山中学・高等学校体育館	0udol0wltf	2s	au
+県立守山中学・高等学校体育館	0wa0h0y9jz	4b	xi
+私立文京学院大学女子中学・高等学校 体育館	0xq2v16bge	4b	ul
+日本ウェルネス高等学校信州筑北校	0z5oz12lur	5m	1ak
+鏡わかあゆ高等学校入口	0qxtt0mu7v	31	y3
+津田学園中学校・高等学校(六年制)	0wajy0zr9o	43	k
+私立淑徳与野中学・高等学校円阿弥グラウンド	0y1u81611j	3u	bf
+開智日本橋学園中学・高等学校 別館	0xn2x16ekx	5m	u0
+N高等学校 北海道北広島キャンパス	1d94c1a7rk	3u	4n
+同志社中学校・高等学校 南グラウンド	0wafk0xu2l	5m	18
+佐野日本大学中等教育学校・高等学校 古河バス乗り場	0ypkc168je	31	17j
+香川県藤井中学・高等学校同窓会(藤波会)	0umqo0tjvx	5m	1dh
+ヒューマンキャンパス高等学校 名護本校	0e20v0hb6v	5m	wr
+N高等学校 名駅キャンパス	0wj4d10706	3u	rk
+私立 京華中学校 高等学校 商業高等学校	0xp3v16bw2	5m	ul
+智辯学園和歌山中学・高等学校図書館	0udoe0wlrb	3p	au
+向陽中・高等学校図書館棟	0uhsy0wks0	4b	au
+日本ウェルネス高等学校 坂戸キャンパス	0y7ix15kg4	5m	c4
+東京立正中学校・高等学校 多目的グラウンド	0xmne163vx	3u	ur
+飛鳥未来きぼう高等学校 大阪なんばキャンパス	0vg2w0x7j9	41	et
+飛鳥未来きずな高等学校 小田原キャンパス	0womi151ly	2y	105
+ワオ高等学校 岡山本校	0vfg70tuey	5m	mv
+わせがく高等学校川越学習センター	0y3dn15re5	43	cd
+文教大学付属中学校・高等学校・幼稚園	0xg42168lf	49	u8
+ヒューマンキャンパス高等学校 広島学習センター	0uusp0qprs	5m	p7
+N高等学校 心斎橋キャンパス	0vg0d0x811	5m	eb
+わせがく高等学校所沢学習センター	0xubr15qkr	5m	ch
+わせがく高等学校教育相談	0xog016894	5m	um
+ヒューマンキャンパスのぞみ高等学校旭川学習センター	1ewau1bw79	3t	65
+飛鳥未来きずな高等学校 札幌キャンパス	1df6b19qy4	3u	6a
+わせがく高等学校 東京キャンパス	0xog816895	3u	um
+わせがく高等学校柏学習センター	0xzzf16taq	5m	9w
+追手門学院中・高等学校校舎	0vt0p0xdzj	3u	fo
+高等学校校舎	0y2m4162hq	3u	bi
+向陽中・高等学校校舎第一棟	0uht30wktm	4b	au
+向陽中・高等学校校舎第三棟	0uhvj0wkt9	4b	au
+向陽中・高等学校校舎第二棟	0uhuh0wkst	4b	au
+向陽中・高等学校校舎進路棟	0uhtt0wktv	4b	au
+盛岡スコーレ高等学校 桐輝寮	166i919b65	5m	o0
+N/S高等学校 梅田キャンパス	0vitf0x7pe	5m	ee
+高等学校棟	0vblo0xhfs	4b	dy
+高等学校棟	11j5j16qv6	4b	147
+N高等学校 横浜キャンパス	0x5nk162hy	5m	10t
+飛鳥未来きぼう高等学校 横浜みなとみらいキャンパス	0x3ut163m8	2y	10i
+飛鳥未来きぼう高等学校 水戸本校	0z32517voj	2y	17y
+飛鳥未来きずな高等学校 沖縄キャンパス	0dc7x0gh8d	3u	xe
+キラリ高等学校 浜松スクーリング会場	0visp120jx	5m	1cv
+立命館中学校・高等学校 清和会記念ホール	0vytd0xn2w	3i	1s
+N高等学校 湘南平塚キャンパス	0wuu315h40	5m	10e
+やまと高等学校 熊本事務所	0rfp20mxqc	3u	yp
+諫早農業 高等学校瑞穂寮	0ridx0lkhd	5m	18y
+南山中学校・高等学校 男子部	0wghp10byy	5m	re
+飛鳥未来きずな高等学校 登米本校	13w2o19e64	3u	hv
+鵬翔中学校・高等学校 看護専攻科	0phif0ogxa	5m	i7
+瑞穂Msc高等学校 石垣島キャンパス	09b1208wem	5m	x7
+飛鳥未来きずな高等学校 神戸キャンパス	0vhuh0wkvj	3u	36
+飛鳥未来きぼう高等学校 神戸元町キャンパス	0vh8f0wjyt	2y	36
+ヒューマンキャンパス高等学校 神戸学習センター	0vhtm0wkdw	5m	36
+ヒューマンキャンパス高等学校福山	0v1ok0sndt	5m	po
+ヒューマンキャンパス高等学校福山	0v62g0sk7y	5m	po
+N高等学校秋葉原キャンパス	0xnms16dkj	3u	u6
+飛鳥未来きずな高等学校 立川キャンパス	0xnci15m2o	3u	vb
+大学入試センター	0xk4n166ji	3w	v7	高等学校等コード
+N高等学校 綾瀬キャンパス	0xsj016hxy	5m	vj
+埼玉栄中学校・高等学校 総合グラウンド	0y3lv15x3p	2s	bn
+栄東中学・高等学校総合グラウンド	0y67k1634c	2s	bo
+浜松修学舎中学校・高等学校 総合グラウンド	0vizj12362	2s	1cv
+狭山ヶ丘中学・高等学校 総合グラウンド	0xuy115juf	2s	bx
+藤嶺学園藤沢中学・高等学校 総合グラウンド	0wwif15rlm	2s	11d
+R高等学校群馬桐生本校	0z81t15hlv	3u	16u
+ひびき高等学校職員室	0trrb0n7tv	5m	12a
+日本ウェルネス高等学校 茨城	0z2c417e5q	5m	185
+S高等学校 茨城つくば本校	0yp5v16z1w	3u	17b
+わせがく高等学校西船橋キャンパス	0xo4216s4p	5m	a6
+向陽中・高等学校記念館	0uhsb0wksv	4b	au
+東北学院 中学校・高等学校跡地	134mb18qw6	57	h7
+岐阜県立華陽フロンティア高等学校 通信制	0wylf0zu47	5m	lx
+広島県立広島中学校・高等学校部室	0uyu40rf3v	4b	pj
+立命館中学校・高等学校長岡京キャンパス	0vytz0xn2y	5m	1s
+横浜市立横浜サイエンスフロンティア高等学校附属中学校	0x7vg166e5	3a	10z
+日本ウェルネス高等学校 青森学習センタースポーツ特進科	18n4j18i2b	5m	1c5
+北嶺中・高等学校 青雲寮	1d8fp19x9g	21	6g
+広島県立広島中学校・高等学校青雲寮	0uyqn0rf7o	4b	pj
+キラリ高等学校静岡スクーリング会場	0vp53133to	5m	1ch
+キラリ高等学校(静岡県私立狭域通信制)	0vo6d134y4	3u	1ch
+桜丘中学校・高等学校 駐車場	0vh0l0yohn	5k	3
+ヒューマンキャンパス高等学校 高松学習センター	0ur9i0u3zr	5m	1dt
+鶴見大学附属中学校・高等学校鶴友同窓会	0x8e7165gv	5m	10z
+KTCおおぞら高等学院	0vg0a0ttxo	3u	mv
+NEXT高等学院	0vx0j109w7	3u	r3
+NSA高等学院	0wi8910asy	5m	r9
+あおい高等学院	0vqmf0xj5g	3u	fb
+つくば高等学院	0yg4k1741m	5m	17b
+つばさ高等学院	0y2es16jj5	3u	c1
+わかば高等学院	0wh0w13zee	41	1cj
+アカデメイア高等学院	0ux0r0rbr0	5m	pj
+エナジックスポーツ高等学院	0e1ii0h95k	3u	wr
+シコシン高等学院	0u5z80v6ml	3u	pz
+ゼロ高等学院	0xk6j16a6s	3u	v3
+ニュートン高等学院	0wi3r1075n	5m	r7
+マイン高等学院	0sdc60ova8	5m	dk
+ルークス高等学院	0xk3916857	5m	v2
+八戸あおば高等学院	17yq01a2wa	5m	1bh
+埼玉みらい高等学院	0xzxs15uo4	5m	c7
+神戸YMCA高等学院	0vh090w9yq	5m	3c
+アットノース高等学院(アットマーク国際高校群馬学習センター)	0zcft14qcb	5m	16x
+eスポーツ高等学院クマモトeスタジアム	0rg2p0mye8	5m	yp
+eスポーツ高等学院 ハカタeスタジアム	0t4ix0mbyx	5m	138
+KTCあおぞら高等学院厚木キャンパス	0x34a15hvk	41	100
+おおぞら高等学院 名古屋キャンパス	0wiew106e2	3u	r7
+Kg高等学院 品川キャンパス 鹿島学園高等学校 認定	0xi4u16b28	3t	v3
+鹿島学園提携 Kg高等学院 四條畷キャンパス	0vlwh0xjct	5m	e2
+Gakken高等学院 堺新金岡キャンパス(クラーク記念国際高等学校連携校)	0v7wb0x93x	5m	e4
+KTCおおぞら高等学院大宮キャンパス	0y3im162mh	5m	bi
+Nr高等学院小田原キャンパス 鹿島山北高校連携通信サポート施設	0wpbf15223	5m	105
+Kg高等学院 平塚キャンパス別館	0wuph15gxc	5m	10e
+Gakken 高等学院 新百合ヶ丘キャンパス	0xfxn15t35	3u	10d
+興道舘(高等学院・晴山書道教室)	179zg1anig	3r	ni
+KTCおおぞら高等学院 東京キャンパス	0xn47167hr	3u	um
+KTCおおぞら高等学院 東京秋葉原キャンパス	0xntm16dl2	3u	u7
+KTCおおぞら高等学院横浜	0x5ka162vh	5m	10t
+あおぞら高等学院 溝の口キャンパス	0xfq6161ht	3u	10c
+Kg高等学院 目黒キャンパス 鹿島学園高等学校 認定	0xmzs16ddh	3u	u6
+Ktcおおぞら高等学院立川キャンパス	0xnba15loz	5m	vb
+KG高等学院 自由が丘キャンパス	0xg8y166e0	5m	v7
+やまなみ高等学院 通信制高校みやざき学習センター	0phqq0oh06	3u	i7
+つくば高等学院(通信制高校連携フリースクール)	0yg4j1741o	3u	17b
+KG高等学院 野田キャンパス	0y8xe16if4	3u	ab
+奈良情報経理 高等専修学校	0vhel0xx4q	3u	gb
+神山まるごと高等専門学校	0ty5k0us8v	3u	q6
+神山まるごと高等専門学校 OFFICE	0ty7a0us1o	4b	q6
+高等工科学校前	0wlh4162i9	31	110
+高等工科学校前	0wlhv162lw	31	110
+日赤病院前駅	0utn50qp3n	3b	p7	高等師範前停留場
+日赤病院前駅	0utn50qp3n	3b	p7	高等師範前駅
+青森県むつ高等技術専門学校	19mxd19ddg	41	1b8
+高等技術専門学校	0xe0817kle	31	9u
+青森県立むつ高等技術専門校	19mvw19de6	41	1b8
+高等技術専門校	12na018c3v	31	i0
+高等技術専門校前	184ib17um8	31	1br
+いずみ高等支援学校	136u618t6q	3u	h4
+大阪府立たまがわ高等支援学校	0vfy60xh3g	3u	f9
+大阪府立とりかい高等支援学校	0vouh0xfnt	3u	f8
+大阪府立なにわ高等支援学校	0vf410x6s5	3u	eo
+熊本県立ひのくに高等支援学校	0rn2g0n29u	3u	y7
+熊本県立鏡わかあゆ高等支援学校	0qy1t0mu8v	3u	y3
+高等支援学校前	180gh1a8f8	31	1bh
+高等教育グローバル センター・国際課	16a3o175mm	3d	164
+共用棟黒髪7 (高等教育コンソーシアム熊本事務局)	0rgq00mzt8	4b	yp
+高等教育推進機構	1dgt119qmu	2x	6b
+高等教育推進機構E棟	1dgua19qmt	3t	6b
+高等教育推進機構N棟	1dgud19ql7	2x	6b
+高等教育推進機構S研究棟	1dgsp19qlo	3t	6b
+高等教育推進機構S講義棟	1dgrl19qlb	3t	6b
+高等教育推進機構前	1dgu119qnt	31	6b
+高等教育機関発祥の地 東京高等工藝學校	0xj3w16bsj	57	v3
+塚本幼稚園(高等森友学園保育園)	0vjfb0x5n6	49	ev
+森友学園	0vmhn0x5t3	43	fq	高等森友学園保育園
+高等温泉前薬師如来	0sgml0onh7	40	di
+埼玉県立入間わかくさ高等特別支援学校	0xwhv15ius	3u	bx
+高等町第二自治会防災倉庫	0x2le15q10	4b	102
+高等町自治会館	0x2ir15q0w	3w	102
+高等研究院2号棟	0x5yo15zgg	4b	10j
+高等研究院物質一細胞統合システム拠点研究棟	0w7kh0xtka	4b	18
+学習院中等科・高等科	0xove168xo	3u	vi
+学習院女子中・高等科	0xnz81693m	5m	um
+香蘭女学校中等科・高等科	0xg981686l	5m	u8
+マルチビルダー 高等職業訓練校	0xuz616hi7	3d	by
+北口工務店 高等職業訓練校	0va2y0x8st	3d	ed
+だいせん高等聾学校	0v7va0x6nd	3u	e6
+日豊庵 高等裁判所	0xlig16c3q	1o	u6
+高等裁判所前	134r418q66	31	h7
+高等裁判所前 バス停	134rg18q5t	31	h7
+名古屋工学院専門学校 高等課程	0wefs108u0	3u	rh
+神戸学園 高等課程	0vhj90wqb8	3u	3a
+高等進学塾 姫路校	0vscq0vhp0	3r	2r
+YGS高等部	0x96g162h8	5m	10p
+インフィニティ国際学院 高等部	0xl1a1677h	5m	v2
+インフィニティ国際学院 高等部	0xl6916bwt	5m	u6
+三宮みのり高等部	0vhl10wkli	5m	36
+佐鳴予備校青山駅前校・高等部	0vw1n1099s	3r	r3
+尚学館中学校・高等部	0r2ao0p0zs	3a	ia
+岡山学芸館清秀中学校・高等部	0vexa0typk	3a	mu
+岡山学芸館清秀中学校・高等部	0vf5j0u2oa	3a	mx
+志学館中等部・高等部	0wwt616pyz	5m	9s
+志學館大学中等部・高等部	0orss0mljp	3u	1gd
+慶應義塾湘南藤沢中・高等部	0wz6b15mwi	3u	11d
+慶應義塾湘南藤沢中等部・高等部	0wz6f15mvv	3u	11d
+日本サーフアカデミー高等部	0wpw6154l6	5m	105
+早稲田実業学校中等部・高等部	0xnkp15rfd	3u	u9
+智辯学園奈良カレッジ高等部	0v6sj0xkad	3u	gx
+東京芸能学園 高等部	0xoaq168ft	5m	um
+東洋英和女学院中学部・高等部	0xkao16aqs	5m	v3
+横浜アカデミー高等部	0x5l1162bi	5m	10t
+湘南国際アカデミー高等部	0wv4k15s3h	5m	11d
+玉川聖学院中等部 高等部	0xg7o165ax	3u	tz
+田園調布学園中等部・高等部	0xfd11661i	3u	tz
+町田みのり高等部	0xbjn15o7d	3u	v6
+白根開善学校中等部・高等部	0zpt013w5f	3u	172
+秋田県立横手支援学校 高等部	15d2b1805l	3u	15z
+群馬県立吾妻特別支援学校(高等部)	0zizc14cyt	3u	16s
+群馬県立富岡特別支援学校 高等部	0yu6914hwh	3u	16o
+鎌倉女子大学 中等部・高等部	0wx4r15w7y	3u	11f
+関西学院千里国際中等部・高等部	0vsaq0x8ls	3u	fl
+鹿児島育英館中等部・高等部	0ox9b0mb40	3u	1fz
+高等部N校舎	0xkao168tb	4b	v2
+高等部PS講堂	0xkb6168s0	4b	v2
+高等部W校舎	0xk9m168rq	4b	v2
+高等部グラウンド	0vneh0ww3c	2s	3j
+高等部体育館	0xk97168th	2s	v2
+Cg高等館東進衛星予備校保土ヶ谷校	0x3vn160bj	2p	10j
+Cg高等館 東進衛星予備校 戸塚駅前校	0x09d15ven	3r	10l
+高節凌雲霄(石碑)	0wzct10b2p	3m	sa
+高築地稲荷神社	0yy0516gp6	40	vu
+高篠小学校	0ugsa0tmzx	43	1de
+高篠峠	0y9px153iy	45	bp
+高篠幼稚園	0ugvg0tn6r	49	1de
+高篠郵便局	0uh400tmnd	5d	1de
+高篠郵便局	0uh860tmw6	5d	1de
+高米商店	17y5m1a2h1	2u	1bh
+高粋舎三河安城店	0w30k10jv8	1k	ro
+はいからや 高粋舎 甲府店	0xj8013r15	1o	l5
+高粋舎 静岡一番店(ハイカラヤ)	0w58l13ie9	18	1dc
+高粱美しい森	0vp3o0t9j6	25	nf
+高粱美しい森	0vprn0t9k3	25	nf
+高精	0zt6j10hix	2a	iw
+広島がん高精度放射線治療センター	0uv7p0qqmg	3l	pd
+高精度放射線治療棟	0w0q710lpy	4b	ro
+高精細医療イノベーション棟	0yhbh173er	3t	17b
+高純度シリコン 四日市工場	0w12r0zozd	47	6
+高純度化学研究所東松山第一工場	0ydmt15hro	4a	co
+高純度科学研究所	0xqnt160uc	4a	vc
+高純度科学研究所	0y7cq15m4z	47	c4
+高級アロマリラクゼーション Grace	0xns81620d	50	ur
+高級イタリア料理店	0xmqb16wp9	w	a5
+Varose-高級カラオケボックス・バー ヴァローズ	0w1vl10mmh	2d	ro
+高級きもの洗い洗練	0z23d17tq7	2i	17y
+高級スタンディングバー蕾	0xxo215n0o	1k	cx
+アウルタワー池袋の高級タワーマンション	0xpio169le	57	vi
+高級デニッシュパンのみやび	0vg130xgl9	1f	f9
+高級デニッシュパン専門店 Aum	0vhui0xas8	1a	ef
+高級デニッシュ食パン専門店Delish-デリッシュ-	0vfcv0tv19	1o	mv
+高級デリカ調理パン弁当 井上	0xceu15hwk	5i	114
+高級とんかつ三矢	0u3y50oo2h	b	jo
+高級ハンバーグ専門店 なにもん	15bub199nl	v	nn
+高級パウンドケーキ ユージー	135v218iif	5i	h7
+高級パウンドケーキ専門店YOU&G(ユージー)	135v218iig	1h	h7
+高級ひもの専門店 八角	0wgn514xww	5i	113
+マダムひろ高級ピカ靴店	0vi620x7uf	55	ee
+高級フルーツ野菜問屋・五十嵐本店	10tey133u5	5i	sw
+高級ブランド干物銀座本店	0xlbk16d5v	4	u0
+高級ブランド腕時計専門店 ハイローラー	0z0ye15jos	55	16l
+高級ホルモン料理 もつ家	0tagq0mwe4	t	13w
+高級中国四川料理登龍	0xm7016axv	12	u6
+高級仕出し割烹日展予約センター	0xred164rl	c	vc
+高級会員制スポーツバー 没分暁漢	0sbfk0mo54	1k	125
+高級出張洗車	0pm490o5qs	59	i7
+高級割烹日本料理蔵元創夢里江	1355x18qcs	c	h7
+高級割烹海老蔵	0vely0xcwn	c	f9
+高級台湾烏龍茶専門店 聞香堂	0xmp616gdg	1e	ub
+高級呉服と和装小物 やまかわ	0xoap1774c	55	91
+高級呉服まるよし	0uv9g0wvv8	55	fj
+高級呉服 絹の屋	0vgh70xxf3	4b	gb
+高級和栗モンブラン専門店栗歩	0xg9v165og	1h	v7
+高級和栗モンブラン専門店栗歩-Hanare-原宿店	0xl8e168r4	7	v2
+高級和栗モンブラン専門店栗歩福岡大名店	0t4ck0ma3b	1h	136
+高級和牛専門店 セゾンブシェ	0vfmq0x8j5	5i	eb
+高級天然酵母パン ドラゴーネ	0xp4o164et	1f	u1
+高級婦人服 ながた	0wyup0yva9	55	xx
+ヤマダデンキ ヤマダ高級家具アウトレット前橋店	0z3tr14t2l	3y	16g
+高級寝具小林	0y3h0162ac	4a	bi
+高級専門店 829アズバード 塚本店	0vjgl0x5zn	1k	ep
+高級屋形船なわ安~house BOAT Nawayasu~	0xjk816alw	3b	v3
+高級弁当 みや川	0x9es169d1	l	10a
+高級手焼きおかき高梨	0wd3o172ht	7	ak
+福田金物店 (高級打刃物)	0x5cv15vbk	36	10m
+高級果実・缶詰セット ひらた	0x7ty0ui01	5i	1f8
+高級果物専門店フルーツ岐阜羽島	0wu3a0zsu5	5i	me
+高級欧風菓子アーモンド	0xjbw165pi	5i	tz
+モンテローザ高級洋菓子	0wvfi15182	1h	101
+高級活魚 繁光	0twaw0o3x7	5i	je
+高級焼肉 大将軍 大分佐伯店	0rstg0pijr	5j	dh
+高級焼肉大将軍大分都町店	0sdni0ovi4	o	dk
+高級焼肉大将軍小池原店	0sd4f0oztf	o	dk
+高級煎餅 觀光堂	0vkcy0wqnv	5i	3a
+高級煮干し 別品	0xl9i15y2i	7	ty
+高級「熟成」やきいもスタンド 芋っち自由が丘	0xg0w165vq	7	tz
+高級玉子焼 玉幸	0xe0y16atd	1o	ue
+銀座の高級理容室アールドボーテ	0ylal15kwy	50	cw
+京都で高級着物レンタル	0w5880xt7s	55	19
+高級着物専門・ゆっくり安心買取の熊野堂大阪店	0vghr0x7w1	4a	eb
+高級紳士服 ヤマムラ	0vfb50xbqq	4a	er
+高級美術有田焼 柳屋	0sa4a0l615	4a	25
+高級自転車保管置き場 赤羽駅前	0xtod169ac	52	u5
+高級芋菓子 しみず	0t4g00mblr	1h	138
+高級芋菓子 しみず	0uulw0vxa9	7	32
+高級芋菓子しみず	0vicw0x6zi	1a	es
+高級芋菓子しみず	0xkzr16d04	7	u0
+高級芋菓子しみず 下北沢店	0xkgj165nn	7	tz
+高級芋菓子しみず 二子玉川店	0xgkz162o9	5i	tz
+高級芋菓子しみず 京都松井山手店	0vsm20xoze	7	1c
+高級芋菓子しみず 天王寺ミオ店	0ve5a0x93v	1i	eh
+高級芋菓子 しみず 小山店	0yyst16g2y	7	vu
+高級芋菓子しみず 小江戸川越店	0y47815rcb	1a	cd
+高級芋菓子しみず 扇橋工場	0xm2v16gny	7	v0
+高級芋菓子 しみず 築地本店	0xkod16dmt	1h	u0
+高級芋菓子 しみず 阪急3番街店	0vips0x7uw	1i	ee
+高級芋菓子店しみず袋町	0uuhg0qpg7	1i	p7
+高級車 外車買取 千葉 テックオート	0xume16pxy	59	9v
+高級造花専門店アンクラフト	0vjv00wycg	2y	3j
+サクラ高級釣竿製造所小売部	0xmpg16dnc	3d	u6
+高級青果の仲卸 立野商店	0uges0wgxq	5i	au
+高級食パン まほろば	0v9700xoq8	1o	gr
+田舎の高級食パン やまかわ	0wrn61053w	1o	rs
+高級食パン専門店	0zpif0zuqi	1f	zl
+高級食パン専門店 panya芦屋前橋店	0z3ki14v1f	1o	16g
+高級食パン専門店 アゴが落ちた	0y3lg15ra2	1a	cd
+高級食パン専門店 あらやだ奥さん 愛西店	0whmg0ztgm	4h	rw
+高級食パン専門店 うん間違いないっ! 中村橋店	0xqbx1639q	1f	vc
+高級食パン専門店 エイト	0vj1q0x916	1f	ee
+高級食パン専門店「きく松」JR千里丘駅店	0vpaq0xbxq	5i	f8
+高級食パン専門店「きく松」大和田店	0vll50xfyg	1f	ft
+高級食パン専門店 くちびるが止まらない 薩摩川内店	0pcrx0m3m1	1f	1g7
+高級食パン専門店 すでに富士山超えてます 鷹匠本店	0w3pr13ewm	5i	1db
+高級食パン専門店 ついに来たね	0zvv710eom	1f	j4
+高級食パン専門店 とく川	0wito10a81	1f	rf
+高級食パン専門店 とく川勝川店	0wnl010cpw	1f	s0
+高級食パン専門店ハピナツbyハレビノ HAPINUTS	0xtrg16pqc	1f	9v
+高級食パン専門店 ぱふぱふ堂	0vnin0vsu1	1o	2l
+高級食パン専門店 パンガスキー	0x1c910ke2	1o	ll
+高級食パン専門店 ピッチャーとキャッチャー	0vpf80xar2	1o	e0
+高級食パン専門店 まばゆいオーラ	0t0a50mch9	1f	13t
+高級食パン専門店 め組の庭	1d1b31a91k	1f	5w
+高級食パン専門店 モノが違う	0y5bc161pf	1f	bg
+高級食パン専門店よう治	0y5v016txh	1f	17q
+高級食パン専門店 よう治境店	0yk0w16gk5	1o	17n
+高級食パン専門店「ルビーをつけながら」	0v31f0x0mv	1f	fi
+高級食パン専門店一期一会・ときわ台販売店	0xrx21679g	1f	uv
+高級食パン専門店一期一会朝霞販売店	0xuzr15zyi	1f	cl
+高級食パン専門店一期一会駒込東口販売店	0xqez16bs2	1o	vi
+高級食パン専門店並んで歯磨き	0z36u137u3	1f	193
+高級食パン専門店乃が美 はなれ 高尾駅販売店	0xiyi15bvh	1o	u3
+高級食パン専門店北新地忠み アステ川西店	0vqwo0x69q	1f	fq
+高級食パン専門店北新地忠み アステ川西店	0vs0r0x19r	1f	2w
+高級食パン専門店 北新地 忠み 鶴橋店	0vfum0xaap	1f	eh
+高級食パン専門店君とならいつまでも	0xysx164ff	1f	bh
+高級食パン専門店 小麦の学校	0wyss0yvao	1f	xx
+高級食パン専門店 嵜本	0vqct0x5sg	1f	fq
+高級食パン専門店 嵜本ベーカリーカフェ 宮崎店	0pjze0ojpg	m	i7
+高級食パン専門店 嵜本 京都三条鴨川店	0w6660xsz4	1f	19
+高級食パン専門店嵜本千葉船橋店	0xo2i16ukz	1o	a6
+高級食パン専門店 嵜本 博多駅店	0t3of0mcgg	4a	138
+高級食パン専門店 嵜本 博多駅店	0t49t0mebl	4a	138
+高級食パン専門店 嵜本 博多駅店	0t4me0mc2c	1f	138
+高級食パン専門店嵜本 堂島店	0vi2t0x7mt	1f	ee
+高級食パン専門店嵜本新潟燕三条店	11t7u14lf7	1f	sv
+高級食パン専門店 嵜本 熊本光の森店	0rkf90n3um	1f	z6
+高級食パン専門店 嵜本 茨城水戸店	0z0ow17uxm	1f	17y
+高級食パン専門店 嵜本 阪急大阪梅田駅店	0viqh0x7v1	4a	ee
+高級食パン専門店 嵜本 鹿児島オプシアミスミ店	0opvt0mkgb	1f	1gd
+高級食パン専門店 嵜本 鹿児島オプシアミスミ店	0oqpe0mllq	1f	1gd
+高級食パン専門店幻籠	0wiuu108vt	5i	rf
+高級食パン専門店昨日を捨てよう	0x0vi10cpn	1f	lm
+高級食パン専門店最高な普通	0sdia0m2w1	1f	1w
+高級食パン専門店『朝起きたらママのママ』	0w5r50xri1	1f	11
+高級食パン専門店『朝起きたらママのママ』	0w9c30xs22	1f	14
+高級食パン専門店本物はすごかった	17y9a1a26c	1f	1bh
+高級食パン専門店瀬都	0uvm10qol7	1f	pe
+高級食パン専門店瀬都宇部店	0tyhm0o0v9	1f	je
+高級食パン専門店 瀬都 西条店	0ux630rb3i	1f	pj
+高級食パン専門店 琥珀	0w3pe0yne1	1f	xq
+高級食パン専門店痛快こねこねマン	0wpjb10dx6	1o	s0
+高級食パン専門店 相合傘とイチゴちゃん	0zbxe16lgp	1f	vt
+高級食パン専門店 相合傘とイチゴちゃん	0zddn16n89	1f	vt
+高級食パン専門店 相合傘とイチゴちゃん	0zhps16n9g	1f	vt
+高級食パン専門店真打ち登場赤羽店	0xrs216anu	1f	u5
+高級食パン専門店 考えた人すごいわ 仙台店	135eg18r2i	5i	h7
+高級食パン専門店「街がざわついた」	0xpt4179ae	5i	91
+高級食パン専門店迷わずゾッコン 小田原店	0wp96152dz	1f	105
+高級食パン専門店迷わずゾッコン 横浜中山店	0x92l15vo0	4a	10u
+高級食パン専門店 麥乃 - むぎの	0xy9q16mys	10	9z
+高級食パン嵜本 大阪あべの店	0ve0h0x90e	1f	ex
+高級食パン嵜本 大阪堂島店	0vi1q0x7m8	1f	ee
+高級食パン嵜本 札幌南13条店	1ddxu19qae	1f	6a
+高級食パン 嵜本 武蔵小杉店	0xdsb164yq	1f	107
+高級食パン嵜本 滋賀草津駅前店	0w77f0y7jd	1f	xt
+高級食パン嵜本 神戸岡本店	0vkel0wqry	1f	3a
+高級食パン嵜本-福岡藤崎店	0t3xi0m6o8	1f	13a
+高級食パン工房みほり 防府店	0u49c0oqzt	1f	jo
+高級食パン工房山口みほり	0ucfv0omsd	1f	jf
+高級食パン店「歴史は変わる」	0xnz516g9v	1f	ub
+高級食パン本当の贅沢	0xakr168j0	1o	10a
+高級食パン本当の贅沢	0xbyj166da	1o	10b
+高級餃子専門店 伊丹屋藤右ヱ門	0vhmb0xo5t	13	gt
+田中商店 高級鮮魚	0uuny0qqby	5i	p9
+高級鮮魚 魚勝	15c1x199g6	5j	nn
+高細精医療イノベーション棟	0yhbr173eq	3t	17b
+高組	1exjm1byo9	3d	65
+高経大前歯科クリニック	0z19r14ofy	4n	178
+宇都宮五代城主頼綱と芳賀高照・高継の墓所	0zhx916mz9	57	vt
+高綱歯科医院	0ylyj15qzy	4n	d7
+高縄	0wl4810bq2	31	rd
+高縄の磨崖仏	0z8f9157ul	3e	16u
+高縄寺	0tw1c0rjqw	40	qs
+高縄山	0tvkv0rjck	45	qs
+高縄山	0tw2c0rjir	45	qs
+高縄幼稚園	0tvpg0rdj5	49	qs
+高縄織物	0y86l0zcxk	47	11m
+高繁旅館	15bap18ikz	3z	o5
+高繁院	0w3d412gvk	40	1cw
+高羊コーポ	132ma18oz9	37	h3
+サンエコー高美	0vch40xgf3	37	dy
+サンハイツ高美	0vc240xgfd	37	dy
+パストラル高美	0vqv60xcxr	37	fo
+ホテル高美	0zbmm12vw4	3z	19d
+ポーラエステイン高美	0v5am0y7k6	4a	gc
+リバティー高美	0vbzc0xgcp	37	dy
+大喜産業 高美DC	0vbqi0xgc7	47	dy
+高美が丘3丁目公園	0uzjb0rfeb	3g	pj
+高美が丘4丁目公園	0uzop0rf8f	3g	pj
+高美が丘、シュクレ	0uzy20rf25	1a	pj
+高美が丘七丁目	0v02m0rf0m	31	pj
+高美が丘九丁目	0v08s0revj	31	pj
+高美が丘入口	0uz8w0rerg	31	pj
+高美が丘公園	0uzk50rexe	31	pj
+高美が丘公園北	0uzky0rf2z	31	pj
+高美が丘四丁目南	0uzku0rfds	31	pj
+高美が丘四丁目東	0uzpw0rfdb	31	pj
+高美が丘小学校	0uzv90rf90	31	pj
+高美ヶ丘クリニック	0uzrk0rf3m	3l	pj
+高美タイル	0xr0a15yh0	4a	vc
+高美だんご	151l219axb	1c	nq
+高美中央公園	0w87810nmf	3g	sq
+八尾市立高美中学校	0vc9t0xgdj	3a	dy	高美中学校
+高美亭	0z1b713y2b	7	1ap
+高美住設	12pcm18isf	3d	hr
+高美公園	1c2gl16wkl	3g	4a
+高美台一丁目	0tbyf0meai	31	12w
+高美台三丁目	0tcep0mdva	31	12w
+高美台二丁目	0tc8q0mdto	31	12w
+高美台保育園	0tc7b0mdwf	49	12w
+高美台入口	0tcbd0mdot	31	13b
+高美台四丁目	0tcjz0mdzw	31	12w
+高美台四丁目集会所	0tcqh0me32	3w	12w
+高美台東公園	0tc0l0me7l	3g	12w
+高宮美土里福祉会 高美園	0vk190r6my	3c	p5
+高美園	0vk190r6my	3c	p5
+高美園在宅介護支援センター	0vk190r6my	3c	p5
+高美園特別養護老人ホーム	0vk0p0r6my	4c	p5
+高美堂新古美術店	0wxj30rb0q	38	od
+八尾市立高美小学校	0vc5c0xgdq	43	dy	高美小学校
+天徳工業 高美工場	0vbng0xggh	47	dy
+尾崎化成 高美工場	0vbfq0xg9j	47	dy
+高美幼稚園	0vc6h0xgcc	49	dy
+高美弥電気商会	0wurx160mf	3y	10x
+髙美書店	0ysj012ihp	4k	1ab
+高美町	0zyxs10j32	31	j4
+高美町	12bnj14su1	31	t7
+高美町1丁目公園	0vcgj0xg97	3g	dy
+高美町4丁目公園	0vbzs0xgd2	3g	dy
+高美町5丁目公園	0vbpb0xge7	3g	dy
+高美町公園	1661m172nh	3g	164
+高美町団地	1du6x1aw4f	31	3v
+高美食堂	0uhsq0pbse	8	jb
+高義亭	0zhre13025	57	1at
+高義神社	0vf9612qhl	40	1cp
+コープこうべ コープミニ高羽	0vk3j0wnwz	2u	3b
+コープミニ高羽	0vk3j0wnx1	5i	3b
+高羽	0vhu80wk7o	18	36
+高羽1号公園	0x9tb126zm	3g	1b0
+リビオ六甲 高羽ガーデンスクエア	0vkm50wny5	57	3b
+高羽クリニック	0wvc210o6x	2h	lq
+高羽ビル	0wgik108ad	4b	r5
+高羽レジデンス	0x9hw126zm	37	1b0
+高羽交差点歩道橋	0vk5p0wny9	4m	3b
+高羽会館	0t7o80n57d	4c	134
+高羽公園	0vk120wns9	3g	3b
+高羽六甲アイランド小学校	0vgwr0wq91	43	3a
+高羽出口	0vitj0wou3	2b	3a
+高羽幼稚園	0vjqp0wnpa	49	3b
+高羽幼稚園分園	0vjx90wntl	49	3b
+兵庫県灘警察署 高羽徳井交番	0vjh40woco	58	3b
+高羽町	0vk4a0wnzx	31	3b
+高羽美賀多台幼稚園	0vjpn0w5vm	49	3c
+高翁寺	0ygzo17axf	40	17k
+TS高翔産業 専用駐車場	0vhc40xdmg	5k	f9
+高老庄餃子屋	0xms116ecd	13	u0
+高耕農園	0xvqp15yjk	5a	cl
+高聖寺	1ap6v1990y	40	4h
+高聲寺	0yeha16msx	40	17l
+高聲山 念佛寺	0vyhj0xov6	40	13
+高背自治会館	0vteu0xt0w	4b	1h
+高致堂書店	0wxr2162l3	4k	10x
+高臺寺	0w5cv0xtlb	3m	19
+高臺寺	1f17u1b033	40	6z
+高興リラックス空間 新宿東口店 Massage Spa Shinjuku 新宿マッサージ	0xmws1685h	50	um
+高興リラックス空間池袋店	0xps3168nf	50	vi
+高興リラックス空間池袋店	0xpwr16958	50	vi
+高舘	12z8818p3v	31	hb
+高舘PA	18bzd187an	32	1c9
+高舘PA (上り)	18bu4187ew	2m	1c9
+高舘PA (上り) IC	18c54187dh	2b	1c9
+高舘PA (下り)	18bza187b5	2m	1c9
+高舘PA (下り) IC	18bqy187bl	2b	1c9
+高舘あおぞら保育園	130od18nwa	49	hb
+高舘パーキングエリア	18bx0187ar	32	1c9
+高舘交番	12za418p78	58	hb
+鱒沢四社・高舘八幡神社とエドヒガンザクラ	15d2v19vo5	40	o7
+名取市消防署 高舘出張所	130s518nqh	4r	hb
+高舘吉田	12zex18pz8	31	h3
+高舘山	0zqlz16jw7	45	vt
+高舘山	147r916bq5	45	ko
+高舘山	185wk17ohw	45	1br
+高館山	147rh16bq5	45	ko	高舘山
+高舘山自然レクリエーション施設	12zf318nnl	3g	hb
+高舘幼稚園	12zb118p7e	49	hb
+高舘橋	0z7sw16ggq	4m	vr
+高舘熊野堂河川敷	130gt18p48	3g	hb
+高舘窪田	12zm318pyv	31	h3
+観音堂(高舘観音堂)	12zgl18nx4	40	hb
+高舘郵便局	12z9h18p9a	5d	hb
+高舘食道水神蕎麦	12z5k18omb	0	hb
+高舞登山	0qu8x0mdok	45	y0
+高舞登山展望台	0qu8s0mdoi	45	y0
+高舟台	0wv3u160l1	31	10x
+高舟台1丁目	0wuzf160pl	31	10x
+高舟台2丁目	0wv4v160br	31	10x
+高舟台2丁目バス停	0wv4r160bo	31	10x
+高舟台北	0wv7u160qy	31	10x
+高舟台南	0wuzk160kl	31	10x
+高舟台第一公園	0wuzv160b8	3g	10x
+高舟台第二公園	0wv0h1607p	3g	10x
+高舟台西	0wv3n1606v	31	10x
+高舟窯陶芸教室	0wv49160en	3u	10x
+高船	0vngj0xq0y	31	gt
+高船	0w33c148ck	1y	1cu
+オンワード高良	0dabu0gf6y	37	xe
+シャトー高良	138bg18qom	37	h5
+古美術・高良	0wmtj1057p	38	rk
+味処 高良	0yjpf0yuig	7	11l
+寿司割烹 高良	0qp4i0lu6m	3	yc
+寿司割烹 高良	0qp9y0ltvn	3	yc
+高良	0d5cz0gj00	31	xa
+高良	0d97g0gf3u	31	xe
+高良	0vi730x83y	7	ee
+高良	0vrxn11ag8	2h	sm
+高良	16boy197f9	4b	ny
+ウエストヒル高良A	0d9fp0gf27	4b	xe
+サザンウイング高良Ss	0d9k20gews	2e	xe
+高良あおぞら公園	0d9m00gf0s	3g	xe
+高良たたみ店	0srwi0muf9	4a	12y
+高良ハイツ	0d9zp0ggd5	4b	xe
+高良ゆうやけ公園	0d9hl0gewl	3g	xe
+高良レコード	0dboy0ghds	4l	xe
+高良レコード店	0dbnw0ghej	4k	xe
+高良下宮社	0simi0mmcn	4e	124
+高良二丁目	0d99y0gf54	31	xe
+高良・亘理営業所 仙台エコ・ファクトリー	12ku618q4n	3d	hl
+高良交番	0d9840gf39	58	xe
+高良八幡宮	0r42u0mvct	40	ye
+高良公園	0d9cs0gf34	3g	xe
+高良内コミュニティセンター	0shmx0mmy2	3h	124
+高良内ニュータウン緑道	0sgwh0mmzj	3g	124
+高良内七町内公民館	0sh2u0mm4o	3h	124
+高良内保育園	0shhv0mmoh	49	124
+高良内小学校	0shp40mmx0	43	124
+高良内幼稚園	0shew0mnfu	49	124
+高良内整骨院	0sh7e0mm4k	4f	124
+高良医院	0x9hi169fj	2h	10a
+高良台リハビリテーション	0sffr0miyz	2h	124
+高良台リハビリテーション病院	0sfeh0miyv	4v	124
+高良台演習場	0sfm10mj05	3i	124
+高良和ミート	0dbix0gh7q	5i	xe
+高良商店	14eqe19dlc	55	nh
+高良園	0vsaj10wq0	1i	sh
+高良大社	0sicw0mn9b	40	124
+高良大社 二の鳥居	0sifb0mmo4	40	124
+味水御井神社(高良大社境外末社)	0sj3v0mlyf	4e	124
+高良大社 奥宮	0si190mnst	40	124
+高良大社宝物館	0sidu0mnah	4b	124
+高良大社屯宮跡	0sj1k0mlxy	3m	124
+高良大社 石造大鳥居	0sipb0mmdt	4e	124
+高良大社 陰陽石	0sibf0mn8e	3o	124
+高良契約駐車場	0d9qv0ggtn	5k	xe
+高良家	0d8bq0fmvv	57	wz
+高良家	0d8mi0fmqb	57	wz
+高良家	0dkqa0gp7u	7	x3
+那覇市立 高良小学校	0d93f0gfcx	43	xe
+高良小学校	0d93t0gfdf	43	xe
+一等三角点(高良山)	0si2t0mnxe	57	124
+高良山	0si2y0mnwz	45	124
+高良山下宮社	0simg0mmcp	40	124
+高良山 伊勢天照御祖神社	0sigj0mmwb	40	124
+高良山公園	0si440mlug	3g	124
+高良山 厳島神社	0siil0mmmn	40	124
+高良山展望台	0sidg0mn68	45	124
+高良山神龍石列石の碑	0sida0mnbe	3m	124
+高良山神籠石	0sid80mnc3	57	124
+高良山神鶏	0sict0mn84	57	124
+高良山茶屋	0sidu0mn8e	1c	124
+高良山財産区守護神社	0sgoz0mpe5	40	124
+高良山鳥居	0sidr0mn74	3m	124
+高良山麓	0sijf0mmm0	45	124
+高良 岩沼営業所	12u3718qod	3d	hb
+高良川	0sj3c0mkzl	31	124
+高良川公園	0siuk0mkwn	3g	124
+高良川河川敷	0sivk0mkud	46	124
+高良書店	0ym500yuzc	4k	11l
+高良楽器店	0dbvj0gh11	4l	xe
+高良橋	0ocor0ngo8	4m	1g6
+高良歯科	0oudf0mlwb	4n	1gd
+高良歯科医院	0da2e0ggcx	4n	xe
+高良歯科医院	0dedg0gj3v	4n	x4
+高良歯科・小児歯科医院	0w5sq13hrm	4n	1db
+高良消化器内科クリニック	0xnp716u40	2h	a6
+高良玉垂神社	0sah10mc25	40	12j
+高良玉垂神社	12jjm18kar	40	i1
+高良玉垂神社	1352a18o9l	40	h7
+高良眼科	0w6p313m1k	4x	1da
+高良眼科医院	0w6oy13m1k	4x	1da
+高良社	0sc0g0ow7c	40	dk
+高良社	0u1mc0wixo	40	ax
+高良社	0vfcu0wcrt	40	3e
+高良社	0vwc70xniu	4b	1c
+高良社	0vx0c0xvyn	40	1j
+高良社	0xnru14248	4b	l1
+高良社	0yvvg13flo	40	199
+打上神社(高良神社)	0vmg00xk1e	40	f3
+高良神社	0t19t0umie	40	1ee
+高良神社	0u8kf0v60g	40	pz
+高良神社	0ub320tcm0	40	1dg
+高良神社	0vc8t0xxbo	40	ga
+高良神社	0vmb80xk5c	3m	f3
+高良神社	0vwcb0xnjx	4e	1c
+高良神社	0wau10u536	40	n1
+高良神社	0wraq0ywah	40	xj
+高良神社	0wyy60yvrv	40	xx
+高良神社	0x0my0sn6q	40	1f6
+高良神社	0x41m0s4kq	40	oj
+兼久 高良神社の双体道祖神|米子市のサイノカミ	0x0n50sn6j	4e	1f6
+高良神社 駐車場	0sid00mn62	5k	124
+高良自動車	0d81e0gfmz	59	xd
+高良酒屋	15mku181h5	5f	165
+高良食堂	0dbux0gg35	5j	xe
+高芙蓉 墓所	0xko516bqh	3s	v3
+高芝	0w75y0x7xg	31	v
+高芝	0xqyr17o81	1o	9p
+高芝住宅入口	0xy5t15ykf	31	c7
+高芝橋	0z8bo140qv	4m	175
+高芝眼科	0w2u00zmdx	4x	6
+高芝郁夫鏨製作所	0vpj00w1bt	4a	2e
+高芝鍼灸整骨院	0vfoc0xe3t	4f	f9
+高花	0xurj175pc	3g	9d
+高花	15c6s17sam	31	15z
+高花保健センター	0xuzf175xd	2h	9d
+高花保育園	0xuvn175sw	49	9d
+森・高花児童遊園	0t3ha0o8ea	3c	dm
+高花公園	0xxme176gn	3g	9d
+高花台7号公園	0w1q50zh2x	3g	6
+高花台一丁目1号公園	0z7kj14y7b	3g	16g
+高花台一丁目二号公園	0z7nt14y3a	3g	16g
+高花台二丁目2号公園	0z7o214yg4	3g	16g
+高花台二丁目一号公園	0z7nr14ya7	3g	16g
+高花台団地	0z7ft14yad	31	16g
+高花台団地公園	0z7qc14y7x	3g	16g
+印西市立 高花小学校	0xuwm175wl	43	9d
+高花岳	0saes0kyhl	45	18j
+高花平1号公園	0w21d0zh1f	3g	6
+高花平2号公園	0w20o0zh77	3g	6
+高花平3号公園	0w1ul0zh49	3g	6
+高花平4号公園	0w1py0zh6l	3g	6
+高花平5号公園	0w1zy0zh2k	3g	6
+高花平6号公園	0w1uh0zgxg	3g	6
+高花平こども園	0w1vv0zhbe	49	6
+高花平デンタルクリニック	0w1vx0zh56	4n	6
+高花平 バス停	0w1xt0zh4x	31	6
+高花平学童保育所	0w1re0zheu	49	6
+北伊勢上野信用金庫 高花平支店	0w1vv0zh3w	5g	6
+高花操車場	0xuh5176dx	3b	9d
+高花球場	0xurw175v4	3g	9d
+高花球場	0xuu2174fd	3g	9d
+高花硝子店	0w1w80zhes	4a	6
+高花近隣公園	0xumn175vt	3g	9d
+高芳不動産	0zs4w10wge	3d	iv
+高芳園製茶	0vw5l10ifq	5i	sj
+高芳鱒寿司店	0zs5y10wem	3	iv
+高英 あきた・よこてCLT工場	15as11814m	47	15z
+高英住宅	0xoi516oxc	3d	9n
+高英堂書店	0vncm119ds	4k	sp
+高英進学教室	0vqqh0x9c9	3u	e0
+高茂	0w6h40xn0i	4a	16
+高茂商店	149oy1a3di	2u	ht
+高茂埼灯台	0rnwg0qqoe	3q	qo
+高茂岬	0rnwc0qriu	1v	qo
+高茂温泉鵜の子荘	0vuzv0rpm8	1t	pf
+高茂組	0ya760zd2t	4a	11m
+高茂自然の庭	0sq6t0q0hi	3g	qi
+高茂自然の庭	0sryw0q5eu	3g	qi
+アヴェニール 高茶屋	0vfiw0zcun	3c	l
+高茶屋	0vg6c0zdv7	57	l
+高茶屋クリニック	0vg6r0zcrj	2h	l
+高茶屋二丁目北公園	0vgn60zdvz	3g	l
+高茶屋保育園	0vg6f0zdto	49	l
+高茶屋小学校 あすなろ分校	0vge60zds2	43	l
+高茶屋小森ランプ	0vfhb0zcj9	2b	l
+高茶屋小森ランプ	0vgal0zco8	2b	l
+高茶屋幼稚園	0vg2m0zdu8	49	l
+ラウンドワン 津・高茶屋店	0vg510zenk	57	l
+ラウンドワンスタジアム 津・高茶屋店	0vg5b0zemp	2s	l
+スギドラッグ高茶屋店(保険調剤窓口)	0vfuy0zefr	2y	l
+高茶屋神社 鳥居	0vg3h0ze06	4e	l
+高茶屋薬局	0vfy60zdg3	54	l
+高茶屋診療所	0vfyc0zdbj	2h	l
+高茶屋鍼灸院	0vg6n0zcro	4f	l
+高草あすなろ	0x7aj0ue91	3c	1f8
+高草中学校	0x8700ug2u	3a	1f8
+黒住教 高草中教会所	0x82s0ufr1	40	1f8
+鳥取市 高草人権福祉センター	0x7y10ugd1	4c	1f8
+高草会焼津病院	0vxe4137m8	4v	1d0
+高草公園	0x7uz0ugas	3g	1f8
+脇本陣 高草家住宅	0vcfc0t4ry	57	n6
+高草山	0vxnl139g8	45	1d0
+高草山	0vy43139cf	45	1d0
+高草山どうぶつ病院	0vy9c136nw	3k	1d5
+高草山林叟院	0vx9z139cq	45	1d0
+高草山無線中継所	0vy3r139i5	3q	1d0
+高草山石脇入口	0vx14139r3	31	1d0
+高草木デント	0z5i715g73	2h	16u
+高草木商店	0z52x15d61	4a	16a
+高草木工務店	0z4sg15ffy	2a	16u
+高草木歯科	0xpsk1696k	4n	vi
+高草橋	0vwes138ik	31	1d0
+高荒神山	146d619o08	45	hv
+めし高菊陽亭	0rkhy0n72j	7	z6
+マシマシ高菜先生 甲府店	0xjr513t8w	7	l7
+高華	0xdp716ain	1o	ue
+高華	0xgae169np	12	u8
+中華料理 高華園	0x81l16651	12	10z
+高華園	0x8kn166g3	12	10z
+高華園 新館	0x8kr166pp	12	10z
+高華楼	0xdmu165jm	12	107
+高菱	0v60j0tgmz	3y	mo
+auショップ 高萩	0zt6e18dwr	3y	18e
+スーパーモール高萩	0zusp18ee9	2o	18e
+セントラルホテル高萩	0zum418ek2	1v	18e
+ソフトバンク ベイシアスーパーモール高萩	0zus518ee0	3y	18e
+明秀日立フットボールフィールド高萩	0zshd18dli	2s	18e
+高萩	0xwd118019	31	aj
+高萩	0zv0r18f94	2s	18e
+高萩	0zvpz18fjb	2s	18e
+高萩1号橋	0xwe41800e	4m	aj
+高萩IC	0zvv618bvi	2b	18e
+高萩PA	0xvkf180fk	32	aj
+高萩イオンチャンスセンター	0zt1e18duo	2j	18e
+高萩カントリークラブ	0zy0r184ek	2l	18e
+高萩カントリークラブ	0zydu184ez	2l	18e
+高萩ゴルフセンター	0y2tv15jtj	2l	cj
+高萩さくら眼科	0y2vb15ipo	4x	cj
+高萩サンスポーツランド	0zuoh18ds0	2r	18e
+高萩それいゆ病院通所リハビリテーション	0zuvz18cvf	4v	18e
+高萩テイクアウトランチ	0ztn918dxg	1p	18e
+高萩ハイツ	0vnll11zj2	37	1cv
+高萩ふれあいの里フィッシングエリア	0zyks185bc	4h	18e
+高萩 ホテルクレスト	0ztr118ec6	1v	18e
+高萩モールベイシア店	0zus218efm	1p	18e
+高萩モール前	0zupl18ed7	31	18e
+ベイシア 高萩モール店	0zurn18ego	2u	18e
+高萩上手綱郵便局	0zvfo18cok	5d	18e
+高萩市立 高萩中学校	0ztb018ep1	3a	18e
+高萩保育園	0y2ty15j17	49	cj
+高萩児童遊園	0xwbd1804x	3c	aj
+高萩八幡宮	0ztpd18di3	40	18e
+高萩八幡宮 社務所	0ztos18dhm	3d	18e
+高萩公民館	0y2pj15iti	3h	cj
+高萩出張所	0y2o115iyv	4c	cj
+高萩北中学校	0y3zg15hxg	3a	cj
+高萩北公民館	0y3mm15itl	3h	cj
+県北医療センター高萩協同病院	0zv3t18c0c	4v	18e
+高萩協同病院	0zv3l18c20	31	18e
+高萩南部第一公園	0yxky16024	3g	vp
+高萩南部第二公園	0yxms160al	3g	vp
+高萩台西公園	0v53o0y6xc	3g	gc
+高萩城址公園	0zvii18dmt	57	18e
+ウエルシア 高萩安良川南店	0zt2v18dz7	2y	18e
+高萩安良川太陽光発電所	0zstf18e9g	47	18e
+ガイア高萩安良川店	0zsvw18dy5	2j	18e
+マツモトキヨシドラッグストア高萩安良川店	0zt5h18dz0	2y	18e
+ウエルシア高萩安良川店(保険調剤窓口)	0zt7q18dvx	2y	18e
+ウエルシア高萩安良川店 (調剤薬局)	0zt7w18dvt	54	18e
+セブンイレブン高萩安良川新町店	0zt4w18dpx	2k	18e
+高萩射撃場	0zu1p18aq4	2s	18e
+高萩小学校前	0ztm918dft	31	18e
+高萩山	0u04w0ri9w	45	qs
+高萩山	0z6fc15j7c	45	16u
+高萩島名郵便局	0ztsl18ch3	5d	18e
+アンテックス高萩工場	0zvxg18cv7	4a	18e
+SUNS 高萩市	0ztsb18eas	1k	18e
+花貫渓谷(高萩市)	0zv3i186y9	57	18e
+高萩市シルバー人材センター	0zu3718ej9	3d	18e
+高萩市 リサイクルセンター	0zwo118d8f	4c	17h
+高萩市勤労青少年ホーム	0zt6p18elq	4c	18e
+高萩市商工会	0zusz18dtq	3o	18e
+高萩市役所	0ztmv18dy7	4c	18e
+高萩市役所入口	0ztjf18e31	31	18e
+高萩市役所前	0ztlv18dx5	31	18e
+高萩市役所口	0ztiz18e2r	31	18e
+高萩市役所図書館	0zthe18du4	3p	18e
+高萩市役所市営野球場	0zulh18brs	2s	18e
+高萩市役所市民体育館	0ztk618dsx	2p	18e
+高萩市役所緑の郷コミュニティセンター	10121184p3	3o	18e
+高萩市役所花貫ふるさと自然センター	0zul0188kx	4c	18e
+高萩市役所議会事務局	0zu3b18ej5	4c	18e
+高萩市文化会館	0zthu18dsl	3w	18e
+高萩市森林公園	0zupx18c58	3g	18e
+高萩市民球場	0zulk18brl	2r	18e
+高萩市消防本部・高萩消防署	0ztuw18eo1	4r	18e
+高萩市立君田中学校	100f9184ej	3a	18e
+高萩市立 君田中学校・小学校	100e8184ep	43	18e
+高萩市立図書館	0zthk18du9	3p	18e
+高萩市立 東小学校	0zts418ey5	43	18e
+高萩市立松岡中学校	0zvna18deq	3a	18e
+高萩市立松岡小学校	0zvj618dpx	43	18e
+高萩市立秋山中学校	0zu6w18cei	3a	18e
+高萩市立秋山小学校	0zts118c75	43	18e
+高萩市立秋山小学校	0zzkf18ghl	43	17h
+高萩市立高萩小学校	0ztk118dnq	43	18e
+高萩市総合福祉センター	0zu3118eip	4c	18e
+高萩市衛星通信記念公園	0zskb18bhy	3g	18e
+高萩市 高萩海岸	0zt0018eaq	4q	18e
+高萩常銀前	0ztrn18e8x	31	18e
+イオン高萩店入口	0zt0e18dro	31	18e
+イオン高萩店前	0zt1r18dyv	31	18e
+セイコーマート 高萩手綱店	0zvhf18cct	2k	18e
+高萩整骨院	0yxib160lf	4f	vp
+高萩新田	0xw6u1805j	31	aj
+アポック高萩旭ヶ丘店	0y3h615i97	2y	cj
+高萩木材	0xiar16iag	4a	v0
+高萩東本町郵便局	0ztnw18enf	5d	18e
+第一学院高等学校 高萩校	0zwag18dr7	5m	17h
+高萩橋	0xwe917zz9	4m	aj
+高萩海水浴場	0ztmp18f1f	4q	18e
+高萩消防署	0ztut18eo2	4r	18e
+茨城県立高萩清松高等学校	0zvcv18egi	5m	18e	高萩清松高校
+高萩清松高校前	0zvha18eg9	31	18e
+茨城県立高萩清松高等学校	0zvcv18egi	5m	18e	高萩清松高等学校
+高萩町	0yxoj1602s	31	vp
+高萩町東	0yxod160by	31	vp
+高萩町西	0yxo715zt0	31	vp
+高萩畳店	0xq9j15pai	4a	ug
+薬王堂 高萩秋山店	0zu1x18bs9	2y	18e
+ファーストパーク高萩第1(高萩駅駐車場)	0ztnp18ei2	5k	18e
+高萩花貫郵便局	0zt1w18dze	5d	18e
+高萩荘	1339y18t2e	37	h6
+高萩西公園	0yxuh15zqi	3g	vp
+魚民 高萩西口駅前店	0ztpt18eek	1j	18e
+高萩警察署	0zuda18eq4	58	18e
+高萩警察署上手綱駐在所	0zvms18cm6	58	18e
+高萩警察署前	0zuco18eoc	31	18e
+高萩警察署和野駐在所	0zusd18b79	58	18e
+高萩警察署大津地区交番	103a918jod	58	17h
+高萩警察署磯原駅前交番	0zzk718gmi	58	17h
+高萩跨道橋	0yxba1600a	4m	vp
+高萩郵便局	0ztls18ehm	5d	18e
+高萩鉄工	10c9a18pb4	4b	13y
+高萩陸橋	0ztyv18eke	4m	18e
+高萩青年会議所	0ztwy18d40	4c	18e
+高萩青年館	0xwbp1805n	3h	aj
+高萩駅	0ztne18ehh	31	18e
+パークネット 高萩駅前	0zts518en7	5k	18e
+高萩駅前	0ztnl18ehi	31	18e
+チケパ 高萩駅前第1	0ztm018eg4	5k	18e
+高萩駅西口 バスのりば	0ztnx18eho	3b	18e
+茨城県立高萩高等学校	0ztty18dsk	5m	18e	高萩高等学校
+高落場山	0z9vr109ta	45	iu
+高落葉山	0zaj5109zh	45	iu
+高葉屋	0xj22165sp	1e	tz
+高葉屋ビル	0xk8q167u3	3n	v2
+高蓋郵便局	0vgg20sayo	5d	pg
+高蓋郵便局	0vghs0sasz	5d	pg
+高蔵	0tp420ngr2	3c	129
+高蔵	0wfq9108k1	31	rh
+高蔵コミュニティセンター	0wg2n108gn	3h	rh
+名古屋経済大学高蔵高等学校・中学校	0wfrs10a8m	3a	ri	高蔵中学校
+高蔵公園	0wfun108cj	3g	rh
+高蔵公園 遊具広場(西)	0wfvk108b7	3g	rh
+名古屋経済大学高蔵高等学校・中学校	0wfrs10a8m	3a	ri	高蔵女子商業高等学校・高蔵中学校

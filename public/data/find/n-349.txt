@@ -1,0 +1,2580 @@
+ヨコハマなつめ YOKOHAMA NATSUME	0xa61165nu	59	10z
+Rinoshores Yokohama Nihon Odori Store	0x3sm163fp	50	10i
+Ash Yokohama Nishiguchi Store Hair Salon	0x5az161qc	50	10v
+Yokohama Noh Theater	0x4bl162ao	3i	10v
+Yokohama North Dock	0x57m164g0	4h	10i
+Yokohama North Dock	0x5dn1645m	4h	10t
+HUG yokohama Nzu Yokohama	0x52j161oy	50	10v
+Yokohama Ocean Union	0x4bx163n5	55	10i
+CITYNET Yokohama Office	0x4oe1631y	3d	10v
+Yokohama Overseas Chinese School	0x3jw163sn	41	10i
+Shin-Yokohama Park	0x8w3160pe	3g	10p
+Yokohama Park	0x1ps165dh	3g	10i
+Yokohama Park	0x3oh163h9	3g	10i
+Yokohama Park Town	0x2a815ypy	3g	10k
+Yokohama Pet Therapy Kotowari	0x35z163l8	3k	10i
+InterContinental Yokohama Pier 8	0x4lc163l4	1v	10i
+Lapax World Yokohama Porter Store	0x4f7163cn	2o	10i
+Yokohama Port International Cargo Center	0x4hm167wi	3v	10z
+Yokohama Port Opening Memorial Hall	0x3x1163k0	57	10i
+Yokohama Primoordine	0x3wq1633o	1a	10i
+Shin-Yokohama Prince PePe	0x8ps161sk	2o	10p
+YOKOHAMA Production	0x3fl162ll	1k	10i
+Shin-Yokohama Ramen Museum	0x3mp1637y	51	10i
+Shin-Yokohama Ramen Museum	0x8r6161h6	51	10p
+Yokohama Red-Bear	0x4t11621k	55	10v
+Yokohama Red Brick Warehouse	0x4an163p0	57	10i
+Yokohama Red Brick Warehouse	0x7zw166wr	2o	10z
+Yokohama Rosai Hospital	0x8tl16173	4v	10p
+Horiguchikohi Yokohamarosutari	0x3b616566	1b	10i
+The Yokohama Rubber Co., Ltd.	0wvio15geg	59	10e
+Yokohama Sacred Heart Cathedral	0x32y163zn	4e	10i
+Yokohama Sai International School	0x2wq1656y	49	10i
+ICHIRAN Yokohama Sakuragicho	0x437162pk	7	10i
+Yokohama Sakuragicho Washington Hotel	0x46c162v0	1v	10i
+Yokohama S&C	0x3wq1631v	2p	10i
+Yokohama S Dental Clinic	0x5cj1628x	4n	10v
+Yokohama Seed	0x9or162j6	4f	10p
+Yokohama Seventh-day Adventist Church	0x7vh15scq	4e	10m
+BRANZ YOKOHAMA SEYA	0x5o515rv5	37	10r
+Meganesuper Yokohama Seyaten Optical	0x53g15r3l	55	10r
+Yokohama Shabu Shabu Restaurant	0x4ex1639o	s	10i
+Yokohama Shield	0x62i162c2	1k	10t
+Yokohama Shi Hinodecho Japan	0x3q3162du	3g	10i
+Yokohamashi Kokusai Gakusei Kaikan	0x7zy166vk	21	10z
+Saiseikai Yokohamashi Nanbu Hospital	0wyd715yqc	4v	10q
+Yokohama Shinmidori General Hospital	0x9vr15tbb	4v	10u
+ARUNŌ -Yokohama Shinohara-	0x8an161qk	7	10p
+Yokohama Silk Museum	0x3xm163tb	51	10i
+Yokohama Sky Building	0x51615yf0	4w	10j
+Yokohama Sky Building	0x5981628u	4w	10v
+Yokohama Soei University	0x8wj15tfm	3t	10u
+Baccarat Yokohama Sogo	0x5c21629r	55	10v
+CLARINS Yokohama Sogo	0x5cj1629v	4a	10v
+Camper Yokohama Sogo Kanagawa	0x5bj1629z	55	10v
+CELINE YOKOHAMA SOGO MEN & WOMEN	0x5br162a7	55	10v
+Yokohama Sorairo Gelato	0x3zh163sp	1d	10i
+YOKOHAMA SOUP CURRY SHINPEE	0x62v15w5k	m	10m
+YOKOHAMA SPORTS COMPLEX ゴルフドライビングレンジ	0x3ib15wud	2l	10j
+YOKOHAMA SPORTS COMPLEX テニスクラブハウス	0x3la15ww7	4b	10j
+YOKOHAMA SPORTS COMPLEX 洗車場	0x3j415wzi	59	10j
+Nissan Yokohama Stadium	0x5c815ykk	2r	10j
+Yokohama Stadium, Yokohama, Japan	0xhsi16dhp	2r	v3
+Yokohama Station Mall	0x3mp1637y	7	10i
+Yokohama Station Mall	0x3uv1632t	7	10i
+ICHIRAN Yokohama Station West Exit	0x59c161s8	7	10v
+Shin Yokohama Storage	0x8x0161tx	2a	10p
+Kawara Yokohama Store	0x58t161xc	1a	10v
+essence YOKOHAMA STUDIO / konakara	0x3s8163yp	2g	10i
+Yokohama Sun and Moon	0xbfo15xyc	1f	10w
+Yokohama SUP Club	0x3ld162dq	2s	10i
+Yokohama SUP Dogs	0x46o162up	3k	10i
+Yokohama Tachibanatei	0x4c1163nq	5j	10i
+Yokohama TA Clinic Plastic Surgery	0x5d9161tn	2h	10v
+AUDREY Yokohama Takashimaya	0x5cs161yt	1f	10v
+Boucheron Yokohama Takashimaya	0x5av161to	4h	10v
+CELINE YOKOHAMA TAKASHIMAYA	0x5ca161x8	55	10v
+Fendi Yokohama Takashimaya	0x5ca161xt	55	10v
+Graff Yokohama, Takashimaya	0x5bx161wz	55	10v
+HERMÈS YOKOHAMA TAKASHIMAYA	0x5cz161xt	55	10v
+Stylio Yokohama Tanmachi	0x61r162ba	2h	10t
+VERTERE Yokohama Taproom	0x3v1162lx	1k	10i
+Bosch, Yokohama Technical Center	0xd8115y79	59	10w
+Apple YTC (Yokohama Technology Center)	0xb6n163hw	3n	10p
+ASB Bokushingukurabu Yokohamaten	0x4wx161gv	2s	10v
+Ash Yokohamaten	0x5mj161yq	50	10t
+RounGe Yokohamaten	0x599161s8	50	10v
+Sta.Yokohama Tennis School	0x56k1621t	2s	10v
+Revue Yokohamaten Studio	0syt40t0h2	3d	1eo
+Yokohama Terrace	0x5ce161ue	w	10v
+Yokohama Thai Supermarket	0x3yt1736p	5i	9m
+Saiseikai Yokohama Tobu Hospital	0x9tj1665c	4v	10z
+Yokohama Tonkotsu Soy Sauce Ramen YOLO	0xqbt1660b	n	vc
+Bigmotor Yokohama Totsuka	0wy5415st1	59	10l
+Sushiro Yokohama-totsuka	0wynh15w1s	3	10l
+YSP Yokohama Totsuka	0wylc15t91	59	10l
+Yokohama Tourist Information Center	0x3jf164ji	3d	10i
+Yokohama Town Hotel	0xgsq16b9e	1v	u8
+Yokohama Toyopet Konan U-Car Center	0wzek15z35	59	10q
+Yokohama Toyopet Tsurumi Koyasudai	0x7o9164yp	59	10z
+Yokohama TRaDing co	0x3hd16356	59	10i
+Yokohama Trading International Co.	0y5m01663w	59	bo
+Yokohama Traditional Scarf Marca	0x4ie162rn	55	10v
+Yokohama Training Gym Core	0xc9b163yn	2p	10p
+Yokohama Trick Art Museum	0x3on163tf	51	10i
+Royal Tower Yokohama Tsurumi	0x8gm1668m	57	10z
+Tokatsufuzu Yokohamatsurumikojo	0xb0s1669o	5i	10z
+HUB Yokohama Tsuruyacho	0x5jn1624c	1k	10t
+Yokohama Union Church	0x35r16463	40	10i
+Yokohama University of Art and Design	0xce115sfs	3t	10y
+Yokohama Vacation Rental Heirakuen	0x2nx162t0	23	10k
+Orto Yokohama View Tower	0x6z8164fu	57	10t
+Avalanche Yokohama Vivre	0x5ag161r9	55	10v
+WEGO Yokohama Vivre Store	0x5ak161rd	55	10v
+Yokohama WBC	0x4h3163ah	4c	10i
+Yokohama Weekly Kannai No.1	0x3bb162va	21	10i
+HUB Yokohama West Exit	0x56p161la	1k	10v
+Yokohama Wharf	0x5dx16248	4	10v
+Yokohama Winery	0x3k6164k1	5f	10i
+YOKOHAMAYA	0wsc715ypl	5h	11e
+YOKOHAMAYA	0wwlm15v43	5h	11f
+Yokohama Yacht Club	0x14z162le	4t	10s
+Yokohamayamate Clinic	0x2xa164df	2h	10i
+Cocoa Yokohama Yamate Studio	0x27b163w9	3d	10i
+SANCTUARY Yokohama-Yamato	0x3l015piv	59	102
+YOKOHAMA ZION ヨコハマ ザイオン	0x4mm160t6	1k	10j
+Yokohamaアジアンダイニング&バー	0x5da1617i	18	10v
+Orbi Yokohama(オービィ横浜)	0x4p3162sz	51	10v
+Yokohama ジェイズクラブ	0x95815sxo	3i	10u
+YOKOHAMA タイヤセンター陽東	0zhf116pfh	59	vt
+YOKOHAMAフードテラス	0x4tu1633a	5j	10v
+Yokohama みなとみらい	0x44l1637b	7	10i
+Yokohama ㄧ風堂	0x4nj162xb	7	10v
+yokohama中華そば かみ山	0xmrf15zee	n	ty
+Yokohama健康堂	0x49f162jk	50	10i
+キャンドゥ CeeU Yokohama店	0x594161oy	2w	10v
+Galbe Yokohama 新横浜店	0x8l0161os	1h	10p
+Yokohama 魂(ソウル)	0x3mm16378	1j	10i
+YOKOHARI hair salon	0xom9165vo	50	u1
+Mount Yoko (Hidaka)	1bw1l1cecj	45	5z
+Yokohirayama - 横平山	0rn4j0mth8	45	yq
+Chez Yokoi	0ukrx0tg6j	x	1dl
+カットハウスYOKOI	1cj3c1a6zn	50	88
+yokoichi	0x2qc160a1	5i	10k
+Yokoishi Dental Clinic	0vgim0x9bz	2h	eb
+Yokoji Elementary School	0vk8812s85	43	1d4
+Yokokan Garden	0yfux0yrvp	4h	11r
+横川研究室 - Yokokawa Lab - / Kyoto Uni.	0w44g0xlri	3t	1a
+Yokokawa Ladies Clinic	0xuh416g5s	2h	vj
+Yokokuraji Sharido	0xc5r0zhui	40	m1
+Yokokura Ryokan	0zvri12rlo	1s	1at
+Yokokura Storehouse	0ywaq16i03	7	vu
+Yoko'Licious Shops	0wr6b165gi	u	110
+Yoko Loko	0wsdq15yx2	1o	11e
+Royal Park Yokomaha	0x4il162uj	3g	10v
+YOKO mashima	0uk4j0ucyy	2g	1dd
+YOKO mashima	0ulxx0u98d	2g	1dt
+Somanosato yokomichi	0v1w80pk1s	3z	ol
+Yokomine	0m3310msy2	31	1fv
+Yokomura Eco Lodge	0xebm14zfj	23	kp
+陽光美術館 慧洲園 Yoko Museum Keishu-En	0s9du0lgpa	51	26
+YOKONI PLANTS	0wgqv102x5	3d	r6
+Yoko no	0vh3w0wjnm	3d	36
+Mount Yoko (Northern Yatsugatake)	0yhbl139l7	45	1am
+Yokonota Pasta Stand	0w6380xnlg	1p	16
+Restaurant YOKOO	0vib60x70o	7	es
+Restaurant Yokoo	0vkv40x80u	1o	ep
+YOKOO	0xrym16212	59	vc
+YOKOO BLDG	0xo1916e29	3n	u7
+Yokoo Cycles	0xo5v16ef3	2t	u7
+Kenji Yokoo Fine Arts	0xjw316bk7	2g	v3
+Yoko Oh-No's	1d01j18dvb	1k	4e
+Teshima Yokoo House	0v1t90u4ue	51	1dj
+Yokoo Izakaya Ekinishi Shop	0zhw416mjc	1j	vt
+au Shop Yokooji	0vzrh0xr22	3y	13
+居酒屋YOKOOO 駅東店	0zhnu16nu1	4h	vt
+Yokoo ヨコオ	0zhng16nai	1o	vt
+居酒屋YOKOO 駅西店	0zhw516mjc	4h	vt
+cafe yokoron	0ww9q15qua	1a	11d
+Yokoron Coffee Roastery	0vjep0wmxf	5i	3b
+YOKOSAKI	0uj810qxo4	1k	p0
+Yokosan	0wmwg168wt	2u	110
+Casso Yokosawa	0wgy71358c	1b	1db
+Yokosawa Campus	15wqn19dhp	2a	o2
+YOKO’s GYM TOKYO 小岩店	0xpxu16m5s	2p	uz
+YOKO's GYM TOKYO 平井店	0xnvp16j4p	2p	uz
+YOKOSHA	124k217uzv	4b	15b
+スアンショップ ベトニャット Yokoshiba	0xkf017x54	2u	9y
+Yoko's House	0vjdr0x8uz	1v	ee
+Beauty yoko -since1972-	0zhki16bqw	50	wa
+yoko's jam tea	0u67i0v4fl	5i	pz
+Yokoso	0w6gp0xrpf	1a	12
+Sendai Yokoso Hara hostel Izumi Hill	135gu18q3w	1y	h7
+Yokoso Rainbow Tower Heights	0xisf16cf5	3n	v3
+Yoko Style	0xvjm169le	1k	cb
+Animate Yokosuka	0wqye165ro	4k	110
+Beikaigun Yokosuka	0wrj01658f	58	110
+Chou Park, Yokosuka	0wr49165ui	3g	110
+CrossFit Yokosuka	0wqjw166os	2p	110
+Epic Yokosuka	0wr50165i9	1k	110
+Gps Yokosuka	0wqkj166a4	55	110
+Greenhill Yokosuka	0wr55165il	1k	110
+Konkokyo Yokosuka	0wqp8165tq	4e	110
+Leialoha Yokosuka	0wqx41651t	50	110
+Lifehouse Yokosuka	0wr3h1655d	4e	110
+Lookup Yokosuka	0wq7h166iz	1a	110
+Mercure Yokosuka	0wr361654k	1v	110
+Mobile Garage Yokosuka	0wr0h165rg	3y	110
+Popeyes Yokosuka	0wr3m16584	1k	110
+Spoon Yokosuka	0wraq165xb	8	110
+USO Yokosuka	0wrr0165d9	3o	110
+Warhammer Yokosuka	0wr5e165ng	27	110
+アンドオン yokosuka	0wp9k164ah	1a	110
+アンドオンyokosuka	0wu3j15uqr	1a	11f
+アンドオンyokosuka	0wuq515uel	1a	11f
+Yokosuka Auto Hobby Shop	0wsno165qh	59	110
+TSUTAYA Yokosuka Awata Store	0wmnp166ub	4k	110
+Yokosuka Baptist Church	0wq5n165sj	4e	110
+Yokosuka Baptist Church	0wrb01660a	4e	110
+KMD Yokosuka Base	0wlk616580	59	110
+YOKOSUKA BLDG.	0xwry16omb	4b	9v
+Yokosuka Bowling Alley "THE BOWL"	0wrpy1660d	2s	110
+Yokosuka Bunka Kaikan	0wqld165ww	3i	110
+Yokosuka cafe ANANA	0wmcp1694g	1a	110
+Feelcycle Yokosukachuo	0wr26165rd	2s	110
+HAMAZUSHI Yokosuka Chuo	0wr3y165s8	7	110
+The Tower Yokosuka Chuo	0wr22165r4	57	110
+Yokosuka Chuo Park	0wop4165ik	3g	110
+Yokosuka Chuo Park	0wpb6165by	3g	110
+CLAPS Yokosuka Chuo Store	0wr5r165lz	50	110
+Karaoke Manekineko Yokosukachuo Store	0wr4t165mw	3i	110
+Monica Yokosuka Chuou Store	0wr2t165rt	50	110
+TLEA Yokosuka Church	0wr1d1661y	4e	110
+Yokosuka Church of Christ	0wr5g164c1	4e	110
+Yokosuka Church of Christ	0wrnl165vq	4e	110
+Yokosuka City Hall	0wr4e165wx	4c	110
+Yokosuka City Museum	0wqla1660z	51	110
+YOKOSUKA COLLECTIONS	0wr5f1659m	55	110
+Yokosuka Commissary	0wrvk16624	2u	110
+Yokosuka Cookies Co.	0wr9f1666m	1h	110
+Yokosuka CPO Club	0wrf61658d	3o	110
+Uprise Yokosuka Customs	0wp5u166dl	59	110
+Yokosuka Dental Clinic	0xewx16a9d	4n	ue
+Yokosuka Furnished Apartment	0wqzr16641	57	110
+JA Yokosuka Hayama Kitashita Ura Branch	0wlcc16619	5g	110
+Yokosuka Hibachi	0wr211655s	7	110
+Yokosuka Iris Garden	0wp7r163fn	3g	110
+Yokosuka, Japan	0wr7a163m5	3	110
+Yokosuka, Japan	0wrxj1638s	3	110
+Aoki Yokosukakurihamaten	0wo14166tk	55	110
+Yokosuka Middle School	0wsbs16653	3a	110
+Manboo Yokosuka Mikasa	0wr2y165nv	1a	110
+au Shop Yokosuka Mikasa	0wr1y165p7	3y	110
+JTB Yokosuka Mores City Store	0wqvo165rx	3d	110
+StoneBurg Yokosuka Mowers	0wqvv165r8	z	110
+Yokosuka Nail Salon White Angelica	0wqom165pf	50	110
+Ayus Yokosuka Natural Living Yoga Studio	0wqzs165ry	2p	110
+米国海軍横須賀基地 Yokosuka Naval Base	0ws361659u	4h	110
+Yokosuka Naval Base Main Gate HQ	0wotk15zu9	4h	110
+Yokosuka Naval Base Post Office	0wrpr1669f	3v	110
+YOKOSUKA OUTDOORS	0wlae1660x	1o	110
+Yokosuka Police Station	0wr4o1667p	58	110
+Yokosuka Ramen House	0wshv16656	n	110
+Karayama Yokosuka Sahara IC	0wo85166m0	u	110
+Yokosukaseinikudon'ya	0wqy6165s2	1	110
+YOKOSUKA Shell	0wlvi166c0	v	110
+YOKOSUKA Shell 赤バル	0wqya165wq	z	110
+Mermaid, Kitakurihama, Yokosuka-Shi	0wor116708	3i	110
+japan yokosuka-shi	0wrxg16660	1p	110
+Yokosuka Shiritsu Tokiwa Junior High School	0wr4l16635	5m	110
+Yokosuka Skate Park	0wqu5166nv	3g	110
+Yokosuka Soleil Hill	0wkgp16192	3g	110
+Yokosuka Tateishi Beach	0wny516080	4q	110
+Yokosuka Tax Office	0wr6p16658	4c	110
+Yokosuka TCVM	0wr301652l	3d	110
+Yokosuka Tower Clinic	0wr12165qr	2h	110
+Bowling Alley Yokosuka US Naval Base	0wrpt16604	2s	110
+Yokosuka US Navy Base MWR	0wrtu165yr	4c	110
+YOKOSUKA WING ヨコスカ ウイング	0wr41165pq	1k	110
+YOKOSUKA軍港めぐり	0wr941653l	3b	110
+Marborikaigan, Yokosuka - 馬堀海岸	0wpga168oa	4q	110
+Bar Yokota	0vfke0tud8	1k	mv
+C2D YOKOTA	0xq8m15g94	59	v9
+Cheap2Drive Yokota	0xqkz15g4f	59	v9
+Phantom YOKOTA	0xqpn15g44	28	v9
+Ten Yokota	0xk3l16akm	7	v3
+USO Yokota	0xqv815gca	3o	v9
+YOKOTA	0vjry0x6h9	50	ep
+YOKOTA	0wvwn157ae	3d	zw
+YOKOTA	0xkdl1680x	54	v2
+Yokota	0xq1w16m4y	50	uz
+Yokota	0ytaw12jgd	31	1ab
+オートランド Yokota	0tv3p0vcj4	59	qb
+Yokota AB	0xqec15gdo	57	v9
+Yokota AB	0xr6515gy5	57	v9
+Yokota AB Enlisted Club	0xqhd15gb4	3o	v9
+Yokota AB Friendship Chapel	0xqux15g8j	4e	v9
+Yokota AB Hospital	0xqcb15i3q	4v	vb
+Yokota Aero Club Office	0xqj515i43	4c	vb
+Yokota Air Base Medical Facility	0xqbl15i46	4v	vb
+Yokota Air Base Outdoor Pool	0xr6b15g0a	34	v9
+Yokota AMC Gate	0xrja15gbu	58	v9
+Yokota Baptist Church	0xqee15g3q	40	v9
+Golf Yokota Base	0xjg6169h3	2l	v2
+Yokota Base Library	0xqjs15gd8	3p	v9
+Yokota Base Studio	0xb2315ojm	3d	v6
+Yokota Catholic Religious Education	0xqui15g8o	4e	v9
+Yokota Catholic Women of the Chapel - CWOC	0xqsn15gge	4e	v9
+YOKOTA CHRISTIAN CENTER	0xpg715ghy	40	v9
+Yokota Clinic	0xx6i167cs	2h	d6
+Yokota Commissary	0xqp815ga0	5i	v9
+The Yokota Dance Company	0xr8x15fyz	2s	v9
+Yokota Dental Office	0xjhq169mo	4n	v2
+DIRECTION GRAPHICS	0vi2u11xy8	3d	1cv	YOKOTA DESIGIN OFFICE
+Yokota East Gate	0xqin15imq	58	ux
+Yokota East Side Beauty Shop	0xqnc15hxq	50	vb
+Yokota Exchange	0xqnx15g9q	4w	v9
+Shigeru Yokota Gallery	0xjs316cq2	2g	v3
+Yokota Golf Center	0xpfw15gvq	2l	v9
+Yokota High School	0xpof15gm6	3u	v9
+Yokota High School Football and Soccer Field	0xpms15gkd	2r	v9
+Yokota house	0xlsi168up	4b	v2
+Yokota ICA Church	0xpg915gif	4e	v9
+Yokota, Kanto Lodge	0xqif15i4q	23	vb
+Yokota Library	0xqjv15gdi	3p	v9
+Yokota Main Chapel	0xqve15g9b	4e	v9
+Yokota Main Gate	0xqot15g4u	58	v9
+YOKOTA MENS-ESTY	11awy17msw	50	15f
+Yokota Middle School	0xptk15gju	3u	v9
+Yokota Movie Theater	0xqg115hwz	4i	vb
+Yokota Museumヨコタ博物館	0w1me11ban	51	ry
+Yokota Officer's Club	0xr2v15g5h	1o	v9
+Yokota Par 3	0xpga15gy0	v	v9
+Yokota Passenger Terminal	0xrla15gf4	3b	v5
+Yokota Post Office	0xqr615gex	5d	v9
+Yokota Protestant Chapel	0xqos15fcw	3o	v9
+Yokota Sensory Garden	0xqrl15fju	3g	v9
+Yokota, Shimane	0wj940s29m	4c	og
+Yokota Supply Gate	0xpz815gei	58	v9
+Yokota Taiyo Community Center	0xr8z15fzh	3h	v9
+Yokota Thrift Store	0xr8115fyb	38	v9
+Yokota Veterinary Clinic	0xpwg15gh9	3k	v9
+Yokota West Elementary School	0xri815g4z	3u	v9
+Yokota Youth Center	0xqti15hym	3h	ux
+リラクゼーション Yokota 北口店	0xnwr164af	50	ur
+YOKOTA新宿店	0xmh0167vi	50	v2
+YOKOTA立川店	0xn9x15lzz	50	vb
+YOKOTA荻窪店	0xns0161vc	50	ur
+リラクゼーションYOKOTA 高円寺南口駅前店 2F	0xnss1648m	50	ur
+MIRAI Yokote	15e3m182ux	1a	15z
+ベッチモントYokote	15d3r181pb	4b	15z
+Yokote Community FM (Yokote Kamakura FM)	15e2y182ko	3d	15z
+Lawson Yokote Hirakamachi Asamai	15arl17wh4	4a	15z
+Yokote-Sancho Hütte	0zqbg13pbh	1a	19y
+Yokoteyama Shibutoge Ski Area	0zqx313o6h	45	19y
+Yokoteyama Skijo	0zvqy13hfj	2s	19y
+Yoko Tsukamoto テアトル・ド・バレエ カンパニー	0wjzz10deo	4h	r9
+Yokotter	15e3q182uk	3d	15z
+Yokouchi Central Park	0ya4q12vyq	3g	1am
+Yoko Ueda	0unvq0u4yr	50	1dt
+yoko・with・HAWAIIAN・STYLE	0t5b70mami	50	138
+Shinshu Yokoya Farm Guesthouse	0yuke12i5c	1y	1ab
+Yoko Yoko Yakiniku	0wr7f165mw	o	110
+Barber Yokoyama	0xk1w164ed	50	tz
+Yokoyama	0tjxm0rk0q	5i	qq
+Yokoyama	0vvgy0us3s	1o	2g
+Yokoyama	0w6ci0xrod	1o	12
+Yokoyama	0xmda16vjr	5i	a5
+yokoyama	0vhor0wjqt	1o	36
+オートサービスYokoyama	0vurp134dm	59	1d5
+シャルムYokoyama	0vvys0wmku	4b	2f
+美容室YOKOYAMA	0ytju154q8	50	cm
+Yokoyama Bldg. No.1	0xkpy16cgj	4b	v3
+Yokoyama Dance Company	1179617nqi	2s	15f
+Yokoyama Park	0xcqw15hyx	3g	114
+Yokoyama Taikan Memorial Hall	0xod416dcf	51	u7
+Yokoyama - 横山	0ro5b0myf5	45	yq
+Yokoyaonsen Ryokan	0ydcu13637	1s	1am
+YOKO-YOKO 設備工業	0wp4m165hg	4a	110
+Yokozawa	10k2y16uf2	1a	w7
+ヘアーサロンYOKOZAWA	1arpn18ckk	50	4o
+YOKOZEKI	0wgvx13zq1	5i	1cj
+Anne Hostel Yokozuna	0xn2m16fj6	3z	ub
+Yokozuna	0ylm710zc6	1o	ml
+Yokozuna Doyama	0vija0x838	7	ee
+Yokozuna Tsutenkaku	0vehd0x8fg	7	eo
+Kinuko&Yokoバレエスタジオ	0y2fd15qrb	2s	cd
+大宮YOKOビル	0y35h1623k	3n	bi
+Yokthai Gym (ヨックタイジム)	12oqw18fug	2p	hg
+YOKUBALU	0trfo0nbm3	1k	128
+Yokubaru	0xnoh16bjv	1j	ul
+Yokubaru	0yflx166hd	1k	bv
+Yokubaru Suzuka Store	0vvrn0zfqf	1a	r
+YU-TEN YOKUCHI	0xbrb15yif	48	10w
+YOKU MOKU	0wiey108km	1h	r5
+YOKU MOKU	0wik0106q1	1h	r7
+Yoku Moku	0xklf16987	5i	v3
+Yoku Moku ヨックモック 渋谷 東急フードショー	0xk6r167ye	1h	v2
+鍼灸整体Yokunalu	17zfu1a2ao	4f	1bh
+YokuSum	0t4vp0m6ra	4a	13a
+アーティストショップ「YokuSum」福岡タワー店	0t4v70m6qt	4a	13a
+YOKÜ Cafe	0qjng0oa9x	3n	ii
+YOL	0xhnw0vqxq	w	3l
+yoL	0xkdu167x1	4h	v2
+YOL Cafe Frosch	0xzuk16t7x	1a	9w
+Yolch	0t4vf0m90b	8	136
+Ristrante Yolha	0xmxz1673o	w	um
+YOLISUL	154ok19e8b	28	nq
+YOLLY YORK. KAG&COFFEE	0utxv0qpe9	4a	p7
+yolm	0x3s3163z1	50	10i
+BAR YOLO	0uud90qpq3	1k	p7
+Bar YOLO.	0uxg50rb4g	1k	pj
+Cafe Yolo	0tnns0rd2a	1a	qs
+Livebar yolo	0t57m0maox	3i	138
+YOLO	0sj7v0mjod	7	124
+YOLO	0v2a90socl	2w	po
+YOLO	0xhk3169pk	50	u8
+YOLO	0xkhp167tp	50	v2
+YOLO	0xn5p15ooz	50	ua
+YOLO	0zgpw16llb	50	vt
+YOLO	12oox15ln3	1o	tp
+YoLo.	0vnxf0wz30	50	2j
+YoLo.	0voun0wyvx	50	2j
+Yolo	0winf108a4	1k	r5
+nailsalon YOLO	0v1w90x4as	50	e1
+ネイルサロン YOLO	0v6yl0x859	50	e4
+パーソナルジム・プライベートヨガYOLO	0t2za0mbsf	2s	137
+Yolo Bake Cafe	0xhwe167aq	1a	v7
+Yolo Base	0vejz0x82z	2a	eo
+YOLO BURGER	0xabb15lee	z	115
+Yolo-Cafe	0vh6x0tz8g	1a	mu
+YOLO cafe&bar 渋谷宮益坂	0xkcj1689e	1a	v2
+YOLO cafe&bar赤坂	0xlgm16awa	1k	v3
+YOLO Farm	09fe508avi	5i	x8
+YOLO Farm & Buggy	09fel08avg	5i	x8
+YOLO Fitness	0vgup0w0rm	2p	30
+YOLO hair	0vfqv0x85i	50	eb
+Yolo Hotel Museum	0vejz0x82d	1v	eo
+YOLOKA	0vm5h0x2kb	5j	2v
+Bar Yolo Nakasu	0t4rj0mayt	1k	138
+Yolo Pan	0tmw00navh	1f	129
+YOLOs	0w5vf0xrys	5i	12
+YOLO Spice	0xfqv161eg	7	10c
+YOLO 大名店	0t4dq0ma30	1k	136
+YOLO楽斎	0x66h15ylr	4b	10j
+YOLO渋谷 ROOF TOP TERRACE /渋谷シーシャ	0xkcn1689d	o	v2
+Three8/YOLUCAFE	0ydpy0yskb	1a	11r
+Cafe Yolum Harajuku	0xla1168bt	1a	v2
+Yol-ヨル-韓国カフェ&ダイニング	0wiw1106xr	1a	rk
+Yom	0xlf0168nc	28	v2
+R-YOMA	0sw6u0mk8c	55	13h
+R-YOMA	0th9u0mhr4	28	13e
+YoMA Fitness Studio	0zi5m0zmud	2p	zu
+Yo-marc	0xj07163zg	1k	tz
+YO&MARE	0y03e16t99	55	9w
+Yomasari Dam	17pb71a1gd	57	1bh
+R-YOMAカトレア 直方店	0tif90n1f5	55	135
+ダンス・ヨガスタジオYoma / 整体サロン・アリア	0zi5q0zmuk	4f	zu
+yome yome	0w5zl0y0kl	1k	xh
+津留野家 Yome	0v39u0zpaa	7	2
+yome の小部屋	0of0a0nbcv	28	1ge
+Atelier Yomi	0wghf10bki	1o	re
+Yume Yomi	0w5os0xt0u	1k	19
+Yomi Asobi Cafe	0xxqw16nmb	1a	9z
+Yomi Cafe	0xmes16czz	1a	u6
+Injoy Yomitan	0xoed16foa	1o	u7
+Room Biotop Yomitan	0dq460gm1k	3z	xc
+Toguchi Yomitan	0djda0gnej	1v	wn
+Transit Yomitan	0dr2x0gkm3	1o	xc
+Yomitan 101	0dqi00gjer	3i	xc
+Yomitan Athletic Field	0dpru0glms	2r	xc
+Yomitan Base 78	0doc30glrn	59	xc
+YOMITAN BASE KAZE	0dqlm0gkqg	2c	xc
+Yomitan Catholic Church	0dpa80gkay	4e	xc
+Kukuru Yomitan Circuit	0dqdd0gjsf	4h	xc
+Yomitan Detailing	0dosm0gmbl	59	xc
+Yomitan Fishery	0dp1t0gjza	5i	xc
+YOMITAN GARDEN by THE TERRACE HOTELS	0dq8q0gmos	7	xc
+Yomitan Gima #3	0drc50gjx1	4b	xc
+Yomitan Holistics	0dr930gl58	4f	xc
+Yomitan house sanin	0dq5j0gmnw	3z	xc
+Yomitan International Church	0dodv0gma8	4e	xc
+Yomitan Lazor Club	0dpfc0gjsh	1o	xc
+読谷 目黒や Yomitan Meguroya	0dr9u0gl1l	3z	xc
+M.Yomitan Nagahama	0drih0gkth	3z	xc
+yomitan-resort	0drc70gjwm	4b	xc
+Anse Yomitan Toya	0dp680gjx3	1v	xc
+Yomitan Village Backpackers	0dnm80gm6g	1y	xc
+Yomitan Village Cultural Center	0dpit0glmo	3h	xc
+Yomitan Village Tokeshi Elementary School	0dr820gkc0	3u	xc
+YOMITAN魔女カレー惠庵	0dr7j0gl4a	5j	xc
+Furuhon Yomitaya	0xnjr15yw7	4k	uy
+Yomiuri Center Nagakute	0v6u10tbog	4k	mo
+Yomiuri Land	0xhk615tzw	5b	va
+Yomiuriland	0xh8p1637l	5b	tz
+Yomiuriland, Tokyo	0xi6a15tye	3g	va
+Yomiuriland Tokyo Japan	0xe16162ix	3g	10c
+YOMIURI本舗	0xhom15tzi	4a	va
+Yomiya Park	0trvr0n7qy	3g	12a
+Yomiya Park	0tsdj0n8j4	3g	12a
+Yomo	0vixm0x8c5	50	ee
+Yomock	0xon016hp3	1p	ub
+Yomoda Soba Shinjuku Nishiguchi	0xmjv167ub	0	um
+Obanzai Yomogi	0vsab0vhgj	1k	2r
+YOMOGI	0vac10tijo	55	mo
+Yomogi Books	0xn3n15xd4	4k	ty
+Wakasa Yomogi Cafe	0wwgk0v27v	1a	3n
+Yomogi Guesthouse	0vwr1103e2	1y	rt
+Linne Yomogi Spa	0xmkt16as2	50	u6
+Yomogi Steaming and Relaxation Plus	0rhcm0l3yw	50	18t
+Yomogiya Sun	0x95g1696o	50	10a
+Minshuku Yomoshirou	0z7f210arh	1x	iu
+cafe yomoyama	0w26a10s6e	2c	rr
+Yomoヒララおばぁの宿	0aako0bc76	21	wy
+Cafe Yom Pan	0vh3w0wj9h	1a	36
+YoMs	0uqd10u3zt	4k	1dt
+Cafe Yomu	1ekgs1c53v	1a	82
+Yomu	0xo2f13jmc	4k	le
+Yon	0zfw00zoy6	50	zu
+シフォンケーキyon	0ww910yx9f	1h	xs
+肆 YON	0xn3c16cla	1k	u6
+肆YON	184xv17wqw	1o	1br
+YONA	0xwhq168oy	3d	cb
+Former Yonabaru Airfield	0dayg0gmzu	57	wc
+Yonabaru Elementary School	0d80y0glrg	43	wo
+Nishihara Yonabaru Marine Park	0dbbh0gnje	3g	wc
+Tsutaya Yonabaru-ten	0dad30glsv	4k	wc
+YONA YONA BAR ヨナヨナバー	0vxls0xvk6	1k	1j
+Yona Yona Beer Works	0xkr71692m	1k	v3
+Yona Yona Beer Works	0xn0816dio	1k	u6
+Yona Yona Beer Works Ebisu Higashiguchi	0xjdr168vc	1k	v2
+Yona Yona Beer Works 吉祥寺店	0xns915yod	1k	uy
+Yona Yona Beer Works 新宿東口店	0xmqb1689m	1k	um
+Yona Yona Beer Works 新虎通り店	0xkr216c7m	1k	v3
+Yona Yona Beer Works 歌舞伎町店	0xn1o1685g	1k	um
+Yonabe gallery	0wqgh166et	2g	110
+Yona Cartoon	0vf8h0xalu	1a	er
+BEXX Yonago	0x4vu0ss5n	3i	1f6
+Ballpark - Yonago	0x3tz0sldd	2t	1f6
+Infinity Yonago	0x43f0skkl	55	1f6
+Sushiro Yonago	0x4fr0slqb	3	1f6
+au Shop - Yonago	0x30r0skl6	3y	1f6
+au Shop - Yonago Higashifukubara	0x4f10sltk	3y	1f6
+AU Shop Yonago Showacho Store	0x2970sllk	3y	1f6
+Gram Yonago Store	0x3e10sk9o	1a	1f6
+Yonagoバッティングスタジアム	0x4es0sje9	2s	1f6
+Sakura Yonaguni	09klr06fuj	28	wd
+Yonaha Maehama Beach	0a5cw0ba3o	4q	wy
+YONAMINE AUTO	0ecs50h1se	59	wg
+Yonar's	0d6vq0geh8	2u	xd
+Yonars Garden	0d8ll0gdk4	q	xd
+Yonarte Tattoo	0vd5p0x7v3	50	eu
+Yona Saint	0xim8167j5	50	v7
+Yona Salute	0dc200gj4x	w	xe
+Yo NASHI	0wgce10ak6	x	re
+Yonashiro, Okinawa	0dk5l0gwux	4c	wb
+Yonashiroteruma Beach	0dkqs0gx96	4q	wb
+Yona Yona Tacos	0w6270xsri	1o	12
+Miel YonaYona	0vjee0wnv4	1o	3b
+Yonayona	0w5qq0xsoe	7	12
+Yonayona.47	0xku3160g9	1o	tz
+YONAYONA BAKE SHOP	0w4fd16l3m	1h	ai
+YonaYonaヨーグルトアサイー	0t4r10m9yb	1a	136
+Yonbanchi	0w73v0xu64	3z	18
+Yon-cafe	0vf990xawl	1a	er
+四軒茶屋 yoncha	0xj1f165ql	1k	tz
+Yonchome Cafe	0xns01648f	1a	ur
+Moniwadai Yonchome Park	133ac18jpq	3g	h3
+美yond	0xgj6162ho	50	tz
+Unagi Yondaime Kikukawa	0vfm40x89m	9	eb
+Unagi Yondaime Kikukawa Kyoto Gion Branch	0w5uq0xt33	5j	19
+Yondaime Ramen	1anyl18fg1	n	4h
+yon‐deli&man.ma	0zkmi0zmuq	1o	zu
+STAGE YONDER	104oe14vww	3i	16b
+yonder_mountainandsea	0w88u16hs1	3d	9c
+Yonder General Store	0tsvi0nfpq	1k	12c
+YonderYoga	0xl8x16yey	2p	9a
+Cafe Yone	0vlli0wxcc	1a	3j
+YONEca	0xamb15zo6	50	10w
+F&Y One Coin Shop	0ve760tuen	2w	mv
+Yonecurry & Co.	0xkp9165fc	m	tz
+Yonecurry&Co/ヨネカリーアンドコー	0xk61167nq	m	v2
+YONE CURRY/ヨネカレー 下北沢	0xkdh165oo	m	tz
+Yoneda Animal Hospital	0wak80ychl	3k	xw
+Isao Yoneda Gymnastics & Swimming	0x1e515xbk	3u	10q
+Chihiro Yoneda Piano Class	0vitt11vqy	3r	1cv
+YONEDA Store よねだすとあ	0ve2a0w4o9	4f	30
+米八 Yonehachi Japanese Cuisine	0t5410mbf1	1o	138
+Yonehachi Japanese Liquors & Ceramics	0t5420mbfe	4a	138
+Wellness Yonehara 6-chome Shop	0x3l20sky6	4a	1f6
+Yonehara Beach	09ags08wyk	4q	x7
+Yonehara Beach	09jqq08z2r	4q	x7
+米原食堂 Yonehara Kitchen	09jp308z68	8	x7
+Wellness Yonehara Yakkyoku	0x3u70skc4	4a	1f6
+YONEICHI	0xpqh16ayn	1a	ul
+YONEKO	0urme0qfqz	50	pi
+Yonekura	0wiei10bmh	3	r9
+美容室Yonekura	0w4zw13ony	50	1da
+Yonekura Spine & Joint Hospital	0xsre16dj8	4v	vj
+YONEKURA 東京サンケイビル店	0xmf016d43	4h	u6
+YONE MART FOR EVERYONE	0xlgs1690r	4a	v2
+YONEMOTO COFFEE LAB	0xkqh16dge	1b	u0
+Yonemoto Coffee Shop Tsukiji New Shop	0xkqk16djf	1b	u0
+Yonemotors 池袋	0xqhy168rf	59	vi
+Yonemoto Strawberry Farm	0xs1s173iq	57	92
+Shinmonzen Yonemura	0w5wq0xtcc	1o	19
+Yonemura	0vi750x837	1j	ee
+Yonemura the Store	0wih1108lg	1h	r5
+YonemuraTheStore	0xmf116du4	1o	u0
+YonemuraYa	0x5v50rzpa	21	oj
+178 Yoneshiro	1cylq18efq	3z	4e
+Yonesuke Niku Bar Nishikicho	0xn4k16h15	7	ub
+Web YoNet	0vkd50x6du	3d	ep
+Yonetomi STORE 山形本店	1384x17g5s	55	k2
+YONETSU-KAN ささおか	0yqkp0yv5e	34	11h
+十三yonetゴルフ倶楽部	0vkd00x6de	2s	ep
+YONEX	0vfq40x9xy	4b	eh
+YONEX Tokyo/Osaka Showroom	0xndy16dgp	2t	u6
+YONEX駐車場	134yz18vxq	5k	h6
+FLORIST YONEYA	18cy217unn	53	1bv
+YONEYA	0xch715hjb	5i	114
+YONEYAMA	0wt7s15rck	5j	11d
+YONEYAMA	0xnlr16d6i	55	ul
+米山館鬼無里屋Yoneyamakan-Kinasaya	0zmgf13v0x	1v	172
+ESPOIR YONEZAWA	0vkfx0x14e	37	2v
+JEUNESSE YONEZAWA	0vkgk0x149	37	2v
+Yonezawa	0wii2106e4	5e	r7
+まち育てyonezawa	12e5x173ua	4c	ke
+Yonezawa Gyu Oki Tokyo Station Branch	0xm1x16dbg	7	u6
+Yonezawa Pharmacy 米沢薬局	10b0l11ib9	54	it
+Yonezawa Shiritsu Kojo Elementary School	12e4g173gt	43	ke
+EARTH Yonezawaten	12eyo172rr	50	ke
+Yonezo	0xwpd16f48	3d	d4
+Yonezu	0vwr210ahr	50	r3
+YONE塾牧場	0x68v15doc	3u	100
+肆-YON- gallery	0xn3n16clb	2g	u6
+CLIMB YONG AND YOUNG	1352d18qq3	55	h7
+gallery yongou	0vgcl0x9zb	2g	eh
+龍 ―Yong―	0vko00xdb6	1k	f1
+Tonkatsu Yonjusanban Ise	0v2ab0zvbc	b	2
+Yonjusanman fall	0rv7n0ngqb	4u	do
+Yon-Ka	0xkoq168uf	50	v3
+Yonkacho Mall	0s8gg0ktuk	2o	18j
+Kaikatsu Club Yonkenya Store	0wkgg10i0a	3i	rq
+Yonkers	1exgx1byyq	55	65
+yonmaruyonnf	0xorf167tg	1o	um
+Yonna Yonna	1deze19rfs	7	6a
+Yonna Bise	0eda20gw6f	1r	x1
+Nee Yon Nana	0xngk15xdd	8	ty
+Cona Yono	0y1pr1639i	w	bl
+Eminence YONO	0y1su161z4	37	bf
+Luckhill YONO	0y12r162yk	37	bf
+Nissan Yono	0y2sq16295	59	bf
+OVS Yono	0y1q6161w6	55	bf
+Vintage YONO	0y1p016202	37	bf
+エステティックYono	0we0b14go9	50	1cu
+パークハイツYONO	0y1ch161uo	37	bf
+Yono Gakuin Japanese Language School	0y2qe162q3	41	bi
+Akamizu yonohira guchi	0ot3w0mqvg	31	1gd
+YONO-i	0y1lk163ii	3n	bl
+YonoImo/ヨノイモ	0vfje0x8vu	1a	eb
+ITC Yono Indoor Tennis Club	0y10d162if	2s	bf
+Yono Park	0y1es161qu	3g	bf
+Cocoro Yono Store	0y1lq1633j	1o	bf
+YONO T's GARDEN NORTH	0y00j163eh	37	bf
+YONO T's GARDEN SOUTH	0xzzl163el	37	bf
+Yon Pilates	0vmls0x7lh	2p	e0
+カフェレストラン Yon-Sun	0vd3u0ts8e	5j	mw
+Yontora	0w5su0xsjb	5i	12
+446 Yonyonroku	0w30610jvd	1k	ro
+YONYORN	0xsx8163js	50	uv
+Yoo	0w5nj0xn3u	28	16
+aoyama_yoo	10pj117btu	1b	155
+yoodell	0w2mu0xnej	2j	1f
+yooful	09dst08uk2	4a	x7
+美容室YOO-HOO	0yxf9160m9	50	vp
+美容室YOO-HOO	0yxo7160ey	50	vp
+YOO-HOO 佐野店	0yxnx160df	50	vp
+YOO-HOO 美容室	0z0ch15quf	50	w3
+cafe Yooi	0vr020x3rr	1a	fd
+YOOK Cafe Stand	0papa0okrx	1a	i7
+YOOLI CAFE	0xoc016f1m	1a	u7
+Bistro Yoono Gino	0xs9616hkn	11	vj
+Yooshokuya	185gw17vmt	1o	1br
+Tukka Yoot	0xpjx168pk	1k	vi
+yope	0wong101pe	50	sf
+YOPE NAGASAKI	0rbav0l6ae	4a	190
+ヘアーサロン・yoppi	0x99h15vy4	50	10u
+Yoraku	0wio8108bg	1k	r5
+謡楽舎-yorakusha-	0q06u0ol8b	5a	ir
+Bakery YORI	0vgp00xj0f	1f	f9
+Dining Yori	0uv4x0wsec	7	fg
+ギャラリーYORI	0xkpe166a1	2g	v2
+ベーカリーYori	0vgme0xjjs	m	f9
+日々-yori	0pefq0oan6	4a	i7
+Hi Yori Cafe	0ylg215pf0	1a	d7
+YORI CAFE	0vmk30wx1d	1a	3j
+YORI CAFE by Vee Sweets	0xhcy15xzg	1a	108
+YORI COFFEE	0xx9s13dcv	1b	ks
+YORIDOKORO	0x7me162vm	4n	10p
+Yoridokoro Oma|大間のゲストハウス	1a4zy18t6k	1y	1bn
+Yoridokoro SHO	0rg920mxbn	1k	yp
+Garyuyaki Yoridori Kudamatsu	0u1lb0pfni	1o	j8
+総合美容室Yorii	12ey114t5e	50	t7
+Yorii Ginsendo	0yjcq154y4	3y	c6
+Beisia Yorii North Shop	0ykpx155sh	5i	c6
+Yoriki Suisan Seafood	0ro580r98z	4	1eb
+YORIKIミュージックスタジオ	0xyt915m8p	3r	cx
+居酒屋 YORiMiCCi藤枝	0vtti134at	1j	1d5
+にしよりひろば YORiMiCH!	0ssz50mqyq	1o	13f
+Cafe Yorimichi	0xp3g16ctb	2c	ul
+YORIMICHI	0x7lo165ky	5j	10z
+YORIMICHI	1ddpd1a107	w	6d
+Yorimichi	0ql5c0owxw	1o	ie
+Yorimichi	0wdhd14hji	1o	1cy
+Yorimichi	0xl9516cph	1o	u6
+Yorimichi	0yjvk155dz	1o	c6
+yorimichi.	0vqy30xjny	1a	fb
+古民家yorimichi	0xrbn13ykz	1a	l1
+酒場Yorimichi	0vhwu0x92c	1j	ee
+yorimichi_motosumiyoshi	0xczm164k0	1o	107
+Yorimichi Beer & BBQ Garden	0xjgt15x6f	1k	vh
+yorimichi cafe	0xp4d16ct1	1a	ul
+Yorimichi Cafe Fucali	0u4k80ot0o	1a	jo
+Yorimichidokoro Bar Teru	0xxay16bg0	1k	cb
+Yorimichi Italian Shokudo Fitche	0voxf0x56d	8	fq
+Yorimichi Odaiba	0xhv016dr6	7	v3
+Yorimichiya Mouuu	0xnwy16ale	5e	um
+Yorimichi酒場暖	0vlad0x6px	1j	ep
+yorimiciベーカリー	0yiq4174pz	m	17b
+うつわとごはん yorimiti	0xnq116fk7	8	ub
+中宇治yorin	0vwym0xvgb	2o	1j
+中宇治yorin西館	0vwym0xvfx	3n	1j
+Yorishiro	0uuvi0qqz2	3z	pd
+猫背整体Yorisoi	0vfr50x8q8	4f	eb
+産前産後yorisoiハウス徳島SUDACHI	0u3sw0v965	1a	pz
+yorisou clinic	134q118qst	2h	h7
+HAIRSALON Yorita	0vaam0xxz9	50	ga
+ふくちのやどかふぇ yori-toko	0tc440n4dy	1a	13d
+Hi!Yoriyo cafe&studio	0ru4a0oavh	1a	dt
+Hi!Yoriyo cafe&studio	0rufd0oaqr	1a	dt
+yoriyoidokoro_ken	1apa718h11	1o	4h
+YORI ヨリ	0xnfj16tpu	1o	a6
+Bar York	0xmxa16x09	1k	a6
+Barneys New York	0x2zw16q4b	4w	9s
+Barneys New York	0x3lx1649u	4w	10i
+CHELSEA New York	0y7vr160az	2o	bt
+CHELSEA New York	166ru19ab6	4w	o0
+NEW YORK	0o7bm0m2c0	2j	1g2
+NEW YORK	0opye0mic4	2j	1gd
+NEW YORK	0ortg0mig4	2j	1gd
+NEW YORK	0oxfe0mabj	2j	1fz
+NEW YORK	0p96x0m3y8	2j	1g7
+New York	0vwm9150a3	4a	1cc
+New York	0xhkv16mi6	57	a0
+YORK	0zi1j0zp05	1k	zu
+Karaoke New York 40 Okawa Store	0sb6t0m9c1	3i	12i
+New York Bar ASTORIA	0x6o1162lb	1k	10t
+York Benimaru	0z5w818040	5i	17c
+New York Burger 新大久保駅前店	0xnii1687w	z	um
+New York Cupcakes	0xkn6165l6	1h	tz
+New York Designs つくば二の宮店	0yfqu174go	50	17b
+NEW YORK DINER (ニューヨークダイナー)	0vfvz0x7zr	v	eb
+NEW YORK DINING フェイシーズ	0t5090mawy	8	138
+New York Dry Cut JUSEL	0t22a0m7hp	50	139
+Yorke Hair Salon	0xwzr15yh4	50	cf
+New Yorker	0vcjs0w958	55	39
+New Yorker	0xgui15j6k	55	u3
+New Yorker	0xjes16yfr	55	99
+New Yorker	1363018zki	55	h4
+New Yorker's Cafe	0xjq415w2f	1a	vh
+New Yorker's Cafe	0xmo1167r8	1a	um
+New Yorker's Cafe	0xn8c16d48	1a	u6
+New Yorker's Cafe	0xoaz168dm	1a	um
+New Yorker's Cafe Machida Chuou Dori	0xb6515ore	1a	v6
+New Yorkers Cafe Suidobashi Higashiguchi	0xnnw16cc5	1a	ul
+NEW YORKER'S Cafe 新橋汐留口駅前店	0xkr516clx	1a	v3
+Yorkers Sakae	0wiqy108q6	5i	rf
+美容室 yorke(ヨーク)	0utm30qp39	50	p7
+YORK FOODS	0xmtu16930	2u	um
+YORK FOODS	0xqjf161o7	2u	vc
+New York Gallery	0xkob168pd	2g	v2
+New York Garden Place Hug	0vjcf0wnqc	w	3b
+New York Globe Telegraph	0xhni16mlb	57	a0
+New York Grand Kitchen	0x4nh162xq	5j	10v
+New York Hair Cut	133tp18tct	50	h6
+Yorkie Coffee	0vr530xj9m	1b	fb
+YorkieHouse結	0s7du0majk	3k	130
+Yorki(ヨーキィ)	0tnm50rda6	50	qs
+New York Joe Exchange	0xkmz165ln	55	tz
+New York Joe Exchange	0xni815yod	38	uy
+NEW YORK JOE EXCHANGE 下北沢店	0xkmu165lf	55	tz
+NEW YORK JOE EXCHANGE 渋谷店	0xkhd1682r	55	v2
+New York Kitchen	134xw18r9a	v	h7
+New York Kitchen ARAI	0xhfn166ut	1o	v7
+Yorkmart	0wse1160b2	5i	11e
+New York New York	0uugg0qpig	1o	p7
+New York New York	0v5dx0x4v5	5j	e9
+New York New York	0zi0n0zow6	1k	zu
+New York New York	14c6016igy	1o	jq
+New York, NY	0ouh80mmgj	z	1gd
+New York OTEMACHI	0uuof0qp3o	2c	p7
+YORK PARK	11b6j17naz	2o	15f
+New York Perfect Cheese	0xbry16ejk	4a	ue
+New York Pizza	0dbk80ghe5	y	xe
+NEW YORK PIZZA TONY’S	0xnj215yw0	y	uy
+DogCafe YORKPLUS	0uhl60wj0m	1a	au
+York Princess	0y5hg1841j	x	180
+Yorkshire Farm	1dl971cyl0	21	62
+new york SOHO Hair salon	0xexl15shl	50	10d
+New York Soho 野方店	0xovo164co	50	u1
+New York Storage	0ui750wilv	55	au
+York Town Bando	0ydip16mse	2o	17l
+New York Witches	0xn5o16887	1f	um
+Barneys New York Yokohama	0x3hu164an	4w	10i
+Yorkys Brunch	0vlf50wuj5	1a	3j
+Froma Yorkys Cheese Restaurant and Bar	0vhni0wkil	1k	36
+Yorkys Creperie Piece Of Bake 名古屋店	0wiel108qt	1h	r5
+THE YORK ジヨーク	0xfjx161d2	1k	10c
+New York ストア大橋店	0t2640mcdk	4a	137
+Yoro	0xkb316e4n	5j	u0
+Yorocco beer Iwase brewery	0wxdl15w28	4a	11f
+Yorocco Beer PUB Sasameza	0wtmr15vy3	4a	11f
+Yorocco Beer Pub Sasameza	0wtmq15vxw	1k	11f
+Yorocco Beer Taproom Ofuna	0wwf515v60	1k	11f
+YOROCCO “michi-kusa” Tap Room	0wru215ymz	1k	11e
+YOROCHE	0oubi0mn2q	1r	1gd
+Yoroche	0ov280mm1k	1p	1gd
+Yoro Falls	0wr1l0zfss	4u	mk
+Yoroi Asakusa Hotel	0xobg16fgw	1v	u7
+Yoroiya	0xex6160n4	7	10c
+Quiche Yoroizuka	0xkju168vy	5j	v3
+一夜城 Yoroizuka Farm	0wngp14zzu	1o	105
+Tosi Yoroizuka Mid Town	0xtim17hnu	1h	9p
+Toshi Yoroizuka六本木	0xlvp16e82	x	u0
+YOROKARUBI 渋谷店	0xkec167wp	1k	v2
+Yorokobi	0vzok10ryd	7	rr
+yorokobi	0xjwa0yg64	4a	11o
+慶yorokobi	09axg08j3v	1a	x8
+Warabe Yorokobian	0vh1q0xy3x	7	gb
+YOROKOBI kitchen	0xmzw16frw	41	ub
+Yorokobi Lodge	1czc118d41	3z	4e
+YOROKOBI 悦び	0vlak0vt6p	1k	2l
+怡華年 Yorokobu Group	0w3n80xsll	1v	19
+Yoron Airport	0f3g20i057	4z	1fc
+Yoron High school	0f3jr0i298	4b	1fc
+Yoroniku Ebisu	0xj9x168yz	7	v2
+Yoroniku Tokyo Azabudai Hills	0xkf716b7j	7	v3
+Yoron Meet Dining Aman	0xo3n165i6	7	u1
+Yoronotaki	0u10v0t3k8	1k	ql
+Yoro Notaki Gifu Kitagata	0x3fi0zr0i	1o	m2
+Yoron Seaside Garden	0f40f0i4aq	1a	1fc
+Yoro Park	0wr8m0zgyl	3g	mk
+YOROSHIKU GIRL 2012	186lj19gj7	3e	1bk
+Yoroshimu Kurashi Kikkakekko	0w6cp0xzjx	4a	xh
+SHINRA YORO VALLEY	0wnz91785q	1v	9h
+Yorozu	0t46z0m9ji	1e	136
+Yorozu	0wouc166c5	59	110
+アット・YOROZU	0yhz7173g6	4a	17b
+Burusup Sound Yorozu-Bar	0wics108v3	3i	r5
+YOROZU-BAR	0wifc108vx	1k	r5
+Asakusa Yorozu Cafe 444 Fruits Parlor	0xot416fmm	1a	u7
+Yorozu Souvenir Shop	0uxqy0woao	4a	fg
+Yorozu Tei	0v8ih0x5it	7	e6
+万津6区/Yorozu Town Six	0s98a0ktro	57	18j
+Ryokan Yorozuya	0s98t0nn9m	1s	yf
+Yorozuya	0wicn108v5	1k	r5
+萬屋 YOROZUYA	0vfgu0tugz	1k	mv
+YOROZUYA bakery & restaurant	0z3cu17r83	1f	17y
+Yorozuya ,covered shopping St	0sfq10ocv1	57	ds
+YOROZUYA よろずや	0xntl165nq	7	u1
+海鮮居酒屋万事屋-Yorozuya-(旧牡蠣小屋)	0ysmn12i88	4	1ab
+Yorozuyo	0xk3916cn7	7	v3
+Yorozuや cycle	0vcxo0x7ns	2t	eu
+YOROZU屋	1342417kpg	12	k1
+Yorozu屋	0w44a13efw	4a	1db
+yorozu屋山翔	0vkwu0x2yd	1k	2v
+Cafe YOROΖUYA	0vhee0wjyt	1a	36
+yoro-ヨロ	12ema14tdo	50	t7
+Bar Yoru	0vi1j0x80w	1k	ee
+Yoru	0wijz108dr	1k	r5
+おばんざいYoru	0ziw40zokc	1k	zu
+YoruAsa 大正 アサイーボウル 夜アサイー カフェ	0vf3p0x60q	1a	eg
+Yoru Cafe 9	0t1og0mgg9	1a	12l
+YORU DOTTO	0tsgn0n7r8	1d	12a
+Yorugos	0xlbr16dpj	5i	u0
+YORU MAFIA	0xnhh16bsh	5i	u6
+Yoru No Bj	0vgye0x7pu	1o	et
+YORU. Sweets&Bar	0q6h40n24w	1o	y2
+Bar YORUYA	0vab00tize	7	mo
+Dining Yoruya	0xkwk169g3	1k	v3
+ふらりYORU夏	0x9jr162mr	1j	10p
+しゃぶしゃぶ yory ヨリー	0vjqe0wr6z	s	3a
+Y.O.S.	0wloz104cz	4a	s8
+Yosabei	12m6e13d7g	1k	sy
+Yosabei	12opu13fnk	1k	sy
+Nakanishi Yosaburo	0vgks0xxd7	5i	gb
+Yosa-cocomi nail	0u9p00tb1u	50	1ds
+Yosagena	0y1pf16uar	1a	9w
+Yosakoi	0uncd0qeq8	7	pi
+Yosakoiソーラン日本海組織委員会	100db0zvy2	3j	zh
+Yosaku	12ike18jt8	7	i1
+Yosaku	1cztr18do7	5j	4e
+居酒屋Yosaku わたり店	12nrb18pjx	5e	h2
+Yosami Garden	0w3bt10h2l	2s	r1
+京都 yosano roaster	0x8vl0wdez	4a	t
+YOSA PARK	0zjxp0zmdw	50	zu
+Yosa Park	0w3sq0xwf8	50	17
+YOSAPARK 3Peace	0w5zm1074o	50	s3
+yosapark_blossom	0vgat0xwwh	4h	gb
+YOSAPARK AllyBond fujimidai	0xq3f162ta	50	u1
+YOSAPARK AMOUR 大宮東口店	0y3y31628c	50	bi
+YOSA PARK Ange	0xpgi15tpw	50	ug
+YOSA PARK ANKH三宮店	0vhyk0wkmp	50	36
+YOSAPARK anthology	0xlye162kn	4n	ur
+YOSA PARK AQUA	0wpuj10c9m	50	s0
+YOSAPARK AQUA	0w8gz0xr0b	50	14
+YOSA PARK Arche	0rik60mzam	50	yq
+YOSAPARK Ayur	0veb00xe0h	50	f9
+YOSAPARK beaurl 郡元店	0osa40mlgu	50	1gd
+YOSA PARK BELFINE	0wf8k10fai	50	rc
+YOSA PARK bell西新井	0xt1l16ev3	50	vj
+YOSA PARK Biluce	0t4td0mbbv	50	138
+YOSA PARK Bom Tempo	0xzzo167ea	50	bh
+Yosapark Bonne	0shxr0mj0y	50	124
+YOSA PARK CAHAYA 奈良店	0vjjp0xsbi	50	gb
+YOSAPARK Chai	0v5tl0tlvu	50	mo
+YOSAPARK coco dia	0vhag0wjde	50	36
+YOSAPARK COCOON 中原	0xdfm163vp	50	107
+YosaparkCORE HEART	0zk1a16jqt	50	vt
+Yosapark curatif ヨサパーク キュラティフ	0ztr410wuw	3g	iv
+YOSA PARK ekolu 藤崎店	0t3zd0m6om	50	13a
+YOSAPARK EMINAL	0vril0x2bl	50	fd
+YOSAPARK EMINAL 錦糸町店	0xnm816gx1	50	ub
+YOSAPARK emu	0xnwg16cvo	50	ul
+YOSA PARK en. 鹿児島荒田店	0otal0mm8g	50	1gd
+YOSA PARK feliz	0w8h50xr0a	50	14
+YOSA PARK feliz	0xr0x15vyl	50	vg
+YOSA PARK Flower	0w8xb10aq7	50	rm
+YOSA PARK flow 南柏店	0xwpk16u94	50	9w
+YOSA PARK flow 南柏店	0xya616s3s	50	9w
+YOSA PARK FOREST 川崎店	0xagl167ed	50	10b
+Yosapark Gracias	0vvfn0xt8y	50	1j
+YOSAPARK Haneul 住吉・錦糸町	0xmu616gnj	50	ub
+Yosapark haosmile ヨサパーク ハオスマイル	0wpjg0ytth	50	xj
+YOSA PARK Haru 平群店	0vd8x0xmns	50	gh
+YOSAPARK Hauoli	0vq1h0zhap	50	l
+YOSA PARK herb charm 千歳船橋	0xjb81629k	50	tz
+YOSA PARK Herb Rich	0xecf166ga	50	ue
+YOSAPARK hinahina 吉祥寺	0xnp315z2k	50	uy
+YOSAPARK Hiruras 武庫之荘	0vmxg0x0ep	50	2v
+YOSA PARK HOWAKA	0ygia0yrxb	50	11r
+YOSA PARK IRENE 綱島駅前店	0xawy1632o	50	10p
+YOSA PARK Is JR尼崎北店	0vktw0x308	50	2v
+YOSAPARK Jewel-ジュエル-	0vopo0x1mi	50	2j
+Yosapark Jr尼崎南店 Poco	0vkhm0x2nv	50	2v
+YOSAPARK Kapua 立川本店	0xn4a15lt8	50	vb
+YOSA PARK kirari	0w7sb10b4b	50	rm
+YOSA PARK kirei 三鷹北口店	0xnnm15xe6	50	uy
+YOSA PARK Knotts Berry	0vfpz0x734	50	eo
+YOSA PARK Laguna 阿佐ヶ谷店	0xnif16357	50	ur
+yosapark la.lan(ヨサパーク ラ.ラン)	0wz2j0zr5i	4f	m7
+YOSA PARK lala 唐津店	0stot0lda6	50	1y
+Yosa Park Laulea 南森町	0vi7h0x8ue	3g	ee
+YOSA PARK La vie	0voty0xhtv	50	f3
+YOSAPARK leaf 甲斐元店	0p41e0npam	50	im
+YOSAPARKLuana(ヨサパークルアナ)	12e1614viq	50	t7
+YOSA PARK Lulu 植田店	0wgck10fi6	50	rc
+YOSAPARK M	1dcen19vdp	50	6j
+YOSA PARK MAHALOHA	0v77p0x84j	50	e4
+YOSA PARK malama	0wip9104ml	50	r7
+YosaPark MARIN 八尾 東大阪	0vbva0xg96	50	dy
+YOSAPARK mer	0vm960x1oc	50	2v
+YOSA PARK Mikaio	0xhf116803	50	v7
+YOSAPARK Mimosa 駒沢店	0xici1650y	50	tz
+YOSAPARK・moana	0vd2z0xbbx	50	ei
+YOSApark MoMiの木	0vpif0xt2f	50	z
+YOSA PARK MOMO	0whxt10iqm	50	sr
+YOSAPARK MORE	0vs0p0x1ee	50	2w
+YOSAPARK Moreあわら店	0yrr20ypcv	50	11h
+YOSAPARK More福井店	0yhaw0ysm0	4f	11r
+YOSAPARKNa-ju	0dg7h0gkx8	50	wx
+Yosa Park Nazu	0w4mb105ba	50	sc
+Yosapark nico	0zojj115x6	50	j2
+YOSAPARK nicori	0vqa70wxz6	50	2t
+Yosapark Nico倉敷店	0vjvj0w4f5	50	3c
+YOSAPARK nico 北広島店(ヨサパークニコ)	1d8as1a1fb	50	4n
+Yosa Park Noa	0vifr0xh8w	50	ea
+YOSA PARK Noa 星川	0x4ng15zxs	50	10j
+YOSAPARK Oli	0xdqd168lr	50	ue
+YOSA PARK Olive	0tm970nfp1	50	129
+YOSA PARK Patio 生駒店	0vien0xn6y	50	gt
+YOSA PARK Peace 加茂店	0vm7w0y0ci	50	1m
+YOSAPARK plage	0zko312xyx	50	1at
+YOSAPARK PLAISIR・プレジール	0xpah15g5s	50	v9
+YOSAPARK Pono 白石駅前店(ヨサパークポノ)	1desa19w8f	50	6h
+YOSA PARK Protea	0wwxv15u2p	50	11f
+YOSAPARK Proud	0ww4h100wq	50	r0
+yosapark pua anela 所沢店	0xu5v15qby	1o	ch
+YOSAPARK Pulelehua	0xofd16gah	50	ub
+YOSAPARK putih	0whsw10drc	50	r9
+YOSAPARK reto.	0oyxu0mnl4	1b	1gd
+YOSAPARK Rich	0zota132u2	50	1at
+YOSA PARK R.M.T 国立店	0xn7815o9c	50	ua
+YOSA PARK ROSE 国分寺北口	0xnlv15r66	50	u9
+YOSAPARK salon ema's cafe	0ws3410eyv	50	rp
+YOSA PARK Shangri-la	0v4xg0xavy	4h	e7
+YOSAPARK SHIRO 新札幌店	1dduu1a0l0	50	6d
+YOSA PARK SIAM 西武柳沢店	0xpn515wki	50	vg
+YOSAPARK soleil	0v7u20x7k0	50	e6
+YOSA PARK Sora	0x23u15unf	50	10o
+YOSAPARK SORA 浜北店	0vp5v124l3	50	1cx
+YOSAPARK suiren	0thpz0nj13	50	13o
+YOSA PARK suntete	0t3q00m7cb	50	13a
+YOSA PARK Tiari	100c111bkh	50	j5
+YOSA PARK TIDA -tachikawa	0xn4415lpf	50	vb
+YOSA PARK Tiele 長野店	0zl2m12xoy	50	1at
+YOSAPARK twinkle	0vlw40wwsy	50	3j
+Yosa Park Veer	0w4ip0xrs7	50	11
+YOSA PARK Villa des muses	0w6zy1086a	50	s3
+YOSAPARK・VINTAGEやすらぎ	0vb910xaia	50	ek
+YOSA PARK Waka	0z5611325k	50	193
+YOSA PARK walea	0wgcy101lw	50	r6
+YOSAPARK youme~東大阪小阪店~	0vfy20xe5h	50	f9
+YOSAPARKYUKO戸越店	0xh2u169h4	50	u8
+Yosapark〜アイラス大和高田〜	0v3qy0xrfe	50	g7
+YOSAPARK〜ビシャ〜	0wjpz10665	50	rk
+YOSA PARK アンジュリーク	0wort0zzsb	50	sf
+YOSAPARK エステハウス ever 藤沢	0wwe215t24	50	11d
+Yosapark かぐやひめ	0zvjs10hlm	50	j4
+YOSA park クルス	0uoxe0rgyd	50	pj
+YOSA PARK・コシップ	0wihl1068w	50	r7
+YOSAPARK こすも	0ve8b0xa25	50	er
+YOSA PARK コンフリー	0vfvs0yjau	50	5
+YOSAPARK サイアム 田無店	0xpmd15vmi	50	vg
+YOSA PARK シュシュ 新宮店	0ure10qff9	50	pi
+YOSAPARK すずらん	0yklv0ys5r	50	11l
+YOSAPARK スピカ 和泉中央店	0uyl80x49a	50	e1
+YOSAPARK トパーズ 三鷹南口店	0xnfg15xat	50	ty
+Yosa Park ノアノア	0x3qm0zyz6	50	lx
+Yosapark ハーブの夢【ヨサパーク】(東京・吉祥寺)	0xnde15ypy	50	ty
+YOSA・PARK ハーブの風	0xp7w15r1z	50	ug
+YOSA PARK パール 東大阪高井田店	0vgro0xd7k	50	f9
+Yosa Park ひまわりの種	0vk8y0xogl	50	gt
+YOSAPARK ビオテラス	0vg4g0zawn	50	l
+YOSA PARK ピュアン	0x05m0ztt3	50	lx
+YOSA PARK フェリーチェ 六本松	0t3ps0m8oc	50	136
+YOSA PARK フロッシュ 高幡不動店	0xkb915lxy	50	up
+YOSA PARK プルメリア	0t2ph0mbp1	50	137
+YOSAPARKほっと遊	0xfy7161p9	50	10c
+YOSAPARK ボンブランシュ	0uxpa0vxh7	50	33
+YOSAPARK みちみち	0yfvp166ce	50	bv
+Yosaparkみらい	0tn3p0ndol	50	129
+Yosapark ヨサパーク エターナル 熊本 光の森	0rk780n4v2	50	z6
+YOSAPARK ルルベ 向ヶ丘遊園	0xgwp15xgr	50	108
+YOSAPARK レイア	0wfll10e23	50	rc
+YOSAPARKレインボー	0w3mx13izk	50	1dc
+Yosapark ローズブランシェ 元町	0x3e816441	50	10i
+YOSAPARK ヴィーナス	0vmzj0xa38	50	e0
+YOSAPARK 上板橋店	0xs5h1663c	50	uv
+YOSA PARK 千葉店	0xgi1173t8	50	96
+YOSAPARK 天	0sj8b0mku2	50	124
+YOSA PARK 学園前店	0vi550xr9b	50	gb
+YOSAPARK 宝箱大山崎店	0vx380xm0g	50	1i
+YOSAPARK新江古田店	0xpwz165sb	50	u1
+YOSAPARK桐ケ丘	0vf4u0ypsv	4b	3
+YOSA PARK 武蔵中原店	0xduw163ug	50	107
+YOSAPARK 気楽	0pckz0oh97	50	i7
+YOSA PARK 沙綾-saya	0xeil15yon	50	109
+YosaPark灘	0uygo0x1di	50	f5
+YOSA PARK 生駒店	0vhfn0xo21	50	gt
+YOSA PARK 立川店	0xnt215m8u	50	vb
+YOSAPARK 美 with	0xnpl15t1s	50	ui
+YOSA PARK 美月加西店	0vxlg0vqfo	50	2n
+yosa park 若葉	0y7qj15m1y	50	c4
+YOSA PARK 茉莉花	0xdki1677b	50	ue
+YOSA PARK 遊西京極店	0w4tk0xp1z	50	16
+YOSA Porte	0vda80xeuo	37	dy
+居酒屋yosari神田店	0xmud16dgj	1j	u6
+YOSA & total beauty HERBS 井土ヶ谷	0x3831601l	50	10k
+YOSAサロン蓮	0vvmg0xtcy	50	1j
+リラクゼーションエステ YOSAパーク	0z3r517uz8	50	17y
+YosaパークYao近鉄久宝寺口店	0vddc0xex3	5i	dy
+YOSA久美子	0vu300xtid	50	1h
+YOSA東京支社	0xn5v16d6i	4a	u6
+Hakone Yosegi Art Music	0wqef14qyd	4l	119
+YOSEIDO GALLERY	0xl7p16cy8	4a	u0
+YOSEIKEN	0wuqh161wv	2s	10x
+Yoseiken, Yokohama	0wuqq161wu	2s	10x
+HARISO yosemite	133o218rt0	7	h6
+Yosemite	0v4wm0xv7n	2t	gq
+YOSEMITE cafe	0wfnk14i4z	1a	1d9
+Yoseコン “栄でみちくさ”	0wigo10ag5	3i	r9
+Yos Garage	0wv7t15hoq	59	10e
+yosh	0rbcs0l6er	50	190
+Bistro YOSHI	0zos4132nb	11	1at
+Chez Yoshi	0zs8p10vmc	1e	iv
+Chez Yoshi	0zt2110xfj	x	iv
+Hana Yoshi	0xlxq15qym	53	uj
+Le Yoshi	0xjfc16bkn	1o	v3
+Maison Yoshi	0y22g161z5	37	bf
+NIKU-YOSHI	10om8133oq	o	sw
+Patisserie Yoshi	144g816n1w	1h	ko
+Patisserie Yoshi	144ge16n1i	5i	ko
+Sushi Yoshi	0vxkc0pwvk	3	om
+Sushi Yoshi	0x6se14a9i	3	kw
+Wayobu Yoshi	0db9x0ghh1	1k	xe
+YOSHI	0veud0tthr	5j	mv
+Yoshi	0uxgj0rbdt	7	pj
+Yoshi	0vrml0xf1s	50	fo
+Yoshi	0xjye16baw	50	v3
+cucina yoshi	0whfy10952	w	r5
+osteria YOSHI	0xrd116fxo	w	vj
+やきとりYOSHI	0sfag0m3pa	p	1w
+アンフリュールYOSHI	0y6io161vq	37	bg
+カットスタジオ Yoshi	0v9sy0xhwy	50	fc
+セジュールYOSHI	16art174zi	37	164
+ダイビング&シュノーケリングYOSHI	0a9o50bbw2	2s	wy
+ヘアーショップyOSHi	0vrmo0xf1q	50	fo
+リラクゼーションYoshi	0zi7m16ohm	50	vt
+中國菜yoshi	0dc320ggrn	12	xe
+居酒屋 YOSHI	0wkkc0qsrp	1j	of
+居酒屋 Yoshi	0vlo40vvb9	1j	2l
+炭火焼肉 × Yoshi	0omqo0mxrp	o	1fo
+畠敷yoshi	0vqqc0rl3e	1k	ox
+神保町炒麺YOSHI	0xn2l16cas	n	u6
+美容室YOSHI	0wshn15a11	50	zx
+蔵yoshi	0vm5m12eud	1k	1d6
+Imaoka Yoshiaki Boxing Authority	0uus90qoaq	2s	p7
+Mogami Yoshiaki Historical Museum	134ki17kxp	51	k1
+Yoshiaki Inoue Gallery	0vg7z0x85r	2g	eb
+Yoshiba Building	0xnwu161rw	4b	ur
+Yoshibe Kinshichou	0xn3516gq6	1o	ub
+yoshi carbona ヨシカルボナ	0vhzc0x80q	w	ee
+Yoshicars Instruments	0vlto0xb58	4l	em
+Nigiyakaya Yoshichan	0wd810yqvb	7	xm
+Bar Yoshida	0tr5n0nbtm	1k	128
+Bar Yoshida	0vi2y0x7rm	1k	ee
+Bar Yoshida	134ri18rhq	1k	h4
+CLAIR YOSHIDA	0va9i0xnvf	4b	gs
+Cycle Yoshida	0xk0w16a3a	52	v3
+Enoteca Yoshida	1341h18q66	5j	h3
+Garage Yoshida	0tcbm0myne	59	12q
+Garage Yoshida	0uydg0xshy	59	gj
+HAIRSALON YOSHIDA	0xkg717x7h	50	9y
+Ishigaki Yoshida	0xjz116aq7	7	v3
+Nagoya Yoshida	0wi5x108jt	55	r5
+P2 YOSHIDA	0x3p4162ik	5k	10i
+P5 YOSHIDA	0x3nk162kf	5k	10i
+P7 YOSHIDA	0x3ms162jf	5k	10i
+P8 YOSHIDA	0x3m5162j5	5k	10i
+Pizza Yoshida	0zfvo14rlh	y	16x
+Sawayaka - Yoshida	0vndb13444	1o	1ch
+TSUTAYA Yoshida	11x3214h7u	4k	tk
+YOSHIDA	0vkih0xfs2	1o	ft
+YOSHIDA	0xcar15lo0	27	115
+YOSHIDA	0xfi016b4r	4a	u8
+YOSHIDA	0xl0n164an	50	tz
+YOSHIDA	0xl1y16g2f	52	v0
+YOSHIDA	0xm1x162fh	4g	ur
+YOSHIDA	10k5518rz6	55	13y
+Yoshida	0vlpd12f19	7	1d6
+Yoshida	0wcme14h9a	1o	1cu
+Yoshida	0wi5w108k0	4j	r5
+Yoshida	0wkrr10dd9	5i	rd
+Yoshida	13syj18pc6	55	h9
+Yoshida	1cbyo18i22	54	71
+barber-Yoshida	0uq170u5k5	50	1dt
+biostudy.yoshida	0xzgr16sv8	3u	9w
+ティエラYOSHIDA	134g818q0l	37	h7
+フラワーギャラリーYoshida	0w03i0xp5g	53	13
+ヘアーサロンyoshida	1e6kp1h32z	50	4j
+yoshida_auto	0u7ry0v2uv	59	pz
+Yoshida Animal Clinic	18c8m19t29	3k	1bb
+Yoshida Bakery	0uonl0toww	1f	1dk
+YOSHIDA BAR	0rfqz0mycb	1k	yp
+Yoshida Barber Shop	169q51743d	50	164
+OCHANOMIZU YOSHIDA BUILD.	0xno316cwz	4b	ul
+Yoshida Cafe	0wjnq164gt	1a	zv
+Yoshida Campus Yamaguchi University	0ubfh0okzb	3t	jf
+J.Yoshida Clinic	0xpvd168kx	2h	vi
+Yoshida Coffee Sangubashi	0xlw5167cj	1b	v2
+Yoshida Dental Clinic	18blt19t6v	4n	1bb
+Yoshida Dental Office	0w5nu0xfdw	4n	v
+Minami-Yoshida Elementary School	0x337162dx	43	10k
+Yoshida Farm	1dvo81bz6x	5a	5f
+Yoshida Fish Farms	0xhrq15k97	35	u3
+YOSHIDA FLAT	0wax00xa8g	4b	1d
+Yoshida Flower park	0vo4x134wo	3g	1ch
+Yoshida Gas Station Atsugi Inter SS	0x1ic15hza	2e	100
+Yoshidagata Clinic	0vnri117gj	2h	sp
+Yoshida Gohan	0xkrm16dg0	1p	u0
+Yoshida Hamono	0sfl00lqjr	47	20
+Yoshida house	0xjh4169k3	5j	v2
+Yoshida Institute of Japanese Language	0xodb169go	41	um
+Yoshida International House	0w7660xti9	21	18
+Yoshida-juku	0vnep119sk	1o	sp
+Shungyosai Yoshida Kawaramachi Honten	0vhjc0x8fe	7	eb
+Yoshida Koriyama Castle Old Site	0vg7z0r8al	57	p5
+Yoshida Leather Works	1d40y1dueu	4a	5q
+Yoshida Life	168zk19bin	4a	o0
+Yoshida Liquor Store	0zsge10x6h	5i	iv
+Yoshida Machi Lily	0x3t6162vz	1k	10i
+Yoshida-meichaen	0vx5o0xtvx	1e	1j
+Yoshida Motors	0si9z0qwzu	59	qn
+yoshida no ie	0xnkv16b4a	7	um
+Yoshida Otorhinolaryngology Clinic	0ycyu177mk	2h	17k
+Yoshida Park	0vnds136vh	3g	1d0
+Yoshida Pharmacy	0xomv16kml	2y	vf
+yoshida pottery	0vkoh0wtch	28	3i
+Minoshima Yoshida Shaker	0t3u40mbtb	1p	138
+Yoshida Shoten	0vn070xa0t	55	e0
+Yoshida Shrine	0w7b30xtyz	3o	18
+New & Yoshida Suit	0xkzx16c2d	55	v3
+Yoshida Sushi	0xn52168dh	3	um
+Yoshida Sushi	0ydas178bz	3	17k
+Yoshidatenmangu	0z2h217wg0	2a	17y
+Yoshida Tokyo Honten	0xlob1669i	55	v2
+Yoshida Trail 6th Station	0wz4y146k3	45	kw
+Yoshida Trail Mt Fuji	0vgr20x74e	45	et
+Yoshida Village	0z3f916ob1	23	vo
+Kankyo Yoshidaya	0w5r70xuiz	7	18
+Ryokan Yoshidaya	0s2ic0led2	1s	23
+Yoshidaya	0s2ai0le2y	50	23
+Yoshidaya	17yih19xt9	l	1bh
+YOSHIDAYA Bespoke Tailor	0xmj3168av	3d	um
+Yoshidaya Ryokan	12xvp17pu9	3z	k1
+Akan Yoshidaya 阿寒吉田屋	1e84y1fnis	28	8k
+Yoshidaミカサ店	0wr3r165n0	28	110
+Yoshida みなとみらい	0x4f1163cq	27	10i
+Yoshida 元町本店	0x3ct1640k	28	10i
+YOSHIDA 大船店	0wwqc15vl4	28	11f
+YOSHIDA 川崎店	0x95p168q6	28	10a
+yoshida 戸塚店	0x07l15vi9	2o	10l
+ジェラートyoshida 新潟駅	12e3e14ut0	1d	t7
+元町YOSHIDA 本店	0x3da1640p	4a	10i
+Mori Yoshida 東京店	0xo7e16583	7	u1
+YOSHIDA 東戸塚店	0x2ln15xc9	4a	10l
+YOSHIDA 橋本店	0xf0c15h1d	4a	116
+元町YOSHIDA 港南台店	0wyem15ylf	4a	10q
+YOSHIDA矯正歯科クリニック	0t4ju0mao7	4n	136
+元町YOSHIDA 立場店	0x1bk15snd	4a	10o
+Yoshida酒専門店	0wjt310a3w	5i	rf
+YOSHIDA 金沢八景店	0wv5x1622q	28	10x
+yoshidome	0ou600mmfv	5h	1gd
+サロンYoshie	0xo5k16brn	50	ul
+ノエビアサロンYoshie	0xoa616c84	50	ul
+Yoshie fishing tackle shop	0yjbc12hsa	2t	19k
+Yoshie Inaba	0wt0v14ngx	55	1co
+ヨシエコレクション	0v7220tbmb	55	mo	YOSHIE 祥円 COLLECTION
+Yoshihachi Sushi Bar	0dk060gniv	3	wn
+Dining Yoshihama	0xmiy164lp	w	ur
+Olaloa Yoshihama	0whe714zf4	1f	113
+Yoshihama Beach,Yugawara	0wgn514yux	4q	113
+Yoshihama Shougakkou	0w0ci10e9i	43	su
+YOSHIHARA	0vglr0tqbr	4b	mv
+YOSHIHARA	0xjf7168uw	5h	v2
+Yoshihara	09j5f08wkj	31	x7
+Yoshihara	0w6og0xr2g	1b	10
+Yoshihara Construction 吉原建設	10av311hx6	4b	it
+Yoshiharu	0w62i0xqye	7	12
+Yoshihashi Sukiyaky	0xlop16ald	5j	v3
+Bistro Yoshihiko	0dbwz0gglv	11	xe
+Hairsalon Yoshihiro	0u72d0v4cw	50	pz
+yoshihito’s	0xlj816eaj	3z	u0
+Yoshii BUILDING	0uujl0qpev	3n	p7
+Boutique Yoshii Flowers	0xqma16asu	28	vi
+YoshiiGiko	0uu0u0s0ii	4f	ow
+ASAKUSA YOSHII hotel	0xotk16f8p	1v	u7
+Gion Yoshi-ima	0w5w30xt4o	4b	19
+Yoshi Ima Ryokan Kyoto	0w5wb0xt4p	1s	19
+Yoshijima Traditional House	0ylvr10znr	57	ml
+patisserie yoshika	0t2w40mcgh	2c	137
+YOSHIKAI bldg	0xsjd16abn	4b	u5
+YOSHIKAMI 南砂店	0xkps16ii5	5j	v0
+Frogdrive Yoshikawa	0y24t16l7a	59	c1
+Patisserie Yoshikawa	0xfxt168vk	1h	u8
+Teppanyaki Yoshikawa	0w5r10xtab	5j	19
+YOSHIKAWA	0xfsv15z8a	50	109
+Yoshikawa	0v8df0x61r	1o	e6
+Yoshikawa	0vl7z0x6va	50	ep
+Yoshikawa	0y1wq16j7g	57	c1
+Yoshikawa	0y25z16iyz	57	c1
+ミートパビリオンYoshikawa	1fkkt1ef5s	o	8j
+ミートパビリオンYoshikawa	1g6uw1e1p4	4a	7v
+Yoshikawa architecture / 吉川建築	1260i151a9	3d	tc
+Nfractal Yoshikawabiminami Hair Salon	0y0bi16k5p	50	c1
+yoshikawa campsite	0vx2s12j7d	2f	1cp
+Yoshikawa Hair Salon	0vl7t0x6v8	50	ep
+Tempura Yoshikawa (iK)	0w67a0xsfk	5j	12
+Yoshikawa Intergolf Club MECHA	0vx2f0wdt4	2l	2e
+首都大学東京 吉川研究室 / Yoshikawa Laboratory	0xgzb15j5k	3t	u3
+Yoshikawa Minami Senior High School	0y0qi16kt3	3t	c1
+Yoshikawa Park	0yotk12hpm	3g	1ab
+Yoshikawa Ryokan	1gotv1d7v1	1s	8p
+Yoshikawa RYU-RYU Rezzo	0vx2j0wdt3	w	2e
+Yoshikawaya	0wfv11075c	7	rh
+Yoshikawaya	128so17sy9	1s	15b
+Yoshikazu Hirai Lab	0w42n0xlmz	3t	1a
+YOSHIKEI	0xc9u15w6m	3d	10y
+Kitchen YOSHIKI	0uvut0qotv	7	pe
+Yoshikien Garden	0vh4v0xxy8	57	gb
+Yoshiki Fuji	0zg1417qnx	1o	17t
+Yoshiki Muramasa Tattoo Studio	0v2040x1sh	50	fi
+Yoshikin	0xkfv16awc	4a	v3
+Yoshiko	1dego19qtn	50	6a
+cafe yoshiko	0w5m50xsuq	1a	11
+YOSHIKO B	0xgu415ysv	4b	108
+Yoshiko House	0veuv0tvau	7	mu
+城崎温泉 Yoshiko’s Bar	0xhow0vqk1	1k	3l
+Yoshikou	0vi200x804	7	ee
+Sarada Yoshiko Yoga	0x5ob15yeo	2p	10j
+Yoshikoベリーダンススタジオ	0tq1v0nbiq	2s	128
+yoshiko歯科クリニック	0w6sd0xso1	4n	10
+Yoshikubo Sake Brewery	0z2su17xex	1m	17y
+Yoshikuni Inari Shrine	0vsp20vgyf	57	2r
+AU Shop Yoshikura	120vp17tio	3y	15b
+Yoshikura	0yus715cr8	7	16l
+Yoshi Laboratory	0viu90x7sy	7	ee
+Yoshima-broen	0utzx0tm18	4m	1dk
+YOSHIMARU	0ztac10yao	18	iv
+リゾートYoshimasaよしまさ	0v2fc0tw8k	1v	n4
+Yoshimatsu Dental Clinic	0xl0i16bud	4n	v3
+Cafe Yoshimi	1dfmq19rfz	1a	6a
+RISTORANTE YOSHIMI	0z13317wtd	w	17y
+YOSHIMI	0df9d0gi17	5j	x4
+YOSHIMI	1deu619s11	1o	6a
+シャンブルYOSHIMI	0vihg120wy	37	1cv
+メゾンYOSHIMI	0u5uh0ndce	37	j9
+ローストビーフ YOSHIMI	0vulj0wk77	o	38
+ローストビーフ YOSHIMI	1d8ha1a0pl	7	4n
+ローストビーフYOSHIMI	0xzra15wcd	1o	c7
+Yoshimi Arts	0vhg50x7rx	2g	et
+ローストビーフYoshimi atふかや花園プレミアムアウトレット	0yksv159eb	o	cu
+Yoshimi Beauty Okamoto Numazu	0wgle14fld	50	1cu
+YOSHIMI Beauty OKAMOTO 富士宮店	0wnhu13wc6	50	1ci
+Yoshimi・Bluesky	0t57k0me57	1o	138
+Sushi Yoshimi fukuoka Shi JPN	0t4j80mapb	3	136
+Yoshimi Hair Salon	1ekf01azqh	50	7d
+ローストビーフ Yoshimi Hokkaido	0x4k0162tr	q	10v
+Yoshimi Hyakuana	0ydlo15mkl	57	c2
+Yoshimi Kitchen	1df7j19rm3	1o	6a
+Yoshimi Nagoya Paruko Store	0wi0q108ls	7	r5
+Ayabe Yoshimizu	0wxil0x3m3	21	1q
+ローストビーフYOSHIMI イオンモール豊川店	0vs0f116sj	o	sm
+YOSHIMIサイクル	0vgiz0xcfr	52	el
+洋食 YOSHIMI 北海道	0xvxa15jeg	v	bx
+ローストビーフ YOSHIMI 札幌パルコ店	1df8219rmb	1o	6a
+Bar Yoshimoto	0vhv20xq4c	1k	gb
+Fabbrica Yoshimoto	0xkaw16c3t	4a	v3
+YOSHIMOTO	0vhwz0x92k	5j	ee
+Yoshimoto Coffee	0dmz40gqpv	1b	x3
+Yoshimoto Coffee	0dnhq0gquf	1b	x3
+YOSHIMOTO ROPPONGI THEATER	0xkmb16al4	3i	v3
+Yoshimoto Tattoo	0utz80qpj9	50	p7
+Yoshimune	0ui2k0wk07	1k	au
+Arashiyama Yoshimura	0w6ge0xlnw	1o	16
+Direx Yoshimura	0pjcy0ojmp	2w	i7
+Hairs Yoshimura	0vgyy0xv4w	50	gb
+Spaghetteria Yoshimura	0zip50zp3y	w	zu
+YOSHIMURA	0xn2d16fzm	50	ub
+Yoshimura	0y6h90yow1	55	11x
+cafe yoshimura	0rnry0mx8a	1a	yq
+cottage Yoshimura	0x84v1484x	23	ky
+ウエストリバーガレージ Yoshimura	0vraf0x0l1	4a	2w
+ディアコート Yoshimura	0vhlm0xxh9	37	gb
+YOSHIMURA BUILD.	0w5ld0xs66	3n	11
+Yoshimura Cottage	0x84v1484z	3z	ky
+Yoshimura Dance Center	0u18p0pfr5	2s	j8
+Yoshimura Japan Co.,Ltd.	0xaql15fv6	59	10g
+Rick Yoshimura's Ringside Fitness Gym	0xn9815hqn	2s	uq
+YOSHIMURA Style.	0vont0x9v5	2p	e0
+Yoshimuraya	0stpc0ld9q	7	1y
+YOSHIMURA 川越駅前店	0y3h715rg8	1o	cd
+GALLERY YOSHINAGA	0xoao16c6l	2c	ul
+Kameya Yoshinaga	0w5p50xria	7	11
+Yoshinaga Syubyouen	0vnuz134ij	28	1ch
+Sanpatsuya Yoshinami	0vhqi0wkza	50	36
+Nissan Yoshinari	137g818mm1	59	h7
+Yoshinkan Aikido Mugenjuku	0w6cs0xs38	4h	12
+Yoshinkan Aikido Ryu	0xk8g16nw9	4h	a0
+CLEANING YOSHINO	0xg0b1628a	2i	10c
+Cafe Yoshino	0wir9106ws	1a	r7
+Steak Yoshino	0xn1e16cfp	q	u6
+Steak Yoshino	101gk168t8	q	vw
+Tateru Yoshino	0xl5l16d6x	5j	u0
+Tateru Yoshino	1cu2h1agk4	1v	4r
+YOSHINO	0vcg60x6pp	5i	ec
+Yoshino	0v5p50x9ne	w	e7
+Yoshino	0w2xu10qjh	7	rr
+Yoshino	0xkeh169s5	1a	v3
+ら・yoshino	132dw18t8m	n	h6
+オサカナヤYoshino	0xo8u16c3i	7	ul
+床屋さんYOSHINO	0xtj714ory	50	kr
+ロイヤルパレスYOSHINO A	0y72i1617d	37	bg
+ロイヤルパレスYOSHINO B	0y72m1617z	37	bg
+Yoshino Bar	0wijx107wj	1k	r5
+Tsuruya Yoshinobu	0xmcv16dsj	2c	u0
+Tsuruya Yoshinobu Kyoto Main Store	0w7qp0xr8i	7	10
+YOSHINO BURGER	0oxge0mnlh	z	1gd
+Yoshino CAFE	0wysb0yva2	2c	xx
+Yoshino Cedar House	0uup50xzs2	3h	g5
+Shun Yoshino Ceramic Studio	0uor30saqt	2g	p6
+Shun Yoshino Ceramic Studio	0uqz50s8lb	2g	p6
+RELIA yoshinocho II	0x2kj161qb	37	10k
+Yoshi no Chō Hamamatsuchō	0xk6h16cfv	18	v3
+Yoshino Clinic	0vuvy0zg06	42	r
+Yoshinodani Dam	0yvog0zrks	57	zn
+Tomohiko Yoshino Gallery	0xlm516dll	2g	u0
+Yoshinogari Historical Park	0sk2s0m9lv	3g	1x
+Yoshinogari site	0sk5w0m98g	57	2a
+Solato Yoshinogari SS	0sk4r0m5hj	2e	1w
+Yoshino Gateway	0uupe0xz4k	2a	g5
+Sushiro Yoshinogawa	0u5je0ur9z	3	px
+yoshinogawa.ramen.toka	0u6f80v8pf	n	pz
+Cafe Yoshino Hojin	0wc7y104av	1a	rg
+Yoshinoike Onsen	0x70r14b87	57	kw
+Yoshinoike Onsen	0x7ne147ef	57	ky
+Yoshinokawa Sakagura	0xlhw16cw5	1o	u6
+Yoshino Mikumari Jinja	0urk30y0rt	3o	g5
+YOSHINO MOTORS	0wybw16oca	4b	9s
+Yoshino Mountain	0urqz0y0l2	45	g5
+Yoshino Park	0ov280mm1k	3g	1gd
+Yoshino Park	0oxis0mpcw	3g	1gd
+Patisserie Yoshinori Asami	0xpzk16av5	1h	vi
+Yoshinori Coffee	1eu1u1c6dn	1b	6k
+Yoshinori Coffee	1exp21bx72	5j	65
+yoshinori coffee キトウシの森店	1euyw1cav6	1b	6k
+Yoshino River	0u6ay0valk	46	pz
+Lawson Yoshino Riverside	0uunq0y0ef	4a	g5
+Yoshino Ryokan	0q6hd0n1yr	1s	y2
+Danken Yoshino Store	0oy2s0mmtv	1f	1gd
+yoshino.su_zan	0vrb8118m8	1f	sm
+Yoshinosushi	0w5zu0xsv3	3	12
+Yoshino Tateyama SS	0w4q916l7b	2e	ai
+Yoshino Tourist Bus Service 吉野観光バス(吉野自動車)	0wa6s0ul9p	3d	n9
+Yoshino Tourist Bus Service 吉野観光バス(吉野自動車)	0wal80um1m	3d	n9
+Yoshino Trading	0vt2910xym	4a	sh
+Yoshinoura Park	0dewr0gpcp	3g	we
+Yoshino Visitors Bureau	0uurv0xzle	4b	g5
+YOSHINOYA	10raa17581	5f	15e
+Yoshinoya	0vjoq1233y	1o	1cv
+Yoshinoya	0w3sz0xrmx	7	15
+Yoshinoya	0w8r00xrt9	7	14
+Yoshinoya	0wbk6172uh	1s	ak
+Yoshinoya	0xa1n166sc	7	10z
+Yoshinoya	0xk4i15e76	1o	u3
+Yoshinoya	0xkcv167ti	1p	v2
+Yoshinoya	0xmmo168mb	1o	um
+Yoshinoya	0xmx81689a	1p	um
+Yoshinoya	0xvx916848	1o	cb
+Yoshinoya	0xwbp168jy	1o	cb
+Yoshinoya	0zkmm189m0	1o	17v
+Yoshinoya	134pl18r66	7	h7
+Sobadokoro Yoshinoya Aeon Mall Itami	0voml0x290	0	2j
+yoshinoya GINZA	1f0qx1f7px	5h	4q
+Yoshinoya Hirosaki Chuo-dori	185l817w0v	7	1br
+Yoshinoya Kanazawa-Bunko (Route 16)	0wvsc16261	1p	10x
+Yoshinoya Kuroiwa Route 4	11zmw17v7j	7	15b
+Yoshinoyama	0usj80xzt0	57	g5
+吉野山 Yoshinoyama	0utb80xz9z	45	g5
+Yoshinoyama Post Office	0usj80xzt0	3v	g5
+Yoshinoya Menuma Route 407	0ys8d15iof	1o	cw
+Yoshinoya Midosuji-Namba	0vfup0x7zq	7	eb
+Yoshinoya Yaechika Shop	0xlv016di8	7	u0
+Yoshinozushi	0y4xg175wa	1o	18g
+Yoshio Ice Cream	0tydn0t0ds	1d	ql
+CORPO YOSHIOKA	0vrb50xcss	37	fo
+TENNIS CLUB YOSHIOKA	0ykla15kqb	2s	cw
+Yoshioka	0u8yu0utuj	4a	qc
+Yoshioka Butcher Shop	0t2bj0t0g1	7	1eo
+Yoshioka Dance Club	0vgqa0x971	2s	eb
+Yoshioka group	0uk4a0wv2w	4a	aw
+Yoshioka Shokudo	0y4e515rhb	8	cd
+Yoshioka shokudo(吉岡食堂)	1anxr18f4r	8	4h
+Minshuku Yoshiokaya	0xcrm0xy96	1x	11t
+吉野家 (YOSHIONOYA) 蓮田店	0yaq1164mk	4b	d5
+Yoshipan	0x8uy0synw	1f	1ex
+Yoshiro	0xuef16tn5	50	9v
+Yoshiro	0y0y916ucw	50	9w
+Yoshi’s Bake Shop	0xop8168ja	1h	vi
+Yoshi's Cafe	0xs32169kj	2c	u5
+Restaurant Yoshi's High	0xhrj169zc	1o	u8
+Yoshi's House	0vfjn0x7ut	1v	eo
+Sumi Yoshi Shrine	0w0eq0vs6e	4e	2n
+Yoshi’s Passion Halal Curry	0xopl16fip	m	u7
+Yoshi's Pasta	0wjs4141u3	w	1cj
+Yoshi’s place	0xrme167tv	3z	uv
+Yoshi Sushi	0yd3l16aj8	3	cn
+Yoshi Sushi	163nm1b1h1	3	nr
+Yoshitabakery	0z2vn0z89f	1f	zi
+Yoshitada Beauty Salon	0t1fj0mdr2	50	137
+Yoshitaka	0vg250x88a	7	eb
+Yoshitaka Nakayama Memorial Library	0ri3b0mxab	3t	yt
+Sushi Yoshitake	0xl0u16cua	3	u0
+Yoshitake	0wij2108f9	1k	r5
+Yoshitake Bal	0vf7s0xiv7	1o	f9
+YOSHITAKE BLDG.	0vmwj0x7pk	4b	e0
+Yoshitake Mura no Mino Tsue	0v3q20yq5o	3d	l
+yoshiTAKO	0vg780x86y	1k	eb
+Yoshita Liquor Store	131hf18qyf	5i	h3
+YBC - Yoshitani Brothers Customs	0vxm610gh8	59	se
+Yoshitani Glass	0vfyp0x8vb	3x	eb
+Yoshi tattoo nagoya	0wic31097s	50	r5
+Yoshi Tokei	1df5g19rvw	3d	6a
+YOSHITOMI	0sez80m2om	4a	1w
+YOSHITOMIサイクル	0vfqr0x4qr	52	eq
+Yoshitsuneno Funakakushi	10vn20zr3w	57	zk
+Yoshitune	0v0pg0t55v	2c	n2
+Yoshiume Cafe and Deli	0xmb116eew	1a	u0
+YOSHIWADA BLDG.	0xk8t16cep	4b	v3
+SpaceBar Yoshiwara	0whxz1423f	1k	1cj
+Yoshiwara Catholic Church	0whu4141zr	4e	1cj
+Tsubohachi, Yoshiwara Chuo	0whyj141qe	7	1cj
+Yoshiwara-juku	0whxz141yn	1o	1cj
+Yoshiwaranoson Park 吉原農村公園	10bjx11h40	3g	it
+Yoshiwara O-Mon	0xpbp16fm3	31	u7
+BAR yoshiya	0vs2p0vh5z	1k	2r
+BAR yoshiya	0vsdx0vhc7	1k	2r
+YOSHIYA	0x5cx0vo0s	50	3l
+Yoshiya	0xat215dtl	1o	10g
+義家 Yoshiya	0zbol12vu8	1o	19d
+YAA Yoshiya Abe Architects	1328218qmb	3d	h3
+Yoshi Yakikuri	0w5ll0xt19	1a	19
+Royal Yoshiyama	0uthi0qlgw	37	pe
+YOSHIYA SainE	0xnd916a1g	2u	um
+Yoshiya Saine Kagurazaka	0xnn616axf	5i	um
+ヨガスペースyoshi yoga	0wa9t0tz9b	2p	n1
+慶慶 YOSHI YOSHI	0xmry16e7k	12	u0
+yoshiyuki	1d4l31dq8a	w	5n
+Yoshizaki Shokudo	1c5t118pqi	8	4b
+YOSHIZANE	0xk6g16c6p	7	v3
+Yoshizane's house	0ykqd10xuh	57	ml
+YOSHIZAWA Inc.PREMIUM 横浜桜木町店	0x4j1162qu	50	10v
+YOSHIZAWA Inc. PREMIUM 築地店	0xkwl16dzh	50	u0
+Yoshizawa Ironworks Co., Ltd	0xpa4144yl	47	l6
+YOSHIZAWA-KOHBUNDO CO., LTD.	0xngt16ett	3n	u7
+Shop Yoshizo	0gq5m0j9hz	5i	1fw
+YOSHIZO	0xpsb159uy	w	tw
+Yoshizo	0xkum15q03	12	uj
+薪釜屋YOSHIZO・Cafe	0xv1k153s8	1a	vl
+Sunny Yoshizuka Ekimae	0t5xq0mc9n	5i	138
+Kizuki Yoshizuka Honten	0t5y10mcaq	2p	138
+Yoshizuka Unagiya. EEL	0t4t60mb5u	5j	138
+CAFE YOSHIZUMI	0x35w1623d	1a	10k
+YOSHIケアサービス	0vl2b0x0lc	3c	2v
+Gymland Yoshi【ジムランドヨシ】富田林市体操教室	0v4t10xfwq	2s	f2
+sempre.yoshi センプレ プント ヨシ	0vnlx12mui	w	1cp
+ペットサロンyoshiつね	0zpkr16ry4	35	vm
+東京Yoshiつね	0zkf716plk	50	vt
+Yoshiつねガーデン	0zhvh16nsa	50	vt
+Yoshiつね勝山店	0zpks16rx7	50	vm
+Yoshiつね 平成通り店	0zf1s16p3y	50	vt
+中華そばyoshiファイナル	0xn2m16cam	n	u6
+YOSHI丸	0xntr1632z	o	ur
+炭火串焼きyoshi坊	0vg500whsw	1k	37
+Yoshi幸	0wd2l0yq12	1k	xm
+Yoshi美容室	0xyat16rvf	50	9w
+yoshi-魚-tei	0wcqz14vsh	7	1d1
+元気Yoshi麻辣烫	0wp6q10db4	18	s0
+39 YOSHOKU	0xmus16ecx	1o	u0
+Issen Yoshoku	0w5pw0xt2b	7	19
+Yoshoku 1952 BOSTON	0vg3o0x88n	7	eb
+Yoshoku & CAFE BUCATI	0z3bb13a06	1a	1a8
+yoshokudoミナトヤ	0dev00gj8w	8	x4
+Yoshoku Kuchibue	0xjem1683q	7	v2
+Yoshoku Matsushita	0vgaf0x8bt	3	eb
+Yo-shoku OKADA	0x2ph0zmn2	7	ls
+Yoshoku Shokudo Kozy's Kitchen	0x2g90ug5x	8	1f8
+Japanese Yoshoku TARO	0xk3816akl	7	v3
+Yoshokuya Fujiya	0vgx20x8zw	7	eb
+Yo-shokuya Nishida	0wpn510isj	1o	s0
+Yoshokuya Perori	0w5xp10g16	1o	r1
+YOSHUホール	0vgf00x8rg	3o	eb
+Musicspace Yoshy	0w5pv0xtay	3i	19
+Cucina YOSI	0xi4i1646w	w	tz
+yosihikotakamura solo salon	0xjfw167t3	50	v7
+YOSIMIヘアーエステ	0w6da0y8cl	50	xt
+珈琲 Yosio	0rbaq0l6bt	1b	190
+yosiusi.kagurazakadori	0xnk216b0r	1o	um
+MO:GLA Yo-So	0vf1e0tumx	3i	mv
+Mo:gla Yo-So	0vfc70tuga	3i	mv
+Yoso	0xnhw15yxu	4a	uy
+gallery YOSO	0vj890x8cc	2g	ee
+他所 YOSO	0xnhx15yxv	28	uy
+ゲストハウス YoSoBe	0ut9t159ui	1y	un
+博多十番yoso-ichi	0t41u0m9xs	1o	136
+Yosora-no-Jingisukan	1df0219rir	5j	6a
+Trattoria YOSORO	0viwe0wn0c	w	3b
+Yoso wa Yoso Uchi wa Uchi	0u5dg0v6js	1a	pz
+PWCマリンショップYosshy	0t0lx0sw07	2s	1eo
+エヴォリューション yossy	0d9bc0gf07	59	xe
+yossy's fish & chips	0xng915xaw	1o	ty
+Yossy's Motorcycles	0vv1b11e8y	59	sm
+Yossy亭	0xbjw15t95	1o	10y
+Yostar OFFICIAL SHOP	0xnae16drc	28	u6
+Yo-Yo Store Rewind	0xkn616869	27	v2
+Yosueezebar	0vel50x9ay	1k	eh
+YOSUGA	0veul0xaye	3h	er
+Yosuga	0vf6w0tuc3	1a	mv
+Yosuga Cafe	12zpj17i4n	1a	k1
+YOSUGA CAFE SPACE	0vb640x8yl	1a	ed
+Yosuga Coffee	0wia610c2n	1b	r9
+YOSUGA OKAYAMA eスポーツ コミュニティースペース	0vfp90tu75	3d	mv
+Yosuga Shop	0vkgs0x62s	3d	ep
+Yosuko	0x7vs166mn	1o	10z
+Yosuky's Gym	0xn4115m17	2p	vb
+YOSUL	0xnh11684j	14	um
+yosyokusakaba_g10	0xjfb16bo0	1k	v3
+Y.O.S.ギター工房	0vpvf131ue	4h	1cl
+cafe yotacco	0yguz149cd	1a	16c
+Netto Yotamichinoku U-Max Hirosaki Ten	185kj17yzk	59	1br
+Yotan ヨガと健康	0xkk6160te	2p	tz
+Yota-OHANAJAYA- よたお花茶屋	0xqz216iq8	1c	vf
+Kappou Yotaro	0zwfr16177	7	vw
+Yotaro	0ugt80z10p	1k	o
+ショッピングセンターYo-Tashi	1155k18mln	2o	14n
+YOTCH 小屋(よっちごや)	0xrqt163ge	47	vc
+yote	0wuzp15lwe	50	11b
+yoteco	0ul050tk8x	4a	1dh
+まちぴあyoteco	0x7sw11ip7	4c	li
+Yotei 1	1czpm18e1k	3z	4e
+Yotei Brewing	1cu9318f4x	1m	3t
+YOTEI CAMP FLATBASE NISEKO	1d31v18iox	2f	4e
+Mt Yotei-Zan	1cxmi18kw5	45	7l
+YOTEL Tokyo Ginza	0xkav16bqn	1v	v3
+YOTEL Tokyo Ginza, Select by Hilton	0xkuy16csm	1v	v3
+Yoto Plum Trees	0z36i17tsl	57	17y
+Yoto Tonkotsu YOTON	0zgot16q73	7	vt
+yotsu	0vkj50wwv7	1f	3j
+428 (Yotsuba)	0w02a0vshn	7	2n
+Yotsuba	0t4ao0m9yu	4a	136
+Yotsuba	135d918qbu	7	h7
+Yotsuba Bakery	12t1518q1y	1f	hm
+Yotsuba Bakery Breadys	0ukjl0wxkg	1f	ba
+Yotsuba Curry Hommachi	0vgu30x7x0	m	eb
+yotsubagelato	0top90mx9d	1d	132
+Yotsubako	0xc4o15yqf	2o	10w
+ESRISE YOTSUBASHI	0vhas0x7p9	4b	et
+Yotsubashi Grocers	0vgdt0x7s1	1o	et
+Yotsuba Tea(自由が丘)	0xgbm165gj	1a	v7
+Yotsudaishi	0v0jb0xcn2	40	fe
+Tokyo Yotsugi Language Academy 東京四木教育学院	0xn5t16dcc	41	u6
+Yotsugi Park	0xq0716ikk	3g	vf
+OK Yotsugi Store	0xqcv16i7t	5i	vf
+ASFiT Yotsugi Tateshi Store	0xq1d16iyh	2p	vf
+Yotsugoya	1651a176dt	3i	164
+Yotsuhashi LM Studio	0vga10x7rp	3d	et
+au Shop Yotsui	0yfki0ysn9	3y	11r
+Musee Yotsuike Dai 2 Parking Lot	0vlgr11zvw	5k	1cv
+Yotsukado よつかど	10ai811mwa	50	iy
+Itoyokado Yotsukaido	0xkyh177wn	4w	9f
+Yotsukaido City Hall	0xl3017860	4c	9f
+Lish Yotsukaido Store	0xldo177ra	50	9f
+AOKI Yotsukaidoten	0xkfi178mh	55	9f
+Yotsukaido Tokushukai Medical Center	0xhxi179n0	2h	9b
+BATHE YOTSUME BREWERY	0xo1d16gx9	1m	ub
+HairSalon Yotsumoto	0p3k40mqma	50	1ft
+BLUE SQUARE YOTSUYA	0xmg1169u2	3i	um
+CAVANA+ YOTSUYA	0xmi1169ig	37	um
+Dipmahal Yotsuya	0xmiy169qw	17	um
+EXCINA YOTSUYA	0xmhg169d6	4b	um
+The Terrace Yotsuya	0xmla169gr	57	um
+Tokyu Stay Yotsuya	0xmdl16a4n	3z	um
+URBAN Golf24 Yotsuya	0xmdk16a8s	2l	um
+ZOO Yotsuya	0xmh5169xy	35	um
+atré Yotsuya	0xmcm16ady	2o	um
+Yotsuya 213 Building	0xmdi16a4b	3z	um
+Karaoke Manekineko Yotsuya 3chome Store	0xmfl169m5	3i	um
+Sophia University Yotsuya Campus	0xm8i16ak8	3t	u6
+Yotsuya MAR	0xmgh16a1o	w	um
+Yotsuyama Temple Kumamoto Japan	0rv4n0mckg	57	z4
+Orikkusukashea Yotsuya Sanchome Ekimae	0xmew169kg	2v	um
+YOTSUYA SANWA	0xmew16a5c	4b	um
+HUB Yotsuya Shinmichi Station	0xme516a9i	1k	um
+Yotsuya Shinsei Church	0xm7g16a6t	4e	um
+Junon Yotsuya Store	0xmaf16a8y	50	um
+Clinic Yotsuya Yui	0xmp316aez	2h	um
+Hidakaya Yotsuya 日高屋 四ツ谷店	0xmh016ac8	n	um
+ごはんやYottaro	0ut5i0wrb0	5j	fh
+YOTTE	0sgis0onk7	3z	di
+Yotte	0vqrp0xi9u	55	fb
+Yotte	0wcrd14vou	1k	1d1
+Yotte	0x8jr0swwe	1a	1ex
+日がわりおやつYotte	0x9nz15qa3	1f	v6
+Yotteba	1357e18qgj	1j	h7
+Yotteco coffee	0vhf90x7fl	1b	et
+Yotteco Coffee ToGo	0vhf50x7fk	5i	et
+横手市こども・若者相談窓口	15e3q182je	3w	15z	Yotte・Cotto(よって・こっと)
+Yotteco(寄居駅南口駅前拠点施設)	0yjln1553k	3d	c6
+Yakiniku Yotteittei	0ywkt15j1r	o	16l
+Yottekiya	1d35d18h73	5j	4e
+Cafebar Yotteko	0vjdd0wnqg	1a	3b
+Yottekoya	0xhw016dxs	1o	v3
+Yotteko 銘酒 日本酒Bar酔ってこ	0xmxo168f5	1k	um
+油津Yotten(よってん)	0ou3d0ofic	3h	id
+Yotteria GAKU	0xm7t16d0i	w	u6
+Yotteria GAKU Terrazza	0xkvr16b5q	w	v3
+Yotteria Gluee	0vgkc0x7ui	w	eb
+yotte∴ uesd clothing store	0vqrq0xi9w	55	fb
+YOT-TOKO	0xuy215t0q	3n	ch
+リラクゼーションサロンyotubaよつば	0w9oa0u0si	4h	n1
+YOTUBO - 四坪 -	0t4bp0ma2u	1k	136
+Yotuya 9	0xmcy16a5o	1k	um
+& You	0xjyj1602g	3k	tz
+&you	0xm3l16ktn	50	uz
++YOU	0slyg0mov4	1a	124
+After You	0xk46167tu	1o	v2
+Amida You	0wrh217dgb	2g	9h
+And You	0rfu10mymw	55	yp
+And You	0rg550myhd	55	yp
+And You	0xs1n17hs9	1o	9p
+And you	0xksn16ne7	50	a0
+Another You	0wifn107ll	1k	r5
+Aquastyle You	0v1370x56d	35	e1
+BAR YOU	0xtl5169nv	1k	u5
+BB you	0vb8t0x78e	1j	ec
+Be・you	0w5hq0xpqu	50	16
+EstheticSalon you	0paoi0nuvf	50	im
+FOR・YOU	0vmtq0x49q	50	fq
+Fancy You	0xuny16qkd	1a	9v
+For You	0u6kn0v7jg	3c	pz
+For You	0vg9j0x7ns	2c	et
+For You	0w0rt0xpxi	1a	13
+For You	0wcbz10kw8	7	qz
+For You	0wgas104fd	50	r6
+For You	0xlgt16awq	50	v3
+For You	0xnxs16dwh	4j	u7
+For you	0xcuz0v0ue	2d	2z
+HO-YOU	0x9vd15tf5	1k	10u
+HairMakeStudio・YOU	0vo8z0t45n	50	nf
+HairSalon・YOU	0yp5i15fym	50	cw
+Hama-You	1dezk19rrx	1k	6a
+Karaoke Club You	0t5td0tc17	3i	1em
+Keep You	0vhtf0wkzq	4a	36
+Lodge YOU	10hx714cnc	3z	t3
+Marin & You	0xyxs168bm	2s	cb
+Meat You	0y9kl176p6	w	181
+Merry You	0virl1207z	3i	1cv
+Only you	0y1tg16ego	1k	d9
+Only‐You	0v2950zt3b	1o	2
+Peace you	0sje50ng01	50	do
+Pet & You	0xgwl165sj	35	v7
+Pho You	0xng615xcs	16	ty
+Princess You	0pzs70ook8	50	ir
+See You	0vztu0xsio	2c	13
+So You	0wea6109yg	4s	ri
+Studio You	0vmjc0x9rl	3d	e0
+Thank You	0u5br0v6lj	1k	pz
+Thank You.	0vg7r0x7of	50	et
+Thank you	0ulry0u9br	7	1df
+Want You	1356p18qdz	3i	h7
+With You	0vgwv0x4xs	37	en
+With You	117uz13tol	3o	th
+With.You	0w5fk0xtf9	1a	19
+Wiz You	1derj19rm8	3i	6a
+Wonder・You	16mh816ue2	50	161
+W→You	0vhy80wk3b	1k	36
+YOU	0u5es0uszh	50	px
+YOU	0vfzi0ttfl	50	mv
+YOU	0vuhk0xflf	50	fv
+YOU	0xeu515gdn	50	116
+YOU	0xnej169qc	50	um
+YOU	0xq8e163ac	5i	vc
+YOU	0xtgf16ec4	50	vj
+YOU	135gi18q41	1a	h7
+YOU	13iea19oat	50	hx
+You	0v5jb0xooo	50	gx
+You	0wdgr0yp9f	50	xm
+You	0x7n815ol9	2c	102
+You	0xo7k15il6	50	uq
+You	0xoj016f0a	50	u7
+You	0xq9115o2j	5e	ut
+You	0y07z170w2	50	9q
+You	10k3n18ry8	1k	13y
+You &	0w8ru14wc8	8	1d1
+bless you	0vg7e0x7n2	50	et
+for you	0woo610067	55	sf
+for you	0zn0w12xur	2i	1at
+if You	0w6l00xp5f	50	16
+see you	0vhb40xvua	4a	gb
+with you	0x39515iky	3d	100
+you	0vrk911ax2	5e	sm
+you	0wykv17gtj	50	af
+you	0xl4e1608u	5e	tz
+あとりえYou	1dd8719qpg	1i	6a
+びたみんYOU	0uuv00qokz	7	p7
+ふろーりすとYou	0vr6v0xjps	53	fb
+アトリエYOU	0w5260xomx	55	16
+アルカディアYOU	1366f18i47	37	h7
+エクセルYOU	0ya8e15yvc	37	bt
+エステYOU	0xura16aim	50	cb
+エレガンスYOU	0otzp0oft0	55	id
+オーガニックステーションYOU	0q4ud0n7c0	4c	z8
+カットインYou	134bg18t95	50	h4
+カットスタジオYOU	0xhpc14yxq	50	kp
+カットスタジオYou	13hay17j5v	50	kb
+カットスタジオyou	0ogyg0m58g	50	1fi
+カットハウスYOU	0vf3v0tuwd	50	mv
+カフェyou	1cx3i1aear	1a	4r
+カラオケYOU	0tfrm0wyuu	2d	b7
+カラオケバーYOU	0w32213eu6	2d	1dc
+キッチンyou	0rfx00myah	7	yp
+ケアプランyou	0xc1415jwk	3c	114
+コインランドリー YOU	0w4l70xsg6	2i	11
+コーヒーショップ YOU	133z818r7s	2c	h7
+コーポYOU	0xisn165ua	4b	tz
+コーポYou	131p518pay	37	h3
+サロンyou	10cmb16yc8	5e	w5
+サロンドYOU	0ztby10sni	50	iv
+サロン・ド・YOU	0xdqs16950	50	ue
+サロン・ド・you	0xob5162ej	50	ur
+サンタドリームYOU	1brt91dyyx	1k	5s
+シャーメゾンYOU	137vn18nfi	37	h7
+シャーメゾンYOU	13cyu18sek	37	hk
+ショップYOU	0vkh60wx0p	2w	3j
+ショップYOU	0y6iz16d74	38	ck
+スクラッチベーカリーYou	0vhba0w3si	m	3c
+スナック You	0x5x115ppl	1l	102
+スナック for you	1df0h19roy	3i	6a
+スナック you	12t1318q4v	5e	hm
+スナックYOU	0zki6189oj	1l	17v
+ダイニングバーyou	0x3v716396	1k	10i
+ナイトイン you	171z6172bp	5e	15m
+ハイツYOU	137k618s8r	4b	h5
+パーソナルホテル You	0sa3v0lgx0	1v	26
+ビューティサロンYOU	1dic319lg7	50	6i
+ビューティサロン・YOU	0vnf10zfrp	50	l
+ビューティーYOU	1d3fh1dmg0	50	5n
+ビューティーショップYOU	0x8r00u46f	4a	1f8
+ファミリードラッグYou	0slc50kt5c	54	18v
+ファミールYOU	131zz18py9	37	h3
+フレッシュミートyou	0y69d161f0	5i	bg
+プラン YOU	0w25o0xnej	4a	1f
+ヘア・サロンYOU	0yyhn15xf1	50	vp
+ヘアーサロンYOU	16969174ky	50	164
+ヘアーサロンYou	12nnf18pdp	50	h2
+ヘアースタジオ You	13wc119e1a	50	hv
+ヘアースペースYOU	0w6kb0y77i	50	xt
+ヘアーブティックYOU	0vclk0tssa	50	mw
+ヘアーメイクYou	0u0gq0o1lb	50	je
+ペイントショップYOU	1dp8b190ql	28	5i
+ペンションYou	0yikv133t0	3z	1am
+ペンションYou	0yxeq10wa3	22	mj
+ボナールYOU	0xfgz15h3z	37	116
+ミュージックハウスYou	0xa1r16a4u	1o	10a
+メゾンYOU	135rh18rkr	37	h7
+メンズサロンYOU	0x3dw0s00t	4b	oj
+メンバーズYOU	0rfok0my8f	1k	yp
+モードコレクションYOU	0xw4y1687x	50	cb
+ルグランYou	0x5u215nsx	37	102
+レフィナード・you	137mv19311	37	hd
+ワンワンランドYOU	0sesm0m0q0	3k	1w
+名刺広芸&you	0w74x10pe4	1k	sq
+喫茶 YOU	0xkr3163ar	1b	tz
+喫茶YOU	0tyvc0t1f3	1b	ql
+喫茶YOU	0xl2c16dcz	1b	u0
+喫茶YOU	1ih7v1agj6	1b	7t
+喫茶You	0urbb0wn83	2c	fu
+悠YOU	0xadq165j7	7	10z
+愛ランドYOU	1fpv11eu8x	5b	7b
+犬のとこやさんYOU	1eymj1bxzr	3k	65
+美容室 YOU	0v0k40sjl4	50	po
+美容室 YOU	0xet415gco	50	116
+美容室 You	0vjb10xh0o	50	ea
+美容室 You	0xcy91618s	50	10c
+美容室YOU	0x3e10s010	4b	oj
+美容室YOU	0xnhz164z9	50	ur
+美容室YOU	0xtsh15pzy	50	ch
+美容室You	0vfzn0ttfn	50	mv
+美容室You	0w2va0xll5	50	1a
+美容室ゆうyou	1aq9t18hij	50	4h
+花YOU	0vjyl0zc7j	28	l
+花工房you	0ref60myti	28	yp
+花工房you	0rfnn0mvbs	28	yt
+遊 YOU	12auc18u0t	1a	14q
+遊&YOU	0vfl60xcn5	1k	f9
+ユメ you+me	0vgje0wi54	1f	37
+YOU+TAS	0vf7c0tu9f	2x	mv
+you+you 農畜産物市場	0riat0mz68	48	yq
+YOU1	0w8nl13ltf	50	1da
+you2	10cd211mvw	2c	iy
+あーとらんどYOU2	0voeq0x5g1	4a	fq
+シャトレyou2	0darc0ghzt	4b	xe
+YOU2*ゆうゆうパーク 天満町1	0uuq40qo0u	5k	pe
+YOU2*ゆうゆうパーク 鉄砲町1	0uuqm0qpu3	5k	p7
+Only you 2nd	0w6sw0xsrq	5e	10
+You2パーク 十日市2	0uuz60qodf	5k	p7
+You3Auto・タナカ	0v0330wzsu	59	f5
+Youa Cafe	0wcrp14vus	1a	1d1
+ヘアーサロンYouai	0xqnq15fnz	50	v9
+ドーナツショップ YOU AND	0xmoy164dt	1h	ur
+YOUandME	0y0us15tfz	50	bq
+カフェYouandMe	0txif0sgrt	1a	qp
+リラクゼーションルームYouandMe	0rvj10mcl5	4f	12k
+Unville You and Me Hairworks	0vdoz0xbt7	50	er
+You And Village	0vqkk0y48r	1e	1g
+hairhouse−youanecho	0um0i0rb8t	50	p0
+ゆうあん You an ~ちょっと気になる家庭料理~	0w5o20y1di	1o	xh
+HERE! YOU ARE.	0xki6169ho	1a	v3
+You Are Welcome	0xjj51671w	4a	v7
+You Auto	0xsyl15gjg	59	v5
+コワーキングスペース Youba	0vrc90xdke	3d	fo
+You Bakery & Coffee	109r713jec	2c	1ar
+木工房ようび youbi	0wkn10uq5u	3x	nb
+You B’youtei	1czkp18dxy	3z	4e
+Hoku You Cafe	1dk4d19vsi	1a	6f
+To You Cafe 99	0vrcf0xdqe	1a	fo
+FOR YOU cafe&bar フォーユー	0wp0o1670c	1k	110
+YOU CAN	0we1r14i29	52	1cy
+YOU CAN	0wkls13ysq	52	1cj
+YOU CAN	0x4cj15l14	52	111
+YOU CAN	0xkds15gt0	52	u3
+Youcan	0xeq515k5i	52	v6
+Youcan	0xgt513oud	2t	kq
+サイクルショップyoucan三島店	0we6514i7g	2t	1cy
+サイクルショップ You Can 八王子店	0xke215gt6	2t	u3
+YOU CAN 大磯	0wswe15c1c	52	103
+You Can 大磯店	0wsw615c1c	2t	103
+YOU-CAN 小田川商事	0vhem0pbzv	59	oo
+YOU CAN 武蔵村山	0xr3615k6a	52	ux
+YOU CAN 武蔵村山店	0xr3515k6a	2t	ux
+You can 武蔵村山店	0xrnm15jws	2s	ux
+Take You Cars	0xmzf160qc	59	ur
+YouCha	0xkv6168pl	1e	v2
+優茶 YOU CHA	0xkl816k73	2c	uz
+友茶YOUCHA心斎橋店	0vfz70x858	1e	eb
+優茶 You Cha 新小岩店	0xojo16kgw	1p	vf
+YOU Chiropractic	0xv7k15nwd	4f	ch
+有春家 You Chun Jia	0vk0u0xa97	21	ew
+遊倶楽部(Youclub)| 福津市宮地浜のBbq マリンスポーツ サウナ	0tj6i0mfv7	o	13e
+YOU YOU CLUB 下赤塚店	0xt32163xn	4k	uv
+YOU&CO Cafe and Zakka	0w9f70wlwm	1a	2i
+Me&You Coffee	0x9451663d	1b	10z
+YouDoKnow Coffee	0vrm10wzbr	1b	2t
+y/OU donut	0vm3t0wup2	1h	3j
+you EMERALD	0vhb40wjxf	4j	36
+YouEye	0xkd515jfb	4a	up
+You Farm	0spax0rw4t	1d	1eg
+to you Farm	0xk7m16829	1p	v2
+You Farm 春野店	0syl90svia	1d	1eo
+FOR YOU FC新城店	0vxga11jof	1a	ry
+Youfirst	0xn14167x0	3h	um
+FOR YOU flower illumination	0wp0m1670d	28	110
+Youfuku	0xkv8168jg	38	v2
+Youfuku arrival monument	0p3aj0m0e1	3m	1f9
+Youfuku statue	0p66y0m5dj	3m	1f9
+Youfuu Sakaba Brass	0wbmp10e6p	1k	rj
+洋食酒場 you G	0xmqg166bj	v	u1
+Youga	0vmql11y7c	4a	1cv
+see you gallery	0xjfn1690e	2g	v2
+You-got-it Bar | 湯垢離バー	0tn220xrur	1k	b7
+YOUGYM tokyo	0xm6m169kx	2s	um
+YOU・HAIR	0t15t0mb3n	50	137
+You Hair Clinic Salon	146nb191hm	50	hs
+you Hair Salon	0xo0316ibt	50	ub
+YOU HALL	0yzpt14qb3	51	178
+into you HIMEJI Cafe & Bar	0vs9d0vhll	1a	2r
+Tachinomi You Hinata	0vf3y0x7r9	1k	eo
+Thank you Hippopotamus Hostel	0yt2712iah	1y	1ab
+Youhub(ユーハブ)	0vigk0x82g	3y	ee
+Youhub(ユーハブ)	0visd0x7zm	3y	ee
+YOU&I	12eut14tq8	w	t7
+you&i	0x4wo15v5s	50	10m
+アトリエ YOU&I	0vi6o11xrd	2g	1cv
+カーコネクションYou&I	1dh6h19toz	59	6f
+バルーンショップYOU&I	0uks20ws25	4a	aw
+ビューティーサロン YOU&I	0vi6z11xr9	50	1cv
+Youichi	0xhne169ur	o	u8
+You-Ichi Glue	0uv490qonx	1h	p7
+YOU & I 広場	0usgf0qn5x	3g	p7
+You & I 藤が丘店	0wjh110hir	50	rb
+Youjin Miyoshi	0wcdl10ky0	7	qz
+For You Johoku	0w5tv13ego	50	1db
+Youkaen_桜新町	0wzfd179iz	4a	9m
+Youkaen下北沢	0xkbx165jk	4a	tz
+Youkai Bar	0w6es0xshn	1k	12
+Youkaiseki Kinokawa	0s7m80ku13	1o	18j
+遊you Karaoke	0xpuz16il2	5e	vf
+Youka一番	0v22y0zsie	1o	2
+Churatama Youkeijo	0xm8w162e2	5i	ur
+you key cafe	0xr05169ms	1a	u5
+you key hair/ユーキーヘアー	0wi0910cww	50	r9
+ヨークヘアー YouK hair	0vlsr11aj2	28	sp
+ファミリーマンションYOUKI	0vdyd0xbfq	37	er
+Youkihi	0vr8j0vh3e	12	2r
+THANK YOU KITCHEN キコーナ戸塚店	0wy2815sow	1o	10l
+YouK nature	0vlbc11b4w	50	sp
+Now, you know	0t4mn0mahf	55	136
+YOUKO	0w3f413eaz	50	1db
+Youko	0vsgv0vhag	1k	2r
+茶房youko	0yajw12u3q	1a	1an
+Youkobo Art Space	0xor915zvq	2g	ur
+Lucky You Kyoto	0w62v0xsrn	1o	12
+Hairdesign・youla	1c6m318qev	50	4b
+SAY YOU LAB	0xne416cau	3u	u6
+ヘアーファッション You Land	0zerl16ke2	50	vt
+Youlan Gallry	12eil14urn	50	t7
+Wood You Like Company	0xkmh168rb	4a	v2
+you'll	0w5w20xq7w	50	12
+fu-you lumiere	138wm18r78	4b	h5
+in you market	0xphq167pz	5i	vi
+THANK YOU MART	0vei50xvb9	28	g6
+THANK YOU MART	0xpog169mk	2w	vi
+THANK YOU Mart	0uupe0qshb	2w	ph
+Thank You Mart	0df770ghzi	2w	x4
+Thank You Mart	0xnsa15yqx	2w	uy
+thank you mart	0xoem15mdc	28	vb
+thank you mart	0xr1d15jr7	2w	ux
+390 THANK YOU MART イオンモール新居浜店	0twqb0sfr8	2w	qp
+YOU&MATA	0wgyl10b7b	17	re
+You & Me	0w36b0y3mv	2c	xh
+Youme	0tlu50tiha	2s	pr
+Youme	0vxjt0pwy3	2o	om
+you&me	0w87f0xte9	1a	18
+youme	0uoq70u3el	55	1dt
+エステティックサロン You&Me	0vgi20x7uy	50	eb
+シキシマニュージョイスYOU&ME	0vy0110r2a	4a	rr
+フィリピンパブ YOU&ME	0vru410x6e	1k	sh
+中国料理夢 You me	0wian103ib	12	r7
+喫茶 you&me	0w43x0xtne	1b	19
+YOUMECA 別府店	0sh5y0onfa	1a	di
+au shop Youme city	0u0ra0nfoa	3y	j9
+You&Me Craft Beer	0dbgu0ggmp	1k	xe
+you&me curry	0t49o0mb0w	m	136
+Youme International Japan	0x3dh162my	5i	10i
+Youme Land	0uoom0u3ff	2j	1dt
+Nagasaki Youme Mall	0rbhq0l5lx	2o	190
+you me mall	0rk660n3za	3z	z6
+Sushiro youme Mall Chikugo	0sbsz0mj8l	3	13g
+au Shop Youme Mall Shimonoseki	0tyx20ngqe	3y	j9
+Youme Mart Akitsu	0uoqx0rgri	5i	pj
+Youme Mart Shimasaki	0rgc70mwz7	5i	yt
+You Me Saito	0rbhl0l5lx	2o	190
+For you metal works	0xlmh15vo3	3d	ty
+Youme Town Beppu	0sgeo0onx2	4i	di
+au Shop Youme Town Chofu	0u2k10nlv6	3y	j9
+Youme Town Gakuen	0uvss0r90e	2o	pj
+YouMe Town Hakata	0t69y0mbdx	2o	13b
+AU Shop Youme Town Hatsukaichi	0uqym0qft1	3y	pi
+Youme Town Himeji	0vt4a0vfxq	2o	2r
+YouMe Town Hiroshima	0ut9e0qpq6	2o	p9
+au Shop Youme Town Hiroshima	0uta60qppf	3y	p9
+IPPUDO YouMe Town Iizuka	0t7p10mwhf	55	13w
+Youme Town Izumo	0wyjq0rc67	2o	od
+Au Shop Youme Town Kure	0uixs0qwvp	3y	p0
+Youme Town Kure	0uixp0qwuz	2o	p0
+STARBUCKS youme Town Kure Shop	0uixo0qwvo	1b	p0
+Youme Town Kurume	0sjx90ml5j	2o	124
+Youme Town Marugame	0ulcm0tjp5	2o	1dh
+Youme Town Minami-Iwakuni	0uamy0q5jx	2o	jh
+Youme Town Otake	0uiu50q768	2o	p3
+IPPUDO YouMe Town Takamatsu	0uopf0u3ft	8	1dt
+YouMe Town Takamatsu	0uooc0u3e9	28	1dt
+IPPUDO YouMe Town Tokushima	0u9tz0v1zp	1o	q9
+Youme Town Yamaguchi	0ucm50omod	2o	jf
+au Shop Youme Town Yatsushiro	0qsyh0mosl	3y	y3
+youme Town Zao	0v36e0spz2	2o	po
+Youme Town光の森	0rk780n48g	2o	z6
+YOUMEX	0ynzz12hu2	2i	1ab
+You&Meあいの広場	0xidz174ew	3g	97
+Youmeタウン	0t6cl0mbg4	2o	13b
+イズミyou&meタウン山陽店 ホームセンターtime山陽店 駐車場	0vmiz0u1jo	5k	nc
+youmeタウン 高梁店	0vn9w0t7g5	4w	nf
+youmeドラッグ	0u4qb0osmg	2y	jo
+You&Meフリーアナウンサーグループ	0vej30tyec	4a	mu
+You Meマート	0qsyg0morz	5i	y3
+you meマート	0tohw0mzq7	2u	127
+you me マート 九品寺店	0rf2i0myuw	5i	yp
+youmeマート津山店第2駐車場	0w9xy0u0r7	5k	n1
+youmeマート津山店駐車場	0w9xr0u0od	5k	n1
+You Me モール	0tyxe0ngq2	4a	j9
+ダイソー youmeモール下関店	0tz0p0ngmo	2w	j9
+YOU&ME沼津店	0wfaf14gl3	50	1cu
+You&Me 洗車場	0wlbj107ho	59	rk
+YOUME源	0t3z70m74u	55	13a
+youme縁	0vttl134ah	1k	1d5
+you me 食品館	0uszl0ql7s	2u	pe
+You Mobile Shop Hakata Station	0t4al0mc30	3y	138
+You More	0xfyo165jh	1a	tz
+YOUMORE沖縄	0dgqa0gm5i	28	wx
+美容室you‐na	0y0d11689z	50	bm
+You nail	0xzqi15ltq	50	cx
+Younail	0wp6g10dqb	50	s0
+You Net TokorozawaII	0xtt615qco	2n	ch
+You Net Tokorozawa III	0xtvg15q6m	2n	ch
+Hair Young	0xoy41658h	50	u1
+Young	0p4wr0npw1	55	im
+Young	0vli111zmq	2i	1cv
+Young	0xiwn1646b	55	tz
+ヘアーサロンYOUNG	11a43149bt	4b	tr
+メンズヘアーサロンYOUNG	18lbh17upu	50	1be
+Youngbloods	0xnlo15yjp	55	uy
+YOUNG BOWL	0x3kq162nr	2s	10i
+Young Bowl Kashiwa	0xztp16t0w	2s	9w
+YOUNG DRY	0zfmp0zmdb	2i	zt
+Young Dry	0zuyn10cud	2i	j4
+YoungerSong 原宿店	0xl2f168kk	55	v2
+Younger Than Yesterday	0wr48165rj	5j	110
+New young gate	0xo6v15tb9	37	ui
+Younghouse	0su330mqbl	3i	13f
+Young Leaves	0w8j20xpw4	37	14
+CORP・YOUNG・LIVEWAKO	13a2i18rn6	37	h5
+Gumbo young night live	0u44c0payx	3i	jb
+Gumbo young night live	0u4ye0pcpx	3i	jb
+Aoyama Young Oyster	0xkau168qo	4	v2
+ヤングオイスター Young Oyster【オイスターバー】OYSTER BAR	0t4sy0mayo	4	138
+YOUNG TREES COFFEE	0xj9v164k2	1b	tz
+Man Young Yakiniku - Otsuka	0xply16a8u	o	vi
+Younity Fitness Studio	0djq80gly4	2p	wn
+Younity Fitness Studio Okinawa	0djqc0gly5	2s	wn
+YounoMedical	0wy9p15bd9	4a	118
+YounoMedical	0wzcv15hx8	4a	10e
+you no suke	0xl9m168s1	50	v2
+You Note Casual Dining and Bar	0yx4215j0n	w	16l
+Younseul	0vggz0x8nx	14	eb
+You One	134ue18qqh	7	h7
+you‐one ゆめマート九品寺	0rf3q0myw6	50	yp
+YOU Palette 赤沼店	0zt47136th	2o	1at
+麦香房 You Pan	16ai0176h6	1f	164
+遊you PARCO	0vv3g10ja9	50	sj
+YOUPARK	0v8si0tmun	5k	mo
+フィットネススタジオ YOU'phoria	0wijl10asu	2p	r9
+Youpi hair	0xt8t16i31	50	vj
+SAN-YOU-PLUS	0vidx11xvi	3d	1cv
+UENO YOUR	0xnun16dnw	3d	u7
+YOUR	0s9le0m494	50	1w
+YOUR	0wszo100em	55	r0
+YOUR	0xkeh168qe	50	v2
+Your	0w7uq0xp42	5j	16
+エステサロン Your...	0ungp0qc6r	50	pi
+Your Abiko	0y08e16yhx	2p	9q
+YOUR ARK	0vfrw0xc23	37	el
+Your bar	1dev519ri0	1k	6a
+Know Your Barber	0xng216ek8	50	u7
+YOUR BEER	0xgdt1697z	1k	u8
+Your Big Family	0xrne15uzr	1o	us
+Your Big Family	0xrzh15upe	1o	us
+FIND YOUR BLUE	0zjzd0zm8f	1a	zu
+Face your Body "SOLA"-なかもず	0v78n0x8ai	50	e4
+Your Body Room	0xjex169n4	2h	v2
+Your Cafe	0vdpj0x8z1	1a	ex
+your cafe	0uryn0qv95	1a	pl
+your candy	0wiok1088f	1k	r5
+TAKE YOUR CARS	0xmza160q6	59	ur
+NEXT designing your chord	0wig410boe	3y	r9
+Choose Your Coffee	0z4z814vuh	1b	16g
+Your Coffee	0xwz316ona	1b	9v
+Your Corner Aroma Space	0w4dj0w6vq	50	3k
+Your Daily Coffee	0xixj163rr	1b	tz
+YOUR DAILY COFFEE ROAST & BREAKFAST	0xhxs164om	1b	tz
+YOUR DAILY COFFEE ROASTERS	0xjuu165q7	1b	tz
+YOUR DAILY COFFEE ROASTERS 逗子店	0wsc215you	1b	11e
+YOUR DENTAL CLINIC	0x9t315qk3	4n	v6
+OFFICE Your Design	0vhys0x6v5	3d	es
+your dining	0xje81623q	1o	tz
+Ale You Ready	0vhxj0wk67	1j	36
+YES Your Easy Service Area	0xnta15y5i	2g	uy
+you're Empress	0wrxe15ysl	50	11e
+your ELM	0xr1k16k6n	2u	vf
+Yourelm Itoyokado成田	0xs0917i4g	1o	9p
+Youres	0xs89168ie	50	uv
+Youres Hair	0xmwd1686y	50	um
+youres hair 2nd	0uuki0qpkd	50	p7
+Youres Hair Kagurazaka	0xnkc16b6t	50	um
+Youres Hair Shinjuku Sanchome	0xmoq168kc	50	um
+Youres Hair Shinjuku West Store	0xmyg167w0	50	um
+youres hair あざみ野店	0xda715wd9	50	10y
+Youres Hair 日吉店	0xc5o163w0	50	10p
+May You Residence	0xmn116gbk	4b	ub
+You Resort Hotel	100bh13hym	1v	19y
+your face clinic ユアフェイスクリニック	0xkoj16cv0	50	v3
+to your farm	0xk3n1687b	1p	v2
+Your First Colour	0v1nu0u6xh	3e	1dj
+your for hair	0xe5q165fd	50	107
+Your, GRUT&GRANOLA	0wii8107q5	1a	r5
+Your, GRUT&GRANOLA名古屋栄店	0wiei108am	8	r5
+Your.gurtgranola	0x0lz0zs58	1a	m7
+YourHair the First	0vczo0xfkq	50	dy
+For Your Health デンタルサロン光	0vsge0wnzx	4n	3j
+LOCK YOUR HEARTS	0xppe169ge	55	vi
+Lock Your Hearts 横浜ジョイナス店	0x5am161xd	55	10v
+Shine Your Heart ダンスフィットネス	0dcjk0ghhk	2s	xe
+Museum Your History	0xkee1694q	51	v3
+Your Home Studio 1LDS	0y2f91703i	3u	17i
+Your Irish Pub In Kyoto	0w6w20xrzh	5e	12
+リラクゼーション・ボディケアサロン「 Your-ju 」	0whik10aoq	50	r9
+Your Kitchen	0xs4316hxm	5j	vj
+Your Kitchen T's	13t9418y76	l	hf
+Your Lecheveuゆりのき店	0xpkr17380	1a	92
+Your Lecheveuユーカリ店	0xpbs1775o	50	91
+Your Lecheveu柏店	0xtg617j2o	50	9p
+color your life	0xm46168fk	50	v2
+YourLife 仙台営業所	135iv18r0s	3d	h7
+laundry your life 尾山台店	0xg9w164ir	2i	tz
+On Your Mark	0wq0h0yu6u	2c	xj
+On Your Mark	0wqbx0yuky	1a	xj
+enjoy your meal & gallery	0xx9h163k3	1a	cg
+YOURMUSK	0wu6l15wmo	4a	11f
+YOUR MUSK by John's Blend 京都錦市場店	0w5ss0xsd0	4a	12
+Your Name (Kimi no na wa.) Stairs	0xm9n169v2	57	um
+You Roo	0x8sr161eh	50	10p
+Yourou Waterfall	0wr2b0zfuu	4u	mk
+Your Petia	0xbqc166qh	35	10b
+Your Petia	0xly115y9o	35	ty
+Your Petia	0xppu16o7o	35	9n
+Your Petia	0xtfh16ubt	35	ae
+YourPetia	0xm3e15z2x	4a	ty
+your Petia	0x2eh15wwj	35	10l
+ペットショップ Your Petia	0xbc315xzn	35	10w
+yourPetia 市川店	0xppn16o84	35	9n
+Your Petia 鎌ヶ谷店	0xtfq16uc7	35	ae
+Your Place	18c5c19siw	5e	1bb
+For Your Pleasure	0xl0b168o5	55	v2
+Exceed Your Restaurant	0yski12icc	1o	1ab
+your ring(ユアリング)	132i518qu7	55	h3
+Zéphyr your room	0vkpa0wsvg	50	3i
+YOUR ROOM Apartment Hotel	0rdb30mvrd	1v	yr
+Your Room Brisk	0wfz410bgo	50	ri
+Your Room 熊本駅	0retn0mx7j	3z	yt
+Guesthouse Yours	0vhpo0x5y4	1y	es
+YOURS	0xp6x164sw	5k	u1
+YOURS	0xs1r16oi3	2s	9n
+YOURS	1329v18qjd	37	h3
+Your's	0rfzm0myg5	50	yp
+Yours	0vn9w0vsul	50	2l
+Yours	0yyto182oz	2k	17p
+エステティック Yours	0xpts168o4	50	vi
+税理士法人yours	0ylvt15lxe	3d	cw
+挽肉亭 YOURS BURGER	0z0n414pb4	z	178
+Amuse Yourself	0vbxg0tj8z	38	mo
+BE YOUR SELF	134br18rqn	1h	h6
+Be yourself	0vn360wz5o	50	2v
+Prove Yourself Right	0ve5o0xe26	55	f9
+Yours Hair Evolution	0snwj0mhy5	50	2b
+YOUR SHISEIDO	0sjaf0mjc5	50	124
+YOUR SHISEIDO	0vh8c0xxd1	50	gb
+YOUR SHISEIDO	0yyux14tog	50	178
+Your Shiseido	0u5v40v6xa	50	pz
+your shop	0x3m915xsa	5f	10j
+On Your Side	0xmb316ejo	1o	u0
+YOUR SIDE COFFEE	0xnjx15x73	1b	ty
+YOUR SIDE COFFEE	0xnk215x76	4a	ty
+Yours Kitchen 88	0xrir16qed	1o	9v
+YOURS LIVI Hiroshima Hondori Store	0uuji0qpal	5i	p7
+Your Space	0wh2813yzt	1y	1cj
+Yourspace	0dryr0grxl	3r	wb
+YOURS PARKING	0xnfd16eir	5k	u7
+YOURS PARKING	0xnlx161es	5k	ur
+YOURS PARKING	0xnn915w6m	5k	uy
+YOURS PARKING	0xppr16ali	5k	vi
+Yours Parking	0xjx316fl1	5k	v0
+Yours Parking	0xnvj16e4y	5k	u7
+Yours Parking	0xo7615y5k	5k	uy
+Yours Parking	1344218r69	5k	h7
+ユアーズパーキング (Yours Parking) 千鳥第6	0xdmf167f8	5k	ue
+Your's Park大今里南	0vfq40xbbc	5k	el
+YOUR SPORTS CLUB駐車場	0xwts16oji	5k	9v
+Yours Salon Laut	0zgbb16oqz	50	vt
+yours salon laut	0zfe716ju5	50	vt
+Your story(ユア・ストーリー)	0tqyo0nctw	2s	128
+YourStyle	0xkom1686e	4a	v2
+YOURSナカジマ	0vjqu0zcn7	3y	l
+Yours(ユアーズ)	0xmye168g7	1k	um
+yours加美A	0yfj815t3d	3c	dd
+yours加美B	0yfjh15t3n	3c	dd
+Yours 結婚式場	0txcb0sg8z	2a	qp
+your’s鎌倉店	0wu1n15wnl	50	11f
+Your Table	0w1ci10wgv	1a	rr
+美髪専門店 Your Terrace	0t4rb0mbm9	50	138
+Tie Your Tie	0xkk3169fc	55	v3
+Take Your Time	0vue7118qk	2c	sm
+農家民宿 Your Warm Second House	0weao13rrl	1z	1da
+Ueno Your(ウエノ ユア)	0xnuk16do5	2a	u7
+YOURオイカワモータース	1djy919k7o	59	6e
+Your オイカワモータース	1djrh19khv	59	6e
+Your資生堂フェアレディー	0xdrs15j2a	4a	114
+美容室You's	18mjh18cqz	50	1c5
+Yousafzai Halal Hakozaki	0t6xw0mcfv	1o	13b
+Yousai	0yi021739o	17	17b
+愛YOUsalon(旧松山下半身ダイエット専門整体サロン)	0toeb0rcei	4f	qs
+You Sari-Sari Store Sakae	0wimi1098o	5i	rf
+Yousay inkfnk Inc.	0t49t0m9yb	1k	136
+Yous' Biltong	0vi340wk2v	5i	36
+YOU'S CAFE	10lpo109uu	1a	zd
+You's Clinic Aoyama	0xkwt16a2a	50	v3
+You's Dining	0z4he14uc7	1o	16g
+Yousenビル	0vg6e0x85t	3n	eb
+フィッシングスペース You・Shi	0x37z15ppq	4a	102
+You-Shi japan	0vgvk0xdaz	2s	f9
+Youshoku Matsumoto	0w5vu0xrpm	7	12
+Thank You Shop	0whny1084f	2w	r5
+YAMAHA YOU SHOP	0w6300xori	59	16
+YOU SHOP	0vbx00tvka	52	mw
+Yamaha You Shop	0urti0wr1c	52	fh
+You Shop ACS Honda	0vf7h0xbk2	59	er
+YouShop Century	0v2xh0xr82	4a	g7
+YAMAHA YOU SHOP KID'S 三日市店	0uybe0xdbp	59	fe
+You shop K's	0de100ghy7	59	x4
+You Shop Kuromatsu	1389f18qy3	59	h7
+Youshop Kyowa	0ouc30mfjw	59	1gd
+YOU SHOP MATTANI	0v7t60xiki	59	fc
+You Shop Rainbow	0xbwi15tr8	59	10y
+You shop skip	0xhao13tvk	59	l7
+You Shop Yamada	0xwc4166nv	2t	cg
+You Shopあんどう	1331r18pmf	59	h3
+YouShopいがらし	145p216hp5	59	ko
+YOU SHOP カワバタ	0ve2x0xc5b	59	er
+YouShop キシモト	0uv0p0wzot	59	fs
+Yamaha・You・Shopこばやし	0vxn211izj	2t	ry
+YOU SHOP ササキ	11szt18wvq	59	14a
+YOU SHOP サトウ	0xa3z15qtg	59	v6
+You Shop サトウ	1379c18t24	59	h4
+You Shop スカイロード	12si118pi1	59	hm
+YOU SHOP スマイル	0v85m0xefm	59	fm
+YOU SHOP たなか	0vejs0xb73	59	er
+YOU SHOP トコイ	0x8v0168gu	52	10a
+You Shopなべ ナベオート	0ya0q16j47	59	ab
+YOU SHOP まさき	0tc3r0wwoe	59	b9
+YOU SHOP マルヨシ	0vsiq12uot	59	1cl
+YOU SHOP モリシタ	0vl8e11w0z	52	1cv
+You Shop やぎさわ	0x1xh15yh6	59	10q
+YOU SHOPレインボー	0xbwj15trb	59	10y
+Yamaha You Shop 三浦自転車商会	0vfza14lm0	52	1cb
+YOU SHOP 今泉	0vi1f117hq	52	sp
+YOU SHOP 今泉専用駐車場	0vi2c117hk	5k	sp
+YOUSHOP千松	0u6hr0v66y	59	pz
+YOUSHOP 南国	0m44l0mu5a	59	1fv
+Yamaha You Shop 大東輪業	0vf7z0xwci	59	gb
+YOU SHOP 小林ヤマハ	11blt14e3d	59	tr
+You Shop 木野元	0vqxk0wxz3	59	2t
+You Shop 松村	0x8nb15m2g	52	10f
+YOU SHOP 松田	0sdmw0p4n6	59	dk
+You Shop港北ニュ-タウン	0x8dr15xvs	2t	10u
+You Shop 牛島	0veg40w3zj	59	30
+You Shop 白旗	0xe0y17640	59	96
+YOUSHOP 酒田	14iib16gxr	4b	ki
+You Shop 酒田	14ib116hbz	59	ki
+ヤマハYOU SHOP 青石	0vxu80xovj	3n	13
+YOU SHOP 飯田輪業	0y23716utm	59	9w
+YouShop黒松	1389k18qxs	59	h7
+YOU’S III番館	0vkha0x88l	37	em
+YOU'S LAND	0ulkm0wgw7	2j	au
+you'slu亭	1g38f1ciur	7	41
+See You Soon	0xkkx166xy	2g	v2
+YOUSORU	0xxh116644	50	d6
+YOU SPORTS	0vmba0wznq	2t	2v
+For You Station 356	0xybl177mj	2e	9d
+You style	0t1io0sxj6	2p	1eo
+Youstyle	0t1m00swob	2p	1eo
+YOU STYLE HOTEL HAKATA	0t53m0maxq	1v	138
+YOU STYLE HOTEL MARINE	0ou710mmoq	3z	1gd
+YOU'S VIII番館	0vla70x8cs	37	em
+Yousyokukarin	0vr5j0xjbd	1o	fb
+ビストロyou's家	0wlb010h81	11	rq
+you's鍼灸サロン	0wn6p168by	4f	110
+yout	0wn5m10c8p	2j	s0
+youtaBAG 日本橋本店	0xm2016ebt	55	u0
+you.ta coffee	0xnlt16gho	1b	ub
+Youta日本橋本店-豊岡製ダレスバッグ	0xm2416ebi	55	u0
+Clinica Youtei	0wq6u106by	2h	rs
+YOUTEI	1crlm18t0x	1v	7g
+Youtei Koiwa	0xqz916mla	1y	uz
+Youtei Masuyoshi	0u0yj0pfqr	q	j8
+Youtei Outdoor ヨウテイアウトドア	1d1mf18j7u	2s	4e
+Youtei Tracks	1czvu18dj7	1v	4e
+You Teko Ramen restaurant	0xmns1689j	n	um
+BEAUTY & YOUTH	0xnrt15yr4	55	uy
+Bar YOUTH	0xjqw163yg	1k	tz
+YOUTH	0t4cr0ma40	2t	136
+YOUTH	0xl72168qu	1b	v2
+Youth	0rfq00my3x	1k	yp
+Youth	0xnc216bk1	50	u6
+レオパレスYouth	0vnzx121da	37	1cv
+Youth+アカシア	1dhk919rat	3h	6f
+youthcafe_1	0ot3f0mm42	1a	1gd
+Yoyogi Olympic Youth Center	0xkwu16830	2r	v2
+Youth Coffee	0vec80w4l3	1b	30
+BARBER You The C.U.T	0xpps16a7x	50	vi
+For you the ono dish 天神	0t4o20maf9	w	136
+Youthful Scar Peoples	1aqmu18jl7	55	4h
+YOUTH hair	0w5lh0xsev	50	11
+youth hair	0stf60lj2n	50	1y
+Aso Youth Hostel	0rpkp0nqo9	4a	za
+Fujiyoshida Youth Hostel	0x7fa14av4	1y	kw
+Kiyomizu Youth Hostel	0w5060xtma	3z	19
+Kiyosato Youth Hostel	0y3j313i9h	1y	ks
+Kobe Youth Hostel	0vi900wl7s	1y	36
+Komagane Youth Hostel	0xqby12cj1	3z	1b2
+Kosatsu Kogen Youth Hostel	0zn3813ul7	3z	172
+Kussharo Genya Youth Hostel	1egzp1g6pe	3z	5t
+Nara Youth Hostel	0vi1x0xx6v	1y	gb
+Tanigawadake Raspberry Youth Hostel	0zz0e14myu	3z	16b
+Tono youth hostel	15hp41a7pp	3z	o7
+Yakushima Youth Hostel	0mcot0mnqh	3z	1fv
+Youth Hostel	1g6wg1aig7	3z	83
+Yoyogi Youth Hostel	0xloi167nd	3z	v2
+Yunosato Youth Hostel	0o3o50msyw	1y	1fy
+YHA Niseko Fujiyama Karimpani	1cxe31893k	3z	3t	Youth Hostel Karimpani Niseko Fujiyama
+Youth Library えんがわ	0tf060y9cm	4k	az
+Youth Nations	0vcjv0xhqk	4e	dy
+YouthOne	0xrhq15jdf	3r	ux
+Youth Theatre Japan 三鷹スタジオ	0xnij15x9s	2s	ty
+YOUTH THEATRE JAPAN 千里スタジオ	0vqqb0x7bb	2s	fq
+Youth Theatre Japan 弘明寺スタジオ	0x27l160j2	3i	10k
+Beauty & Youth United Allows	0xdop16502	55	107
+BEAUTY & YOUTH UNITED ARROWS	0t4k60maci	55	136
+BEAUTY & YOUTH UNITED ARROWS	0xahr167pl	55	10b
+BEAUTY & YOUTH UNITED ARROWS	0xgr8173vw	55	96
+BEAUTY & YOUTH UNITED ARROWS	0xks8168hc	55	v2
+BEAUTY & YOUTH UNITED ARROWS	0xldt16cyp	55	u6
+BEAUTY & YOUTH UNITED ARROWS	0xmd316ugv	55	a6
+BEAUTY & YOUTH UNITED ARROWS	0xo8516grv	55	ub
+BEAUTY & YOUTH UNITED ARROWS	0xppd168t5	55	vi
+BEAUTY & YOUTH UNITED ARROWS	0xrai16g5g	55	vj
+BEAUTY & YOUTH UNITED ARROWS	0y13616hmz	55	d9
+BEAUTY&YOUTH UNITED ARROWS	0vij40x7kx	55	ee
+Beauty & Youth United Arrows	0rbzw0l5m3	55	190
+Beauty & Youth United Arrows	0vqce0xaqv	55	e0
+Beauty & Youth United Arrows	0xzxd16swj	55	9w
+Beauty&Youth United Arrows	0vfk10ttx6	55	mv
+Beauty&Youth United Arrows	0wiot106p7	55	r7
+Beauty&Youth United Arrows Chiba	0xgoh173zp	55	96
+Beauty & Youth United Arrows Fujimi	0xzpo15wbb	55	c7
+Beauty&Youth United Arrows Fukuoka	0t4ja0mad0	55	136
+Beauty&Youth United Arrows Funabashi	0xmcn16uge	55	a6
+Beauty & Youth United Arrows Kagoshima	0oudn0mmkg	55	1gd
+Beauty & Youth United Arrows Kanazawa	0zj8f0zoow	55	zu
+Beauty & Youth United Arrows Kawasaki	0xahs167pm	55	10b
+Beauty&Youth United Arrows Kitasenju	0xrcc16g6h	55	vj
+Beauty&Youth United Arrows Kokura	0tra60nbcy	55	128
+Beauty&Youth United Arrows Kumamoto	0rern0mwqg	55	yt
+Beauty&Youth United Arrows Machida	0xb8o15ogu	55	v6
+Beauty&Youth United Arrows Marunouchi	0xlyq16cyl	55	u6
+Beauty&Youth United Arrows Minatomirai	0x4ot162um	55	10v
+Beauty & Youth United Arrows Namba	0vfho0x81v	55	eb
+Beauty & Youth United Arrows Odaiba	0xhnc16dwx	55	v0
+Beauty & Youth United Arrows Oita	0sd2t0ovl3	55	dk
+Beauty & Youth United Arrows Omiya	0y3ao1625r	55	bi
+Beauty & Youth United Arrows Sendai	134we18r9a	55	h7
+Beauty&Youth United Arrows Shizuoka	0w3j713es9	55	1db
+Beauty & Youth United Arrows Shonan	0wvi715ohs	55	11d
+BEAUTY & YOUTH UNITED ARROWS WOMEN	0xdy015x50	55	10y
+BEAUTY & YOUTH UNITED ARROWS 浦和店	0xzo0164x1	55	bl
+BEAUTY&YOUTH UNITED ARROWS 神戸三宮店	0vhu60wkje	55	36
+青少年旅行村 Youth Village	0d86v0fqqv	23	x6
+古着屋youth vintage	0x3ys162zr	38	10i
+YOUTHネイルサロン	0xn2g16dqa	50	u6
+Youth町田	0xbn015okc	2s	v6
+Youth美容	0z3ji17vo2	50	17y
+Eternal youth 軽井沢	0z1gp13uh1	2t	1ap
+Be you tiful&|ビー・ユー・ティフランド	0xjfa16as8	50	v3
+美YOUTIMEひろ	15dck182yp	50	15z
+Youtobarついdeにあそこ2	1demz19rqg	1j	6a
+Youtobarついdeにあそこ2	1dexg19s5f	1j	6a
+Luck You Tokyo	0w55t0xra8	3z	11
+youtori	0viwm0xh76	5j	ea
+You two	0xqe2164kw	50	vc
+YOUTY	0zj2m0znis	50	zu
+Youty Nail	0wigf108cl	50	r5
+yout 丸根店	0wczt10qn3	2j	sq
+yout 勝川店	0wn5b10c8m	2j	s0
+yout小牧店	0wrxu10ae8	2j	rp
+平塚 YouUユーユー梅屋	0wuod15gaa	4a	10e
+Change You Wax	135cg18qm7	50	h7
+You Yamakami	0x9te167fp	3z	10a
+ペンションレストラン・YOUYOU	1cxoe18a7x	3z	3t
+ラーメンハウス YOU YOU	0x3ap0zx1w	n	lx
+ホテルYou You3	0dbq00gfpb	1v	xe
+YouYou Park Nishioji	0w3vt0xpv0	3g	15
+Youyou Saga Store Butcher Department	0sebb0m0xy	5i	1w
+you・youくまもと	0riae0mz53	2u	yq
+YouYouパーク西大路	0w3vn0xpup	3g	15
+YOU&YOUライフ	0w5k310fjw	38	r1
+ヘアースタジオYOU.YOU河北店	0x5jb0toc0	50	1es
+鞍手ゆたかの里Youyou館	0tjyp0mvbz	4c	13u
+悠遊舎ぎゃらりぃ, YOU-Yuusya Gallery	1ddpx19wqt	2g	6h
+Youzen	0x9px167e9	3z	10a
+美容室YOUアクセス	0vqcd116ne	50	sm
+Youオークション	11yvz187a0	59	144
+YOUオートサービス	0vkw80xmg3	59	e2
+YOU オートショップ西明石	0vfsn0w27x	59	30
+愛Youカイロプラクティック はなみずき通り院	0tm7x0rcze	4f	qs
+愛Youカイロプラクティック院	0tp5v0rcic	4f	qs
+ユー You カラオケランド	0rd8f0l548	2d	190
+YOU.きち	1df6g19s0d	7	6a
+You キッチン	0xy6716b9v	l	cb
+遊Youくぎのキャンプ村	0rgy50nmz7	25	y6
+YOUクリニック	0wttn104o1	2h	s6
+あおやまYouクリニック	0uy640wwzo	2h	fs
+クロダ電気youクロダ	0vpjl0tv5n	3y	mv
+Youコンタクト島田	0vstn12y76	4y	1cl
+Youゴルフ工房	0z38b14ve8	2t	16g
+Shape You さくら鍼灸整骨院	0v0pv0sn7c	4f	po
+遊YOUさろん東城	0vwv90sgeh	31	pf
+道の駅YOUさろん東城	0vww60sgd6	2m	pf
+Happy You さんきゅうや	0vc8l0yhu7	2c	5
+Happy You さんきゅうや	0vc950yhwe	1a	5
+物産店YOUショップ	1fpxv1eu6x	5i	7b
+YOU ジャズダンス&バレエスタジオ	0xyrh16m9b	3r	bs
+YOUスタッフ	0vgw80x7oa	3d	et
+ユー You スナック	0vnkv10t24	1l	sh
+DartsBar YOU ダーツバー ユー	0xusg16f7j	1k	vj
+Chang You/チャング ユー	0uunr0qpx8	50	p7
+YouちゃんちのMama	0zfc00zofa	1i	zu
+Youちゃんねる若狭	0xbqw0y3i0	1a	11t
+日野YOUデンタル	0xlzb15kgb	4n	up
+youデンタルクリニック	0x8bz164ig	4n	10z
+ペンションYouとぴあ3世	10oev161ho	22	149
+居宅介護支援事業所YOUなかの	12bvb14xr7	3c	tb
+YOU・ニシヤマ	0v9m00zki0	4a	j
+美容室YOUの店	0xbol17bjz	50	98
+Youの浜Cafe	1491y16c0g	2c	ko
+youの茶膳	0vscc0vhq5	1a	2r
+YOUハイム中巽	0vecu0xbyh	37	er
+YOUハイム 寿	0velf0xcyi	37	f9
+YOUパーク	0uug40qp0o	5k	p7
+YOUパーク 中町3	0uuap0qpf2	5k	p7
+Youヒフ科クリニック	0xc4f163wa	3l	10p
+遊youひよし	0wjbh0x76l	3h	1d
+For Youビル	0uujl0qpw3	4b	p7
+YOUビル	0x52i15v4v	4b	10m
+YOUフレンドクラブ本拠地	0y1wf1611t	2s	bf
+Youフローラフィールアイアイプラザ	0wgi7103yx	38	r6
+Youペットクリニック	1dl3h19qq8	3k	6b
+すずふくYOUマート	15zax183ce	2u	15q
+スズフクyouマート大塚店	15t4t17ym0	5i	15u
+ヘルパーステーションあYOUや	0vd8g0x7bt	3c	eu
+ひむかyouゆうクラブ	0qmj50owvn	4h	ie
+YOUライフクラサンA	138cg18ww3	37	h4
+YOUライフクラサンB	138cw18ww1	37	h4
+ヘルパーステーションYouライフケア	1dq6p18z4o	3c	5i
+ファミリーマートYOUランド玉名店	0rpih0mlvb	2k	yu
+YOUリアルヘアカッティング	10jag10d24	50	zd
+悠Youリラクゼーションサロン	0uvsx0qom2	50	pe
+つくばYOUワールド	0yece175k5	4s	17b
+YOU上の島	0y3ng0yob1	4b	11u
+遊・YOU・亭 夏虫	150pz1aonh	1v	np
+for you 伊勢	0v2sj0zu24	50	2
+You助	0zods12zd3	1o	1at
+YOU動物病院	0zh6a0zmuh	3k	zu
+You友	145iv1928w	1k	hs
+YOU司法書士法人	0xke1168oz	4h	v2
+コーポYOU壱番館	0v4go0xah9	37	e3
+ヘアーサロンYOU 大師店	0xtgd16ec6	50	vj
+ダーシェンカ -You- 大高店	0wd8210jic	1f	s4
+ロック&セキュリティーYOU 安城店	0w3ox10m7j	36	ro
+YOU家	0vknn0x2ks	7	2v
+YOU家	0vn2o0usxd	1b	3m
+棚田かふぇ you家	0uvok0npmo	1a	jn
+For You小樽店	1dosl192dj	4a	5i
+For you 小顔コルギ・リラクゼーションサロン 池袋店	0xprj169nr	50	vi
+美容室you 尼ヶ辻駅前 縮毛矯正 編込エクステ在庫豊富当日OK	0vgud0xtuz	50	gb
+you工房	0rf960n1q1	4a	ys
+YOU建築設計室	1331e18rmq	3d	h3
+“you悠”濑户内海民宿	0ur4o0u2uy	1x	1dt
+You & 愛	0xo2916dj9	5e	ul
+YOU愛ステーション川津SS	0t9as0mvxw	2e	13w
+you房	0w3qr0xus8	7	17
+Re:you整体 江坂院	0vmt20x7i4	4f	e0
+You整体院	0wi3h10h30	4f	rb
+Re:you整骨院	0v7o60xfsk	4f	fp
+YOU整骨院	0xtb916ej2	4f	vj
+by you 文京食堂	0xnmi16ck6	8	ul
+遊you日吉	0wjbz0x76c	3p	1d
+ヘアーサロンYOU 梅島店	0xt2o16fkw	50	vj
+You楽	0vpv20xvex	1o	w
+ハーブショップYou樹	0xgzj13pp2	28	l5
+ジュエリーyou 橋本店	0uoxk0xhjm	4j	b4
+YOU歯科	1dieo1a5hw	4n	6w
+YOU歯科クリニック	0xsnq16jcv	4n	vf
+You歯科医院	0vbud0yi71	4n	5
+リラクゼーションエステYou海	0dba60gi2q	50	xe
+リラクゼーションエステ You海 北谷店	0dk650gngq	50	wn
+FOR YOU 清水店	0w6dc13mmx	50	1da
+YOU游ランド	0zr4b13dlw	50	1b3
+森林公園You游ランド	0zr6813dl5	3g	1b3
+熱川YOU湯ビーチ	0vr2j14vkb	4q	1cq
+YOU由NAIL	1dbyx19xvl	50	6g
+ヘアーサロンYOU 町屋店	0xqom16ea3	50	ve
+もみほぐし you癒~ゆうゆ~	0y5ux1812s	1a	180

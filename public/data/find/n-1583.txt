@@ -1,0 +1,2587 @@
+デニーズ 岐阜加納店	0x0rs0zwh3	8	lx
+ドコモショップ岐阜加納店	0x0rb0zwe7	3y	lx
+ユニクロ 岐阜加納店	0wzn00zw8f	55	lx
+岐阜加納愛宕町	0x0xx0zwja	5k	lx
+ウエルシア岐阜加納本石町店(保険調剤窓口)	0x0r00zwd6	2y	lx
+ウエルシア岐阜加納本石町店 (調剤薬局)	0x0r00zwd6	54	lx
+岐阜加納水野町	0x0uu0zwpp	5k	lx
+岐阜加納水野町第2	0x0w60zwq7	5k	lx
+岐阜加納清水町1丁目	0x0st0zwxd	5k	lx
+岐阜加納西郵便局	0x0av0zwb4	5d	lx
+岐阜加野郵便局	0x4xc102nx	5d	lx
+岐阜労働局多治見労働基準監督署	0wvh910omn	3w	lq
+厚生労働省 岐阜労働局 大垣労働基準監督署	0wxnx0zmvi	4c	lr
+岐阜労働局岐阜八幡労働基準監督署	0xqta10bmp	3w	mg
+岐阜労働局岐阜公共職業安定所	0x0y70zy5w	3w	lx
+岐阜労働局岐阜労働基準監督署	0x0ya0zy5d	3w	lx
+岐阜労働局恵那労働基準監督署	0x41e11bmv	3w	m0
+岐阜労働局(金町庁舎)	0x1n30zwxj	3w	lx
+岐阜労働局(金竜町庁舎)	0x1i30zxxn	3w	lx
+厚生労働省 岐阜労働局 関労働基準監督署	0x7dg109bm	4c	mi
+岐阜労働局関労働基準監督署	0x7ds109bb	3w	mi
+岐阜労働局高山労働基準監督署	0ym0z10z3o	3w	ml
+岐阜勤労者演劇協議会	0x1kq0zx87	3o	lx
+岐阜化繊工業	0x0xg105tq	47	lm
+セルフ岐阜北SS	0x46g0ztn9	2e	lx
+岐阜北カントリー倶楽部	0xa250zrno	2l	lx
+岐阜北カントリー倶楽部(ゴルフ)(岐阜県)	0x9z30zroz	2l	lx
+岐阜北ファミリークリニック	0x3bq0zx9s	2h	lx
+元町珈琲 岐阜北一色の離れ	0x0ur0zziz	1b	lx
+セブンイレブン岐阜北一色店	0x1iv0zz9d	2k	lx
+西濃運輸 岐阜北営業所	0x5gi0zwa8	47	lx
+ホンダカーズ岐阜北 多治見店	0ww0z10otv	59	lq
+ゲオ岐阜北島店	0x2kl0zv3f	4k	lx
+KYB 岐阜北工場	0x2mn10hkr	47	ll
+岐阜北幼稚園	0x4cm0zxv3	49	lx
+ゴーゴーカレー 岐阜北方パーク	0x2k00zr6k	m	lk
+まねきねこ岐阜北方店	0x2ov0zqzu	3i	lk
+アピナ岐阜北方店	0x2m00zsfg	2j	lk
+ガスト 岐阜北方店	0x2rw0zr0z	1o	lk
+ジョイフル 岐阜北方店	0x3ce0zrf9	7	lk
+ジョリーパスタ 岐阜北方店	0x1ko0zrcg	w	lk
+トヨタレンタリース岐阜北方店	0x2pj0zs2w	3d	lk
+パスタ・デ・ココ 岐阜北方店	0x1970zroi	w	lk
+フィットハウス 岐阜北方店	0x2pk0zrjj	55	lk
+マイシュウサガール 岐阜北方店	0x2np0zrk6	38	lk
+ヤマダデンキ テックランド岐阜北方店	0x2p50zs9n	3y	lk
+岐阜北方食堂	0x2nk0zrik	8	lk
+岐阜北柔道クラブ	0wwyi0zmd9	4h	lr
+岐阜北消防署	0x3q60zxdi	4r	lx
+岐阜北消防署島分署	0x2yn0zuf6	4r	lx
+岐阜北消防署黒野分署	0x5et0zuhr	3w	lx
+岐阜北社会保険事務所	0x2yn0zvme	3w	lx
+岐阜北税務署	0x2990zwt7	4c	lx
+岐阜北警察署	0x4hn0zxfv	58	lx
+岐阜北警察署七郷交番	0x37q0ztfs	58	lx
+岐阜北警察署則武交番	0x3nl0zvy7	58	lx
+岐阜北警察署合渡交番	0x22d0zt87	58	lx
+岐阜北警察署岩野田交番	0x6ov0zymq	58	lx
+岐阜北警察署島交番	0x2ia0zuup	58	lx
+岐阜北警察署犬塚駐在所	0x6js0zshn	58	lx
+岐阜北警察署福富交番	0x6f3102d5	58	lx
+岐阜北警察署金華橋交番	0x2zu0zx9i	58	lx
+岐阜北警察署鵜飼屋交番	0x3fo0zy9o	58	lx
+岐阜北警察署鷺山交番	0x3uj0zw8y	58	lx
+岐阜北警察署黒野警部補交番	0x5f20zugw	58	lx
+岐阜北郵便局	0x3ie0zwye	5d	lx
+岐阜北郵便局簡易保険事務センター	0x3th0zx3m	3n	lx
+ミニストップ 岐阜北野南店	0x821102o6	2k	lx
+岐阜北野郵便局	0x87p102rq	5d	lx
+岐阜北長森郵便局	0x1ib100d2	5d	lx
+岐阜北青色申告会	0x2930zx9a	3o	lx
+岐阜県立岐阜北高等学校	0x36u0zwfj	5m	lx	岐阜北高校
+岐阜県立岐阜北高等学校	0x36u0zwfj	5m	lx	岐阜北高等学校
+ネッツトヨタ岐阜北鶉店	0wymi0ztx8	59	lx
+岐阜医療技術短期大学	0x7cy10byw	41	mi
+岐阜医療科学大学	0x7bo10by6	3t	mi
+岐阜医療科学大学(保健科学部)	0x7b010byh	3t	mi
+岐阜医療科学大学可児キャンパス	0x18c10gr9	3t	ll
+岐阜千手堂郵便局	0x1ik0zw8y	5d	lx
+MyTaKu岐阜卓球場	0wzb80zwib	2s	lx
+岐阜協立大学	0wzri0zmd1	31	lr
+岐阜経済大学	0wzu60zme7	3t	lr	岐阜協立大学
+岐阜協立大学 学生課(スポーツ振興室)	0x4260zt08	3t	lx
+スズキアリーナ岐阜南	0wz790zus5	59	lx
+フォルクスワーゲン岐阜南	0x00s0zz4m	59	lw
+道頓堀 岐阜南	0wyh70zuz6	1o	lx
+道頓堀 岐阜南	0x1k60zxr0	1o	lx
+NPC24H岐阜南口パーキング	0x0yw0zwul	5k	lx
+NPC24H岐阜南口第3パーキング	0x0z00zwu2	5k	lx
+KYB 岐阜南工場	0x1qf10hbc	47	ll
+Kyb 岐阜南工場	0x1yk10i14	59	ll
+岐阜南消防署	0wzri0zwvz	4r	lx
+岐阜南消防署 柳津分署	0wxgi0zuy0	4r	lx
+岐阜南消防署西分署	0wzir0zun0	4r	lx
+岐阜南病院	0wwyu0zswf	4v	lx
+岐阜南病院北・ カネヒロ前	0wx2g0zt16	31	lx
+岐阜南社会保険事務所	0x0f50zupl	3w	lx
+岐阜南税務署	0x0ue0zx39	4c	lx
+岐阜南自動車学校	0wyd80zx0d	41	lx
+フォルクスワーゲン岐阜南認定中古車センター	0x1gb0zyv1	59	lx
+岐阜南警察署	0wzb00zwec	58	lx
+岐阜南警察署 城東通交番	0wzx80zxm3	58	lx
+岐阜南警察署岐阜駅南口交番	0x0xx0zwwr	58	lx
+岐阜南警察署日置江駐在所	0wxhd0zs9m	58	lx
+岐阜南警察署県庁前交番	0x0130zugp	58	lx
+岐阜南警察署長森南交番	0wzuu100gf	58	lx
+(元)岐阜南警察署領下交番	0x0kw0zyoq	58	lx
+岐阜南警察署領下交番	0x0kw0zyoq	58	lx
+岐阜南警察署鶉警察官駐在所	0wymk0zv39	58	lx
+岐阜南長森郵便局	0wzyh100bd	5d	lx
+岐阜聖徳学園高等学校	0wza10zv6l	5m	lx	岐阜南高等学校
+岐阜 占いの館千里眼	0x1870zx7a	4h	lx
+Ja岐阜厚生連看護専門学校	0ymlv10zhx	3l	ml
+JA岐阜厚生連 西美濃厚生病院	0wsye0zhml	4v	mk
+ココストア岐阜又丸店	0x2zu0zsyp	2k	lx
+西松屋 岐阜又丸店	0x3ep0zsus	55	lx
+エフピーサポート 岐阜可児オフィス	0x24f10kgt	3d	ll
+ホンダカーズ岐阜可児下恵土店	0x1mk10jj0	59	ll
+Razzoliannex岐阜可児店	0x3fi10k9m	2t	ll
+アップガレージ 岐阜可児店	0x1nx10jj4	4a	ll
+ガッツレンタカー岐阜可児店	0x0yn10guo	39	ll
+ゴルフパートナー 岐阜可児店	0x1e110kg4	2t	ll
+トヨタカローラ岐阜 可児店	0x29l10iza	59	ll
+岐阜各務原IC	0wz3k101l7	2b	lm
+岐阜各務原IC	0wzj810181	2b	lx
+ローソン 岐阜各務原インター店	0wzl6101v9	2k	lm
+岐阜 各務原 シェアハウス	0x0hc108rc	3d	lm
+岐阜各務原中央整骨院	0x0tb1004t	4f	lx
+からやま岐阜各務原店	0x11q103x1	1o	lm
+カーセブン岐阜各務原店	0x09q105ho	59	lm
+トヨタカローラ岐阜各務原店	0x05k104km	59	lm
+ダイナム 岐阜各務原鵜沼店	0x0fy10a85	2j	lm
+岐阜県立岐阜各務野高等学校	0x01v108m3	5m	lm	岐阜各務野高校
+岐阜県立岐阜各務野高等学校	0x01v108m3	5m	lm	岐阜各務野高等学校
+岐阜合同庁舎	0x1hy0zxxc	4c	lx
+岐阜合同庁舎食堂	0x1hx0zxwm	4c	lx
+岐阜合同法律事務所	0x2900zx99	3d	lx
+岐阜・合掌造りの民家	100wk168zl	3e	vw
+岐阜吉津町2丁目	0x1gi0zx9m	5k	lx
+岐阜名タク北ビル	0x4fc0zx1h	2v	lx
+長良園 - 岐阜名物 鵜飼せんべい	0wz3b0zty3	1g	lx
+岐阜吹上郵便局	0x1ay0zvqy	5d	lx
+岐阜商事	0xmc916a8r	4a	um
+岐阜商事刈谷支店	0w4un10gy7	3d	r1
+岐阜商事 浜松支店	0vjzw1239x	3d	1cv
+エイデン岐阜商品センター	0wyg30zuur	4b	lx
+岐阜商工会議所	0x1vb0zxag	3o	lx
+岐阜商工会議所レストラン	0x1v80zxa5	1o	lx
+岐阜商工信用組合	0x26e0zx5k	5g	lx
+岐阜商工信用組合	0x3vp0zwh2	5g	lx
+岐阜商工信用組合可児支店	0x1jn10kno	5g	ll
+岐阜商工信用組合 多治見支店	0ww0210ok5	5g	lq
+岐阜商工信用組合揖斐支店	0x75x0zibb	1v	m1
+岐阜商工信用組合 穂積支店	0wzig0zrw4	5g	m7
+岐阜商工信用組合笠松支店	0wxzq0zwyb	2a	mb
+岐阜商工信用組合 蘇原支店	0x0tt104fn	5g	lm
+岐阜商工信用組合 関支店	0x6k7109yt	5g	mi
+岐阜商業高校	0x0ov0ztsl	5m	lx
+岐阜問屋町一丁目	0x1840zwso	55	lx
+岐阜問屋町郵便局	0x1440zwn0	5d	lx
+岐阜善光寺	0x2gd0zxtz	40	lx
+岐阜善心講 参拝六十周年記念	0zpbu12zd0	3m	1at
+アスティ岐阜 喫煙所	0x0zo0zx1x	4a	lx
+アルファー・ポー岐阜営業所	0wx5510lne	4b	lq
+クラシアン岐阜営業所	0wzrs0zwpf	3d	lx
+ソーリツホーム 岐阜営業所	0wuzz0zsxc	3d	me
+ドゥメンテックス 岐阜営業所	0x41p0zy4i	4h	lx
+ワークスタッフ 岐阜営業所	0x16e0zy6o	3d	lx
+丸鈴運輸 岐阜営業所	0x1dy0zplf	47	m7
+佐川急便 岐阜営業所	0wz3f101yo	4a	lm
+和田精密歯研 岐阜営業所	0wzb90zwic	2h	lx
+帝商産業 岐阜営業所	0wtiq0zolw	3d	mf
+日隆運輸 岐阜営業所	0wyhs0zg7p	3b	lp
+麻布 岐阜営業所	0x3540zrs6	4a	lk
+国土交通省中部地方整備局 岐阜国道事務所	0wzrp0zwsk	4c	lx
+岐阜国道事務所 美濃加茂国道維持出張所	0x3zk10i61	3w	mc
+岐阜国際CC	0xa7k0zx2k	2l	lv
+岐阜国際カントリー倶楽部	0xa5c0zwxo	2l	lv
+ネッツトヨタ岐阜 土岐北店	0wxo710vio	59	ln
+ネッツトヨタ岐阜土岐店	0wxbu10vib	59	ln
+ワークマン 岐阜地区本部	0wv7w0zt7x	55	me
+岐阜地方裁判所	0x27o0zx5b	3w	lx	岐阜地家裁
+岐阜地方裁判所	0x27o0zx5b	3w	lx	岐阜地方・家庭裁判所
+岐阜地方検察庁	0x2790zx25	3w	lx
+岐阜地方検察庁中津川区検察庁	0x6x411iew	3w	li
+岐阜地方検察庁多治見区検察庁	0wvk810pon	3w	lq
+岐阜地方検察庁多治見支部	0wvk210poc	3w	lq
+岐阜地方検察庁岐阜区検察庁	0x2730zx2d	3w	lx
+岐阜地方検察庁御嵩支部・御嵩区検察庁	0x2or10puh	4c	lz
+岐阜地方検察庁郡上区検察庁	0xqtf10bmr	3w	mg
+岐阜地方検察庁高山区検察庁	0ylrm10z4v	3w	ml
+岐阜地方検察庁高山支部	0ylrn10z4v	3w	ml
+岐阜地方気象台	0x0be0zxem	4c	lx
+岐阜地方法務局	0x1hu0zxxt	3w	lx
+岐阜地方法務局中津川支局	0x6x611ife	3w	li
+岐阜地方法務局八幡支局	0xqtc10bmu	3w	mg
+岐阜地方法務局多治見支局	0wvez10ofo	3w	lq
+岐阜地方法務局登記情報システム管理官室	0x2700zx2d	3w	lx
+岐阜地方法務局美濃加茂支局	0x4ps10iv5	3w	mc
+岐阜地方法務局関出張所	0x7lw107yg	3w	mi
+岐阜地方法務局高山支局	0ylro10z4v	3w	ml
+岐阜地方裁判所	0x27o0zx5b	3w	lx
+岐阜地方裁判所中津川簡易裁判所	0x6wv11ife	56	li
+岐阜地方裁判所	0x27o0zx5b	3w	lx	岐阜地方裁判所多治見支部
+岐阜地方裁判所多治見支部	0wvjb10pny	56	lq
+岐阜地方裁判所 多治見支部刑事書記官室	0wvj810pnv	56	lq
+岐阜地方裁判所多治見検察審査会	0wvj210pny	56	lq
+岐阜地方裁判所多治見簡易裁判所	0wvj210pnm	56	lq
+岐阜地方裁判所	0x27o0zx5b	3w	lx	岐阜地方裁判所大垣支部
+岐阜地方裁判所大垣支部	0wxcm0zlyt	56	lr
+岐阜地方裁判所大垣検察審査会	0wxcm0zlyt	56	lr
+岐阜地方裁判所大垣簡易裁判所	0wxcm0zlyt	56	lr
+岐阜地方裁判所/岐阜家庭裁判所/岐阜簡易裁判所	0x28n0zx4k	56	lx
+岐阜地方裁判所岐阜検察審査会	0x27e0zx5c	56	lx
+岐阜地方裁判所岐阜簡易裁判所	0x27o0zx5f	56	lx
+岐阜地方裁判所	0x27o0zx5b	3w	lx	岐阜地方裁判所御嵩支部
+岐阜地方裁判所御嵩支部	0x2p810pwc	56	lz
+岐阜地方裁判所郡上簡易裁判所	0xrgp10cg5	56	mg
+岐阜地方裁判所	0x27o0zx5b	3w	lx	岐阜地方裁判所高山支部
+岐阜地方裁判所高山支部	0ylqf10z3z	56	ml
+岐阜地方裁判所高山検察審査会	0ylqb10z3z	56	ml
+岐阜地方裁判所高山簡易裁判所	0ylqj10z40	56	ml
+岐阜地方裁判所	0x27o0zx5b	3w	lx	岐阜地裁
+岐阜地酒bar	0x1850zx7a	1k	lx
+ネッツトヨタ 岐阜 垂井	0wxpx0zhft	59	lp
+ミスタードーナツ 岐阜垂井ショップ	0wxpg0zh86	1h	lp
+岐阜公園・岐阜城	0x2yg0zy6n	31	lx
+岐阜城	0x2w00zywt	3m	lx
+岐阜城ロータリークラブ	0x1vd0zxas	3o	lx
+岐阜城下町 月待ち茶屋	0x2wy0zxx3	1c	lx
+金華山 岐阜城前	0x2vp0zywu	4c	lx
+岐阜城北高校	0x6an0zzdu	5m	lx
+岐阜城北高校	0x6an0zzdu	5m	lx	岐阜城北高等学校
+岐阜城南郵便局	0wzx60zwuf	5d	lx
+ガスト 岐阜城東店	0x0bv0zxos	7	lx
+スギドラッグ岐阜城東店(保険調剤窓口)	0x0gl0zxps	2y	lx
+ミニストップ 岐阜城東通店	0wzv50zxm9	2k	lx
+和食さと 岐阜城東通店	0x03p0zxmu	7	lx
+岐阜城東郵便局	0wzs60zxli	5d	lx
+岐阜城資料館	0x2v60zyyd	51	lx
+岐阜城 題目塚	0x2ts0zyvl	57	lx
+航空自衛隊 岐阜基地	0wzpq105my	4z	lm
+岐阜基地 常設展示機	0wzpz10466	57	lm
+岐阜塩元帥	0wxdl0zv1m	7	lx
+岐阜外科	0wzho100pq	2h	lx
+トヨタカローラ岐阜多治見店	0wvso10oy7	59	lq
+ネッツトヨタ岐阜 多治見店	0ww0710oye	59	lq
+ダイナム岐阜多治見店 ゆったり館	0wtj010smp	2j	lq
+岐阜多田精機	0x49v0ztqg	3d	lx
+岐阜夢ざくら劇場	0x1os0zx2z	3i	lx
+岐阜夢餃子製作所直売店	0x48k0zqoi	13	m2
+岐阜大学地域科学部	0x5az0zvfp	3t	lx	岐阜大
+岐阜大仏(正法寺)	0x2rs0zy4j	40	lx
+岐阜大和停車區	0xudq108hm	3g	mg
+トヨタカローラ岐阜 大垣北店	0wyly0zmw9	59	lr
+トヨタカローラ岐阜 大垣南店	0wski0zlz6	59	lr
+かつさと 岐阜大垣店	0wwra0zncw	7	lr
+かつや 岐阜大垣店	0wymc0zmpa	7	lr
+スタジオマリオ 岐阜・大垣店	0wvg60zmh2	2y	lr
+スマフォドクター岐阜・大垣店	0wxb50zm6c	3d	lr
+トヨタカローラ岐阜 大垣店	0wx4n0zmvb	59	lr
+ネッツトヨタ岐阜 大垣店	0ww670zmmo	59	lr
+旅籠屋 岐阜大垣駅前店	0wxod0zmbf	1j	lr
+国立大学法人 岐阜大学	0x5an0zvgr	3t	lx
+岐阜大学	0x54e0zvcm	31	lx
+岐阜大学地域科学部	0x5az0zvfp	3t	lx	岐阜大学
+岐阜大学Coデザイン研究センター	0x54b0zvf7	3t	lx
+岐阜大学 サテライトキャンパス	0x1650zwrk	3t	lx
+岐阜大学バスターミナル	0x5430zvd2	3b	lx
+岐阜大学 フットサルコート	0x5jp0zve6	2s	lx
+岐阜大学 保健管理センター	0x55e0zvgu	3u	lx
+ブルーウォッシュ 岐阜大学前	0x4rf0zvaj	59	lx
+ガスト 岐阜大学前店	0x4sf0zv5y	3t	lx
+岐阜大学動物病院	0x53r0zvpp	3k	lx
+岐阜大学医学部附属病院	0x5ks0zv6h	4v	lx	岐阜大学動物病院
+岐阜大学動物病院神経科	0x5490zvqy	3k	lx
+岐阜大学医学部附属病院	0x5ks0zv6h	4v	lx	岐阜大学医学部付属病院
+岐阜大学医学部 医学系研究科	0x5fx0zv5g	41	lx
+岐阜大学医学部附属病院	0x5ks0zv6h	4v	lx
+岐阜大学医学部附属病院	0x7ah108r3	4v	mi
+岐阜大学医学部附属病院放射線部	0x5g30zv5b	2h	lx
+岐阜大学国際交流会館	0x5010zvhv	21	lx
+岐阜大学 地域協学センター	0x1af0zwjt	3t	lx
+岐阜大学 地域協学センター	0x4yh0zvsc	3t	lx
+岐阜大学地域科学部	0x5az0zvfp	3t	lx
+岐阜大学 地域資料・情報センター	0ws9f100np	3t	r0
+岐阜大学学務部	0x5420zvfl	3t	lx
+岐阜大学学外合宿研修施設	0x4c20zz92	3d	lx
+岐阜大学岐阜フィールド科学教育研究センター	0x50u0zvp9	3t	lx
+岐阜大学工学部 総合研究棟	0x5aj0zvm9	3t	lx
+岐阜大学弓道同好会 真善美	0x57c0zvk3	3t	lx
+岐阜大学情報館	0x5770zvly	3t	lx
+金属材料研究室−岐阜大学教育学部技術教育講座	0x5bt0zvc8	3t	lx
+岐阜大学教育学部跡地	0x3se0zyz8	57	lx
+岐阜大学教育学部郷土博物館	0x59v0zvew	51	lx
+岐阜大学教育学部附属中学校	0x0k00zxff	3a	lx
+岐阜大学教養教育推進部門	0x5ah0zvg8	3t	lx
+岐阜大学 日本語・日本文化教育センター	0x5ag0zvge	3d	lx
+岐阜大学水泳部	0x4yh0zvsc	3t	lx
+岐阜大学 流域圏科学研究センター	0x56h0zvna	3t	lx
+岐阜大学流域圏科学研究センター高山試験地	0ylku11cat	4c	ml
+岐阜大学環境社会共生体研究センター	0x56h0zvna	3t	lx
+岐阜大学生協 PECO	0x5cm0zvi8	4a	lx
+岐阜大学生協 中央店	0x54v0zvgy	4k	lx
+岐阜大学生協医学部店	0x5fb0zv7r	4k	lx
+岐阜大学生協 第1食堂	0x54o0zvgs	8	lx
+岐阜大学生命科学総合研究支援センター動物実験分野	0x5ft0zv5j	41	lx
+ローソン 岐阜大学病院	0x5j90zv67	2k	lx
+岐阜大学医学部附属病院	0x5ks0zv6h	4v	lx	岐阜大学病院
+岐阜大学病院	0x1dz0zwwy	4v	lx
+岐阜大学病院	0x5i10zv3j	31	lx
+岐阜大学病院内簡易郵便局	0x5is0zv5t	5d	lx
+タリーズコーヒー 岐阜大学病院店	0x5gf0zv5b	1b	lx
+岐阜大学病院 循環器・腎臓内科	0x1nl0zxci	4v	lx
+岐阜大学講堂	0x5900zvgn	3t	lx
+岐阜大学農学部附属美濃加茂農場	0x3sw10ktn	5a	mc
+岐阜大学連合農学研究科	0x5gb0zv5g	3t	lx
+岐阜大富町	0x1sz0zwvx	5k	lx
+岐阜大根発祥の地	0x3i80zvnn	57	lx
+麒麟がくる 岐阜大河ドラマ館	0x2vb0zy79	57	lx
+ミニストップ 岐阜大洞団地店	0x4o41054a	2k	lx
+岐阜大洞郵便局	0x4o31055n	5d	lx
+眼鏡市場 岐阜大福店	0x33x0zvh6	4y	lx
+ココストア 岐阜大福町店	0x31p0zvp2	4a	lx
+ローソン 岐阜大福町店	0x35g0zvhn	2k	lx
+岐阜大福郵便局	0x3640zvi1	5d	lx
+岐阜大衆焼肉 天満	0wyug0zuz6	o	lx
+ゲンキー岐阜大野店	0x5gf0zmnc	2y	ls
+ドラッグストアコスモス 岐阜大野店	0x5mn0zmq6	2y	ls
+ワークマン 岐阜大野店	0x5iw0zmu5	55	ls
+セブンイレブン 岐阜大野町五之里店	0x3vy0zmfw	2k	ls
+岐阜天文台	0wx6l0zsy0	51	lx
+岐阜県立岐阜各務野高等学校	0x01v108m3	5m	lm	岐阜女子商業高校
+岐阜女子大学	0x82f100uj	3t	lx
+岐阜女子大学デジタルミュージアム	0x1zx0zx2j	51	lx
+岐阜女子大学 入試室	0x813100ww	3t	lx
+岐阜女子大学文化情報研究センター	0x1zv0zx31	3t	lx
+岐阜女子大学 沖縄サテライト校	0db520gn1f	3t	wc
+岐阜市立女子短期大学	0x2a90ztuu	41	lx	岐阜女子短大
+岐阜市立女子短期大学	0x2a90ztuu	41	lx	岐阜女子短期大学
+岐阜女子高前	0wzw00zzhh	31	lw
+岐阜女子高校	0wzzm0zzo7	5m	lw
+牛角 岐阜宇佐南店	0wzsv0zv8t	o	lx
+あかつき 岐阜宇佐店	0wzq10zva6	n	lx
+トレジャーファクトリー岐阜宇佐店	0wzuj0zv6p	38	lx
+ローソン 岐阜宇佐東町店	0x0140zv73	2k	lx
+旭金属工業 岐阜安八工場	0wtq10zof7	47	mf
+岐阜家具梱包	0x9qq0zv89	47	lv
+岐阜家庭裁判所	0x27j0zx5e	56	lx
+岐阜家庭裁判所中津川出張所	0x6wu11iev	56	li
+岐阜家庭裁判所多治見支部	0wvjb10pnm	56	lq
+岐阜家庭裁判所大垣支部	0wxcm0zlyt	56	lr
+岐阜家庭裁判所 大垣支部調査官室	0wxco0zlys	56	lr
+岐阜家庭裁判所御嵩支部	0x2p810pwg	56	lz
+岐阜家庭裁判所郡上出張所	0xrgq10cg8	56	mg
+岐阜家庭裁判所高山支部	0ylqn10z40	56	ml
+岐阜富士工器	0wyq5105bv	4a	lm
+岐阜将棋クラブ	0x1c40zxb7	3u	lx
+岐阜小学校	0x2ue0zxoi	43	lx
+岐阜小町	0x1870zx7n	1o	lx
+ノックス岐阜(就労移行)	0x1830zxa2	3o	lx
+岐阜尻毛郵便局	0x35f0ztsc	5d	lx
+岐阜屋	0woyo106c9	5i	r2
+岐阜屋	0x1rd0zx8f	5i	lx
+岐阜屋	0xmvy1680t	1o	um
+ガーデンコート岐阜屋壱番館	1341118s2u	37	h6
+ガーデンコート岐阜屋弐番館	135gh18oi4	37	h7
+岐阜屋生花店	0wv7a10ppz	53	lq
+岐阜屋諏訪インター給油所	0yaws12v1p	2e	1am
+岐阜屋金物店	0w9nq0ya4e	36	xi
+森住建 岐阜展示場	0wzhb0ztxe	3d	lx
+ダイナム 岐阜山県店	0x8bu0zyzj	2j	lv
+ダイナム岐阜山県店	0x8pv0zyeu	2j	lv
+トヨタカローラ岐阜岐南店	0wzm60zyxi	59	lw
+ペンギンベーカリー 岐阜岐南店	0wzf10zzcp	m	lw
+ゼンリン 岐阜岐阜営業所	0wzt50zug9	3d	lx
+トヨタカローラ岐阜岐阜店	0wzma0zvdx	59	lx
+岐阜岡女堂	0x1lg0zx3b	7	lx
+ブロンコビリー 岐阜岩崎店	0x5i80zyj6	q	lx
+ローソン 岐阜岩崎店	0x5y30zyuq	2k	lx
+岐阜岩戸郵便局	0x1iv0zz0a	5d	lx
+二代目長助 岐阜岩滝店	0x2ie103mb	5j	lx
+支留比亜珈琲 岐阜岩滝店	0x2hh103mr	1b	lx
+ソフトバンク岐阜岩田	0x36f103cn	3y	lx
+岐阜岩田坂郵便局	0x2vd102b2	5d	lx
+セブンイレブン 岐阜岩田東2丁目店	0x2tn103es	2k	lx
+岐阜島郵便局	0x2kv0zvou	5d	lx
+THK 岐阜工場	0wxmv0zaul	47	mh
+キッコーマンソイフーズ 岐阜工場	0wxyz0zqac	47	m7
+ジャパンパイル 岐阜工場	0x7u20zpig	4a	m2
+タカミヤ 岐阜工場	0wvyy0zqzt	47	lt
+ナブテスコ 岐阜工場	0wwto0zg12	47	lp
+ワゴーパッケージテクノ 岐阜工場	0x1m310r37	2a	lz
+内外電機 岐阜工場	0x26810s3m	47	lz
+加藤製作所 岐阜工場	0wmi60zpcw	47	m5
+山田技研 岐阜工場	0x6bf0zrj7	47	m2
+日本毛織 岐阜工場	0wzws108bn	47	lm
+東栄化工 岐阜工場	0wtk40zoad	47	mf
+東栄管機 岐阜工場	0x633103hn	4a	mi
+岐阜工業	0wlxi1059e	3d	rk
+岐阜県立岐阜工業高校	0wybl0zx8s	5m	mb	岐阜工業
+岐阜工業 仙台営業所	135p118yib	3d	h4
+岐阜県立岐阜工業高校	0wybl0zx8s	5m	mb	岐阜工業高校
+岐阜県立岐阜工業高校	0wybl0zx8s	5m	mb	岐阜工業高等学校
+岐阜工業高等専門学校	0x3ub0zqfo	41	m2
+岐阜工業高等専門学校 剣道場	0x3z20zqdx	2p	m2
+Enn,岐阜市	0x3d70zx4d	1a	lx
+プティカシェット(岐阜市)	0x0h80zu5r	50	lx
+佐野 (岐阜市)	0x95p0zuab	57	lv
+岐阜市 Cafe ciel	0x10s0zwwq	1a	lx
+岐阜市お稽古サロン プリフラ・スタジオ アンジェリカ	0x0i40zthg	50	lx
+岐阜市お稽古サロン プリフラ・スタジオ アンジェリカ	0x0nn0zubw	50	lx
+岐阜市ステーションプラザ	0x10q0zwzu	4c	lx
+岐阜市スポーツ交流センター	0x2o90ztcg	2s	lx
+岐阜市ネイルココロ 深爪改善・自爪育成が得意なネイルサロン	0x3z70zudj	50	lx
+岐阜市ネイルサロン ウーア	0x0ju0zu97	50	lx
+岐阜市のパーソナルジム『ゆきどけ』	0x1p20zydk	2p	lx
+岐阜市の写真館/清水スタジオ	0x1gb0zxhe	3d	lx
+岐阜市の美容室Lap.S(ラップス)	0x2eq1645t	50	10i
+岐阜市の美容室 クラールヘアー	0x19c0zxrc	50	lx
+田中屋商店(岐阜市の酒屋)	0x54h0zyfb	5i	lx
+田中屋商店ー岐阜市の酒屋	0x1k60zxr0	5i	lx
+岐阜市三田洞神仏温泉	0x5up0zzc0	50	lx
+岐阜市三里公民館	0x0h70zvya	3h	lx
+岐阜市 上下水道事業部 営業課	0x0nt0zy24	4c	lx
+岐阜市 不妊整体・女性専科	0wyf00zwfw	4f	lx
+岐阜市中央卸売市場	0wz4w0zx25	57	lx
+岐阜市中央卸売市場	0x5dy107hz	2u	mi
+岐阜市中央卸売市場水産品市場	0wz6e0zx26	2u	lx
+岐阜市中央青少年会館	0x23e0zx09	3h	lx
+岐阜市保健所	0x1sh0zw6y	2h	lx
+岐阜市個人タクシー協組	0x3g50zvw2	3d	lx
+岐阜市元浜町 文化屋	0x3hw0zwxz	1o	lx
+岐阜市八ツ草公園野球場	0x0hj0zuxz	2s	lx
+セブンイレブン岐阜市則武店	0x3p90zw57	47	lx
+岐阜市加納	0wzoj0zwwu	u	lx
+岐阜市加納	0x01i0zx1t	u	lx
+岐阜市 北市民健康センター	0x47j0zzbe	3w	lx
+岐阜市 北東部コミュニティセンター	0x6dm102aq	3h	lx
+岐阜市北西部体育館	0x3sw0zw0q	4c	lx
+岐阜市北西部運動公園	0x2nc0zti8	2s	lx
+岐阜市 北部コミュニティセンター	0x4ut0zy6u	3h	lx
+岐阜市北部体育館	0x4n40zw2n	2s	lx
+岐阜市北青少年会館	0x4og0zy5u	3h	lx
+岐阜市医師会准看護学校	0x2eq0zwax	3u	lx
+岐阜市医師会訪問看護ステーション	0x2ei0zwaw	3c	lx
+岐阜市南部コミュニティセンター	0x03k0zx9x	3h	lx
+岐阜市南部スポーツセンター	0wy6b0zv0i	2r	lx
+岐阜市厚生館	0x2vg101mn	3c	lx
+岐阜市在宅介護支援センターいこいの里	0x2b010434	3c	lx
+岐阜市在宅介護支援センターサワダ	0x1mk100uy	3c	lx
+岐阜市在宅介護支援センターサンライフ彦坂	0x7xl0zvki	3c	lx
+岐阜市在宅介護支援センターちかいし	0x2yx0zw9l	3c	lx
+岐阜市在宅介護支援センターやすえ	0x0x90ztx1	3c	lx
+岐阜市在宅介護支援センター喜の里	0wz1d0zv86	3c	lx
+岐阜市在宅介護支援センター大洞岐協苑	0x4y01063w	3c	lx
+岐阜市在宅介護支援センター寺田	0x1q10zsl2	3c	lx
+岐阜市在宅介護支援センター岐阜市医師会	0x1yw0zws7	3c	lx
+岐阜市在宅介護支援センター岩砂	0x4rq0zyi2	3c	lx
+岐阜市在宅介護支援センター平野	0x4rr0zup6	3c	lx
+岐阜市在宅介護支援センター白山	0x1ed0zx96	3c	lx
+笠松病院・岐阜市地域包括支援センター境川	0wyzx0zv7m	31	lx
+岐阜市地域包括支援センター長良	0x4qq0zyhh	3c	lx
+岐阜市子ども・若者総合支援センター	0x24c0zx0j	3h	lx
+岐阜市子ども・若者総合支援センター長良幼児支援教室	0x4730zzb9	3c	lx
+岐阜市子ども遊び場	0x3fz0zt4e	3g	lx
+岐阜市子ども遊び場(三輪南No39-10)	0x6vb101sv	3g	lx
+岐阜市子ども遊び場(三輪南No39-14)	0x6sz101h7	3g	lx
+岐阜市安食字志良古26番地31	0x75o0ztzn	2x	lx
+岐阜市寿松苑	0x77j0zxjq	3c	lx
+岐阜市少年自然の家	0x9d2102px	20	lx
+岐阜市少年自然の家	0x9dv102r0	3h	lx
+ジャザサイズ岐阜市/山本孝代クラス	0x5di0zuib	2s	lx
+三光社 岐阜市 岐阜駅 近くの本屋 広文堂	0x1810zxb7	4k	lx
+岐阜市岐陽体育館	0x0zo0zym2	2p	lx
+岐阜市島西グランド	0x2320zwzs	3g	lx
+岐阜市 川原町界隈	0x34c0zy3n	57	lx
+岐阜市 市橋コミュニティセンター	0x07k0zu8s	3h	lx
+岐阜市市橋公民館	0x0i10zudl	3h	lx
+岐阜市平和通り	0x3vz0zy2h	1o	lx
+岐阜市役所	0x1az0zxyr	4c	lx
+岐阜市役所	0x1zb0zx5a	4c	lx
+岐阜市役所	0x2aq0zx73	4c	lx
+岐阜市役所	0x48t0zwbu	4c	lx
+岐阜市役所/Gifu City	0x2af0zx6y	4c	lx
+岐阜市役所 サンフレンドうずら・児童センター・障害者センター	0wyim0zv9z	4c	lx
+岐阜市役所 じゅうろくプラザ	0x11s0zwuk	7	lx
+岐阜市役所・メディアコスモス	0x2b20zx96	31	lx
+岐阜市役所リサイクルセンター	0x4960zujw	4c	lx
+岐阜市役所上下水道事業部	0x0oq0zy3s	4c	lx
+岐阜市役所 中央卸売市場食品衛生検査室	0wz4m0zx21	3d	lx
+岐阜市役所佐波保育所	0wxkd0zued	49	lx
+岐阜市役所保健所健康増進課・岐阜市柳ケ瀬健康ステーション	0x1rf0zx1i	3g	lx
+岐阜市役所八ツ寺別館	0x1z80zx5s	3h	lx
+岐阜市役所内郵便局	0x2b70zx5y	5d	lx
+岐阜市役所加納公園テニスコート.サッカー場	0x08j0zxb7	4c	lx
+岐阜市役所加納小学校	0x0db0zxcw	43	lx
+岐阜市役所北部コミュニティセンター	0x4uw0zy72	3h	lx
+岐阜市役所北部事務所	0x4ej0zy44	3w	lx
+岐阜市役所北青少年会館	0x4oc0zy5p	4c	lx
+岐阜市役所南市民健康センター	0wzaf0zwjj	4c	lx
+岐阜市役所南庁舎	0x1x90zx9y	4c	lx
+岐阜市役所南庁舎前 バス停	0x1xs0zxa9	31	lx
+岐阜市役所 南部東事務所	0x0420zx9m	4c	lx
+岐阜市役所 南部西事務所	0x0ee0zun2	4c	lx
+岐阜市役所岐阜公園総合案内所	0x2ze0zy7q	4c	lx
+岐阜市役所岐阜薬科大学三田洞キャンパス	0x6750zzky	3t	lx
+岐阜市役所岐阜西中学校	0x2w50zt5f	3a	lx
+岐阜市役所岩小学校	0x46n103i6	43	lx
+岐阜市役所岩野田北小学校	0x6st0zysy	43	lx
+岐阜市役所市橋公民館	0x0hv0zuds	4c	lx
+岐阜市役所市民参画部ぎふメディアコスモス事業課	0x2dy0zx75	3p	lx
+岐阜市役所市民総合体育館	0x1ao0zys2	2s	lx
+ヤマザキショップ 岐阜市役所店	0x2b40zx6t	2k	lx
+岐阜市役所 掛洞苑・リサイクルまんが館	0x9890zs0d	3p	lx
+岐阜市役所 教育委員会 教育施設課 建設計画係	0x1xe0zx8r	4c	lx
+岐阜市役所文化センター	0x1gi0zx0d	3h	lx
+岐阜市役所 日光事務所	0x32s0zw47	4c	lx
+岐阜市役所 早田公民館	0x3cb0zwx2	3h	lx
+岐阜市役所 木田環境事務所	0x49y0zugr	3n	lx
+岐阜市役所本郷児童センター	0x2bu0zwd5	4c	lx
+岐阜市役所東部クリーンセンター	0x3le10564	4h	lx
+岐阜市役所東部事務所	0x44j103wa	4c	lx
+岐阜市役所柳津公民館	0wxnb0zvia	3p	lx
+岐阜市役所柳津地域振興事務所 もえぎの里生涯学習センター	0wxin0zu09	3u	lx
+岐阜市役所柳津地域振興事務所高桑コミュニティ会館	0wwxv0ztet	4c	lx
+岐阜市役所柳津小学校	0wxsu0zuw4	43	lx
+岐阜市役所梅林児童館	0x1hh0zxwl	3g	lx
+岐阜市役所 立体駐車場	0x2aa0zx97	5k	lx
+岐阜市役所網代小学校	0x86k0zsqc	43	lx
+岐阜市役所茜部小学校	0wyv90zwv6	43	lx
+岐阜市役所 西別館	0x2200zx5s	4c	lx
+岐阜市役所 西部事務所	0x4rq0ztok	4c	lx
+岐阜市役所西部体育館	0x0k90ztqy	2s	lx
+岐阜市役所西郷公民館	0x5px0zsa5	3h	lx
+岐阜市役所農林部農業委員会	0x1xe0zx8s	4c	lx
+岐阜市役所野一色テニスコート	0x14h100gt	2s	lx
+岐阜市役所金華公民館	0x2ta0zxn9	4c	lx
+岐阜市役所長森南公民館	0wzyw10013	4c	lx
+岐阜市役所 長良公園管理事務所	0x3g10zyve	3w	lx
+岐阜市役所青山青少年会館	0x4hh0zsni	3h	lx
+岐阜市役所鶉小学校	0wynw0zv66	43	lx
+岐阜市役所鷺山公民館	0x44e0zwrj	4c	lx
+岐阜市役所鷺山子ども館	0x3ub0zwuv	4c	lx
+岐阜市教育研究所	0x4j8104p0	3u	lx
+岐阜市文化センター	0x1g20zx0c	3h	lx
+岐阜市日光コミュニティセンター	0x32l0zw3h	3h	lx
+岐阜市明徳公民館	0x23q0zx1p	3h	lx
+岐阜市東部コミュニティセンター	0x44t10400	3h	lx
+岐阜市東部体育館	0x45h103ya	2r	lx
+岐阜市松風荘	0x2we101o3	3c	lx
+岐阜市柳ケ瀬	0x1hs0zx2b	2g	lx
+岐阜市柳ケ瀬	0x1k60zxr0	2g	lx
+岐阜市柳ケ瀬	0x1rk0zxar	2g	lx
+岐阜市柳ケ瀬子育て支援施設 ツナグテ	0x1mt0zx0t	3h	lx
+岐阜市柳津地域振興事務所	0wxot0zvj3	4c	lx
+メナードフェイシャルサロン岐阜市橋	0x0c50zueb	50	lx
+ゲオ岐阜市橋店	0x0ba0zuo6	38	lx
+セカンドストリート岐阜市橋店	0x0h10zulz	38	lx
+タートル岐阜市橋店	0x07b0zurr	3y	lx
+ダイソー 岐阜市橋店	0x0f50zunt	2w	lx
+ピッツェリアマリノ 岐阜市橋店	0x09c0zury	y	lx
+ロッテリア 岐阜市橋店	0x07h0zumz	1p	lx
+岐阜市橋郵便局	0x0gp0zugq	5d	lx
+岐阜市歯科医師会	0x1pt0zxbz	4n	lx
+岐阜市歴史博物館	0x2uh0zy73	51	lx
+岐阜市歴史博物館分館・加藤栄三・東―記念美術館	0x2yv0zydp	51	lx
+岐阜市民会館	0x28g0zx26	3w	lx
+岐阜市民公園 岐阜市畜産センター公園	0x6ui0zxbn	3g	lx
+岐阜市民球場	0x1k60zxr0	2r	lx
+岐阜市民球場	0x4u40zxzi	2s	lx
+岐阜市民病院	0x1d50zv8c	4v	lx
+岐阜市消防本部	0x25x0zx2x	4r	lx
+岐阜市消防本部北消防署	0x3ql0zxdj	4r	lx
+岐阜市畜犬管理センター	0x01v0zzd0	4c	lw
+岐阜市 畜産センター	0x53j0zy9x	2h	lx
+岐阜市畜産センター公園	0x6j20zxqq	57	lx
+岐阜市畜産センター公園	0x73d0zxlh	3g	lx
+岐阜市盲人ホーム白杖園	0x2aq0zwvv	3c	lx
+岐阜市社会福祉協議会南部センター	0wzaf0zwji	4c	lx
+岐阜市社会福祉協議会基幹型在宅介護支援センター	0x1tv0zw7r	3c	lx
+岐阜市秋沢	0x6oc0zqyk	1a	m2
+岐阜市科学館	0x0kp0zuyp	51	lx
+岐阜市 稲葉神社	0wxlh0zmxt	40	lr
+岐阜市立七郷小学校	0x43s0zt32	43	lx
+岐阜市立三輪中学校	0x7mo102o8	3a	lx
+岐阜市立三輪北小学校	0x8ah102vr	43	lx
+岐阜市立三輪南小学校	0x77u102cy	43	lx
+岐阜市立三里小学校	0x0gm0zvvd	43	lx
+岐阜市立中央図書館	0x2eb0zx7h	3p	lx
+岐阜市立京町保育所	0x29o0zwu9	49	lx
+岐阜市立則武小学校	0x3ty0zvsd	43	lx
+岐阜市立則武小学校	0x4rv0zv6j	43	lx
+岐阜市立加納西小学校	0x0ld0zwjj	43	lx
+岐阜市立厚見中学校	0x0460zydq	3a	lx
+岐阜市立厚見中学校	0x0og0zygm	3a	lx
+岐阜市立図書館分館	0x0zb0zx4z	3p	lx
+岐阜市立図書館東部図書室	0x44r103zy	3p	lx
+岐阜市立図書館西部図書室	0x4p40ztmm	3p	lx
+岐阜市立図書館長森図書室	0x0xa0zzz1	3p	lx
+岐阜市立図書館 長良図書室	0x3ss0zxxh	3p	lx
+岐阜市立城西小学校	0x3fp0zv7f	43	lx
+岐阜市立境川中学校	0wxya0zund	3a	lx
+岐阜市立女子短期大学	0x2a90ztuu	41	lx
+岐阜県立岐阜北高等学校	0x36u0zwfj	5m	lx	岐阜市立女子高等学校
+岐阜市立岐阜中央中学校	0x25w0zwwg	3a	lx
+岐阜市立岐阜商業高等学校	0x0nt0zts3	5m	lx	岐阜市立岐阜商業高校
+岐阜市立岐阜商業高等学校	0x0nt0zts3	5m	lx
+岐阜市立岐阜小学校	0x2v60zxof	43	lx
+岐阜市立岐阜特別支援学校	0x5220zsmf	3u	lx
+岐阜市立岐阜西中学校	0x2x10zt6z	3a	lx
+岐阜市立岩野田中学校	0x6mf0zy49	3a	lx
+岐阜市立岩野田小学校	0x6b50zyue	43	lx
+岐阜市立島中学校	0x34a0zw69	3a	lx
+岐阜市立島中学校	0x37b0zvdl	3a	lx
+岐阜市立島小学校	0x2jd0zv9q	43	lx
+岐阜市立常磐小学校	0x4y50zxhf	43	lx
+岐阜市立徹明さくら小学校	0x1dp0zwag	43	lx
+岐阜市立恵光学園	0x45s0zzdo	49	lx
+岐阜市立方県小学校	0x7r20zusc	43	lx
+岐阜市立日野小学校	0x2k31014b	43	lx
+岐阜市立日野小学校	0x38a100kb	43	lx
+岐阜市立本荘小学校	0x15h0zve9	43	lx
+岐阜市立本荘小学校	0x1lc0zvkw	43	lx
+岐阜市立梅林中学校	0x19e0zymx	3a	lx
+岐阜市立網代小学校	0x87x0zson	43	lx
+岐阜市立華陽保育所	0x0xk0zy1h	49	lx
+岐阜市立藍東学園	0x4sa1059c	43	lx
+岐阜市立西郷小学校	0x5rr0zsbn	43	lx
+岐阜県立岐阜北高等学校	0x36u0zwfj	5m	lx	岐阜市立農業高等学校
+岐阜市立長森中学校	0x17n100bh	3a	lx
+岐阜市立長森西小学校	0x18z0zzgi	43	lx
+岐阜市立長良中学校	0x3w00zxox	3a	lx
+岐阜市立長良中学校(旧長良中学校)	0x3e40zxug	3a	lx
+岐阜市立長良小学校	0x3ub0zyj2	43	lx
+岐阜市立長良東小学校	0x3s70zz3w	43	lx
+岐阜市立長良西小学校	0x3r40zxy4	43	lx
+岐阜県立長良高等学校	0x3v10zytz	5m	lx	岐阜市立長良高等学校
+岐阜市立陽南中学校	0x0h40zx05	3a	lx
+岐阜市立陽南中学校	0x0n40zw4u	3a	lx
+岐阜県立岐阜北高等学校	0x36u0zwfj	5m	lx	岐阜市立高等学校
+岐阜市立鷺山小学校	0x3ss0zx5x	43	lx
+岐阜市立鷺山小学校	0x4830zwm5	43	lx
+岐阜市 美容院	0wzde0ztor	50	lx
+岐阜市芥見	0x4ei103al	1o	lx
+岐阜市芥見5丁目ファミリーマート	0x46t103i5	38	lx
+岐阜市芥見公民館	0x4ct103ch	4c	lx
+岐阜市芥見諏訪山グランド	0x46t103hw	2s	lx
+岐阜市蔵前 手力雄神社	0wzxd100p3	57	lx
+岐阜市薮田南1	0wzrp0zugf	49	lx
+岐阜市衛生試験所	0x68h0zzkh	3d	lx
+岐阜市西部コミュニティセンター	0x4p20ztmu	3h	lx
+岐阜市西野町	0x26u0zwed	21	lx
+岐阜市、長良、Nagara整骨院	0x5di0zuib	4f	lx
+岐阜市長良川	0wyzx0zvrg	46	lx
+岐阜市長良川防災・健康ステーション	0x3bu0zxtd	3h	lx
+岐阜市雄総	0x3hk0zzb7	57	lx
+岐阜市青山青少年会館	0x4hf0zsn6	3h	lx
+岐阜市食肉地方卸売市場	0wxyq0zvsb	4c	lx
+岐阜市鵜飼観覧船造船所	0x36h0zyer	47	lx
+岐阜幼稚園	0x2em0zwy9	49	lx
+ディオーネ 岐阜店 Dione	0wzlw0zxkb	50	lx
+キーパーラボ 岐阜店 - KeePer LABO	0x1lq0zxlf	59	lx
+Bean's 岐阜店 - カラフルタウン岐阜	0x1k60zxr0	2o	lx
+プリマプリート 岐阜店《医療提携サロン》	0x0qp0zwom	50	lx
+ぶんごや岐阜店楽天ショップ	0x1230zu9h	5i	lx
+岐阜御杉郵便局	0x2i50zx4i	5d	lx
+岐阜徹明通3丁目	0x1mg0zww8	5k	lx
+岐阜徹明通4丁目	0x1mm0zwqj	5k	lx
+岐阜徹明郵便局	0x1la0zx84	5d	lx
+岐阜徹明郵便局	0x1mi0zx30	5d	lx
+デイリーヤマザキ岐阜恵那峡店	0x5ic11e3n	2k	li
+デイリーヤマザキ岐阜恵那峡店	0x6hl11cdz	2k	m0
+エニタイムフィットネス岐阜恵那店	0x3w011bu9	2p	m0
+トヨタカローラ岐阜恵那店	0x4gs11d05	59	m0
+ネッツトヨタ岐阜 恵那店	0x4l111bap	59	m0
+Tkc 岐阜情報サービスセンター	0x15g0zwr3	3d	lx
+ジョイフル岐阜折立店	0x4ln0zvdq	1o	lx
+アイデザインホーム岐阜支店 各務原展示場	0x12q10567	4a	lm
+日本通運 岐阜支店安八倉庫	0wu070zoq7	4b	lr
+三井住友海上火災保険 岐阜支店 岐阜第一支社	0x1660zwqx	2y	lx
+三井住友海上火災保険 岐阜支店 東濃支社	0wvah10pa0	2y	lq
+中日新聞 岐阜支社	0x1qb0zx7h	3d	lx
+新極真会 岐阜支部	0x0730zlwa	2s	lr
+Bellmart岐阜改札内	0x1030zwz8	4a	lx
+岐阜新聞・岐阜放送ハウジングギャラリー	0x00e0zul0	3d	lx
+Nhk岐阜放送局番組等の問い合わせ	0x2a70zwz8	3d	lx
+岐阜整骨院	0x1am0zx3s	4f	lx
+セブンイレブン 岐阜敷島町3丁目店	0x1570zvw1	2k	lx
+創価学会 岐阜文化会館	0wzrj0zuro	40	lx
+岐阜文芸社	0x7zg102f3	3d	lx
+岐阜新聞社	0x24q0zxcz	3d	lx
+岐阜新聞社ひだ高山総局	0ylhg10zfi	3d	ml
+岐阜新聞赤坂販売所柳井新聞店	0wzc20zjgq	3n	lr
+岐阜新聞郡上八幡専売所	0xr2r10ccs	4k	mg
+岐阜方県郵便局	0x6pl0zuop	5d	lx
+岐阜日産	0yl7810ymt	4b	ml
+岐阜日産自動車 岐阜日産イオンモール土岐店	0ww8110rq0	59	ln
+岐阜日産にっさんパーク各務原鵜沼店	0x0h210amk	59	lm
+岐阜日産自動車	0x3gk0zx7z	59	lx
+岐阜日産自動車	0x4g90zy1r	59	lx
+岐阜日産自動車	0x4h50zxmj	59	lx
+岐阜日産自動車 GN biz mates	0x1ka0zytz	59	lx
+岐阜日産自動車 オートシェルジュ可児	0x1hi10jd7	59	ll
+岐阜日産自動車 オートシェルジュ岐阜	0wzov0zziw	59	lw
+岐阜日産自動車 オートシェルジュ関	0x6wp107b9	59	mi
+岐阜日産自動車 カーパレス 大垣インター	0wtwi0zmae	59	lr
+岐阜日産自動車 カーパレス鏡島	0x1230zu31	59	lx
+岐阜日産自動車 サンブリッジ北方店	0x2nv0zr3e	59	lk
+岐阜日産自動車 テクニカルステーション	0x2do106x2	59	lm
+岐阜日産自動車 中津川店	0x51a11ed2	59	li
+岐阜日産自動車 中津川西店	0x4xs11e6z	59	li
+岐阜日産自動車 各務原そはら店	0x091105d7	59	lm
+岐阜日産自動車 各務原店	0x0f8106ci	59	lm
+岐阜日産自動車 土岐店	0wxqy10uq5	59	ln
+岐阜日産自動車 土岐肥田店	0wx9o10v4p	59	ln
+岐阜日産自動車 多治見バイパス店	0wvp910ou0	59	lq
+岐阜日産自動車 多治見池田店	0wv1710o4r	59	lq
+岐阜日産自動車 大垣インター店	0wtvd0zma8	59	lr
+岐阜日産自動車 大垣万石店	0wx7v0zolk	59	lr
+岐阜日産自動車 大垣店	0wwqm0znp7	59	lr
+岐阜日産自動車 大垣西店	0wxok0zhy0	59	lr
+岐阜日産自動車 大垣赤坂店	0wyxm0zjwd	59	lr
+岐阜日産自動車 岐阜西店	0wyiv0ztsk	59	lx
+岐阜日産自動車 島店	0x29g0zv44	59	lx
+岐阜日産自動車 日産プリンス飛騨販売	0ym5910yp4	59	ml
+岐阜日産自動車 日産プリンス飛騨販売 神岡営業所	0yzee113kn	59	mj
+岐阜日産自動車 本巣店	0x3kn0zqlj	59	m2
+岐阜日産自動車 法人営業室	0x1ks0zyti	59	lx
+岐阜日産自動車 県庁前店	0wzwo0zup4	59	lx
+岐阜日産自動車 羽島店	0wtwv0ztrq	59	me
+岐阜日産自動車 郡上店	0xrjv10bik	59	mg
+岐阜日産自動車 金園通り店	0x1kb0zysz	59	lx
+岐阜日産自動車 金華橋北店	0x3gl0zx7w	59	lx
+岐阜日産自動車 長良店	0x4h00zxma	59	lx
+岐阜日産自動車 長良福光店	0x4g90zy1n	59	lx
+岐阜日産自動車 高山インター店	0ynl610yre	59	ml
+岐阜日産自動車 高山店	0yl7310yn5	59	ml
+岐阜日石	0x0es0zudd	2e	lx
+岐阜日石	0x11q0zz5n	2e	lx
+岐阜日石	0x1ft0zxdx	2e	lx
+岐阜日石	0x3fw0zvl4	2e	lx
+岐阜日石	0x57c0zutt	2e	lx
+カーマッチ岐阜日野店	0x2fy1018u	59	lx
+ドラッグユタカ 岐阜日野店	0x2j0101bx	2y	lx
+ダイナム岐阜日野店 ゆったり館	0x2h5100q0	2j	lx
+岐阜日野自動車	0wth90zo8c	3d	mf
+岐阜日野自動車	0wymq0ztxg	59	lx
+岐阜日野自動車 多治見支店	0wv1j10npn	59	lq
+岐阜日野自動車安八営業所	0wtit0zo4t	59	mf
+岐阜日野自動車 本社	0wtio0zo4y	59	mf
+岐阜日野自動車 総合センター	0wth40zo79	47	mf
+岐阜日野自動車美濃加茂支店	0x34d10g0s	59	mc
+岐阜日野自動車高山支店	0ymlt10yik	59	ml
+ザ・ビッグエクスプレス 岐阜早田店	0x3590zx9a	5i	lx
+セブンイレブン 岐阜早田東町6丁目店	0x35d0zxc9	2k	lx
+岐阜早田郵便局	0x2wo0zwc5	5d	lx
+岐阜明徳町	0x21y0zx38	5k	lx
+セブンイレブン 岐阜明徳町店	0x22y0zx3o	2k	lx
+ローソン 岐阜春近店	0x7al103b2	2k	lx
+岐阜暴力追放推進センター	0wznv0ztun	3w	lx
+岐阜曙郵便局	0x1990zyho	5d	lx
+岐阜朝鮮初中級学校	0wwwj0zudo	3u	lx
+岐阜本宅	0x2060zvhv	21	lx
+岐阜 - 本巣	0x4id0zqgv	59	m2
+岐阜本巣CC	0xb3e0zrfq	2s	lx
+安部日鋼工業 岐阜本巣工場	0x6ma0zq6z	47	m2
+眼鏡市場 岐阜本巣店	0x48r0zqnd	4y	m2
+ダイナム岐阜本巣店 ゆったり館	0x2j90znt3	2y	m2
+岐阜本巣特別支援学校	0x7z90zryp	41	m2
+トヨタカローラネッツ岐阜 本社	0wzn70zvew	59	lx
+ファミリーマート 岐阜本荘公園店	0x1d10zvxx	2k	lx
+ファミリーマート 岐阜本荘公園店	0x22f0zxaa	2k	lx
+ニューヤマザキデイリーストア 岐阜本荘店(旧 YSPS まつなみ)	0x1ad0zvkk	2k	lx
+岐阜本荘郵便局	0x0yw0zw2k	5d	lx
+岐阜材木町郵便局	0x2xt0zxyd	5d	lx
+セルフィックス 岐阜東SS	0x0h60zz36	2e	lx
+ネクステージ 岐阜東バイパス店	0x15e0zz49	59	lx
+岐阜東リ	0wvr20zhgn	47	mk
+岐阜東リ	0wvse0zhal	4a	mk
+岐阜東中学校	0x18y100lr	3a	lx
+岐阜東高等学校	0x18w100ku	5m	lx	岐阜東中学校
+岐阜東高等学校	0x18w100ku	5m	lx	岐阜東中学校・高等学校
+KYB 岐阜東工場	0x21q10hs2	47	ll
+オートランド岐阜 東工場	0x6py0zuip	2e	lx
+岐阜東幼稚園	0x19a101e2	49	lx
+セブンイレブン 岐阜東栄町店	0x1df0zyws	2k	lx
+松屋 岐阜東栄町店	0x1ei0zz10	2y	lx
+東海西濃運輸 岐阜東濃支店	0wtwg10t6y	3b	ln
+岐阜東自動車学校	0wzga100hp	41	lx
+岐阜東部会館	1fn8s1fgax	3h	4q
+岐阜東郵便局	0x40m103mw	5d	lx
+岐阜東高岩町	0x1wm0zxd9	5k	lx
+岐阜東高等学校	0x18w100ku	5m	lx	岐阜東高校
+岐阜東高等学校	0x18w100ku	5m	lx
+ミニストップ 岐阜東鶉店	0wz7a0zw4j	2k	lx
+岐阜松鴻町1丁目第2	0x0wv0zxhx	5k	lx
+岐阜松鴻町4丁目	0x0oo0zxp9	5k	lx
+岐阜林造園	0x3zr100as	3d	lx
+岐阜柳ヶ瀬 Vanclub	0x1vk0zwxt	3b	lx
+岐阜柳ヶ瀬お化け屋敷「恐怖の細道」	0x1p00zx6j	5b	lx
+岐阜柳ヶ瀬商店街劇場通り	0x1li0zx2b	2o	lx
+でぶまる 岐阜柳ヶ瀬店	0x1ug0zx0v	7	lx
+はなまるうどん 岐阜柳津店	0wxs80ztep	1	lx
+エニタイムフィットネス 岐阜柳津店	0wxu40zvzu	2p	lx
+ゲオ岐阜柳津店	0wxuj0zv62	4k	lx
+スーパービバホーム岐阜柳津店	0wxxe0ztd6	36	lx
+ビバホーム岐阜柳津店	0wxxb0ztdj	36	lx
+ブリアンサエラ岐阜柳津店	0wxds0zuqj	55	lx
+ベクトル岐阜柳津店	0wxt50zwpf	38	lx
+ワンニャンハウス 岐阜柳津店	0wxwd0ztel	35	lx
+岐阜柳津店	0wxsh0zw3s	1p	lx
+眼鏡市場 岐阜柳津店	0wxtw0zw3q	4y	lx
+セブンイレブン 岐阜柳津町丸野1丁目店	0wxo70zuqy	2k	lx
+プレイグループ岐阜校	0x0ih0zwb5	49	lx
+ホームメイドクッキング岐阜校	0x1bt0zx67	41	lx
+名古屋大学学園 岐阜校	0x16o0zwoz	5m	lx
+大原法律公務員専門学校 岐阜校	0x16t0zwos	3u	lx
+日建学院 岐阜校	0x13l0zw2l	3u	lx
+ケン ゴルフアカデミー岐阜校・安八教室	0wv1c0zq7n	2l	lt
+岐阜桜通2丁目	0x1s80zwce	5k	lx
+デイリーヤマザキ岐阜梅園店	0x1k90zv73	2k	lx
+岐阜梅林公園	0x1rl0zy2e	3g	lx
+ミニストップ 岐阜梅林公園前店	0x1lk0zy5h	2k	lx
+ネッツトヨタ岐阜梅林東店	0x19f0zyua	59	lx
+岐阜梅林郵便局	0x1kp0zxtm	5d	lx
+岐阜森林管理署 七宗森林事務所 本谷詰所	0xeuz10mh0	4c	mi
+岐阜横丁	0x17q0zx13	3n	lx
+岐阜横丁ツムギボシ	0x1co0zwnd	7	lx
+岐阜横丁ビアガーデン	0x17v0zx1g	1n	lx
+岐阜橋	1fol91fhpw	4m	4q
+岐阜橋	1fomh1fhvw	31	4q
+吉野家 岐阜橋島店	0wue20zs6r	7	me
+auショップ岐阜正木	0x4310zw49	3y	lx
+はなまるうどん 岐阜正木店	0x3z60zvqx	1	lx
+エディオン 岐阜正木店	0x4fb0zw27	3y	lx
+ガリバーアウトレット岐阜正木店	0x3yj0zvqd	59	lx
+ケーズデンキ 岐阜正木店	0x4fk0zw9e	3y	lx
+コンタクトランド岐阜正木店	0x42y0zw2w	4y	lx
+サガミ 岐阜正木店	0x4er0zw69	7	lx
+シルビアコーヒー 岐阜正木店	0x4f40zwfg	1b	lx
+スシロー 岐阜正木店	0x4780zvup	3	lx
+ドコモショップ岐阜正木店	0x43k0zvq7	3y	lx
+岐阜正木郵便局	0x3vf0zw66	5d	lx
+朝日大学	0wysh0zrsv	3t	m7	岐阜歯科大学
+岐阜毛被 第三工場	0x02w0zk7u	47	lr
+岐阜江崎郵便局	0x0tf0ztfd	5d	lx
+岐阜 池田山	0wpo710588	2s	rs
+ザ・ビッグエクストラ 岐阜池田店	0x21v0zj8z	5i	m4
+ワークマンプラス岐阜池田店	0x3a20ziw2	55	m4
+セブンイレブン 岐阜池田町本郷店	0x3u40zimu	2k	m4
+岐阜沖ノ橋町1丁目	0x1r60zwgz	5k	lx
+まねきねこ 岐阜河渡	0x13u0zsfu	3i	lx
+エニタイムフィットネス 岐阜河渡店	0x17s0zsfc	2p	lx
+ゲオ岐阜河渡店	0x17h0zscr	4k	lx
+セカンドストリート岐阜河渡店	0x1650zsdn	38	lx
+買取王国 岐阜河渡店	0x19m0zsk4	38	lx
+パスタ・デ・ココ 岐阜河渡橋店	0x19e0zsmb	w	lx
+岐阜泌尿器科	0x1bf0zvwv	2h	lx
+岐阜洋らんセンター	0wx9c0zfoa	28	lp
+ソフトバンクショップ 岐阜流通センター	0wxx40ztj6	4d	lx
+岐阜流通センター	0wxlm0ztf7	31	lx
+岐阜流通センター北口	0wxw30ztn0	31	lx
+岐阜流通センター南口	0wxgv0ztc2	31	lx
+トヨタカローラ岐阜 海津店	0wmpf0zmwk	59	m5
+岐阜清住町1丁目	0x19k0zxe3	5k	lx
+岐阜清住町2丁目	0x14m0zxdf	5k	lx
+岐阜清流病院	0x3100zt6y	4v	lx
+岐阜清流高等特別支援学校	0x4hj104z6	3u	lx
+岐阜清流高等特別支援学校前 バス停	0x4kl104sh	31	lx
+岐阜溝口工業	0x3w10zrhh	3d	m2
+岐阜溝旗町2丁目	0x1e00zxjp	5k	lx
+岐阜献血ルーム アクティブG	0x1040zwxd	2h	lx
+岐阜献血ルーム アクティブG	0x1090zvnx	2h	lx
+タイムズ岐阜玉姓町	0x1bj0zwvg	5k	lx
+銀座あまくさ 岐阜玉宮	0x1bf0zx2j	7	lx
+橋勘商店 岐阜玉宮店	0x1790zx1r	7	lx
+岐阜現代美術館	0x4ck10846	51	mi
+セブンイレブン岐阜琴塚3丁目店	0x1hl101d5	2k	lx
+ウエルシア岐阜琴塚店	0x1x2101ef	2y	lx
+ダイナム 岐阜瑞浪店	0wwbl10yx0	2j	m6
+ダイナム岐阜瑞浪店	0wwbz10zm6	2j	m6
+トヨタカローラ岐阜 瑞浪店	0wxo61100e	59	m6
+岐阜 瑞穂市(穂積)の整体 みつむら接骨院	0x15g0zqn0	4f	m7
+MEGAドン・キホーテ 岐阜瑞穂店	0wz4g0zrj6	2w	m7
+エニタイムフィットネス岐阜瑞穂店	0wz0d0zrhs	2p	m7
+クラージュホーム岐阜瑞穂店	0wz1q0zr4n	3d	m7
+ジョイフル 岐阜瑞穂店	0wz440zrjm	1o	m7
+ドトールコーヒーショッププラント岐阜瑞穂店	0wxxh0zqwd	1b	m7
+ニトリ 岐阜瑞穂店	0wz7w0zrwa	36	m7
+岐阜花き卸売市場(岐阜生花市場協同組合)	0x0sc100hj	48	lx
+岐阜生花市場協組	0x0rw100h2	2u	lx
+岐阜産業会館	0x0230zvma	31	lx
+日下部邸跡・岐阜町本陣跡	0x2k20zxou	57	lx
+岐阜町道標	0wxp10zmeg	57	lr
+岐阜病院	0x2t2101e7	4v	lx
+岐阜相続診断士事務所 古川才智英	0x4je0zszy	4h	lx
+柳津町 (岐阜県)	0wxnf0zvid	4c	lx
+金華山 (岐阜県)	0x2ud0zxq3	45	lx
+岐阜県LPガス協会	0x3f40zro7	3d	lk
+岐阜県アンテナショップ ジ・フーズ	0wlqk101gs	28	qy
+岐阜県クリーニング業生活衛生同業組合	0wz960ztu5	2i	lx
+岐阜県グリーンスタジアム	0wz5s1051s	2r	lm
+川崎重工ホッケースタジアム	0wz7510534	2s	lm	岐阜県グリーンスタジアム
+岐阜県こどもの国こどもの家	0wrcy0zh69	3g	mk
+岐阜県シンクタンク庁舎	0wzmn0zttw	3w	lx
+岐阜県スポーツ科学センター	0x3r80zxlz	2p	lx
+岐阜県セラミックス技術研究所	0wu6t10qzu	4c	lq
+岐阜県のテントサウナ/Itadori SAUNA	0xkq9101u3	50	mi
+岐阜県の塔(岐阜県)	0d22o0gjwn	3m	xa
+岐阜県フットボールセンター	0wy7x100n3	2s	lm
+岐阜県ボーイスカウト運動発祥の地	0x0rv0zx2u	57	lx
+サンマルクカフェ 岐阜県マーサ21店	0x3wb0zw2h	1a	lx
+岐阜県ミュージアムひだ	0yjvd10zc6	51	ml
+岐阜県よろず支援拠点	0wzn20ztr9	4c	lx
+岐阜県下呂土木事務所	0y1nl10vqz	3w	lh
+岐阜県下呂総合庁舎	0y1mo10vqg	4c	lh
+岐阜県下呂農林事務所	0y1nb10vqz	3w	lh
+明治卅七八年戦役 岐阜縣下戦病死者 忠魂碑	0x2kt0zxsj	57	lx
+アクア・トト ぎふ	0wy3g1013g	4b	lm	岐阜県世界淡水魚園水族館
+岐阜県世界淡水魚園水族館	0wy3l10139	4o	lm
+岐阜県中央家畜市場	0wzkv0zv6w	4a	lx
+岐阜県中濃家畜保健衛生所	0x3ax10hq7	3w	mc
+岐阜県中濃建設事務所	0x3b710hpz	3w	mc
+岐阜県中濃振興局	0x3b210hpz	3w	mc
+岐阜県中濃振興局中濃北部事務所	0xach1081k	3w	md
+岐阜県中濃県税事務所	0xaci10812	3w	md
+岐阜県中濃総合庁舎	0xab91080s	3w	md
+岐阜県中濃農林事務所	0xaci1081n	3w	md
+岐阜県中華組合	0x1ln0zxly	2y	lx
+乗鞍岳	0yit011m55	45	1ab	岐阜県乗鞍環境保全税
+岐阜県人材開発センター	0x3e90zx2s	4c	lx
+岐阜県保険医協会	0x15a0zwrz	3o	lx
+岐阜県保険鍼灸師会	0x1p10zwpi	4f	lx
+岐阜県信用農業協同組合連合会(JA岐阜信連) 本所	0wzl30zuve	5g	lx
+岐阜県公衆衛生検査センター	0x19f0zyxp	3l	lx
+岐阜県刃物会館	0x6nf10950	51	mi
+岐阜県加茂郡八百津町	0x67r10p6u	21	lj
+岐阜県加茂郡東白川村	0xisc1147c	21	m3
+岐阜県加茂郡東白川村	0xja6115s9	21	m3
+岐阜県加茂郡白川町役場	0xea310u8m	4c	m9
+岐阜県 北アルプス 乗鞍岳	0yt6l12imf	45	1ab
+岐阜県医師会立健康管理クリニック	0wzgi0zufz	2h	lx
+岐阜県博物館	0x6ax105lk	51	mi
+岐阜県危機管理部	0wzl70zuak	4c	lx
+岐阜県厚生農業協同組合連合会中濃厚生病院	0x7n9109lq	4v	mi
+岐阜県厚生農業協同組合連合会中濃病院	0x7le109nl	4v	mi
+岐阜県厚生農業協同組合連合会岐北総合病院	0x7de0zzb8	4v	lv
+岐阜県厚生農業協同組合連合会揖斐総合病院	0x6pd0zitn	4v	m1
+岐阜県厚生農業協同組合連合会東濃中部医療センター 土岐市国民健康保険駄知診療所	0wv1p10x89	2h	ln
+岐阜県口腔保健センター障害者歯科診療所	0x05b0zx9s	4n	lx
+岐阜県古川土木事務所	0ytgf10su6	3w	mj
+岐阜県可児市の美空間サロン美容院美容室Arfen Beaute	0x1xr10klp	50	ll
+岐阜県可児市花フェスタ記念公園	0wnwl10p0j	3g	s9
+岐阜県可茂土木事務所	0x3b510hq7	3w	mc
+岐阜県可茂総合庁舎	0x3bh10hoc	3w	mc
+岐阜県名産販売	0wzmo0zttu	4a	lx
+岐阜県商工会連合会	0wzn30ztr9	3o	lx
+岐阜県喫茶飲食生活衛生同業組合	0x1ls0zxm0	2v	lx
+岐阜県図書館	0x09n0zuwm	3p	lx
+岐阜県国際交流センター	0x1qa0zx72	4c	lx
+岐阜県国際交流団体協議会	0x1q60zx70	3o	lx
+岐阜県坂祝町	0wvtl105vz	46	s6
+愛知県/岐阜県境	0wxxn0zz0w	4m	r0
+岐阜県多治見市上野町	0wviz10pgj	1k	lq
+岐阜県大垣土木事務所	0wwvk0znex	3w	lr
+岐阜県立大垣工業高等学校	0wwe10zl96	5m	lr	岐阜県大垣工業高等学校
+岐阜県大垣市三城クリニック	0wxbp0zoac	2h	lr
+岐阜県大垣市丸の内	0wxej0zlwm	5k	lr
+岐阜県大垣市今宿	0wxpy0znsd	21	lr
+岐阜県大垣市赤坂町	0wzfd0zjru	43	lr
+岐阜県大垣市赤坂町	0wzln0zk7o	43	lr
+岐阜県立大垣北高校	0wyzc0zmgo	5m	lr	岐阜県大垣高等学校
+岐阜県学寮	0xofi16ax1	21	ul
+岐阜県岐阜保健所	0x0uh103q9	3w	lm
+岐阜県立岐阜高等学校	0x28k0zw5y	5m	lx	岐阜県岐阜女子高等学校
+岐阜県岐阜家畜保健衛生所	0x0ca0ztka	3w	lx
+岐阜県岐阜市加納神明町	0x0hy0zwem	5i	lx
+岐阜県岐阜市水海道	0x0zp101gg	3b	lx
+岐阜県立岐阜高等学校	0x28k0zw5y	5m	lx	岐阜県岐阜第一高等学校
+岐阜県庁	0wzlq0zuf2	4c	lx
+岐阜県庁 みどり荘	0x59w0zso8	4c	lx
+岐阜県庁内郵便局	0wzll0zu93	5d	lx
+ソフトバンクショップ 岐阜県庁前	0wzit0zukx	4d	lx
+ガスト 岐阜県庁前店	0wzwy0zuaf	1o	lx
+ガリバー 岐阜県庁前店	0x01q0zumx	59	lx
+キクチメガネ 岐阜県庁前店	0wzvt0zugc	4y	lx
+ケーズデンキ 岐阜県庁前店	0wzhs0zukr	3y	lx
+スポーツデポ 岐阜県庁前店	0wzt90zu7s	2t	lx
+セリア 岐阜県庁前店	0x00p0zun6	2w	lx
+セリア生活良品 岐阜県庁前店	0x00z0zunl	2w	lx
+一刻魁堂 岐阜県庁前店	0wzrw0ztxh	5j	lx
+岐阜県庁前店	0x04f0zull	1p	lx
+星乃珈琲店 岐阜県庁前店	0wzv00zuab	1b	lx
+星野珈琲店 岐阜県庁前店	0wzv10zuac	2c	lx
+浜木綿 岐阜県庁前店	0wzty0zu5a	12	lx
+韓丼 岐阜県庁前店	0wzh60zul2	2y	lx
+アオキ 岐阜県庁前本店	0x0260zukt	55	lx
+ホテルルートイン岐阜県庁南	0wzd50zuam	1v	lx
+岐阜県庁岐阜県歴史資料館	0x2mz0zyao	4c	lx
+岐阜県庁岐阜県農業技術センター	0x3gl0zsmb	3d	lx
+岐阜県庁清流の国ぎふ防災・減災センター	0x5g00zv5k	4c	lx
+岐阜県庁 食堂	0wzlf0zuf0	8	lx
+岐阜県広域防災センター	0wxwo104pn	4c	lm
+岐阜県建設研究センター	0wxqb0znr8	4c	lr
+岐阜県弁護士会	0x26s0zx8r	4b	lx
+岐阜県恵那保健所	0x43v11d55	3w	m0
+岐阜県恵那土木事務所	0x44111d5a	3w	m0
+岐阜県立恵那高等学校	0x4dj11c2r	5m	m0	岐阜県恵那女子高等学校
+岐阜県恵那農林事務所	0x44411d50	3w	m0
+川上村 (岐阜県恵那郡)	0xgoz11i6k	4c	li
+岐阜県立恵那高等学校	0x4dj11c2r	5m	m0	岐阜県恵那高等学校
+岐阜県情報技術研究所	0x29k107d2	3d	lm
+岐阜県成長産業人材育成センター	0x29v107cj	4c	lm
+農林水産省 東海農政局 岐阜県拠点	0wz6f0zuyt	4c	lx
+岐阜県揖斐土木事務所	0x7az0zie1	3w	m1
+岐阜県揖斐川町	0x4lx0ziio	1v	m4
+岐阜県揖斐総合庁舎	0x7a50zie7	4c	m1
+岐阜県揖斐農林事務所	0x7az0zie1	3w	m1
+岐阜県揖斐郡大野町	0x5vy0zn3l	1v	ls
+消防試験研究センター岐阜県支部	0wzvt0zugc	4c	lx
+岐阜県教販	0x1660zwd8	4k	lx
+根尾川温泉の温泉水(岐阜県本巣市)	0uuiq0z6bd	4s	8
+岐阜県本巣市 つみつみイチゴファーム	0x2ix0zoe9	5a	m2
+岐阜県本巣市 つみつみイチゴファーム	0x4ge0zqjn	5a	m2
+岐阜県本巣市金原376-1	0x6sx0zmrg	1k	ls
+岐阜県東濃家畜保健衛生所	0x44611d57	3w	m0
+岐阜県東濃振興局恵那事務所	0x43z11d4s	3w	m0
+岐阜県東濃県税事務所	0ww1c10pie	3c	lq
+岐阜県東濃西部総合庁舎	0ww1310pj5	4c	lq
+岐阜県柔道整復師会	0wzvp0ztcz	4f	lx
+岐阜県根尾川明石	0wzs80zudp	46	lx
+岐阜県森林研究所	0xc3v109kh	4c	md
+岐阜県機械材料研究所	0x70u106sf	4c	mi
+岐阜県立武義高校	0xbsu109ca	5m	md	岐阜県武義高等学校
+岐阜県歯科医師会	0x05c0zx9f	4n	lx
+岐阜県歯科衛生士会	0x05d0zx9j	4n	lx
+岐阜県歴史資料館	0x2n10zyar	51	lx
+岐阜県母子福祉センター	0wzle0ztmt	3c	lx
+岐阜アリーナ	0wzl80zub5	2r	lx	岐阜県民体育館
+岐阜県水産会館	0wzr90zu9j	2p	lx
+岐阜県水産会館	0x1k60zxr0	2p	lx
+岐阜県消防学校	0wxwk104qa	41	lm
+滋賀文教短期大学	0wx1n0ywpf	41	xx	岐阜県濃北短期大学
+岐阜県獣医師会夜間救急動物病院	0wz6p0zxhq	3k	lx
+岐阜県現代陶芸美術館	0wuya10ro7	51	lq
+岐阜県環境管理技術センター	0wzhc0zuz2	4c	lx
+岐阜県産業技術センター	0wwjo0zvug	4c	lx
+岐阜県産業経済振興センター	0wzmv0ztrb	4c	lx
+岐阜県町2丁目	0x1c10zx9z	5k	lx
+岐阜県畜産研究所	0yldm10scc	4c	ml
+岐阜県白鳥町	0y1fs105is	2r	mg
+岐阜県百年公園	0x61o105zw	3g	mi
+岐阜県百年公園	0x6fx105se	3g	mi
+岐阜県百年公園	0x6p6109bo	3g	mi
+岐阜県社会保険労務士会	0wzyr0zu4u	3o	lx
+岐阜県社会福祉協議会	0wzd80ztuy	4h	lx
+岐阜県社会福祉協議会	0wzki0ztgm	4h	lx
+岐阜県社会福祉協議会	0wzpc0ztnq	4h	lx
+岐阜県神社庁	0wzj50zud4	3o	lx
+岐阜県福祉事業団 岐阜県立飛弾寿楽苑	0yrw910v71	3c	mj
+岐阜県福祉友愛アリーナ	0x2aa0zwsi	2r	lx
+岐阜県福祉友愛アリーナ	0x3gv0zwtx	2r	lx
+岐阜県福祉友愛プール	0x3fq0zww8	34	lx
+岐阜県福祉・農業会館	0wzlx0ztn0	4c	lx
+岐阜県立サニーヒルズみずなみ	0wtw31163z	3c	m6
+岐阜県立はなの木苑	0wxyf10rtu	3c	ln
+岐阜県立ひまわりの丘	0x4l3107w3	3c	mi
+岐阜県立ひまわりの丘第一学園	0x4od107wj	3c	mi
+岐阜県立ひまわりの丘第三学園	0x4kf107uu	3c	mi
+岐阜県立ひまわりの丘第二学園	0x4oc107we	3c	mi
+岐阜県立ひまわりの丘第四学園	0x4in107ub	3c	mi
+岐阜県立三光園	0xbo60zxxu	3c	lv
+岐阜県立下呂温泉病院	0xvob10y72	4v	lh
+岐阜県立下呂温泉病院	0xvr310z8q	4v	lh
+岐阜県立下呂看護専門学校	0xvuf10y1y	3l	lh
+岐阜県立不破高校	0wx8f0zepk	5m	lp
+岐阜県立不破高等学校	0wx8x0zepy	41	lp
+岐阜県立中津商業高等学校	0x8a511htq	5m	li	岐阜県立中津商業高校
+岐阜県立中津商業高等学校	0x8a511htq	5m	li
+岐阜県立中津川工業高校	0x6x511e11	5m	li
+岐阜県立中津川工業高等学校	0x6we11e1u	5m	li
+岐阜県立中津高校	0x83p11iw3	5m	li
+岐阜県立中津高校	0x83p11iw3	5m	li	岐阜県立中津高等学校
+岐阜県立八百津高等学校	0x5ju10q7f	5m	lj
+岐阜県立加納高校	0x0490zwgd	5m	lx
+岐阜県立加納高校	0x0490zwgd	5m	lx	岐阜県立加納高等学校
+岐阜県立加茂農林高校農場	0x43s10i9i	5m	mc
+岐阜県立加茂高校定時制	0x40i10ih9	5m	mc
+岐阜県立岐阜農林高等学校	0x35t0zsdk	5m	lx	岐阜県立北方高等学校
+岐阜県立千草寮	0x3er0zwyp	3c	lx
+岐阜県立可児工業高校	0x2qs10kf3	5m	ll
+岐阜県立可児工業高等学校	0x2oo10kfd	5m	ll
+岐阜県立可児高校	0x1e010it4	5m	ll
+岐阜県立可児高等学校	0x1c810itr	5m	ll	岐阜県立可児高校
+岐阜県立可児高等学校	0x1c810itr	5m	ll
+岐阜県立可茂特別支援学校	0x43w10k9u	3u	mc
+岐阜県立各務原西高等学校	0x0i810354	5m	lm	岐阜県立各務原西高校
+岐阜県立各務原西高等学校	0x0i810354	5m	lm
+岐阜県立各務原高校	0x1qj106pj	5m	lm
+岐阜県立各務原高等学校	0x1pi106pg	5m	lm	岐阜県立各務原高校
+岐阜県立各務原高等学校	0x1pi106pg	5m	lm
+岐阜県立吉城高等学校	0ytfm10uyg	5m	mj
+岐阜県立国際園芸アカデミー	0x15i10i8g	41	ll
+岐阜県立土岐商業高等学校	0ww2710sv6	5m	ln	岐阜県立土岐商業高校
+岐阜県立土岐商業高等学校	0ww2710sv6	5m	ln
+岐阜県立土岐江陵高等学校	0wu5e10v11	5m	ln
+岐阜県立土岐紅陵高等学校	0wu4e10uzp	5m	ln	岐阜県立土岐紅陵高校
+岐阜県立土岐紅陵高等学校	0wu4e10uzp	5m	ln
+大垣桜高等学校	0wx760zr54	5m	lr	岐阜県立墨俣高等学校
+岐阜県立多治見北高等学校	0wvrx10q1w	5m	lq	岐阜県立多治見北高校
+岐阜県立多治見北高等学校	0wvrx10q1w	5m	lq
+岐阜県立多治見高等学校	0wv0r10qes	5m	lq	岐阜県立多治見女子高等学校
+岐阜県立多治見病院	0wurw10oc4	2n	lq
+岐阜県立多治見病院 II	0wutl10oax	2n	lq
+岐阜県立多治見高校	0wv1g10qg9	5m	lq
+岐阜県立多治見高等学校	0wv0r10qes	5m	lq	岐阜県立多治見高校
+岐阜県立多治見高等学校	0wv0r10qes	5m	lq
+岐阜県立大垣北高校	0wyzc0zmgo	5m	lr
+岐阜県立大垣北高校	0wyzc0zmgo	5m	lr	岐阜県立大垣北高等学校
+岐阜県立大垣南高校	0wtgh0zl7p	5m	lr
+岐阜県立大垣南高等学校	0wtfl0zl7z	5m	lr	岐阜県立大垣南高校
+岐阜県立大垣南高等学校	0wtfl0zl7z	5m	lr
+岐阜県立大垣商業高校	0wyih0znyj	5m	lr
+岐阜県立大垣商業高等学校	0wyi20znyy	5m	lr	岐阜県立大垣商業高校
+岐阜県立大垣商業高等学校	0wyi20znyy	5m	lr
+大垣桜高等学校	0wx760zr54	5m	lr	岐阜県立大垣女子高等学校
+岐阜県立大垣工業高校	0wwgb0zl92	5m	lr
+岐阜県立大垣工業高等学校	0wwe10zl96	5m	lr	岐阜県立大垣工業高校
+岐阜県立大垣工業高等学校	0wwe10zl96	5m	lr
+岐阜県立大垣東高校	0wwnr0zm7l	5m	lr
+岐阜県立大垣東高等学校	0wwmn0zm6y	5m	lr	岐阜県立大垣東高校
+岐阜県立大垣東高等学校	0wwmn0zm6y	5m	lr
+大垣桜高等学校	0wx760zr54	5m	lr	岐阜県立大垣桜高校
+大垣桜高等学校	0wx760zr54	5m	lr	岐阜県立大垣桜高等学校
+岐阜県立大垣特別支援学校	0wu6u0zkfl	3u	lr
+岐阜県立大垣西高校	0wwwk0zj1x	5m	lr
+岐阜県立大垣西高校	0wwwk0zj1x	5m	lr	岐阜県立大垣西高等学校
+岐阜県立大垣養老高校大垣校舎	0wth00zji7	5m	mk
+岐阜県立大垣養老高校養老校舎	0wtfq0zgys	43	mk
+岐阜県立寿楽苑	0x5kl0zt7n	3c	lx
+岐阜県立寿楽苑在宅介護支援センター	0x5lq0zt74	3c	lx
+岐阜県立山県高校	0xbqz1012b	5m	lv
+岐阜県立山県高等学校	0xbq91012v	5m	lv
+岐阜県立岐南工業高校	0x0oe0zuxz	5m	lx
+岐阜県立岐南工業高等学校	0x0o10zuwg	5m	lx	岐阜県立岐南工業高校
+岐阜県立岐南工業高等学校	0x0o10zuwg	5m	lx
+岐阜県立岐山高等学校	0x4pv0zyrt	5m	lx	岐阜県立岐山高校
+岐阜県立岐山高等学校	0x4pv0zyrt	5m	lx
+岐阜県立岐阜北高校	0x35a0zwdj	5m	lx
+岐阜県立岐阜北高等学校	0x36u0zwfj	5m	lx	岐阜県立岐阜北高校
+岐阜県立岐阜北高等学校	0x36u0zwfj	5m	lx
+岐阜県立岐阜各務野高等学校	0x01v108m3	5m	lm	岐阜県立岐阜各務野高校
+岐阜県立岐阜各務野高等学校	0x01v108m3	5m	lm
+岐阜県立岐阜商業高等学校	0x3al0zwmy	5m	lx	岐阜県立岐阜商業高校
+岐阜県立岐阜商業高等学校	0x3al0zwmy	5m	lx
+岐阜城北高校	0x6an0zzdu	5m	lx	岐阜県立岐阜城北高等学校
+岐阜県立岐阜工業高校	0wybl0zx8s	5m	mb
+岐阜県立岐阜工業高校	0wybl0zx8s	5m	mb	岐阜県立岐阜工業高等学校
+岐阜県立岐阜希望が丘特別支援学校	0x3fg0zwu6	3u	lx
+岐阜県立岐阜本巣特別支援学校	0x7xv0zs08	3u	m2
+岐阜県立岐阜清流高等特別支援学校	0x4ga105i3	5m	lx
+岐阜県立岐阜清流高等特別支援学校	0x4i1104v0	5m	lx
+岐阜県総合医療センター	0x13l10067	4v	lx	岐阜県立岐阜病院
+岐阜県立岐阜盲学校	0x2dx0zwoq	3u	lx
+岐阜県立岐阜総合学園高等学校	0wz3c0zu7e	5m	lx	岐阜県立岐阜総合学園
+岐阜県立岐阜総合学園高等学校	0wz3c0zu7e	5m	lx	岐阜県立岐阜総合学園高校
+岐阜県立岐阜総合学園高等学校	0wz3c0zu7e	5m	lx
+岐阜県立岐阜聾学校	0x0gz0zxaa	3u	lx
+岐阜県立岐阜農林高校	0x3640zsbv	5m	lx
+岐阜県立岐阜農林高等学校	0x35t0zsdk	5m	lx	岐阜県立岐阜農林高校
+岐阜県立岐阜農林高等学校	0x35t0zsdk	5m	lx
+岐阜県立岐阜農林高等学校	0x35t0zsdk	5m	lx	岐阜県立岐阜農業高等学校
+岐阜県立岐阜高等学校	0x28k0zw5y	5m	lx	岐阜県立岐阜高校
+岐阜県立岐阜高等学校	0x28k0zw5y	5m	lx
+岐阜県立幸報苑	0xbqn0zxwc	3c	lv
+岐阜県立幸報苑	0xbue0zxwd	3c	lv
+岐阜県立恵那南高等学校	0wtef11a32	5m	m0
+岐阜県立恵那農業高等学校	0x5bp11bq7	5m	m0
+岐阜県立恵那高等学校	0x4dj11c2r	5m	m0	岐阜県立恵那高校
+岐阜県立恵那高等学校	0x4dj11c2r	5m	m0
+揖斐高等学校	0x6ys0zjc8	5m	m1	岐阜県立揖斐農林高等学校
+揖斐高等学校	0x6ys0zjc8	5m	m1	岐阜県立揖斐高校
+揖斐高等学校	0x6ys0zjc8	5m	m1	岐阜県立揖斐高等学校
+岐阜県立斐太高等学校	0ymnn10zl4	5m	ml
+県立斐太高等学校	0ymna10zmv	5m	ml	岐阜県立斐太高等学校
+岐阜県立木工芸術スクール	0yl7710wtd	4c	ml
+岐阜県立本巣松陽高等学校	0x3pr0zqws	5m	m2	岐阜県立本巣松陽高校
+岐阜県立本巣松陽高等学校	0x3pr0zqws	5m	m2
+岐阜県立東濃フロンティア高等学校	0wyh610vub	5m	ln	岐阜県立東濃フロンティア高校
+岐阜県立東濃フロンティア高等学校	0wyh610vub	5m	ln
+岐阜県立東濃高等学校	0x2xg10q52	5m	lz	岐阜県立東濃中学校
+岐阜県立東濃実業高等学校	0x3fp10m7k	5m	mc	岐阜県立東濃実業高校
+岐阜県立東濃実業高等学校	0x3fp10m7k	5m	mc
+岐阜県立東濃高等学校	0x2xg10q52	5m	lz	岐阜県立東濃高校
+岐阜県立東濃高等学校	0x2xg10q52	5m	lz
+岐阜県立森林文化アカデミー	0xca0109ds	41	md
+岐阜県立武義高校	0xbsu109ca	5m	md	岐阜県立武儀高校
+岐阜県立武義高校	0xbsu109ca	5m	md
+岐阜県立武義高校	0xbsu109ca	5m	md	岐阜県立武義高等学校
+岐阜県立池田高校	0x34f0zjw8	5m	m4
+海津明誠高校	0wmoe0znbi	5m	m5	岐阜県立海津明誠高校
+岐阜県立海津明誠高等学校	0wm4p0zmwd	5m	m5
+海津明誠高校	0wmoe0znbi	5m	m5	岐阜県立海津明誠高等学校
+岐阜県立海津特別支援学校	0wofu0zmsm	3u	m5
+岐阜県立清流園	0x3h80zwwe	3c	lx
+岐阜県立瑞浪高校	0wx5t11038	5m	m6
+岐阜県立瑞浪高等学校	0wx6211040	5m	m6
+岐阜県立白鳩学園	0x5ca119ve	3d	m0
+岐阜県立益田清風高等学校	0y11j10w34	5m	lh	岐阜県立益田清風高校
+岐阜県立益田清風高等学校	0y11j10w34	5m	lh
+岐阜県立看護大学	0wt2d0zrf3	3t	me
+岐阜県立看護大学同窓会	0wst50zrqe	3t	me
+岐阜県立看護大学(看護学部)	0wszs0zrgq	3t	me
+岐阜県立羽島北高校	0wxz50zv92	5m	lx
+岐阜県立羽島北高校	0wxz50zv92	5m	lx	岐阜県立羽島北高等学校
+岐阜県立羽島市特別支援学校	0wuki0zum0	3u	me
+岐阜県立羽島特別支援学校	0wukg0zum4	3u	me
+岐阜県立羽島高等学校	0wu7a0zsbb	5m	me
+岐阜県立羽島高等学校体育館	0wu8o0zsep	5m	me
+根の上高原(岐阜県立自然公園)	0x3mc11ifr	3g	li
+岐阜県立華陽フロンティア高等学校 通信制	0wylf0zu47	5m	lx
+岐阜県立西濃高等特別支援学校	0wuaz0zkfy	3u	lr
+岐阜県立郡上北高校	0y1p3105at	5m	mg
+岐阜県立郡上北高等学校	0y1nz10594	5m	mg	岐阜県立郡上北高校
+岐阜県立郡上北高等学校	0y1nz10594	5m	mg
+岐阜県立郡上高等学校	0xrnu10d06	5m	mg	岐阜県立郡上農林高等学校
+岐阜県立郡上高校	0xrnl10cyo	5m	mg
+岐阜県立郡上高等学校	0xrnu10d06	5m	mg	岐阜県立郡上高校
+岐阜県立郡上高等学校	0xrnu10d06	5m	mg
+岐阜県立長良特別支援学校	0x47f0zzi3	3u	lx
+岐阜県立長良高校	0x3wq0zytf	5m	lx
+岐阜県立長良高等学校	0x3v10zytz	5m	lx	岐阜県立長良高校
+岐阜県立長良高等学校	0x3v10zytz	5m	lx
+岐阜県立関有知高等学校	0x92q1090t	5m	mi	岐阜県立関有知高校
+岐阜県立関有知高等学校	0x92q1090t	5m	mi
+岐阜県立関高等学校	0x62410aal	5m	mi	岐阜県立関高校
+岐阜県立関高等学校	0x62410aal	5m	mi
+岐阜県立陽光園	0xdop1095i	3c	md
+岐阜県立飛騨寿楽苑在宅介護支援センター	0yrwf10v7h	3c	mj
+岐阜県立飛騨特別支援学校	0ylq610x6a	3u	ml
+岐阜県立飛騨特別支援学校 下呂分校	0xv9f10zhl	41	lh
+岐阜県立飛騨神岡高等学校	0yycb1137z	5m	mj
+岐阜県立飛騨高山高等学校 岡本校舎	0ylxf10yca	5m	ml
+岐阜県立飛騨高山高等学校 通信制	0ylyj10yc7	5m	ml
+岐阜県立高山工業高等学校	0ykkr10zan	5m	ml
+岐阜県笠松町	0wxsf0zx5p	21	mb
+岐阜県総合医療センター	0x13l10067	4v	lx
+セブンイレブン 岐阜県総合医療センター店	0x1351007y	2k	lx
+ファミリーマート 岐阜県総合医療センター店	0x0ub100g3	2k	lx
+岐阜県総合教育センター	0wzif0ztu7	3d	lx
+岐阜県美濃土木事務所	0xaci1081e	3w	md
+岐阜県美術館	0x0db0zux5	51	lx
+岐阜県美術館 教育普及担当	0x0dl0zuwt	51	lx
+岐阜県羽島市桑原町	0woz40zqe5	21	me
+岐阜県老人福祉センター	0xvkp10z37	3c	lh
+岐阜県聴覚障害者情報センター	0wzn30ztra	3o	lx
+岐阜県職員労働組合連合会	0wzlc0zuah	4c	lx
+岐阜県自動車整備振興会	0wwo10zryj	57	lr
+岐阜県自動車整備振興会会館	0wwz10zsax	3w	lx
+岐阜県自動車整備振興会東濃会館	0wuu610r1t	59	lq
+岐阜県自動車税事務所	0wwzr0zsdf	3w	lx
+岐阜県自動車運転免許試験 岐阜試験場	0x6eh0zzxs	4c	lx
+岐阜県補聴器センター	0x1c10zx67	55	lx
+岐阜県補聴器センター関店	0x7ed107zu	3d	mi
+岐阜県西濃保健所	0wwvi0znfl	3w	lr
+岐阜県西濃家畜保健衛生所	0wwvb0znfo	3w	lr
+岐阜県西濃振興局	0wwvi0znfz	3w	lr
+岐阜県西濃県税事務所	0wwva0znex	3w	lr
+岐阜県西濃農林事務所	0wwvl0znf9	3w	lr
+岐阜県観光連盟 飛騨・美濃観光名古屋センター	0winq108qy	3d	rf
+岐阜県警察	0wzlc0zu6d	58	lx	岐阜県警
+岐阜県警交通部機動隊	0wyjw0zq7f	58	m7
+岐阜県警察	0wzlc0zu6d	58	lx
+岐阜県警察学校	0x5tq106p4	41	mi
+岐阜県警察	0wzlc0zu6d	58	lx	岐阜県警察本部
+岐阜県警察本部	0wzlc0zu6i	58	lx
+岐阜県警察機動隊本部	0wzpr0ztu3	3w	lx
+岐阜県警本部自動車運転免許試験場	0x6g80zztk	3r	lx
+岐阜県議会	0wzkv0zufp	4c	lx
+岐阜県議会棟	0wzl90zuh2	3w	lx
+岐阜県赤十字血液センター	0wzjj0zwjs	4v	lx
+岐阜県赤十字血液センター 新岐阜献血ルーム	0x1880zx8a	2h	lx
+岐阜県身体障害者更生指導所	0x3ff0zwwz	3c	lx
+岐阜県身体障害者福祉センター	0wj3a0zpfj	3c	m5
+岐阜県農業大学校	0x13z10ieg	3t	ll
+岐阜県農業技術センター	0x3ho0zskk	4c	lx
+岐阜県遊技業協組	0wzu70zuqh	3o	lx
+岐阜県道96号大垣養老公園線	0wx1y0zkf9	3g	lr
+岐阜県郡上八幡	0xr8l10cfs	45	mg
+岐阜県郡上市美並村長良川	0xkhp10bv6	46	mg
+岐阜県郡上市美並村長良川	0xli110c51	46	mg
+岐阜県郡上市美並村長良川	0xlka10csz	46	mg
+岐阜県金属工業団地協組	0wzvy102lp	3d	lm
+岐阜県銘木協同組合	0wxhv0zsgd	4a	lx
+岐阜県鍼灸マッサージ師会	0x2mp0zxtl	4f	lx
+岐阜県 鏡島弘法	0x1ev0zu19	4c	lx
+岐阜県関保健所	0xaci1081r	3w	md
+岐阜県関市の新名物・日本刀アイス	0x6p6109bo	7	mi
+岐阜県関市 龍泰寺 あかつき幼稚園	0x8gu109ju	49	mi
+岐阜県関市長良川	0x8fs106x0	46	mi
+関市立関商工高等学校	0x4xx107v0	5m	mi	岐阜県関第一高等学校
+岐阜県防災交流センター	0wz8c0zthl	4c	lx
+岐阜県陶磁資料館	0wvpu10r7x	51	lq
+岐阜県障がい者総合相談センター	0x3ht0zwx4	3o	lx
+岐阜県韓国人会館	0x1yb0zwyi	14	lx
+岐阜県飛騨保健所	0yloj10yd7	3w	ml
+岐阜県飛騨保健所下呂センター	0y1nv10vr0	3w	lh
+岐阜県飛騨家畜保健衛生所	0yloe10ycm	3w	ml
+岐阜県飛騨市神岡町	0wv9z0z2ke	21	xs
+岐阜県飛騨建設事務所	0ylo910yc8	3w	ml
+岐阜県飛騨振興局	0ylp010yc4	3w	ml
+岐阜県飛騨県税事務所	0ylp610yc2	3w	ml
+岐阜県 飛騨総合庁舎	0ylnz10ycp	4c	ml
+岐阜県飛騨農林事務所	0ylo410ybr	3w	ml
+岐阜県飲食組合	0x1ln0zxm1	3o	lx
+岐阜県養老町	0wu8k0zhfb	21	mk
+岐阜県馬の学校	0x7hp103j2	2s	lx
+岐阜県高山土木事務所	0ylos10ycb	3w	ml
+岐阜県高山市 Center4ハンバーガー	0ykgt10vdc	z	ml
+岐阜県高山市 Takayama,Japan	0yl5f10z8x	45	ml
+岐阜県高山市 Takayama,Japan	0yl7310yv2	45	ml
+岐阜県高山市 Takayama,Japan	0ylmv10zbk	45	ml
+岐阜県 高鷲スノーパーク	0y7zm106i3	2s	mg
+岐阜県 高鷲スノーパーク	0yafl1068y	2s	mg
+ゲオ岐阜真正店	0x2io0zora	4k	m2
+ゲンキー 岐阜真正店	0x2mb0zoox	2y	m2
+トヨタカローラ岐阜 真正店	0x2n60znqd	59	m2
+トヨタカローラ岐阜真正店	0x2lt0zoe7	59	m2
+ネッツトヨタ岐阜真正店	0x2mb0znx6	59	m2
+アミカ 岐阜真砂店	0x1ac0zwqv	5i	lx
+タイムズ岐阜真砂町	0x1ss0zwnc	5k	lx
+岐阜真砂町8丁目	0x1rs0zwnf	5k	lx
+タイムズ岐阜真砂町第5	0x1ck0zwq2	5k	lx
+岐阜真砂郵便局	0x1rp0zwmh	5d	lx
+岐阜市立女子短期大学	0x2a90ztuu	41	lx	岐阜短期大学
+滋賀文教短期大学	0wx1n0ywpf	41	xx	岐阜短期大学
+岐阜第一高等学校	0x3mf0zqns	5m	m2	岐阜短期大学付属岐阜高等学校
+ローソン 岐阜石谷店	0x6gs0zuv9	2k	lx
+スシロー 岐阜石長店	0x0tk0zz4h	3	lx
+岐阜社会保険事務所	0x1480zwni	3w	lx
+岐阜社会保険事務所高山事務所	0ym0z10z3o	3w	ml
+岐阜社会保険病院	0x1mw10h0r	4v	ll
+岐阜神明町2丁目	0x1kl0zwrj	5k	lx
+岐阜神明神社	0wu1q0zqxq	40	me
+岐阜神田郵便局	0x1y60zx7y	5d	lx
+岐阜神社	1foqc1fgia	40	4q
+岐阜福住町2丁目	0x16v0zwgi	5k	lx
+ドラッグユタカ 岐阜福光南店	0x43r0zxx3	2y	lx
+セブンイレブン 岐阜福光南町店	0x3x10zxwi	2k	lx
+まねきねこ 岐阜福光店	0x4e20zxuo	3i	lx
+ウエルシア 岐阜福光西店	0x4ky0zy1a	2y	lx
+ドミノ・ピザ岐阜福光西店	0x4g90zxxf	y	lx
+ウエルシア岐阜福光西店 (調剤薬局)	0x4m60zy14	54	lx
+岐阜福光郵便局	0x4ev0zxut	5d	lx
+ローソン 岐阜福富店	0x6dk1027m	2k	lx
+岐阜私立済美高等学校 - 旧済美女子	0wzyu0zxfa	5m	lx
+岐阜稲口ゴルフ倶楽部	0x4qh10979	2l	mi
+ネッツトヨタ岐阜穂積	0x0ur0zrrf	59	m7
+トヨタカローラ岐阜 穂積店	0wzdn0zrw3	59	m7
+ビッグボーイ 岐阜穂積店	0x1980zrmb	z	m7
+上州屋 岐阜穂積店	0wzb90zrw5	2t	m7
+Npo法人 岐阜空地空家管理センター	0x0ca0zwen	4c	lx
+岐阜空手	0wyww0zyr2	4h	lw
+岐阜竜田町6丁目	0x0yz0zxqv	5k	lx
+岐阜競輪場	0x1db0zz1l	2r	lx
+岐阜竹の店	0x23z0zxcj	28	lx
+中部日本倉庫 岐阜第1倉庫	0wkoz0znhn	4b	m5
+グループホームこころ岐阜第2	0x3850zx5n	3c	lx
+岐阜第一保険サービス	0x23h0zxgh	3d	lx
+岐阜第一生命ビル管理室	0x1g70zx4m	3d	lx
+岐阜第一高校	0x3kq0zqnq	5m	m2
+岐阜第一高等学校	0x3mf0zqns	5m	m2	岐阜第一高校
+岐阜第一高等学校	0x3g80zqzd	5m	m2
+岐阜第一高等学校	0x3mf0zqns	5m	m2
+岐阜米屋町郵便局	0x2ko0zxpo	5d	lx
+セブンイレブン 岐阜粟野西1丁目店	0x6ge0zypv	2k	lx
+岐阜粟野郵便局	0x6oq0zz1h	5d	lx
+岐阜精工	0wu1g0zp5p	47	lt
+岐阜精機前	0x00u0zw0a	31	lx
+岐阜精機工業	0x01o0zvx1	47	lx
+岐阜経済大学	0wzu60zme7	3t	lr
+岐阜経済大学男子バレーボール部合宿所	0wznp0zl13	37	lr
+岐阜経済大学豊明寮	0x1n50zl2y	4b	ma
+岐阜県立岐阜総合学園高等学校	0wz3c0zu7e	5m	lx	岐阜総合学園
+岐阜総合学園	0wz890zu5j	3u	lx
+岐阜県立岐阜総合学園高等学校	0wz3c0zu7e	5m	lx	岐阜総合学園高校
+岐阜県立岐阜総合学園高等学校	0wz3c0zu7e	5m	lx	岐阜総合学園高等学校
+岐阜総合庁舎	0x2dh0zxan	4c	lx
+岐阜繊維問屋街	0x15l0zww5	55	lx
+岐阜缶詰	0x39a0zupu	47	lx
+岐阜美容室 Indigo	0x14x0zx1f	50	lx
+岐阜美容専門学校	0x1m20zxd1	41	lx
+トヨタカローラ岐阜 美濃加茂店	0x3hf10iuh	59	mc
+岐阜美濃加茂焼肉つづき	0x5k110cvv	o	mi
+岐阜美濃加茂 焼肉はじめ	0x48f10gk6	o	mc
+サンマルク岐阜美術館前店	0x0080zv2m	1f	lx
+Bustle岐阜羽島	0wuzv0zswa	57	me
+エネフリ岐阜羽島	0wszz0zs6i	2e	me
+コストコ 岐阜羽島	0wsv40zshs	2u	me
+ソフトバンク 岐阜羽島	0wv6v0ztxe	3y	me
+ベルマートキヨスク岐阜羽島	0wtsl0zrgx	2k	me
+ベルマート岐阜羽島	0wtt20zrge	2k	me
+岐阜羽島IC	0wt2q0zs5y	2b	me
+ディスカウントコンコルド岐阜羽島インター北店	0wtxl0zs9l	2j	me
+デイリーヤマザキ岐阜羽島インター店	0wtdr0zsaw	1p	me
+エネクスフリート 岐阜羽島インター給油所	0wsyn0zs6m	2e	me
+JU岐阜羽島オートオークション	0wt120zr8c	47	me
+岐阜羽島ゴルフクラブ	0wwnz0ztoi	2l	me
+浪花運送 岐阜羽島センター	0wt660zs9z	47	me
+岐阜羽島テクノビル	0wttz0zr9t	4b	me
+岐阜羽島バス・タクシー	0wtva0zrpp	2v	me
+鴻池運輸 岐阜羽島営業所	0wtpf0zoje	3d	mf
+岐阜羽島市吉川養鶏場	0wprl0zryz	1h	sf
+かつや 岐阜羽島店	0wtul0zs2k	u	me
+ガスト 岐阜羽島店	0wufe0zsar	7	me
+ゲオ 岐阜羽島店	0wv1c0zt1c	4k	me
+ココス岐阜羽島店	0wu3c0zrcp	1o	me
+サンコック岐阜羽島店	0wv900zscz	12	me
+サーティワンアイスクリーム 岐阜羽島店	0wu180zrct	2y	me
+セカンドストリート岐阜羽島店	0wv1v0zt21	38	me
+ゼッテリア 岐阜羽島店	0wu1k0zru8	1p	me
+ドン・キホーテ岐阜羽島店	0wv4e0zt5m	2u	me
+ニトリ 岐阜羽島店	0wtyp0zs4y	36	me
+ミノノヤ 岐阜羽島店	0wu2i0zrh4	1o	me
+リカーマウンテン岐阜羽島店	0wv6h0zt4n	5f	me
+リサイクルマート 岐阜羽島店	0wuhd0ztra	38	me
+ロッテリア 岐阜羽島店	0wu1h0zrue	1p	me
+ヴォーノ・イタリア 岐阜羽島店	0wuig0zsfd	w	me
+新時代 岐阜羽島店	0wu3k0zr9a	7	me
+業務スーパー 岐阜羽島店	0wuk50ztqh	2u	me
+眼鏡市場 岐阜羽島店	0wtu00zs1a	4y	me
+赤から 岐阜羽島店	0wu3l0zrb8	7	me
+ゲストハウス 岐阜羽島心音	0wtrr0zrnv	1y	me
+タイムズカーレンタル 岐阜羽島新幹線店	0wtrc0zrom	5k	me
+クーバー・コーチング・サッカースクール岐阜羽島校	0wsm1109tv	3u	rp
+岐阜羽島警察署	0wx6v0zvs0	58	lx
+岐阜羽島警察署上中駐在所	0wt2c0zsxh	58	me
+岐阜羽島警察署下羽栗駐在所	0wydt0zzsd	58	mb
+岐阜羽島警察署 佐波警察官駐在所	0wxk70zu8m	58	lx
+岐阜羽島警察署小熊駐在所	0wvvy0zsaq	58	me
+岐阜羽島警察署岐南警部補交番	0wyws0zzbz	58	lw
+岐阜羽島警察署松枝駐在所	0wwta0zwgh	58	mb
+岐阜羽島警察署柳津駐在所	0wxor0zvfk	58	lx
+岐阜羽島警察署桑原駐在所	0wqiu0zrf3	58	me
+岐阜羽島警察署竹鼻警部補交番	0wu650zs0g	58	me
+岐阜羽島警察署笠松交番	0wxy30zwya	58	mb
+岐阜羽島警察署足近駐在所	0wvxk0zuhw	58	me
+岐阜-羽島 (車検協力店 テスラ認定板金工場)	0wykt0zzij	59	lw
+岐阜羽島開発	0wwpr0ztlg	2l	me
+岐阜羽島駅 バス停	0wts20zrhx	31	me
+アパホテル 岐阜羽島駅前	0wtuc0zrgj	1v	me
+タイムズ岐阜羽島駅前	0wtqs0zroz	5k	me
+ホテルリブマックス岐阜羽島駅前	0wtyt0zrng	1v	me
+ホテルルートイン岐阜羽島駅前	0wtv00zrgr	1v	me
+岐阜羽島駅前公園	0wtu30zrik	3g	me
+オリックスレンタカー 岐阜羽島駅前店	0wth70zrlr	39	me
+オリックスレンタカー 岐阜羽島駅前店	0wtq80zrdf	39	me
+コンコルド777 岐阜羽島駅前店	0wtme0zrs3	2j	me
+トヨタレンタリース 岐阜羽島駅前店	0wtvk0zrmm	3d	me
+モーニングファーム 岐阜羽島駅前店	0wtud0zrgg	7	me
+PP 岐阜羽島駅前第12	0wtnw0zrdh	5k	me
+チケパ 岐阜羽島駅前第16	0wtvv0zr9q	5k	me
+岐阜羽島駅北口	0wtsx0zrk3	5k	me
+ローソン 岐阜羽島駅北店	0wttl0zrmf	2k	me
+ニコニコレンタカー 岐阜羽島駅店	0wtmr0zrkg	39	me
+マッシュルームプライム 岐阜羽根町店	0x19y0zx30	w	lx
+岐阜翠川	0x4o30zxug	7	lx
+岐阜老人ホーム	0x1rk0zzv2	3c	lx
+岐阜老人ホーム在宅介護支援センター	0x1rl0zzur	3c	lx
+岐阜老人ホーム 第三岐阜老人ホーム	0x1rk0zzuw	3c	lx
+岐阜聖徳学園大学	0wxbs0zt0v	31	lx
+岐阜聖徳学園大学 岐阜キャンパス	0wz9z0zvdl	3t	lx
+岐阜聖徳学園大学 岐阜キャンパス バス停	0wz9c0zvd8	31	lx
+岐阜聖徳学園大学 岐阜キャンパス入試部	0wz9u0zvdh	3t	lx
+岐阜聖徳学園大学岐阜キャンパス 図書館	0wz9f0zvbk	3p	lx
+岐阜聖徳学園大学/岐阜聖徳学園大学短期大学部	0wz900zv8e	3u	lx
+岐阜聖徳学園大学 羽島キャンパス	0wxaz0zt3m	3t	lx
+岐阜聖徳学園大学附属中学校	0wxek0zt4v	3a	lx
+岐阜聖徳学園大学附属小学校	0wxef0zt27	43	lx
+岐阜聖徳学園大学附属幼稚園	0wxej0zt6i	49	lx
+岐阜聖徳学園高校前	0wzcc0zv10	31	lx
+岐阜聖徳学園高等学校	0wza10zv6l	5m	lx
+岐阜聾学校	0x0fz0zxa2	3u	lx
+岐阜興業 神戸工場	0x0kl0zk6p	47	lr
+岐阜興産	0x8l10zpau	47	m2
+西濃運輸 岐阜航空海運営業所	0wxd80ztdq	3d	lx
+auショップ 岐阜芥見	0x4yb104f4	3y	lx
+ハウスドゥ 岐阜芥見 ライズ	0x4gz1040q	3d	lx
+ゲオ岐阜芥見店	0x4m9104vy	4k	lx
+サガミ 岐阜芥見店	0x3zf103md	7	lx
+ジョイフル 岐阜芥見店	0x4k31044p	7	lx
+トヨタカローラネッツ岐阜 芥見店	0x4qu1049t	59	lx
+ラーメンつづき 岐阜芥見店	0x4wp104cv	n	lx
+岐阜芸妓組合	0x1wp0zxbi	1k	lx
+岐阜芸苑	0x59s0zupx	3u	lx
+グループホームあかり岐阜苑	0x4oc105nk	3c	lx
+岐阜若宮町2丁目	0x1tf0zxc9	5k	lx
+岐阜若宮郵便局	0x1s50zxeg	5d	lx
+ローソン 岐阜若福店	0x51y0zxzh	2k	lx
+岐阜英語会	1as5w18gvl	3o	4h
+auショップ 岐阜茜部	0wzt00zwuy	3y	lx
+ブルーシール 岐阜茜部	0wydu0zw71	1d	lx
+西松屋 岐阜茜部大川店	0wyw40zw8h	55	lx
+ローソン 岐阜茜部大野店	0wzxa0zwak	2k	lx
+Age岐阜茜部店	0wznr0zwav	50	lx
+DCM 岐阜茜部店	0wyvp0zw4y	36	lx
+かつや 岐阜茜部店	0wzcp0zwnb	7	lx
+からやま 岐阜茜部店	0wzdi0zwcp	u	lx
+ガスト 岐阜茜部店	0wyk60zw6z	1o	lx
+ゲオ岐阜茜部店	0wzvu0zwx5	38	lx
+ゴルフパートナー 岐阜茜部店	0wyzz0zwsv	2t	lx
+シャトレーゼ 岐阜茜部店	0wygj0zw70	1f	lx
+セカンドストリート岐阜茜部店	0wyy80zwbr	38	lx
+ディーシーエム 岐阜茜部店	0wyvk0zw51	36	lx
+ネッツトヨタ岐阜茜部店	0wzae0zw7j	59	lx
+ライトオン 岐阜茜部店	0wyjk0zw9x	55	lx
+レイフィールド 岐阜茜部店	0wz520zw91	50	lx
+松のや岐阜茜部店	0wzcm0zwrr	7	lx
+松屋 岐阜茜部店	0wzee0zwna	1p	lx
+桜小町 岐阜茜部店	0wyv50zwql	n	lx
+煙力 岐阜茜部店	0wzvn0zwad	o	lx
+零式書店 岐阜茜部店	0wzir0zw8q	4k	lx
+ローソン 岐阜茜部新所店	0x12x0zqkw	2k	m7
+岐阜茜部簡易郵便局	0wzcx0zwjl	5d	lx
+セブンイレブン 岐阜茜部菱野4丁目店	0wyqk0zwpi	2k	lx
+岐阜茜部食堂	0wyyw0zw8m	8	lx
+ローソン 岐阜茶屋新田店	0wxhy0zsnx	2k	lx
+岐阜華陽郵便局	0x0yg0zxqh	5d	lx
+デイリーヤマザキ岐阜萱場東町店	0x39e0zv5w	2k	lx
+岐阜葬祭	0x3ey0zs0l	4a	lk
+岐阜葬祭 みずほ斎場	0wzw90zr2o	3d	m7
+岐阜葬祭島岐阜斎場	0x2c30zut1	3d	lx
+岐阜葬祭羽島斎場	0wuqq0zs6s	3d	me
+岐阜蒟蒻	0x2kk0zx94	5i	lx
+岐阜蕪城町	0x1jc0zx3g	5k	lx
+岐阜薬局スマイル県庁前店	0x0550zud8	54	lx
+岐阜薬局本店	0x1og0zx2r	54	lx
+岐阜薬科大学	0x5by0zv6o	3t	lx
+岐阜薬科大学 三田洞キャンパス	0x67i0zzjx	3t	lx
+岐阜薬科大学薬草園	0x6ym0zxoa	3g	lx
+岐阜薬科大学附属薬局	0x5kc0zv0x	54	lx
+岐阜薮田ボクシングジム	0wzr20zts7	2s	lx
+ローソン 岐阜薮田南店	0wzjp0ztoz	2k	lx
+サイゼリヤ岐阜薮田店	0wzs90ztwf	w	lx
+ブロンコビリー 岐阜薮田店	0wzzu0zurq	q	lx
+岐阜薮田簡易郵便局	0x01i0ztoo	5d	lx
+天下一品 岐阜藪田店	0wzql0ztri	n	lx
+岐阜街道 一宮一里塚跡	0ws7p100is	57	r0
+岐阜製版	0x41p0zya2	3d	lx
+岐阜西テニスクラブ	0x2yv0ztj5	2s	lx
+岐阜西中島郵便局	0x2n80zu8k	5d	lx
+岐阜西園町	0x1vr0zxdt	5k	lx
+ミニストップ 岐阜西川手店	0wz6u0zxh0	2k	lx
+岐阜西接骨院	0x1h70zvbo	4f	lx
+オークワ岐阜西改田店	0x43z0zszj	5i	lx
+岐阜西改田簡易郵便局	0x4290zsjl	5d	lx
+マツダオートザム岐阜西 / 村木モータース	0x0qa0zvfa	59	lx
+岐阜西玉宮町1丁目	0x1ce0zx0o	5k	lx
+岐阜西病院	0x0pd0zu2l	4v	lx
+岐阜西秋沢運動場	0x8300zrxw	2s	lx
+ミニストップ 岐阜西荘店	0x0x50zuc6	2k	lx
+岐阜西運送	0x3ms0zpsf	47	m2
+岐阜西部会館	1fovo1ffyn	3h	4q
+岐阜西郵便局	0x4rb0zu96	5d	lx
+岐阜西郵便局郵便	0x4r40zu98	3d	lx
+岐阜西野郵便局	0x2890zwka	5d	lx
+岐阜調理専門学校	0x10w0zwro	41	lx
+岐阜諏訪山簡易郵便局	0x3a51048v	5d	lx
+岐阜護國神社	0x34k0zygz	40	lx
+東海財務局	0wj8a108i4	3w	r5	岐阜財務事務所
+財務省 東海財務局 岐阜財務事務所	0x1i40zxxi	4c	lx
+岐阜貨物ターミナル	0x0hz0ztxx	59	lx
+岐阜貨物ターミナル	0x0hz0ztxx	59	lx	岐阜貨物ターミナル駅
+岐阜赤十字病院	0x2vo0zwvx	4v	lx
+岐阜赤十字病院前	0x31z0zwz4	31	lx
+岐阜車体	0wyvw1073l	3d	lm
+岐阜車検センター	0x0to0zzlr	59	lx
+岐阜県立岐阜農林高等学校	0x35t0zsdk	5m	lx	岐阜農林高校
+岐阜農林高校北 バス停(岐阜バス)	0x3ae0zs79	3b	lx
+岐阜県立岐阜農林高等学校	0x35t0zsdk	5m	lx	岐阜農林高等学校
+岐阜農林高等学校	0x3030zsy4	5m	lx
+岐阜近鉄タクシー 垂井営業所	0wxza0zfl2	3d	lp
+岐阜近鉄タクシー神戸営業所	0x1sz0zl1n	4b	ma
+岐阜近鉄タクシー長良	0x3vo0zy97	2v	lx
+岐阜近鉄タクシー 関ケ原営業所	0wxg60zawh	3d	mh
+岐阜造園	0wytl0zwpj	3d	lx
+岐阜運転者講習センター	0x3dt0zx6o	3r	lx
+岐阜運転者講習センター	0x6dv0zzwp	4c	lx
+岐阜運輸支局軽自動車登録センター	0wwz40zsb2	55	lx
+岐阜運輸支局飛騨自動車検査登録事務所	0ykzf10w5i	4c	ml
+岐阜運輸支局駐車場	0wwz70zsbh	5k	lx
+フェアフィールド・バイ・マリオット岐阜郡上	0xwf910842	1v	mg
+岐阜 郡上八幡	0zja60zos5	57	zu
+トヨタカローラネッツ岐阜 郡上店	0xps810c7s	59	mg
+トヨタカローラ岐阜郡上店	0xqm710bml	59	mg
+岐阜都ホテル フローラ	0x5f70zx6e	1v	lx
+ドミノピザ 岐阜都通店	0x1jj0zw8m	y	lx
+スギドラッグ岐阜都通店(保険調剤窓口)	0x1sb0zwa8	2y	lx
+岐阜都通郵便局	0x1ut0zw6g	5d	lx
+岐阜酒販協同組合(いっこく会)	0x0k40zz1m	5i	lx
+トヨタカローラ岐阜金園店	0x1l00zycf	59	lx
+岐阜金園町6丁目	0x1lc0zxx3	5k	lx
+岐阜金宝町2丁目	0x1f50zwzy	5k	lx
+岐阜金華山	0wj7n106bc	45	rk
+岐阜金華 街あるき	0x2pz0zxnv	3d	lx
+岐阜鉄道博物館	0x13a0zwsk	51	lx
+auショップ 岐阜鏡島	0x2750zuv2	3y	lx
+ウィルコムプラザ岐阜鏡島	0x12s0zu9d	3y	lx
+セブンイレブン 岐阜鏡島大橋南店	0x17g0zury	2k	lx
+サガミ 岐阜鏡島店	0x14k0zuhd	7	lx
+ステーキガスト 岐阜鏡島店	0x15e0zufn	q	lx
+デニーズ 岐阜鏡島店	0x1610zulg	8	lx
+トヨタカローラネッツ岐阜 鏡島店	0x0z70zu0c	59	lx
+トヨタカローラ岐阜鏡島店	0x15b0zujd	59	lx
+ピザハット 岐阜鏡島店	0x0qo0ztow	y	lx
+松屋 岐阜鏡島店	0x1ag0zupv	1p	lx
+岐阜長住町6丁目	0x1980zwtk	5k	lx
+セブンイレブン 岐阜長住町7丁目店	0x18l0zwju	2k	lx
+岐阜長旗町1丁目	0x1d60zxab	5k	lx
+アオキーズ・ピザ 岐阜長森店	0x1iw100ut	y	lx
+エニタイムフィットネス岐阜長森店	0x19t1004o	2p	lx
+エニタイムフィットネス岐阜長森店	0x2p20zv7q	2p	lx
+ドコモショップ岐阜長森店	0x0u91016l	3y	lx
+アミーユ岐阜長良	0x3qb0zxt5	3c	lx
+ハウスドゥ 岐阜長良 ファミリアホームサービス	0x4h30zxif	1o	lx
+岐阜長良北町郵便局	0x3uu0zyay	5d	lx
+都ホテル 岐阜長良川	0x3fv0zxuy	1v	lx
+岐阜長良川河畔	0x2mx0zx6q	46	lx
+岐阜長良川河畔	0x2zv0zxg9	46	lx
+岐阜長良川温泉旅館協組	0x3ig0zy9v	50	lx
+長良川球場	0x3dw0zxfs	2r	lx	岐阜長良川球場
+ふわこっぺ 岐阜長良店	0x3ay0zx1w	1a	lx
+もみかる岐阜長良店	0x44u0zz8k	2h	lx
+りらくる 岐阜長良店	0x3po0zz8x	4f	lx
+アイシティ 岐阜長良店	0x4er0zxzu	4x	lx
+カメラのキタムラ 岐阜・長良店	0x4fl0zxq9	3y	lx
+カリスボーテ 岐阜長良店	0x3uh0zy4j	50	lx
+カリスボーテ岐阜長良店	0togo0rdhm	50	qs
+クラフト 岐阜長良店	0x3xi0zz5f	59	lx
+ココエス岐阜長良店	0x40w0zz1q	50	lx
+ココス 岐阜長良店	0x4f40zxa9	4h	lx
+コンタクトランド岐阜長良店	0x4eu0zxzv	4y	lx
+サガミ 岐阜長良店	0x40f0zya1	7	lx
+セカンドストリート 岐阜長良店	0x4h00zxjq	38	lx
+デニーズ 岐阜長良店	0x4dg0zyet	1o	lx
+トヨタカローラ岐阜長良店	0x4fr0zxmq	59	lx
+ネッツトヨタ岐阜 長良店	0x4fk0zxkr	59	lx
+ホンダカーズ岐阜 長良店	0x4c00zym3	59	lx
+メガネスーパー岐阜長良店	0x46x0zydl	4y	lx
+ヤマダデンキ テックランド岐阜長良店	0x41z0zz92	3y	lx
+金貨買取本舗 岐阜長良店	0x45a0zz6z	38	lx
+ローソン 岐阜長良志段見店	0x3v2100ya	2k	lx
+岐阜長良校前郵便局	0x3rz0zyvs	5d	lx
+岐阜長良郵便局	0x3lm0zy1v	5d	lx
+岐阜長良郵便局	0x3mj0zxva	5d	lx
+岐阜開成学院.(つくば開成高等学校 学習等支援施設 岐阜キャンパス)	0x1ev0zx1f	41	lx
+アンティークス岐阜関	0x62310bti	38	mi
+岐阜関カントリークラブ	0x579106ij	2l	lx
+岐阜関カントリー倶楽部	0x516106h0	2l	lx
+岐阜関ケ原古戦場記念館別館ショップ	0wxme0zajj	1a	mh
+岐阜関刃物工房V.Road	0x6aq1093k	4a	mi
+ネッツトヨタ岐阜 関店	0x6v71064e	59	mi
+ゴルフパートナー岐阜関練習場	0x6j11053t	2l	mi
+岐阜防犯カメラセンター	0wzrs0zud5	2y	lx
+メンズエミナル 岐阜院	0x1l80zx6o	50	lx
+メンズライフクリニック 岐阜院	0x1520zx4v	2h	lx
+岐阜陸軍墓地	0x2co101p9	4c	lx
+岐阜障害者職業センター	0x2yx0zw47	3o	lx
+岐阜集落センター	1fog81fgyu	3h	4q
+岐阜電材前	0x1i40zvf9	31	lx
+岐阜電装	0x56g0zq9r	3d	m2
+岐阜電装	0x59m0zqf8	3d	m2
+岐阜電話施設	0x4tv0zv9s	3n	lx
+岐阜領下郵便局	0x0ct0zyjb	5d	lx
+岐阜領下郵便局	0x0ko0zyky	5d	lx
+岐阜餃子 パイチャオズ	0wzg00zwrt	13	lx
+ミツウロコビバレッジ岐阜養老工場	0wnis0zk4w	47	m5
+岐阜市立岐阜特別支援学校	0x5220zsmf	3u	lx	岐阜養護学校
+岐阜馬肉酒場馬喰ろう	0x15j0zx0x	1j	lx
+ファイテンショップ 岐阜駅アクティブG店 IPコーナー(疲労回復コーナー)併設	0x10b0zwvl	2t	lx
+岐阜駅インプレ歯科	0x14t0zx3x	4n	lx
+Jr岐阜駅バスターミナル	0x1170zx1f	3b	lx
+JR岐阜駅前	0x0zf0zwre	5k	lx
+アスピカホール岐阜駅前	0x1hf0zwzk	4a	lx
+ドーミーイン岐阜駅前	0x1680zwpq	1v	lx
+ホテルリブマックス 岐阜駅前	0x1ac0zwy3	1v	lx
+宮本むなし岐阜駅前	0x14c0zx2v	7	lx
+藁家88 岐阜駅前	0x15t0zx0s	7	lx
+鰻やす 岐阜駅前	0x17s0zx1g	9	lx
+岐阜駅前テストセンター	0x1820zx8c	3t	lx
+岐阜駅前中央商店街	0x1620zxaq	2o	lx
+おがた 岐阜駅前店	0x16g0zx3v	1p	lx
+ひとめぼれ 岐阜駅前店	0x1770zx5e	1k	lx
+オリックスレンタカー岐阜駅前店	0x0zq0zxfb	39	lx
+コミック・バスター岐阜駅前店	0x16v0zx5c	1b	lx
+ジョニーのからあげ 岐阜駅前店	0x17c0zwo4	u	lx
+ニパチ 岐阜駅前店	0x14o0zx00	7	lx
+バジェットレンタカー 岐阜駅前店	0x0qf0zwu3	39	lx
+ヒトト 岐阜駅前店	0x0yo0zxbh	w	lx
+マサラマスター岐阜駅前店	0x16g0zxcl	17	lx
+一正家 岐阜駅前店	0x1610zwzt	7	lx
+中島水産 岐阜駅前店	0x10f0zww0	5i	lx
+備長吉兆や 岐阜駅前店	0x16s0zx0u	7	lx
+歌志軒 岐阜駅前店	0x1810zx3t	n	lx
+Asiesta岐阜駅前店<マッサージ&タイ古式>	0x17w0zx96	50	lx
+岐阜駅前歯科クリニック・ 矯正歯科	0x1240zx5p	4n	lx
+岐阜駅前歯科クリニック・矯正歯科	1bx8t1930h	4n	5e
+JR岐阜駅前第3	0x0yd0zwsv	5k	lx
+岐阜駅前酒場串カツ らく	0x14l0zx0v	1j	lx
+タイムズ岐阜駅加納口自動車整理場	0x0yj0zx04	5k	lx
+岐阜駅北口 タクシー乗り場	0x11i0zwxy	3b	lx
+ファミリーマート 岐阜駅北口店	0x14q0zwv7	2k	lx
+タイムズ岐阜駅北口自動車整理場(北口)	0x12k0zwwd	5k	lx
+岐阜駅北口自転車整理場	0x12g0zwyw	52	lx
+岐阜駅北口駅前広場	0x12f0zx23	3g	lx
+岐阜駅北口駅前広場 喫煙所	0x12z0zwz4	4a	lx
+JR岐阜駅南口	0x0z00zx01	31	lx
+Jr岐阜駅南口 バス停	0x0yy0zx0a	31	lx
+タイムズ岐阜駅南第2	0x0tp0zwv5	5k	lx
+タイムズ岐阜駅南第4	0x0wv0zx1m	5k	lx
+アンティークス岐阜駅東	0x0pe0zxh4	23	lx
+岐阜駅東第二駐車場	0x10t0zx4v	5k	lx
+雅じゃぽ 岐阜駅玉宮住田店	0x1750zx0y	1k	lx
+とろやす 岐阜駅玉宮店	0x17j0zx17	4	lx
+タイガー 岐阜駅玉宮店	0x17q0zx1j	o	lx
+Jr岐阜駅西団体バス乗降場	0x13o0zwu3	3b	lx
+スギドラッグ岐阜駅西店(保険調剤窓口)	0x14s0zwh0	2y	lx
+カラフルタウン岐阜 駐車場	0wxfw0zuse	5k	lx
+モレラ岐阜 駐車場	0x4k30zqjw	5k	m2
+岐阜県立岐阜高等学校	0x28k0zw5y	5m	lx	岐阜高
+ジョイフル 岐阜高富店	0x81l0zzdu	7	lv
+岐阜工業高等専門学校	0x3ub0zqfo	41	m2	岐阜高専
+岐阜高専 NIT,Gifu College	0x6og0zqy0	3u	m2
+岐阜 高山市	0ylwo11d1b	1k	ml
+ダイナム岐阜高山店	0yl3w10yxv	2j	ml
+トヨタカローラ岐阜高山店	0ymgj10ym7	59	ml
+ネッツトヨタ岐阜高山店	0ykot10yy0	59	ml
+ホンダカーズ岐阜 高山店	0yjrj10zzl	59	ml
+フェアフィールド・バイ・マリオット・岐阜高山荘川	0yc5710d60	1v	ml
+コーチ 岐阜高島屋	0x1ou0zx1v	55	lx
+岐阜高島屋	0x1p90zx0w	4w	lx
+岐阜高島屋あかさたな	0x1pg0zx02	7	lx
+岐阜高島屋 ボーイスカウトコーナー	0x1p50zx0u	2t	lx
+小牧かまぼこ 岐阜高島屋店	0x1qi0zwvp	5i	lx
+蕪村菴 岐阜高島屋店	0x1pd0zx0a	4a	lx
+岐阜県立岐阜高等学校	0x28k0zw5y	5m	lx	岐阜高校
+岐阜高校林間学舎	0yuph11nqp	3u	ml
+岐阜高森町2丁目	0x1cq0zxna	5k	lx
+岐阜高橋眼科皮膚科クリニック	0x0cq0zuo5	4x	lx
+岐阜県立岐阜高等学校	0x28k0zw5y	5m	lx	岐阜高等学校
+岐阜高見郵便局	0x4pq0zyh6	5d	lx
+岐阜高野町6丁目	0x1cv0zwx4	5k	lx
+トヨタカローラ岐阜 鵜沼店	0x0ip10amr	59	lm
+ホンダカーズ岐阜 鵜沼店	0x0ic10ads	59	lm
+岐阜鶉郵便局	0wyo30zuxi	5d	lx
+ウエルシア岐阜鷺山店	0x49a0zwt0	2y	lx
+サイクルベースあさひ岐阜鷺山店	0x4i10zws6	2t	lx
+焼肉きんぐ 岐阜鷺山店	0x4g20zwoh	o	lx
+眼鏡市場 岐阜鷺山店	0x4fu0zwye	4y	lx
+ウエルシア岐阜鷺山店(保険調剤窓口)	0x49j0zwsi	2y	lx
+ローソン 岐阜鷺山新町店	0x4al0zwj7	2k	lx
+岐阜鹿島町7丁目	0x1bp0zvam	5k	lx
+岐阜鹿島郵便局	0x14w0zv88	5d	lx
+岐阜麦酒醸造	0x5di0zuia	1k	lx
+岐陽体育館	0x0zo0zym1	3w	lx
+岐陽内科	0u4ce0pas5	2h	jb
+岐陽橋	0u4mc0pbwt	4m	jb
+岐陽運動場	0x0y80zyk8	2s	lx
+岐雲園跡	0xpkf16gyp	57	ub
+岐阜県立岐阜高等学校	0x28k0zw5y	5m	lx	岐高
+岑京しんきょう	1db3519ra9	7	6c
+信夫山	123lz17vt6	45	15b	岑越山
+藤が岡10号	0wwai15sjj	31	11d
+藤が岡11号	0ww8d15sha	31	11d
+藤が岡12号	0ww5y15ses	31	11d
+藤が岡13号	0ww3j15sce	31	11d
+藤が岡14号	0ww0e15s8x	31	11d
+藤が岡15号	0wvyp15s4s	31	11d
+藤が岡1号	0wvxr15s2b	31	11d
+藤が岡2号	0wvxt15ryd	31	11d
+鵠沼松が岡3丁目第3	0wu3v15qp4	5k	11d
+鵠沼松が岡3丁目第4	0wu0k15qk0	5k	11d
+藤が岡3号	0wvzm15rww	31	11d
+竜が岡4丁目	0vjep0w076	31	3c
+藤が岡4号	0ww1315s0c	31	11d
+藤が岡5号	0ww2815s30	31	11d
+藤が岡6号	0ww3w15s60	31	11d
+藤が岡7号	0ww5p15sah	31	11d
+藤が岡8号	0ww8415sdj	31	11d
+藤が岡9号	0wwbe15sev	31	11d
+祇園 岡あい	0w5uh0xt3g	1o	19
+岡あいあいセンター	0w7960w53r	3h	3k
+岡アートギャラリー	0vfyo0tv9d	2g	mv
+岡オート商会	0vg900tnox	2y	mv
+岡カイロプラクティックオフィス	0xsa115eqe	4f	vd
+岡かしわ店	0vec70w40f	7	30
+岡かしわ店	0vi5a0w23q	5i	30
+岡カバン店	0xqzl16hyz	59	vf
+岡カメラ店	0xpp116xye	4a	a6
+岡かんばん	0stcr0ldu4	3d	1y
+岡ガラス店	0qxkt0mux0	4a	y3
+みしま岡クリニック	0wf1x14jbu	2h	1ca
+岡クリニック	0v6xm0x8b7	2h	e4
+岡クリニック	0vhqq0xn65	2h	gt
+岡クリニック	0viln0wkjt	3l	36
+岡クリニック	0vrcm0xdsa	3l	fo
+岡クリニック	0wia314ioa	2h	1d7
+岡こどもクリニック	0dg310gkll	2h	wx
+岡こどもクリニック婦人科	0vq0j0vhfz	42	2r
+一ケ岡ゴルフガーデン	0qu480p0o6	2l	ia
+岡サイクル	0wpmy0yuja	52	xj
+岡さんのいえTOMO	0xku4162bx	2a	tz
+岡ざき	145j916fzd	7	ko
+岡じま	0ts0y0mz2a	7	12b
+岡じま	0umct0tj07	7	1dh
+岡じまうどん 多度津店	0ulfd0tgp6	1	1dl
+三代目 岡じま商店	0zik40zoiv	7	zu
+釜あげうどん 岡じま多度津店	0ucbm0trg8	1	1de
+釜あげうどん 岡じま 高松店	0ur5z0u41a	1	1dt
+岡スタンドバー	0xkqh15suf	1k	uj
+岡たばこ店	0vjun0x3e4	4a	2v
+岡たみ旅館	0w5fr0xsro	1s	11
+岡ちびっこ公園	0tepj0x3q7	3g	b7
+岡ちゃん	0v1i40xvb6	1k	gq
+岡ちゃん	0vcun0xawc	o	ek
+岡ちゃん	0vhji0wjx6	1k	36
+岡ちゃん	0vy5n10fa5	o	se
+岡ちゃん	0xpex16hbl	1j	ub
+岡ちゃん	10e3d14aw4	1j	t3
+岡ちゃんサイクル	0xtol15clm	52	vl
+岡ちゃんラーメン	0xzh315tqy	n	bq
+岡ちゃん家	0twrd0o3dm	1j	je
+岡ちゃん横丁	0xr0q16boh	7	u5
+岡ちん	0u5ng0v6qs	7	pz
+岡トーヨー住器	0z30115ye9	4a	vp
+岡どうぶつ病院	0xvrz160ai	3k	cl
+岡の	0xgfv166vt	3x	v7
+岡の上児童遊園	0txya0pymz	3c	jj
+岡ノ上公園	0vjk80vws1	3g	30
+岡の上公民館	0vjkh0vwsc	3h	30
+岡の下	0rphx0pkmq	31	dh
+岡の下公園	0rtg50rqsj	3g	1e0
+岡の下公園	0rtpz0rqlt	3g	1e0
+岡の下公園	0vg440w4qx	3g	3c
+岡ノ下公園	0pegm0of22	3g	i7
+山陽本線 岡の下川橋梁	0usef0qgw7	4m	p8
+岡の下川 河口	0urti0qh3c	46	p8
+岡の下橋	0uths0qh91	31	p8
+岡の下緑地	0usja0qgx3	3g	p8
+不動が岡の不動尊旧蹟	0xsx617j2s	57	9p
+岡ノ二町集会所	0ws920wfao	3h	1n
+岡の内	1210j17wb9	31	15b
+岡ノ内郵便局	0tevd0tvoh	5d	1em
+岡の原児童遊園	0u2350pi6w	3c	j8
+岡の坂上	0xyfl15xw2	31	c7
+岡ノ坊 12	0v1l60up5i	40	1dn
+岡ノ坊 (小豆島霊場十二番)	0v1l60up5i	40	1dn
+岡の塚古墳	0x3an0ywsc	3m	xx
+刺田比古神社 岡の宮	0uhif0wiv2	40	au
+岡ノ宮池	0xf320wdu4	46	x
+ツチヤ 岡の宮給油所	0welg14fsx	2e	1cu
+岡の家	0vdx30x7eq	1k	eu
+岡の家	0weof14hyi	1k	1d9
+岡の家 本店	0twjp0nflz	7	j9
+岡の屋	0xxyw16b3h	1f	cb
+岡ノ山古墳	0w5gz0w5h5	57	3k
+岡ノ山茶屋	0vvx010m35	1c	sj
+岡ノ山 遊ぼっ茶広場	0vvy910m0m	3g	sj
+岡の島公園	0y9io1650o	3g	d5
+岡の平	0w0b40y3v6	31	xh
+岡ノ平児童公園	0vzyn0y3y3	3g	xh
+岡ノ明神	0t4po0r8ed	40	qk
+岡ノ明神	0t4po0r8ed	40	qk	岡ノ明神社
+岡の梅家	0w2u814x3l	7	1cc
+岡ノ氷川神社	0xvwy160ln	40	cl
+岡ノ池	0v5ib0tqag	46	mw
+岡ノ池	0vzng0vn39	46	2r
+岡の泉	0ydn70yw1k	46	11r
+岡の湯	0xame164rk	4s	10z
+岡の町入口	188z916pue	31	1bx
+京都北都信用金庫 岡ノ町支店	0ws3h0wf82	5g	1n
+岡の美容室	0ws3u0wf9m	50	1n
+岡ノ西公園	0w4ri0xv3n	3g	17
+岡の谷公園	0w1m20wlgl	3g	2f
+岡の谷地球場	159ko16onb	2s	15l
+セルプ岡の辻	0txau0o7k3	3o	je
+岡ノ辻	0urur0narn	31	j9
+岡の辻IC	0twym0o7q0	2b	je
+岡ノ鼻	0tx550thba	31	pr
+駅前 岡ハイツ	0vhu00xq1f	37	gb
+岡ハイム	0otfr0mln3	37	1gd
+二の岡ハム	0wrmd14lut	5i	1co
+岡バス停	0usa60xn65	31	g3
+岡パーキング	13a6k18t5p	5k	h5
+karaoke&Bar岡ひろ	0t4vr0mb00	3i	138
+岡ビル	0otjf0mlor	37	1gd
+岡ビル	0sdem0ow4p	37	dk
+岡ビル	0ue9h0vbbj	37	qd
+岡ビル	0uuhq0qqly	37	p9
+岡ビル	0vfpf0tubd	2u	mv
+岡ビル	0y48o162b7	4b	bi
+岡ビル前	0vfpa0tuaa	31	mv
+岡ビル前バス停	0vfls0tuay	31	mv
+岡ビル原田商店野田屋町配送センター	0vfr10tue6	5i	mv
+岡ビル市場	0vfo80tuav	2o	mv
+岡ビル百貨店	0w1q410slr	4w	rr
+岡ビル百貨店山本豆腐	0vfpm0tubg	5i	mv
+岡ふとん店	0vd700x8to	4a	ex
+つつじが岡ふれあいセンター	0yt7s15wkv	3h	176
+岡べろべっろ	0vr8f0xdyx	7	fo
+岡ほし	0vd240xaw9	7	ek
+岡ほし	0vg2g0xe9i	n	f9
+岡ホテル	0zj7v0zov7	1v	zu
+岡まさはる記念 長崎平和資料館	0rc7a0l5qo	51	190
+岡マンション	0vlxm0x5pw	37	fq
+仲哀天皇 惠我長野西陵 (岡ミサンザイ古墳)	0v7ri0xf74	57	fm
+岡ミサンザイ古墳	0v7wk0xf98	57	fp
+味匠 岡むら	0yuc612d0d	7	19q
+岡むら	0wtkr1634n	3	110
+岡むら	0yne115qzi	7	d7
+岡むらうさく	0w37k13ej4	1k	1db
+岡むらのぼる	0vsg212ycb	7	1cl
+岡むら屋 田町店	0xj4r16btj	7	v3
+岡むら浪漫	0vu5u134jv	1k	1d5
+つつじが岡メンタルクリニック	134vr18rqc	2h	h4
+京料理 岡もと	0vy3z0xvw6	c	1j
+肉めし 岡もと	0xfq9161ds	5j	10c
+麺や 岡もと	0wed314f00	n	1cu
+肉めし岡もと 埼玉鶴ヶ島店	0y5nt15k9t	7	de
+肉めし岡もと 御徒町店	0xo1916dsi	7	u7
+岡モータース	0uo0o0u1f4	59	1dt
+岡モータース	0zix816nnf	59	vt
+岡ラジオ店	0sawz0m8lq	3y	12i
+岡ラジコンショップ	17wu61a7lr	28	1bh
+亀が岡りりおっこ保育園	0xszw16kwz	49	vf
+岡一	0xkos15zhb	4a	tz
+麺屋 岡一	0wp0g165wu	n	110
+岡一丁目	0xvmr160bv	31	cl
+西が岡一丁目	0x22015tjp	31	10o
+岡一丁目児童遊園	0xvr11602p	3g	cl
+西が岡一丁目公園	0x27515ti3	3g	10o
+岡一丁目東	0xvo2160en	31	cl
+岡一商会	0umtq0tjpo	4a	1dh
+岡一色	0wf7n14gkk	31	1cu
+岡一色横断歩道橋	0wf8514gls	4m	1cu
+岡万	0zsls10w9v	5j	iv
+岡萬本舗	0u5660uymh	1h	q5
+岡萬本舗	0u5hg0uyey	1h	q5
+岡萬本舗 北本店	0u97z0ux0e	4a	pt
+岡萬本舗 北本店	0u9810ux0g	1f	pt
+岡三デジタルドームシアター 神楽洞夢	0vjs40zdxp	51	l
+岡三にいがた証券	12gza15f0u	5g	tf
+岡三にいがた証券 本店	11e9n14ekt	4b	tr
+西が岡三丁目	0x1qn15ty6	31	10o
+西が岡三丁目公園	0x1sv15tyx	3g	10o
+鶴ケ岡三丁目公園	0y0hx15sy4	3g	bq
+西が岡三丁目公園前遊歩道	0x1u615u01	2n	10o
+西が岡三丁目第二公園	0x22015tnv	3g	10o
+西が岡三丁目第二公園前	0x22l15to0	2n	10o
+岡三所神社	0t3ty0t11m	40	1eo
+岡三所神社	0t49h0t17g	40	1eo
+三沢市立 岡三沢小学校	18c9h19t6d	43	1bb
+岡三沢小学校	18c9r19t5y	43	1bb
+岡三沢歯科クリニック	18cbf19tbq	4n	1bb
+岡三沢温泉	18c6519tks	1v	1bb
+岡三沢薬局	18c7v19t4r	54	1bb
+岡三沢診療所	18c7v19t3e	2h	1bb
+岡三物流	0vb340twda	3d	mw
+岡三物流販売部	0vb340twdj	4a	mw
+岡三証券	0uufh0qp3v	3d	p7
+岡三証券	0vcam0yi2f	5g	5
+岡三証券	0vncw0ykpf	5g	3
+岡三証券	0w4m410gbb	3d	r1
+岡三証券	0wgl81087k	3d	r5
+岡三証券	0wimi106ze	3d	r7
+岡三証券	0xang0wkr8	3d	1l
+岡三証券	0xgke174ey	5g	96
+岡三証券	0xm2p16e08	3d	u0
+岡三証券	0y6ai16kkq	5g	ab
+岡三証券 京都支店	0w5pd0xs62	3d	11
+岡三証券倶楽部リゾート琵琶湖	0wljk0y587	1v	xh
+岡三証券 八千代支店	0xnek172cg	5g	92
+岡三証券 八王子支店	0xk6y15g91	3d	u3
+岡三証券八王子支店	0xk6q15ggh	4a	u3
+岡三証券 千里山寮	0voo40x8a1	37	e0
+岡三証券 尾鷲支店	0u5pt0yp2b	3d	a
+岡三証券 岡山支店	0vf550tu1c	3d	mv
+岡三証券 志摩支店	0upm110250	3n	e
+岡三證券 東大阪支店	0vfef0xcx3	5g	f9
+岡三証券 梅田支店	0viah0x7tt	3d	ee
+岡三証券 玉野支店	0v2ic0twhe	2a	n4
+岡三食品	0vean0u4b7	47	n3
+アットパーク 岡上	0xe8z15r9o	5k	v6
+岡上	0xdhv15qno	57	v6
+岡上	0xdy215qq0	57	v6
+岡上	0xe6015rhm	31	v6
+サンアベニュー岡上A	0xees15rdv	37	v6
+サンアベニュー岡上B	0xef715reg	37	v6
+岡上けやき公園	0xe9n15qtq	3g	v6
+岡上こども文化センター	0xe8x15rct	3h	v6
+岡上の町2丁目広場	0voox0x58g	3g	fq
+岡上の町二丁目	0voql0x56b	31	fq
+ローソン 岡上の町四丁目店	0vowt0x59x	2k	fq
+スペース 岡上の町第1	0vox10x5eh	5k	fq
+岡上の馬頭観音	0xed115re8	57	v6
+岡上ビル	0xrxz16a2b	4b	u5
+岡上公会堂	0xe2615r9u	4c	v6
+東光院(岡上山宝積寺)	0xe9715rif	40	v6
+岡上川井田公園	0xe3g15qt2	3g	v6
+岡上時計店	0vjs40x25l	4j	2v
+岡上橋	0xed415rlq	4m	v6
+岡上神社	0ub9t0uzm5	4e	q2
+岡上神社	0xe1315rhd	40	v6
+岡上神社の石塔群	0xe1k15rh2	4e	v6
+岡上神社社務所	0xe1m15rgy	4b	v6
+岡上第2公園	0xeg215rmi	3g	v6
+岡上跨線橋	0xeer15rgb	4m	v6
+岡上駐在所	0xe6o15rgz	58	v6
+岡下所	0ujwv0tpk6	31	1dh
+日の岡下橋	0vkf411k6o	4m	1cz
+岡下橋正歯科	0v1j90xuvn	4n	gq
+岡下理容院	1ehme1ay9w	50	7d
+岡下矯正歯科	0v1iu0xul2	4n	gq
+てら岡不動産	0yysx15yju	3d	vp
+岡不動産	0yk2i161ke	3d	bz
+岡不動産	12mex18jr0	3d	i1
+岡与三右衛門政春の墓	10ccf11n6n	57	iy
+岡中ちびっこ広場	0ur950wqjz	3g	fh
+藤が岡中央	0ww2b15s97	31	11d
+竜が岡中央公園	0vjaj0w0g5	3g	3c
+一ケ岡中央公園展望台	0qucz0p0zd	57	ia
+岡中央陸橋	0yqj21586f	4m	cu
+てら岡中洲本店	0t4vr0matn	3	138
+岡中自治会館	0um6y0uldb	3h	1dd
+岡中部品商会	0xnio166ew	3d	u1
+蕎麦 岡乃	0w0jv10sfa	0	rr
+岡乃屋	0ycxc15u9f	1i	c0
+岡久	0tr8a0nbk2	1j	128
+岡久	0xrt3167o8	1o	uv
+岡久	0zi2q0zols	o	zu
+岡久たばこ店	0uqgm0u418	2j	1dt
+岡久商業	0xspf16jfu	7	vf
+岡久家具	0uid20wisl	4a	au
+岡久蒲鉾	0u5i60v6qh	5i	pz
+岡之原簡易郵便局	0oyky0mkuz	5d	1gd
+岡之山ゴルフアベニュー	0w5po0w5uu	2l	3k
+岡之端自治会館	0uly80ulfl	3h	1dd
+岡之郷クリーンセンター	0yuek14y18	47	173
+岡之郷橋	0yv1n14xoe	4m	173
+岡之郷緑地公園	0yuf714xyr	3g	173
+岡二丁目	0xvui16021	31	cl
+西が岡二丁目公園	0x1yp15tuz	3g	10o
+西が岡二丁目公園前遊歩道	0x1y015tv6	2n	10o
+西が岡二丁目第二公園	0x23g15tvg	3g	10o
+岡五	0xibz0vck9	1y	3o
+ボデーショップ岡井	0y8tm0ympp	59	11x
+岡井はきもの店	18mx018gwv	5h	1c5
+岡井内科医院	0vnv21232p	2y	1cv
+岡井医院	0vl7l0xcrz	2h	f1
+岡井商店	0vib30x9z2	4a	ew
+岡井商店	0z49c17es5	5i	185
+岡井履物専門店	18mpp18h6o	55	1c5
+岡井履物専門店	18mxp18gis	55	1c5
+岡井治療院	0vsai0xrjc	4f	z
+岡井薬局	0thet0r7uw	54	qh
+岡井鉄工所	0vg4a0xen6	3d	f9
+伊東警察 岡交番	0w2jf14wzj	58	1cc
+岡京染店	0wy6j15w4p	55	10n
+こけしの岡仁	146e318eoo	27	hf
+岡仁会大分共立病院	0sb3e0ou4q	4v	dk
+岡仙汲古堂	12ek214ujs	38	t7
+岡会館	0sck60qxjp	1o	qn
+岡傳	0waou0wkgc	3d	2i
+岡伸	0vasi0xn6v	55	fy
+岡住土地買取市場	0v93q0thdh	3d	mo
+岡住宅入口	0x4l30s1cc	31	oj
+岡保保育園	0yei40yvni	49	11r
+岡保公民館	0yeka0yvjq	3h	11r
+岡保小学校	0yekj0yvn5	43	11r
+岡保幼稚園	0yek40yvn4	49	11r
+みどり岡保育園	0z0nn14o6u	49	178
+むれが岡保育園	0p1570mopx	49	1gd
+吉田向陽会むれが岡保育園	0p14x0mopz	49	1gd
+岡保育園	0vzqh10vzb	49	rr
+藤沢市立藤が岡保育園	0ww1615s2z	49	11d
+岡保育所	0usaw0xmzn	49	g3
+岡保郵便局	0yf6f0yuuw	5d	11r
+岡信別館	0w1vg10sx0	4b	rr
+岡信第二本部	0w1wh10sxx	4b	rr
+レストラン岡倉	0pa5w0mavn	7	1g7
+岡倉	0pa6c0mavn	1o	1g7
+岡倉天心	0vag80suvo	3e	mn
+岡倉天心の墓	0xqik16aw7	57	vi
+岡倉天心の墓	102xe18l4w	4c	17h
+岡倉天心像	0w8900xuj9	57	18
+岡倉天心先生像	0yfjj0yrgd	3m	11r
+岡倉天心六角堂	107i412y6v	40	t4
+岡倉天心 墓所	0xqda16axn	57	vi
+岡倉天心宅跡	0xpgb16d63	57	u7
+岡倉天心生誕之地	0x3ww163j2	3m	10i
+岡倉天心生誕碑	0x3ww163is	57	10i
+岡倉天心 記念公園	0xpg916d6o	3g	u7
+岡倍丹波の供養塔	0w3rx13i2r	57	1dc
+岡健商店	0vgo60x8f2	4a	eb
+岡元タイル	135pk18l98	3d	h7
+岡元ビル	134y518q75	3n	h7
+岡元保育所	0prfu0n4f4	49	i2
+岡元商店	0p06k0mm26	5i	1gd
+岡元妙織バレエスタジオ	0otcf0mmpc	2s	1gd
+岡元自動車	0p8wy0nn3u	59	im
+岡元薬局	0pj5o0oh93	54	i7
+岡元釣具店	0ox580ma92	2t	1fz
+岡先生記徳碑	0xfhu1619c	57	10c
+岡光ビル	0xnbo16dhd	4b	u6
+岡児童遊園	0wna8105a1	3g	r2
+東金町亀が岡児童遊園	0xsyi16kw1	3g	vf
+二の岡入口	0wrk514ma1	31	1co
+岡入口	0wqyr1563v	31	105
+岡入庵文教アカデミー月極有料駐車場	0w1rq0ymfp	5k	xq
+岡入庵文教アカデミー月極駐車場	0w1s90ymeb	5k	xq
+岡八	0vdmo0tu1s	7	mv
+岡八幡宮	0vkgt0ygpm	40	3
+岡八幡神社	0vkx00vz1h	40	3h
+つつじが岡公園	0yt5h15wlw	31	176
+つつじが岡公園	0yt6k15we4	3g	176
+サーパス岡公園	0uhko0wj37	37	au
+二の岡公園	0wrvt14ltj	3g	1co
+千代が岡公園	0z1ku15vl2	3g	vp
+向の岡公園	0xgx51602c	3g	108
+向ノ岡公園	0xj8315pew	3g	uc
+寺ケ岡公園	0x3zx15gu2	3g	100
+岡公園	0uhml0wixo	3g	au
+岡公園	0upzi0qsxb	3g	p1
+岡公園	0v7jo0xc8m	3g	fa
+岡公園	0vg700w4r0	3g	3c
+岡公園	0vl9t0w032	3g	3h
+岡公園	0yj5v16587	3g	bz
+岡公園	0yzat14sik	3g	178
+希望が岡公園	0yqe2158dc	3g	cu
+星が岡公園	0tly60rehk	3g	qs
+松ケ岡公園	10k0618r9q	3g	13y
+桐生ケ岡公園	0z45614v7w	3g	16g
+泉ケ岡公園	0vrot0vrgc	3g	2l
+竜ケ岡公園	0y4z417aug	3g	18g
+藤沢市立下岡公園(松が岡公園)	0wu8215qu8	3g	11d
+西が岡公園	0x2bf15tov	3g	10o
+鵠沼松が岡公園	0wuhj15qg1	3g	11d
+桐生が岡公園 水族館	0z6xp15gaj	3j	16u
+つつじが岡公園観光案内所	0yt9p15ww6	3w	176
+岡公園駐車場	0uhot0wiy7	5k	au
+岡公民館駐車場	0senu0llxg	31	20
+岡六	0vs6z0xfjs	5e	fv
+岡内中央児童公園	115us1913b	3g	14k
+岡内東児童公園	1161j191cb	3g	14k
+岡内科クリニック	0v54w0x3qo	2h	fw
+岡内科クリニック	0vnb40vt6c	2h	2l
+岡内科クリニック	0x0ua15zw0	2h	10q
+桜が岡内科クリニック	0wuv515rgf	2h	11d
+岡内科医院	0vb1y0tu2g	2h	mw
+岡内科病院	0u5du0ud35	4v	q8
+岡 内科・胃腸科クリニック	0ug4s0wpcc	2h	au
+岡内章二郎草笛研究所	0unh20qt64	2t	p1
+岡内胃腸科医院	0u5qe0v6ug	2h	pz
+岡内薬局如意谷店	0vsni0x6ic	54	fl
+岡内薬局白島店	0vsxd0x70m	54	fl
+岡写真館	0vh4j0tmlj	3d	mv
+岡出屋旅館	0w8a90u9e8	1s	mq
+岡出山児童遊園	0vvhn134xn	3c	1d5
+岡出山公園	0vvew134pb	3g	1d5
+岡出山小路	0vvhi134no	3g	1d5
+遠軽町立東小学校望の岡分校	1fm4b1ed8o	3u	8j
+遠軽町立遠軽中学校望の岡分校	1fm451ed8m	3u	8j
+岡初	0w5hl0xtjf	7	19
+岡利	0w6q80xs3o	4a	12
+岡利至行政書士 社会保険労務士事務所	0uu870qooc	3d	p7
+エネオス 岡前SS	0gt4q0j2ke	2e	1fr
+岡前商会	0whp60v69h	59	2s
+岡前橋	0zb7g14r5p	4m	16x
+岡前神社	0us9l0wqc3	40	fh
+岡前西郷公園	0gssw0j2he	3g	1fr
+桐生が岡動物園	0z70m15ga8	3j	16u
+岡勝	0w9cf0u5rz	4a	n1
+岡化粧品店	0x5n10ryzf	50	oj
+サンセット岡北	0voka0x50z	37	fq
+パリクロアッサン 岡北	0vgoa0tur6	5i	mv
+岡北	0w6is0xtyr	7	18
+岡北コンクリート工業 美作工場	0wex30uphx	47	n9
+岡北ノ丁パーク24	0ui7z0wjjc	5k	au
+岡北ハピータウン店	0vgof0tuqn	1p	mv
+岡北保育園	0vhh10tuod	49	mv
+岡北福祉会 岡北保育園	0vh840tuvt	49	mv
+岡北福祉会 岡北保育園	0vikj0tqqk	49	mv
+岡北大橋	0vgrx0tv4g	4m	mu
+岡北福祉会 岡北学園	0vhh80tuob	3d	mv
+岡北学園 京山保育園	0vh400tter	49	mv
+岡北整形外科医院	0vhci0tupa	2h	mv
+岡北福祉会 柿の木こども園	0vfg80ttaw	49	mv
+二の岡区コミュニティ供用施設	0wruk14lul	3h	1co
+岡区スポーツセンター	0wyqq0yd58	2p	xy
+岡区公民館	0sen40llxv	3h	20
+内科 岡 医院	0vj0r0wqmv	4v	3a
+岡医院	0q5sy0n2hk	3l	y2
+岡医院	0u4pc0osv2	2h	jo
+岡医院	0vb210tu2i	2h	mw
+岡医院	0vcm30x908	3l	ex
+岡医院	0xny9144vu	2h	l6
+岡医院	0zrl116tjj	2h	vm
+岡医院	0zwhu160yk	2h	vw
+岡十文字	107hm16wnj	31	vs
+岡千手観音堂	13b9s17eu3	40	jy
+岡半	0xl2v16cti	1o	u0
+ホテルニューオータニ 岡半 すき焼き しゃぶしゃぶ専門店	0xlyb16ank	4h	u6
+岡半四季の味日本料理	1ey1a1bx3w	7	65
+TOHOシネマズ 岡南	0var80tvnc	4i	mw
+YSビル岡南	0vdpw0tuhr	3n	mv
+アーバンホール 岡南	0vbku0twc5	4a	mw
+カーブス 岡南	0vb480tvfp	2p	mw
+シネマタウン岡南	0varc0tvnl	4i	mw
+ヤマハミュージックセンター 岡南	0vcge0tufe	3i	mw
+リ・ファインデイサービスセンター岡南	0ve6g0tugc	2h	mv
+リ・ファインデイサービスセンター岡南	0veeh0ttu4	2h	mv
+セルフィックス 岡南SS	0vamt0tvql	2e	mw
+岡南キリスト教会	0vezj0tvqt	4e	mu
+岡南サッシ	0vdv10ttoa	4a	mv
+岡南ヂーゼル	0vbhl0tvqz	59	mw
+岡南ハピータウンチャンスセンター	0vaum0tvoy	2j	mw
+岡南下水開発	0v7o10tp9p	3d	mw
+長岡市中学校 岡南中学校	118r914dje	3a	tr
+岡南保育園	0vdr90tup8	49	mv
+岡南保育園	117z314djh	49	tr
+岡南公民館	0vbd80tw2p	3w	mw
+岡南名代 鰻の三谷	0vb3t0tvtf	5j	mw
+岡南営業所	0vdyi0tugq	31	mv
+岡南営業所バス停	0vdy80tugp	31	mv
+岡南土地倉敷	0v9yr0thvs	3d	mo
+岡南大橋	0vb1v0twln	4m	mw
+岡南大橋	0vbil0txao	4m	mu
+岡南小学校	0vdrr0tulj	43	mv
+岡南小学校前	0vdp30tugc	31	mv
+岡南小学校前バス停	0vdpi0tugd	31	mv
+岡南幼稚園	0vdp90tuox	49	mv
+岡南整体院	0vc090tv4q	4f	mw
+岡南新保駅	0vd9j0tthf	57	mw
+岡南泉田駅跡	0vcki0ttk0	57	mw
+岡南産婦人科医院	0vbsm0twdz	2h	mw
+岡南石材	0vbs30tvsh	4a	mw
+岡南神社	0vb3z0tvp7	40	mw
+ハタダ 岡南福田店	0vbwg0tunj	1i	mw
+生鮮壱番館 エブリイ 岡南築港店	0vazz0tw62	2u	mw
+岡南米穀	0vdei0u09y	4a	mx
+岡南興業	0v6q30tnrf	47	mw
+岡南計測 岡山営業所	0vke00tr1t	2y	mv
+岡南霊園管理センター	0v9ub0tt8o	3d	mw
+岡南飛行場	0v9yl0tv1y	4z	mw
+岡南飛行場管理事務所	0v9zr0tuqz	4z	mw
+岡南食品焼肉持帰り専門店	0vc5a0tuvy	o	mw
+岡原クリニック	0v66s0x5h5	3l	e9
+岡原保育所	0q8hp0nf16	49	ya
+岡原公民館	0vgcw12ls3	3h	1cp
+岡原内科皮ふ科クリニック	0uuif0qsfl	2h	ph
+岡原天神社	0salh0p05t	40	dk
+岡原小学校	0q8800nfqf	43	ya
+岡原 市民花公園	0sal70oztz	3g	dk
+岡原村在宅介護支援センター黒原荘	0q8130nem7	3c	xz
+岡原自動車整備工場	0zzfb16rca	59	w0
+岡原花公園	0sakq0p00e	3g	dk
+Npo法人 岡原花咲かそう会	0sajk0p0a3	3g	dk
+岡原診療所	0v5sp0xaqu	2h	e7
+岡原郵便局	0q8g60nfi7	5d	ya
+岡友恵堂	0vmnu0usaq	1h	3m
+致道博物館松ケ岡収蔵庫	142wt16mk2	51	ko
+岡口モータープール	0vdls0xbt2	5k	er
+岡口屋	0wya00v58v	21	3n
+岡口屋体育館	0wy9s0v58t	4b	3n
+岡口歯科クリニック	0xm9516b8z	4n	u6
+岡口美容室	0x6ei0ujdp	50	1f8
+岡口門	0uhqm0wiur	57	au
+日ノ岡古墳	0slo30n2t6	57	11y
+月ノ岡古墳	0sljx0n1v8	57	11y
+月ノ岡古墳	0slp50n2oy	57	11y
+岡司法書士事務所	0z42614vph	3d	16g
+岡向山児童遊園地	0xvuy160c0	3g	cl
+岡向溜池	0r3ei0lxww	46	18k
+岡哲商店	0unrm0s1xf	5i	p6
+岡商	0vv260wn5a	36	38
+愛知県立岡崎商業高等学校	0w1dr10tjk	5m	rr	岡商
+岡商会	0u0g10nimi	59	j9
+岡商会	0umjn0tk65	59	1dh
+岡・商店	0v08u0siuj	5i	po
+岡商店	0o73s0maco	2e	1fj
+岡商店	0tw9r0o3z7	48	je
+岡商店	0v59l0xmzj	5i	gv
+岡商店	0vh470x6e1	5i	es
+岡商店	0xl5r16e8e	5i	u0
+岡商店	11pfh17tkc	3d	143
+岡善商会	0xshf16301	28	vc
+岡喜	0w9ax0ya58	5j	xi
+近江牛 岡喜 三井アウトレットパーク滋賀竜王	0w8zt0ygyc	1o	xo
+岡喜商店	0w4gg0xoz5	5i	16
+岡喜 日本橋店	0xkpt16dm1	7	u0
+岡喜 日本橋店	0xl3s16dp0	7	u0
+岡喜 日本橋店	0xlt016do9	7	u0
+岡喜本店	0w8zi0ylkf	5i	xr
+岡喜肉店アルプラザ水口店	0w3mf0ynmt	5i	xq
+亀が岡団地北	0wsyt15xn4	31	11e
+亀が岡団地南	0wst315xm1	31	11e
+亀が岡団地東	0wsv415xr4	31	11e
+亀が岡団地西	0wstn15xj6	31	11e
+岡地	0wixs107zz	3d	r5
+岡地レジデンス笹島	0wibd10746	4b	r7
+岡地入口	0zfcq12wgg	31	19d
+淀川河川公園 岡地区	0vre70xj3w	3g	fb
+岡地外科	0whzg104at	2h	r7
+岡地 大阪支店営業部	0vgtg0x7wp	4a	eb
+岡地天満宮	0zexy12vz7	40	19d
+岡地建工社	0x7lv163ry	4a	10t
+岡地理容所	12d9e14r0n	50	t7
+岡地組公民館	0zeyz12vzt	3h	19d
+岡地証券	0wafj0zri0	3d	k
+岡地証券	0wiah108hc	3d	r5
+岡地車庫	0vevn0xapx	4b	er
+岡地食料品店	0svby0xtav	2u	ap
+岡坂	0vrra11uwj	31	1cx
+岡坂下	0xnpq18fe5	31	9r
+岡坂商店	0udvz0trgu	5i	1de
+岡坂橋	0xylb15y82	4m	c7
+岡坂歯科医院	0v8gb0x80z	4n	e4
+やっぱぁ~岡垣	0tohb0mrsq	2o	12s
+やっぱぁー岡垣	0togk0mrsm	48	12s
+イオンスーパーセンター岡垣	0tpm90msc1	2u	12s
+エッソ岡垣	0tomq0mt7r	2e	12s
+岡垣いちご食堂	0tory0mqqx	8	12s
+岡垣ゴルフパーク	0toke0msy0	2l	12s
+岡垣サンリーアイ	0torr0mqs6	3p	12s
+岡垣サンリーアイ フィットネスジム	0toss0mqrg	2p	12s
+岡垣サンリーアイ図書館	0toqz0mqsv	3p	12s
+イオン岡垣チャンスセンター	0tpmy0msam	2u	12s
+岡垣パーキング	0tove0ms3l	5k	12s
+岡垣パーキング休憩施設	0tow20ms3e	3g	12s
+岡垣中央公民館	0tpdq0mqab	3h	12s
+岡垣中央幼稚園	0tpar0mq9y	49	12s
+岡垣中央霊園	0tpj60mqz2	4c	12s
+岡垣中学校	0tp1e0mqup	3a	12s
+折尾警察署 岡垣交番	0tnx20mrnt	58	12s
+岡垣医院	0vjur0wr3n	2h	3a
+コスモス 岡垣吉木店	0towz0mq9s	2y	12s
+セブンイレブン 岡垣吉木店	0tpe60mqcb	2k	12s
+ドラッグストアモリ 岡垣吉木店	0totb0mqlp	2y	12s
+セブンイレブン 岡垣山田店	0tokg0msew	2k	12s
+岡垣接骨院	0w6xp0ya47	4f	xn
+金光教 岡垣教会	0tph10mq0u	40	12s
+セブンイレブン 岡垣松ケ台店	0tphl0mrhp	2k	12s
+岡垣海岸	0tqab0mqbi	4q	12s
+千舟堂(岡垣漆器店)	119q7108ee	4a	zs
+岡垣町中央公民館	0tpdi0mqa0	4c	12s
+岡垣町商工会	0to2f0mrly	3o	12s
+岡垣町在宅介護支援センター	0tolc0mqs1	3c	12s
+岡垣町地域交流センター	0to3z0mrpn	3h	12s
+岡垣町役場	0toy00mqse	4c	12s
+岡垣町 情報プラザ人の駅	0tnz80mrpf	3h	12s
+岡垣町東部在宅介護支援センター	0tohh0mrzx	3c	12s
+岡垣町民体育館	0to2u0mrtc	2s	12s
+岡垣町民武道館	0to8c0mr4r	2s	12s
+岡垣町町民武道館	0to8n0mr4u	4h	12s
+岡垣町立中部保育所	0tpf70mq4l	49	12s
+岡垣町立岡垣中学校	0tp130mqv5	3a	12s
+岡垣町立岡垣東中学校	0tovx0msn4	3a	12s
+岡垣町立東部保育所	0to4i0mrsv	49	12s
+岡垣町観光ステーション 北斗七星(岡垣町観光協会)	0tqvv0mnwp	3d	12s
+岡垣第一幼稚園	0to2o0mrv3	49	12s
+サンレー岡垣紫雲閣	0todu0mrtq	3d	12s
+セルフ岡垣給油所	0tonm0mt9l	2e	13s
+岡垣葡萄苑	0tqkc0mooa	5j	12s
+サンキュードラッグ 岡垣薬局	0tomk0mquv	54	12s
+岡垣記念病院	0tois0mrni	4v	12s
+岡垣郵便局	0to210mrl4	5d	12s
+岡城	0rspk0og8e	3m	dt
+岡城カメラ店	0v1c90t43a	4a	n2
+岡城公園	0rsny0og6p	3g	dt
+岡城天満神社	0rspl0og95	4e	dt
+岡城天然温泉	0rswz0oeac	4s	dt
+岡城天然温泉:月のしずく	0rswt0oeaj	4s	dt
+岡城天然温泉月のしずく	0rsx50oe9t	4s	dt
+岡城 本丸跡	0rspm0og91	57	dt
+岡城橋	0z8m014uil	4m	16g
+岡城産業	0v7iw0x8bx	3n	e4
+岡城町駐車場	0y6k31698d	5k	bj
+岡城趾 Site Of Oka Castle	0rsib0ofv6	3g	dt
+岡城趾 Site Of Oka Castle	0rspa0og7j	3g	dt
+史跡 岡城跡	0rsig0ofzz	3m	dt
+国指定史跡「岡城跡」	0rsp80og7f	57	dt
+岡城跡	0rsmc0og41	3g	dt
+史蹟 岡城阯	0rsgh0ofsl	3m	dt
+史蹟 岡城阯	0rsif0ofze	3m	dt
+コーポ岡埜	0y1da162o6	37	bf
+岡埜	0xuah16ou1	4a	9v
+岡埜	0zhw616m13	7	vt
+竹隆庵 岡埜	0xnew16dwr	4a	u6
+竹隆庵 岡埜	0xp6m16e3c	5i	u7
+岡埜ビル	0xn9c1688w	4b	um
+竹隆庵 岡埜 入谷店	0xovo16ep8	1h	u7
+竹隆庵 岡埜 新御徒町店	0xny616eep	7	u7
+岡埜本店	0xpc316ee2	5i	u7
+岡埜栄泉	0wgu717ji5	7	94
+岡埜栄泉	0xdla167hg	1i	ue
+岡埜栄泉	0xe5x1652y	7	107
+岡埜栄泉	0xksv16bpy	5i	v3
+岡埜栄泉	0xkt616bou	7	v3
+岡埜栄泉	0xn7d165cn	7	u1
+岡埜栄泉	0xn8u16apn	1h	um
+岡埜栄泉	0xoit16bvr	1h	ul
+岡埜栄泉	0xpyy16mb0	1i	uz
+岡埜栄泉	0xpz016mb5	5i	uz
+岡埜栄泉	0xqep16af9	5i	vi
+岡埜栄泉	0xt5j16flu	1f	vj
+岡埜栄泉	0xtpc16aea	1f	u5
+岡埜栄泉	0z03j16xyq	1i	186
+岡埜栄泉	13j7q19kpx	7	hx
+岡埜栄泉	13j7s19kpv	5i	hx
+岡埜榮泉	0wtr215w9c	5i	11f
+岡埜榮泉|髙島屋新宿店	0xmha1687z	12	v2
+岡埜栄泉上尾店	0y83315yz8	1f	bt
+岡埜栄泉上野駅前総本店	0xoam16dw2	1h	u7
+岡埜栄泉堂本店	0wyy816p4i	1h	9s
+岡埜栄泉 春日店	0xo5916c5n	5i	ul
+岡埜榮泉 本店	0xqeq16af8	1i	vi
+岡埜栄泉 玉川高島屋	0xgs6162eh	7	tz
+岡埜栄泉総本家 いろがみ	0xjx116aq0	7	v3
+初祖 岡埜榮泉總本舗	0wtr215w9t	7	11f
+竹隆庵 岡埜 町屋店	0xqss16e0k	7	ve
+竹隆庵 岡埜 秋葉原店	0xnew16dx0	7	u6
+岡埜荘	0xoin16bvq	7	ul
+岡埜被服	0yo2c15vdv	55	d3
+岡埜製菓店	0y2gt16ekr	1g	d9
+竹隆庵 岡埜 鶯谷店	0xp6j16e3f	7	u7
+岡堰中の島	0y58o16z14	46	17i
+au Style 岡場	0vrr30wmpw	3y	38
+エコール・リラ岡場	0vrnv0wmc7	2w	38
+ソフトバンク 岡場	0vrjk0wmke	3y	38
+ソフトバンクショップ 岡場	0vrsu0wmr9	4d	38
+岡場	0vrr30wmq5	31	38
+岡場中山公園	0vrf00wmj5	3g	38
+岡場公園	0vrtp0wmis	3g	38
+岡場城址	0vr3o0wmmu	3m	38
+岡場笑店	0vrjh0wmm8	7	38
+岡場若宮神社	0vrls0wmq6	40	38
+岡場駅	0vrnd0wmj6	31	38
+ハートフル岡場駅前	0vrqy0wmkn	37	38
+岡場駅前 バスターミナル	0vrnl0wmjg	3b	38
+トヨタレンタカー 岡場駅前店	0vrlu0wmlb	39	38
+岡塗装	0uzx90so4g	3d	po
+岡塚整骨院	0xril15x65	4f	vg
+岡墨光堂	0w6540xsg7	3n	12
+岡外科	0w2p313dn8	3l	1db
+岡外科胃腸肛門科	0waa10u3sq	2h	n1
+岡山大学	0vgzt0tu64	3t	mv	岡大
+岡大:セラミックス材料学研究室	0vhfw0tugd	3t	mv
+岡大入口	0vh310tu1u	31	mv
+岡大入口バス停	0vh350tu29	31	mv
+ラーメンきずな 岡大前学南町店	0vh0c0tu21	n	mv
+日本調剤 岡大前薬局	0vel40tu6i	54	mv
+岡大塚公会堂	0ub8u0okot	3w	jf
+岡大明神	0x9ia0vm1b	40	3l
+岡大東門	0vhb30tuap	31	mv
+竜が岡大歳神社	0vj3d0w0bh	40	3c
+岡大物流	0w24710p8v	59	rr
+岡山大学病院	0vehv0tu4j	4v	mv	岡大病院
+岡大病院前チャンスセンター	0velv0ttzl	2j	mv
+ココカラファイン 岡大病院前店	0vel60tu6b	54	mv
+富永薬局 岡大病院前店	0velo0tu4i	54	mv
+岡大病院 総合リハビリテーション部	0veg80tu55	3t	mv
+サニーコート岡大西	0vhg60ttot	2n	mv
+岡大西門	0vh9o0tu1m	31	mv
+岡大西門のりば	0vhb50tu2c	31	mv
+岡太楼本舗	0u9dh15vwb	1h	tx
+岡太楼本舗(牛乳煎餅)	0u9dn15vwu	5i	tx
+岡太社の石標	0vjwv0wyp9	57	3j
+岡太神社	0vjwz0wyoo	40	3j
+岡太神社	0vw5q0zgjr	40	r
+岡太神社 両部鳥居	0y49a0ysvw	4e	11u
+岡太神社・大瀧神社	0y3cj0yu3h	40	11u
+岡太神社・大瀧神社の銀杏	0y3cc0yu1q	57	11u
+岡太神社・大瀧神社 二の鳥居	0y3cs0yu1t	4e	11u
+岡太神社 社務所	0y48t0ysvi	3o	11u
+岡女	0vjhy0wm8g	7	3b
+岡女堂本家	1dj7x1eklp	1b	69
+岡女堂菓子司舗	0vnel119b0	1g	sp
+岡学園トータルデザインアカデミー	0zoc412yuh	41	1at
+めんこや岡安	0yicn15ywc	7	bz
+めんこや岡安	0yinc15ym8	7	bz
+サンバレー岡安	0y0cr1684p	37	bm
+岡安イス工芸	0ynpj16aqn	59	17j
+岡安ビル	0vba40x8z2	3n	ed
+岡安ビル	0xo0d16e2o	3n	u7
+岡安みかん園	0wkck164kd	2s	zv
+岡安一	0xnng16ekt	4b	u7
+岡安医院	0yfd416ctx	2h	ce
+岡安商事	0vhkm0x8gg	4a	eb
+岡安商事東京本部統括店	0xm6q16ebr	4a	u0
+岡安商店	0xtgz16932	4a	u5
+岡安商店	0ylez15k0x	55	cw
+岡安商店平方工場	0y67316fjg	5i	d9
+岡安園茶	0xppq1698h	5i	vi
+岡安堂	0ykbw1603k	1f	bz
+岡安工業	0vjv40xcrh	4a	f1
+岡安建材	0z26b164a0	4a	vx
+岡安建材店	0xwqt168pi	4a	cb
+岡安木工所	0xlpo16hia	4a	v0
+岡安板金工業	0yz951603m	4a	vp
+岡安歯科医院	0xrp716awx	4n	u5
+岡安眼科医院	0ykld15zjn	4x	bz
+岡安製作所	0xtb816crd	4a	vj
+岡安製作所	0xuif16bof	47	cb
+岡安製麺	0yicn15ywa	5j	bz
+岡安証券	0xltk16eb7	3d	u0
+岡安証券 本店	0vhbk0x8h2	3d	eb
+岡安証券 豊岡営業所	0xbf00vrcs	3d	3l
+岡安鋼店	0xra916bum	4a	u5
+岡安鋼材	0xo0916e2i	4a	u7
+岡宏明行政書士事務所	0x5s20s0df	3d	oj
+岡宗歯科医院	0zq6e1053d	4n	ix
+岡定楽器店	0ts3r0whbj	4l	ay
+日ノ岡宝塔	0w59a0xuxo	57	17
+岡室クリニック	0v7mw0x7uw	2h	e6
+岡室 ビル	0vgt60xamd	4b	eb
+岡室商店	0vgta0xam8	1k	eb
+岡室碁石	0tqcs0yh33	4a	m
+グループホーム岡宮	0wf0l14frz	3c	1cu
+住宅型有料老人ホームロータスケア岡宮	0wfx914fsw	4c	1cu
+ENEOS 岡宮SS	0wele14ft1	2e	1cu
+岡宮令和跨道橋	0wf5h14fmx	4m	1cu
+岡宮公民館	0wez014g7v	3h	1cu
+岡宮天皇陵	0uyyo0xuai	57	gy
+岡宮浅間神社	0wez314g8t	40	1cu
+岡宮浅間神社のクス	0weyo14g96	57	1cu
+岡宮産婦人科	0wpco152d2	2h	105
+岡宮産婦人科医院	0wpco152d5	2h	105
+岡宮神社	0ytco12j76	40	1ab
+岡宮神社社務所	0ytbz12j4s	40	1ab
+岡家住宅	0waod10d8f	57	rj
+岡家具店	0wese0udmp	3n	mt
+岡家寿ビル	0xjev16c8u	4b	v3
+岡家 隠れ家鉄板ダイニング	0uv6u0qqzb	7	pd
+コーポ岡富	0qzbh0p034	37	ia
+プルミエール岡富	0qz390ozij	37	ia
+プレゾント岡富	0qz410oze7	37	ia
+ユーミー岡富	0qz1p0ozej	37	ia
+岡富コミュニティセンター	0qzb30p0ir	3h	ia
+岡富デイサービス	0qzdd0p0dt	3c	ia
+岡富住吉神社	0pvz70oge3	3g	ik
+岡富商店	0wn9l0qt00	5i	of
+岡富調剤薬局	0qzhs0ozjf	54	ia
+岡寺	0v0my0xxbi	40	gm
+第七番 岡寺	0wcxj0xyyp	3m	xh
+第五番 岡寺	0v86u0xfes	3e	fp
+西國七番霊場 岡寺	0v0n50xx8y	3m	gm
+岡寺前	0v0io0xwvf	31	gm
+岡寺奥の院石窟弥勒菩薩	0v0n10xxem	40	gm
+岡寺山継松寺	0v8uy0zfmo	4e	j
+岡寺産業	0u4xn0pat1	3d	jb
+岡寺跡	0v0mz0xxa0	57	gm
+岡寺駅	0v0th0xuwg	31	gq
+岡専ビル	0vhlk0xw4k	4b	gb
+岡専マロンビル	0vhi50xx4r	3n	gb
+岡小児科	1daey19ygm	2h	6g
+岡小名公園	10cor18t8c	3g	13y
+宇都宮市立西が岡小学校	0zkj416j7p	43	vt
+宇都宮市立西が岡小学校	0zkyv16jcj	43	vt
+横浜市立西が岡小学校	0x1qt15tuv	43	10o
+西が岡小学校	0zkke16j5k	43	vt
+西が岡小学校放課後キッズクラブ	0x1qr15ttm	3u	10o
+岡尾サイクル	0toby0nbyg	4a	129
+岡尾医院	0w4h10uthr	2h	2k
+岡尾自動車	0vxr60wlwm	59	2f
+岡屋	0vdkw0x7vf	1h	eu
+岡屋	0vkce0x7lc	2t	ep
+岡屋	0xtd516g08	28	vj
+岡屋IC	0u4ki0ocxg	2b	jf
+岡屋IC	0u4y00oddw	2b	jf
+岡屋ふれあいプラザ	0w9g50yjhm	4b	xr
+岡屋商店	0umt10tkem	5i	1dh
+宇治市立岡屋小学校	0vz020xurr	43	1j	岡屋小学校
+岡屋敷の阿弥陀三尊石仏	0z1rq154ch	57	16f
+岡屋生魚店	0vfpl0tubh	5i	mv
+岡屋金物店	0wcpr11nn6	4b	sk
+ABC岡山	0vuh00tryz	59	mv

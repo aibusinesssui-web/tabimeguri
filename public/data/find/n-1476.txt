@@ -1,0 +1,2598 @@
+大畠酒造	0u2mt0uk4x	1m	px
+大畠酒造	0u2zg0ujvh	1m	px
+大畠駅	0txg00q3u7	31	jj
+大畠駅バス停	0txew0q3ws	31	jj
+大畠鮮魚店	0utgk0qlpj	5i	pe
+やきとり 大番	0xoy61659g	p	u1
+やきとり 大番	1868y19ig0	p	1bk
+サウナ大番	0xobd16e4e	4s	u7
+ドライブイン大番	0ypz915ott	7	d7
+ホテル大番	0xobc16e4m	3z	u7
+味の大番	0xs17169ow	7	u5
+味の大番	1igla1agdu	7	7t
+回転寿司 大番	0xob116fg1	3	u7
+大番	0r0v80mfqn	3	ye
+大番	0rxu20mdr8	12	12k
+大番	0twkh0nfaw	o	j9
+大番	0ui780wj0g	o	au
+大番	0vfnc0xaan	7	eh
+大番	0vh2a0w0p0	o	30
+大番	0vi310x7sk	o	ee
+大番	0vkiw0x88j	7	em
+大番	0vrus10x5v	1j	sh
+大番	0w2k210f69	o	r1
+大番	0weu010dxn	7	rc
+大番	0wyra16poy	7	9s
+大番	0x7lu165le	7	10z
+大番	0x7sj0uhp4	14	1f8
+大番	0x9yl167xa	7	10a
+大番	0xhc11610p	12	tz
+大番	0xl0f167c9	12	v2
+大番	0xs63169mc	7	u5
+大番	0xsc5166ag	1p	uv
+大番	0xslo1657p	n	vc
+大番	0xy97169qy	12	cb
+大番	0y10n15tri	12	bq
+大番	0yuj214j70	12	16o
+大番	0yzi515nle	12	w3
+大番	0zhsx0zojm	7	zu
+大番	0zhu81060g	o	iu
+大番	0zi1e16lxm	12	vt
+大番	0zj7p12uyt	7	1at
+大番	11a8717oyc	7	15f
+大番	12t5116y1g	5j	kk
+大番	131h717k1o	1k	k1
+大番	141wy19g1f	n	hv
+大番	18lgv17pcf	n	1b7
+大番	18lqq17t7y	7	1be
+大番	1appr18jhu	o	4h
+大番	1df8w1aogd	o	6o
+大番	1dp721alrw	o	5l
+家族割烹 大番	0vt4l12667	c	1cw
+居酒屋 大番	0wuu316nh9	5e	9e
+焼肉 大番	0x7su0uhpf	o	1f8
+焼肉 大番	0x7zk0ui84	o	1f8
+大番 うどん店	0u5wm0uybq	1	q5
+味処 大番 こけしの里	11ydh17nc6	7	15b
+大番ホテルアベニュー支店	0sred0mu49	7	12y
+焼肉 大番 まえごうホルモン	15e3p173vf	t	162
+大番らーめん	0rwc60mwu2	n	yi
+大番ラーメン	0xryf1678c	n	uv
+大番ラーメン	0xscq166a9	n	uv
+大番ラーメン	0xstx163st	n	uv
+大番ラーメン 草加東口店	0xxe316g2r	n	d4
+大番一橋学園本店	0xp7v15r20	18	ug
+大番上野店	0xobv16e4p	2h	u7
+大番会館 新宿店	0xn49168aq	1k	um
+大番保原店	126nq18214	7	144
+大番児童遊園	0xlyj1697b	3g	um
+大番割烹	13qkm1956u	c	hy
+大番北農店	1dfu019rqi	7	6a
+大番商店	150p619cgc	2w	nq
+大番寿し	0w6oi0uc79	3	n9
+大番寿司	0v93k0xa5x	5j	fa
+大番寿司	1exxy1bx6u	3	65
+大番寿司本店	0xn0o168dh	3	um
+大番屋	0v8np0zfrq	1k	j
+大番所	0xmb616chk	4b	u6
+大番 本店	0sqj60muz1	7	12y
+大番浅草店	0xojn16f8w	2h	u7
+大番神社	0uwp90r88b	31	pj
+大番 竹林亭	1230017w8u	7	15b
+大番質舗	0vk0d0xbsl	38	ej
+大番軒	0xsci16a9d	12	u5
+大番道	0z8d71491w	31	178
+大番食堂	0v0tk0tl0l	8	mo
+大番食堂	0w25b0qfra	5j	ok
+大番食堂	0wxyw15gf5	8	10e
+大番食堂	0zb0i0ze2o	8	zn
+大番鮨	0y0wb16bsn	3	cb
+大番鮨	13qyq1950s	3	hy
+大番鮨仲町店	0xvk3168kp	3	cb
+大番鮨 六木店	0xucf16iob	3	vj
+高徳院	0wttv15ve6	40	11f	大異山高徳院清浄泉寺
+大當両	0w5ro0xsws	5j	12
+大當騎神宮	0wat00y0eq	40	xh
+岡山藩医学館・大病院跡	0vevz0tvwc	57	mu
+大発ビルディング	0vhwr0xakh	3n	ew
+大発マンション	0v4w50xbjb	37	e7
+大発マンション	0vhnp0xcoi	37	ey
+大発商会	0w9c10zr4m	59	k
+大発地所ビル	0vimr11zv4	3d	1cv
+ダイハツ	0vqum0x2mo	59	fd	大発工業
+大発産業	0vfy10xe56	3d	f9
+大登	0wxgl0zmhp	7	lr
+大登すし	0p6d50n0a1	3	1gc
+大登 リフォームセンター	0xp3x15dvr	4a	tw
+大登大橋	0vfpj0xnzu	4m	gt
+大登山	1dkb218r6l	45	4d
+大登建築	10nfg14kig	3d	t3
+大登志神社	0v0pn0ra0i	40	pj
+大登技建	0rkqz0n2on	2y	y7
+大登龍	0w7yd0xsuw	12	10
+大登龍	0w7ye0xsuu	3n	10
+大登竜高原店	0w8ak0xu0i	o	18
+大白公園	0uax00yvtm	3g	o
+大白公園テニスコート管理棟	0uarv0yvc5	2s	o
+大白公民館	184ag17gup	3h	1br
+大白川ダム	0ylgx1020m	46	m8
+大白川園地	0yntu108g2	4h	m8
+大白川本村	116h1150gp	3b	tv
+大白川温泉しらみずの湯	0ynx91086u	5k	m8
+大白川簡易郵便局	116ir150ks	5d	tv
+大白川露天風呂	0ynza108ab	4s	m8
+白水湖畔ロッジと大白川露天風呂	0x5ai0ztfv	4s	lx
+大白明橋	0ua9y0qsnu	31	p0
+大白木山	0xnxv0znhu	45	m2
+大白森	16j0j18jsa	45	15q
+大白森	16kf418ocj	45	nm
+大白森山	10vb416tx8	45	14j
+大白沢山	10cpr1549p	45	16b
+大白沢池	10cwv154de	46	16b
+大白温泉	184wp17h26	5k	1br
+大白温泉浴場	1851x17gc6	50	1br
+大白神社	0ua2e0ywmc	4e	o
+大白館	0ujp80jyno	3n	18n
+大白鯊	0vfn30x2pd	1k	en
+大百園	0xsi816rt8	5i	9n
+大百堂歯科医院	0xgmg1744d	4n	96
+大百屋	0xgse169rc	5i	u8
+大百池	0xc8w177b2	46	96
+大百池公園	0xc9z177g2	3g	98
+カフェ大百笑	10ho218t3d	1a	13y
+赤城山と大百足	0xnsf16au2	57	um
+大的	0ww7v157wq	3	zw
+大的場ヨットハーバー	0uqw30u46g	4t	1dt
+大的市民センター	0vo6q0vmai	3h	2r
+姫路市役所下水道局下水道管理センター 大的析水苑	0vn680vmy0	4c	3p
+ラーメン大皇	0xi7i14uxw	n	kp
+大皇器地祖神社	0wg2x0z47a	4e	xm
+大皇神社	0undc0z5g9	40	9
+大皿と魚 とびこ	0t2rg0mbpa	7	137
+大皿小皿	0rexh0mzzr	1o	yp
+大皿惣菜 まぁる	0tc0k0ww13	7	b9
+大皿惣菜 まある	0tbet0ww9y	7	b9
+おかみさんの大皿料理えん	0xo6u16fdn	7	u7
+大皿料理 さかな家	0vguz0x8i3	7	eb
+大皿料理範	0xhvk1633v	1k	tz
+大皿料理肴や	0xzjc164xp	7	bl
+大皿池	0vmxy0w6n3	46	2e
+六本木 大皿焼肉 老中	0xkpu16b39	o	v3
+大皿焼肉 老中	0wj101075h	o	rk
+大皿菜館 まいど	0x9iz15nug	1k	115
+大盃商店	0xnjj15vvs	1o	uy
+レストラン大益	0xlmu16iw1	1o	v0
+大益	0xclm1683f	3	ue
+大益	0xnu915y7l	3	uy
+大益	0xqrv16jb5	7	vf
+大益ドライブイン	0z9lo16c9w	1o	vx
+大益寿し	0xch3169jr	3	ue
+大益綜合管理	1aoos18g7j	3c	4h
+大益鮨	0xq5q15wrn	3	vg
+呉市広本町 大盛	0uivw0r0ys	7	p0
+呉市広本町 大盛	0ujjc0qxoc	7	p0
+大盛	0sdwt0ox7o	12	dk
+大盛	0ui700r1yn	7	p0
+大盛	0uptv0trwl	5j	1dk
+大盛	0uzim0s807	7	p6
+大盛	0ycqx15ili	o	co
+大盛うどん	0p9dt0nwmy	1	im
+大盛うどん	0pk760ohlh	1	i7
+大盛スタンプコーナー	0xkbh16826	2t	v2
+大盛マンション	0vjoz0x6wv	4b	ep
+大盛やもり達	13bkh17o4d	7	jx
+大盛や もり達 仙台イービーンズ店	134ux18r4c	7	h7
+大盛やもり達仙台店	134s818rky	7	h4
+大盛や もり達 山形桧町店	1369b17k94	7	k1
+大盛ラーメン	12z7f17j50	n	k1
+大盛ラーメン	1dqxa1903t	n	5i
+大盛りバカの店 もりもり弁当	18mdv18joc	l	1c5
+男の大盛り中華	0x2qw160bq	12	10k
+大盛り専門うまいや	0xoyj16i6g	7	ub
+大盛り格闘技食堂コック	0xqv016te7	8	a6
+大盛り食堂わいわい亭	13e5j17fgk	8	jy
+大盛亭 植木店	0rqsg0myge	7	yq
+大盛亭飛田バイパス店	0rjwi0mzja	7	yq
+大盛公園	162sv17q6o	3g	15u
+AdBlue大盛化成 厚木工場	0x0vk15hwt	3d	100
+大盛商会	0vmct0xf07	4c	f1
+ヤマザキショップ大盛堂	12izv18k0o	4a	i1
+大盛堂	0rjz80mzpd	7	y7
+大盛堂	0szbw0mctb	4f	13t
+大盛堂	12pb118g8a	3d	hg
+大盛堂書店	0xkba1682k	4k	v2
+大盛家住宅(こはぐら荘)	09ax208j32	57	x8
+大盛寺	0xncp15ydd	40	ty
+大盛寿司	0vf4g0xd7l	3	f9
+大盛小学校100周年紀念	162sk17q2y	3m	15u
+キムチの大盛屋	0vflt0xac5	14	eh
+ラーメン大盛屋	0y5n9131dw	n	19s
+大盛屋	0rs2r0r3vm	1s	1eb
+大盛屋	0v0e6103tv	3	s
+大盛屋	0vjja0zdxq	3	l
+大盛屋	0vvb6139dl	7	1d0
+大盛屋	0wlbh1080a	7	r8
+大盛屋	0xbd60vr3y	7	3l
+大盛屋	0xdyx15xaf	7	10y
+大盛屋	102tj18juj	7	17h
+大盛屋	102vi18jez	7	17h
+大盛屋	10jvg18ro4	7	13y
+大盛屋	1d3as18hcw	1o	4e
+炭火やきとり 大盛屋	0xdyv15x93	p	10y
+韓国料理 大盛屋	0vflv0xac6	14	eh
+大盛屋食堂	0tro50r8a1	8	qs
+大盛山	0vone0u6kh	45	nc
+大盛工作所	0v2dd0qkib	3d	pb
+大盛工務店	0vmv40uuop	2a	3m
+大盛庵	0yxkm14u13	7	178
+大盛庵	0yzcz14r6u	5j	178
+大盛庵	132qn18qy4	7	h3
+大盛整備	14lqo16hwe	47	ki
+大盛 東温店	0tlb60rm4z	2j	qq
+大盛橋	0x9cg15jjx	4m	115
+大盛橋	15plj17vx9	4m	15u
+大盛歯科医院	0vhj20wjx8	4n	36
+大盛湯	0xg2s16a2y	4s	u8
+大盛湯	1aol018k6b	4s	4h
+湯の川温泉 大盛湯	1anhf18fq9	4s	4h
+大盛満腹食堂	0w33410t4p	8	rr
+大盛満腹食堂 まんが喫茶はなこ	0x13s0zuk8	1b	lx
+大盛玉手産業	0vh110x68w	4a	es
+大盛自動車工業	1dr9j18x6i	59	5i
+ねぎしの湯 大盛舘	0x207162bb	4s	10s
+大盛苑	0vrc5119hp	o	sm
+大盛苑	0xb7k1654l	o	10b
+大盛苑	0xdk515k1c	o	114
+大盛苑	0xg8l16a83	7	u8
+大盛華	0wixf10b18	12	r9
+大盛華	0wjb510b58	12	r9
+大盛華	0wjlc10bjs	12	rf
+大盛蘭州牛肉面	0x3f0162i0	1o	10i
+大盛設備工業	1302u18qwy	4b	h3
+大盛警備保障 仙台営業所	1344918tis	2y	h6
+ひたちなか大盛軒	0z7bs1813j	7	17c
+大盛軒	0xex016a94	n	ue
+大盛軒	0xj8q15thb	12	va
+大盛軒	0xnvy16702	n	u1
+大盛軒	0xryr162ke	7	vc
+大盛軒	0xufk164fx	7	uv
+大盛軒	0y37e0ymca	n	11u
+大盛軒	0yz8l154sa	7	16f
+大盛軒	0zcjk186o0	7	17v
+大盛軒	0zozc12z33	50	1at
+大盛軒 ビアック	15x0w19dk3	1o	o2
+大盛運輸 北山崎物流センター	0w32110ng3	47	ro
+大盛銀天街	0tnli0rczm	2j	qs
+大盛電化ストアー	0xobt16c5i	4a	ul
+大盛食堂	0r0um0mfy1	8	ye
+大盛館	15p0117w1l	1v	15u
+大盛館	162ts17q3y	51	15u
+旅館 大盛館	1420119fkn	3z	hv
+大盛館 栖峰	15c0318ira	3z	o5
+大盛麻辣烫マーラータン	0vgac0x8mn	1p	eb
+大盟重機	0xt5v16t34	4a	9n
+大盤団地	0ugtg0qptp	31	pk
+大盤振る舞い 焼肉・鍋京都高木屋	0w5zw0xsra	o	12
+大盤振舞	0w4u410gjd	o	r1
+大盤振舞	0xkl316nem	1k	a0
+大盤振舞 ひっぱり鮹	0dboi0ggv9	1k	xe
+大盤振舞新宿歌舞伎町	0xmsm168el	1o	um
+力石(大盤石)	0xnk216daa	57	u6
+大目付	0vo3012m0x	57	1cp
+大目商店	0v0je0sief	4b	po
+エネオス 大目商店福山山手SS	0v28e0skub	2e	po
+大目旅館	0y5mm11soq	7	1a6
+大目橋	0zeew183el	4m	17u
+大目神社	0wmdr10pvl	40	s9
+大目神社	0wmf910pm0	4e	s9
+大目谷診療所歯科	0xak916a17	4n	10a
+大目軽海岸	13a9g19b0g	57	hp
+大目郵便局	0xhc314um4	5d	kp
+スタンド大直	12f7314tj9	7	t7
+大直	12pfm15hns	7	tp
+大直吉祥寺ロフト店	0xnu015yqd	4a	uy
+大直祢子神社	0whlu108it	40	r5
+大直禰子神社	0v56l0xz0r	40	gp
+大直禰子神社	0whm2108iw	4e	r5
+大直禰子神社(若宮社)	0v55d0xz0o	40	gp
+大直禰子神社 鳥居	0v55f0xz0o	4e	gp
+大相 上信越支店	10tag137dm	4b	sw
+大相寺	0xs4x182w1	40	aj
+大相撲名古屋場所 白ゆり売店	0wfeh10b31	4a	ri
+大相撲春場所:府立体育館	0vfdj0x7x5	2r	eo
+大相模CC	0xbrd15dxn	2l	10g
+大相模カントリークラブ	0xbih15dpr	2l	10g
+大相模カントリークラブ食堂	0xbih15dpq	2l	10g
+大相模ぴんころ地蔵	0y23x16ghq	40	d9
+大相模不動尊	0y23816glg	31	d9
+大相模中学校	0y1rq16gk9	31	d9
+大相模久伊豆神社	0y26v16h0o	4e	d9
+大相模保育所	0y28f16gz0	49	d9
+大相模保育所入口	0y21216gwu	31	d9
+大相模動物クリニック	0y1eg16gze	3k	d9
+大相模地区センター	0y1no16gg7	2n	d9
+大相模小学校入口	0y20w16hb4	31	d9
+大相模小学校 正門駐車場	0y1s516hak	5k	d9
+大相模水神社	0x1xd15hna	40	100
+大相模消防署前	0y21k16gnl	31	d9
+大相模街道架道橋	0xsly16gc1	4m	vj
+大相模調節池	0y13i16hno	46	d9
+大省商店	0xk8715qze	5i	uj
+大省技研	0vn9d121nn	28	1cv
+子育てし大県さが	0sebf0m2o1	4c	1w
+大県四丁目公園	0v9lt0xiac	3g	fc
+大県墓地	0v9g90xif0	3s	fc
+大県神社	0wvou0zrff	40	me
+大縣神社	0wuvr10d6k	40	sa
+尾張本宮山292.8m 大縣神社奥の宮	0wv5f10e5r	57	sa
+大縣神社奥宮	0wv5o10e5k	40	sa
+大県第一公園	0v9k50xibo	3g	fc
+ミノン大真	0vcly0xhh9	37	dy
+ラーメン 大真	1d85l19noq	n	6c
+ラーメン 大真	1d9b619owe	n	6c
+大真	17xir1a5il	3	1bh
+大真うどん	0ulut0tm21	1	1dh
+大真ビル	0yfms15u63	4b	dd
+大真ビル2	0wury15gtx	4b	10e
+大真ボデー	12f28174yv	4a	ke
+大真マンション	0vcl30xhgy	37	dy
+大真会大隈病院	0wk4y10ajg	4v	r8
+大真利パーク	0e8ss0h4g7	2l	wg
+大真名子山	0zzp215tf8	45	vw
+大真名子山	0zzxl15t6e	45	vw
+大真商会	0wfce14c3e	2a	1cu
+大真寺	0vqey0wm3y	40	38
+大真寺	1ccba18ipy	40	71
+大真寺本堂	1cj081946k	40	4b
+大真屋書店	0vdek0ttoq	4k	mw
+大眞工業	0vdsi0turv	3d	mv
+大真建設	0xfj0174bm	2y	96
+大真機工 サービスセンター	1do3i19kgx	59	5i
+大真空	0vlte0vvev	3n	2l
+大真空	0xabu16bf0	3d	10a
+大真空徳島事業所	0u6jx0uuip	2a	px
+大真空本社工場	0vn650vv7l	4b	2l
+大真空西脇工場	0w8dx0w4f3	2a	3k
+大真織物	0xo1e16emt	55	u7
+大真運輸 運輸課	0vb7u0xcix	3b	ei
+大真道教	0vejm0tul9	4e	mv
+大眼院	0xk1516bkp	40	v3
+大督寺	144y416h89	40	ko
+大督寺会館	144y116h9y	3h	ko
+とんかつ大矢	10ok2133xi	b	sw
+キッチンマム大矢	0ur1i0u7g3	8	1dt
+ファミール大矢	0xbrh15wxn	4b	10w
+ブライダルセンター大矢	0z2vt17xm9	55	17y
+大矢	0wj5i1064f	4a	r7
+大矢クリニック	0xdip169x4	2h	ue
+大矢クリニック	0xj2e160ue	3l	tz
+大矢スポーツ	0xovz16aqh	2t	ul
+大矢タイル工業	0y74t1616i	4a	bg
+大矢タンス店	0vfnw0xb6x	3x	el
+大矢ビル	0x5uv15n15	4b	10f
+大矢ビル	0xngh16dhl	3n	u6
+大矢ビルII	0xngl16dhc	4b	u6
+大矢仏壇店	0wh9f108az	4a	r5
+大矢仏壇店	0whie1082z	4a	r5
+大矢佛壇店	0wh7k10539	4a	r7
+大矢伝動精機	0whfb10833	4a	r5
+大矢光治織物工場	0uny00xbm9	28	b4
+大矢八百屋	12fg514trl	5i	t7
+大矢公園	0wqug105rm	3g	rs
+大矢加工	0vd0y0xd1d	47	ei
+大矢動物病院	0ve8h0weys	3k	3e
+大矢動物病院	0xhyy15ykr	3k	v4
+大矢医院	0w3tx0xqyw	2h	15
+大矢医院	0xdlq16asu	2h	ue
+大矢千穂ピアノ作曲教室	0x1i315fga	2y	zy
+大矢呉服店	0z2vp17xlz	55	17y
+大矢商店	0vgpj0y8q8	5i	gb
+大矢商店	0x7n215ojy	5i	102
+大矢園芸	0whrb1062d	4a	r7
+大矢塗装店	0x6j815m3v	4a	10f
+大矢塗装店	0z3wu131ts	2y	193
+大矢塗装店	0z4m4131a5	3d	193
+大矢孝酒造	0xa3z15cgg	1m	10g
+大矢家具	0wiwq10h3t	4a	rb
+大矢家具 名古屋インター店	0wiwu10h46	3x	rb
+大矢岳	0rf6j0nkpf	45	y6
+大矢崎保育園	0qpu60luvs	49	yc
+大矢崎緑地公園	0qpom0luyw	3g	yc
+大矢工務店	0w5gu0xejh	3d	v
+大矢工務店	0zhbf13x5f	3d	175
+大矢建工	0xnk516ur7	3o	a6
+大矢恵三歯科	0wf0x105nz	4n	r6
+大矢接骨院	0vqss0vk2u	4f	2r
+大矢整形外科医院駐車場	0ujf90qxr2	5k	p0
+大矢整形外科病院	0ujfg0qxq6	4v	p0
+大矢服装	0zsz9109qd	55	j4
+大矢服装	0zted10amo	55	j4
+大矢橋	0yxy115hma	4m	16l
+大矢機工	1ezyw1f3oz	4a	4q
+大矢歯科	0u3mi0q6b8	4n	jh
+大矢歯科	0we4d101j3	4n	rg
+大矢歯科	0wxdg15wrn	4n	10n
+大矢歯科医院	0vmwu0yll8	4n	3
+大矢歯科医院	0vw330yey6	4n	xq
+大矢歯科医院	0wgao106sq	4n	r6
+大矢歯科診療所	0vqwd0wn0o	4n	38
+大矢治療院	0vie30vw4a	2h	30
+大矢浜海水浴場	0un1r0zwpx	4q	e
+志摩市浜島町浜島 大矢浜海水浴場	0un0z0zwpg	4q	e
+大矢渕公園	0xrr310bac	3g	mg
+日本夕陽百選 英虞湾賢島大橋(大矢渡船のりば)	0uoi11029g	57	e
+大矢田グラウンド	0xbky106a5	3g	md
+大矢田もみじ谷	0xc9d105ky	57	md
+大矢田体育館	0xapj10630	4b	md
+大矢田公民館	0xayq105tb	3h	md
+大矢田小学校	0xb3y105qj	43	md
+大矢田神社	0xc46105m5	3o	md
+大矢田神社	0xc9k105kj	40	md
+大矢田神社前	0xado106f1	3b	md
+大矢田神社社務所	0xbmh105sn	57	md
+大矢田神社祖霊社	0xbzk105pr	40	md
+大矢田簡易郵便局	0xayj105rg	5d	md
+大矢畳店	0x5py15mtw	4a	111
+大矢相互不動産	0wonf101ct	3d	sf
+大矢知スーパーサンシチャンスセンター	0w6az0zn3j	2j	6
+大矢知保育園	0w6y50zow3	49	6
+大矢知学童保育所	0w7870zo54	49	6
+大矢知幼稚園	0w73l0zndm	49	6
+大矢知神社	0w04610bhb	4e	r3
+大矢矯正歯科	0vkj80vtt6	4n	2l
+大矢矯正歯科医院明石駅前院	0ve8w0w4tf	4n	30
+大矢税理士事務所	11a5714ahb	4b	tr
+大矢米店	12egr14s9r	5i	t7
+大矢美容材料店	0yq39168yn	4a	17j
+大矢耳鼻咽喉科	0vltf0wzry	2h	2v
+大矢自動車	0woxf103ma	59	r2
+大矢自動車	0x8ec17r1q	59	9i
+大矢自動車サービス	1189i13uaa	4b	th
+大矢船中町	0uwgs0xcip	31	fe
+大矢船北町	0uwtl0xci8	31	fe
+大矢船第11公園	0uw6w0xckz	3g	fe
+大矢船第13公園	0uw3u0xchq	3g	fe
+大矢船第3公園	0uwp00xcnq	3g	fe
+大矢船第4公園	0uwon0xcpn	3g	fe
+大矢船第5公園	0uwpg0xclv	3g	fe
+大矢船第8公園	0uwf30xclj	3g	fe
+大矢船第9公園	0uwh40xcgl	3g	fe
+大矢船自治会館	0uwr20xck5	3h	fe
+大矢荘平商店	0xm7c16gtw	5i	v0
+大矢製畳	0x6xt15k7n	4a	10f
+大矢製縄工場	14aeq16sgs	28	k4
+大矢設備	0wucy109ju	21	rl
+大矢谷白山神社	0ydlx0ypub	57	11r
+MEZAME VALLEY大矢部みどりの公園	0wo5n165yd	3g	110
+大矢部三丁目	0wnxz165vv	31	110
+大矢部二丁目	0wnyw16645	31	110
+大矢部公園	0xizk15ho6	3g	u3
+大矢部四丁目	0wnlz165nv	31	110
+大矢部小学校	0wntd1666f	43	110
+大矢部歯科医院	0wnz9165zs	4n	110
+大矢野あゆみ保育園	0qyzp0maeg	49	y0
+大矢野ショッピングプラザ キャモン	0qyp20mcd5	2o	y0
+大矢野たから保育園	0r03d0mdmb	49	y0
+大矢野ひまわり保育園	0qzbw0mech	49	y0
+大矢野マリーナ	0qw9r0mcm9	59	y0
+大矢野中学校	0qyvz0mcso	3a	y0
+大矢野保育園	0qzid0mdc2	49	y0
+大矢野城跡	0qyz40mcs8	57	y0
+ファミリーマート 大矢野宮津店	0qybt0mbyu	2k	y0
+大矢野岳	0resh0nl5n	45	y6
+天草信用金庫 大矢野支店	0qznr0mdgy	5g	y0
+大矢野橋	0qvz30mc7f	57	y0
+天草五橋 大矢野橋 2号橋	0qvy00mc75	4m	y0
+大矢野橋(二号橋)	0qvyt0mc7e	4m	y0
+大矢野町在宅介護支援センター南風苑	0qzp30mcye	3c	y0
+大矢野町老人福祉センター	0qyiu0mbzu	3c	y0
+大矢野総合スポーツ公園	0qy7v0mc6h	2s	y0
+大矢野自動車学校	0qy130mbqf	3r	y0
+大矢野郵便局	0qzju0mcz6	5d	y0
+大矢鈑金塗装工業	0u9rk0taev	59	1ds
+大矢鉄工所	0w6640xrjp	4a	12
+大矢電器	0vsl60vi5l	3y	2r
+大矢電器商会	0wnfg0yxfl	3y	xg
+大矢食堂	0xrdz10ccj	8	mg
+大矢養鶏	0x25v15rty	5i	10o
+大知不動産鑑定	0rtxh0rqfi	4a	1e0
+大知住建	0vrni0xrnz	3d	z
+大知大河工務店	0vmre117nx	3d	sp
+大知工業	0vdfg0xcej	3n	ei
+大知波峠	0voms11gyz	45	sp
+大知波峠廃寺跡	0vom811gzn	3m	sp
+大知茶屋	0viym0x8a3	1c	ee
+bar大石	0t4rm0mb5e	1k	138
+はなまる大石	0w35r13da8	1a	1db
+びすとろ大石	0sfqm0m0u2	1o	1w
+カットサロン大石	0vpe5138hr	50	1d0
+グランデ大石	0dqye0gkzb	4b	xc
+グランピエール大石	11lff14bik	5i	tr
+サロン大石	0w95910hu3	50	sn
+サンホワイト大石	0w2hk13fsq	50	1dc
+シェトワ大石	0vio90wncn	37	3b
+ティエラ大石	1342n18qm3	37	h7
+テーラー大石	0tqf40nai6	55	128
+ビジネスホテル大石	0rir60lk3y	1v	18y
+フラワー大石	0wee013uj2	28	1da
+ラーメン大石	13cel17jy6	n	jx
+リバーヒル大石	0vydg0y36j	1v	xh
+レジデンス大石	133ok18quq	37	h3
+レストハウス大石	12nfo15xi5	4b	ts
+レストハウス大石	12niu15xie	1o	ts
+中川原の大石	0zqe610yyw	57	iv
+中津口門の大石	0trcp0nb49	57	128
+仲島の大石	0dbah0ggb8	57	xe
+大石	0tqkm0y6xl	57	m
+大石	0uq290roiy	31	pp
+大石	0v1fk0z8eq	3b	j
+大石	0v6bd0rr8r	31	ow
+大石	0vhmx11zif	5e	1cv
+大石	0vkit0x7p1	7	ep
+大石	0vurh0wzns	4a	2w
+大石	0vuwz0xhxm	4a	fv
+大石	0vxqn0w1zz	1o	2m
+大石	0wnxs14q6i	31	119
+大石	0wuao15wse	7	11f
+大石	0x00a0s1hs	31	oj
+大石	0xd2n16bml	5i	ue
+大石	127nd1397j	31	sy
+大石	1542p1ax84	4q	np
+手打ちそば 大石	0wiur108v5	0	rf
+旧中山道の大石	0yhej12ngc	57	1a0
+鳥羽の大石	0w0o40xqm5	57	13
+麺の大石	0xmhl165zu	5i	u1
+麺の大石	0xmju165nl	5i	u1
+#大石CoLoR	0xq2916m60	50	uz
+大石アンドアソシエイツ	0xm50167fk	5i	v2
+大石オートキャンプ村	12jox160eg	25	ts
+大石オートキャンプ村	12nms15yba	2f	ts
+大石オートキャンプ村	12nnw15yaw	25	ts
+月極駐車場 大石ガレージ	0visc0wye7	5k	3j
+大石キャンプ場	0x55k14uuy	25	106
+大石クリニック	0s7q60kuj1	3l	18j
+大石クリニック	0vehy0xe1w	2h	f9
+大石クリニック	0vreg0x779	2h	fl
+大石クリニック	0vrs00x719	2h	fl
+大石クリニック介護サポートセンター	0t31t0mbi3	3l	137
+大石クリニック付属老人ディ・ケア送迎予約センター	0x383162bu	2h	10i
+大石クリーニング	0x4re15xg2	2i	10m
+大石クリーニング店	0z2ph17mka	2i	17y
+大石グリーンパーク	0vy3v0y4ex	3g	xh
+大石ヶ原会 南吉成はつらつ館	136oj18mbf	4b	h7
+大石ヶ原会 石原苑	136na18ma2	4b	h7
+大石ヶ原公園	136ol18m6z	3g	h7
+大石ヶ峰	0ur950x4ds	45	al
+大石ヶ浦公園	0tauy0md44	3g	13b
+大石ヶ浦池	0tawt0md4b	4c	13b
+大石ヶ谷池	0wfp50x5sh	46	1d
+大石ショッピングセンター	0vbz210wc6	2u	sb
+大石しらす店	0w17013h0z	5i	1dc
+大石しん店	0vl0u13204	55	1d2
+大石そば処	10k2v18rtj	0	13y
+大石タイヤ商会	1ca6517phk	59	8m
+大石タイル	0wamm0w63a	4a	3k
+大石たばこ店	0udyw0tecz	2j	1dg
+大石たばこ店	0vjns12p30	2j	1cp
+大石ダム	12na515xsg	46	ts
+大石ダム湖畔公園	12nj715xiz	3g	ts
+大石ダム湖畔公園小動物園管理所	12niu15xid	3j	ts
+大石ダム湖畔県民休養地	12nk815xiq	3g	ts
+大石ダンススクール 静岡校	0w2w413dzt	2s	1db
+大石デンタルクリニック	0yaj215xns	4n	cr
+大石デンタルクリニック	0yas315xf1	4n	cr
+二代目 大石なごりの松	0vmbk0uue4	3m	3m
+大石ニュー神田治療院	0xmx516dig	4f	u6
+大石の八百屋	0vsbt0vhin	5i	2r
+大石の堰	0smnv0n6h6	46	12y
+大石の沼	1b0t9180cs	46	4o
+大石の里	18d3717lac	3c	1br
+大石パン店	13tbi18x59	1f	hf
+大石パーキング	0vidb11y39	5k	1cv
+大石パーキング	0view120je	5k	1cv
+大石ビジネス旅館	0uouy0tot8	1s	1dk
+大石ビル	0txf80sgte	4b	qp
+大石ビル	0uurn0qoh8	37	p7
+大石ビル	0vhbp0x7me	4b	et
+大石ビル	0viz711yqv	4b	1cv
+大石ビル	0vril0xsy4	4b	z
+大石ビル	0xgje15s8c	4b	va
+大石ビル	0xkh815ltn	4b	up
+大石ビル	0xkr216bp7	4b	v3
+大石ビル	0xmim16gp1	37	v0
+大石ビル	0xneu16dhh	4b	u6
+大石ビル	0xnw216dzo	3n	u7
+第2大石ビル	0w35d13ei6	4b	1db
+大石ファミリークリニック	0wixn10axv	2h	r9
+大石ファミリークリニック	0xekr166ha	2h	ue
+大石ふとん店	0vtuc134ew	4a	1d5
+大石ペンション村	0x9p4144r5	22	ky
+大石ポンプ場	0vii10wnfj	47	3b
+大石マイカーセンター	0su5u0oa5r	3n	dm
+大石マッサージ	0xjqi1624b	50	tz
+大石みそ本店	0sjhj0mjzo	5i	124
+大石メリヤス	0xnez16fxq	3d	ub
+大石モータース	0vmzn133yy	59	1ch
+大石モータース	0vn1s12qae	2y	1d4
+大石モータース	0vs1z11aj9	59	sm
+大石や	0ygj412nxr	7	1a0
+大石やかた公園	0xhtn15jxp	3g	u3
+大石レディースクリニック	0x742160qk	2h	10t
+大石一貫楼	0viz60wney	12	3b
+大石三丁目クリニック	0vliq11bd8	3l	sp
+大石三室戸医院	0vxfr0xvqn	2h	1j
+大石上	0wnxv14qa2	31	119
+大石下	0wntm14q8n	31	119
+大石不動院	0v1gb0z7sp	40	j
+大石不動院	0v1lc0z7ud	40	j
+大石中	0vy4c0y3rn	31	xh
+大石主税以下切腹跡	0xjkd16b9z	57	v3
+大石主税像	0vm0c0uu6q	3m	3m
+大石久右衛門	0vwvx0xvaf	1e	1j
+兵庫県灘警察署 大石交番	0vipu0wnch	58	3b
+大石京染店	0riot0lm6w	4a	18y
+大石企画	0t3gp0mckm	3d	138
+大石会計事務所	0xn9n15oag	3d	ua
+大石会計事務所	0xw5o16g62	3d	d4
+カネサ大石佐太郎商店	0vv5i1398s	5i	1d0
+カネサ大石佐太郎商店	0vvbq13892	5i	1d0
+大石作業所	0y9gp15vnx	3c	bt
+大石保育園	0vip50wn6u	49	3b
+大石保育所	0x9x41465g	49	ky
+ウイングマート大石八幡店	0vv5h0xnw9	4a	1c
+大石公園	0dap40gipp	3g	xe
+大石公園	0db0t0gik9	3g	xe
+大石公園	0sb1q0otxe	3g	dk
+大石公園	0w6cv0zecw	3g	q
+大石公園	0w6l00z8mb	3g	q
+大石公園	0x9s7146hq	3g	ky
+湯の山 大石公園	0w6mn0z8wi	3g	q
+大石公園バスケットリング	0daz50gilr	2s	xe
+大石公園 無料駐車場	0x9su146go	5k	ky
+大石公民館	0y8ri15x5e	3h	bt
+大石公民館	0ymgs0yp2q	3h	11l
+大石公民館	14ruv1acj2	3i	ob
+大石共立病院	0rlxh0kzaz	4v	190
+大石内科クリニック	0w1wt0xt0n	2h	13
+大石内科クリニック	0wb7t0zqrn	3l	k
+大石内科クリニック	0yf6617b4e	2h	17k
+大石内科医院	0vkk011zt9	2h	1cv
+大石内科医院	0vxqo0pwz4	3l	om
+大石内科循環器科医院	0w3nq13esc	2h	1db
+大石内科胃腸科医院	0xs4t16w5l	2h	ae
+大石内蔵助の像	0z49s17f40	57	185
+大石内蔵助像	0vm090uu6x	3m	3m
+大石内蔵助像	0vmkr0uula	3e	3m
+大石内蔵助像	0w33j0xutx	4e	17
+大石内蔵助夫人 りく像	0xbu40vsa4	3m	3l
+大石内蔵助 断食石	0w3lp0xv6b	57	17
+大石内蔵助良雄像	0vm1j0uu86	3m	3m
+大石内蔵助良雄像	0z49r17f3y	3m	185
+大石権内良昭(大石内蔵助良雄実父)墓所	0vi8v0x89t	57	ee
+大石内蔵助 血判石	0w3lj0xv5w	57	17
+大石写真館	0virk11zts	3d	1cv
+大石写真館	0x5yx0wzne	3d	1r
+大石写真館	0xn60166es	3y	u1
+大石刃物店	0uuom0qog3	4a	p7
+大石包装	0w3lz13dk7	4g	1db
+大石化成	0sjtf0mlwv	3d	124
+大石医院	0p0iv0m5nb	2h	1fz
+大石医院	0s0l80pf5i	2h	dq
+大石医院	0sa890kq0q	2h	18j
+大石医院	0trmg0yic0	2h	m
+大石医院	0veag0wevo	2h	3e
+大石医院	0vmi00x18k	3l	2v
+大石医院	0vsku114yy	3l	sm
+大石医院	0w0300xv5a	2h	1j
+大石医院	0x2lo0tl8e	2h	1es
+大石医院	0xcr5162hc	2h	10c
+大石医院	0xygl165gb	2h	bh
+大石南中学校入口	0y7le15x0y	31	bt
+大石南小学校	0y87v15wrn	43	bt
+大石原浜	13fq81a0b0	4q	hx
+大石吉之進墓所	0xavv0vrbd	57	3l
+大石 名残の松	0vke60uvpu	57	3m
+大石呉服店	1488d17idv	55	k6
+BAR 大石 和豊	0xuof15tnr	5e	ch
+大石商事	0vh9211yz4	47	1cv
+大石商会	0vkz10wse6	38	3i
+大石商会	1dp93190ju	59	5i
+大石商店	09avq08j1w	4a	x8
+大石商店	0u46g0pavg	55	jb
+大石商店	0vg8o11zqz	3d	1cv
+大石商店	0vsbi1322t	4a	1cl
+大石商店	0vsdl12ukt	4a	1cl
+大石商店	0w1ci13h9b	5i	1dc
+大石商店 ぎおん	0t4sl0mblc	7	138
+大石四宝堂	0w4o013ef3	4a	1db
+大石四宝堂藤枝店	0vwp213768	4a	1d5
+大石園	0vh7c12odd	5i	1cp
+大石園芸	0vqg6124b6	4a	1cx
+大石園茶舗	0u0sn0nz24	1e	jg
+大石園茶舗	0wsfp15a5v	1e	zx
+大石在宅クリニック	0w26z0xsip	2h	13
+ハイツ大石地所1	0vigc11xyv	37	1cv
+大石地蔵	0wzp30s6dn	40	oj
+大石堂	0x8nb172k6	1f	9m
+大石堂写真舘	0zph812zfb	3d	1at
+大石堂写真館	0zph812zf9	4a	1at
+無名の大石塔	0xvao13c91	3m	ks
+大石塚古墳	0vocn0x53x	3m	fq
+史蹟 大石塚小石塚古墳	0vocy0x54p	3m	fq
+大石大神社 社号標	0std60ldzd	4e	1y
+大石天狗堂本店	0w0220xsda	27	13
+大石宏行社会保険労務士事務所	0vhy0121g0	4a	1cv
+中華そば大石家	0xyb912hxu	n	198
+大石家	0uw3s0qmp3	7	pe
+大石家	0wvyp10o92	7	lq
+大石家	0ykkz12gki	n	19k
+大石家	0yqfg12h5r	7	1ab
+大石家	0zjdo12wyc	7	1at
+大石家	100jx17nng	n	17o
+手打うどん 大石家	0tnu50yfdz	1	m
+大石家のしだれ桜	0t06w0rzf9	2s	1dw
+大石家 伊那店	0xxwu12igu	7	198
+大石家 伊那店	0xy3x12e3b	7	198
+大石家 伊那店	0xz2b12img	n	198
+大石家住宅主屋	0x5910vzzz	4b	3l
+大石家 佐久平店	0yzef13o3f	n	1a3
+大石家 可児店	0x1cl10kvj	n	ll
+大石家箕輪店	0y3pw12iko	7	1al
+大石家箕輪店	0y67k12isw	7	1al
+大石家 諏訪店	0yfc112t7a	7	195
+大石家 飯田店	0x80o127w4	7	1b0
+大石寛之建築設計事務所	0dbwi0gjpn	3d	xe
+大石寺	0wkvx1401p	40	1cj
+大石寺	0wr1k13tzl	40	1ci
+大石寺五重塔	0wqyl13u0w	3o	1ci
+大石寺入口	0wqrx13tjh	31	1ci
+大石寺墓苑	0wr6x13um8	4c	1ci
+總本山 大石寺 奉安堂	0wr5v13u2n	40	1ci
+大石寺 客殿	0wqui13u34	40	1ci
+大石寺・常灯坊	0wqfa13u1a	40	1ci
+大石寺 (笛吹市)	0xg0a13wm8	40	l9
+大石小児科	0xekp166hc	3l	ue
+大石小児科医院	0x2q80tmji	2h	1es
+上尾市立 大石小学校	0y8or15xbw	43	bt
+大石小学校	0vyj60y3w6	31	xh
+大石小学校	0x9uj146eq	43	ky
+大石小学校バス停	0vyiy0y3w3	31	xh
+大石小学校前	0smhu0n639	43	11y
+大石小鳥店	0vnx3122ul	3k	1cv
+中華そば 大石屋	0ykky12gk7	n	19k
+中華そば大石屋	0x1cv10kvw	n	ll
+大石屋	0p51b0nsn9	7	im
+大石屋	0vj6b0zbod	27	l
+大石屋	0vn6m11zdc	4a	1cv
+大石屋	0yczy15vka	55	c0
+大石屋	0yevz15txl	5i	dd
+大石屋	1354u18rka	1k	h4
+大石屋サトー	136ok18oz6	2u	h7
+大石屋商店	0tvj90yosm	5i	m
+大石屋旅館	0zm7412jhg	3z	19t
+大石屋旅館	126va15d94	1s	tu
+大石屋旅館	1296p151k9	1s	tb
+大石屋食堂	0xbdj0vr3u	8	3l
+大石山	0uno80t03f	45	n7
+大石山	0x5df0tzxn	45	1f8
+大石山	11ymw16024	45	tt
+大石山	12f7c160x6	45	tp
+大石山	162m3192nx	45	o0
+大石山田入口	127kp139hz	31	sy
+大石岳	16abu17yc3	45	15q
+大石峠	0xa5i1445b	31	ky
+大石峠	0xara14356	45	ky
+大石峠	0yfcs13bax	45	1am
+大石川	0vixp0wn6q	31	3b
+大石川橋	0xioc142u4	4m	l9
+大石川橋	0ykfj13ko8	4m	19a
+大石工務店	0w4a60xv3h	4a	17
+大石工業	0vhkk11z27	47	1cv
+大石工業	0xk5h162eo	3d	tz
+大石工芸	0xe3615kls	4a	114
+大石幼稚園	0v1jr0z7j1	49	j
+大石幼稚園	0vyhs0y3s7	49	xh
+スギドラッグ大石店(保険調剤窓口)	0viur0wnh5	2y	3b
+大石建具店	0w4d013efu	4a	1db
+大石建具店	0xbxn16b9k	4a	ue
+大石建材	0vnua132od	4a	1d2
+大石建築	0vg0g120ab	47	1cv
+大石建築設計事務所	0van20xgq8	3d	dy
+大石建設設備	0x58h0w04e	3d	3l
+大石接骨院	0x1hq15s4j	4f	10o
+大石接骨院	0x1jr15rvx	4f	10o
+大石整体院	0vnvp12m6d	4f	1cp
+大石整形外科リウマチクリニック	0uvkz0qmbl	2h	pe
+大石整形外科医院	0uko50ud6e	2h	1dd
+大石整形外科眼科クリニック	0t3150mbgy	4x	137
+大石時計店	0viwj0wng1	55	3b
+大石書店	0vl34131xs	4k	1d2
+大石書店	0xnht169jp	4k	um
+大石書店	0xnn21642c	4k	ur
+大石書店古書買入部	0xnn816427	4k	ur
+大石木幡医院	0vznc0xuy8	2h	1j
+成金饅頭 大石本家	0tgtz0mzmo	1g	135
+大石村ガレージ画廊	0xqa416850	2g	vi
+大石村池	0un1z0x0n7	46	ba
+大石東	0vysi0y4cc	3b	xh
+大石東児童公園	0vyof0y42c	3g	xh
+大石東町公園	0vitg0wnij	3g	3b
+大石板金工業所	0vsrr12z87	59	1cl
+大石林山	0ep400howy	3g	wt
+沖縄県国頭村 大石林山	0dedn0gm0n	45	wx
+大石林山券売所	0epfh0hox0	4a	wt
+大石果樹園	0x7bl0t7pm	5a	1f5
+御神木 大石桜	0w33y0xuti	3g	17
+大石楽器店	0sjjn0ng3i	4l	do
+大石楽器店	0xjfj166fl	4k	tz
+大石様河	0oy4r0mn6a	31	1gd
+南蛮樋の大石樋	0tuf50s587	57	qw
+地下鉄九条駅前(大石橋)	0w3rq0xs59	31	15
+大石橋	0egp10hjcv	4m	wt
+大石橋	0t2qt0lu65	4m	13l
+大石橋	0u8mp0tzh2	31	1de
+大石橋	0w6im0z8j1	4m	q
+大石橋	0xfwz161am	4m	10c
+大石橋	0xim7166n7	3m	tz
+大石橋	0xjim160jr	4m	tz
+大石橋	0xjup165zc	3m	tz
+大石橋	0y2hr16cop	31	d9
+大石橋	0z2xg137fi	4m	193
+大石橋バス停	0w3tx0xs2p	31	15
+大石橋(九条駅)	0w3rz0xs18	31	15
+タイムズ大石橋第2	0w3ro0xs53	5k	15
+タイムズ大石橋第4	0w3sl0xs4s	5k	15
+大石機工	0vnmp11yzv	3d	1cv
+大石機工	0vt5o131h8	4a	1d5
+大石機械	0w35r13ejw	4a	1db
+大石機械本社ビル	0w35w13ejw	3n	1db
+大石歯科	0siql0mm9y	4n	124
+大石歯科	0vic211von	4n	1cv
+大石歯科	0vjpm11ygp	4n	1cv
+大石歯科	0w4t313fdc	4n	1db
+大石歯科	0w8jx0xtwd	4n	18
+大石歯科	0x784160wz	4n	10t
+大石歯科	0xhbp16b8d	4n	u8
+大石歯科	0xnzp165yo	4n	u1
+大石歯科クリニック	0siql0mm9y	4n	124
+大石歯科クリニック	0vr1t0xchl	4n	fo
+大石歯科クリニック	0x2sb15x23	4n	10l
+大石歯科クリニック	0xnzp165ym	4n	u1
+大石歯科クリニック	0xygr165g9	4n	bh
+大石歯科医院	0tf4w0yaa0	4n	az
+大石歯科医院	0vect0wf9w	4n	3e
+大石歯科医院	0w2zl13eqp	4n	1dc
+大石歯科医院	0w38q13eyu	4n	1db
+大石歯科医院	0w4t413fda	4n	1db
+大石歯科医院	0w8k00xtwc	4n	18
+大石歯科医院	0x3me1632y	4n	10i
+大石歯科医院	0xo5615q6l	4n	u9
+大石歯科医院矯正歯科クリニック	0sbct0mkhg	4n	125
+大石歯科診療所	0vitq0x7pq	4n	ee
+大崎八幡宮 大石段	135qy18of1	40	h7
+河口湖・大石民宿組合	0x9qi1468t	1x	ky
+大石水産	0vt9p13ab7	5i	1d0
+大石水神社	0smgp0n6mk	4e	11y
+大石沢	0uvn90qfh0	57	p8
+大石沢の目鏡橋	0z1jo13csy	4m	1a8
+大石淸美税理士事務所	0vnt811z47	3d	1cv
+大石清隆・瓦店	0w77b13l7a	4a	1da
+大石瀬左衛門宅阯	0vm180uu81	57	3m
+大石灯篭(萬霊供養)	0xmb115tqg	3m	uj
+安政の大石灯籠	0vghx0tprs	57	mv
+大石燈籠・三富開拓地割遺跡	0xx7f15t50	57	br
+大石焼喜楽堂	0w6ov0z920	1a	q
+大石物産地球岬売店	1bsxs190fx	n	5e
+大石物産地球岬売店	1bsxx190fv	4a	5e
+大石珈琲	0vjyl0x6wt	2c	ep
+大石理容店	0vjmh12p3b	50	1cp
+大石理容店	0vjyj12ouq	50	1cp
+大石理容所	0w2k313dqc	50	1db
+大石生花店	0xd5616ad4	28	ue
+大石産業	1arxv18gkg	4a	4h
+大石産業 島田支店	0vt1n1309v	4a	1cl
+大石産業 本社	0tpvr0n42x	3n	127
+大石田ゴルフクラブハウスレストラン	13t4117ph7	2l	k0
+大石田そば きよ	13tg517oqq	0	jv
+大石田中学校	13ul517o97	3a	jv
+大石田公園	10bgm14avu	3g	tj
+大石田大橋	13u5017o1z	4m	jv
+大石田小学校	13uhk17nsb	43	jv
+山形日産自動車 大石田尾花沢店	13v0a17opc	59	k0
+大石田山	12sr617fln	45	jr
+北都信用組合 大石田支店	13unl17nu8	5g	jv
+山形銀行 大石田支店	13u8g17o6b	5g	jv
+新庄信用金庫 大石田支店	13u9r17o0q	5g	jv
+大石田村山IC	13ry917psg	2b	k9
+大石田村山IC	13soh17q4o	2b	k0
+大石田河川敷	13u9j17o1u	46	jv
+大石田消防分署	13ujn17o2c	4r	jv
+大石田温泉	13v5j17mqo	4s	jv
+大石田温泉 あったまりランド 深堀	13v6417mqz	1v	jv
+大石田漬物組合	13x5b17kvc	5i	k0
+大石田町保育園	13wvh17npj	49	k0
+大石田町役場	13upm17nyt	4c	jv
+大石田町役場学校給食センター	13utf17nso	4c	jv
+大石田町町民交流センター「虹のプラザ」	13uny17nzv	3h	jv
+大石田町立大石田中学校	13ukh17obk	3a	jv
+大石田町立大石田南小学校	13s2k17ns4	43	k9
+大石田町立歴史民俗資料館	13ubp17nzw	51	jv
+大石田町立豊田小学校	13vqi17md4	43	jv
+大石田郵便局	13u5g17oae	5d	jv
+大石田駐在所	13un917nv5	58	jv
+大石町	0vr8q0v119	31	35
+大石病院	0s89g0kuds	4v	18j
+大石病院	0v0oj0soyr	3l	po
+大石眼科	0vdl90w8yp	4x	39
+大石眼科	0vjzm129xj	4x	1d3
+大石眼科	0wixp10ay7	4x	r9
+大石眼科クリニック	0vqpd0xd8c	4x	fo
+大石眼科医院	0vtq00xh5o	4x	fv
+大石石材	0xfyk160bg	4a	10c
+大石石油店岡山給油所	0sbh70mlz5	2e	125
+大石石油販売店	0skx40n1we	2e	11y
+大石社	0vozo0yn56	40	3
+大石神社	0pinz0mkbk	40	1g7
+大石神社	0uie00udiv	40	1dd
+大石神社	0vgdv0xjya	40	f9
+大石神社	0vlz80uu65	3m	3m
+大石神社	0w33m0xuss	40	17
+大石神社	0wjlz10etf	4e	rb
+大石神社	0xabc15s23	40	10u
+大石神社	0xp36142l4	4e	l1
+大石神社	18cup17l5y	40	1br
+大石神社	18h4s1852y	40	1c5
+大石神社	1a1y019050	40	1bn
+大石神社(伊勢天照御祖神社)	0sjik0mi0f	4e	124
+大石神社前	0vlzz0uuin	31	3m
+大石神社前	18e8817nwa	31	1br
+大石神社社務所	0vm1m0uu7b	3d	3m
+大石神社義士史料館	0vm110uu7x	51	3m
+こばと大石福祉会	11aky14dmq	3c	tr
+大石税理士事務所	0x4b115q1p	3d	102
+大石種苗店	0vhyd11zus	4a	1cv
+大石種苗店	0vniu12mhg	28	1cp
+大石稲荷社	0xaay15s21	40	10u
+大石簡易郵便局	15cxb18no5	5d	o5
+大石米店	0w66713jin	5i	1da
+大石米穀	0vnxp12mb5	5i	1cp
+大石米穀燃料	0voup12lwn	4a	1cp
+大石米穀燃料 旭ヶ丘店	0vokt12mlj	2i	1cp
+大石精肉店	0v9gv0tgab	5i	mo
+大石精肉店	0w34r13ebc	5i	1db
+大石紬伝統工芸館	0x9lp146ls	28	ky
+大石紬伝統工芸館	0x9u2146dz	4a	ky
+大石紬伝統工芸館	0yczh156xf	4a	c8
+大石組	11dtq14edo	3d	tr
+大石組事務所	0vo9w11ylu	3d	1cv
+大石経営労務事務所	0xnvi16epv	4a	u7
+大石総合運動公園	18yy419qh1	3g	1bi
+大石緑地スポーツ村	0vycz0y3h8	2r	xh
+大石美容室	0sbx60mhn6	50	13g
+大石美容室	0wgsy13wi7	50	1cj
+大石美容室	142c019g7w	50	hv
+大石義民の碑	0vz8s0y4db	3m	xh
+大石耳鼻のどアレルギー科クリニック	0w7df13l5h	2h	1da
+大石耳鼻咽喉科医院	0xloe13rxj	2h	l7
+大石耳鼻咽喉科医院	0xmr2164g9	2h	ur
+大石耳鼻科	0xmqy164g7	2h	ur
+大石脳外科クリニック	15pi617vvf	2h	15u
+大石自動車	0uc4y0v9zd	59	qd
+大石自動車	0z0p815jof	59	16l
+大石自動車	163am19dkb	59	o0
+大石自動車商会	12ci518ljp	59	h1
+大石自動車工場	0vvq1132si	59	1d5
+大石自動車工業所	0yoj516skx	59	17d
+大石自動車板金塗装	0vrea0ri22	59	ox
+大石自警消防大石第九分団	0y8hs15xl0	4r	bt
+大石良雄外十六人忠烈の跡	0xise16ar0	57	v3
+大石良雄宅阯長屋門	0vm0c0uu8x	57	3m
+大石良雄等自刃ノ跡	0xiqg16asl	3m	v3
+大石良雄等自刃の跡の碑	0xiqf16asm	57	v3
+播州赤穂藩家老 大石良雄腰掛岩	0vqdw0t6x0	3m	nf
+大石良雄遊興之地 よろつや	0w18f0xsgh	57	13
+大石良雄 遊興之地 よろづや	0w18p0xsgn	3m	13
+大石英治製茶	0sb7z0mjvq	1e	13g
+抹茶八女茶の大石茶園 Matcha Oishi Tea Factory	0sbqo0mkg1	1e	125
+大石茶園大川店	0sbks0m8wo	1e	12i
+大石茶屋	0wveo149vq	21	1d7
+大石茶屋跡	0x1r2147g3	45	kw
+大石茶店	0vser12fke	5i	1cs
+もんじゃや 大石荘	0xo8x16dv0	h	u7
+貸別荘 大石荘	0x9q014690	23	ky
+大石華表堂	0xbmu1091q	4a	md
+大石華表堂	0xdpq10bcy	57	md
+大石蒲鉾店工場	0skeo0ke6o	5i	18r
+大石製茶園	0p58v0nns6	1o	im
+大石製茶 (茶来)	0p51z0nmud	1e	im
+大石製菓	0sbll0mk7a	1g	125
+大石見神社	0we290sm8x	4e	1ez
+大石見神社	0we6h0smhs	40	1ez
+農産物直売所おおいし屋(大石観光協会)	0x9rr146ef	2o	ky
+大石記念病院	0xsny16dib	4v	vj
+大石記念病院	0xt6w16do8	2h	vj
+大石越西南役薩軍塹壕跡	0qzye0nwlb	57	i5
+つしま大石農園	0vb9w0k1xp	4a	18n
+つしま大石農園	0vbiw0k1ot	4a	18n
+大石農園	0xfny12can	5i	1aa
+大石農場ハム工房	0vfw212kc0	5i	1cp
+大石農民センター	0y7u915wbn	3h	bt
+大石道場	0w82410bz3	3d	rm
+大石道場兵庫支部加古川道場	0vm1n0vuo5	3h	2l
+史蹟 大石邸址	0z49s17f4g	3m	185
+大石邸跡	0z49x17f4c	57	185
+大石郵便局	0slxo0n6d7	5d	11y
+大石郵便局	0v1iu0z8q0	5d	j
+大石郵便局	0x9zv1464q	5d	ky
+大石郵便局	0ymha0yp4o	5d	11l
+大石酒造	0pr3t0lv7b	1m	1gb
+大石酒造	0w6q20xaq1	1m	v
+大石酒造	0w6qj0xarq	3d	v
+大石酒造場	0qct30njui	5i	yo
+大石酒造美山蔵	0wsxf0xhhz	1m	1d
+大石金光堂	0t26r0lv33	4k	13l
+大石金属 岡山工場	0we590uf7g	47	mt
+大石金属工業 岡山工場	0we5h0uf6b	3d	mt
+大石金物店	0w68f13kcu	5i	1da
+大石金物店	0x2po161e3	36	10k
+大石針灸整骨院	1eyi41bug2	4f	65
+大石鈑金塗装	0u0gs0pfzs	3d	j8
+大石鍼灸接骨院	0vnge12cpj	4f	1d6
+大石鍼灸整骨院	0sulv0mme6	4f	13h
+大石鍼灸治療院	0um4k0uk82	4f	1dd
+大石鍼灸院	0vtod0xh80	4f	fv
+大石防水工業	0t0me0md1n	3n	137
+大石陸女生誕之地	0xb5h0vrrl	3m	3l
+大石電機	0vlg2132f4	3y	1d2
+大石電機商事	0xj9b15hrb	3y	u3
+大石電機商会	0xr2f15xv4	3y	vc
+大石電機工業	0xfm616b7y	3d	u8
+大石電線工業	0w2g913dlv	4a	1db
+大石青果	0sbom0mi9i	5i	13g
+大石順教尼の記念館	0umnm0xcs5	51	aq
+大石頼母助屋敷門	0vlw50uu7r	57	3m
+大石食堂	0wh0o13z27	8	1cj
+大石食堂	0wmqa13xai	8	1ci
+大石食堂	0y3rg133a5	8	19s
+大石食肉店	0vj6a1293w	5i	1d3
+大石餃子店	0dbn30ghxw	13	xe
+大石養魚場	0vbcp0sf1u	35	po
+大石養魚場 Oishi Fish Farm	0vbc70sf1v	4a	po
+大石駅前薬局	0vit80wn6x	54	3b
+大石鮮魚	0vkcm11x6m	5i	1cv
+大石鳥居	0xole16doh	40	u7
+大砂	0ylm616y0c	31	17b
+大砂	0yqrt17eqr	31	182
+民宿 大砂	0t8en0ute4	1x	q3
+大砂ニュータウン	0ylyy16ypp	31	17b
+大砂・今鹿島入口	0yld916yl3	31	17b
+大砂公園	0y9yh160lm	3g	bt
+大砂利	0ujgi0qdks	57	pi
+大砂区民館	0ya1517bkj	3h	181
+JA大砂土1月極駐車場	0y55r163af	5k	bg
+JA大砂土2月極駐車場	0y6fs1628k	5k	bg
+さいたま市立大砂土中学校	0y5qy163sb	3a	bo	大砂土中学校
+大砂土中学校	0y5p1163vm	31	bo
+大砂土保育園	0y5l2162j2	49	bg
+大砂土公民館	0y5uy162o0	3h	bg
+JAさいたま大砂土支店	0y5rv162x6	5g	bg
+大砂土東公民館	0y59l1643w	3h	bo
+大砂土緑地	0y586163ql	3g	bo
+大砂土緑地公園	0y59h163pp	3g	bo
+大砂土障害者デイサービスセンター	0y5r5162d7	3c	bg
+大砂子地区公民館	0tn610tidg	1v	pr
+大砂川橋	0r09i0mvxw	4c	ye
+大砂橋	0y44v16cw9	4m	d9
+大砂橋	0z4mv167kv	4m	vx
+大砂池水上ゴルフ練習場	0wad70u8ek	2l	n1
+大砂海岸	0t8gg0utli	4q	q3
+大砂海水浴場	0t8dm0utin	4q	q3
+大砂海水浴場	0t8ht0utn4	4q	q3
+大砂燃料	1ddhq1a1a5	4a	6d
+Osuna-so 大砂荘	0t8hu0utn6	3z	q3
+大砂農村集落センター	0yre617ebg	3h	182
+大研ビル	0xjbz164so	37	tz
+大研修室	0xlas16h68	3i	v0
+大研化学工業	0yq370yl7n	4b	11l
+大研化学工業社員寮	0ys920ym8z	37	11l
+大研工作所	0vdwz0xb8f	3n	er
+大研工業	1200v14lln	4b	te
+大研精機	0xu7o166z5	4a	uv
+大砥工務店 名取事務所	12xl418ujf	3d	hb
+味の大砲	0ny4j0n2g6	7	1fk
+味の大砲	0nztp0n2u9	7	1fk
+味の大砲	0veh10x8iu	5e	eo
+大砲	0vhg10wk5n	3m	36
+大砲	0vtuv0xelx	7	fv
+大砲	0x3r0163qn	57	10i
+旧居留地90番地の大砲	0x3wq163qm	57	10i
+大砲ラーメン	0skik0mbbj	n	1x
+大砲ラーメン Kitte博多店	0t4590m518	n	13c
+大砲ラーメン Kitte博多店	0t4jr0mbyr	n	138
+大砲ラーメン 上津店	0sh6g0mjh6	n	124
+大砲ラーメン 別府海岸通り店	0sgaz0onxc	n	di
+大砲ラーメン 合川店	0sjru0ml9c	n	124
+大砲ラーメン 吉井店	0sloj0n0sp	n	11y
+大砲ラーメン 大分店	0sd7y0oxm1	n	dk
+大砲ラーメン 小郡店	0spx00mobe	n	12r
+大砲ラーメン 本店 (Taiho-Ramen :the head store)	0sjet0mk5z	5j	124
+大砲ラーメン 福岡小田部店	0t2y20m4ww	n	13a
+大砲ラーメン 長門石店	0skml0mgqu	n	124
+大砲ラーメン 駐車場	0sgb00onwt	5k	di
+大砲亭	0wv0910pkp	50	lq
+大砲台	0w4k40xtf7	3m	19
+大砲台場跡	18qjj19a0u	57	1c3
+大砲家	0xkz016dji	7	u0
+大砲家	0xn2n16d2h	5j	u6
+大砲岩	0ywpk1461b	57	16o
+大砲沼	118jv159il	46	14d
+大砲発射の碑	0zg2b16pm4	3m	vt
+佐久間象山の大砲試射地	0zgaa12wl7	3g	19d
+焼肉 大砲館 田町三田本店	0xjgy16bji	4h	v3
+大砺商事	0zrh010bqp	2e	j1
+第二 大硝 ビル	0vigc0x93h	4b	ee
+大碗蘭州拉麺・刀削麺	0xoeh168ke	n	um
+樺南 大碗麻辣湯 ホアナン ダワンマーラータン	0xnje167wq	7	um
+大磧神社	0xcg812o76	40	19o
+大磧神社神像	0xcgb12o76	3e	19o
+大磧神社舞台	0xcgc12o6t	3i	19o
+ごはんや大磯	1df6v19s2h	1o	6a
+アクア・ケアサービス大磯	0wszj15bo1	3c	103
+グリル大磯	0wt8n15e5k	v	103
+サンキッズ大磯	0wtg215ex0	49	103
+シーベルズ大磯	0vo0u1247q	50	1cv
+ダイレクトバーク大磯	0wt7x15ede	5k	103
+ドミンゴ大磯	0wtdn15es7	21	103
+ドライブインシアター大磯	0wsf4159tb	4i	zx
+ニュー大磯	11j5v13z3h	1v	th
+マウロア大磯	0wtlr15bi7	2n	103
+メモリアルパーク大磯	0wu4i15b4k	3s	103
+ライフレビュー大磯	0wtiz15ebv	2u	103
+大磯	0rwrg0ltf7	7	22
+大磯	0sexo0mctq	7	124
+大磯	0sjcb0m8ng	7	2a
+大磯	0ticv0mfz4	7	13e
+大磯	0ujr30uqmt	1v	1do
+大磯	0ul5b105er	21	e
+大磯	0wt4115dfr	4c	103
+大磯	0wt6m15ea8	5k	103
+大磯	17yj51a2ff	3	1bh
+大磯	19x8x172dw	31	6m
+大磯	1cbxy18i0x	1k	71
+大磯	1df7419s4z	7	6a
+湘南発祥之地 大磯	0wt4q15e4w	3m	103
+札幌二条市場 大磯 2号店	1df6l19s2g	5j	6a
+大磯IC	0wu5d15bbf	2b	103
+大磯IC・大磯PA(上り)	0wtq015agw	2b	103	大磯IC
+大磯IC・大磯PA(上り)	0wtq015agw	2b	103
+ダイレクトバーク大磯 No.3	0wtir15emi	5k	103
+ダイレクトバーク大磯 No.4	0wtjz15eo2	5k	103
+大磯PA (上り)	0wtyx15auf	2m	103	大磯PA
+大磯 Pasta Chaya Skit	0wtpk15eoj	1a	103
+大磯PAフードコート	0wtyk15atn	1r	103
+大磯PA (上り)	0wtyx15auf	2m	103
+ファミリーマート 大磯PA店	0wtz615asz	2k	103
+バーミヤン 大磯インター店	0wt4t15bhe	12	103
+大磯カトリック教会	0wtm515f0z	40	103
+大磯ガイド協会	0wtg215edu	4s	103
+ファミリエ大磯キャンプ場	0wusj15a8j	2s	103
+大磯キリスト教会	0wtji15ehh	40	103
+大磯ゴルフコース	0wsj115b0d	2l	103
+大磯ゴルフコース	0wsnp15bop	2l	103
+大磯シーサイドヒルズ	0wt3g15dwy	57	103
+大磯タオル	0tts20s99g	4a	qw
+大磯ちいさな美術館	0wtm515f4z	1b	103
+大磯のうまいもの いづ常	0wt8s15ecr	7	103
+大磯 ハイツ 201	0yu8v163sd	57	vx
+大磯ハートクリニック	0wt8c15bdy	3l	103
+大磯パーキングエリア	0wtf415eip	32	103
+大磯ビーチテニスクラブ	0wt2x15e2p	4q	103
+大磯プリンステニスコート	0wsnx15bnq	2s	103
+大磯プリンスホテル	0wsnl15bov	1v	103
+大磯プリンスホテル メインダイニングルーム	0x8ot162t4	1v	10p
+大磯プリンスホテル入口	0wsv715bnb	31	103
+大磯プリンス大磯温泉	0wsn215bok	1v	103
+大磯プレイス	0wt3q15dky	37	103
+大磯もつ煮処 もつ美	0wteh15eg3	7	103
+大磯ユーアールエー前	0v72v0w5mf	31	33
+大磯ランドリー平塚店	0wwqh15g55	2i	10e
+大磯ロングビーチ	0wsla15bk9	34	103
+大磯ロングビーチ	0wsml15btq	34	103
+宇明家 大磯ロングビーチ店	0ww5i15lgx	4q	11b
+大磯不動産	0wswb15brr	3d	103
+悠悠苑 大磯事業所	0wud515fbn	3c	103
+大磯 井上かまぼこ店	0wt3t15e88	5i	103
+大磯亭	0uud5108lm	1v	s
+大磯休憩所	0tepe0v64a	57	q7
+大磯会館	0xav00vs1b	3h	3l
+大磯八景碑	0wtuq15etm	3m	103
+大磯八景碑 化粧坂の夜雨	0wtur15eto	57	103
+大磯八景碑 第二景 鴫立沢の秋月	0wt4w15e4k	57	103
+博心会 大磯内科クリニック	0wtfd15egy	2h	103
+大磯内科クリニック	0wtfb15ego	2h	103
+大磯 北のカナリア ロケ地	1i2tf19c7v	57	4l
+大磯会館	0xav00vs1b	3h	3l	大磯区会館
+大磯図書館	0wtfx15ef1	3p	103
+大磯 國よし	0wsm815bmy	7	103
+シオンドラッグ 大磯国府店	0wtaq15bha	2y	103
+ローソン・スリーエフ 大磯国府店	0wt8n15bh4	2k	103
+ファミリーマート 大磯国府本郷店	0wt5m15cbv	2k	103
+ローソン 大磯国府本郷店	0wsw415blr	2n	103
+シオンドラッグ 大磯国府薬局	0wt8v15bjl	54	103
+大磯園こいずみ	0wu2r15e5m	7	10e
+大磯地区交通安全協会	0wsw115bnl	3c	103
+大磯地引網「台舟」	0wt1s15dld	2s	103
+大磯城山公園	0wsvu15cg1	2n	103
+大磯城山公園南門(旧三井別邸海會門跡)	0wswt15cgp	57	103
+大磯城山公園/旧:吉田茂邸地区	0wstp15cfq	3g	103
+大磯城山公園第一駐車場	0wswr15ceo	5k	103
+大磯大衆食堂えびや	0wspe15apm	8	zx
+大磯大衆食堂えびや	0wt2b159oi	8	zx
+大磯宿 上方見附跡	0wt5x15dvu	57	103
+大磯宿 北組問屋場跡	0wtbf15eel	57	103
+大磯宿小島本陣旧蹟	0wtag15ee3	3m	103
+大磯宿 江戸見附跡	0wto315epb	57	103
+大磯小学校	0wdeq109ze	43	ra
+大磯小学校前	0wt7115e4x	31	103
+大磯小学校発祥之地・尾上本陣跡	0wt9115eda	57	103
+大磯局前	0wth315ej6	31	103
+大磯屋製麺所	0vvgm10e48	3d	se
+日本端子 大磯工場 秦野分室	0wz0c1568s	47	118
+大磯幸寿苑	0wu8715d2z	3c	10e
+大磯東 IC	0wt0j15ds5	2b	103
+大磯東IC	0wtio15f7q	2b	10e
+大磯東IC	0wtio15f7q	2b	10e	大磯東インターチェンジ
+大磯東IC	0wtio15f7q	2b	10e	大磯東出入口
+大磯毘沙門堂	0wtqz15cb6	40	103
+大磯水産	0x3ql0slvu	5i	1f6
+大磯治療院	0wufc15fgj	4f	103
+大磯 海そば	0wtc215emq	0	103
+大磯海の家つばめ食堂	0wtap15em2	8	103
+大磯海水浴場	0wtfa15e8n	4q	103
+大磯海水浴場	0x0hu15v7x	4q	10l
+大磯海水浴場 伊豆竹	0wt1515eeh	4q	103
+めしや大磯港	0wt2o15ek6	7	103
+大磯港	0v6pk0w55g	31	33
+大磯港	0wt2e15el0	47	103
+大磯港	0wvb515e3a	4	10e
+大磯港IC	0wt1v15e3p	2b	103
+湘南しらす 大磯港 ふじ丸	0wt4615ei7	4a	103
+大磯港第一県営駐車場	0wt3d15eg4	5k	103
+大磯港臨港道路付属第二駐車場	0wt3d15eg4	5k	103
+大磯港高速バスターミナル	0v6q70w56f	3b	33
+大磯漁港	0wt3p15ej7	4	103
+大磯照ヶ崎のアオバト集団飛来地	0wsya15efh	57	103
+大磯照ケ崎海水浴場	0wt5615eb1	3m	103
+大磯甘酒工房 米寿	0wtmu15emt	2c	103
+大磯産業 ティースクエア事業部	0xl9j1696v	55	v3
+大磯産業 ノーベプントドゥーエゴルフプロ	0xl9i1696p	2t	v3
+大磯産業和装事業部	0vgnj0x88r	55	eb
+大磯町保健センター	0wt3615e3n	3c	103
+大磯町商工会	0wtjj15efi	3o	103
+大磯町商工会館	0wtjh15efh	3n	103
+大磯町営駅前自転車駐車場	0wtfy15eb6	5k	103
+HELLO CYCLING 大磯町役場	0wt3x15e25	4c	103
+大磯町役場	0wt3015e2j	4c	103
+大磯町役場 国府支所	0wtdj15bhm	4c	103
+大磯町役場環境美化センター	0wttp15b06	4c	103
+大磯町役場生涯学習館	0wua715f4n	4c	103
+大磯町役場郷土資料館	0wsz215cht	51	103
+大磯町横溝千鶴子記念障害福祉センターすばる	0wt9715c22	3c	103
+大磯町消防団 第一分団	0wu9915fbm	4b	103
+大磯町消防団 第三分団	0wt6c15dxq	4b	103
+大磯町消防団 第二分団	0wtkr15ep7	4b	103
+大磯町消防本部	0wt8s15ee4	4r	103
+大磯町消防本部 消防署	0wt8p15eec	58	103
+大磯町消防本部・消防署国府分署	0wtdd15bi6	4r	103
+大磯町消防本部	0wt8s15ee4	4r	103	大磯町消防署
+大磯町消防署国府分署	0wte715bi2	4r	103
+大磯町生涯学習館	0wua815f4p	4b	103
+大磯町生涯学習館別棟	0wua815f56	4b	103
+大磯町石坂巻子記念子育て支援センターすくすく	0wtrx15eo6	3c	103
+大磯町福祉センターさざれ石	0wt3g15ea2	3c	103
+大磯町立たかとり幼稚園	0wtpl15ben	49	103
+大磯町立ふれあい会館	0wtj715eg5	3h	103
+大磯町立世代交流センター・さざんか荘	0wtsk15b37	3c	103
+大磯町立図書館国府分館	0wtde15bhl	3p	103
+大磯町立国府中学校	0wtm915b8x	3a	103
+大磯町立国府保育園	0wtpt15bav	49	103
+大磯町立国府小学校	0wtga15bew	43	103
+大磯町立国府小学校・国府中学校生沢分校	0wttn15bt7	3a	103
+大磯町立国府幼稚園	0wsqv15b5z	49	103
+大磯町立大磯中学校	0wt3a15dt8	3a	103
+大磯町立大磯小学校	0wt9w15e3a	43	103
+大磯町立大磯幼稚園	0wti115ehj	49	103
+神奈川県立大磯高等学校	0wtkb15f4c	5m	103	大磯町立大磯高等学校
+大磯町立寺坂老人憩の家	0wuja15cd7	3c	10e
+大磯町立東町福祉館	0wtm215f3b	3h	103
+大磯町立老人福祉センターさざんか荘	0wtrz15b5x	3c	103
+大磯町立虫窪老人憩の家	0wu7915ah0	3c	103
+大磯町立西小磯東老人憩の家	0wszu15d7r	3c	103
+大磯町立西小磯西老人憩の家	0wsvl15cpj	3c	103
+大磯町立長者町老人憩の家	0wtjm15er8	3h	103
+大磯町立馬場老人憩の家	0wtav15bw6	3h	103
+大磯町立馬場老人憩の家	0wthk15bv2	3c	103
+パーキングスペース大磯町第1	0wtjc15en1	5k	103
+大磯町美化センター	0wtta15axu	47	103
+大磯町観光案内所	0wtfl15e9s	3d	103
+大磯町郷土資料館	0wsz415chr	51	103
+大磯病院	0wtdy15bby	2n	103
+大磯神社	0xaom0vs6v	40	3l
+大磯・祷龍館プロジェクト	0wt2l15ecq	3h	103
+大磯移街碑	0wtmm15esb	3m	103
+大磯第2	0wtac15dzl	5k	103
+大磯第3	0wt8t15ed7	5k	103
+大磯簡易郵便局	19x6x172m8	5d	6m
+大磯簡易郵便局	19x7y172r7	5d	6m
+大磯耳鼻咽喉科	0wtjc15eli	2h	103
+大磯耳鼻咽喉科 ひがしのクリニック	0wtjc15elh	2h	103
+大磯耳鼻科医院	0rpky0mm6c	2h	yu
+大磯自動車鈑金塗装	0wsvg15cay	59	103
+大磯西IC	0wsmb15c1y	2b	103
+大磯警察署	0wsve15bo3	58	103
+大磯跨道橋	0wtu915eyh	4m	103
+大磯迎賓館	0wten15ebc	w	103
+大磯迎賓館	0wten15ebe	4b	103
+大磯運動公園	0wtc915cfk	2n	103
+大磯運動公園駐車場	0wtdc15cfn	5k	103
+大磯運動公園駐車場	0wtob15cij	5k	103
+大磯郵便局	0wtdu15eh2	5d	103
+大磯駅	0wtds15e80	31	103
+ダイレクトバーク大磯駅前	0wtes15edf	5k	103
+フィオーレ・パーキング 大磯駅前	0wteo15ee0	5k	103
+ダイレクトバーク大磯駅前 No.2	0wtdf15e7c	5k	103
+大磯駅前交番	0wtfi15ea2	58	103
+大磯駅前広場	0wtff15eag	2n	103
+クリエイト大磯駅前店	0wtcd15e6g	2y	103
+マジョリカ大磯駅前店	0wtfg15e9y	7	103
+ローソン・スリーエフ 大磯駅前店	0wten15e7y	2k	103
+大磯駅前歩道橋	0wtez15eh0	4m	103
+大磯駅構内トイレ	0wtfl15e96	2x	103
+大磯高校	0wtil15f2b	5m	103
+神奈川県立大磯高等学校	0wtkb15f4c	5m	103	大磯高校
+神奈川県立大磯高等学校	0wtkb15f4c	5m	103	大磯高等学校
+大磯高麗山の自然林	0wubd15eu5	3g	10e
+ダイレクトバーク大磯鴫立沢	0wt4715e6j	5k	103
+大磯鼻	0uuxs0sdkm	4q	p6
+大礒医科器械店	0xqeu1690y	4a	vi
+大礼保育園	0xr4v168fp	49	uv
+大礼記念館	0uyn00xocc	3m	gj
+ソーラープロジェクト大社	0wzik0rgx4	2g	od
+ソーラープロジェクト大社	0x3zq0s0cc	4a	oj
+ビジネスホテル大社	0x0190r710	1v	od
+千葉縁結び大社	0xdl717hib	57	93
+大国みろく大社	0dllt0gq20	3o	x3
+大国みろく大社	0dlww0gq5d	3o	x3
+大社	0vxom0zb2d	40	1
+大社	0x03v0r5w8	3m	od
+いづも大社カントリークラブ	0wsbr0r4qz	2l	od
+いづも大社カントリークラブコース管理課	0wsc70r4um	2l	od
+大社コミュニティーセンター	0wzt20r6eh	2a	od
+大社だんだん薬局	0wzra0r6wt	54	od
+大社のまねき	0vbq90x7c5	7	ec
+大社のよりどころ	0weqz14jub	28	1ca
+杜キャン(大社の杜キャンパス)	0wen014jud	3i	1ca
+大社の杜みしま	0wenz14juk	2o	1ca
+大社保育園	0wznu0r6pz	49	od
+大社保育所	0vm070wvoj	49	3j
+大社健康スポーツ公園	0wzxf0r6rh	3g	od
+大社健康スポーツ公園体育館	0wztw0r6d1	2p	od
+大社公民館	0vlwt0wvr1	3h	3j
+大社前・市役所	0wejk14jtj	31	1ca
+大社坂の上公園	0vm7k0wvi7	3g	3j
+大社大敷海流館	0x0ke0r5dp	5i	od
+大社小学校プール	0wztu0r6pl	43	od
+大社小学校前	0vlsn0wv9u	31	3j
+大社幸和園	0vm090wvyp	3c	3j
+大社幼稚園	0vlxd0wvrk	49	3j
+大社幼稚園	0wzx10r6kt	49	od
+カノザ 大社店 (KÄnoZA)	0wzvh0r6wi	1h	od
+大社庵	10bif0zxia	7	zp
+大社御祖神社	0vmkk0xinz	40	f3
+式内社 大社御祖神社	0vmkb0xio2	3m	f3
+大社御祖神社と高宮廃寺	0vmk80xiob	3e	f3
+元 大社御祖神社 表参道跡	0vmk40xilw	3m	f3
+大社文化プレイスうらら館	0wzju0r6sg	3i	od
+大社木工	0wyw20r6ho	28	od
+うどん大社 気玖川	0vj5h0x5lb	1	ev
+フーズマーケットホック 大社浜山店	0wz4b0r90a	4b	od
+大社海中公園センター	0x29a0r2pi	3g	od
+大社消防署	0wzku0r6vu	4r	od
+大社港	0x0bf0r5ib	2s	od
+大社漁港	0x0hj0r59t	4t	od
+大社焼	10a2c0zxw0	4a	zp
+大社煎餅下諏訪店	0ygcy12rtg	1g	195
+大社煎餅沖田店	0yaz912v2q	1g	1an
+大社珈琲	0wzwp0r6wd	1b	od
+大社町	0vmf00wvsb	31	3j
+大社町バス停	0vmfa0wvqc	31	3j
+大社町児童遊園	0vm6j0wvl8	3g	3j
+大社町在宅介護支援センター	0wzkm0r6tg	3c	od
+大社町基幹型在宅支援センター	0wzkm0r6tg	3c	od
+大社町老人福祉センター	0wzkk0r6tg	3c	od
+大社町駐車場	0vm9b0wvhk	5k	3j
+大社神社	0uuc90ngo1	40	jn
+大社神社	0vsyr114ov	40	sm
+大社神社	12qwc175tn	40	jt
+大社神門簡易郵便局	0wzwp0r6ww	5d	od
+大社筥崎宮	0t6jo0mc6v	3m	13b
+一畑電車 大社線 堀川橋梁	0wzq90r731	4m	od
+大社荒木郵便局	0wz9q0r746	5d	od
+大社西	0werq14jo3	31	1ca
+大社観光ぶどう園	0wymz0r7uh	1m	od
+出雲観光協会 大社観光案内所	0wzvh0r6x5	3b	od
+大社諏訪神社	0yagv12u38	3m	1an
+大社通り宮町商店街	0wmsd13vvj	3o	1ci
+大社遙堪郵便局	0wzl50r9y2	5d	od
+大社郵便局	0wzst0r6kj	5d	od
+三輪神社の大山・大社・金毘羅灯籠	0x3en0sqml	57	1f6
+大社門前いづも屋	0wzxb0r6wt	7	od
+大社関西スーパー店	0vmh10wvom	1p	3j
+旧大社駅	0wz8v0r76p	57	od	大社駅
+大社高校	0wyuf0r83s	5m	od
+大社高校	0wyuf0r83s	5m	od	大社高等学校
+大祐化成	0vhga0xifd	3d	f9
+大祐医科工業	0xnuo16d1f	2h	ul
+大祐工業	0uet40nqe5	47	j9
+大祐庵	0vayd0tvlz	5j	mw
+大祐漁業	0t5hc0m9mb	4b	136
+大祐神社	17zk11a4u2	40	1bh
+大祐神社	17zqp1a4p3	40	1bh
+大祖堂	0x8l9165sq	40	10z
+大祖大神社須佐神社鳥居	0tem60nlfu	4e	13p
+大祖教	0vmhm0ww1k	4e	3j
+大祖神社	0t4xt0lo1a	4e	13l
+大祝海岸	14mrv1ak7c	4q	ob
+クスノキ大神	0vg2o0x9b9	57	eb
+コスモプラザ大神	0vh0r0xqdc	37	gb
+サンパレス 大神	0vhfv0xqdx	37	gb
+ツインシティ大神	0wzp415ie3	31	10e
+レオパレス大神	0wyx715i72	37	10e
+大神	0v13w0uear	o	1dj
+大神	0w5t70xt46	7	19
+大神	0wzp515ilo	31	10e
+大神	0xnf715hp7	31	uq
+大神	0xuh212rfy	3m	198
+大神	0xwb01517f	31	uf
+大神	100om16y6j	31	vs
+セジュール大神A	0sos30oszf	37	dn
+セジュール大神B	0sork0oszn	37	dn
+大神(おおが)ファーム	0smj50ourk	4a	dn
+大神ヶ岳	0v3zn0psya	45	oo
+大神スポーツ広場(市民スポーツ広場)	0wz2115isl	2s	10e
+大神ハイツA	0sov10osto	3c	dn
+大神ハイツB	0sov10osto	3c	dn
+大神ハイツC	0sov10osto	3c	dn
+ツインシティ大神バス停	0wzti15i5n	31	10e
+大神ビル	0vhfh0wkgs	4b	36
+大神ファーム	0sifx0oexo	1o	ds
+湘南ベルマーレ大神フットサルコート	0wzml15i8o	2s	10e
+大神下前神社	0xjyp0ygg4	40	11o
+式内 大神下前神社	0xjyn0ygfs	3m	11o
+大神不動産	0vkdk0wqp2	3d	3a
+大神中学校	0snqv0ot8p	3a	dn
+大神令子社会保険労務士事務所	0vhzu0x8te	3d	ee
+大神保育園	0soal0os34	49	dn
+東京電力 大神保資材置場	0xtej1705r	47	a6
+大神八幡神社	1600117zn9	40	15q
+多摩川緑地 大神公園	0xn4e15hwz	2s	uq
+大神公園	0wzey15i3j	3g	10e
+大神公園	0xn4r15hvp	3g	uq
+大神公園プール(円形)	0wze815i34	34	10e
+大神公園プール(長方形)	0wzen15i30	34	10e
+大神公園(古島自治会)	0dcll0gimr	3g	xe
+大神公民館	0wzk715i9n	3h	10e
+大神内科	0t3x90m6tb	2h	13a
+大神内科クリニック	0t3xr0m6tg	2h	13a
+大神北児童遊園地	0u6o40p81q	3g	jb
+大神北公園	0wztm15ipp	3g	10e
+大神南部	0zzmu16yj6	31	vs
+大神原池	0vah70sekn	46	po
+大神商会	0t25o0m3b7	59	13c
+大神商会	0t3m60m6n8	59	13a
+大神商店	0y83v187s0	4a	18f
+大神地区公民館(日出町)	0snfk0ot08	4c	dn
+大神塚	0wy3315jys	57	104
+大神子テニスセンター	0u2pf0v9gu	2s	pz
+大神子公園	0u2740v9cr	3g	py
+大神子公園	0u2l20v9lq	3g	pz
+大神子園在宅介護支援センター	0u2ee0v9f3	3c	pz
+大神子海岸	0u2ke0v9o1	4q	pz
+リハビリテーション大神子病院	0u2el0v9cl	4v	pz
+道志社リハビリテーション大神子病院	0u2es0v9bo	4v	pz
+リハビリテーション大神子病院大原クリニック	0u2bc0v8aj	4v	pz
+タワー大神宮	0xk5u16bnl	3o	v3
+伊勢両宮・大神宮	144op16id2	40	ko
+塚原神明神社(大神宮)	0wssq14yus	4e	zz
+大神宮	0qu8x0li61	40	z3
+大神宮	0qxyp0muo7	40	y3
+大神宮	0qyyw0mt3v	40	y3
+大神宮	0s7v80mbc7	40	130
+大神宮	0s7zq0qre1	40	qn
+大神宮	0s88u0mb0l	40	130
+大神宮	0safq0mgyv	40	13g
+大神宮	0ucl70qu2v	40	p0
+大神宮	0v02g0wyni	40	f5
+大神宮	0w4h80y2g0	40	xh
+大神宮	0w61u0xu08	40	19
+大神宮	0wgft161so	40	zv
+大神宮	0x1v815vh4	4e	10l
+大神宮	0x3hp15f7o	40	100
+大神宮	0x3hu15ex5	40	100
+大神宮	0xjfg1449d	40	l6
+大神宮	0yyyd184j9	40	17p
+大神宮	0z2i617343	40	17x
+大神宮	0z3sm17v5t	40	17y
+大神宮	10te1133lc	3o	sw
+大神宮	11iuc16ns8	37	147
+大神宮	11qv018xuw	3m	14a
+大神宮	126il14yqy	40	tc
+大神宮	12a8314vcr	40	tb
+大神宮	12ffu157c3	40	t8
+大神宮	12nmg133sj	40	sy
+大神宮	141ac16i92	40	ko
+大神宮	179y11an4l	40	ni
+大神宮	18lt117ol8	40	1b7
+橋本大神宮	0s8h30mb34	40	130	大神宮
+矢留大神宮	0s78y0ma1s	40	130	大神宮
+角宮神社境内 大神宮	0w0y40xmk6	4e	1s
+大神宮デンタルオフィス	0xmyj16ukg	4n	a6
+大神宮下3s図書館(休館)	0ylpa15st4	3p	d7
+大神宮下駅	0xmxv16uka	2n	a6
+大神宮下駅前通り	0xmtw16ulk	31	a6
+大神宮両宮遥拝所	0vx5h0xqgl	3m	u
+東京大神宮 大神宮会館	0xnen16bnq	2a	u6
+レインボウ 大神宮会館営業所	0xndo16bm6	28	u6
+大神宮前	0rga20l33x	31	190
+大神宮前	0x06n15dm1	31	zy
+大神宮前バス停	0x06m15dm3	31	zy
+伊勢電気鉄道 大神宮前駅 跡	0v2290zspu	57	2
+大神宮坂上	0xn6916utp	31	a6
+大神宮寺	0vk400zcbl	40	l
+大神宮山	14cvt1a1pw	45	ht
+大神宮常夜燈	0v4bl0xhz2	3m	ff
+大神宮常夜燈	0vhei0xd1n	3m	ey
+大神宮常夜燈	0vif80xhpn	3m	ea
+大神宮・恵比寿神社	0x7b20xc2q	40	11w
+大神宮橋	0v02k0wyn8	3m	f5
+大神宮橋	0w5yc0xuga	4m	18
+大神宮燈明	0wp1o0zi84	3m	m5
+大神宮灯篭	0vdml0xtqq	3m	g6
+地黄の大神宮燈籠	0v3xh0xtxw	57	gq
+曽我の大神宮燈籠	0v3nw0xtiv	57	gq
+大神宮猿田彦神社	0x34p15uuh	4e	10l
+大神宮社	0w5oc0xtik	40	19
+大神宮社	0w71j0xnxa	4e	16
+大神宮社	0wc6f0xs9x	40	18
+大神宮神社	0yvjz13min	40	199
+大神宮 / 秋葉神社	0z9bf18039	40	17c
+大神宮記念碑	161cq1751z	3m	164
+大神宮駐車場	0s7980ma13	5k	130
+大神小学校	0snos0ot4d	43	dn
+大神山	0yljn14u5c	45	173
+大神山八幡宮	0vn5511ioo	4e	1cz
+大神山公園	0f7de1bkds	3g	uh
+大神山南入ロ展望台	0f7i61bkoy	57	uh
+大神山展望台	0f7kr1bkjz	57	uh
+大神山山頂	0f7mg1bkk7	45	uh
+大神山山頂展望台	0f7en1bkfb	3g	uh
+大神山神社	0f60h1bm00	40	uh
+大神山神社	0f7kn1bkif	40	uh
+大神山神社	0wzf80t0me	40	1ex
+大神山神社	0x1o40sqem	40	1f6
+大神山神社	0x7480stph	57	1ex
+大神山神社奥宮 旧参道	0wzf70t0kh	4e	1ex
+大神山神社 本社	0x1p80sqf0	40	1f6
+大神島	0ajam0bacq	57	wy
+大神幼稚園	0snpu0ot22	49	dn
+大神幼稚園(休園中)	0aj510bdlk	49	wy
+大神戸ゴルフ倶楽部	0vj3t0wa2z	2l	3c
+大神教本庁	0v4z80xynd	4e	gp
+大神整骨院	0szvc0m5rx	50	13a
+大神(新道)	0wzco15hxz	31	10e
+大神木神社	0vpf10xasm	40	e0
+岸剣神社の大神楽	0xrfn10cm4	4e	mg
+大神楽展望台	10eu713fht	45	1ay
+大神楽沢橋	0y4aa14w33	31	d1
+大神橋	0wzek15hom	4m	10e
+大神橋	0x50f15s9w	4m	10r
+大神歯科医院	0yz0e0z1gh	4n	zg
+大神歯科診療所	0wzov15i93	4n	10e
+アブ・シンベル大神殿	100ri1690k	3e	vw
+大神池	0ul9g0x519	46	al
+肴家 大神海	0sgm90onin	1j	di
+深夜食堂 大神 清水町	0vg5r0x86w	8	eb
+コーポ大神田	0xf9015ez1	37	116
+大神田ビル	0xnt216cm7	4b	ul
+大神田興業	0xgy014y1q	4a	kp
+大神皮フ科	0rbei0l5zw	3l	190
+塞の大神碑	0xozh16cp2	3m	ul
+大神社	0tgtm0wwl5	40	b7
+大神社	0u8ac0qtch	40	p0
+大神社	0vndz0x8at	40	e0
+大神社	0w0pp10pth	40	rr
+大神社	0wqbh100e6	40	r0
+大神社	0wt830zzlr	40	r0
+大神社	0ymt912k7s	40	1ab
+大神社のクスノキ	0ulr80x0kd	3g	ba
+三輪明神 大神神社	0vc0u0yhqj	3m	5
+三輪明神御分霊 大神神社	0x44x162ce	40	10v
+大神神社	0r4p90m2ck	40	18k
+大神神社	0tc2w0mdxs	40	12w
+大神神社	0v52a0xz0g	3m	gp
+大神神社	0vggy0th8m	40	n8
+大神神社	0vi3d0tyqd	40	mu
+大神神社	0vpvf0y83a	40	1e
+大神神社	0w5ml16l5a	40	ai
+大神神社	0wrw90zzs1	40	r0
+大神神社	0x44o162c9	40	10v
+大神神社	0x4f60zikt	40	m4
+大神神社	100ms16yhb	40	vs
+式内社 大神神社	0wrvh0zzry	3m	r0
+大神神社の広葉杉	0z5v816eer	57	vx
+大神神社二の鳥居	0v5240xz0b	4e	gp
+大神神社前	0tc1g0mdx0	31	12w
+史跡 大神神社境内	0v51q0xz6u	3m	gp
+大神神社大鳥居	0v5160xyip	4e	gp
+大神神社 夫婦岩	0v51v0xz6b	40	gp
+大神神社 宝物収蔵館	0v53j0xz4x	51	gp
+大神神社(室の八嶋)	0z5v216eey	40	vx
+大神神社 巳の神杉	0v51r0xz7k	3g	gp
+尾張國一之宮 大神神社社務所	0wrw30zzsl	4b	r0
+大神神社第1駐車場	0v5200xygw	5k	gp
+大神神社第2駐車場	0v50h0xyi6	5k	gp
+大神神社第3駐車場	0v4zw0xymd	5k	gp
+大神神社第4駐車場	0v50q0xymd	5k	gp
+大神神社第5駐車場	0v51k0xyno	5k	gp
+大神神社第6駐車場	0v51n0xypg	5k	gp
+大神神社 (粟殿)	0v4bb0xypu	40	gp
+大神神社結婚式専門 三輪の花嫁	0v51l0xyiv	55	gp
+大神神社遥拝所	0vgt10xx49	3m	gb
+大神(秋葉古道)	0wz8212iia	3m	1b0
+大神種苗店	0xzec15f41	4a	db
+大神第2公園	0wzom15ig1	3g	10e
+大神第4公園	0wzio15ia3	3g	10e
+大神緑地	0wyzf15ik5	3g	10e
+大神美里幼稚園	0wzk015i8d	49	10e
+大神脳神経外科クリニック	0t4du0m9qp	3l	136
+大神自治会館	0u6jq0p7pw	3h	jb
+大神西町稲荷神社	0wz9d15i4j	40	10e
+大神調整池	0vinp0z8hn	46	l
+大神輿蔵	0x30l161jj	4b	10k
+大神部山	0yitu150ri	45	c6
+大神郵便局	0snnl0ot20	5d	dn
+大神鍼灸マッサージ治療院	0t1hv0mcam	4f	137
+大神門神社	0waw30y0w3	40	xh
+大神門神社境内 地蔵尊	0waw30y0w8	4e	xh
+大神陸橋	0xnhz15hyi	4m	uq
+大神集落センター	100ot16y8l	3h	vs
+大神駅前	0sopg0oszq	31	dn
+旧五日市鐵道 大神駅跡	0xnn915htb	3m	uq
+大神駐車場	0wzkb15hzp	5k	10e
+大祥寺	0ylfo16w10	40	17b
+大祥寺	13qvt18rcz	40	h9
+大祥寺	1ehih1b8qu	40	8g
+興長山 大祥寺	0x99y0sbef	40	1ew
+大祥寺法要葬儀会場	1ehix1b8rc	4e	8g
+長林寺山門(大祥山)	0z0xx15oar	40	w3
+大祥山 宝積寺	0x26b10e1l	40	lo
+大祥工産	0vcyr0txql	4a	mu
+信州炭焼酒場 大祭	0z5cq134f5	1j	193
+大祭天石門彦神社	0vx8i0pxyg	40	om
+石見の三宮 大祭天石門彦神社	0vx8l0pxzu	57	om
+居酒屋 大禄	0rfm50my4w	1j	yp
+大禅ビル	0t4t50m9yk	3d	136
+大禅寺	0x92m10dwd	40	mi
+大禅寺	1cyi41ac2z	40	4r
+治徳山 大禅寺	1cyhe1ac3h	40	4r
+いちご大福	0xkrs16dh4	1c	u0
+うつわ大福	0xkvr16999	3x	v3
+おはぎと大福	0xntp16aik	1c	um
+かすうどん大福	0tqyz0nbsu	1	128
+こうのの大福	0y84p17mr9	1c	184
+こごめ大福	0xovv16ep2	5i	u7
+さかな大福	0vg7114m0n	1c	1cb
+さかな大福	0wi9r107rl	1c	r5
+ささや大福	1df2719p6k	1c	6a
+さばせ大福	0t8y80uu0i	1c	q4
+さばせ大福	0t8yc0uu0p	5i	q4
+ずんない大福	11aky17p0o	1c	15f
+とりやき大福	0v6xe0x93f	1c	e4
+とんかつ大福	13dwf18qn0	b	hk
+やきとり大福	0df740gmux	p	wx
+やきとり大福	1367u18reb	p	h7
+やきとり大福	139e517lle	p	k1
+エステート大福	0vbly0tqhf	3d	mw
+キッズボンド大福	0x2y00zvru	3d	lx
+コインパーク 大福	0ouel0mmhu	5k	1gd
+コインランドリー大福	0vcae0tr4l	2i	mw
+ステーキ大福	0uwzt0sd6g	q	p6
+中國料理 大福	0xmvc168ow	1c	um
+中華料理 大福	0vhj60x4s3	5j	en
+中華料理 大福	0yneo168pm	12	17j
+中華料理 大福	0z1ih16z9g	12	17x
+和食処 大福	17zcy183m4	1c	1bo
+大福	0ddln0ghfd	1c	x4
+大福	0hyob0kchm	1c	1fs
+大福	0p58c0nub3	5j	i3
+大福	0sp5o0myp4	4a	12y
+大福	0t37r0nz48	1c	df
+大福	0t51i0mb8x	1c	138
+大福	0tru70yiko	1c	m
+大福	0tums0s96r	5j	qw
+大福	0u5z80ypnu	1c	a
+大福	0u8cw0ujou	1c	qc
+大福	0uruw0qfuv	1c	pi
+大福	0vfsx0w282	1c	30
+大福	0vgqg0xwpm	1c	gb
+大福	0vgrf0xwtr	5j	gb
+大福	0vi7r11xso	1c	1cv
+大福	0vl620x5fj	1c	fq
+大福	0voet0voc2	1c	3p
+大福	0vpri0vd2d	1c	2r
+大福	0w0v10q5dj	1c	ok
+大福	0w91r0xqyo	1c	14
+大福	0wcvv10s6u	1c	sq
+大福	0wxly15qzk	1c	11d
+大福	0xdk417ofy	5j	9u
+大福	0xjud0yg8l	1c	11o
+大福	0xmdu16fmv	1c	v0
+大福	0xmj7169tf	1c	um
+大福	0xpc416i27	1c	ub
+大福	0xuak16qop	1c	9v
+大福	0y6720yoxl	5i	11x
+大福	0y6730yoxk	1c	11x
+大福	0yfbi0yprt	1c	11r
+大福	0ygkv0ysw0	1c	11r
+大福	0z3f112b3o	1c	19q
+大福	0z3q10z7w9	1c	zi
+大福	11rst14owu	1c	sv
+大福	1ftep1bzxa	1c	53
+宇佐からあげ大福	0t28r0ocev	u	dm
+尾道中華そば 大福	0vg1a0x9dg	n	eb
+料亭旅館 大福	0t33d0revc	c	qk
+炭火やきとり大福	0xmin170mo	p	a5
+焼肉 大福	0xjuh0yg8m	o	11o
+餃子の大福	0yo3z15dva	13	cw
+フルーツ大福Kajitsudoアズ熊谷店	0yncn15jhn	1c	cw
+フルーツ大福kajitsudo熊谷本店	0ymzt15jhk	1c	cw
+エネオス 大福SS	0vcg70tra4	2e	mw
+大福うどん	0t43m0mauc	1	136
+大福うどん	0t4mz0mc05	5j	138
+大福うどん エキサイド店	0t4o70mc51	1	138
+手打 大福うどんそば	0saf80miee	1	13g
+大福うどん 博多駅地下街店	0t4oj0mbz1	1	138
+学研教室 大福キャンパス	0vbs10tqnj	3d	mw
+大福コンサルタント	0orm30mlqh	4b	1gd
+大福コンサルタント別館	0orlw0mlru	4b	1gd
+大福そば	0dbsv0gh3l	0	xe
+大福そば屋	0y49i0yt37	0	11u
+大福(ダイソー沖永良部店)	0fth90ij5q	2w	1fm
+いちご大福と茶菓のお店 あか	0xi2k167kp	1c	v7
+いちご大福のお店 ふくふく堂	0v5r00xnix	5j	gx
+ケーキ大福の四季創菓hayashi	0xk5b0yg7s	1c	11o
+大福の大阪屋	1at4g18fyz	1c	4h
+大福はり・きゅう整骨院	0tgtp0mzj8	4f	135
+大福ビル	0t4oi0ma23	3d	136
+大福ビル	0vldf0x7n0	4b	ep
+大福ビル	18mwm18g93	4b	1c5
+おにぎり・大福ふくふく	1as1d18abr	l	4o
+大福ベーカリー	0xmpr15ueg	m	ui
+大福ホーム	0v1kw0sn07	3d	po
+フルーツ大福 まる姫	0w5oh0xrvu	1c	11
+フルーツ大福まる姫	0vmny0x7nr	5i	e0
+フルーツ大福まる姫岸和田店	0uyv00wz6h	1c	f5
+フルーツ大福 まる姫箕面店	0vs8s0x5py	1c	fl
+フルーツ大福 まる姫谷町四丁目店	0vgxq0x9am	1c	eb
+大福マンション	0vhs00xcs2	37	ey
+大福や	0w99314k1g	1c	1cd
+大福ラーメン	0t5ro0mcjg	n	138
+大福ラーメン	0tpbj0nh95	n	129
+大福ラーメン	0vvmi0zgce	n	r
+大福ラーメン	0w2ph0xprm	n	15
+大福レッカー	0vnr50x4ji	59	fq
+フルーツ大福 一果	0w2v90xsvy	5i	13
+フルーツ大福七福堂 エキソアレ西神中央店	0vjsq0w6rq	1c	3c
+フルーツ大福七福堂太子総本店	0vsm50v9hm	1c	2q
+フルーツ大福七福堂姫路みゆき通り店	0vscr0vhng	1c	2r
+大福不動産	134c218rjb	3d	h6
+大福丸	0txhp0sgbf	1c	qp
+大福丸亀南店	0uiw80tnjc	1c	1dh
+大福丸亀店	0ul1w0tk7i	1c	1dh
+大福会 ホールメディカルクリニック高槻	0vu140xgsj	2h	fv
+大福保育園	0vc730trlh	49	mw
+大福保険事務所	0vc9o0tqq9	3d	mw
+大福傅動	0vftb0xbgq	3d	el
+大福元	0xs5j16hel	5j	vj
+大福元	0xu3316nfz	1c	9v
+大福元 三郷店	0xyuu16m1c	1c	bs
+大福元 二十世紀が丘店	0xsyz16oog	1c	9v
+大福元南花島店	0xufv16og4	1c	9v
+大福元大金平店	0xy0m16p94	1c	9v
+大福元 小金原店	0xwaf16rcc	1c	9v
+大福元 流山店	0xz5a16nex	1c	9z
+大福元火鍋	0y1vu16qlu	1c	9w
+大福元稔台店	0xtm916q0l	1c	9v
+大福元船橋法典店	0xpq516slf	1c	a6
+大福元鎌ケ谷店	0xrmp16w0j	1c	ae
+大福光寺	0wm4o0x2pr	40	1d
+大福処 伊勢屋與兵衛	0x7yt0xqza	4a	11n
+大福商店勝山第三冷凍工場	0wdmu16ito	47	ad
+大福園	0vdwt0tsvy	1c	mv
+大福園	0xomq16f8i	1c	u7
+大福園	0xsw316efa	1c	vj
+大福園茶舗	0udjr0q6it	4a	jh
+大福地	0tpjq0s98g	40	qw
+大福地	0ut0u0rm55	31	pp
+大福地	0zk3517ynd	31	17u
+大福地コミュニティセンター	0vrux11mce	31	1cx
+大福地橋	0ut6h0rm82	4m	pp
+大福地自動車工業	0z48p16sl7	59	vz
+大福城	145n816ftz	1c	ko
+大福堂	0wb9g0wmd7	5i	2i
+大福堂のまんじゅう	0rg7r0mygp	1c	yp
+大福堂広小路店	0wbds0wmcn	1c	2i
+大福堂 本八幡店	0xp1z16pit	55	9n
+大福堂本舗	0qz8n0p0gl	4a	ia
+一久 大福堂 札幌丸井今井店	1dfce19rqo	1c	6a
+一久 大福堂 札幌円山店	1df6m19p33	5i	6a
+フルーツ大福 季の果	15c15197vx	1c	nn
+スリージェ大福家	137bc18miv	5i	h7
+大福家	10poe17bqx	1c	155
+大福家	12al814rin	1c	td
+大福家	12b5f14rh4	1c	td
+大福家	137ba18mir	5i	h7
+大福寺	0rcuz0mwse	40	yr
+大福寺	0rix20luvg	40	191
+大福寺	0rsql0omkh	40	dv
+大福寺	0udki0u4lt	40	1dt
+大福寺	0v6eu0zdat	40	j
+大福寺	0v7y60xrfd	40	gi
+大福寺	0veiw0tvyh	40	mu
+大福寺	0velc0ykjl	40	5
+大福寺	0vf180tvve	40	mu
+大福寺	0vfwb0xmqm	40	gt
+大福寺	0vg1b0x9ky	40	eb
+大福寺	0vgk412h94	40	1d6
+大福寺	0vox40xmua	40	dx
+大福寺	0vpor12cln	40	1cs
+大福寺	0vru211m7z	31	1cx
+大福寺	0vs8g11m55	40	1cx
+大福寺	0w09j0yu6l	40	xq
+大福寺	0w7rt16ize	40	ai
+大福寺	0wnof0zxc3	40	sf
+大福寺	0wta516l6s	40	9j
+大福寺	0wuyd0veep	40	3n
+大福寺	0x02w15dme	40	zy
+大福寺	0x67n0zpd4	40	m2
+大福寺	0xcnz13rku	40	kq
+大福寺	0xhnx15nwg	40	uc
+大福寺	0y80h15ikn	40	c4
+大福寺	0yjh6163l0	40	bz
+大福寺	0z3hd14s34	40	178
+大福寺	0zfxz107v3	4c	iu
+大福寺	10gix14gpe	40	t3
+大福寺	12njo133wr	40	sy
+大福寺	12o6i16uig	40	kk
+大福寺	16qgi17171	40	15s
+愛宕山 大福寺	125ej17q82	40	15b
+大福寺の奥の院	0tx4c0sq6r	40	ql
+菩提薬師 大福寺(ほていやくし)	0w6ic0xshi	40	12
+大福寺下公園	0xjhn15jeu	3g	up
+大福寺保育園	0riy60luwr	49	191
+大福寺保育園	0vrxw11mpq	49	1cx
+大福寺公園	0xofc17ead	3g	91
+大福寺(大畑公民館)	0vk5v0y2bg	40	1m
+大福寺 崖観音	0w7sm16iy9	40	ai
+大福寺崖観音	0wagt16jvl	40	9c
+大福寺無名庵跡	0vmre0ykkh	57	3
+大福寺簡易郵便局	10uhk0ztxt	5d	zk
+大福寺薬師堂	0vs7n11m5i	40	1cx
+大福寿司	0rq8q0ns93	3	za
+大福寿司	0s50w0md0p	3	130
+大福寿司	0xl1s1648t	3	tz
+大福寿司	12f4w14tes	3	t7
+大福専科三河屋	0vnfi0vsxc	1c	2l
+いちご大福専門店 ぽたぽたいちご本店	1dg2n19r7g	1c	6b
+いちご大福専門店 よねはく	0xn4116cf4	1c	u6
+大福小学校	0v4a20xx3r	43	gp
+きもの大福屋	0vpmm10lao	55	sj
+大福屋	0smma0k7s5	1c	18r
+大福屋	0vf4d0x8ct	55	eo
+大福屋	0vrdu0xdjn	5j	fo
+大福屋	0w3wy0w4g3	1c	3k
+大福屋	0whoc1087a	55	r5
+大福屋	0wmwg10nnc	5j	s9
+大福屋	0wmy710nnp	1c	s9
+大福屋	0wpmh0zoc5	1c	m5
+大福屋	0x1o30zx1z	1c	lx
+大福屋	0xygf15hkt	52	bx
+大福屋	0zp9m12zj9	1c	1at
+大福屋	10poi17bqz	5j	155
+大福屋	118bv13sua	1c	th
+大福屋	14kp319axe	1c	nh
+大福屋ひかり	1ditv19suu	1c	6f
+大福屋ヴェルク	0w8yi0xr6e	1c	14
+大福屋呉服店	0vpml10lao	55	sj
+大福屋 大阪店	0vf4i0x8d2	55	eo
+大福屋 山月	0vfga0ttb4	1c	mv
+大福屋 山月	0vfgp0tu2e	1c	mv
+大福屋旅館	0ulvq107a3	1s	e
+大福山	0unkg0wlgb	45	fu
+大福山國分寺	0wohb16uj4	40	9e
+大福山展望台	0wp7y174vf	57	9m
+だんご大福 岡崎屋	12dsx173pb	5i	ke
+大福工務店	0w3c90xqsu	3d	15
+大福帳恵比須	0seng0m2wi	3m	1w
+大福幼稚園	0sod60mxvr	49	12y
+大福庵	0t5960nznh	1c	df
+大福庵	0vhro0xna9	1c	gt
+大福庵	0vk400xc2c	1c	ej
+犬舎 大福庵	0yu5016r63	3k	186
+フルーツ大福 弁才天	0y4g715rb2	5i	cd
+フルーツ大福 弁才天 コレド室町テラス店	0xmgt16dpg	1c	u0
+フルーツ大福 弁才天 川越はなれ	0y47815rcc	1c	cd
+フルーツ大福 弁財天	0wiso106rp	5i	r7
+フルーツ大福 弁財天	0xlyf168fh	5i	v2
+フルーツ大福 弁財天	0y4g715rb2	5i	cd
+大福手打うどん	0tbw70mz3e	1	13w
+大福文具店	0wicm0vpeu	4g	31
+大福新聞販売所	0vb780tqu7	4a	mw
+大福村	0uw5h0oful	1c	jm
+大福来	0xk7m16zjs	1c	9a
+大福林	0x3jr163vn	1c	10i
+フルーツ大福 果実ノ華	0vfxo0x80o	4a	eb
+大福楼	0xjdi167n4	5j	v7
+大福楼	0xmpx16dh6	1c	u6
+大福楼御徒町店	0xnwe16dns	1c	u7
+大福楼 西千葉店	0xh9q173ev	1c	96
+大福樓	0xjdg167my	1c	v7
+大福水産	0x3qb163ds	5e	10i
+大福水産 小岩店	0xq2y16m2f	1c	uz
+大福水産小岩店	0xp0s16mrm	1c	uz
+大福水産武蔵新城店	0xeqx162kg	1c	107
+大福水産浦安店	0xke116nnf	1c	a0
+大福水産 相模大野店	0x8m415obg	1c	102
+大福水産 相模大野店	0xaii15no5	1c	115
+大福池	0v4010xxkq	46	gp
+大福浦	0sbla0qvdr	31	qn
+大福海産 第二工場	0vdkw0xbns	3n	er
+大福温泉	18ls518f03	4s	1c5
+大福湯	0rgfz0myl7	50	yp
+大福湯	0vdpj0x7wd	4s	eu
+大福湯	0ve460w3q1	1c	30
+大福湯	0ve480w3qj	4s	30
+大福湯	0vgvc0x5kb	4s	en
+カラオケ 大福源	0xxfc16g5a	2d	d4
+大福源	0uhhx0tpdu	1c	1dh
+大福源	0xo1p16h2w	1c	ub
+大福源 湯島店	0xo3x16dh1	1c	u7
+大福源綾瀬店	0xs5016hfa	1c	vj
+大福源草加本店	0xxef16g51	1c	d4
+大福源蒲生店	0y09w16f71	1c	d9
+大福珈琲	0uzsl0xuyw	1c	gm
+大福珈琲	0v34w0xubk	1c	gq
+大福生寺	0xfrt16av1	40	u8
+大福生煎	0xr3i169b2	1c	uv
+大福生花店	0srr80muzs	28	12y
+大福生花店 Aコープ夜須店	0su3g0mpw9	28	13f
+大福生花店 (本店 朝倉市)	0spjd0myag	28	12y
+大福産業	0vhr40x37i	1c	ev
+大福田寺	0wajz0zqz0	40	k
+大福簡易郵便局	0v49s0xx7f	5d	gp
+大福精肉店	0vr1s0vqx2	5i	2l
+大福自動車工業	0vmfo0x5gj	59	fq
+大福苑	0xiko16b37	1c	v3
+大福茶屋 さわた	0ys4p15iws	1c	cw
+大福荘	0tqwc0mntu	1s	12s
+大福製菓	0d70d0goor	1c	wo
+大福診療所	0v3sc0xxdf	2h	gp
+大福診療所	0v4a90xz56	2h	gp
+中華そば 大福軒	0ukye0x00f	n	ba
+大福軒	0sbdf0m1uk	1c	1w
+大福軒	0sjm50m1rs	1c	1w
+大福軒	0tr3u0nbet	1c	128
+大福軒	0vkjw0wzd1	5j	2v
+中華そば 大福軒 西浜店	0uf1x0wh49	n	au
+大福造酢	0v1az0smog	5i	po
+大福運送	0twlg0pmg0	3d	ja
+大福運送	0y9un0zc6w	3d	11m
+大福郵便局	0socm0mxrf	5d	12y
+大福酒家	0xmgj16aut	1c	u6
+大福銀山十二神社	10m7a158dr	40	tv
+大福鍼灸堂	0vlom0xa43	4f	em
+大福院	0v9m40x6rf	40	e6
+寶貴山 大福院	0udki0u4m5	4e	1dt
+フルーツ大福雅	0vipw0x7v9	1c	ee
+大福電器	0vbyv0tkw4	3y	mo
+大福食堂	0d5vw0gp77	1c	wo
+大福食堂	0p5ah0nufd	1c	i3
+大福食堂	0tpe50n4fm	1c	126
+大福食堂	0ublw0okhb	1c	jf
+大福食堂	0uusj0t0js	4b	n7
+大福食堂	0vf4b0r7rx	1c	p5
+大福食堂	12z1x173c5	1c	kc
+大福食堂	12z3j172t7	1c	kc
+大福食堂	13tnq18ic2	5j	h9
+大福食堂	18d3k17un7	1c	1bv
+大福食堂新川店	0vxe810eto	1c	se
+大福食堂 西端店	0vyx110get	1c	se
+大福餅老舗	0w82a0xqky	1c	10
+大福館大森店	0xem316a9x	1c	ue
+チケパ 大福駅前第1	0v3vb0xxc0	5k	gp
+餃子の大福駐車場	0vi7g11xsu	5k	1cv
+大福高松東バイパス店	0unyx0u4mw	1c	1dt
+大福魚苑	0wqn61129t	1c	sq
+大福麻辣燙	0vfcg0tut3	1c	mv
+大禮殿	0tfk20y9ay	40	az
+大禮記念館	0v4zs0xz46	4b	gp
+大禹謨の石碑	0ul0b0u1jv	57	1dt
+大禿山	0uo880twi6	45	1dt
+大禿山	0x4h20z76j	45	m1
+大禿森山	1328116v7u	45	kc
+ワークショップ 大秀	0xjul15wfr	55	vh
+大秀	0yjsz161zs	1k	bz
+大秀	0zvvd10hey	4a	j4
+大秀寺	0xrju16krc	40	vf
+大秀窯	0sadf0l51o	2g	25
+大秀窯	0sdat0l7cc	28	1v
+大秋八幡社	0wiwt105ke	40	r7
+大秋公会堂前	125nq14vc9	31	tc
+大秋公園	0wiw2105n0	3g	r7
+大秋城址	0wivw105kg	3m	r7
+大秋橋	125d014va8	31	tc
+大秋町	0wiq2105fg	31	r7
+大秋町3丁目	0witx105ev	5k	r7
+大秋西公園	0wiqi105ct	3g	r7
+大秋農村公園つどいの広場	184b917gv6	3g	1br
+大科工業	0vjh80xaq0	4a	ew
+大秘殿	0vqiy10zkb	40	sh
+大秦	0vfoe0x8fr	12	eb
+大秦	0wycv154ma	3u	118
+大秦町パーキング	0wxwg157sv	5k	118
+大秦野カントリークラブ	0x10s1542q	2l	118
+大秦野バプテスト教会	0wykw156xe	4e	118
+大秦野内科クリニック	0wy3t157qu	2h	118
+大秦野王国キングキャッスル	0wzv2158iz	21	118
+大称寺	1aq2h18gso	40	4h
+大稲ビル	0t4ih0m9p2	4b	136
+大稲大名パーキング	0t4g10m9rn	5k	136
+大稲自動車	0t6430mdrh	2v	13b
+大稲荷神社	0wpfn1520m	40	105
+大稲荷神社 社殿	0wpfz15200	40	105
+うなぎ 大穀	0y4ry15r5w	5j	cd
+しょうざん大穀	0y0e515teq	7	bq
+大穀	0xjvd168nl	12	v2
+大穀	0y23m15s45	7	cd
+大穀	0ys5t152xo	7	cm
+大穀ケータリング事業部	0xzag15vgk	1o	c7
+大穀ラーメン	0xnp716ht4	n	v0
+大穀ラーメン	0xz3i15erq	n	db
+大穀上尾店	0y88p15yv8	7	bt
+大穀坂戸店	0y85e15lfp	7	c4
+大穀多目的ホール	0y65115kfd	7	de
+大穀屋	13vr21780w	1v	jw
+大穀 川越店	0yfu2165wo	7	bv
+大穀川越菓子屋横丁店	0y4rh15r4c	7	cd
+大穀所沢店	0xun515qxz	7	ch
+Washoku大穀 新座店	0xwpz15vv0	2n	ci
+大穀 狭山店	0y13h15nad	7	cx
+大穀産業	0vp480xead	5i	fo
+大穀鶴ヶ島店	0y65815kf5	5j	de
+テクノパーク大穂	0ym7s16yoz	31	17b
+大穂	0vio50xcp5	n	ey
+つくば大穂カスミチャンスセンター	0ykzo171nj	2j	17b
+大穂ゴルフ練習場	0ycjq16zq1	2l	17b
+大穂ゴルフ練習場	0ylky171dh	2l	17b
+つくば市立大穂中学校	0yl9316zy7	3a	17b	大穂中
+つくば市立大穂中学校	0yl9316zy7	3a	17b	大穂中学校
+大穂中学校	0yijc16z34	3a	17b
+大穂中学校	0yl8u16zwl	3a	17b
+大穂交流センター	0yl3l171jb	3h	17b
+大穂保健センター	0ygxy171m0	2h	17b
+大穂実験棟	0yman1711o	4b	17b
+つくば市役所 大穂庁舎	0yl0v171mp	4c	17b
+ウエルシアつくば大穂店 (調剤薬局)	0yl1d171q0	54	17b
+大穂皮膚科クリニック	0ykqi171da	2h	17b
+大穂相談センター	0yl2m171ks	3w	17b
+大穂窓口センター	0yl2s171l7	31	17b
+大穂窓口センターバス停	0yl0x171m3	31	17b
+大穂窓口センター入口	0yl4k171nv	31	17b
+大穂窓口センター西	0yl0w171cn	31	17b
+大穂美容室	0t3so0m8s3	50	136
+大穂自動車	0t1kq0m9mu	59	137
+大穂製作所	0tq5t0n07d	47	127
+大穂郵便局	0yl96171rj	5d	17b
+大積	11d6i1453l	31	tr
+大積1丁目	11cwb14501	31	tr
+大積2丁目	11ckk144x9	31	tr
+大積3丁目	11cfg144xp	31	tr
+大積PA (上り)	11dl2145e1	2m	tr
+大積PA(上り) IC	11dq9145ny	2b	tr
+大積PA (下り)	11dl114563	2m	tr
+大積PA(下り) IC	11dfd144ww	2b	tr
+大積山	0ulto0r0et	45	p0
+大積川防災調整池	11d96145xg	46	tr
+大積橋	0umm60r2vz	31	p0
+大積水天宮	0tun90nknh	4e	12c
+大積簡易郵便局	0tuux0nkit	5d	12c
+大積郵便局	11d3u1453q	5d	tr
+大穴	0u7x315v2j	45	tx
+大穴	0vkuy0xci8	5e	f1
+大穴	0xrfh16z0w	31	a6
+大穴	0xtsj17ttd	31	9g
+大穴	1000n14p5j	31	16b
+居酒屋 大穴	0x43i162ml	1j	10i
+大穴くりが丘児童遊園	0xqmq16xk4	3g	a6
+大穴ソフトボール専用球場	0xta4170ba	2s	a6
+酒場 大穴 ダイアナ	0xmap16efs	1j	u0
+大穴パンダ児童遊園	0xr4k16yfm	3g	a6
+大穴中央児童遊園	0xqsz16y6i	3g	a6
+大穴中央公園	0xqt016y6j	3g	a6
+大穴中町児童遊園	0xqjy16y7t	3g	a6
+大穴亭	0w19g0xn9c	5j	1f
+大穴入口	0xrjt16yfr	31	a6
+大穴 八重洲店	0xlzt16dl4	1j	u0
+大穴北4丁目公園	0xrj316yl6	3g	a6
+大穴北小学校	0xr0o16y7r	43	a6
+大穴区民館	0xtgh17txj	31	9g
+シャワーランド大穴南	0xqcn16xsp	59	a6
+大穴南1丁目子供の広場	0xqgo16xkx	3g	a6
+大穴南3丁目緑地	0xqfp16yf1	3g	a6
+大穴南4丁目公園	0xqcw16yc5	3g	a6
+大穴南4丁目緑地	0xqag16y86	3g	a6
+大穴南5丁目	0xq3p16y07	5k	a6
+大穴南公園	0xqa916xx7	3g	a6
+大穴南団地児童遊園	0xqhg16xoz	3g	a6
+大穴変電所前	0zzu414p1x	31	16b
+大穴小学校	0xqka16y3a	31	a6
+大穴山	12k2a169uz	45	jz
+大穴峠	15b1l18blp	45	15z
+大穴峡	0t7kg0sy5n	1v	1eo
+大穴持像石神社	109zx0zy1u	40	zp
+大穴持神社	0p3w70n2bo	4e	1gc
+大穴持神社	0p3yn0n1zu	40	1gc
+大穴新谷津児童遊園	0xqss16ya9	3g	a6
+大穴新谷津公園	0xqs516ybo	3g	a6
+大穴日桜児童遊園	0xqox16xzb	3g	a6
+大穴東児童遊園	0xqrv16yqm	3g	a6
+大穴松山墓地	0xra716zh3	3s	a6
+大穴橋	0y6w015nse	4m	c4
+大穴町営住宅入口	0zznm14owh	31	16b
+大穴白さぎ児童遊園	0xqnz16xr7	3g	a6
+大穴第1号公園	0xqrr16xqj	3g	a6
+大穴第2号公園	0xr9e16ycm	3g	a6
+大穴第3号公園	0xrc716yfi	3g	a6
+大穴緑が丘児童遊園	0xqk116xlm	3g	a6
+大穴緑児童遊園	0xqpw16yjl	3g	a6
+大穴跨線橋	0zzwj14p5v	4m	16b
+大穴近隣公園	0xqem16y2i	3g	a6
+大穴高島台児童遊園	0xqyh16yaa	3g	a6
+大穴高田馬場店	0xok0168b4	1k	um
+大穴高葉台児童遊園	0xq6o16xyr	3g	a6
+TJAR石碑(大空)	100aw119hz	57	j5
+ケアステーション大空	0v3ur0xb5b	3c	ez
+デイサービス大空	0djz30go8p	2h	x3
+ハウジング大空	0uh0r0tw52	3d	1dr
+ファミリーハイム大空	0vom60xagn	37	e0
+ヘアーサロン大空	1d1fv1dlyi	50	5n
+大空	0vjdu0xati	2c	ew
+大空	0we1b109gu	n	ri
+大空	0x8260ro4e	31	oj
+大空	0y8h116bs3	7	ck
+大空	169h619b7c	1k	o0
+炭火やきとり大空	0xghs16bdb	p	u8
+やきとり 大空 2号店	0xggr16bd3	p	u8
+大空 Cafe	12u78183p4	1a	i0
+大空こどもクリニック	0yzkq16ta7	42	186
+大空コーヒー焼肉	128cm1586p	o	tu
+大空ゴルフ練習場	1d1bo1dmvs	2l	5n
+ひがしの大空(そら)保育園	0dm7c0gus6	49	wb
+大空 - だいくう -	0vgyy0xfpc	4f	f9
+大空と大地	0rbj30l5wu	l	190
+大空と大地のなーさりぃ 茗荷谷園	0xp5616au7	49	ul
+大空と大地のぽぴー村	0zogn10gzt	3c	j1
+松山千春『大空と大地の中で』歌碑	1dtj11egvk	57	8h
+大空に	0vhe60x81h	3e	eb
+大空に	0vlhv0wupm	3e	3j
+大空のほとり	0wo9u14rmb	3g	119
+大空の門	0xtfj169ze	3g	u5
+大空フーズ	1f3w41g2ks	1o	7w
+大空マンション	0v7u10x7ub	37	e6
+大空ミュージアム	1cucc1agz4	51	4r
+大空レストラン	0y4lt138m5	1q	19s
+大空中学校	1d1fq1dm26	3a	5n
+みちのく大空亭	0xhfk169xh	7	u8
+大空会瀬谷医院	0x5m615raz	2h	10r
+大空保育園	0dcyd0gily	49	xe
+大空保育園	0r0vm0mz8i	49	ye
+大空保育園	0r7xs0ltq4	49	191
+大空児童公園	0sebp0ox9d	3g	dk
+大空公園	0xfct15joa	3g	v6
+大空公園	12f13154bo	3g	t8
+大空公園	12gox14yy5	3g	ta
+大空公園	1d19s1dm9s	3g	5n
+大空公園	1dgia19uy5	3g	6f
+大空団地	0se8f0ox7j	31	dk
+エブリワン大空団地店	0seae0ox81	4a	dk
+大空寺	0vn9z0wzqd	40	2j
+大空山	0uixo0r0hb	45	p0
+大空山	0ukqv0rusk	45	qg
+大空山	0wgk00uq0j	45	n9
+大空山	0wkd50tme9	45	n5
+大空山	0xbjh0v4yh	45	2z
+大空幼稚園	0obwv0nepm	49	1g6
+大空広場	0w4bc0xrug	4h	11
+大空整骨院	0u1i00pfq3	4f	j8
+大空整骨院	0xopi165ik	4f	u1
+大空整骨院新井薬師前院	0xoj3165yh	4f	u1
+大空歯科クリニック	18loy18ex4	4n	1c5
+大空洋紙店	0sf2y0ow77	4a	dk
+大空港	0xtba17oth	4z	9p
+大空町 ひまわり畑	1f8xj1fwjx	57	58
+大空町児童センターめちゃいるど館	1f8td1ftfd	3h	58
+大空町商工会	1f9ae1ft7s	3d	58
+大空町商工会 東藻琴支所	1f3td1g2ou	3d	7w
+大空町女満別図書館	1f9dk1ft1q	3p	58
+大空町役場	1f9201ft69	4c	58
+大空町役場女満別農業構造改善センター	1f8p11ft8d	4c	58
+大空町役場教育文化会館	1f8zc1ft61	3h	58
+大空町役場 東藻琴総合支所	1f3m91g2m9	4c	7w
+大空町役場 - 東藻琴総合支所 - 東藻琴B&G海洋センター	1f3kk1g2g4	4c	7w
+大空町東藻琴B&G海洋センター	1f3ko1g2g6	2s	7w
+大空町東藻琴診療所	1f3j81g2fj	2h	7w
+大空町立女満別小学校	1f9081ftyu	43	58
+大空町立東藻琴小学校	1f3mi1g2va	43	7w
+大空町認定こども園ひがしもこと	1f3ne1g2ex	49	7w
+大空白雲糖製菓	0oeg10n9ap	5i	1ge
+大空社出版	0xskb169u3	3d	u5
+大空翼像	0xqci16jet	57	vf
+大空自動車	0sbn10otvu	59	dk
+アサヒグローバル 大空間の家鈴鹿店	0vs580zj95	3d	r
+大空閣寺	0xhbq162j9	40	tz
+大空電器	0xivb167q3	3y	v7
+大空電気店	1d1521dmch	4a	5n
+大空食品	0e4rw0h4ao	1o	wr
+大空食堂	0pafw0myy8	8	1gc
+大空食堂	0r1rl0mdxz	8	y0
+大空高原古墳群	0tx5v0sv3s	57	ql
+北海道大空高等学校	1f3zp1g2aw	5m	7w	大空高等学校
+大窗	0wi6q108ld	1p	r5
+大窪	0r1eg0n96o	31	z1
+大窪	0rjcc0my8l	31	yq
+大窪	0tqpu0tn50	31	pr
+大窪	0twxr0t8vs	31	ql
+大窪	0ud9x0s0hf	31	qg
+大窪ケヤキ公園	0vi670w0qp	3g	30
+大窪ストア	0wdq012vvd	5i	1cm
+大窪ストアー	0wdq312vv7	2u	1cm
+大窪のお家	0vhbj0w1e3	2h	30
+大窪不動堂	0xe6y13wyh	40	l9
+大窪中公園	0vh9n0w0u5	3g	30
+司法書士法人金田・大窪事務所、土地家屋調査士法人金田剛事務所、行政書士金田剛事務	1d9pc1gaui	3d	8k
+大窪二丁目	0rjjj0mya8	31	yq
+大窪保育所	0pbxh0n7k9	49	1gc
+大窪先生之碑	0yewe0yqn3	3m	11r
+大窪児童遊園	0vcv30xj2p	3g	dy
+大窪八幡宮	0vf2v0u6uf	40	n3
+大窪八幡宮	0vhnn0w133	4e	30
+大窪公園	0w7kb1082n	3g	s3
+大窪公園	0woac15178	3g	105
+大窪公園	0xv3l15dyy	3g	vl
+大窪公園A	11r6q17ugd	3g	143
+大窪商店	0zj6410ayk	4a	iu
+大窪商店 福岡営業所	0sf340mkub	3d	12u
+大窪城址公園	13kw618zi0	31	hf
+大窪(大久保)	0z89j15jva	45	16u
+大窪宮前	0vhf80w0wq	31	30
+大窪寺	0ubyg0qoch	40	pk
+大窪寺	0uc0q0qo8d	40	pk
+大窪寺	0v2e70xugo	40	gq
+大窪寺	0w7vn0xoay	40	16
+大窪寺奥の院	0ufba0ugao	4e	1dd
+大窪寺縁起	0uexv0ug6z	4e	1dd
+大窪寺霊苑	0vblj0ximm	3d	dy
+大平山	0y00y15bfh	45	db	大窪山
+大窪山	11j2g16uv1	45	147
+大窪山	12xal175ox	45	kc
+大窪山	151z71anfv	45	np
+大窪山 光久寺	17b5s16wgs	40	167
+大窪山浄土寺	0zc400zib7	57	zn
+大窪幼稚園	0rjd80myhv	49	yq
+大窪接骨院・針灸院	0z1g913umr	4f	1ap
+大窪橋	0r2i10n95v	4m	z1
+大窪橋	0woap1513c	4m	105
+大窪橋	11b5f17onu	4m	15f
+大窪橋(おおくぼばし)	0r1bj0n966	4m	z1
+大窪歩道橋	0xg5215jg6	4m	u3
+大窪池	0uiic0tovy	46	1dh
+大窪瓦店	0xtxd15u2z	4a	v1
+大窪石油大須賀給油所	0vgt412jg9	2e	1cp
+大窪神社	0vjod11u4e	31	1cv
+大窪簡易郵便局	0otbi0o85l	5d	id
+大窪胃腸科医院	16qu3173gi	2h	15o
+大窪運輸	0vzpz0zetn	3b	r
+大窪鐵工所	0vhlh0vvzn	3d	30
+大立	0vg2u0v81r	1y	2r
+大立	0vgkn0v4ze	1y	2r
+大立	0whpu121hv	31	so
+大立	0xbaz0zer4	45	m1
+大立	12f6v1382w	31	sy
+大立そば	0wb160u4lc	0	n1
+大立公園	12o8c134yg	3g	sy
+大立南	12evo137tt	31	sy
+大立大殿みゃーか	0aaua0bb47	57	wy
+大立寺	0uhuk0wjnl	40	au
+大立寺	0w57v0xwqx	40	17
+大立寺幼稚園	0sgnv0m8l4	49	2a
+大立山	0yfib15g8f	45	ca
+大立崎	10l1m10c8v	4q	zd
+炭焼き大 立川グリーンスプリングス店	0xnqx15lv4	7	vb
+大立目商店	13wir19dlr	2u	hv
+大立福祉会 しもじ長生園	0a5l30bdtf	3c	wy
+大立荘	0xhnd0vqcu	1s	3l
+大立野	0vih212bxh	57	1d3
+らーめん 大龍	0xqcm17u6m	n	9g
+カラオケスタジオ大龍	0wwva15yfk	2d	10n
+ニュー大龍	0xpfu16m58	7	uz
+ラーメンハウス大龍	12eve1756n	n	ke
+ラーメン大龍	0x4ua15vuz	5j	10m
+ラーメン大龍	0ystb14vq7	n	173
+ラーメン大龍	17zv019zhd	n	1bh
+ラーメン大龍	180bc19zlw	n	1bh
+中華そば 大龍	0ylqm15jvr	n	cw
+大竜	0yxt316el9	12	vu
+大龍	0t2hi0t0ud	7	1eo
+大龍	0wb7z0tgpa	7	n5
+大龍	0wet0175qq	7	ak
+大龍	0wjg1107aa	12	rk
+大龍	0wtf214kdb	n	1co
+大龍	0wuw315lhp	12	11b
+大龍	0wv2b15fy8	12	10e
+大龍	0wvpd16278	7	10x
+大龍	0wvrk10olp	7	lq
+大龍	0xa9816a65	12	10a
+大龍	0xjlx15o89	7	uc
+大龍	0xnap16tzo	12	a6
+大龍	0xnk515vwr	n	uy
+大龍	0xp6f16mco	12	uz
+大龍	0xqcj17u41	5j	9g
+大龍	0y6x917zwo	7	180
+大龍	0ykpu167l0	12	bv
+大龍	0yt8h181jy	7	18c
+大龍	0z3k715g3a	12	16u
+大龍	0z3se14t47	12	16g
+大龍	0zsp110pmr	n	iv
+大龍	1258l17wak	7	15b
+大龍	12evm1756q	7	ke
+大龍	12t0w16yai	7	kk
+大龍	1bvk71bxw5	12	5z
+大竜タイヨーチャンスセンター	0ovd70mmwb	2j	1gd
+大竜の森 整骨院	0ovkh0mngf	4f	1gd
+大竜ハイツ	0ovgr0mmz2	4b	1gd
+大龍ラーメン	0vi1l0x8xw	5j	ee
+大龍ラーメンベルモール東町店	0sj8m0mjo0	n	124
+大龍ラーメン 合川店	0sjxj0mmi1	n	124
+大龍ラーメン 小森野店	0slog0mj8f	n	124
+大龍ラーメン日田駅前店	0sjk90nfyt	n	do
+大龍一番八女店	0sbga0mlxt	n	125
+ラーメン大龍一番瀬高店	0s86e0mip5	n	120
+ラーメン大龍一番筑後店	0sdvk0mits	n	13g
+大龍一番羽犬塚店	0say10midv	n	13g
+らーめん大龍 七戸店	18ef519ceu	n	1b9
+大龍亭	0w6yw0xthl	12	18
+らーめん大龍八戸店	17ydi1a66l	n	1bh
+大竜化成	0vj4g0xg71	4a	ea
+らーめん大龍 十和田店	188h919hwp	n	1bk
+大龍商事	0z7h2166zi	4a	vx
+大龍坊	0z9jp14ec0	7	178
+大龍城	0xwb6168cz	12	cb
+大龍城火鍋 蕨店	0xx911678k	12	d6
+大龍堂書店	0w6ly0xsp8	4k	12
+大龍大権現社	0y68m1637e	40	bo
+大龍奥沢店	0xg0j165sh	7	tz
+和光山興源院 大龍寺	0xqbf16c97	40	u5
+大竜寺	0vjid0wjap	31	36
+大竜寺	10x7210bds	40	zo
+大龍寺	0ug5d0q6jj	40	p3
+大龍寺	0v4eu0xmez	40	gv
+大龍寺	0vhr60xjvl	40	f9
+大龍寺	0vjkt0wj54	40	36
+大龍寺	0vljo0yoyw	40	3
+大龍寺	0vuq1137md	40	1d0
+大龍寺	0vyux11mjb	40	ry
+大龍寺	0w8e30xmtr	40	16
+大龍寺	0wiol10cou	40	r9
+大龍寺	0wjj10s70z	40	og
+大龍寺	0x1k60zxr0	40	lx
+大龍寺	0x53f0zy9z	40	lx
+大龍寺	0x78l0zzdl	40	lv
+大龍寺	0xgvq16b58	40	u8
+大龍寺	0xnl2169qh	40	um
+大龍寺	0xqbz16ca6	40	u5
+大龍寺	0y0mn17vvh	40	aj
+大龍寺	0y6x3167ww	40	bj
+大龍寺	0yqax15mf1	40	cw
+大龍寺	11hxv16reu	40	147
+大龍寺	134al17ll1	40	k1
+大龍寺	146jp19l9x	40	hv
+大龍寺	16m9n16j5g	40	163
+大龍寺	1bwaq192e6	40	5e
+大龍寺	1eu7y1b889	40	78
+慶山 大龍寺	11hxj16ret	40	147
+大龍寺不動	0vhkj0xjx4	3m	f9
+大龍寺動物霊園	0wua110ld5	4c	s0
+大龍寺墓地	0vht50xjvv	3s	f9
+大龍寺 山門	0vhpt0xjv1	40	f9
+大龍寺水子供養石仏群	11hyb16rep	40	147
+大龍寺石造五輪塔	0vljb0yp02	57	3
+大龍寺 行者堂	0vhrc0xjvt	4e	f9
+観音堂(大竜寺跡)	0xai912r0k	40	19o
+大龍寺 鐘突き堂	1bwa3192e0	3q	5e
+大龍小学校前	0oviz0mn3n	31	1gd
+大龍山	0s7490oj4n	45	ds
+大龍山 天岑寺	0y02h15n3w	40	cx
+大龍山 清河寺	0y5l315z0z	3o	bn
+大龍山 総泉寺	0x1rb0skg5	40	1f6
+大龍山長徳寺	0xe6b15e53	40	116
+大龍建設	0vj8y11rn2	3d	1cv
+大龍建設 資材置場	0vjfe11s0e	47	1cv
+大竜東宿舎	0ovgp0mn0h	4b	1gd
+大龍柱補修展示室	0dbph0gjk7	44	xe
+大龍校区まちづくり協議会	0ovij0mn1k	3o	1gd
+大龍校区公民館	0ovhz0mn30	3h	1gd
+大竜水産	0xanb166y9	5i	10b
+大龍江中国医学センター	0via00xb8h	4f	ef
+大龍焼肉	0usl00qo84	o	p7
+ファーネスト大竜町	0ovk70mmyq	4b	1gd
+よしの大龍神	0whfj0yhyt	40	xv
+大龍神社	0s8xu0ojso	45	ds
+大龍禅寺	0wbfl0yw66	40	xm
+ラーメン大龍 糠野目店	12k2y17693	5j	km
+大竜自動車	0yw6w15m41	59	16l
+大龍興業	0uots0toyt	4a	1dk
+大竜苑	12d1u14wea	o	ta
+大龍虎	0vszv0xgf6	o	fv
+ちゃんぽん 大龍軒	0xoxb15nyq	7	vb
+大竜軒	0tskw0nfdq	7	12c
+大龍軒	0s9e40m47l	7	1w
+大龍軒	0t1pu0mgly	7	12l
+大龍軒	0v6ms0tdnl	12	mo
+大龍軒	0xu2115axy	n	vl
+大龍軒	0xv9916bqa	12	cb
+大龍軒	11gqb16oqj	12	147
+大龍軒 小作店	0xtc115d0h	n	vd
+大竜軒小倉店	0tqgs0nca3	7	128
+らーめん大龍 野辺地店	18q4319a4f	5j	1c3
+大龍院	0w79c0xovb	40	16
+大龍院	10fje140mf	40	ti
+大龍飯店	0vfku0xb6g	12	er
+大龍飯店	0x5dz15ux9	12	10m
+大章内張	0y2fk15ra5	59	cd
+大童	13fbc18tz4	31	hk
+大童	13kgn18qkn	31	hh
+大童ラーメン 城内店	0z3hy16bb2	n	vx
+大童ラーメン 箱の森店	0z4de16a2l	n	vx
+大童ラーメン箱の森店	0z1gq168uy	n	vx
+大童ラーメン箱の森店	0z3f616anz	n	vx
+大童ラーメン箱の森店	0z3zs16apn	n	vx
+大童簡易郵便局	13kr018qkg	5d	hh
+とんかつ大竹	133fh18rfd	b	h3
+ゆめたうん大竹	0uivs0q78n	2o	p3
+シェ大竹	0xmb416ee3	x	u0
+シェ大竹	0xmdi16esp	5j	u0
+スタジオ大竹	0xmz016nb6	3i	uz
+デラックスクリーニング 大竹	0vfn10xcxg	3d	f9
+ハローワーク大竹	0ugpv0q6jz	3d	p3
+ヘアーサロン大竹	12td518q5l	50	hm
+ホンダウィング大竹	0uh7t0q6zp	59	p3
+マウンテンサイド大竹	109qc13jny	21	1ar
+人形の大竹	0yl781689z	2t	bv
+大竹	0vder0xij6	31	dy
+大竹	0vv920xte7	31	1h
+大竹	0wx221587i	31	118
+大竹	0x9ty160ll	31	10p
+大竹	0xk3k15xns	5j	vh
+大竹	0xoi616pum	l	9n
+大竹	0xpyl16lx6	o	uz
+大竹	0xxoz16cux	31	cb
+大竹	0zhe4187le	7	17v
+大竹	136q418k29	31	h7
+寿司処 大竹	0xoos167s5	3	um
+西麻布 大竹	0xkg1169wr	7	v3
+大竹8丁目公園	0vddh0xj62	3g	dy
+大竹IC	0uiw60q6jr	2b	p3
+大竹IC	0ujc30q6sd	2b	p3
+大竹JCT	0uiki0q6ge	2b	p3
+出光石油 大竹SS	0uh0h0q7bz	2e	p3
+大竹いちご園	0wsrr16qxq	5a	9e
+広川石油 大竹インターSS	0ujag0q77f	2e	p3
+エネオス 大竹インター店	0uirl0q717	2e	p3
+セブンイレブン大竹インター店	0uj990q74o	2k	p3
+エネクスフリート 大竹インター給油所	0uir80q71c	2e	p3
+大竹インテリア	0xw3k16gef	4a	d4
+大竹ガラス建窓	0yl9o163wt	4a	bz
+大竹クリーニング店	0zho616mt0	2i	vt
+デイサービスセンターさくらんぼ 大竹ケアセンター	0ugq60q76j	3c	p3
+大竹コーヒーショップ	0wy9h157n9	1b	118
+大竹ゴルフ	0ylk51847c	2l	18c
+大竹サーフライフセービングクラブ	0ymuf183kc	2s	18c
+大竹JCT	0uiki0q6ge	2b	p3	大竹ジャンクション
+大竹ステインドグラス	0xpsx1665k	28	u1
+大竹タクシー 阿品営業所	0up8i0qe9m	2v	pi
+大竹テント	0v9jw0xdyr	4a	fa
+大竹デンタルクリニック	0wm6d10kh7	4n	s9
+らーめん大竹ノ塚店	0xusa16f6u	n	vj
+大竹の風呂	0x2u915x3u	4a	10l
+大竹の風呂 タケコーポレーション	0x2u815x41	4a	10l
+大竹はりきゅう整骨院	1f1rs1c3tu	4f	65
+大竹はり灸治療院	0xk4i167vy	4f	v2
+ジャスト大竹パソコンサポート	0uh5h0q720	3y	p3
+大竹ビル	0xb5i1655s	37	10b
+大竹ビル	0xo1216dhg	3n	ul
+大竹ピアノ教室 | 明石市・子どもOk	0vi0y0vy21	41	30
+アフラックサービスショップ大竹ふれあい通り店	0uguv0q721	3d	p3
+大竹ぶどう園	11k7816kse	5a	147
+大竹ヘルシー薬局	0ugxf0q7b1	54	p3
+大竹ペインクリニック	0yyrd153w6	2h	16f
+大竹ホーム	0yhfh17j66	3d	179
+大竹ボクシングジム	0vf8r0xdrh	2s	f9
+大竹モーター	0y1ao17vwd	59	aj
+大竹モータース	0xfw2169g3	59	u8
+大竹ゆめタウンチャンスセンター	0uivy0q75k	2j	p3
+大竹ゆめタウン店	0uiu70q757	1p	p3
+大竹レンガ蔵	0z4ka14vwy	3i	16g
+大竹上橋	0x9k9160k6	4m	10w
+大竹中央クリニック	0uh4a0q746	2h	p3
+大竹中央幼稚園	0uh060q6ow	49	p3
+大竹中央霊園	0ugz10q6sq	3s	p3
+大竹丸	0wsos15x6d	1o	11e
+中川建設 大竹事務所	0un9i0q70l	3d	p3
+大竹五洋日本画教室	0wtbf15v16	3h	11f
+大竹企業	0xmzf16gtg	3d	ub
+大竹会計事務所	0xo3n16deq	3d	u7
+大竹会館	113va1499a	7	t5
+大竹会館・アゼリアホール	0ugs00q6uq	4c	p3
+大竹住建	0zp9y14vok	3d	16w
+大竹保育所	0ugmw0q6jf	49	p3
+大竹児童遊園地	0s75w0mgwj	3c	120
+大竹入口	0xxiv16ct2	31	cb
+大竹八幡神社	0uvho0r55i	40	pj
+大竹公民館	0wdqr14nba	57	1cf
+大竹共同墓地	0y4dl16d8a	3s	d9
+大竹内科	0vrdl117ey	2h	sm
+大竹内科	11twf16lk8	2h	14e
+大竹内科医院	0vn1v11yf4	2h	1cv
+大竹内科呼吸器科医院	13cz717oc1	2h	jx
+大竹内科専用駐車場	11twa16ll5	5k	14e
+大竹写真	123r217v2w	3d	15b
+大竹動物病院	0t6xs0muqu	3k	13w
+大竹動物病院	0vz4d10tlq	3k	rr
+大竹動物病院	12oan17760	3k	jt
+大竹動物病院	145nj16igj	3k	ko
+広島区検察庁・大竹区検察庁	0uv5w0qpq0	3w	p7
+大竹医院	0vn2b11yfh	31	1cv
+大竹南	136g818k49	31	h7
+ファミリーマート 大竹南栄店	0ugqd0q7f2	2k	p3
+大竹卸売センター	1db4b1g66j	3d	8k
+大竹原	136h918jg6	31	h7
+大竹原上	136jj18j0e	31	h7
+大竹口	0wdoo14nl9	31	1cf
+大竹台中央公園	0s6k20kxad	3g	18j
+大竹台第一公園	0s6nx0kx9x	3g	18j
+大竹呉服店	12x8k17gz1	55	jr
+大竹和紙工房	0ugw80q6zx	28	p3
+大竹商事	0xnjv16hdm	3d	v0
+大竹商工会議所	0uhad0q6wk	3o	p3
+大竹商店	0p4yk0lzlc	4a	1f9
+大竹商店	0xa5h169ti	4a	10a
+大竹商店	0y2vi17ay7	4a	18g
+大竹商店	0yxzk15pw3	5i	w3
+大竹商店	10in018pqt	5i	13y
+大竹商店	117sd16ov9	4b	147
+大竹商店	137sq18uer	4a	h4
+ファミリーマート 大竹喜多方豊川店	11seo16li3	2k	14e
+大竹園	0yzbm154vk	4a	16f
+大竹園	134zr18qgm	4a	h7
+茶の大竹園	0yzao154vc	1e	16f
+大竹城之崎歯科医院	0vjo612arq	4n	1d3

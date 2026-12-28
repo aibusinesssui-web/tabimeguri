@@ -1,0 +1,2598 @@
+気仙沼市営鹿折南住宅3号棟	14jhu1a9ac	37	ht
+気仙沼市営鹿折南住宅4号棟	14jiy1a9ao	37	ht
+気仙沼市営鹿折南住宅5号棟	14jik1a9cy	37	ht
+気仙沼市営鹿折南住宅6号棟	14jfu1a9g2	37	ht
+気仙沼市営鹿折南住宅7号棟	14jgx1a9fx	37	ht
+気仙沼市営鹿折南住宅8号棟	14jhv1a9ga	37	ht
+気仙沼市営鹿折南住宅号1棟	14jfm1a99r	37	ht
+気仙沼市図書館	14ihn1a8ka	3p	ht
+気仙沼市大島臨時船ひまわり 保存展示場	14eo81ac2x	57	ht
+気仙沼市 大曲コミュニティーセンター	14h5y1a5rg	3h	ht
+気仙沼市 学校給食センター	14c171a7t2	3w	ht
+気仙沼市 小泉公民館	1480t1a3ih	3h	ht
+気仙沼市 岩井崎	14dx41a92m	57	ht
+気仙沼市市民福祉センター やすらぎ	14jij1a9d7	3o	ht
+気仙沼市役所	14iln1aebt	4c	ht
+気仙沼市役所	14iyi1a8ct	4c	ht
+気仙沼市役所ガス水道部水道事務所新月浄水場	14ivq1a4r9	4c	ht
+気仙沼市役所保健福祉部牧沢きぼう保育所	14gik1a6qd	49	ht
+気仙沼市役所前	14ivz1a8cc	31	ht
+気仙沼市役所 唐桑総合支所	14il91aebb	3w	ht
+気仙沼市役所 大島出張所	14f4w1abye	3w	ht
+気仙沼市役所 本吉総合支所	14a691a3co	3w	ht
+気仙沼市役所震災復興・企画部大島開発総合センター	14e9i1ac70	4c	ht
+気仙沼市役所面瀬地域ふれあいセンター	14fy31a8rn	4c	ht
+気仙沼市 復興屋台村	133lv18ri8	1o	h6
+気仙沼市 復興屋台村	137fb18xuj	1o	hd
+気仙沼市復興祈念公園	14gh31a5m9	3g	ht
+気仙沼市復興祈念公園	14j2n1a91d	3g	ht
+気仙沼市復興祈念公園 祈りの帆(セイル)	14j2q1a91a	3g	ht
+気仙沼市感染症クリニック	14gon1a6mq	2h	ht
+気仙沼市斎場	14ktr1aabm	3s	ht
+気仙沼市 新月公民館	14j6o1a6fa	3h	ht
+気仙沼市 春圃苑	148t01a49u	3c	ht
+気仙沼市 本吉小泉デイサービスセンター	148si1a493	3c	ht
+気仙沼市 本吉総合支所	14a621a3ci	4c	ht
+気仙沼市本吉農林水産物直売センター	14bp51a82v	5i	ht
+気仙沼市東日本大震災遺構・伝承館	14d1x1a9y4	51	ht
+気仙沼市松峰園	14gij1a6v5	4c	ht
+気仙沼市民会館	14ie81a8k2	3i	ht
+気仙沼市民健康管理センター すこやか	14j0e1a6on	4c	ht
+気仙沼市 気仙沼中央公民館 条南分館	14hkb1a7q0	3h	ht
+気仙沼市水産研修センター	14im61a93e	4b	ht
+気仙沼市水道事業所 新圃の沢ポンプ場	149091a2iv	3w	ht
+気仙沼市消防団 第6分団3部 泥ノ木屯所	14gsm1a8kn	4r	ht
+気仙沼市消防団 第一分団第一部	14ixu1a7pw	4r	ht
+気仙沼市災害ボランティアセンター	14j0s1a6p3	4b	ht
+気仙沼市社会福祉協議会ボランティアセンター	14j1i1a6sk	3h	ht
+気仙沼市社会福祉協議会本所	14j1i1a6sk	3h	ht
+気仙沼市移住・定住支援センター Minato	14iqb1a8qy	3o	ht
+気仙沼市立九条小学校	14hu81a72t	43	ht
+気仙沼市立内の脇保育所	14ibj1a8ky	49	ht
+気仙沼市立唐桑中学校	14hyu1aeom	3a	ht
+気仙沼市立唐桑小学校	14iqr1ae95	43	ht
+気仙沼市立 大島中学校	14ewa1abwn	3a	ht
+気仙沼市立 大島小学校	14eyu1abvc	43	ht
+気仙沼市立大谷中学校	14bx51a7v6	3a	ht
+気仙沼市立大谷小学校	14bzi1a7t1	43	ht
+気仙沼市立大谷幼稚園	14c1e1a7st	49	ht
+気仙沼市立小泉中学校	147wp1a3bu	3a	ht
+気仙沼市立小泉公民館	147uj1a3d1	4c	ht
+気仙沼市立新城小学校	14ii51a5yu	43	ht
+気仙沼市立新月中学校	14j6x1a6ai	3a	ht
+気仙沼市立月立小学校	14me91a4il	43	ht
+気仙沼市立本吉病院	149ot1a33v	4v	ht
+気仙沼市立本吉病院	14a3e1a30f	4v	ht
+気仙沼市立条南中学校	14hjz1a7qr	3a	ht
+気仙沼市立松岩中学校	14gut1a7qy	3a	ht
+気仙沼市立松岩小学校	14gnx1a8jw	43	ht
+気仙沼市立気仙沼中学校	14id11a8fq	3a	ht
+気仙沼市立気仙沼小学校	14ija1a8hl	43	ht
+気仙沼市立津谷中学校	14a0x1a2h5	3a	ht
+気仙沼市立津谷小学校	149ue1a3ir	43	ht
+気仙沼市立病院	14hdc1a81n	4v	ht
+気仙沼市立病院 薬剤科	14hdb1a823	4v	ht
+気仙沼市立病院 薬剤科	14hwn1a7wm	4v	ht
+気仙沼市立 階上中学校	14dul1a96x	3a	ht
+気仙沼市立階上中学校	14dm11a8l8	3a	ht
+気仙沼市立階上小学校	14dyb1a91o	43	ht
+気仙沼市立面瀬中学校	14fh31a8c3	3a	ht
+気仙沼市立面瀬小学校	14fr01a8l4	43	ht
+気仙沼市立鹿折中学校	14jp41a9v7	3a	ht
+気仙沼市立鹿折小学校	14k161a9a6	43	ht
+気仙沼市終末処理場	14hcc1a9ti	3w	ht
+気仙沼市舘山浄水場	14j061a792	46	ht
+気仙沼市 観光バス仮設駐車場	14ilp1a93e	5k	ht
+気仙沼市 階上公民館	14dpm1a95p	3h	ht
+気仙沼市魚市場	14i2o1a9d3	48	ht
+気仙沼市魚市場	14i8t1a99g	5i	ht
+気仙沼市 鹿折金山資料館	14o5h1a7jk	51	ob
+ニコニコレンタカー気仙沼幸町店	14i321a8mv	39	ht
+宮城三菱自動車販売 気仙沼店サービス部	14i771a80v	59	ht
+仙台放送 気仙沼支局	14j6n1a7if	3d	ht
+バイタルネット 気仙沼支店	14hkv1a7w0	3d	ht
+ポーラ気仙沼支店	14hwm1a8bg	50	ht
+ユーテック 気仙沼支店	149jh1a21a	3d	ht
+七十七銀行 気仙沼支店	14is61a8mw	5g	ht
+七十七銀行 気仙沼支店	14iww1a87t	5g	ht
+仙台銀行 気仙沼支店	14hp31a89q	5g	ht
+北日本銀行 気仙沼支店	14hni1a7ru	5g	ht
+岩手銀行 気仙沼支店	14iu31a8ly	5g	ht
+岩手銀行 気仙沼支店	14ixx1a7od	5g	ht
+東北労働金庫 気仙沼支店	14hvi1a87f	5g	ht
+福徳漁業 気仙沼支店	14ihf1a91s	3d	ht
+日本通運 気仙沼支店 引越受付	14jjf1a4hb	3d	ht
+カメイ気仙沼支店 気仙沼中央Ss	14imw1a93l	2e	ht
+復興庁宮城復興局 気仙沼支所	14imf1a8gj	3w	ht
+東京海上日動火災保険 気仙沼支社	14iop1a6w5	3d	ht
+建設業協会 気仙沼支部	14dxi1a94m	3d	ht
+カトリック気仙沼教会	14itc1a8fo	40	ht
+気仙沼料理 県や	14j1h1a7hi	5j	ht
+セブンイレブン 気仙沼新城三丁目店	14ij91a74h	2k	ht
+ミスタータイヤマン 気仙沼明戸店	14igx1a70r	59	ht
+気仙沼 月立小学校	14mey1a4kc	43	ht
+気仙沼朝市	14hhv1a8is	5i	ht
+小野寺五典 気仙沼・本吉事務所	14icb1a949	3d	ht
+気仙沼・本吉地域広域行政事務組合 消防本部	14guu1a8q7	4r	ht
+気仙沼 本吉地域広域行政事務組合消防本部気仙沼消防署南町出張所	14gv01a8pr	58	ht
+気仙沼・本吉広域防災センター	14gug1a8p5	3h	ht
+薬王堂 気仙沼本吉店	14a6d1a2yc	54	ht
+いしや 気仙沼本店	14eyo1a967	4a	ht
+陸中運輸 気仙沼本社	14hrs1a8g3	3d	ht
+宮脇書店 気仙沼本郷店	14i601a815	4k	ht
+ツルハドラッグ 気仙沼東八幡前店	14jxh1a9m4	54	ht
+ローソン 気仙沼東八幡前店	14jyv1a9i0	2k	ht
+セブンイレブン 気仙沼東新城3丁目店	14ijo1a74z	2k	ht
+ローソン 気仙沼東新城二丁目店	14iwp1a6sz	2k	ht
+ツルハドラッグ 気仙沼東新城店	14isi1a6u5	2y	ht
+セブンイレブン 気仙沼松岩仮設店舗	14gf41a982	4a	ht
+ジョイフル 気仙沼松川前店	14jb91a6ey	7	ht
+薬王堂 気仙沼松川前店	14jey1a6fk	2y	ht
+ヤヨイサンフーズ 気仙沼松川工場	14jcy1a6t9	47	ht
+ミスタータイヤマン 気仙沼松川店	14jcm1a6w4	59	ht
+ミニストップ 気仙沼松川店	14ja41a6c3	2k	ht
+気仙沼案内所	14io81a8ox	31	ht
+気仙沼梶ヶ浦ふれあいセンター	14gx91ab6a	3h	ht
+気仙沼河童堂	14gm51a912	2t	ht
+気仙沼河童堂	14h1k1a84f	2t	ht
+仙台弁護士会 気仙沼法律相談センター	14hpv1a7s8	3d	ht
+気仙沼波止場 - けせんぬま わーふ	0xh7i166lg	5i	v7
+セブンイレブン 気仙沼浪板店	14jav1a9r8	2k	ht
+気仙沼「海の市」	14ibv1a937	2o	ht
+気仙沼 海の市/気仙沼シャークミュージアム	14icb1a93a	2o	ht
+気仙沼 海の市「海の市」	14ic21a94c	31	ht
+東北運輸局 気仙沼海事事務所	14hn91a9s6	3w	ht
+気仙沼消防署 本吉分署	149rx1a3ab	4r	ht
+気仙沼消防署(防災センター)	14gur1a8po	4r	ht
+気仙沼清掃事業協同組合	14jb61a60w	3d	ht
+気仙沼清掃事業協業組合管理センター	14jbv1a610	3d	ht
+気仙沼漁港	14hx51a9ea	4h	ht	気仙沼港
+気仙沼港IC	14gso1a9jb	2b	ht
+気仙沼港フェリーターミナル	14ira1a8qx	3d	ht
+気仙沼湾	14ffm1aafv	4q	ht
+陸中海岸国立公園 気仙沼湾 亀山	14ga81ac1s	3g	ht
+気仙沼湾横断橋	14hix1a9wd	4m	ht
+気仙沼漁業協同組合製氷工場	14hlu1a9vg	47	ht
+気仙沼漁港	14hx51a9ea	4h	ht
+ラヂオ気仙沼演奏所	14gpi1a8h5	3d	ht
+セブンイレブン 気仙沼潮見町店	14ho71a9f9	2k	ht
+薬王堂 気仙沼片浜店	14g6s1a9f5	2y	ht
+ファミリーマート 気仙沼田中前店	14hok1a7sz	2k	ht
+薬王堂 気仙沼田中前店	14hm51a7om	54	ht
+養老乃瀧 気仙沼田中前店	14hqn1a7p2	5e	ht
+気仙沼田中前郵便局	14hw51a814	5d	ht
+気仙沼町元標	14isu1a81z	57	ht
+気仙沼矯正歯科医院	14hyb1a85q	4n	ht
+大宗建設 気仙沼砕石所	14jfc1a549	3d	ht
+セブンイレブン 気仙沼神山店	14hrk1a88s	2k	ht
+ニコニコレンタカー気仙沼神山店	14hon1a89k	39	ht
+マツダオートザム気仙沼神山店	14hpc1a89e	59	ht
+気仙沼税務署	14j3z1a7bp	3w	ht
+気仙沼第一聖書バプテスト教会	14elp1a97b	4e	ht
+気仙沼第一聖書バプテスト教会	14fbx1a945	40	ht
+気仙沼第二保育所	14j0t1a8wy	49	ht
+仙台家庭裁判所気仙沼支部 仙台地方裁判所気仙沼支部 気仙沼簡易裁判所	14ifc1a8u5	56	ht
+気仙沼素材屋	14idn1a8zm	5i	ht
+足利本店/気仙沼素材屋	14ie91a8za	3d	ht
+気仙沼経理実務センター	14hmz1a7gk	3d	ht
+いこま 気仙沼給食センター	14kgt1a9em	4h	ht
+河北新報社 気仙沼総局	14hj91a7ko	3d	ht
+気仙沼緑花サービス 仙台営業所	131f918llv	4b	hb
+JR気仙沼線 江合川橋梁	13pxh19hg7	4m	hx
+気仙沼線 迫川橋梁	13s8219hya	4m	hx
+気仙沼船食	14hwe1a95g	2u	ht
+気仙沼薬局いちごとまと店	14hvf1a81d	54	ht
+気仙沼薬局いちご・とまと店	14h9z1a7z7	54	ht
+気仙沼補聴器センター	14hrw1a84w	4a	ht
+放送大学 気仙沼視聴学習室	14imc1a8gg	3u	ht
+気仙沼観光コンベンション協会	14ic91a936	3d	ht
+うみねっこー気仙沼観光局	14i7n1a8zm	7	ht
+気仙沼警察署	14hfm1a8cm	58	ht
+気仙沼警察署	14ht61a8b4	58	ht
+ミニストップ 気仙沼警察署前店	14hij1a8dc	2k	ht
+気仙沼警察署 松岩駐在所	14gmm1a8py	58	ht
+気仙沼警察署階上駐在所	14dwa1a963	58	ht
+気仙沼豪めん	14ef51a96n	7	ht
+気仙沼車検センター	14fj01a7n9	59	ht
+ヤンマー気仙沼農機	14gky1a92p	3d	ht
+気仙沼運転代行	14ij21a8mp	3d	ht
+気仙沼郵便局	14iw41a8a1	5d	ht
+気仙沼鈑金	14fsv1a81t	59	ht
+ローソン 気仙沼長磯店	14e851a96o	2k	ht
+気仙沼長谷川海苔店	14iy61a6us	4a	ht
+気仙沼長谷川海苔店	14jcd1a942	4a	ht
+ローソン 気仙沼階上	14d1d1a8zc	2k	ht
+ツルハドラッグ 気仙沼階上店	14d9y1a8yw	2y	ht
+薬王堂 気仙沼階上店	14d421a91n	54	ht
+気仙沼青果物流通市場	14hky1a7h3	5i	ht
+阿部長商店 気仙沼食品	14hu41a9a7	47	ht
+気仙沼食堂壱萬館	135hf18q8o	8	h7
+気仙沼飯田電精機	14hb91a70j	3d	ht
+気仙沼養護学校	14gj11a713	4b	ht
+気仙沼駅	14j2a1a7ip	31	ht
+気仙沼駅前	14j1b1a7if	31	ht
+気仙沼駅前プラザ	14j3c1a7h4	3h	ht
+気仙沼駅前駐車場	14j4l1a7ex	5k	ht
+コカ・コーラ ボトラーズジャパン 気仙沼駐在所	149dt1a12d	58	ht
+宮城県気仙沼高等学校	14hyo1a7i1	5m	ht	気仙沼高校
+宮城県気仙沼高等学校	14hyo1a7i1	5m	ht	気仙沼高等学校
+気仙沼高等学校	14hz41a7f4	5m	ht
+気仙沼魚市場	14i981a99n	48	ht
+気仙沼魚浜公園	14iy01a94d	3g	ht
+気仙沼鹿折IC	14jiu1a9zs	2b	ht
+ローソン 気仙沼鹿折店	14jcs1a96y	2k	ht
+薬王堂 気仙沼鹿折店	14jmq1a994	54	ht
+気仙沼鹿折郵便局	14k2j1a9d3	5d	ht
+気体水素専門メディカルエステ Secure セクレ 八事本店	0wfc910dxh	50	rc
+宇ノ気体育センター	0zu1a0zufh	2s	zc
+ばんざい気儘	0vi8u0xbhq	1k	ef
+気儘亭	0ut400qs4g	7	p9
+気儘亭	0utb40qpal	7	p7
+やる気元気トンキ	0vju90x6kn	7	ep
+ゆら気処 マニィク	0vhp50vx7f	50	30
+カレー気分	1dc6i19xxl	m	6g
+サバイバルゲームフィールドピーチな気分	0v7is0xmov	3g	gx
+スター気分	0rt4q0me5y	7	z4
+気分はお肉 北千住店	0xr9d16g1y	o	vj
+気分はればれ	0xoin0wam8	1v	x
+気分上々	0t4a80mbqa	1k	138
+気分上々「Allwell」	118j817mkt	3d	15f
+気分家	0uyys0sf1d	1k	po
+気分屋	0vflr0x6ha	7	eg
+気分屋うめ吉	11e3s14es3	7	tr
+居酒家 気分屋さん	0vcjw0xh2e	7	dy
+あんま気分転館	0vhwo0wkjm	50	36
+気力	0vbh70x942	3e	ed
+気力 王貞治	0xnt716fzx	57	ub
+気功クリニックAST京都	0w5l80xsex	2h	11
+Ast気功クリニック・けん	0vlc9127qb	4f	1d3
+気功サロン	0rehh0n4iw	50	yz
+気功サロン	0xmfu16a2v	2y	um
+セルフケアステーション 気功スタジオまーる	0z3z414s1g	4h	16g
+気功ステラ	0xgwt16bhc	2h	u8
+気功と整体 ティーダルーア	0d9r40gkbx	4f	wq
+気功リラクゼーションくるん	0wvwx10bul	4f	sa
+ゆるりん気功・三体合気学院	0xjhe1678c	2p	v7
+なかの気功整体	0ut2m0qv8u	4f	pl
+クラリオンヒーリング・気功・整体	0w24113e2t	4f	1dc
+えん気功整体&さとう式リンパケアサロン	0y1yl15tl4	4f	cd
+気功整体センター	0xq0s16h8p	4f	ub
+気功整体上氣元	0xmq7169yy	4f	um
+気功・整体・小森癒しの里	0x5ot10fxn	4f	mc
+気功整体康復院	0xn9816grk	4f	ub
+気功整体悠和堂	0vcci0yhmx	50	5
+気功整体源気プラザ	0xpv716lvv	4f	uz
+らくだ気功整体院	0xpnq12gk5	4f	1b2
+千葉県佐倉市 気功整体院 ありがた屋Neo	0xogx177fx	4f	91
+気功整体院 からだのトータルバランス	0xnui17157	4f	a5
+気功整体院ハンズ	0xjgf15yx7	4f	vh
+かとう気功整体院 ~ミロマリアーク~	10pfy17ohj	4f	155
+全日本中国気功東方研究会・気功東方楽院	0xet715qbc	4c	v6
+気功治療教室	0xx1u16omv	50	9v
+気功癒整体院	0xpm816adg	4f	vi
+気功&空手 武澤塾	0ujbu0qxx8	4h	p0
+日進市赤池 気功・鍼灸 スペース自然	0wepo10gs2	4f	rz
+ASTのりこ気功院	10tex17m53	4f	157
+ながらがわ気功院	0wed80zuq3	4f	rv
+小石川整体・気功院	0xo8c16c28	4f	ul
+ASTすだ気功院札幌分院	1df9c19s03	4f	6a
+Astすだ気功院・東京本院	0xh3h16ag5	4f	u8
+気動車	1g32h1cirq	1v	41
+ミニ気動車博物館(ケハ601&キハ203)	0z1bk184gq	51	17c
+気勝山	117nt107bo	45	zs
+ニューフルカワ 気勝工場	1199a107rt	1f	zs
+アレイ気南	0wppd10i7k	37	s0
+宇ノ気南部体育館	0zsyn0zru4	4c	zc
+気合と情熱のラーメン つぼ	0vfzn0wifb	n	37
+気合豆腐埼玉屋	0xr0p16ihu	5i	vf
+シマサカバ-気向-kinomuqu	0xpti16oep	1k	9n
+気吹寄	0twgy0nfro	7	j9
+気吹棟	0y3ns1620i	4b	bi
+気噴公園	0wplu10ild	3g	s0
+気噴北公民館	0wq0u10i8r	3h	s0
+気噴南ふれあいの家	0wpqh10i64	3h	s0
+気噴南公園	0wpqy10i4g	3g	s0
+気噴町	0wpnn10i8x	31	s0
+気噴町西	0wpm810hws	31	s0
+気噴第七号墳	0wpl410id2	3m	s0
+焼肉やる気 四条河原町店	0w5pa0xsvy	o	11
+気圧ルーム	0rwo60mcvu	2h	12k
+アネロイド気圧計	1av6i174kl	57	6x
+やる気地蔵	0wuy40u3v5	40	1f8
+げん気堂治療院	0wup1104gt	2h	r0
+気多	0w5te12drf	31	1cw
+気多ノ前展望広場	0x9yf0u8t1	3g	1f8
+気多の市	0x8wd0u49n	3i	1f8
+浜村温泉館 気多の湯(休館中)	0x8vr0u4i4	3z	1f8
+気多大社	10a0x0zxse	40	zp
+気多大社 駐車場	109x90zxq7	5k	zp
+気多宮郵便局	11ny816exj	5d	145
+気多本宮 (能登生国玉比古神社)	10in310cy3	40	zd
+気多神社	0w75814i97	40	1cu
+気多神社	0x6bf0vpgi	40	3l
+気多神社	0z9870zhju	40	zr
+気多神社	100ar10j75	40	j4
+気多神社	10etm0zz2s	40	zk
+越中一宮 気多神社	1009410j9b	3m	j4
+気多若宮神社	0yt1110uz7	40	mj
+気多若宮神社社務所	0yt0j10uyz	3d	mj
+気多郵便局	0w5st12dx8	5d	1cw
+気太呂や	0w6jv0xrit	5j	12
+気孔マッサージ治療院	0y6580yopj	4f	11x
+気学アカデミー	0ukb00u2pl	3d	1dt
+経営者のための気学教室	0y3bk1620n	1a	bi
+気安	0otjh0mlyd	7	1gd
+おでん気家	0xu0q16nmr	j	9v
+東久留米むらかみ気導整体院	0xqh215tvc	4f	ug
+気導術さとう整体院	0xa3c15uoo	4f	10u
+AGES気導術整体	0vfpx0xsw6	4f	gb
+やる気居酒屋 GAMBALOW膳	0vjgg0wymn	1j	3j
+呑ん気屋 もとみ	0xx1u1678p	1k	d6
+気山保育所	0xeht0y3ir	49	11s
+気山公民館	0xe9f0y3kn	4c	11t
+気市寿司屋	0w2vh13ed6	3	1dc
+気康屋	0vfnc0x6eo	1o	eg
+気延のもりの保育園	0u4r50uyvq	49	q5
+気延山	0u4vi0uzr4	45	q5
+気張れ屋	0trcb0nc2f	1o	128
+気律均整治療院	0xmv316dmb	4f	u6
+気心	0v04k0wyln	7	f5
+気心おくさわ	17zaz1a3dy	4f	1bh
+焼肉 気感謝	0wyzo161m2	o	10s
+8気持ち	0xnph15xh7	o	uy
+tiaraの気持ち	0v2zn0x32h	4b	e1
+やさしい気持ち	0tnv00rdip	1k	qs
+ベーベの気持ち	0t5200mgpi	1d	13k
+点心の気持ち	0vjsc0wxct	12	3j
+綱吉の気持ち	0xmd516fo7	4f	v0
+べーべの気持ち イオンショッパーズ福岡店	0t4wo0mac3	1a	136
+おしゃれの気持ちはよくわかる	0vfzs0who1	2i	37
+アンキットの気持ち 人形町店	0xmaz16edd	17	u0
+アンキットの気持ち 浜町店	0xmma16eti	17	u0
+ペットの気持ち 行徳店	0xl1i16o6f	35	9n
+ペットの気持ち 行徳店	0xlak16nxe	3k	9n
+楽が気 新橋本店	0xkqa16ck8	1j	v3
+焼とり 気晴れ	0splg0mmbe	p	12r
+大衆居酒屋 気晴れ屋	0trcj0nc2i	1j	128
+気晴れ屋熊本中央店	0rfx00myah	4	yp
+気晴亭	0whku109bb	7	r5
+気晴亭	1exzf1bx5p	7	65
+気晴亭ダンケ店	0wggn10bkl	7	re
+気晴志2号店	1ap7c18gpa	1k	4h
+気晴館	1g72u1e24v	21	7v
+YOSAPARK 気楽	0pckz0oh97	50	i7
+お気楽	0z0u814uvi	7	178
+サロン気楽	0vdxc0xtvs	50	g6
+居酒屋 気楽	0wv0915gtd	1j	10e
+居酒屋 気楽	0z5fk180c4	1j	17c
+気楽	0vg0m0x85e	7	eb
+気楽	0vx18109z0	5j	r3
+気楽	0xnpq16dqv	50	u7
+気楽	0xs4b169p9	1k	u5
+炉ばた 気楽	0vjmc0x0p6	1k	2v
+鮨海鮮 気楽	0zeb20zln1	3	zt
+気楽な器	0xq21163o6	7	vc
+気楽な宿	0ug620jwvs	21	18n
+お気楽ハット Casa	0x7od0uhua	5e	1f8
+お気楽バル CASA	0x7oh0uhud	10	1f8
+気楽や	0zupr14gkr	1v	16b
+気楽亭	0witn109mg	l	rf
+お気楽健康酒場 おばんず	0w9ti0xr23	1j	14
+お気楽割烹 かってや	0xs7q16a65	c	u5
+気楽割烹楽空天	0xhez173qy	c	96
+気楽園在宅介護支援センター	0xfd8114j9	3c	m3
+時之栖 気楽坊	0wnmh14kbm	4s	1co
+気楽坊	0wnl014kc1	4s	1co
+気楽坊展望レストラン 楽-raku	0wnkm14kb4	7	1co
+整体療院 気楽堂	0tmvh0rdlq	4f	qs
+気楽堂	0vljz0vv2a	5i	2l
+気楽堂	0w25i0xs6d	1a	13
+気楽堂整体院上野2号店	0xo1316dv6	4f	u7
+気楽堂整体院 上野本店	0xo6z16dpm	4f	u7
+気楽堂整体院 御徒町2号店	0xo1116dvd	4f	u7
+ハンバーグハウス気楽家	0wli210gbd	v	rq
+気楽家	0wzxs0zv3c	7	lx
+気楽家 tombo	0yyin16t4w	1k	186
+気楽家ちょっこら	14kif19ats	1k	nh
+気楽屋	0vf4h0x8bd	4a	eo
+気楽屋	0wzxx0zv3k	5e	lx
+気楽屋	0xua016pra	5e	9v
+気楽屋	1bwi1192bc	5j	5e
+気楽屋 ゆう	0t2am0t0vj	7	1eo
+気楽屋珈琲	0tcb70mcrt	1b	13b
+お気楽屯場	0zhr20zoqt	1k	zu
+気楽市	12ba314xx8	5i	tb
+気楽庵	0veok0xbb2	50	er
+気楽整体療術院	1dbmt1g8ic	4f	8k
+気楽料理 だい	0vq2p0xd2b	1k	fo
+気楽栄店	0wi6510955	50	r5
+お気楽民宿ほがらか	0vdie14ha2	1x	1cg
+気楽治療院	0y5bp16mt4	50	ab
+気楽燗	0t5b60mb5o	7	138
+お気楽酒場 しろまる25	0vhuk0x6wy	1j	es
+お気楽酒場 ビール堂	0vl990xd70	1j	f1
+お気楽酒場 凪 -Nagi-	0sde40ovqo	1j	dk
+お気楽酒場和が家	0uw020say8	1j	p6
+気楽酒場 若泉庵	0xks816ch0	1j	v3
+お気楽酒家どもん	0yk8w160an	1k	bz
+お気楽酒房つかさ	0ws5e109l9	1k	rp
+気楽里	0rydp0oefm	1a	dt
+気楽鍼灸整骨院	0vfb60xcid	4f	f9
+気楽院	0w1s50xo0q	50	1f
+気楽院新宿店	0xn9b16897	2h	um
+呑・気武雄店	0s9wd0lh9s	1k	26
+気比そば・うどん あまの	0xj6o0ygfq	1	11o
+リバーサイド気比の杜	0xit40yfgz	3c	11o
+気比の松原	0xk0s0yeku	2n	11o
+気比の松原松原公園	0xk1l0yejt	3g	11o
+気比の浜海水浴場	0xj210vsxd	4q	3l
+気比の浜炊事場	0xj530vspo	25	3l
+大浴場 気比の湯	0xj8z0ygi0	50	11o
+但馬かまどめし 気比の里	0xizf0vsk2	7	3l
+気比の里	0xjre0ygpj	3	11o
+気比の里 いもじ店	0xjig0yewm	3	11o
+敦賀市立 気比中学校	0xjlr0ygh3	3a	11o
+気比中学校	0xjme0ygh4	3a	11o
+気比宮	0vx200xltd	40	1i
+気比の松原	0xk0s0yeku	2n	11o	気比松原
+気比社	0vesy0u51v	40	n3
+気比神宮前	0xjt00yg6x	3b	11o
+気比神宮前	0xjwx0yg90	2n	11o
+三瀬 気比神社	12fdl17492	40	ke
+気比神社	0vmc112gw1	40	1d6
+気比神社	0xb0i0x8ko	4e	11w
+気比神社	0xb4r0x8kd	40	11w
+気比神社	0xb750x5xw	40	1r
+気比神社	0xi1t0vtcb	40	3l
+気比神社	0yaoi0ynai	40	11r
+気比神社	10nv412x1h	57	sw
+気比神社	12mqo13hd6	40	sy
+気比神社	189al19tv2	40	1b6
+気比老人会館	0xiob0vss2	3c	3l
+気泉鍼灸治療院	0xn8016euy	4f	u7
+気流	0ysdw12vgd	3e	193
+気流ラボ	0wv7x15wdu	4h	11f
+気流整体気功学院	0xfco15gef	50	116
+気流舎	0xk6c165jx	1a	tz
+気流鍼灸院	0ts2h0wgop	4f	ay
+気無山	1an9t18xv3	45	4h
+やる気焼肉	0w45r0xrzb	5j	15
+気狂いピエロ	0t2920mbeg	1o	137
+大仙公園(気球のりば前)	0v7ce0x6pc	2n	e6
+気球充填室	0yeza1750g	4b	17b
+宇ノ気球場	0zu3f0zug9	2r	zc
+我が国最初の気球飛揚の地	0raz10l5s1	57	190
+気生堂印刷所	0xdoq169x9	3d	ue
+気生根	0xoxs16d2g	7	ul
+気田	0w5td12drh	31	1cw
+気田小入口(浅倉歯科前)	0w5qo12drn	31	1cw
+気田川	0vinp121p2	7	1cv
+気田川	0w1w012cny	46	1cw
+気田川 憩の家	0w2d912cpx	4	1cw
+気田川橋	0w0h5128ch	4m	1cw
+気田幼稚園	0w5r112dpg	49	1cw
+天竜警察署 気田駐在所	0w5w112dtz	58	1cw
+気癒鍼灸院 きゆしんきゅういん	0xwxc16pw0	4f	9v
+気癒鍼灸院 きゆしんきゅういん	0xxao16pz0	4f	9v
+2気筒最速のPIT	0wy3c15avn	1k	118
+中山耳鼻咽喉科・気管食道科	0v0zx0wzfy	2h	f5
+弓崎耳鼻咽喉科・気管食道科	0sdxd0ou4w	2h	dk
+稲上耳鼻咽喉科・気管食道科	0vpxk0zhfw	3l	l
+藤田耳鼻咽喉科・気管食道科	0xfd1165ri	2h	ue
+小川耳鼻咽喉科・気管食道科医院	0xyby15h3a	2h	bx
+松山耳鼻咽喉科・気管食道科医院	0ytyt14w8n	2h	173
+気絶	0xo2t16dgq	1k	ul
+気良峠	0y16p10j48	45	mg
+やる気茶屋	0xdqh164uj	5e	107
+やる気茶屋	0xne915t5i	5e	ui
+やる気茶屋	168wi19grj	1c	o0
+気血水めぐらせサロン ふくなつめ	0xypc163cu	50	bh
+焼肉やる気西大路五条店	0w58a0xpvi	o	16
+気見宿	0xjqe0yerl	1v	11o
+気谷	0zwf80ztgp	3d	zc
+気象会東朋八尾病院	0vczb0xg14	4v	dy
+気象公園	0xzs916ruu	3g	9w
+気象台	0yedg175cp	31	17b
+気象台入口	0ym5015jkq	31	cw
+気象台公園	0ot7a0mm2h	3g	1gd
+ハローワーク	0zh0e16l2w	31	vt	気象台前
+気象台前	0uotr0u4hs	31	1dt
+気象台前	0x09v0zxnz	31	lx
+気象台前	0x70x0uikx	31	1f8
+気象台記念公園	0y04s173sa	3g	9q
+気象大学前	0xzo516s35	31	9w
+気象大学校	0xzpn16s1j	3w	9w
+コミカルタイツ気象庁	1chnf1a3lh	37	88
+気象庁	0xksf16blr	3w	v3
+気象庁	0xmn816crt	4c	u6
+コミカルタイツ気象庁2	1cl401afv8	37	88
+コミカルタイツ気象庁3	1chmc1a79y	37	88
+気象庁予報部情報通信課システム運用室	0xtbn15v3z	3w	v1
+気象庁 北の丸公園露場 (東京露場)	0xmti16c54	4c	u6
+気象庁地磁気観測所	0ysmu179ti	51	182
+気象庁 旧生物季節観測の木々	0xmo916ctm	57	u6
+気象庁 札幌管区気象台	1dfc519pqw	4c	6a
+気象庁松江地方気象台	0x4rf0s05n	4c	oj
+気象庁	0xksf16blr	3w	v3	気象庁機動調査班
+気象庁 気象研究所	0yerv174w5	4c	17b
+気象庁・港区立教育センター合同庁舎	0xks616blp	4b	v3
+気象庁 白浜検潮所	0tbu50wycy	4b	b9
+国土交通省神戸空港出張所 / 気象庁神戸航空気象観測所	0vdd90wmt8	4b	36
+気象庁 空港気象レーダー	0t4480mesr	3q	138
+気象庁 総合閲覧窓口	0xksa16bmt	3p	v3
+気象庁	0xksf16blr	3w	v3	気象庁長官
+気象庁食堂	0xks616bmf	8	v3
+気象庁食堂	0xmlz16ct1	8	u6
+気象庁鳥取地方気象台	0x71w0uimf	4c	1f8
+気象大学校	0xzpn16s1j	3w	9w	気象技術官養成所
+進取の気象新橋4階店	0xkto16chx	50	v3
+気象研究所	0yeof174lv	31	17b
+気象研究所本館	0yesy174w3	4b	17b
+気象神社	0xns8164a5	40	ur
+気象科学館	0xkrr16blw	51	v3
+気象衛星センター	0xt9p15v3l	31	v1
+気象衛星センター・東京管区気象台	0xtc215v4m	3n	v1
+気象衛星センター気象衛星通信所	0y8pf15egt	4b	dc
+気象衛星通信所	0y8ph15eh8	4c	dc
+日本最初の気象観測所跡	1anji18eis	57	4h
+気象観測所跡	0mgy117hjh	3m	vk
+エンペックス気象計	0xhe3169jx	4a	u8
+秋田地方気象台 気象調査統計	169fw172w1	4c	164
+富山地方気象台防災業務課・気象資料	0ztbj10vce	3d	iv
+気象風洞実験棟	0yepb174xl	4b	17b
+気賀亭	0xoa916en0	7	u7
+気賀口	0vqx311ul1	31	1cx
+気賀四ツ角	0vql811ucn	31	1cx
+気賀宿本陣中村家跡	0vqoh11tw7	57	1cx
+気賀小学校	0vqrx11u98	43	1cx
+気賀幼稚園	0vqqp11u2z	49	1cx
+気賀渥美医院	0vqkx11trt	2h	1cx
+気賀関所	0vqg711ts2	51	1cx
+気賀関所 本番所	0vqnm11u9v	57	1cx
+気賀駅前	0vqkl11tza	31	1cx
+気賀高校	0vqz611uw5	5m	1cx
+静岡県立気賀高等学校	0vqz911uy7	5m	1cx	気賀高校
+静岡県立気賀高等学校	0vqz911uy7	5m	1cx	気賀高等学校
+気賀 高野山真言宗 光岩山 長楽寺	0vq7n11u40	40	1cx
+気賀 高野山真言宗 光岩山 長楽寺	0vr0311t1v	40	1cx
+お気軽スペースchill	0ou1p0mlbi	2a	1gd
+大阪の気軽なゴルコン|ゴルフで縁結び	0v9t70xf52	2s	dy
+気軽な手もみ屋もみかる 富士吉原店	0wgvx142z5	50	1cj
+気軽な手もみ屋 もみかる 静岡本店	0w2fl13f52	50	1dc
+ナスポで気軽にEnjoyゴルフ!「長島スポーツランド」	0w9tq0zuc3	2l	k
+気軽にエステ	0wkkv10h8n	50	rq
+気軽にきもの	0t48z0mb1l	55	136
+気軽にレンタカー	12r5i13ij0	39	sy
+気軽にワインを楽しもう!バル酒場 papico	1180u13rbs	1j	th
+気軽にワインを楽しもう!バル酒場 papico	11c7u13xpg	1j	t0
+気軽に和食 はせや	0yhd20yrec	7	11r
+気軽に整体院	0wyax15kjx	4f	104
+気軽に相談できる緑区霧ヶ丘のリフォーム会社Prosy's	0x97015sob	3d	10u
+お気軽ワインと炭焼酒場 こんぺいとう	0xot316awn	1j	ul
+お気軽健康カフェ あげは	0y3dl16215	1a	bi
+お気軽健康食堂すりーむ	0sbk90otwz	8	dk
+お気軽和食	1362k18ppo	7	h7
+お気軽天ぷら処天神	0vglm0x86j	a	eb
+気軽手揉 もみかる 富山本店	0zq6010vng	50	iv
+気軽手揉 もみかる 富山本店	0zq6110vtu	50	iv
+気軽手揉 もみかる 清水店	0w5j213m2s	50	1da
+気軽手揉 もみかる 焼津店	0vsxx137of	50	1d0
+お気軽焼肉正	0vi6a0xaou	o	ew
+お気軽韓国フード Fork	0w7ci0xrg6	14	10
+気軽食堂	0x5ji15pun	8	102
+気遊	0w4vk0wyut	2c	fn
+気道	0x3er162ho	3r	10i
+気都和既神社	0uzzg0xytd	4e	gp
+気錫	0x3rt162xg	1k	10i
+気門別川	1c7k718qbi	46	4b
+室蘭本線 気門別川橋梁	1c5lg18pk9	4m	4b
+とも 気音間	0v5oc0shqe	1o	po
+気骨家	0xn0m16dyg	n	u6
+気高中学校	0x97i0u57k	3a	1f8
+気高児童館	0x7fy0u6ky	3h	1f8
+ポプラ気高浜村店	0x9bi0u2vr	2k	1f8
+気高町北浜公園	0x95d0u3yx	3g	1f8
+気高町総合支所	0x8z10u4ji	4c	1f8	気高町役場
+気高町総合支所	0x8z10u4ji	4c	1f8
+気高町農業者トレーニングセンター	0x8v30u4lj	2s	1f8
+気高町農産物加工施設	0x7h10u5jn	4b	1f8
+気高逢坂簡易郵便局	0x7i70u30w	5d	1f8
+ローソン 気高鹿野町	0x5vj0u4f1	2k	1f8
+気魄 鉄砲柱	0w2nd0z9fx	2s	r
+らーめん気麺亭	14knc16jxw	n	ki
+彩鶏だいにんぐ 氣Dori	0vtr20xh9k	5j	fv
+氣TAKAYAMA	0xat014gpk	4f	ld
+氣ウラ	0xj01165oo	1j	tz
+氣エナジーヒーリングサロン伊那店	0xzbu12iap	4f	198
+氣がきかないみせ・ふう	0xk6z13v23	3	l7
+氣くらし Restaurant	1exum1bxuk	1o	65
+気どらん 氣ごころ	0xrbp15qdl	1k	uu
+氣の大杉	10dyn16gcz	3g	w5
+氣ピラミッドハウス	0vc0o0xhmj	50	dy
+氣まぐれ	0xppn16dgy	7	ve
+氣まぐれバルTida	1cjg71abkj	1o	88
+氣まぐれママのBar おもだか	0xl2g16cps	1k	u0
+氣まま料理せいやん	0stox0ljfv	1k	1y
+氣ものやよざはん	0ynv40ylo3	55	11l
+氣よし鍼灸院	0vmy90x7qm	4f	e0
+げん氣亭	0shzo0mkzl	o	124
+氣仙長生治療院	0xik81729k	4f	97
+太極拳スタジオ氣凛	0y88x15kyj	2s	c4
+鮨 氣処	0trhw0natx	3	128
+氣分	0xka4169sd	7	v3
+氣分上兆 キブンジョウジョウ 東新宿店	0xnki168oj	4	um
+氣分屋	0vj6d0xb5l	4f	ew
+Bar氣前	0ouiz0mmrn	1k	1gd
+癒し氣功きくち	1awll18d0w	4f	3u
+アロマ&氣功セラピーサロン Manimani	0xo3w15xf3	50	uy
+氣功センター永進堂	0xq9d15i2h	3h	vb
+いしてる氣功室	0ysn816as3	4f	w8
+氣功整体うぐいす	0x2qa161nj	4f	10k
+氣功整体こりゅう	0tmep0rfdt	4f	qs
+氣功整体 吉原氣療院	0xc8b13kh2	4f	kx
+スマイル氣功整体療術所	0wzbk0zv0l	4f	lx
+イヤーシャ氣功整体療術院	0toab0rdjn	4f	qs
+氣功整体 碧 心と身体のほぐし	0w91x0xsmy	4f	18
+新大阪かなもり氣功整体院	0vkso0x86j	4f	em
+氣功療法研究所	0xkwr1695t	40	v3
+氣功療法研究所	0xo1915xcr	50	uy
+氣功療法研究所自由が丘教室	0xgdm16667	3h	v7
+氣功療術院シンメトリー	1dkl31g58c	50	8k
+開幸の氣協会	0vip30xhie	4f	ea
+Rei氣圧サロン	0xfax166kd	50	ue
+氣多本宮	10il710czk	4e	zd
+氣多神社	0w75614i9j	4e	1cu
+氣多神社	0zpje10dhk	4e	j1
+氣多神社	1007h10j9a	4e	j4
+縣社 氣多神社	1004g10jnj	3m	j4
+氣太浪	0wh0910qmo	50	sq
+氣学整体BHL	0woeh0ytm3	4f	xj
+央名会 氣守道場 御前崎支部	0vdt012up3	4h	1cn
+天の氣屋	0wajc0zrx6	4f	k
+氣工社札幌支店	1dkw119ikv	4a	6e
+居酒屋 氣心	113qb14acn	1j	t5
+氣掌堂 青葉台本院	0xbiu15tw8	4f	10y
+げん氣整骨院	0w5uo0xrnf	4f	12
+司食彩 氣楽	12dj8157zp	1o	t8
+氣楽	0xgqd173qd	1k	96
+お氣楽や	0wss6100pe	2h	r0
+氣楽堂	0w25h0xs69	4a	13
+氣楽寿司	0vx1c109yw	3	r3
+氣楽屋鍼灸院	0v3cv0xfq0	4f	f2
+氣楽院 鍼灸マッサージ	0ygol16aas	4f	ce
+氣楽館	13tvp18sh3	5j	hf
+氣比の大鳥居	0xjwk0yg9b	40	11o
+御大典記念 氣比の杜	0xjz50ygdh	3m	11o
+氣比乃長命水	0xjwp0ygb7	3m	11o
+氣比宮古殿地	0xjz50yger	57	11o
+氣比神宮	0xjxa0ygbs	40	11o
+氣比神宮御用達 増井弘海堂	0xjvs0yg53	5i	11o
+氣比神宮御砂持神事碑	0xjly0yf4a	57	11o
+氣比神社	189am19tv8	40	1b6
+氣流	0xqf115m64	50	ut
+氣流満!(ケルマン!)しぜん堂 整体院	0ro8l0lfhv	4f	18m
+やる氣満々本舗	0ywzw15ja7	1o	16l
+氣生神社	0ufsu0wop9	3m	au
+氣生薬局	0xpmv16ajd	54	vi
+氣癒光房整体院	0vovf0xi2x	4f	f3
+氣・癒院/エア・ビーヒールド	0sfw10me4r	4f	124
+氣龍整体院	0zisk16oxp	4f	vt
+氣絡整体ボディケア まつさわ整骨院	0xf1615sec	4f	10d
+らーめん氣華	0xmm0168nr	n	um
+氣賀歯科医院	0vpga124c5	4n	1cx
+氣遊	0w4vl0wyus	1b	fn
+氣道協会	0x3e8162hb	2h	10i
+氣酒ととや	0xq9816609	1o	vc
+北海道そば 氣鈴亭	1dd0k19vd4	0	6j
+ヒーリングサロン氣颯 東店	12dba14xww	50	ta
+甦る水100選 長岡京市	0vz2p0xnii	3m	1s
+お茶の水CRビル	0xnfb16cww	3n	u6
+水doe路	0wsbz15z04	50	11e
+水ing 技術開発センター	0wwxs15pqh	2a	11d
+水no色 札幌大通店	1df8n19rqt	4h	6a
+水々しい市場	0s8fs0resz	5i	1e0
+水あそび広場	0xrke16cih	3g	ve
+水あび小屋	0xxjd15gnq	4b	db
+お茶の水アースビル	0xn4516d5k	3n	u6
+新御茶ノ水アーバントリニティ	0xn4116d41	3n	u6
+御茶ノ水 イン	0xnjd16d6h	3z	ul
+滝の水インドアテニススクール	0wc8w10egs	2s	rj
+解穢の水(かいわいのみず)	0w54q0xmcc	3m	1a
+神変大菩薩	0w5x90xsma	3e	12	水かけの行者さん
+水かけ不動明王	0xhn5168og	40	u8
+水かけ不動明王	0xhv7168oy	40	v7
+水かけ地蔵	0t6x00mns8	57	13j
+水かけ地蔵	0wtjg15v7f	3e	11f
+水かけ地蔵	0ygwh14u5m	40	d1
+水かけ弁天	0uyik0vqc8	3m	33
+水かけ福寿菩薩	0xma7169p7	40	um
+水かけ茶屋	0vfso0x87j	1c	eb
+米川の水かぶり	147ip19pm4	3o	hv
+水からくり やかた	0odhp0mctt	57	1fj
+水がここまできました	0x2ut0wowh	3m	1r
+水が流れるハートのモニュメント	0wb610y5wr	3e	xt
+Cafe 水が浜	0wfe40yj4h	1a	xv
+御茶の水キリストの教会	0xng716cr8	4e	u6
+水ぎょうざ点	0wje1109gm	13	rf
+水くま	17bfl16x73	7	167
+日高町役場 水・くらしサービスセンター	1c9i11b7pb	4c	64
+滝の水クリニック	0wc5z10ddp	4h	rj
+水ぐるま	0v93f0t9dj	1o	mo
+水ぐるま	109go18kur	1k	13y
+水ぐるま	114qf14btw	7	t5
+水けしき	12l2g18ru7	5j	h2
+水けしき	12nwo18tib	5j	h2
+水ケ元	0u47c0xlab	3m	gw
+水ヶ元公園	0t3t50m35j	3g	13c
+水ヶ城	0s4v80p8e1	3m	du
+水ケ城山	0s4540p8g9	45	du
+水ヶ城山	0s4eg0p89i	45	du
+富士スカイライン水ヶ塚公園	0wt2614k49	3g	1co
+水ヶ塚公園	0wrsm14h9h	3g	1co
+水ヶ塚公園	0wsza148bo	3g	1d7
+水ヶ塚 - 水源地須山口登山道	0wt0d148b0	45	1d7
+水ヶ塚駐車場	0wsz3148b0	5k	1d7
+水ヶ尻	0wkuy1649a	31	zv
+水ヶ峰	0ucfi0xhne	45	gw
+水ヶ森	0xrx713vk2	45	l7
+メゾン水ケ江	0se5n0m3c9	37	1w
+佐賀 水ヶ江 ふるかわ	0se5h0m3fw	7	1w
+そいよかね水ヶ江 みずがいえ	0sefu0m340	37	1w
+水ケ江大通り	0se2h0m3es	3b	1w
+村岡屋 水ヶ江店	0se630m3ax	7	1w
+村岡屋 水ヶ江店	0se640m3ay	4a	1w
+佐賀銀行 水ケ江支店	0sdm70m3hd	5g	1w
+佐賀銀行 水ケ江支店東与賀出張所	0saoi0m1nl	5g	1w
+佐賀銀行 水ケ江支店片田江出張所	0segx0m37k	5g	1w
+水ヶ沢山	18wpu18tvi	45	1bp
+シャーレ水ヶ浜	0widr0yf5u	1a	xv
+水ヶ浦	0sald0qp6p	31	qn
+水ヶ浦	0svvv0qiaz	31	qj
+水ヶ滝	0tvcx0t016	3g	ql
+水ケ瀞ダム	13igi170ze	46	kg
+水ヶ谷	0sv1k0mcox	45	13t
+水ヶ谷コル	0syar0m9nd	45	13t
+水ヶ谷ふれあい公園	0vop812zc5	3g	1d2
+水ヶ谷焼窯跡	0re1v0oxyx	3m	dh
+水ケ谷神社	0uv040rlkz	40	pp
+水こし	1356q18qe2	1k	h7
+天然たんさん水 この下にあり	0vqm10wvqi	3m	2t
+宝塚温泉碑 天然たんさん水 この下にあり	0vqm70wvqj	57	2t
+鷹取山登山口えぐ水コース	0sipc0mzfl	45	124
+鷹取山登山口えぐ水コース	0sj7s0myvn	45	124
+おいしい水&コーヒー豆 豆屋	0dbni0gjcr	4a	xe
+水さわ	0wjdi10b1x	7	rf
+お茶の水サンクレール	0xncm16d2k	3n	u6
+亀有中華そば水しま	0xsva16jth	n	vj
+水しま	0wmtf13w5y	7	1ci
+水しま	0xm0r16gzz	5i	v0
+水すましの池	0vqwl0xa4s	46	e0
+東京の水(セルフサービス)	0xgz615j6h	3z	u3
+泉大津市役所中央配水場くらしの水センター	0v2x60x1v8	4c	fi
+御茶の水センタービル	0xnp516cv4	4b	ul
+お茶の水ゼミナール 渋谷校	0xkf4168as	3t	v2
+水ぜん	0wgko10axp	7	re
+御茶ノ水ソラシティ	0xnb716d7l	2a	u6
+芝・水たき	0t4pd0max2	7	136
+水たき いろは	0vj060x823	1o	ee
+水たき さ和鳥	0xm2j16eek	7	u0
+水たき ぶりっぢ	0ydgl15l9h	7	co
+水たき やわら	0sdgm0ovqy	5j	dk
+水たき料亭 博多華味鳥	0t4wu0marb	c	138
+水たき長野	0t5bc0maoq	7	138
+シーシャ/水タバコ カフェ アルカナ	0wi6u108c0	1a	r5
+水タバコ屋	0vg830x90n	1b	eb
+水たまり公園	0yj68173n9	3g	17b
+水だき 新三浦	0w6cc0xsw8	7	12
+水だんご専門店 藤吉	101pa11alb	3d	j5
+お茶の水チケットサービス	0xnez16cxk	2w	u6
+水っ垂れ	0wfhy162gu	57	zv
+水づき	0xj44169p9	7	v3
+水とあそベンチャー	0xosd15ba4	34	tw
+水といこいの広場	0xy5o164du	3g	bh
+さいたま市役所 水といこいの広場・白幡	0xy61164cu	4c	bh
+水とエネルギー 只見展示館	115q915d1l	51	14d
+水ときらめき紀の川館	0ujps0wklb	51	au
+水トク	0xr3d16iex	1o	vf
+水トク	0xr3n16huy	1o	vf
+水とコーヒー	18n4q18cq4	1b	1c5
+水とサイエンス(水神)	0pja80oi7o	3e	i7
+水とスポーツ公園	0y71r164rp	3g	bo
+水とバラの庭	0x1si10n5v	3g	ll
+水とふれあいの広場	0y129161fn	3g	bf
+水とヘンプのカフェ 双六問屋	10mzj14hod	1a	t3
+沖縄こどもの国 水とみどりの広場	0dk6x0gq7c	3g	x3
+水とやすらぎの広場	0y2ii161so	3g	bf
+水とり本店	0rw870mdir	7	12k
+水とり熊本本店	0rdho0mxkc	7	yr
+水とり菊池店	0rtkx0n68b	7	z5
+新御茶ノ水トレーニングシステム	0xn2k16dms	2s	u6
+水と光	0v37v0qtoh	50	pa
+木と水と土と	0xkww168tm	1a	v2
+木と水と土と 白浜店	0tbny0wycq	1a	b9
+水と土ふれあい公園	0p26b0odbc	3g	id
+「水と大地」の塔	0wdqe1735y	3e	ak
+水ト川ノとうふや	11z3t15hu2	7	tt
+Godiva 水と木	0vg9j0tujo	4a	mv
+ゴディバ・水と木岡山南方店	0vg980tuje	1h	mv
+水と木工房 HGプランニング	0xm5e15ofw	4h	ua
+水と杜の広場	168ks19drq	3g	o0
+水と果	0yyia129q0	1a	19q
+水と森のようちえん〜こもんず	0zp0j1547f	49	16w
+揖斐川町役場 藤橋振興事務所生命の水と森の活動センター	0xiiw0zbwc	4c	m1
+水と油	0vho50wk5r	1k	36
+水と湯の宿 黒田	0sjcv0olck	3z	di
+水と石と語らいの公園	12hgv17zan	3g	hw
+弘法の水と笠塔婆	0vfrq0xkrk	57	f9
+水と緑	0vy5e0xq5b	3m	13
+水と緑と子どもたちの広場	13ilb19lzn	3g	hx
+水と緑と潤いのある公園	0zboa12vys	3g	19d
+水と緑と祭りの広場	0y4i9173w6	3g	17i
+水と緑と詩のまち前橋文学館	0z4ym14vmf	51	16g
+水と緑と風広場	0x71815izf	3g	100
+新宿中央公園「水と緑のEveningBar」運営チーム	0xmnu167b9	3g	um
+水と緑のせせらぎ広場	0w5u30zpbu	3g	6
+水と緑のふる里森の駅	0xmmt1012p	7	mi
+水と緑のふれあい公園	0y1dr17ge1	3g	17z
+水と緑のふれあい公園	15vco19qq9	3g	o3
+石の里 水と緑のふれあい公園	0ywyw0z7mc	3g	zi
+水と緑のふれあい広場	0v28r0svou	3g	n7
+としまえん水と緑の公園で遊ぶ会	0xr82161t8	3g	vc
+水と緑の愛護の碑	17aju16ycw	3m	167
+水と緑の杜公園	0wj2k14efk	3g	1d9
+栄町 水と緑の運動公園	0xzse17etc	3g	9x
+水と緑の運動広場	0xzp817evv	3g	9x
+水と緑の里公園	0yfvb17a4v	3g	17k
+水と緑の館・展望タワー	0wgoa0zq3i	51	m5
+水ト葉	0xoas16g04	1a	ub
+水と酒 三花(ミケ)	135cy18rav	7	h7
+水と雲の公園	0xqfo163tg	3g	vc
+水と音のシンフォニー	0wify108q3	57	r5
+南阿蘇の水と風のパン工房 めるころ	0rk5m0nla1	1f	y6
+水なし山	0t09k0rp13	45	qf
+水なす工房 やくし	0uwz60wwrw	5i	fs
+水ナス工房よさこい	0uzeh0wxe7	3n	fs
+水なす 旬茄	0uybi0x393	1o	f5
+牡丹雪 水に映りて 水に入る	0vhpb0xtj0	3m	gb
+水の	0uecg0vc7t	1v	qd
+水の	0w5w80xt92	7	19
+森と水のアウトドア体験広場	0xqze12cn7	2s	1b2
+水のある星	0vhla0wk7q	3e	36
+水のエリア	0wiri10m30	3g	sr
+水のかんきょう学習館	0w2xc10m67	3u	ro
+水のきらめき〜自然水景〜	0xo7916gjq	4o	ub
+水のくに	0vgli0wb9n	46	39
+やなか水のこみち	0xr6q10cf0	57	mg
+水のトラブル24時 豊中市営業所	0vm860x5fr	4h	fq
+水のトラブルサポートセンター 福岡支店	0t4270mbzv	3d	138
+水のトラブルサポートセンター 関西本社	0vh380x9aq	3d	eb
+水のトラブルなら富士水道センター 東京本社 トイレつまり 水道 修理	0xm2o16b4u	4h	u6
+水のトラブル救急センター	0visl0x3yz	59	ev
+水のパビリオン	0wxip0zlfn	51	lr
+水のファンタジー	10j3d16yuj	46	w7
+水のふるさと	0yzf214r0w	1k	178
+水のプール (越後妻有アート D004)	10prq13wiw	2g	t2
+Cafe 水のほとり	0ygib14yi1	1a	cz
+水のみち 風のみち 湯ヶ島 たつた	0vws414kh9	1s	1ce
+水のめぐみ館 アクア琵琶	0w0t90y3r6	51	xh
+水のめぐみ館 ウォーターステーション琵琶	0w0rq0y3rb	3h	xh
+朧銀の水のめぐりて初ざくら	0vv990v6ar	3m	2d
+日本一おいしい水のモニュメント	18n2z18gc3	57	1c5
+水のや	0wa8k0u1ic	w	n1
+水のや	0xldn16fch	w	v0
+緑と水のレストラン	0vj2u0xdp3	1o	ey
+分水嶺公園 水のわかれ	0ygfe12jcx	3g	19k
+水のわ公園	0x45k15dmk	3g	100
+水の上	0xvw217qm9	31	9p
+水の上中央	0xvof17qer	31	9p
+税理士法人 水ノ上会計/水ノ上成彰 事務所	0v6fl0x3yo	3d	e9
+水の上北	0widc142ba	31	1cj
+マリン 水の上店	0uelz0olfe	5i	jf
+水の上窯	0uerw0ol5c	2g	jf
+水の上西	0xvee17q4d	31	9p
+水の丸	0tzlt0txhm	3g	q0
+水の体験学習館	0x36m0zyof	46	lx
+水ノ元	0qr4e0ln4u	45	yc
+水ノ元山	0splk0lbf8	45	1y
+森と水の公園	0wrsn14zn0	3g	zz
+水の公園	0st8j0mlkg	3g	13h
+水の公園	0u5hl0wlp3	3g	b2
+水の公園	0w0e60wlda	3g	2f
+水の公園	13dxv19bur	3g	hp
+水の公園福島潟遊水館	12ear1589v	34	t8
+水ノ出簡易郵便局	10idt18ouw	5d	13y
+水の博物館	15mon181j8	51	165
+水の口	0usp90rm9l	31	pp
+水の口	0xgfu15d4i	31	v6
+水の口湧水	0spdr0ojnw	3g	dp
+水の口農村公園	0so580ojml	3g	dp
+水の和密・わさび	0xnbp16d2o	5j	u6
+水の和座 山葵 わさび 御茶ノ水店	0xnbn16d33	7	u6
+水の回廊	0v1by103va	4o	s
+水の国	0w2mq0qmv8	51	ok
+水の国のわくわく農園いちご生産組合	0ru0i0ob3s	3d	dt
+水の城	0v22c0sn1b	3m	po
+水の堰止めの石	0w67u0xsuw	57	12
+水の塔	0wq8w10ewq	57	s0
+水の塔公園	0xpbh1663t	3g	u1
+水の塔山	0z70k13k5w	45	19w
+お水の大学	0veqm0x87e	3t	eo
+水の大師	0usoi0vxih	31	32
+木曽川・水の始発駅	0y5q21248r	3b	1a7
+ビジネスホテル水の子	0rsbp0pige	1v	dh
+水の子	0r0ch0mt7y	3n	y3
+オーガニックショップ 水の子キララ	0vocx0x07u	5i	2j
+水の子海事資料館	0rqq10pvqe	51	dh
+水の子灯台 段々展望所	0rr1c0pvfn	57	dh
+水の子関西 三国店	0vfou0x7zk	5i	eb
+水の宇宙船	0wilx108qx	3g	rf
+水の守護神	0x3tb16470	3g	10i
+水の守護神像	0x3sz1646p	3e	10i
+味の水の家	0yw0v0yz7s	7	zg
+水の宿こころの	0wmx917797	21	9h
+水の小径	109x611is4	46	it
+水ノ尾山	0um5c0pjyr	45	jh
+水の市場 農産物直売所	0ugu00wpac	48	au
+日比谷公園 緑と水の市民カレッジ	0xlgo16cyh	3g	u6
+緑と水の市民カレッジ	0xlck16c84	3h	u6
+水の平焼窯元	0qqdi0lt5l	28	yc
+わき水の広場	0xj2k15pkv	3g	uc
+新宿中央公園(水の広場)	0xmn3167b6	2n	um
+横浜公園 水の広場	0x3pf163fw	3g	10i
+水の広場	0uj430qx8p	3g	p0
+水の広場	0ve990xgbq	3g	dy
+水の広場	0vjoa0wtnz	3g	3i
+水の広場	0vl820wu6f	3g	3j
+水の広場	0vquu0xa8v	46	e0
+水の広場	0wtsm15qcb	46	11d
+水の広場	0wy2c15jdu	3g	104
+水の広場	0xoov16jzh	46	vf
+水の広場	0xs031704j	46	a6
+水の広場	0yaon16onh	3g	17l
+水の広場	1d4fq19u52	57	6c
+湧き水の広場	0xeua1675h	3g	ue
+水の広場(イオンレイクタウンmori)	0y1gs16hz0	3g	d9
+水の広場リンレイトイレ	0xmob1679r	2x	um
+水の広場公園	0xhr316eok	3g	v0
+虹と水の広場遊園	0vnv60x9l6	3g	e0
+後水尾天皇創建 水の御所 霊鑑寺門跡	0w6z80xusq	3m	18
+リラクゼーション 水の恋	0x76r15owf	50	102
+水の恵	0wtny0zqxc	1a	me
+豊かな水の恵	11q0117s5l	3m	143
+水の憩川口公園	12go91503i	3g	ta
+水の手	0rhcp0lmfo	31	18y
+水の手不明御門跡	0yztu13h0a	57	19w
+水の手展望台	0yztu13h05	57	19w
+水ノ手御門跡	0t45f0m94o	3m	136
+水の手橋	0q6350n2ph	57	y2
+水ノ手橋	0x8r1127u3	4m	1b0
+水の手門脇曲輪	0vqp70t74v	3m	nf
+水の教会	1dfm01chuo	40	4u
+あまぎ水の文化村	0sslx0mzfq	3g	12y
+月山湖売店・水の文化館	13k2c16xjy	51	kg
+水の時計	0vid40x7qz	57	ee
+水の時計	1069l11ftw	1a	j6
+水の木	0xmxp168e7	1k	um
+水の木会下関病院	0u1nl0net0	4v	j9
+水の木会萩病院	0uvym0oevm	4v	jm
+水ノ木内簡易郵便局	10o891834z	5d	14c
+水の杜歯科	0wxl30zm96	4n	lr
+Lim水の森	137an18pvh	37	h7
+アクアフォレスト水の森	0zvlf10gcc	3k	j4
+アーバンライフ水の森	137ft18phr	37	h7
+コインランドリー水の森	0uq4p0u4a5	2i	1dt
+コーポ水の森	1378x18pvy	37	h7
+コーポ水の森	1379418ppu	37	h7
+サンシャインハイツ水の森	1377018py9	37	h7
+サーパス水の森	137vo18paq	37	h7
+シャーメゾン水の森	137jx18pfr	37	h7
+セカンドステージ水の森	137f518pws	37	h7
+セゾン水の森	137jl18pax	37	h7
+ダイヤハイツ水の森	137bg18prn	37	h7
+ドミール水の森	137pu18pge	37	h7
+パレス水の森	1376t18pzg	37	h7
+パールハイツ水の森	137km18p9b	37	h7
+ファミール水の森	137g418pkx	37	h7
+ファミール水の森	137rv18phz	37	h7
+ベリエハウス水の森	137cq18pyg	37	h7
+ロイヤルスクウェア水の森	137dv18pmq	37	h7
+ロフティ水の森	137k118pdu	37	h7
+ヴィラコート水の森	137da18pqd	37	h7
+水の森	0syr80m8ma	57	139
+水の森サンコーポ2	137mb18p9r	37	h7
+水の森ハイム	137co18pm4	37	h7
+水の森ヒルズ	137gm18q03	37	h7
+水の森ビル	0w35z13ezp	4b	1dc
+水の森一丁目公園	1378s18q23	3g	h7
+水の森三丁目	137qf18pfj	31	h7
+水の森三丁目公園	137nf18pem	3g	h7
+水の森三丁目西	137m518p6t	31	h7
+水の森三丁目駐車場	137km18pcx	5k	h7
+グループホームなんてん水の森公園	138t118pt5	4b	h5
+水の森公園	138bz18pgc	3g	h7
+水の森公園	138qj18ppg	3g	h5
+水の森公園キャンプ場	138r418pn1	25	h5
+水の森公園キャンプ場入口	138tc18q4l	31	h5
+水の森公園赤坂建設キャンプフィールド	138pg18pma	2f	h7
+水の森整形外科クリニック	137sa18p6r	3l	h7
+水の森 東峰	137z918pp4	45	h7
+水の森橋	137qd18pjw	4m	h7
+水の森湧水トンネル直販店	0rgrz0ntyo	4a	zb
+アリス水の森第一	137i118per	37	h7
+水の森美容クリニック 新宿院	0xmx5168a4	2h	um
+水の森美容外科	0wib0108m2	2h	r5
+水の森美容外科 大阪院	0vi4z0x83b	50	ee
+水の森美容外科銀座院	0xlf216d8h	50	u0
+水の森 西峰	138ho18p9z	45	h7
+水の森集会所	137yx18pbz	4b	h7
+水の橋	0x5f615xn4	4m	10j
+水の橋	0xmig167dw	57	um
+水の歴史資料館	0wiyh10cdz	51	r9
+水の江	0xap8179uj	31	9m
+水の江会館	0xmcm0w7k2	4c	x
+水の江公園	0xai017a63	3g	9m
+水の江公園 バリアフリートイレ	0xaio17a3x	3g	9m
+水ノ江医院	0szb80mcwg	3l	13t
+水の江小学校	0xakc17a04	43	9m
+水の江里 浦島公園	0xppr0wp9k	3g	1b
+水の浦	0rbdr0l4pf	31	190
+水の浦	0rnzq0lrxg	31	18y
+水の浦公園	0rbhf0l4ov	3g	190
+水ノ浦教会	0rboy0iqwv	4e	18h
+水ノ浦教会	0rbs90iqzo	40	18h
+風呂の湯・水の湯	0wcxw14vpc	57	1d1
+森と水の源流館	0uq0r0y7b3	51	gf
+落ち水の滝	0qqm40nxvj	4u	ig
+水の王国	0s1pg0kz4r	34	18j
+水の王国「ラグーン」	1d8ai19d9f	3g	6c
+山と水の生活博物館	0e8fr0hi6a	51	x2
+東村立山と水の生活博物館	0e8fg0hi6w	51	x2
+水の町屋七日町御殿堰	134f317le4	2o	k1
+水の登	0xosy16gjq	7	ub
+恵の水の碑	1buby18y2c	3m	5e
+水の神	0zicg16ktp	3e	vt
+水の科学館	0xi2y16enr	51	v0
+水の種子	0vtmx0xeyh	3e	fv
+水の箱 アクリル製水中ハウジング屋	09ka508vds	2t	x7
+水の精	0tpmk0n2n1	50	127
+水の苑地	0xewm15bxi	3g	116
+津久井湖城山公園 水の苑地	0xetu15bx9	3g	116
+水の苑緑地	0wea614jeg	3g	1ca
+水の菜	0sc6a0mpm1	7	125
+水の華 空の詩 像	0xx8w164z2	57	cg
+水の要塞	0vrcr0waf6	34	2e
+水の記憶	0xl9u16b1j	50	v3
+水の記憶/源流	0vngf0vt0n	3m	2l
+水の詩	1687u19bv1	5e	o0
+水の詩 AMAM	1ct8719vij	5j	4r
+水の詩ガーデン	1ct7y19vie	z	4r
+湧き水の谷	0x73215l8n	3g	10f
+水の谷不動産	0xpbh16eu3	4a	u7
+水の谷工芸	10ros17mz0	3d	142
+水の谷簡易郵便局	0oq0r0nfph	5d	1ge
+水の資料室	0yenl12oy1	51	1a0
+水の資料館	0s7r00mb5e	51	130
+水の輪郭	0dpp80gt2o	1h	wb
+くまもと水の迎賓館~ お手水の森(旧 柿原養鱒場)	0ri230mwkz	7	yt
+緑と水の道	0vfcc0ttxf	3g	mv
+緑と水の道	0vfvl0tuaa	3g	mv
+那覇新都心公園 水の道ゾーン	0dcb50ghyk	3g	xe
+ケアハウス水の邦	13zo318q87	3c	hf
+宮ヶ瀬 水の郷	0x9w5157br	4c	112
+水の郷	0s6zr0magy	4c	130
+湯西川 水の郷	10d7j16130	4s	vw
+水の郷さわら	0y2jw17y95	31	aj
+道の駅 水の郷さわら	0y2kc17ybg	2m	aj
+水の郷デイサービスセンター	0xcqa13mn3	3o	l2
+水の郷ホール	0s70g0mair	3i	130
+水の郷交流館	0xa0s157fz	31	112
+柳川市立図書館 水の郷分室	0s7010mais	3p	130
+水の郷大つり橋	0x9q0157tm	4m	112
+水の郷大つり橋	0x9tc157pq	4m	112
+ホリカフーズ 水の郷工場	10t4514law	4b	t3
+浮野の郷(水の郷百選 認定地域)	0yl1q162uf	3g	bz
+水の郷第1駐車場	0x9w2157a2	5k	112
+水の郷第2駐車場	0x9rp157bf	5k	112
+水の郷第六天社	0x9yq157am	40	112
+水の郷虹	0x9tt157b1	4a	112
+水の郷観光センター前	10d9d1614a	31	vw
+水の郷駐車場	0s6zk0mahc	5k	130
+水の郷駐車場	0s74o0mahq	5k	130
+水の都アトランティス	0vnaq0x8ul	3g	e0
+水の都おおがきたらい舟	0wxgw0zm2c	1k	lr
+水の都の漢方薬局	12fz314x3p	54	ta
+「水の都」中央区をつくる会	0xk7v16dow	3d	u0
+水の都・大阪クルーズ&ホテル・バル	0vftw0x86k	1v	eb
+水の都・大阪クルーズ&ホテル・バル	0vhte0x8tx	1v	ee
+水の都脳神経外科病院	0u6p70v48t	4v	pz
+水の都記念病院	0u6nw0v47p	4v	pz
+水の都銀座店	0xlcn16d1o	4	u0
+どっこん水の里	12tyj15li1	7	tp
+ケアハウス水の里	0ttmy0s9p7	3c	qw
+白州森と水の里センター	0xujw1390b	5a	ks
+生きた水の里久留里	0ws7y17140	3d	9e
+水の里歯科	1436p19mp2	4n	hv
+水の里田舎家さわらっこ	0y2iv17ybl	1p	aj
+水の階段	0eccl0gvqz	3g	x1
+水の階段	0x3ov164dv	3g	10i
+水ノ雅 Kyoto Fushimi	0vzzm0xset	1o	13
+ギャラリー・カフェ水の音	0x2ln0zxrp	2g	lx
+ロビーラウンジ 水の音	0wa970xtnr	1a	18
+水の音	0xp3k16pre	7	9n
+水の音	1392518klz	2c	h5
+箱根小涌谷温泉 水の音	0wnsc14tun	1v	119
+野外テラス 水の音	0xpe21568l	2s	tw
+黒茶屋 水の音	0xiau168dr	1a	v7
+陶芸工房「水の音 土の音」	0suux0mwy2	2g	12y
+水の音 渋谷駅前店	0xkcu167x7	1k	v2
+水の音鍼灸接骨院	0uql20u5eh	50	1dt
+水の風物詩	0vf880tuaf	3g	mv
+水の食卓百けん濠	144xl16hhy	7	ko
+姫路市水道資料館・水の館	0vxkw0vleb	51	2r
+手賀沼親水広場・水の館	0xzuq16xh8	3h	9q
+水の館	0vxjd0vlej	51	2r
+水の館	0xzus16xgl	2a	9q
+水の館「アクアルームかりや」	0w93g10hnz	3d	sn
+湯河原温泉 ゆがわら水の香里	0wgtb14vk6	3z	113
+あさくら水の駅	0yc3w0yxad	31	11r
+菊池渓谷 水の駅	0rw7f0nc75	1o	z5
+水の駅 あそ	0rr6x0ntsn	28	za
+水の駅おづる	0s5hj0oh7s	5k	dt
+水の駅おづるん食堂 よもぎ亭	0s5hw0oh87	8	dt
+丸福 水の駅おづる店	0s5a80oh25	1a	dt
+水の駅ビュー福島潟	12e84158li	51	t8
+水の駅 筥松店	0t71c0mcpt	4a	13b
+水の駅 能見ケ峯湧泉	0wxqd17ckr	3d	af
+水の駅 花畑店	0t05k0mals	5i	137
+水はいのち	0sg2g0onmq	3e	di
+水はら	0w9350y93o	7	xi
+森と水 バックパッカーズ	0zo2u12z6d	1y	1at
+御茶ノ水パルトネール	0xn3k16d29	3i	u6
+水ひき亭	0zibx0zots	7	zu
+水ひき工芸館 せきじま	0x6zq124k6	28	1b0
+住友不動産御茶ノ水ビル	0xnf616da9	3n	u6
+千代田御茶の水ビル	0xnn716d3i	4b	ul
+喜助お茶の水ビル	0xne416da4	3n	u6
+新お茶の水ビル オフィスタワー	0xnbt16d37	3n	u6
+水まわりOne	0w21f10m7s	4a	ro
+水まわりOne 安城店	0w21h10m7r	3d	ro
+水まわりと空気まわりの専門店 ウィンテック	1ey221bsl0	21	65
+水まわりのコンビニ トイレ館	0x4iw161tz	3n	10v
+水まわりのトラブル110番ライフドクター24	0x9oy0udme	4a	1f8
+水まわりのトラブル110番ライフドクター24	0xjyk15vec	4a	vh
+水まわりのトラブル110番ライフドクター24	0xm3k16ezr	59	u0
+水まわりのトラブル110番ライフドクター24	0y0th15ulu	59	bq
+水まわりのトラブル110番ライフドクター24	0y36215yre	59	bn
+水まわりのトラブル110番ライフドクター24	0y6111619z	59	bg
+水まわりのトラブル110番ライフドクター24	0y7r0168x0	59	bj
+水まわりのトラブル110番ライフドクター24	0y92l164m5	59	d5
+水まわりハウス	0w41g10lun	4a	ro
+水まわりリフォーム専門店 リフォーる東灘店	0vk9z0wree	2y	3a
+創造工舎の水まわりリフォーム専門店「リプラ 橿原店」	0v3j00xvam	3d	gq
+水まわりワークス	0v9zl0trvh	4a	mw
+水まわり博士	0sjv20mmjs	2y	124
+水まわり・外壁塗装専門店 ウィズ	0uwa20rbyq	3d	pj
+水まわり診断クリプトン	10de3170cu	4a	w5
+黄龍絵馬 水みくじ	12ee914t06	40	t7
+なわて水みらいセンター	0vlnp0xhua	3g	f3
+なわて水みらい テニスコート	0vlmc0xhtw	2s	f3
+水みらい小諸	0z0rd13h5w	3d	19w
+御製「深海の 水もて育てし ひらめの稚魚 人らと放つ 富山の海に」	0zyu610o3d	57	iw
+水もと	0xo4016fuz	1o	ub
+さが水ものがたり館	0sigt0m0rr	51	1w
+水や	0trw90vez1	1o	qb
+沖縄のお水やさん24時間営業中!『Water α′′』(ウォーターアルファ)	0d5uz0gftq	3d	xa
+水や空	0sdei0ovk0	5e	dk
+水よし 支店	0ylj215jzf	o	cw
+水よし 本店	0ylmz15jqu	o	cw
+記憶容量-水より、台地より	0xgmw15248	3e	116
+記憶容量-水より、台地より	0xgsr1521a	3e	116
+御茶ノ水レンタルスタジオ	0xnds16d19	2s	u6
+ハイボールバー 水ヰ -新橋	0xkop16cgj	1k	v3
+英霊に水を捧げる記念碑	0d2440gjx7	3m	xa
+水を測る	0xmng16d4o	3m	u6
+水一門	0vt170vhrv	57	2r
+水萬畳店	0xybl15j3z	4a	bx
+コワフュール水上	1d9kd1ga0y	50	8k
+ハウジング水上	0w6r30xt59	3d	18
+ホテル水上	0vghb0wig7	1v	37
+哲西郷趣膳 水上	0w2bs0sle7	7	mz
+哲西郷趣膳 水上	0w2ko0sl72	7	mz
+水上	0r38y0ne1g	31	z1
+水上	0vg2p0x8mg	4h	eb
+水上	0wtho113i7	31	m6
+水上	0wxhi14xfn	31	106
+水上	0x61k0vurr	31	3l
+水上	0y3gr12scl	31	198
+水上IC	0zvwm14oaz	2b	16b
+水上IC	0zwed14o0a	2b	16b
+水上アスレチック	0zmg316sus	3g	w9
+水上アスレチック カッパ大作戦	0wrug149c1	57	1d7
+水上アスレチックス	0xm6y16hdm	3g	v0
+水上カントリーパーク ほいほい広場	0qcy30njkc	3g	yo
+アウトドアトップ水上カンパニー	100gx14q6s	2p	16b
+水上ガス住宅設備	0xpd916mbq	4a	uz
+水上キャンプ場インディアンtipi	0zy6a157es	2s	16y
+水上キャンプ場リバーストーン	100ek14q3m	25	16b
+水上クリニック	0vgck0x8y3	2h	eb
+水上コミュニティセンター	10hxm135lp	3h	t4
+ジャンボ水上ゴルフ	0wbyv0ua8u	2l	n1
+水上ゴルフ	0vx7k0vlxz	2l	2r
+山陽マビ水上ゴルフセンター	0vdcj0tbrv	2l	mo
+水上ゴルフセンター	0utvy0rbma	2l	pj
+水上ゴルフセンター	0ynec160it	2l	d3
+水上ゴルフ場	0sxwy0qu9c	2s	qm
+緑ヶ丘 水上ゴルフ場	0w7iw0uaft	2l	mq
+マッスイ水上ゴルフ練習場	0szen0o8wl	2l	dm
+水上ゴルフ練習場レイクサイド	0sc4e0kuvk	2l	18j
+水上さんぽ大阪	0vhjk0x93w	3o	eb
+ノルン水上スキー場	0zvyj14lip	57	16b
+レイクタウン水上ステージ	0y19816hct	3g	d9
+水上タイヤサービス	0ygc40zci1	59	11j
+水上タクシー	0vub80vi1p	2v	2r
+水上ダム	0z1m812ny5	46	1ab
+水上テラスとつり広場	0wvgg176m2	3g	9m
+水上の灯籠	0y38612sc8	3m	198
+水上の道祖神	0y35d12shp	3m	198
+水上ハイツ	0vl9w0x97g	37	em
+萬代橋西詰(水上バス)	12esh14u41	4t	t7
+水上バス お台場海浜公園発着場	0xhya16dqj	4t	v3
+水上バスのりば	0xn8j16f6b	33	ub
+国技館・水上バス乗り場	0xn8316f7a	31	ub
+水上バス 乗り場	0vhgb0xaji	57	eb
+水上バス乗り場	0xkck16d95	33	u0
+浅草(水上バス乗り場)	0xo9y16fpg	33	u7
+浅草二天門(水上バス乗り場)	0xofn16fvb	33	u7
+水上バス小豆沢発着場	0xtpc167xh	3b	uv
+水上バス 明石町・聖路加ガーデン前発着場	0xkr716e4f	4t	u0
+水上バス 浜離宮発着場	0xkc516d91	4t	u0
+水上バス発着場	0xkc816d8q	4b	u0
+京浜フェリーボート 水上バス遊覧船営業所	0x4eq163a5	2s	10i
+水上バス隅田川ライン	0xjmv16cr2	57	v3
+水上パーキング	0tmtu0x6v6	5k	b7
+水上ビル	0uv110qn45	37	pe
+水上ビル	0vn1j119n3	3d	sp
+水上ビル	0xmxn16884	3n	um
+水上ビル	0xnpc15yyf	3n	uy
+水上ビルの朝市	0vn17119qq	2a	sp
+水上ビルの朝市	0vndx11b5u	2a	sp
+水上ビル(ベル・ジュール吉祥寺)	0xnmy15z2r	37	uy
+水上プリント工業	0yn4w0ysi9	3d	11l
+水上マーケット	0vjdd0zds5	48	l
+水上レディースクリニック	0xzp316de0	2h	d4
+水上わかくりこども園	0zxrl14nk5	49	16b
+水上不二歌碑	14g9d1acgz	3m	ht
+JR水上乗務員休憩所	0zysa14nn8	4b	16b
+沼田土木事務所 水上事業所	0zxhi14nlx	3n	16b
+水上仙助商店 刃物プラザ ミズカミ	0y26u0ymvx	36	11u
+水上代官所跡	0x6ay0vo3v	3m	3l
+水上会館	150g817xca	3h	160
+水上保育園	0wcqc0qpn4	49	of
+水上児童公園	15dth1839l	3g	15z
+水上入口	0xpm5148wf	31	l6
+しらこばと水上公園	0y3tb16bwq	31	d9
+はなさき水上公園	0yica162yi	5b	bz
+水上公園	0t4tb0mapz	3g	136
+水上公園	0ys2f13lwh	3g	199
+水上公園	0ziuv16n0c	3g	vt
+水上公園入口	0y3wz15p96	31	cd
+水上公園入口	0y48y16c9i	31	d9
+水上公園入口	0y8h5160r2	31	bt
+水上公民館	0x6ax0vo2v	3h	3l
+水上公民館	0y3at12sal	3h	198
+水上内科	0xgt915usz	2h	108
+水上内科医院	0xgta15usq	2h	108
+水上分団器具庫	0vj8j0x1ib	4r	2v
+水上劇場	0vhpg0x8cj	3i	eb
+水上勉記念碑	10ga3120tr	57	tn
+水上勉「越前竹人形」文学碑(モニュメント かぐや姫)	0yry40ypjo	57	11h
+水上医院	0rgs40n0eu	3l	yp
+水上医院	0zyrc14nmu	2h	16b
+水上商会	0xbxe16b6e	3d	ue
+水上商店	0vgm10x8gf	55	eb
+水上商店	12p9118ij7	4g	hr
+水上商店	13ttg18wvm	2u	hf
+水上商店	1hm6l1atpd	4a	5p
+水上塗装店	0y2di15nc1	2y	cd
+サニックス水上壱番館	0zxq914nr5	3d	16b
+水上売店一期一会	0s7mx0maqe	1a	130
+水上大橋	0zyfg14nnz	4m	16b
+水上大阪本社	0vg2b0x8mq	4a	eb
+水上宝台樹キャンプ場	1029t14vvl	2s	16b
+水上小学校	0vu750vjbh	43	2r
+水上小学校	1f0kw1gi52	43	5j
+水上尚の墓	0xtu016n8g	57	9v
+水上屋	0vwc4103pe	55	rt
+水上屋	0w2ua13dyd	3d	1db
+水上屋割烹仕出し	128hq1582u	c	tu
+水上屋菓子舗	12tjc16xne	7	kk
+水上屋菓子舗	12tjg16xnj	5i	kk
+水上山万寿寺	0skax0lzdv	45	1w
+水上山 龍源院	0x6v015kj3	40	10f
+水上峡	0zxwe14nuf	46	16b
+水上工務店	0xiuz15y8n	3d	v4
+水上工務店	0xw7b15ze4	2a	cl
+水上布奈山神社	0zcc712whz	40	19d
+水上帽子店	0xjtd13sxd	55	l7
+水上平和会館	15dsz183ak	3h	15z
+水上平成記念病院西	0vu3z133h7	31	1d5
+水上幼稚園	0vu590vjby	49	2r
+水上幼稚園	0x1xc17ah2	49	af
+水上店舗2階入口(第一街区)	0dbls0gh84	2o	xe
+水上建設	0t0cz0maqa	4a	137
+水上建設事務所	0xgfm174w8	4b	96
+水上形成外科 美容クリニック	0vj5d11xnt	2h	1cv
+みなかみ町役場 水上支所	0zyxq14nk0	4c	16b
+水上支所前	0zyxs14nlz	31	16b
+水上旅館	15p36194gf	1s	o3
+水上時計眼鏡店	0xdeq13rvh	4y	kq
+水上本舗	0dblb0gh8c	3n	xe
+水上村役場	0qdyq0nl5g	4c	yo
+水上村役場	0qe6d0nlhs	4c	yo
+水上村物産館水の上の市場	0q8ym0n2pk	48	yg
+水上村物産館水の上の市場	0qekx0nmcz	7	yo
+水上村立岩野保育所	0qcof0njqa	49	yo
+水上村立岩野小学校	0qckg0njr5	43	yo
+水上村立岩野小学校	0qe4s0nlgy	43	yo
+水上村立水上中学校	0ryxb0muni	3a	yi
+水上村立湯山小学校	0qeam0no7c	43	yo
+水上村道路元標	0x2b917a3c	57	9m
+水上村道路元標	10i5m135yl	3m	t4
+城東警察署 水上森地域安全センター	0xni316i80	58	v0
+水上橋	10pjn146p3	4m	t2
+水上橋(八条ヶ池ふれあい回遊のみち)	0vzkk0xmi7	4h	1s
+雁の巣飛行場の水上機滑走台跡	0tccn0mdiv	57	13b
+水上歯科クリニック	0ti4o0mgyg	4n	13e
+水上歯科医院	0qxm00munu	4n	y3
+水上歯科医院	0ti4p0mgyj	4n	13e
+水上歯科医院	0uxs40qrj8	4n	pd
+水上歯科医院	0wgbz13y3q	4n	1cj
+水上歯科医院	0xtlh15uw2	4n	v1
+水上歯科医院	16awk1733q	4n	164
+KKR水上水明荘	0zz7s14oav	1s	16b
+水上池	0vi3j0xv7m	46	gb
+水上池	0vwec0xk3j	46	f6
+水上洋装店	0yr9m0yrzz	55	11h
+水上消防団 弘水上分団車庫	0tasm0m257	4r	13b
+水上消防署	0vgfk0wlcy	4r	36
+水上温泉	0yuc114zah	4s	bu
+水上温泉	0zxvu14nmr	31	16b
+水上温泉	0zy6a157es	4s	16y
+水上温泉	0zyej14nkh	57	16b
+水上温泉ダイニングたにがわ	0zxro14nqc	1o	16b
+水上温泉 みなかみホテルジュラク	0zy6s14nrt	1w	16b
+水上温泉 米屋旅館	0z1ye14rk2	1t	178
+ミスタータイヤマン水上滑川店	0zlqp18apv	59	17v
+水上犬猫鳥の病院	0x9tj15oar	3k	115
+水上甲子	0y38p12sca	3m	198
+水上町児童館	0zsau14p2d	3h	16b
+水上町第一保育園	0zyd614nla	49	16b
+水上町第三保育園	1034p14usq	49	16b
+水上町第二保育園	100b814pib	49	16b
+水上眼科	0wslq0zzyp	4v	r0
+水上眼科耳鼻咽喉科	0w2o810pkk	4x	rr
+水上眼鏡店	0xd5s13s40	4y	kq
+水上石器時代住居跡	0zzs414oky	57	16b
+水上石油	0wcws0qpft	2e	of
+水上神社	0wtlx113ed	40	m6
+水上神社	139qj177zg	40	k8
+水上神社	167ky17ctv	40	164
+ロイヤルプラザ水上 管理組合法人	0zxtz14nop	36	16b
+水上簡易郵便局	0wtmx113om	5d	m6
+水上簡易郵便局	10i4g135ud	5d	t4
+水上米穀店	0vtu30vis5	5i	2r
+水上紙器工業所	0w2m610mf6	3d	ro
+水上自動車工業	0yblg1603j	59	bw
+水上自動車工業所	0xm2q16l47	59	uz
+水上自動車整備工場	0su300mq4b	59	13f
+水上自動車興業	0xtlz15uvt	59	v1
+水上自転車店	12qq118lrm	52	hr
+水上花壇	0ww6h0srty	57	1er
+味噌醸造元 水上芳一商店	0ziwl10pm4	1m	iv
+水上荘	0xpkk148vu	1s	l6
+水上藤原郵便局	1031z14u0v	5d	16b
+水上製作所	0vjsm0x4z3	47	ev
+水上製作所	0vk9o0x43g	47	ev
+水上製作所	0w65d0xrq5	1k	12
+水上製本所	0y43s15rct	3d	cd
+水上観音寺	0tsk40n29p	40	12b
+八戸警察署 水上警備派出所	180mi1a57n	58	1bh
+水上警察署佐野港交番	0uxf10wur7	58	fg
+水上警察署泉州警備派出所	0v3l40x08r	58	fi
+水上警察署空港島交番	0uyhy0wov0	58	fg
+水上警察隊 高島分注所	0wrwh0ybtf	58	xy
+水上谷口	0zq4q10l33	31	iw
+水上谷川温泉旅館たにがわ	0xkq816abw	1t	v3
+水上谷生活改善センター	0vvpx0q0n6	4b	om
+水上豆腐工房	0zw8o14op8	1d	16b
+水上農村公園	15kcr1815p	3g	165
+水上進法律事務所	134pg17lsw	3d	k1
+水上遊園地	0y38d12sc8	3g	198
+水上郵便局	0qcsd0njso	5d	yo
+水上郵便局	0wcq20qpfq	5d	of
+水上郵便局	0x2gu179r9	5d	9m
+水上郵便局	0zxy214nrr	5d	16b
+水上酒本店	0xp1p16ep6	5f	u7
+水上鉄工	1etnr1fhe3	3d	72
+水上開花堂	0zkve10rhq	7	iv
+水上集会所	0wx1p14xub	3h	106
+水上電機哲西	0w1t40slzp	3y	mz
+水上電機製作所	0vk9j0xf1r	3d	ft
+上野恩賜公園	0xo9a16dql	3m	u7	水上音楽堂
+上野恩賜公園野外ステージ	0xo6c16dip	3i	u7	水上音楽堂
+水上音楽堂前	0xo5n16dis	31	u7
+ピッコロ水上飛行場	0yau617o8b	3b	184
+水上食品	0wofq1074k	3d	r2
+水上食堂	0sjbh0lkwh	8	1y
+水上食堂	0vn14119kr	8	sp
+水上養蜂場	0xigu13zag	4a	l9
+水上駅	0zyoh14nn5	31	16b
+水上駅 SL回転台	0zytx14npb	3g	16b
+水上駅前簡易郵便局	0zyom14nm9	5d	16b
+水上駅転車台広場	0zytv14not	3b	16b
+水上駅顔はめ	0zyna14nma	2j	16b
+水上高原ゴルフコース	104rg14vxf	2l	16b
+水上高原ホテル200	104kb14vy4	1v	16b
+水上鮮魚店	0s3g00ln4m	5i	2c
+水上鳥居箱根神社	0wjju14slg	3o	119
+水上鳥居箱根神社	0wl3r14rzk	3o	119
+水下	0vnke14sit	31	1cq
+水下青果店	11gxb16pxg	5i	147
+スナック水中	0xlz715om4	1l	ua
+水中カメラのアンサー	0xmld167vj	3y	um
+水中ドローンスクール熊本校 事務局( ベルポート宇土)	0rckl0mwfu	2s	yr
+水中のしだれ桜	0zp8p13cd2	57	1b3
+滝ノ水中央公園	0wbw010dpp	3g	rj
+滝ノ水中央北公園	0wc5d10dw0	3g	rj
+滝ノ水中学校	0wc3w10dxv	3a	rj
+勝浦マリンパーク水中展望塔	0wfnb17h39	57	94
+水中展望船	1dxqp185qv	57	7u
+水中展望船ニューしゃこたん号	1dxrc185r8	57	7u
+水中山浄清院 栖岸寺	0x9cj0ue1k	40	1f8
+水中書店	0xnqr15xhg	4k	uy
+水中楽園Aquarium	0wnms14kbz	4o	1co
+水中楽園Aquarium 御殿場高原時之栖	0wnn514kbm	4o	1co
+水中環境実験施設	0ykdj170y1	3d	17b
+スナック 水中花	12b4814nvu	1l	td
+水中花	0wikh108h6	7	r5
+水中花	0xasd0wl0n	3i	1l
+水中花	0xlw016b91	7	u6
+水中観光船乗り場	0db8q0gftn	3b	xe
+水中貴金属工業	0xi15167yw	4a	v7
+水中開発	0uzo00ttc9	2y	n4
+水丸山	0uw6b0r3tu	45	pj
+水主	0vt140xsi9	31	1h
+水主ケ池	0w96s10bw7	46	rj
+水主交流センター	0uhr90unqi	4c	1do
+水主公会堂	0vt1h0xsc6	4b	1h
+水主北垣内第1幼児公園	0vt050xsgr	3g	1h
+水主団地	0vt3g0xsbt	31	1h
+水主団地6棟の公園	0vt7i0xs7j	3g	1h
+水主川鮮魚店	0uft10qvrn	5i	p0
+水主枇杷庄墓地	0vsre0xsiu	3s	1h
+水主池公園	0w95o10bwe	3g	rj
+水主町	0whmb107d1	31	r6
+水主町1丁目	0wzrk0zwyp	31	lx
+水主町の民家と三賢堂	13dig1951j	57	hq
+水主町公園	0whwa107a3	3g	r7
+カトリック水主町教会	0ro2c0lcb8	4e	18m
+水主町東公園	0whw3107e5	3g	r5
+水主神社	0uhiu0unb4	40	1do
+水主神社	0vtbh0xs6g	40	1h
+水主神社 二の鳥居	0vtat0xs6u	4e	1h
+水主神社社務所	0uhjf0unbg	40	1do
+水乃	0wiv2108r7	3	rf
+水乃	1devt19rlo	7	6a
+水乃や	0xrvq16bjo	12	u5
+水乃月	0y84815l8x	1k	c4
+水乃江	0x7e1163v0	1a	10t
+水乃江ふくちいん店	0vgi50xxtj	7	gb
+水乃波	0vvnr0zgm2	1o	r
+水乃音	0tkjk0rglt	7	qs
+レンタサイクル 水久	0upot156ml	2n	un
+年間民宿 水久	0upp1156mn	3z	un
+水久保	0y3bp15m8h	31	cd
+水久保公園	0xs5d166un	3g	uv
+水久保公園	0xuqw1614k	2n	cl
+水久保城跡	1177t15dwo	3m	14d
+水久保東	0yqbb17hnw	31	182
+水久保甚作翁之像	0p52z0nqay	3m	im
+水久保稲荷神社	0y2pe15m3k	40	cd
+水久保第1公園	0y34k15m7l	3g	cd
+水久保第2公園	0y35v15m0l	3g	cd
+水久保第3公園	0y2xw15m3f	3g	cd
+水久保第4公園	0y2tw15m7f	3g	cd
+水久保第5公園	0y2p115lzw	3g	cd
+水久保第6公園	0y3c015maz	3g	cd
+水久保第7公園	0y3ez15mea	3g	cd
+水久保自治会館	0y3cj15mam	4b	cd
+水久商店	0wcop10tlv	5i	sq
+生きた水久留里 酒ミュージアム	0ws7017141	5i	9e
+水之上保育園	0om3m0mzis	49	1fo
+水之上小学校	0om170mz8l	43	1fo
+水之上郵便局	0olxm0mz88	5d	1fo
+水之元オートキャンプ場	0x7gn14ojb	2f	lc
+水之元オートキャンプ場	0xkk916ai6	25	v3
+水之元キャンプ場	0x7ha14oie	25	lc
+水之元キャンプ場	0x7sq14ord	25	lc
+水之助	0w6hw14lt0	7	1cd
+水之尾	0woxw150ju	31	105
+水之尾公民館	0wp0g1505p	3h	105
+水之尾口	0wowy150rk	31	105
+水之尾毘沙門天	0wodh14zsc	3g	105
+山梨北杜市_水之山・藝術之境	0xt9v13hm1	4c	ks
+水之手公民館	0p52b0njkc	3h	1g0
+水之手診療所	0vf6o0tv2k	2h	mv
+水之手門跡	0wxcq0zm3n	57	lr
+水之江	0xm670w7cc	31	x
+水之江クリニック	0trdd0n8n2	2h	12a
+水之江商店	0pshu0n6n8	5i	i2
+水之江歯科医院	0t2090oixl	4n	dw
+水之頭公園	0x50d15npz	3g	11a
+水九印刷	0w40s0znrn	3d	6
+和歌山 水了軒	0ui4v0wk57	l	au
+水五則の碑	0xs5k16mbu	3m	vf
+ヘアーサロン水井	14dyi1aby3	50	ht
+水井	0ylkg0yp2m	47	11l
+水井クリニック	0xt9a16kex	2h	vf
+いはし水井 この下ニあり	0vw4m0xngl	3m	1c
+水井内科医院	0xp1m16xw9	2h	a6
+水井山	0wct30xy18	45	xh
+水井山山頂	0wcsx0xy11	45	xh
+心 水井川改修町道改良記念	0x97u0vedz	3m	3l
+お茶の水井戸	0xg5r174wm	57	96
+水井橋	0tt0a0v488	4m	qb
+水井歯科医院	0vbhf0xc8o	4n	ei
+水井装備	0xssf15g3v	3d	v5
+水交ビル	0vjrl0x6st	3n	ep
+「水交園」「森きちオートキャンプ場」	0xw0u11en0	25	1ag
+神田警察署お茶の水交番	0xnex16cxv	58	u6
+緑警察署滝ノ水交番	0wbsx10dox	58	rj
+水交神社	0uirt0qxhm	40	p0
+水交神社の鳥居	0xl74168jx	57	v2
+水交舎	0x5850rzhd	1b	oj
+水交苑	17hn61846j	3c	15w
+水交苑ケアハウス樹海の里	17hm7184iy	3c	15w
+水交苑特別養護老人ホーム 山館苑	17dic1848o	3c	15w
+水交館	0ujak0qqai	4c	pk
+ゲストハウス水仙	0t3fm0tctg	1y	1el
+ビジネスホテル水仙	0sw990ql6u	1v	qj
+マイルストーン「水仙」	0wlgg16728	3m	110
+レストランユアーズ水仙	0ye7y0yu0q	7	11r
+七つの水仙	0xjui162yj	1f	tz
+中華料理 水仙	0yp48168za	12	17j
+水仙	0tmfv0rbwo	1e	qs
+水仙	0uqd00uaww	7	1dt
+水仙	0uxyw0vwab	1b	33
+水仙	0ve4r0w4uf	5j	30
+水仙	0vge30x647	7	et
+水仙	0wjw410722	1a	rk
+水仙	0x07515v5z	7	10l
+水仙	0x2ji0yy90	7	xx
+水仙	0x9361721w	7	9m
+水仙	0xjja15x5r	12	vh
+水仙	14inv19ah8	1k	nh
+水仙	1aogv18hx5	7	4h
+珈琲館七つの水仙	0x4ux0zxx4	1b	lx
+臘梅・水仙	0xu2w156yb	57	vl
+梅と水仙の丘	0uxtd0x65e	3g	e1
+水仙の丘	0uzdz0vtm7	3g	33
+水仙の館	0y8yz0y7rl	1o	11r
+ぼっこうそば水仙亭一番街店	0vfl20ttyp	0	mv
+ぼっこうそば水仙亭並木町店	0vbcs0tvj9	0	mw
+ぼっこうそば水仙亭国分寺店	0vfni0tk1s	0	n8
+ぼっこうそば水仙亭本店	0vi390tsrc	0	mv
+水仙公園	0qzph0kx7t	3g	190
+長崎 野母崎 水仙公園	0s8sl0ktuc	3g	18j
+慈生会 水仙園	0y16n0ysji	3c	11u
+水仙園	0xisl16349	12	tz
+水仙小山店	0xhf31690e	1o	u8
+水仙月	0vfkp0y4ct	1a	gb
+水仙橋	0wuec1526e	4m	101
+水仙橋	0zdk314ch9	4m	16s
+水仙理容美容室	0x6ba0rv3r	50	oj
+水仙畑	0y94w0y7lq	3g	11r
+水仙群生地	0une00t09x	3g	1dg
+水仙花	0vf1i0tuew	1k	mv
+越前岬保養所「水仙荘」	0y94h0y82h	3z	11r
+水仙薬局	0yiuy0yx6s	54	11p
+とみやま水仙遊歩道	0wdm416ksk	45	9c
+をくづれ水仙郷	0wf9316nob	3b	ad
+亘理葬祭会館 水仙郷	12mux18ou7	4a	h2
+をくづれ水仙郷・佐久間ダム	0wf7j16ni7	57	9c
+水仙閣	0vhl70wk7x	12	36
+水仙閣	0w1gb0xssw	12	13
+水仙閣	0w1ib0xstm	5j	13
+表参道_水仙閣	0xk1716au5	1o	v3
+表参道_水仙閣	0xkk2168za	1o	v3
+水仙閣東戸塚店	0x2o115x1l	12	10l
+水代屋そば店	0z3qg16bbo	0	vx
+水代果樹園	0xy0416r6h	5a	9z
+水代池	0ugq40vlot	46	2o
+水以潤萬象	0vjt511vt2	3m	1cv
+水仲食堂順路	1dg9619p9p	8	6a
+水任流保存会会長松平賴明顕彰碑	0urdc0u43a	3m	1dt
+水伊商店	0vhk70xxst	5i	gb
+水位標	0trus0wh7f	3m	ay
+石造の水位計	0ovfv0mnf1	3m	1gd
+水佐代獅子塚古墳	0x7z51292e	3m	1b0
+チャレンジショップ 水何時	0vleb0x99f	3h	em
+チャレンジショップ 水何時	0vlej0x99f	1a	em
+水作	0xnhl16dxl	4a	u7
+鳥取県農地・水保全課	0x80h0uiub	4c	1f8
+福島市立 水保小学校	11v5a17ryx	43	15b
+滝の水保育園	0wcds10dsw	49	rj
+箱の水保育園	0qpx10ltkc	49	yc
+水信	0xk4b16gao	7	v0
+水信パーラー	0x58u161xd	5i	10v
+水信ビル	0x5i1161sz	4b	10v
+水信フルーツパーラー	0x47h1634j	1a	10i
+水信フルーツパーラーラボ	0x4az162qr	1a	10i
+水信ブルック けいゆう病院店	0x4up162y6	1a	10v
+水信ブルック&ファクトリー	0x4ls163k7	1o	10i
+水信会飯田内科医院	0z2mt17x3v	2h	17y
+水信外商部	0x5ic1636o	4a	10t
+エコパーク水俣	0q5bh0m983	3g	yl
+水俣IC	0q61k0mcc3	2b	yl
+水俣IC	0q6h40mcir	2b	yl
+水俣さくら保育園	0q3hb0m946	49	yl
+水俣ダイビングサービスSEAHORSE	0q6ma0mb8a	2s	yl
+水俣ふたば幼稚園	0q62g0maof	49	yl
+水俣マリーナ	0q7qx0mcsc	2t	yl
+水俣みどり保育園	0q43p0m91e	49	yl
+水俣メガネ	0q6cg0mau1	4y	yl
+水俣丸島郵便局	0q6aq0m9lg	5d	yl
+水俣乗越	0z0k711vfu	45	19n
+水俣佐賀屋醸造場	0q65g0mb88	1o	yl
+水俣保健所	0q6j50maey	4c	yl
+水俣保育園	0q68b0ma82	49	yl
+水俣八幡宮(濱八幡宮)	0q6os0mao3	4e	yl
+水俣動物病院芦北分院	0qdg00mi23	3k	z2
+水俣協立病院	0q5sx0ma5b	4v	yl
+水俣古城簡易郵便局	0q5qk0mc37	5d	yl
+水俣城址	0q5yx0mbmk	57	yl
+水俣川	0q4gf0ma29	46	yl
+水俣川	0q6xj0mach	46	yl
+水俣市おおさき偕生学園	0q75y0maee	3c	yl
+水俣市ふれあいセンター~まちかど休憩所~	0q61l0madw	1a	yl
+水俣市公民館	0q6cz0mapz	3h	yl
+水俣市在宅介護支援センター水俣市立総合医療センター	0q65b0maw8	3c	yl
+水俣市在宅介護支援センター白梅荘	0q7se0mbhz	3c	yl
+水俣市基幹型在宅介護支援センターもやい館	0q6ht0mb0b	3c	yl
+水俣市役所	0q69o0mb4r	4c	yl
+水俣市役所 グリーンスポーツみなまた	0q3pr0m7tm	4c	yl
+水俣市役所 みなまた環境テクノセンター	0q6n80ma62	4c	yl
+水俣市役所久木野ふるさとセンター	0q36p0mkbv	4c	1ff
+水俣市役所文化会館	0q6j30mb3v	4c	yl
+水俣市役所水俣市こどもセンター	0q62u0mb7y	4c	yl
+水俣市役所湯の鶴温泉保健センター	0q1b30mdiu	50	yl
+水俣市役所総合体育館	0q60e0mb0g	4c	yl
+水俣市文化会館	0q6kz0mayu	3h	yl
+水俣市浄化センター	0q6vb0madp	4c	yl
+水俣市社会福祉事業団明水園	0q7nu0mb69	4v	yl
+水俣市社会福祉協議会	0q6hv0mb08	4h	yl
+水俣市立久木野小学校	0q3f10mk42	43	yl
+水俣市立図書館	0q6co0mapp	3p	yl
+水俣市立明水園	0q7o00mbfo	3c	yl
+水俣市立武道館	0q6qh0mamz	2p	yl
+水俣市立 水俣病資料館	0q5mk0m8io	51	yl
+水俣市立水俣第一中学校	0q5up0mbxf	3a	yl
+水俣市立水俣第一小学校	0q6c10mb45	43	yl
+水俣市立水俣第三中学校	0q5r60mawc	3a	yl
+水俣市立水俣第二小学校	0q63u0ma7e	43	yl
+水俣市立湯出小学校	0q1se0mdmk	43	yl
+水俣市立病院附属義肢センター	0q7qp0mbc7	3c	yl
+水俣市立総合医療センター	0q65p0max2	4v	yl
+市立袋中学校	0q3gj0m8tu	3a	yl	水俣市立袋中学校
+市立袋小学校	0q3h80m8xt	43	yl	水俣市立袋小学校
+水俣市立養護老人ホーム恵愛園	0q6x80manc	3c	yl
+水俣市 総合もやい直しセンター もやい館	0q6i70mb02	3h	yl
+水俣市老人福祉センター	0q6wm0manq	3c	yl
+水俣幼稚園	0q6620mb08	49	yl
+水俣広域公園	0q5e10m8ck	3g	yl
+水俣広域公園	0q5fz0m96d	3g	yl
+水俣 恋路カキ小屋	0q59n0m93y	4	yl
+水俣昭和郵便局	0q5y00maad	5d	yl
+水俣月浦簡易郵便局	0q4dp0m914	5d	yl
+ローソン 水俣桜井町三丁目店	0q5wf0maa1	2k	yl
+でかくっか水俣(水俣市観光戦略課)	0q6a50mb5d	1o	yl
+コスモス 水俣浜町店	0q67s0mas4	2y	yl
+水俣深川簡易郵便局	0q4430mdv1	5d	yl
+水俣深川簡易郵便局	0q4ak0mdsr	5d	yl
+水俣港船客待合所	0q4z40m8uh	33	yl
+水俣漁師市	0q6md0m9cy	4	yl
+水俣病センター相思社	0q45i0m9jl	3o	yl
+国立水俣病総合研究センター 水俣病情報センター	0q5m00m8he	51	yl
+水俣病情報センター	0q5ox0m8rc	51	yl
+水俣病慰霊の碑	0q5c10m8er	3m	yl
+水俣白浜簡易郵便局	0q6um0maq2	5d	yl
+ファミリーマート 水俣百間店	0q5bw0m9hp	2k	yl
+水俣百間簡易郵便局	0q5ik0m9rq	5d	yl
+水俣石油	0q6720maul	2e	yl
+水俣福音キリスト教会	0q4et0m9dg	40	yl
+水俣簡易裁判所	0q6610matk	56	yl
+蜂楽饅頭 水俣総本店	0q61u0mal2	1g	yl
+水俣自動車学校	0q5pq0mab6	41	yl
+水俣芦北広域クリーンセンター	0q6uo0ma96	4c	yl
+水俣芦北広域行政事務組合水俣消防署	0q6510mc73	4r	yl
+水俣芦北広域行政事務組合消防	0q67v0mc4u	4r	yl
+水俣芦北広域行政事務組合芦北消防署	0qd0e0mhot	4r	z2
+日本調剤 水俣薬局	0q66p0mawc	54	yl
+JNC 水俣製造所	0q5xe0m9tj	47	yl
+水俣警察署	0q65l0mc4y	58	yl
+水俣警察署水俣駅交番	0q5qt0ma5e	58	yl
+水俣警察署津奈木駐在所	0q7qs0mdd9	58	yn
+水俣警察署福浜駐在所	0qaul0mecn	58	yn
+水俣警察署葛渡駐在所	0q3b80mf3w	58	yl
+水俣警察署袋駐在所	0q3eb0m93n	58	yl
+水俣郵便局	0pr2b0lum4	5d	1gb
+水俣郵便局	0q66z0mal7	5d	yl
+水俣郵便局	0y76515dhk	5d	d8
+水俣郵便局郵便	0q66x0mal5	3v	yl
+水俣陣内郵便局	0q6750mb4p	5d	yl
+水俣青年会議所	0q6540mapz	4c	yl
+熊本県立水俣高等学校	0q6ju0mana	5m	yl	水俣高等学校
+水倉組	121wh14i6k	4b	te
+水倉組工事事務所	1237614ifw	3d	te
+水倉組 工事部	11zim14l5s	3d	te
+つりぼり水元	0zcm415lue	2p	16u
+オレンジカデン水元	0xtss16k0x	3y	vf
+グリーンテラス水元	0xty016l6j	28	vf
+グリーンパーク水元	0xttq16ktp	57	vf
+ココファン水元	0xu5g16ker	3c	vf
+セレモニーセンター水元	0xtkn16k54	3d	vf
+メディカルホームまどか水元	0xthx16k25	3c	vf
+地域包括支援センター水元	0xtma16knb	4c	vf
+水元	0x9cd15z6u	47	10w
+水元2丁目ミニ倉庫	0xu8816k99	2n	vf
+水元3丁目	0xtrh16kq5	5k	vf
+水元5丁目	0xudv16khg	5k	vf
+水元アサヒ薬局	0xtn416kxf	54	vf
+水元いりや広場	0xu9316kco	3g	vf
+水元かわせみの里	0xupn16kid	3g	vf
+水元 グリーンハイツ 2	1bymv1933u	37	5e
+水元さくら堤	0xty816l43	3g	vf
+水元スポーツセンター公園	0xtng16k8h	3g	vf
+水元セツルメント診療所	0xtnw16kv5	2h	vf
+水元そよかぜ園	0xubp16kon	31	vf
+ペピカ水元どうぶつ病院	0xto516kry	3k	vf
+水元ひかり整骨院	0xtwq16kia	4f	vf
+水元ベニヤ	0xuag16jw6	4a	vf
+水元 マンション	1byh3192ui	37	5e
+水元ライフチャンスセンター	0xu5j16k5y	2j	vf
+水元三丁目	0xtmm16km3	31	vf
+水元下手自治会館	0xu1516l0w	3h	vf
+水元中央公園	0xtp716kdw	3g	vf
+水元中学校	0xtrs16kvk	31	vf
+水元二丁目	0xtzm16k36	31	vf
+水元五丁目	0xuhy16kfr	31	vf
+水元五丁目バス停	0xuic16kf7	31	vf
+水元体育館	0xtqf16kb0	2s	vf
+水元保健センター	0xti116kzm	2h	vf
+あおぞら水元保育園	0xtre16jzd	49	vf
+水元保育園	0xtn716kvi	49	vf
+水元保育園	18hsm17psp	49	1c8
+水元八千代幼稚園	0xu7t16jf9	49	vf
+ASA水元公園	0xtnu16kep	4i	vf
+ファミリーケア水元公園	0xtoc16kv3	3c	vf
+ルネサンス水元公園	0xtde16lj4	57	vf
+桜土手(水元公園)	0xtfp16m5c	31	vf
+水元公園	0xt7216kz5	3g	vf
+水元公園	0xtkr16kz4	31	vf
+水元公園	0xu7116lk0	3g	bs
+水元公園	0xune16l8o	3g	vf
+水元公園グリーンテラス	0xty116l6i	1p	vf
+水元公園 グリーンプラザ	0xuso16lab	3g	bs
+水元公園 さくら広場	0xurq16kgd	3g	vf
+水元公園サービスセンター	0xu3b16l4i	3g	vf
+水元公園 ともしびの郷	0xtl516ljq	4c	vf
+水元公園 ドックラン	0xuga16l5b	3g	vf
+水元公園バス停	0xtr916ktq	31	vf
+水元公園 バーベキュー広場売店	0xuj116l3i	25	vf
+水元公園中央広場	0xuha16l9b	3g	vf
+水元公園内溜	0xtop16kzv	31	vf
+水元公園・噴水広場	0xtxh16l3r	31	vf
+水元公園小合内溜	0xtu316l3g	46	vf
+水元公園 少年キャンプ場	0xuqq16kxz	25	vf
+水元公園水生植物園	0xusr16lc1	3g	bs
+水元公園涼亭	0xu4g16l68	7	vf
+水元公園第一駐車場	0xubp16l3p	5k	vf
+水元公園 第四駐車場	0xtme16lqy	5k	vf
+水元公園駐車場	0xu1m16l5q	5k	vf
+水元包装	0xtxn16k5x	5i	vf
+水元医院	0xu5h16krr	2h	vf
+水元商店	0xye316esr	4a	d4
+水元四丁目	0xtz516ktz	31	vf
+ローソン 水元四丁目店	0xu2116kst	2n	vf
+水元団地	1byjj192uv	31	5e
+水元団地中央	1bysp192t0	31	5e
+葛飾区立 水元図書館	0xthy16kzo	3p	vf
+水元園	0xupe16jdn	3c	vf
+水元大橋	0xtwb16l7e	4m	vf
+水元大橋・噴水広場	0xtug16l1t	31	vf
+水元学び交流館	0xtk416k2q	3h	vf
+水元小合上町町会会館	0xu8h16kxn	3h	vf
+水元小学校	0xu7v16kre	31	vf
+水元小学校旧校舎	0xu5f16kqa	57	vf
+水元屋食堂	0xv1416d0i	8	vj
+水元工務店	0yhon0ysdv	3d	11r
+水元幼稚園	0xtum16k6t	49	vf
+水元建設	1f1pp1f7q4	4a	4q
+水元接骨院	0y8q21609t	50	bt
+水元接骨院	0y9a2160cg	4f	bt
+水元敬老館	0xu7v16kgb	3c	vf
+水元整形外科クリニック	0xucj16k9g	2h	vf
+水元橋	0xgct15ic8	4m	u3
+水元歯科	0xu9c16kq9	4n	vf
+水元温水プール	0xtrd16kb8	34	vf
+水元湯	1byks192u6	50	5e
+水元特別支援学校前	0xtt716jxg	31	vf
+水元猿町	0xugp16kb5	3b	vf
+水元町会館	1bymc19337	3o	5e
+水元社会教育館いこいの家	0xu7s16k7p	3c	vf
+水元神社	0xuac16k5w	4e	vf
+水元神社	1064e16woo	40	vs
+水元神社前	0xu9k16k75	31	vf
+水元総合スポーツセンター	0xtre16k7u	31	vf
+水元総合スポーツセンター入口	0xtpa16kgb	31	vf
+水元総合スポーツセンター多目的広場	0xtpb16keg	2s	vf
+水元総合スポーツセンター(東武バス)	0xts116kae	3b	vf
+水元耳鼻咽喉科外科クリニック	0xtat16kg2	3l	vf
+水元菓子店	0rhzp0l3sz	5i	18t
+水元調剤薬局	0xsyu16loa	54	vf
+拳正道 水元道場	0xtlq16lnm	3r	vf
+水元郵便局	18hq317phf	5d	1c8
+水元飯塚公園	0xtpi16jpi	3g	vf
+水元飯塚公園前	0xtqd16jqk	31	vf
+五所川原警察署 水元駐在所	18hmy17q0n	58	1c8
+水先教育研究棟	0vjpk0wro1	4b	3a
+水光会 呼子中央クリニック	0t0ij0l7eo	2h	1y
+水光会 特別養護老人ホームしらぬい荘	0r2bh0myf0	3c	ye
+溝上薬局 水光会病院前店	0thqh0mhx4	54	13e
+水光会総合リハ・フィットネスセンター	0thr30mhxv	3u	13e
+おもちゃの水光園	0wvk3102dq	27	r0
+たかむろ水光園	15hct1aah8	3z	o7
+たかむろ水光園	15hcx1aae8	1v	o7
+オベリベリ温泉 水光園	1d5481druz	4s	5n
+シャレー水光園	0seqq0nmue	1v	do
+水光社	0vjsj0x230	3d	2v
+水光社	0xq091699t	4k	vi
+生活協同組合くまもと水光社本店	0q6520mal8	2j	yl
+水光社生活協同組合	0q7wl0memt	5i	yn
+水光社生活協同組合本店	0q62d0maf4	1o	yl
+水光苑軽費老人ホーム	0u9130v7xl	3c	pz
+水児供養宮	0v9uf0x6v7	40	e6
+五関の水入	0y0e31602s	31	bk
+水入クリニック	0uvuz0qqqc	4v	pd
+水入公園	137qz18zo8	3g	hd
+水入医院	0uut80qhtx	2h	p8
+水入歯科医院	0uud70qpmj	4n	p7
+水入皮膚科クリニック	0uzv90qq68	2h	pb
+お茶の水公園	0xnhw16d66	3g	ul
+天子の水公園	0q4ei0n8si	3g	z8
+天子の水公園	0q8ye0n9zz	3g	xz
+本町田くじら山湧き水公園	0xc9s15ot7	3g	v6
+滝の水公園	0wcev10dw8	31	rj
+滝ノ水公園南	0wcgs10dw7	3g	rj
+水公舎	0utgn0qlph	2i	pe
+かもめの水兵さんの歌碑	0x3t91647q	3m	10i
+フランス水兵戦死者の慰霊碑	0txa00nhzr	3m	j9
+水内ゴム	0vgx20tzmm	3d	mu
+水内ダム	0zirx12oeh	46	1at
+水内口	0v6v70qgf1	31	p8
+水内外科内科医院	0z0d014nze	3l	178
+水内屋豆腐店	0xo0j16gxc	5i	ub
+水内川井バス停	0v6jp0qftx	31	p8
+水内川漁業協同組合	0v1we0qb0t	3k	p8
+水内庵	0xkvw16b5n	7	v3
+水内庵	0xl4n16a3p	7	v3
+水内庵	0xsq215yqb	7	vc
+水内庵	0xyi915tyo	7	bq
+水内惣社日吉大神社	0znqj12zvz	4e	1at
+水内歯科医院	0uurs0qqt2	4n	p9
+水内獣医科病院	0vdmt0tu0o	3k	mv
+水内総社日吉大神社	0zns412zvp	40	1at
+水内郵便局	0v21k0qbf5	5d	p8
+水内陽子カイロプラクティックオフィース	0vfz90tutn	4f	mv
+水円	0dq740gldk	1f	xc
+みやぎ水再生センター	0xrz116bum	4c	u5
+横浜市栄第1水再生センター	0wxvy15wdy	4c	10n
+みやぎ水再生センター前	0xs1h16c5g	31	vj
+水冷冷 Sui ren ren	0xmm51697e	1e	um
+水処理シンワ	0vnf20xj1v	47	f3
+水処理センター	0ylra16bsc	4b	17j
+水処理センター屋上テニスコート	0t50i0m3zf	3g	13c
+水処理センター屋上緑地	0xhne16bdu	3g	u8
+水処理室	11hl816pa6	4b	147
+水処理施設	0s29v0maq2	4b	130
+水処理棟	1bv7q1bxpw	47	5z
+水処稀荘	0skh50nfu6	1s	do
+水出	0ui530tcqu	31	1dg
+水出しコーヒー あんご	0vj8j0wmm4	2c	3b
+水出しコーヒーダッチ	0uuxv0z6px	1b	8
+水出しコーヒー 珈琲房 きた家	0w02t0xs1f	1b	13
+水出し珈琲 ほたる	0yaqo157yd	1b	bp
+水出し珈琲 夢や	0xl1c162cs	1b	tz
+水出工務店	0x59l15n35	3d	11a
+水出運動公園	0uibc0tcxb	3g	1dg
+コーポ水分	1383j18vcp	37	h4
+水分	0sdsr0r2ac	31	qn
+水分	0uzrs0xi92	31	dz
+水分	0yz6h14pw5	1b	178
+水分PA (上り)	0se8c0o3v3	2m	dg
+水分PA(上り) IC	0sebz0o42k	2b	dg
+水分PA (下り)	0se8v0o3ra	2m	dg
+水分PA(下り) IC	0se6k0o3jz	2b	dg
+水分かれ公園	0wh0v0wb27	3g	2h
+水分かれ資料館	0wgzr0wayt	51	2h
+水分パーキングエリア	0se8l0o3tm	32	dg
+水分ゆるトラ広場	15xtb198qm	2p	o2
+水分れ公園	0wh1b0wazv	3g	2h
+水分れ茶屋	0wh0z0waza	3n	2h
+水分れ茶屋 by Amhara Coffee Stand.	0wh0x0wazb	1b	2h
+水分れ資料館	0wgzo0wayt	51	2h
+水分峠	0sec80o7jy	57	ds
+水分峡	0uvvr0qtxl	3g	pd
+水分峡森林公園	0uvpw0qtwv	3g	pd
+水分峡森林公園	0vh2j0rlar	3g	ox
+水分峡森林公園キャンプ場	0uvvo0qu7w	2f	pd
+水分桜	0v0on0y8dd	3g	gc
+水分橋	0wlvo10am0	4m	rd
+水分橋	0wm2x10acc	4m	r8
+水分橋	0wmbr10ala	31	r8
+水分橋東緑地	0wm8710atq	3g	s0
+お茶の水分水路 碑	0xnkk16cg8	57	u6
+水分石	0w7zg0xov2	57	16
+水分石	0xpwm16blm	57	ul
+水分神社	0rhtj0luhh	40	191
+水分神社	0sb6g0oznu	40	dk
+水分神社	0ubpl0ybpz	40	fz
+水分神社	0uq4o0u1fd	40	1dt
+水分神社	0uuh30xz16	40	g5
+水分神社	0uuoj0xydt	40	g5
+水分神社	0uvv80qtzs	40	pd
+水分神社	0v8x00xaso	3m	fa
+水分神社	0vg6p0pdru	40	oo
+水分神社	0w22a10neu	40	ro
+水分神社	0wib60y2e2	4e	xh
+水分神社	0wo6f16pz0	40	9j
+水分神社	0yjh30yep4	40	11r
+水分神社	12sy818m1v	40	hr
+水分神社	1381j18d2b	40	h7
+水分神社	15z1e196fn	4e	o2
+水分神社	17h2w17ys7	40	15w
+水分神社公衆トイレ	1019q107aj	2x	iz
+水分神社口	0uzk80xibq	3b	dz
+水分神社口	0uzt40xi49	31	dz
+水分神社(小橡)	0ubq10ybop	40	fz
+水分神社 鳥居	12kja17tb1	40	hw
+水分神社鳥居	0uvv60qtzl	4e	pd
+水分簡易郵便局	0v03u0xhk2	5d	dz
+水分谷橋	0vn990wtvo	4m	3j
+水分農産	15y80198v3	5i	o2
+うなぎの水切場	0y0tv16rx8	57	9w
+水判土	0y2qv15zv4	31	bi
+水判土公園(ちびっこ広場)	0y31f15zm1	3g	bn
+水判土橋	0y2q615zra	4m	bn
+水判土自治会館	0y2qb15zum	3h	bn
+水別	0wkbl11f6p	31	sq
+水分れ公園	0wh1b0wazv	3g	2h	水別れ公園
+水別広場	0wklo11fiw	31	sq
+水別橋	0zdoi12ric	4m	19d
+水利実験室	0x6yo0s0gc	3t	oj
+水利工材	0x2g80rzah	3d	oj
+水利組合集会所	0vhha0xtgh	3h	gb
+水刺床	0wzt715q09	14	11d
+水刺弓 SURAKUNG スラクン	0vfid0xa70	1o	eh
+水刺齋	0xk8w168bl	14	v2
+水刺齋	0xmfh1688s	14	v2
+水刺間	0xm3316d0p	14	u6
+水刺間	13b2218sxs	5j	hk
+水刺間	13c6817nrc	14	jx
+水刺間	13cny17o88	14	jx
+水刺間(スラッカン)	0w5uq0wd48	14	2i
+韓国厨房 水剌間	0vila0x7ky	14	ee
+あたりや 水前寺	0rfie0n08d	7	yp
+エステートピア水前寺	0qqe90md52	57	y0
+グリーンリッチホテル水前寺	0reqe0n0aq	1v	yp
+ココファン水前寺	0reoe0n0ci	3c	yp
+水前寺	0rfdu0n0bu	57	yp
+水前寺	167um19cq0	1k	o0
+水前寺 JAZZ酒場かっぱ	0rfe80n0aw	1j	yp
+さぬき水前寺うどん	0rezp0n049	1	yp
+水前寺ギャラリー茶寮松柏	0reza0n064	1c	yp
+水前寺こころのクリニック	0rfdi0n0ba	2h	yp
+水前寺コンフォートホテル	0rexj0mzzu	1v	yp
+水前寺コンフォートホテル	0rexo0mzzj	40	yp
+水前寺ごふく薬局	0rf710n05n	54	yp
+水前寺スターレーン	0rezx0n071	2s	yp
+水前寺タイヤ商会	0rl620n3rd	59	y7
+熊本 水前寺 ダイエット&美肌&ブライダルエステサロン	0rf3p0mzsh	50	yp
+水前寺ダイニング はちの台所	0rf9i0n00c	1o	yp
+水前寺とうや病院	0rf9g0n0dp	4v	yp
+水前寺ハイボール エキチカ	0rf8h0mzri	1k	yp
+水前寺プール跡	0retx0n09l	3m	yp
+水前寺ライフクリニック	0rep70n0gf	2h	yp
+水前寺五郎八(いろは)	0revj0n05u	7	yp
+水前寺保育園	0rewd0n0fx	49	yp
+水前寺保育園	0rf020n077	49	yp
+水前寺児童公園 憩いの家	0req50n08w	3g	yp
+水前寺公園	0rezc0n0ch	57	yp
+水前寺公園	0rf4z0mxe1	3g	yp
+水前寺公園	0rfnk0myxg	3g	yp
+水前寺成趣園	0reyd0n0ba	3g	yp	水前寺公園
+熊本県 熊本市 水前寺公園	0rf260n06y	3g	yp
+水前寺公園クリニック	0reyq0n04o	2h	yp
+サンメゾン水前寺公園ゲート	0rf1r0n006	57	yp
+いれとこ水前寺公園パーキング	0repu0n0ij	5k	yp
+水前寺公園ペットクリニック	0reoa0n0dp	3k	yp
+水前寺公園停留場	0reuv0n053	3g	yp
+水前寺公園前	0ret40n048	31	yp
+水前寺公園前バス停	0rer40n09w	31	yp
+水前寺公園前交差点	0reyw0mzyu	3g	yp
+水前寺公園前県立図書館入口	0reru0n097	31	yp
+水前寺公園前・県立図書館入口 バス停	0reqw0n0aq	31	yp
+太陽堂薬局 水前寺公園店	0rep70n0ge	54	yp
+水前寺公園駅	0reuy0n056	3b	yp
+水前寺共済会館グレーシア	0rf3e0n02k	1v	yp
+水前寺内科循環器科	0rff60n0j5	2h	yp
+水前寺北口	0rfgh0mzwq	31	yp
+水前寺大腸肛門科医院	0rfel0n02q	2h	yp
+YMCA水前寺幼稚園	0ref00n04q	49	yp
+Ymca 水前寺幼稚園	0rdy50myup	49	yp
+Ymca 水前寺幼稚園	0rf5d0mzm0	49	yp
+もみまる水前寺店《もみほぐし&整体》	0rft60n0ds	4f	yp
+水前寺成趣園	0reyd0n0ba	3g	yp
+水前寺成趣園	0rfnk0myxg	3g	yp
+熊本 水前寺成趣園	0t4nc0mbf9	3g	138
+水前寺成趣園能楽殿	0rev20n08w	3i	yp
+熊本銀行 水前寺支店	0rf150mzw7	5g	yp
+肥後銀行 水前寺支店	0rf1c0mzuu	5g	yp
+水前寺時雨	0retj0n060	3	yp
+水前寺江津湖公園	0rd4n0n1xl	3g	ys
+水前寺江津湖公園	0reh30n0ff	3g	yp
+水前寺江津湖公園	0ret20n0ax	3g	yp
+水前寺江津湖公園サービスセンター	0rd8a0n1zs	4b	ys
+水前寺江津湖公園(上江津地区)	0re4m0n0lx	3g	ys
+水前寺江津湖公園水前寺地区	0rest0n08y	3g	yp
+水前寺江津湖公園 自然観察園	0rd1w0n1t1	3g	y9
+水前寺江津湖広木公園	0rd5m0n1y2	3g	ys
+水前寺温泉佳松園	0rf8j0n0wt	1v	yp
+水前寺皮フ科医院	0rfdd0n0be	2h	yp
+水前寺競技場	0rf8c0n0rf	2s	yp
+熊本市水前寺競技場	0rf770n0tf	2r	yp	水前寺競技場
+水前寺競輪場通り 祭	0rfer0n0ge	1k	yp
+パストラルハイム水前寺管理室	0rfgo0n01q	3d	yp
+水前寺羅生門	0resz0n0cp	7	yp
+水前寺耳鼻咽喉科クリニック	0rfjv0n04o	2h	yp
+水前寺胃腸科外科	0rfcg0n042	2h	yp
+水前寺脳神経外科	0rfkp0n05u	2h	yp
+水前寺運動公園	0rf810n0qf	3g	yp
+水前寺野球場	0rf7v0n0n3	2s	yp
+水前寺食堂	0rer50n0cq	8	yp
+水前寺香味堂(すいぜんじスパイスどう)	0reyu0n05o	17	yp
+アーバンパレス水前寺駅前	0rf9m0n01i	57	yp
+水前寺駅前	0rfdl0mzzi	31	yp
+水前寺駅前不動産	0reuo0n06o	3d	yp
+水前寺駅前郵便局	0rfdy0mzye	5d	yp
+ゆめマート水前寺駅店	0rfe10mzx1	2u	yp
+ピザポケット 水前寺駅店	0rffh0mzy9	4h	yp
+水前寺駅通り	0rf400mzqv	31	yp
+豚平 水前寺駅通り店	0rfkf0n049	n	yp
+水前寺駐車場	0rf1p0n06p	5k	yp
+水前寺 高橋刃物店	0rf3a0n11q	4a	yp
+水前寺鳥居前	0rezp0n03b	31	yp
+水前神社	10hnr129p8	3o	tn
+磯谷川第二(水力)変電所	1b4xh18s6x	47	4h
+水力機電工事 東北支社	10y0v14ng7	4b	tv
+水力発電事業発祥之地	0w68b0xu89	57	18
+水力発電企業発祥之地	0w6870xu8a	3m	18
+黒部川電力 水力発電所機器展示	10axe12a2c	57	tn
+水力発電用ダム跡	0owj50moi5	57	1gd
+水力発電発祥之地	135i318o1f	57	h7
+水功之碑	0sii30m0o6	3m	1w
+水加美	0vhh60xbn9	5j	ef
+次世代 水勝	0orbs0mke6	37	1gd
+水北会水北第一病院	0toab0mxql	4v	132
+水北保育園	0woe010lwz	49	s9
+水北児童遊園	0woge10mg7	3c	s9
+お茶の水北洲会北満病院	0pw4b0m7up	4v	1fg
+水北第一病院	0toah0mxqe	4v	132
+水匠	0sf220m1rx	7	1w
+水十水工業	0xqmt16jrr	4a	vf
+水半名物販売店漬物工場	0wxwr11dbw	5i	m0
+水協ビル	1dfe019s1k	3n	6a
+水協食堂	0x4no0wulb	8	1r
+水南保育園	0wnad10m4x	49	s9
+滝ノ水南公園	0wbov10dos	3g	rj
+水南公民館	0wn6f10m2v	3h	s9
+水南小学校	0wn8j10m2i	43	s9
+御茶の水南新ビル	0xnnd16d34	4b	ul
+水南町	0wmvs10ljg	31	s9
+縁結びの水占い	0vhwy0wk3v	3b	36
+パーラー水原	0dbl60gh8f	1b	xe
+水原	128ad156w9	31	tu
+水原	128ga157ll	21	tu
+水原	128il157b1	21	tu
+韓国家庭料理 水原	0vj0s0x95v	5j	ee
+水原オートフォーラム	1278i157ew	59	tu
+水原スイミングスクール	127v11576g	34	tu
+水原チャンスセンター	127fl157ga	2j	tu
+水原テニスコート	12706157i2	2s	tu
+水原テニスコート	1277c156pj	2s	tu
+神道神心教東北本部(水原の一心さん)	12801157bf	4e	tu
+水原の白鳥の像	0xohf16dk0	3e	u7
+ハーモニー水原ビル	0v8xo0x65d	3n	e6
+水原ビル	0w5e30xskf	4b	11
+水原下町	128if157cv	31	tu
+水原中学前	127o7157k4	31	tu
+阿賀野市立 水原中学校	127o4157fa	3a	tu
+水原中学校体育館	127mv157fl	5m	tu
+水原事務所(司法書士・土地家屋調査士・行政書士)	0w6pg0xs9x	3d	12
+水原亭	0vl1b12bfx	14	1d3
+水原仲町	128g1157l8	31	tu
+水原児童遊園	0t99k0no30	3c	13i
+水原公民館	128lp156ur	4c	tu
+水原勇気	12epq14tg9	3e	t7
+セブンイレブン水原北本町店	128pk157or	2k	tu
+水原医院	0wg620ykv5	2h	xv
+水原商工会	128i5157ax	3o	tu
+阿賀野市立 水原小学校	1285e157e4	43	tu
+水原小学校前	12869157lq	31	tu
+水原屋内体育館	12785156qm	2s	tu
+水原屋内運動場	12780156qq	2s	tu
+水原屋支店	10af2131tv	4b	t4
+水原岡山町	128401575i	31	tu
+水原川橋	11uh317svc	4m	15b
+水原川白鳥飛来地	11tqi17vzk	46	15b
+水原工務店	169ao172hg	4a	164
+セブンイレブン水原市野山店	12794157i3	28	tu
+水原房次郎 蔵美術館	0vw2c0xw0g	51	1j
+第四北越銀行 水原支店 / 水原中央支店	128ii157na	5g	tu
+水原旅館	12dz7174m0	1s	ke
+水原町立分田中学校跡	124vt155hy	57	tu
+越後府(水原県)矢倉	128dk157kt	57	tu
+水原眼科	0wf4r0yi8g	4x	xv
+水原神社	0rbej0m5wx	40	18k
+水原神社	11um217t3m	40	15b
+水原秋桜子句碑	0oqyj0mkg3	3m	1gd
+水原秋桜子 句碑「葛飾や 桃の籬も 水田べり」	0xs1916m2o	57	vf
+水原秋桜子 句碑「蝉鳴けり 泉湧くより 静かにて」	0x4dx0xvhb	57	11n
+水原秋桜子 墓所	0xqd516axq	57	vi
+水原秋桜子文学碑	0xys716g0l	57	d4
+水原秋桜子碑	0zmpy13ug1	57	172
+水原第一橋	0t9140nnno	4m	13i
+水原組	0vlui0xabe	3d	em
+水原総合体育館	12828157gd	2s	tu
+水原美術館	0vw1l0xw0l	5k	1j
+水原自動車学校	12a4e157ah	41	tu
+水原自動車学校 合宿寮	128o31576w	41	tu
+水原茶舗	0zrxi10vp8	2t	iv
+水原製麺	134od18qm1	7	h7
+水原製麺2	1686919ax8	n	o0
+水原販売店	0trgo0whem	4b	ay
+水原車輌販売	1274a156oj	59	tu
+水原運送	0veob0x3mp	3d	eq
+水原郵便局	11v2z17rs7	5d	15b
+水原郷病院	1281q1575l	4v	tu
+水原郷病院	12899156tk	4v	tu
+水原野球場	12720156sj	2s	tu
+水友	0xwym15nwe	4a	ch
+水友設備	0xpc816coy	4a	ul
+水取	0vons0xrgu	31	z
+水取センター	0x8gk0xrgd	3h	11n
+水取会館	0x8e30xrof	3h	11n
+高松城水攻め水取入れ口遺跡	0vi3n0tl66	57	mv
+水取北公園	0x8gl0xref	3g	11n
+水取南公園	0x8b00xrh8	3g	11n
+水取湊公園	0x8dr0xrma	3g	11n
+auショップ 水口	0w41g0ym0o	3y	xq
+やきとり 水口	0xhcy15qh5	p	va
+やきとり 水口	0xhyl15whi	5e	108
+やきとり水口	0xgid15xj7	p	108
+アクト水口	0w3cq0yo4p	2j	xq
+アタックマン水口	10yk4107vn	55	zo
+アヤハプラザ水口	0w2nn0ynr1	2o	xq
+アル・プラザ水口	0w3mm0ynom	2o	xq
+アレックスシネマ水口	0w3mx0ynur	4i	xq
+オーパスフィットネスクラブ水口	0w48y0yl6h	5i	xq
+カスティージョ水口	0w37z0yonh	2p	xq
+カットサロン・水口	0weio14jw3	50	1ca
+コザキメガネアルプラザ水口	0w3mf0ynmt	4y	xq
+コーポラス水口	0wh5k14ill	37	1d7
+コーポ水口	0ot8k0mlh3	4b	1gd
+サントピア水口	0w2bd0ynh7	3h	xq
+スズキアリーナ水口	0w3sh0yn27	59	xq
+タイヤガーデンビッグワン水口	1272n180we	59	144
+ハイム水口	0xkom15jav	4b	up
+ペットアミ水口	0w2sv0yn0i	3k	xq
+ペーリック水口	0vj5w0wov8	50	3a
+マツダオートザム水口	0w41v0ym04	59	xq
+水口	0vybs14an8	31	1ce
+水口	0vys114zbo	31	1cc
+水口	0x91r0veri	31	3l
+水口	0x9is168d2	4c	10a
+水口	10vzh1491x	31	t2
+水口	1259m17qua	31	15b
+水口	14iz119d6d	31	nh
+米の水口	0y5gh15rgv	5i	cd
+エネオスルート1 水口Ss	0w3mh0yn1m	2e	xq
+甲賀市 水口 あおば鍼灸接骨院・整体院(按幸堂グループ)	0w1p80ymr3	4f	xq
+カメラのキタムラ 水口・アヤハプラザ水口店	0w2pg0ynqy	3y	xq
+水口アルプラザ店	0w3mu0ynsj	1p	xq
+水口アレックスシネマ	0w3n70ynth	4i	xq
+水口インプラントセンター新宿	0xmfk167s2	4n	v2
+水口かずえとまちづくり市民こだいら	0xp7c15rdq	4h	ug
+水口ガラス	0xric161f9	4a	vc
+水口ガラス	1d72619mxq	4a	6c
+水口キリスト福音教会	0w3gs0yomd	4e	xq
+水口クリスト恵み教会	0w4gz0ynid	40	xq
+水口クリニック	0w7f30y78w	2h	xt
+水口ゴム農園	0xiuy163ny	3g	tz
+水口シティホール	0w3ei0ynw9	4a	xq
+ミスタードーナツ 水口ショップ	0w2pl0ynht	1h	xq
+水口スポーツの森	0w2ca0yn6c	3g	xq
+水口スポーツの森 テニスコート	0w2b60yn61	2s	xq
+水口スポーツの森ふれあい広場	0w2at0yn9e	3g	xq
+水口スポーツの森 プール	0w2az0yn45	2s	xq
+水口スポーツの森 管理事務所・プール	0w2b20yn3t	3w	xq
+水口スポーツの森 陸上競技場	0w2dn0yn90	2s	xq
+水口センチュリーホテル	0w3oq0ynx9	3z	xq
+水口センチュリーホテル	0w3pi0ynva	1v	xq
+水口タイヤ商会 パークウェイ桑折SS	1293s17zgr	2e	14u
+水口ビル	0w30i0ynxy	4b	xq
+水口ビル	0xomq1674h	4b	um
+マクドナルド 水口ピアゴ店	0w3tm0ylep	1p	xq
+水口ペットショップ	0w3ht0ynhk	3k	xq
+水口マンション	0xryc16b9x	37	u5
+水口モータース	0zjj20zq2y	59	zu
+水口中央公民館	0w3890yndv	3w	xq
+水口中学校	0w2ym0yn0q	31	xq
+甲賀市立水口中学校	0w2v40ymuw	3a	xq	水口中学校
+水口乗馬クラブ	0w2cn0ynmg	2s	xq
+水口亭	0wrpo109pu	l	rp
+水口企業	1c1c4198gb	4a	7i
+ローソン 水口伴中山店	0w59k0ymjm	2k	xq
+水口住宅工業団地	0w4dv0ymyd	47	xq
+水口体育館	0w2yu0ynsm	2s	xq
+水口体育館	0w3850yndj	2s	xq
+徳島大学応化b3(水口・倉科研)とb1(高柳研)	0u67i0v7lb	3t	pz
+水口児童遊園地	0vntr0wzxh	3g	2j
+水口公園	0w2y10yni9	3g	xq
+水口公園	14j2f19ddt	3g	nh
+オークガーデン水口内公園	0w2wk0yp9q	3g	xq
+水口内科クリニック	0uobf0xd9e	2h	b4
+水口内科クリニック	0vt8v0zkm5	2h	r
+水口内科クリニック	0zkqx0zmqk	3l	zu
+水口内科・皮フ科	0xjlh15ycy	2h	v4
+水口北脇郵便局	0w3o20ym1d	5d	xq
+水口区公民館	0x94v0vepp	3h	3l
+水口区本陣	0yr870yse2	4b	11h
+水口医院	0y1p9166di	2h	bm
+水口医院	0yl2510zbj	3l	ml
+auショップ 水口南	0w2sa0ynob	3y	xq
+ローソン 水口南林口店	0w33g0ymu0	2k	xq
+水口卸売市場	0w2t80ynlk	48	xq
+水口古城山頂上の桜	0w2zx0yoqp	57	xq
+水口台南口	0w4tf0yo9t	31	xq
+水口商会	0pk5w0mp0m	2e	1gc
+川根銘茶 水口園	0x23x160f3	5i	10k
+水口園	0wcw514ezv	5i	1cu
+水口園	0wda614f8p	28	1cu
+水口園芸	0w3r70ynsq	4a	xq
+水口園茶店	0wcwc14ezy	1c	1cu
+水口土建(工事事務所)	0y2iy16bw1	2y	d9
+水口地域市民センター	0w36m0yns6	3w	xq
+水口城址	0w34l0yn9r	3m	xq	水口城
+イエローハット 水口城南店	0w1za0ymc0	59	xq
+イエローハット 水口城南店	0w2og0yndf	59	xq
+水口城址	0w34l0yn9r	3m	xq
+水口城資料館	0w33q0yncc	51	xq
+水口城跡 高麗門	0w3470ynce	57	xq
+水口大橋	0w2ji0yngm	4m	xq
+水口・天王知事会館	0yr8j0ysfc	3h	11h
+HIROOPA 水口天王自治会広場	0yr970ysfj	3g	11h
+水口・天王自治会館	0yr8d0ysf6	3w	11h
+水口女子専門学校	0w3dz0yo7a	41	xq
+水口家具センター	126tv181tn	4a	144
+水口宿	0w2db0ypto	57	xq
+水口宿鵜飼本陣跡	0w2sa0yom4	57	xq
+水口寿志亭	0w2t30ynli	5i	xq
+水口寿志亭市場の店	0w2si0ynlo	5i	xq
+水口寿志亭市場の食堂	0w2sr0ynlk	8	xq
+水口寿志亭市場の食堂	0w3ki0y2yu	8	xh
+水口小学校	0w3340yo76	43	xq
+水口屋	0wy2c13sje	1s	1ci
+水口屋	0zdyr159sm	7	16u
+水口屋	0zdys159so	2k	16u
+水口屋ギャラリー 一碧楼水口屋跡	0w96h13ovs	51	1da
+水口屋呉服店	13ce217nv9	55	jx
+水口屋洋品店	0xcnw13kul	55	kx
+水口山	0sfka0ofyq	45	di
+水口岡山城址	0w3580yogt	3m	xq
+水口岡山城 西の丸跡	0w36h0yofx	57	xq
+水口岡山城跡	0w3490yojg	57	xq
+水口工務店	0w4q60xnrt	21	1a
+水口住宅工業団地	0w4dv0ymyd	47	xq	水口工業団地
+水口平和堂チャンスセンター	0w3l90ynp0	2j	xq
+水口幼稚園	0w38v0ynl5	49	xq
+甲賀市役所 水口庁舎	0w2si0yngh	4c	xq
+ジョーシン水口店キッズランド	0w46b0ylkk	3y	xq
+コメリ パワー 水口店 園芸館	0w2sp0yn2y	36	xq
+水口弥	0w5v70xs8p	28	12
+水口意匠苑	0z41z15gjc	28	16u
+水口教会	0w38j0ynkv	40	xq
+水口整体治療院	1dqrg18yn0	4f	5i
+水口整形外科	0wqte1668m	2h	110
+水口整骨院	0x9131665b	4f	10z
+水口整骨院	0ydjz0ybk2	4f	11r
+水口新聞店	1hc7i1am19	4a	59
+ドラッグユタカ水口暁店(保険調剤窓口)	0w2qt0ynue	2y	xq
+水口木材	0yei90ysxp	4a	11r
+水口本町郵便局	0w3240yo0y	5d	xq
+水口東高校	0w3dq0yolz	31	xq
+水口梱包資材	0xhgy167zp	5i	v7
+水口橋	0vycn14am0	4m	1ce
+水口橋	0wnwi165uo	4m	110
+水口歯科クリニック	0u4zc0v6hr	4n	pz
+水口歯科クリニック	0x9520uf35	4n	1f8
+水口歯科医院	0x3uu16008	4n	10j
+水口歯科医院	0xnya169kc	4n	um
+水口歯科医院	0z7t017wn3	4n	18b
+水口歯科医院	1e18b1bzn7	4n	5f
+水口歴史民俗資料館	0w2xr0yney	51	xq
+甲賀市水口図書館・水口歴史民俗資料館	0w2xt0ynet	3w	xq
+水口沢ふれあいセンター	10s5i145pc	3h	t2
+水口沢川橋	10ze314khd	4m	tv
+水口治療院	1dp5o19150	50	5i
+水口消防署 土山分署	0w0nb0yv4m	4r	xq
+水口温泉つばきの湯	0w2r20ynno	4s	xq
+水口牧場	0xfp0161d1	1k	10c
+水口産業ビル	0ot9j0mlhl	4b	1gd
+水口町在宅介護支援センター	0w2hs0yq6r	3c	xq
+水口町立碧水荘在宅介護支援センター	0w2a20yn0c	3c	xq
+水口町立老人福祉センター碧水荘	0w2a60yn0u	3c	xq
+水口町道路元標	0w2zz0ynx7	3m	xq
+水口病院	0w3570yo38	4v	xq
+水口眼科医院	0w3eb0ynx6	4x	xq
+水口石材	0xa8f168aa	47	10a
+水口石橋交番	0w35t0ynr7	58	xq
+水口石油給油所	1hcb21alvc	2e	59
+水口神社	0w2wu0ynhg	40	xq
+水口神社 鳥居	0w2vl0ynj6	4e	xq
+水口税務署	0w2sl0ynjb	3w	xq
+水口精肉店	0vyly14a0h	4a	1ce
+水口紙工	0xrp3166yy	4a	uv
+セブンイレブン 水口綾野店	0w3io0ynpd	2k	xq
+水口美容室	0veuk0u2k1	50	mx
+水口自動車	0vqj80x1hg	59	2w
+水口自動車工業	0xnd6141x8	59	l1
+水口自動車整備工場	1bv5r18xbk	59	5e
+水口薬店	0w35b148yx	2y	1cu
+水口製あん	0w31r0ynuq	47	xq
+水口製作所	0wi2514ium	47	1d7
+水口西保育園	0w3y60yng4	49	xq
+マクドナルド水口西友店	0w2q00yni1	1p	xq
+ローソン 水口西名坂店	0w3zc0ynj4	2k	xq
+スギドラッグ水口西店(保険調剤窓口)	0w4660ylf4	2y	xq
+水口西部コミセン	0w3720ynee	31	xq
+水口豆腐店	0w80h14kn5	5i	1cd
+水口農機	0vl5411w91	4a	1cv
+水口運送店	0xgi8166yo	3d	ue
+水口郵便局	0w2vg0ynb9	5d	xq
+水口郵便局郵便配達	0w2vn0ynas	3v	xq
+水口郵便局駐車場	0w2up0yn9s	5k	xq
+セブンイレブン 水口酒人店	0w3il0ylee	2k	xq
+水口酒場 情熱ホルモン	0w2od0yne7	t	xq
+水口酒造	0torj0reap	1m	qs
+水口電機	134xf17lqq	3y	k1
+水口青年会議所	0w3b80ynvt	3o	xq
+水口青果	0ziny0zp8f	5i	zu
+水口青玉堂	0zhtm105rp	2w	iu
+水口頭首工	0w25t0yprn	4b	xq
+水口食堂	0xogo16fao	8	u7
+水口駅	0w3e00yo7q	31	xq
+水口高校	0w3530yngh	5m	xq
+水口高等学校	0w35h0ynh0	5m	xq	水口高校
+水口高等学校	0w35h0ynh0	5m	xq
+水吉会館	10nu713cca	3h	sw
+水吉菓子店	128hz157fz	7	tu
+水吉調剤薬局	128471576u	54	tu
+水向地蔵	0uhda0xg5y	3e	be
+水向地蔵尊	0oisl0miys	3e	1gd
+ホームセンタージュンテンドーFc水呑	0uxyk0sovs	36	po
+水呑	0vjzd0whor	31	38
+水呑 Cafe Boneu	0uyap0sp2s	1a	po
+エネオス・水呑SS	0uyev0soqc	2e	po
+水呑カフェボヌー	0v10m0snlu	1a	po
+水呑ダム	0suby0mgag	46	13h
+水呑の頭	0qxbn0ntcs	45	i5
+水呑保育所	0uydr0sp2u	49	po
+セブンイレブン水呑半坂橋店	0v0h80smgb	2k	po
+水呑地蔵	0uscf0wwz6	31	fg
+水呑地蔵	0vdg30xk82	4b	dy
+野鳥の水呑場	0xsr3162so	3g	vc
+水呑大橋	0v04b0sn4g	4m	po
+水呑大橋	0v08a0snai	4m	po
+水呑屋	0v0v80sn4a	3	po
+水呑山	0vi780rwp4	45	ox
+水呑峠	0titn0x4ui	57	b7
+ハローズ水呑店halows	0uyrb0soxz	2u	po
+水呑池	0vlb60tin7	46	n8
+水呑王子	0tp3p0xqhp	57	b7
+水呑立正保育所	0uz2a0sohg	49	po
+とも水呑薬局	0uyrg0sp0n	54	po
+水呑薬師	0uzky0snnt	31	po
+水呑農協前	0uyr70sofn	31	po
+水呑郵便局	0uyx60sogp	5d	po
+水周りリフォーム館	0w6ha13i67	4a	1da
+水呼びの亀	0ysrn10u3i	40	mj
+水和会倉敷リハビリテーション病院	0v8e10thtc	4v	mo
+水和会水島中央病院	0v5h00tg4h	4b	mo
+水和生コン	1236t14iir	47	te
+水品堂	0v6e20vzjs	1b	33
+水品靴店	1284014vh3	4b	tb
+水哉亭	0xp1g155am	7	tw
+水哉亭(すいさいてい)	0zbtw12wuw	7	19d
+水哉園	0tcvz0nfuv	57	13p
+水戸女子高校・水商前	0z4hs17u3y	31	17y
+水啓木材	10n121815h	47	14c
+水喜	0xalv166yu	7	10b
+水喜	0xl5e16fk1	3	v0
+水喜	0xlzv16dhl	4	u0
+水喜	0xok516f6s	7	u7
+水喜屋	0vx8j0vkqr	3	2r
+水喰	0oqro0mj8f	31	1gd
+水喰公園	0oqti0mj8k	3g	1gd
+水喰土公園	0xphh15g9o	3g	v9
+水喰土堀跡	0xpgm15gad	3m	v9
+水器	0xg5216ane	1k	u8
+水器	0xie91695y	1k	u8
+水回りSOS	0y48416dio	4h	d9
+八戸市で水回りリフォームなら ジグソー	17xzb1a62x	2y	1bh
+アクアリング 水回りリフォーム館 | アクアリング	0zlkh12xxe	2y	1at
+うなぎ 水國	11ae317oof	9	15f
+麦飯石の水 国場店	0da9j0ghwq	5i	xe
+東京海洋大学 水圏科学フィールド教育研究センター 館山ステーション	0w3h916dfr	3t	ai
+愛知県環境調査センター 水圏部発生源	0wl0q109yi	4c	r8
+畑の郷 水土利館	0o8f70mk6o	51	1fj
+ギャラリー 水・土・木	0xqiy1665t	2g	vc
+和歌山大学 水土環境研究室	0ukr30wh4b	3t	au
+セルプ水土舎	0yvar14kt3	3c	16o
+水土里ネットうりゅう	1eobu1ax1i	4b	7d
+水土里ネットしのつ	1ds041a63v	3d	5u
+水土里ネットちっぷべつ	1exzv1b29i	4b	7s
+水土里ネット秋田 南事務所	15opi17wmw	4b	15u
+水土里の『お休み処』 (みどりのおやすみどころ)	0vuy30xqxs	3g	1c
+水土里の樹	0xkhs12fu3	1o	1az
+水土里ビストロフレンチ	0uuo90qo7f	x	p7
+水土里直売所	0x5pr0xurx	48	11n
+水土野	0wvc114hzi	31	1co
+水土野IC	0wv6914hw1	2b	1co
+水土野IC	0wvm514hhc	2b	1co
+水土野下	0wv0a14igh	31	1co
+水圧菅	10laz16ouv	4b	w5
+水地建設工業所	0xnay142zv	3d	l1
+水垂グリーンビレッジ公園	0vp9o12nak	3g	1cp
+グループホーム水垂の里	0vomy12mhh	3c	1cp
+水垂バス停	0vpy914kxd	31	1ct
+水垂会館	0vymv0xohc	3h	1s
+水垂公園	0vynk0xohu	3g	1s
+水垂公民館	0vp9612mwq	3h	1cp
+水垂岬灯台	1bwpq16ed1	3q	3r
+水垂町	0vyon0xomi	31	1s
+水垂鼻	10mgb10ahy	4q	zd
+アクティブ水垣	0wa700xqwv	37	14
+ハイツ水垣	0wa870xqve	37	14
+水垣マッサージ	0ypc9169bb	50	17j
+水垣児童公園	0wa9w0xqw4	3g	14
+水垣公園	0waa60xqv1	3g	14
+水垣公認会計士事務所	0xsbu16hmr	3d	vj
+水垣内山	0tba00xfyy	45	b7
+カーショップ水城	0sytt0mk48	59	12m
+カーショップ水城	0sz3m0miau	59	12m
+カードック水城	0szlz0mhq8	59	12m
+水城ヶ丘中央公園	0szzh0mibw	3g	12m
+水城コーポ	131ub18twy	37	h6
+大浴場 水城の湯	0vhw10xags	50	ew
+水城ゆめ広場	0sypo0mh2o	3g	12l
+水城らあ麺	0szji0mhvj	n	12m
+水城ラウンジ	0v1lt0snlx	1k	po
+水城ラーメン	0sz170mi2t	n	12m
+筑紫野署 水城交番	0syrz0mio7	58	12m
+水城保育園	0sxyc0mhjz	49	12m
+水城公園	0ykx315pgc	3g	d7
+行田市 水城公園管理事務所	0yktg15pj8	4c	d7
+水城出口	0t08p0mhee	2b	12l
+水城寺	0syqn0mg4k	40	12x
+水城少年スポーツ公園	0szux0mief	2s	12m
+水城屋	0xl2i162mi	7	ur
+水城幼稚園	0sywo0miv1	49	12m
+水城果樹園	0ski30mww4	3d	124
+水城橋	0szk60mhli	4m	12m
+水城漬物工房	0yssa12ivd	5i	1ab
+水城病院	0syja0mip3	2h	12m
+水城自動車	0syx00mijj	59	12m
+水城製粉	0syy90mknj	5i	12m
+水城西門跡	0sywp0mhcz	3m	12l
+水城西門跡と官道	0sywd0mhdf	57	12l
+水城跡	0syte0mhuh	57	12m
+特別史跡 水城跡	0sz0x0me17	3g	12x
+特別史跡 水城跡	0szds0mi0l	3m	12m
+ふるさと水城跡公園	0sz180mhii	3g	12l
+特別史跡 水城跡 第二広場	0szea0mi0k	5k	12m
+水城跡解説案内所	0szen0mi07	4b	12m
+水城通り	0urdg0u48f	57	1dt
+水城郵便局	0syqz0mirq	5d	12m
+史蹟 水城阯	0sz0d0mhjn	3m	12l
+史蹟 水城阯	0szd50mi2x	3m	12m
+大陸山 水城院跡	0sys70mhaw	3m	12m
+水城館	0szct0mi3r	51	12m
+水城高等学校	0z2n217vxe	5m	17y	水城高校
+水城高校入口	0z2vb17vyz	31	17y
+水城高校前	0z2o217vvb	31	17y
+水城高校野球場	0z12f17r0v	2s	17y
+水城高等学校	0z2n217vxe	5m	17y
+水埜機工	141ht19f0i	3d	hv
+水域工学実験棟	169ln19asu	3t	o0
+水堀	0uxpj0xx3k	46	gy
+水堀おひさま公園	0y9eb17clz	3g	181
+コミュニティセンター水堀会館	1b0ip176k1	3h	6x
+江差町コミュニテイーセンター 水堀会館	1b0iu176k0	3i	6x
+水堀保育園	1b0gp176w1	49	6x
+水堀保育所	1b0gq176w4	49	6x
+水堀公園	0vkp5129d3	3g	1d3
+江差消防署 水堀分遣所	1b0g5176ui	4r	6x
+水堀学童保育所	1b0ho176xb	49	6x
+水堀東公園	0vkxa129gz	3g	1d3
+水堀第一公園	0y66215j1h	3g	de
+水堂	0vlej0wz8f	31	2v
+水堂公園	0vlbb0wznw	3g	2v
+水堂分団器具庫	0vlm10wzmn	4r	2v
+水堂北公園	0vljz0wzf4	3g	2v
+水堂古墳保存館	0vldb0wzof	51	2v
+水堂安福寺	0s8nz0lmgr	4e	26
+水堂宝篋印塔	0vlb70wzqp	3m	2v
+尼崎市立水堂小学校	0vljz0wzr5	43	2v	水堂小学校
+阪急神戸線 水堂川橋梁	0vm6b0wzd7	4m	2v
+水堂川田子ども広場	0vlfe0wzkw	3g	2v
+水堂川田第2子ども広場	0vlf70wzpt	3g	2v
+市立地域総合センター水堂本館	0vlh40wzg8	4c	2v
+アコード水堂町	0vlnn0wzxq	4b	2v
+水堂須佐男神社	0vld10wzog	40	2v
+水堂鳥林公園	0vl850wztt	3g	2v
+水堰橋	0xu8016nf0	4m	9v
+水堰橋	0y52a16qz0	4m	9w
+水堰橋取付高架橋	0y56c16qwr	4m	9w
+念仏平の水場	102pe15l5u	46	vw
+水場	0rzno0o4qv	4b	dt
+水場	0t0u50mnpn	46	12m
+水場	0u95b0rsgx	31	qg
+水場	0u9hy0rwpx	31	qg
+水場	0xd2f15ez7	31	116
+水場	0ylge0zyl8	46	zn
+水場	10ij315ioc	46	14x
+水場	16jaz18w6g	46	nm
+水場	16mjq18r8y	46	nm
+水場公園	0xd4o15ezu	3g	116
+水場跡	0x8g711joo	3m	li
+インド水塔	0x3yb163yh	3m	10i
+水塗商事	0v54j0th9u	4a	mo
+水塚	0yf4h16fj7	1b	ab
+水塚	11inh16rmx	3m	147
+水塚	12rrr18qo4	31	hm
+水塩土菜	0w3q513f2a	7	1db
+水墨	1cztv18dhb	3z	4e
+四国八十八ヶ所の水墨画 牛 子華アトリエ	0tgd40rfax	2g	qu
+ローソン 水墨美術館前店	0vu1v0veh0	2k	2r
+ローソン 水墨美術館前店	0zsko10ut4	2k	iv
+古流東洋会 水墨花点前	0xj9w164k0	3u	tz
+水声園	0wep313i10	4h	1da
+勝山温水プール 水夢	0wbu30tdja	2s	n5
+真庭市勝山健康増進施設『水夢』	0wbum0tdk7	2s	n5
+水夢ランドあらい	10hd01340q	34	t4
+リバティ水夢倶楽部	0zkvi0zqky	34	zu
+ディスカバリーパーク焼津 水夢館	0vrlv13acm	2s	1d0
+水夢館	1iham1agrp	2s	7t
+水天	0qxty0mbn4	3	y0
+水天	0sin00omwn	3	di

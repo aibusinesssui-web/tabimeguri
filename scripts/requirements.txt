@@ -1,0 +1,6 @@
+pyarrow
+numpy
+scipy
+osmium
+sudachipy
+sudachidict_core

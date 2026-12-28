@@ -1,0 +1,2599 @@
+八ツ又バス停留所	15t3l18mtu	31	15u
+三ツ又ふれあい公園	0wpni10dt2	3g	s0
+大井三ツ又上条接骨院	0xfzd16aer	4f	u8
+三ツ又公園	0wpqv10drq	3g	s0
+三ツ又公園	0xc1o15qms	3g	v6
+四ツ又公園	0xrdj168tl	3g	uv
+成瀬台三ツ又公園	0xc1b15qms	3g	v6
+西成瀬三ツ又公園	0xbux15qag	3g	v6
+三ツ又公民館	0x4am0zv5e	3h	lx
+八ツ又公民館	0x32b0zqpy	3h	m2
+大井三ツ又商店街入口	0xg2516aq0	2n	u8
+板橋四ツ又商店街(四ツ又通り)	0xr8q168ud	2o	uv
+三ツ又多目的集会センター	10xm014uxj	3i	tv
+三ツ又大和屋	0xg1j16ao2	5i	u8
+吉田家大井三ツ又店	0xfwu16ahx	7	u8
+三ツ又森	16v7618fo3	45	169
+三ツ又池公園	0wdd90zxfd	3g	rv
+三ツ又沼ビオトープ	0y6kj15vgs	4h	cd
+成瀬三ツ又第2スポーツ広場	0xbyn15q8o	2s	v6
+六ツ又陸橋	0xpxn169ia	31	vi
+池袋六ツ又陸橋	0xq10169c3	4m	vi
+四ツ又集会所	0y5ma170bu	3h	17i
+三ツ又食堂 みつまたママ	0xg1p16anu	8	u8
+四ツ又馬頭観音	0xr8x168tw	40	uv
+大川警察署三ツ又駐在所	0sd6h0m9bh	58	12i
+池袋六ツ又駐車場	0xpy7169cn	5k	vi
+三ツ口	0z9lr0zj77	31	zr
+三ツ口公園	0y1vt0ymu8	3g	11u
+八ツ口公園	0xuoc16g1x	3g	vj
+三ツ口公民館	0z9le0zj43	3h	zr
+三ツ口医院	0wvb3105yc	3l	s6
+三ツ口墓苑	0z9t20zjbf	3s	zr
+八ツ口大橋	12r13164eb	4m	ts
+七ツ台公園	0xotq1700o	3g	a6
+三ツ合たいやき店	0vt5612wye	1p	1cl
+三ツ合公園	0ua4t0v5l3	3g	pw
+ヒバリヤ 三ツ合店	0vt5p12x1c	2u	1cl
+駿河水産三ツ合店	0vt4y12wym	5i	1cl
+三ツ合橋	0u6gb0v688	4m	pz
+レオパレス三ツ合橋2	0u6l40v6b4	4c	pz
+四ツ合橋z	121bs14qpw	4m	t9
+キョーエイ 三ツ合橋店	0u6ha0v635	2u	pz
+キョーエイ 三ツ合橋店	0ua7j0v153	2u	q9
+三ツ合町公会堂	0vt3l12x07	3h	1cl
+三ツ合鍾乳洞	0xrp6153b5	31	tw
+三ツ合鍾乳洞駐車場	0xrkv15309	5k	tw
+三ツ合鍾乳洞駐車場	0xrp4153az	5k	tw
+三ツ和	0x6yz108wo	5i	mi
+三ツ和インテリア	0ycgm16tip	4a	17s
+三ツ和モータース	0xpde16fk0	59	u7
+経堂小学校通り三ツ和会商店街	0xjzo162q7	2o	tz
+楽山三ツ和会館	1bx2y1929s	3h	5e
+川口市立三ツ和保育所	0xwwo16b0x	49	cb
+三ツ和公園	0xwrp16b35	3g	cb
+徳丸三ツ和公園	0xtig164pp	3g	uv
+西が丘三ツ和公園	0xsjq1695c	3g	u5
+三ツ和寿司	0x4nw160u0	3	10j
+三ツ和小学校跡地	11l78170wm	57	152
+三ツ和屋	0w4dn10f2c	2w	r1
+三ツ和屋	1dikr19roe	7	6f
+三ツ和平柳公園	0xwwc16bb5	3g	cb
+三ツ和氷川神社	0xwr716bfd	40	cb
+三ツ和美装	14ijz16imq	47	ki
+三ツ和荘	0oyrc0okqu	4a	id
+三ツ和診療所	0xwms16aru	2h	cb
+三ツ和農産	0ztty13cnm	4a	197
+鳩ヶ谷三ツ和郵便局	0xx6d16b46	5d	cb
+三ツ和電気	0vg800x92l	3y	eb
+三ツ和電気商会	0zdj712a0s	3y	19n
+阿部ツ商店	137jb19x28	5i	hx
+三ツ善	0xc7k16av6	1a	ue
+三ツ善	0xkmb16gse	l	v0
+一ツ喜	0xmll16z4e	1k	a5
+三ツ坂	0vj3511gaq	31	sp
+二ツ坂クリニック	0vxc31093b	2h	r3
+八ツ坂ゴルフセンター	10iz318t4b	2l	13y
+二ツ坂公園	0vx6c108sv	3g	r3
+南二ツ坂町1丁目	0vwsr108n1	31	r3
+北二ツ坂薬局	0vxc41092i	54	r3
+八ツ坂郵便局	10j1i18sz0	5d	13y
+三ツ城2号墳	0uwcs0rajc	57	pj
+三ツ城3号墳	0uwcg0raj1	3m	pj
+三ツ城公園	0uwd70rak9	3g	pj
+三ツ城古墳前	0uwgy0rana	31	pj
+三ツ城地域センター(下見福祉会館)	0uw0f0r99w	3h	pj
+市立三ツ城小学校	0uwgx0raip	43	pj
+東広島市立三ツ城小学校	0uwgx0rajj	43	pj
+三ツ堀	0y64116pep	31	ab
+三ツ堀の渡し跡	0y65116q1v	57	ab
+三ツ堀児童遊園	0y5ia16pfe	3c	ab
+三ツ堀公園	0z01615l0r	3g	16l
+三ツ堀里山自然園	0y6de16oou	3g	ab
+三ツ堀里山自然園入口	0y65q16p4w	31	ab
+二ツ堂	0xy3i166u2	40	cb
+四ツ堂	0uxk80ruuy	31	ow
+四ツ堂	0uzb60rgp6	31	pj
+上二ツ堤児童公園	1843p17v7p	3g	1br
+群馬県八ツ場ダム水源地域対策事務所	0zgtv13yun	4c	175
+八ツ場もみじ橋	0zhjk14422	4m	175
+七ツ塚	0w9vc10dhr	57	sn
+七ツ塚	0wgq010k8f	31	rz
+三ツ塚	0xp6x15xs0	31	vc
+三ツ塚	0y6ua15xot	31	bt
+三ツ塚	0z2ua1877l	31	17c
+二ツ塚	0xons15ptr	31	u9
+二ツ塚	0y62616o5f	31	ab
+八ツ塚	0vihf0u36n	31	mx
+六ツ塚	0x6c715vvk	57	10m
+四ツ塚	0xu5s185zr	31	aj
+三ツ塚けやき緑地	0xozk15y38	2n	vc
+七ツ塚ファーマーズセンター	0xlzy15j91	3h	up
+四ツ塚みらい公園	0wy9a0ywd3	3g	xx
+二ツ塚(八百比丘尼の旧跡)	0y483160qa	3s	bg
+七ツ塚公園	0xm1r15jaa	2n	up
+七ツ塚公園	0yyea15g8l	3g	16l
+三ツ塚公園	0waxs10ttr	3g	sq
+二ツ塚公園	0x3m110ivi	3g	mc
+六ツ塚公園	0y3ks15j8h	3g	cj
+西野二ツ塚公園	0vp1w0wylw	3g	2j
+一ツ塚古墳	0x60e125sq	57	1b0
+七ツ塚古墳	0w7n60xm9u	3m	16
+三ツ塚古墳	0q6nt0na0j	3m	z8
+三ツ塚古墳	0q6s60na1k	3m	z8
+三ツ塚古墳	0w1js0ybym	57	xn
+二ツ塚古墳	0v7rb0xgks	3m	fm
+四ツ塚古墳	0wye20ywff	3m	xx
+三ツ塚古墳群	0v3fb0xmf6	57	gv
+四ツ塚古墳群	0ws6l0te8p	3m	n5
+四ツ塚古墳群第23号墳	0xie91413e	3m	l9
+四ツ塚古墳群第24号墳	0xicn1415z	3m	l9
+四ツ塚古墳群第25号墳	0xico1416c	3m	l9
+三ツ塚史跡公園	0wlno0wge9	3g	2h
+四ツ塚坂上	0xugj1863v	31	aj
+四ツ塚坂上・天神坂上	0xugk1863v	31	aj
+二ツ塚小前	0y5xd16oc8	31	ab
+野田市立二ツ塚小学校	0y5v716och	43	ab
+二ツ塚峠	0xtgj15aka	45	vl
+旧二ツ塚峠	0xsgz159g1	45	vl
+二ツ塚橋	0y6y316uuw	4m	17q
+四ツ塚池	0vkul0w1cb	46	3c
+四ツ塚町細筬児童公園	0wye60ywf3	3g	xx
+三ツ塚観光ぶとう園	0wlu30wgdw	48	2h
+三ツ塚観光ブドウ園	0wm4q0wglw	1m	2h
+南四ツ塚青年館	0xtz8185w0	3h	aj
+イオンスタイル三ツ境	0x5cr15sxw	2u	10r
+コナミスポーツクラブ三ツ境	0x5bj15szo	2s	10r
+フラココ 三ツ境	0x5fu15sad	3i	10r
+横浜三ツ境	0x5d015sur	5k	10r
+三ツ境SGビル	0x5kn15sxq	4b	10r
+三ツ境カラオケスナックグレース	0x5cx15suz	2d	10r
+三ツ境カルチャーセンター	0x5jo15svs	3h	10r
+三ツ境キリスト教会	0x5n315sfq	40	10r
+三ツ境クリニック	0x5d115swj	2h	10r
+三ツ境クリニックビル	0x5f215szc	4b	10r
+三ツ境ケアステーション	0x5h815sok	3c	10r
+三ツ境たんぽぽ訪問看護ステーション	0x5b115ss8	3c	10r
+三ツ境はこだ内科	0x5f715sz2	2h	10r
+相鉄三ツ境ビル	0x5js15sw3	4b	10r
+相鉄三ツ境ビルA棟	0x5i815svz	4b	10r
+三ツ境ふじみ通り整骨院・鍼灸院	0x5hl15sow	4f	10r
+三ツ境メンタルクリニック	0x5kt15sxq	2h	10r
+三ツ境モータース	0x5i215slx	59	10r
+三ツ境やわらか整骨院	0x5fr15sox	4f	10r
+三ツ境ライゼホビー	0x4uq15syr	59	10r
+横浜園三ツ境ライフ店	0x5in15svj	5i	10r
+三ツ境ワールドキッチン&ファクトリー	0x5gp15swe	5j	10r
+三ツ境中央クリニック	0x5l215su4	2h	10r
+三ツ境中央通商店街	0x5c015ssy	2o	10r
+三ツ境公園	0x54d15skt	3g	10r
+三ツ境北口接骨院	0x5kx15sy3	50	10r
+三ツ境北口歯科	0x5kv15sry	4n	10r
+山内農場三ツ境北口駅前店	0x5kp15suv	1k	10r
+三ツ境南住宅集会場	0x4wh15sui	4b	10r
+横浜三ツ境南住宅駐車場	0x4ws15swf	5k	10r
+居食屋和民三ツ境南口店	0x5h215suy	1k	10r
+三ツ境大原公園	0x4rj15snt	3g	10r
+三ツ境大原第三公園	0x4vw15sun	3g	10r
+三ツ境大原第二公園	0x4tu15sps	3g	10r
+横浜市立三ツ境小学校	0x4ya15shi	43	10r
+三ツ境小学校前	0x4uf15sfc	31	10r
+三ツ境幼稚園	0x5fp15sq2	49	10r
+オーケー三ツ境店	0x5g815sa4	2u	10r
+ダイエー三ツ境店	0x5c715sy4	4w	10r
+串特急三ツ境店	0x5km15srs	1k	10r
+柳屋三ツ境店	0x5f715sz9	7	10r
+横濱串工房三ツ境店	0x5f615svu	7	10r
+清香楼三ツ境店	0x5lh15stx	12	10r
+珈琲館三ツ境店	0x5ij15svm	1b	10r
+神奈川日産三ツ境店	0x5il15smg	59	10r
+華屋与兵衛三ツ境店	0x5t715si0	7	10r
+神奈川県立三ツ境支援学校	0x5v815s93	3u	10r
+神奈川県立三ツ境支援学校 横浜緑園分教室	0x2rq15uho	3u	10o
+三ツ境整形外科	0x5f515sz2	2h	10r
+三ツ境東原公園	0x51e15svj	3g	10r
+東進衛星予備校三ツ境校	0x5k915swv	3r	10r
+横浜三ツ境楽老ハイツ第2駐車場	0x5tr15spc	5k	10r
+横浜三ツ境楽老ハイツ駐車場	0x5nm15she	5k	10r
+三ツ境橋	0x5e215t10	4m	10r
+三ツ境生花園	0x5dv15svc	53	10r
+三ツ境病院	0x5ah15ssh	4v	10r
+愛生会三ツ境病院	0x5al15sto	4v	10r
+京樽三ツ境相鉄店	0x5if15sw1	7	10r
+三ツ境眼科クリニック	0x5id15szy	4x	10m
+横浜三ツ境第2	0x5b015sst	5k	10r
+三ツ境第七公園	0x4yq15seu	3g	10r
+三ツ境第三公園	0x5dc15svx	3g	10r
+三ツ境第三公園	0x5jw15t7w	3g	10m
+三ツ境第二公園	0x58315slp	3g	10r
+三ツ境第五公園	0x50y15sk8	3g	10r
+三ツ境第八公園	0x4t215smq	3g	10r
+三ツ境第六公園	0x52x15sg6	3g	10r
+三ツ境第四公園	0x54915syu	3g	10r
+三ツ境自動車教習所	0x56u15s8r	3r	10r
+三ツ境薬局	0x5kz15sw1	54	10r
+瀬谷三ツ境薬局	0x5ll15stx	54	10r
+横浜三ツ境郵便局	0x5h315sub	5d	10r
+神奈川県立三ツ境養護学校	0wvmz15r2b	3u	11d
+三ツ境駅	0x5fh15sxv	31	10r
+三ツ境駅タクシー乗り場前	0x5j715ssf	2n	10r
+三ツ境駅前	0x5hc15suv	31	10r
+三ツ境駅前スマイル歯科	0x5gr15svy	4n	10r
+三ツ境駅前商店街	0x5fk15svp	4a	10r
+三ツ境駅前商店街	0x7no15ppo	2o	102
+三ツ境駅北口	0x5il15sxm	31	10r
+三ツ境駅北口バスターミナル	0x5k915sv4	3b	10r
+三ツ境駅北口歩道橋	0x5k815svg	4m	10r
+三ツ境駅北口第三駐輪場	0x5h515t3c	2n	10r
+三ツ境駅北口郵便局	0x5l215ssf	5d	10r
+三ツ境駅北口駐輪場前	0x5k115srv	2n	10r
+崎陽軒三ツ境駅店	0x5ih15stu	l	10r
+三ツ境駅[降車専用]	0x5kq15sv0	31	10r
+串焼処 つ多	0xo0616dej	7	ul
+山二ツ大曲	12cw714wqy	31	t7
+二ツ子	0vu120web4	31	2e
+三ツ子島東灯台記念碑	0up1v0tobo	3m	1dk
+三ツ子石	0uj8k0u8wq	3m	1dt
+三ツ子石池	0uj5c0u8zv	46	1dt
+居酒屋江戸ツ子長さん	0y7su16dcu	1j	ck
+二ツ宮	0y2j715ym9	31	bn
+二ツ宮	0y92z160ff	31	bt
+上尾二ツ宮クリニック	0y93z160hw	2h	bt
+二ツ宮すだ歯科医院	0y2ja15ysf	4n	bn
+二ツ宮バス停	0y2iu15ynn	31	bn
+二ツ宮バス停	10ays13fd2	31	1ay
+上尾二ツ宮メディカルモール	0y93d160im	2h	bt
+大宮西警察署二ツ宮交番	0y2j215ym3	58	bn
+二ツ宮住宅中央公園	0y23m15yr5	3g	bn
+二ツ宮住宅第1公園	0y29315yqa	3g	bn
+二ツ宮住宅第2公園	0y1vr15yud	3g	bn
+四ツ宮児童遊園	10qbf147qg	3g	t2
+四ツ宮公園	10qbo147qz	3g	t2
+二ツ宮内科クリニック	0y26u15yt7	3l	bn
+二ツ宮前第二公園	0y8ve160ke	3g	bt
+二ツ宮新道	0y2is15yre	31	bn
+二ツ宮 氷川神社	0y2nm15yt4	40	bn
+上尾二ツ宮氷川神社 参道	0y8wb160lx	4e	bt
+上尾二ツ宮郵便局	0y94y160i4	5d	bt
+二ツ宮郵便局前	0y94f160ia	31	bt
+上二ツ家	17wlx1a1ed	31	1bh
+九ツ家	0x1hj15rgn	5k	10o
+二ツ家	17wqb1a1dq	31	1bh
+四ツ家	0xb5b161rj	31	10p
+四ツ家	0y9lu12x0s	31	1am
+四ツ家	141nk18p94	31	hf
+茶屋一ツ家	0snoc0nxqm	7	df
+足立一ツ家2丁目第2	0xtt616gv3	5k	vj
+一ツ家一丁目	0xtxl16gly	31	vj
+一ツ家三丁目	0xtha16gl9	31	vj
+四ツ家上区公民館	13hqp17onc	3h	ka
+一ツ家中央公園	0xtin16g4f	3g	vj
+一ツ家中央公園	0xtm116gs9	3g	vj
+一ツ家二丁目	0xtp516gmg	31	vj
+埼玉県警察署鴻巣警察署二ツ家交番	0ybj815wfw	58	c0
+綾瀬警察署一ツ家交番	0xthw16gza	58	vj
+鴻巣警察署二ツ家交番	0ybje15wg0	58	c0
+三ツ家公園	0yzit1549h	3g	16f
+一ツ家公園前歯科	0xtw316gwu	4n	vj
+柳川市七ツ家公民館	0s80x0m8jp	3h	130
+知覧型二ツ家(小棟おき二ツ家)	0odyo0mdwg	57	1fj
+上三ツ家幼児公園	168oy199t2	3g	o0
+オーケーストア 一ツ家店	0xtmw16gle	2u	vj
+ケーズデンキ 足立一ツ家店	0xti716gxh	3y	vj
+ベルク北本二ツ家店	0ybts15w9u	2o	c0
+四ツ家惣門跡	168qs19bqr	57	o0
+二ツ家整形外科	0ybwh15we0	2h	c0
+一ツ家栗原公園	0xu2616gxc	3g	vj
+三ツ家橋	0yzor154e9	4m	16f
+四ツ家浴場	0xt2j16h3j	4s	vj
+二ツ家町	0xt7916gyu	31	vj
+四ツ家町	0wpf710b9m	57	s0
+四ツ家町	0xss416ghc	31	vj
+二ツ家稲荷神社	0ww1815oio	4e	11d
+一ツ家第1公園	0xtmb16h9d	2n	vj
+一ツ家第一公園公衆トイレ2	0xtnx16h6u	2x	vj
+一ツ家第三公園	0xtuw16gw2	3g	vj
+一ツ家第二公園	0xtpu16gia	3g	vj
+一ツ家第四公園	0xtwt16gjc	3g	vj
+一ツ家食堂	0z05514uu7	8	178
+盛岡西警察署三ツ家駐在所	168km199om	58	o0
+三ツ寺	0z3p614q1d	31	178
+三ツ寺カフェ	0z48b14pwc	1a	178
+三ツ寺ギャラクシービル5号館	0vfza0x890	3n	eb
+東海三ツ寺パーキング	0vfzc0x8df	5k	eb
+新日本三ツ寺ビル	0vfzk0x85e	3n	eb
+三ツ寺会館	0vf5g0x7np	1k	eo
+日宝三ツ寺会館 堺	0vfzj0x7xn	1k	eb
+三ツ寺公園	0z46p14ptm	3g	178
+七ツ寺共同スタジオ	0whm6107zq	40	r5
+岐阜市役所八ツ寺別館	0x1z80zx5s	3h	lx
+八ツ寺日和	0x1yu0zx8a	7	lx
+二ツ寺橋	0zjr50zl1r	4m	zu
+二ツ寺神明社古墳	0wlka0zzu6	57	qy
+三ツ寺西	0z3nh14ptw	31	178
+二ツ寺親水公園	0wlph0zzo5	3g	qy
+秋田市四ツ小屋中野	165w4175ui	57	164
+四ツ小屋小学校	165jn175vr	43	164
+秋田市立四ツ小屋小学校	165jh175xg	43	164
+七ツ小屋神社	15oa817vzh	40	15u
+四ツ小屋簡易郵便局	164v117666	5d	164
+四ツ小屋遺物収蔵庫	164x1176l0	4c	164
+二ツ小屋隧道	128uf17i5h	57	ke
+八ツ尾八幡社	0wbe810elr	40	rj
+八ツ尾山	0wilo0yyrn	45	xm
+寅次郎北四ツ居店	0yfsj0yti0	o	11r
+来来亭福井四ツ居店	0yfhi0yt7n	7	11r
+福井北四ツ居郵便局	0yfwl0ytks	5d	11r
+一ツ屋	18lvg17u5o	31	1be
+三ツ屋	1266l14vdo	31	tc
+三ツ屋	18jsb17t34	31	1be
+二ツ屋	0wl4q0y4k9	5i	xh
+北四ツ屋	10tvh137u8	31	sw
+南一ツ屋	18ll517u4h	31	1be
+珈琲三ツ屋	0waan109rs	1b	s3
+三ツ屋スタンド	0sj890mjrn	1j	124
+三ツ屋(のみバス)	0z9il0zgyp	31	zr
+大浦(三ツ屋)の道標	0wu5y0zuxd	57	me
+八ツ屋バス停留所	0x3hn0toj9	31	1es
+四ツ屋ラーメンショップ	15sjg17xyq	n	15u
+三ツ屋上地コミュニティセンター	13krf198s8	3h	hf
+能美市営三ツ屋住宅	0z9jl0zgp7	21	zr
+三ツ屋住宅前	0z9jx0zgq6	31	zr
+一宮市立二ツ屋児童遊園	0wu2s0zw8s	3g	r0
+二ツ屋児童遊園	0wibf14im7	3g	1d7
+二ツ屋児童遊園	0wu3l0zw85	3c	r0
+五ツ屋児童遊園	0wmqy0zu22	3g	sf
+一ツ屋公園	0w7du10c8c	3g	rm
+三ツ屋公園	0w8i310cb4	3g	rm
+二ツ屋公園	0vh2a0w4ns	3g	3c
+五ツ屋公園	0w7s910c79	3g	rm
+八ツ屋公園	0w9z010fxd	3g	sn
+四ツ屋公園	0x1mu0zx2j	3g	lx
+四ツ屋公園	0x2lp0zx6b	3g	lx
+二ツ屋公園前	0vgz50w4jz	3b	3c
+二ツ屋公民館	0wibr14im3	3h	1d7
+壱ツ屋公民館	0zauq0zgr4	3h	zj
+北四ツ屋北	10tza137vt	31	sw
+三ツ屋地区水田利用集落拠点	0z9hj0zgu4	3h	zr
+三ツ屋墓苑	0z9c80zh2i	3s	zr
+七ツ屋大橋	0zjxj0zot9	4m	zu
+二ツ屋学習等共同利用施設	0wv4p10ae7	3c	sa
+大仙市立四ツ屋小学校	15s4017xtf	43	15u
+豊里町立二ツ屋小学校	13sxo19h9v	43	hv
+四ツ屋居酒屋	0xmgs169zm	1j	um
+魚民直江津三ツ屋店	10t32135ek	7	sw
+二ツ屋東口	0vh2m0w53m	31	3c
+三ツ屋染舗	1dexb19st3	3d	6j
+二ツ屋橋	13szp19gvm	4m	hv
+五ツ屋橋	0zr10131wa	4m	1at
+二ツ屋温泉心の宿やすらぎ	10l6c148ue	1s	t2
+二ツ屋町さくら公園	0zjwz0zn63	3g	zu
+四ツ屋町一丁目	12fpl14tha	31	t7
+四ツ屋町二丁目	12fr814tng	31	t7
+二ツ屋病院	0zz4h0zvjx	4v	zc
+芙蓉会二ツ屋病院	0zz5h0zvkp	4v	zc
+八ツ屋神明社	0w86810c1k	40	rm
+祖父江五ツ屋簡易郵便局	0wmka0zu55	5d	sf
+三ツ屋精肉店	0vo4q0voaf	5i	3p
+大仙警察署 四ツ屋警察官駐在所	15ss717yla	58	15u
+四ツ屋農村公園	15g6917ws8	3g	15z
+二ツ屋郵便局	0zz7b0zvrh	5d	zc
+四ツ屋集落のいちばん桜	12jsp15e3t	3g	tf
+四ツ屋食堂	0ymf60yvcy	8	11l
+壱ツ屋駐在所	0zaoq0zgln	58	zj
+三ツ山	1063g13rip	45	1ac
+九ツ山	10bi317s5y	45	14g
+二ツ山	0rdzn0nf8x	45	yh
+二ツ山	0ymnk12rn3	45	1ab
+二ツ山	17gp51800b	45	15w
+小規模多機能型居宅介護事業所二ツ山	0pd660oa4z	4c	i7
+島田一ツ山	0wdwv10eao	31	rc
+一ツ山クリニック	0wdsc10dvs	2h	rc
+三ツ山スポーツ公園	0v0us0t4qd	3g	n2
+浅口市役所三ツ山スポーツ公園	0v0t40t4s9	2s	n2
+三ツ山スポーツ公園 こども広場	0v0sx0t4px	3g	n2
+二ツ山つり堀センター	0x77x122sd	o	1b0
+八ツ山の坂	0xhhd16aqx	45	u8
+島田一ツ山バス停	0wdy910edw	31	rc
+八ツ山パークサイド歯科	0xhlv16bd2	4n	u8
+一ツ山レーシングサービス	0wh1w142zw	59	1cj
+一ツ山三丁目	0wdw510e4x	31	rc
+四ツ山中央公園	0rvcq0mcqg	3g	z4
+一ツ山住宅口	0we9m10e3n	31	rc
+八ツ山保育園	0xhh416bfx	49	u8
+三ツ山公園	0rfva0l8y2	3g	190
+三ツ山公園	0vmuo117nb	3g	sp
+三ツ山公園	0wsk210b0m	3g	rp
+四ツ山公園	0rvaz0mcpb	3g	z4
+山宮二ツ山公園	0wpbk13x4k	3g	1ci
+東八ツ山公園	0xhly16bfk	3g	u8
+稲荷八ツ山公園	0y79o163vi	3g	bo
+二ツ山(北峰)	0wehl16t61	45	ak
+二ツ山(南峰)	0we9q16t79	45	9c
+東海道八ツ山口	0xhii16b39	57	u8
+三ツ山古墳	0vmut117nl	57	sp
+四ツ山古墳	0rv910mci5	3m	z4
+三ツ山地蔵尊	0vyyr16q5u	40	9c
+七ツ山婦人加工グループ	0qxgm0o757	5i	il
+三ツ山家住宅	0vge70x983	3m	eb
+七ツ山小学校	0qxre0o6am	43	il
+村立七ツ山小学校	0qxr30o6am	43	il
+諸塚村立七ツ山小学校	0t6gr0mgim	43	13k
+第二四ツ山幼稚園	0rtbl0melm	49	z4
+荒尾四ツ山幼稚園	0rvai0mczl	49	z4
+フナカタ 一ツ山店	0wean10e4n	3y	rc
+八ツ山橋	0xhkw16azj	31	v3
+新八ツ山橋	0xhh516b0l	4m	u8
+八ツ山橋 旧橋親柱	0xhkv16b24	57	v3
+二ツ山歯科医院	0x6lt122tz	4n	1b0
+三ツ山猫ストア	0wiph10c9s	1a	r9
+一ツ山産業	13jgo19mec	4a	hx
+三ツ山病院	1dpo11905h	4v	5i
+三ツ山石造群	0x72f123x8	3m	1b0
+八ツ山神社	0vedc0yzqb	40	l
+二ツ山簡易郵便局	0x6tk122yy	5d	1b0
+二ツ山総合公園	17gnj17zv9	3g	15w
+大館市 二ツ山総合公園 テニスコート	17gld17zxf	2s	15w
+三ツ山縫製	0vopl0vmnw	55	2r
+三ツ山羊羹本舗	0zwla160vp	1g	vw
+八ツ山自動車工業	0xhl216bb1	59	u8
+東八ツ山自転車等集積所	0xhjy16bh7	52	u8
+三ツ山製麺工場	122lw17tev	7	15b
+七ツ山郵便局	0qx7x0o6ad	5d	il
+八ツ山郵便局	0ve2l0z04e	5d	l
+荒尾四ツ山郵便局	0rvcu0mctl	5d	z4
+津南警察署八ツ山駐在所	0ve8y0z03d	58	l
+三ツ岩	10o7e15p21	1y	149
+二ツ岩	0x5yo0wc47	31	t
+二ツ岩キャンプ場	1fk5w1i3a8	25	7y
+二ツ岩公園	0xrs210c86	3g	mg
+四ツ岩公園	0vkvs0y0k5	3g	1m
+七ツ岩吊橋	10d8b16i8e	31	w5
+二ツ岩大明神	12mu5134c8	40	sy
+三ツ岩岳	0yl7q1421f	45	16i
+三ツ岩岳	0yllt141fz	45	16i
+三ツ岩岳	10m1n15jc8	45	14x
+三ツ岩崎	0f4yp1bnhk	4q	uh
+三ツ岩橋	105xt168gl	4m	vw
+二ツ岩神社	12mx9133il	40	sy
+一ツ岳	0e47x0hbgx	45	wr
+三ツ岳	0yh9613ad4	45	1am
+三ツ岳	0z9np11tu8	45	iv
+二ツ岳	0trlx0srpa	45	qp
+二ツ岳公園	0s3uw0l3lg	3g	18w
+七ツ岳大沼	1ad0g17azb	46	7r
+二ツ岳山頂	0trm80srp3	45	qp
+二ツ岳雄岳	0zbrl14ir3	45	16x
+二ツ岳雌岳	0zbnl14j0p	45	16x
+三ツ峠グリーンセンター	0xac214dhr	2s	la
+三ツ峠四季楽園	0xa8n148fd	1v	ky
+三ツ峠屏風岩	0xbqh14bbp	2s	la
+三ツ峠山	0xbpf14b2j	45	ky
+三ツ峠山	0xbsp14bbp	45	la
+三ツ峠山荘	0xbgx14bkm	24	la
+三ツ峠山頂	0x9zy14aus	45	kw
+七ツ峰	0whhp131s5	45	1cm
+三ツ峰	0vll812jsn	45	1d6
+三ツ峰	0wj63133j2	45	1db
+三ツ峰	1fmct1hv92	45	7y
+七ツ島	0okt90mjdk	57	1gd
+七ツ島	0oljc0mj5q	31	1gd
+門真市三ツ島	0vjxj0xg2p	21	ft
+食事処二ツ島	0yvso15jen	8	16l
+三ツ島3号児童遊園	0vjub0xgbl	3g	ea
+二ツ島グラウンド	0r0vg0p31z	3g	ia
+七ツ島グランド	0ol2p0mj4a	3g	1gd
+七ツ島グランド	0olcc0min9	3g	1gd
+七ツ島サンライフパーク	0om7l0mj35	5k	1gd
+七ツ島サンライフプール	0oma40mj45	2s	1gd
+七ツ島シーサイドパーク	0om390mj41	3n	1gd
+七ツ島チャンスセンター	0om8f0mj3h	2j	1gd
+鹿児島七ツ島メガソーラー発電所	0okjm0mjx7	57	1gd
+大阪府営門真三ツ島住宅運動施設	0vjxy0xg0t	2s	ft
+三ツ島児童遊園	0vjsr0xfdg	3g	ft
+七ツ島公園	0ol420mj39	3g	1gd
+三ツ島公園	0vjoa0xg63	2n	ea
+上三ツ島公園	0vk1c0xfis	3g	ft
+下三ツ島公園	0vjol0xf8n	2n	ft
+八ツ島公園	0yh650yqbs	3g	11r
+七ツ島公園 広場	0ol3m0mj2t	3g	1gd
+七ツ島公園 広場	0olm30mj2z	3g	1gd
+三ツ島公園緑地	0vjmw0xg2h	2n	ea
+三ツ島北児童遊園	0vjys0xfbw	3g	ft
+三ツ島南	0vjki0xfdt	31	ft
+三ツ島南児童遊園	0vjka0xflg	3g	ft
+七ツ島南岸壁	0skgd0l2ze	47	1v
+八ツ島団地	0y5ts15rlw	31	cd
+三ツ島墓地	0vjtl0xfn9	3s	ft
+七ツ島大橋	0skde0l3ny	4m	1v
+三ツ島大橋公園	0vjv70xf2z	3g	ft
+七ツ島展望台	0r4cl0p7my	3g	ia
+七ツ島展望所	0r4ca0p7mi	3g	ia
+揚立屋七ツ島店	0om3x0mj3d	l	1gd
+駿河屋 七ツ島店	0onp50mjg5	3y	1gd
+三ツ島東児童遊園	0vjo80xfvp	3g	ft
+七ツ島橋	0olv90mj5i	4m	1gd
+七ツ島海宝館	0olz50mj8u	5i	1gd
+三ツ島海水浴場	0qc920merj	4q	z2
+七ツ島産業	0skr60l314	3d	1v
+三ツ島真打	0vjs10xfkl	7	ft
+三ツ島真打	0vkvn0xedb	7	ft
+三ツ島神社	0vjwd0xfdp	40	ft
+三ツ島西児童遊園	0vjo50xfr7	3g	ft
+二ツ島観光ホテル	100rh18hy9	3z	17h
+三ツ島調節池	0vjdp0xf73	4b	ft
+二ツ島陸橋	100n918hsv	4m	17h
+二ツ島高台公園	100za18huz	3g	17h
+八ツ崎公園	0w6bw10fqz	3g	r1
+八ツ崎貝塚	0w6bb10fqf	3m	r1
+上六ツ川	0x23y15z6p	31	10k
+六ツ川	0x26g15znv	46	10k
+六ツ川	0x28i15yzh	46	10k
+横浜六ツ川2丁目第3	0x1ov15yzm	5k	10k
+横浜六ツ川3丁目	0x2a715yn1	5k	10k
+横浜六ツ川4丁目	0x24715yd2	5k	10l
+六ツ川オート商会	0x26w15zox	59	10k
+南六ツ川クリニック	0x28t15y1g	2h	10l
+南区役所六ツ川スポーツ会館	0x28g15yyi	4c	10k
+三ツ川ひろば	0see10p0a9	8	dk
+六ツ川みどり保育園	0x2fu15yuh	49	10k
+六ツ川一丁目はなみずき公園	0x23s15zod	3g	10k
+六ツ川一丁目公園	0x24i15z97	3g	10k
+六ツ川一丁目第三公園	0x29015zh3	3g	10k
+六ツ川一丁目第二公園	0x2b715zst	3g	10k
+六ツ川一丁目第五公園	0x2cz15z22	3g	10k
+六ツ川一丁目第四公園	0x2bh15zz6	3g	10k
+六ツ川三丁目公園	0x2fm15yju	3g	10k
+六ツ川三丁目第二公園	0x2jk15z2o	3g	10k
+六ツ川不動産	0x2821601w	3d	10k
+六ツ川中央公園	0x1ys15zic	3g	10k
+横浜市立六ツ川中学校	0x2j815yow	3a	10k
+六ツ川二丁目	0x1vw15zet	31	10k
+六ツ川二丁目南公園	0x1q415z4o	3g	10k
+六ツ川二丁目第一公園	0x1w015z6g	3g	10k
+六ツ川二丁目第三公園	0x20e15z6k	3g	10k
+六ツ川二丁目第三公園	0x23c15yq5	3g	10k
+六ツ川二丁目第四公園	0x1ry15yx5	3g	10k
+六ツ川交番	0x2ah1600i	58	10k
+横浜市六ツ川保育園	0x1vs15ywy	49	10k
+六ツ川公園	0x2en15yyj	3g	10k
+六ツ川公園歩道橋	0x2eb15yzx	4m	10k
+七ツ川内	0s2xq0lhez	31	23
+六ツ川内科消化器内科クリニック	0x2ao16010	2h	10k
+七ツ川内集会所	0s2x70lhem	3h	23
+南区役所六ツ川台コミュニティハウス	0x2h415yv6	4c	10k
+六ツ川台ゴルフガーデン	0x2p215ymj	2l	10k
+六ツ川台保育園	0x2g015yss	49	10k
+六ツ川四丁目	0x24z15ycg	31	10l
+六ツ川四丁目公園	0x23e15y3v	3g	10l
+三ツ川団地	0rt4d0mndk	37	yu
+横浜市六ツ川地域ケアプラザ	0x1vc15z1u	3c	10k
+玉名市立三ツ川小学校	0ru4i0mmxl	43	yu
+安楽亭横浜六ツ川店	0x21s15z84	o	10k
+川崎信用金庫六ツ川支店	0x2a415zxo	5g	10k
+横浜銀行六ツ川支店	0x23i15z7c	5g	10k
+二ツ川放水路	0s7yt0mbq9	46	130
+二ツ川放水路	0s83v0mbkb	46	130
+日本基督教団六ツ川教会	0x29y15ytc	4e	10k
+四ツ川橋	10i2v172f9	4m	w7
+四ツ川橋	10jwu16yoa	31	w7
+横浜市安全管理局南消防署六ツ川消防出張所	0x22n15z8w	4r	10k
+横浜市消防局南消防署六ツ川消防出張所	0x22t15z8r	4b	10k
+六ツ川町	0x25715zkv	31	10k
+六ツ川町バス停	0x25r15zle	31	10k
+玉名三ツ川簡易郵便局	0ru6j0mmwz	5d	yu
+横浜市六ツ川西保育園	0x22v15y53	49	10l
+横浜六ツ川郵便局	0x2b315ymv	5d	10k
+六ツ師中屋敷児童遊園	0wox6107hk	3g	r2
+六ツ師保育園	0woua10798	49	r2
+六ツ師女夫越児童遊園	0wp55107iw	3g	r2
+六ツ師松戸児童遊園	0womm107xq	3g	r2
+六ツ師高台児童遊園	0woj91087i	3g	r2
+イオン山二ツ店	12coz14wfb	2u	t7
+味濱家山二ツ店	12cwb14wpk	7	t7
+大吉山二ツ店	12cwc14wpk	o	t7
+三ツ引興業	134wb18um4	4b	h6
+八ツ当り	0otbi0mmbd	o	1gd
+Puれいは〜つ 御幣島店	0vjcp0x4sq	50	ev
+三ツ徳不動産	0yfzk0yps9	3d	11r
+八ツ房杉	0uyg80y8se	57	gc
+三ツ扇	1397o1924l	5i	hc
+三ツ扇魚市場事務所	139uz193ko	5i	hc
+八ツ手公民館	0y8il1326g	4c	19h
+八ツ手屋	0xmw316dck	7	u6
+八ツ手接骨院	0y8cc13267	4f	19h
+八ツ手溜池	0y8lq133dp	46	19h
+四ツ手網と魚	0xbec0vsfo	3e	3l
+中ツ敷島第一公園	0y6bq15o3p	3g	cd
+中ツ敷島第二公園	0y68l15o06	3g	cd
+七ツ新屋	0w67u13jju	31	1da
+まねきねこ清水七ツ新屋店	0w6be13jta	3i	1da
+天神屋七ツ新屋店	0w6ah13jlo	1o	1da
+六ツ新田簡易郵便局	14olz16kzz	5d	kh
+エース三ツ星	0vzzm0xtyz	3y	13
+一ツ星	0wg961410n	1o	1cj
+七ツ星	0xnbf15oet	50	ua
+七ツ星	1636s19dhr	1j	o0
+三ツ星	0vhjd0wjif	2y	36
+三ツ星	0vki80wrlm	3d	3a
+三ツ星	0wgif107at	5i	r6
+三ツ星	0xoc916812	50	um
+三ツ星	0ys810yp26	2j	11h
+三ツ星	0ze4512919	1o	19n
+三ツ星	168vs1745k	4a	164
+和酒菜三ツ星	18mzf18gpm	1j	1c5
+喫茶七ツ星	0uj5i0qxw1	1b	p0
+大衆餃子酒場三ツ星	0dde20gike	13	x4
+麺家三ツ星	0ys8n0ypls	7	11h
+五ツ星お米マイスターのいるお店 大黒屋商店	10hnl133tb	4a	t4
+山形三ツ星カツサンド	134ee17jt6	5i	k1
+三ツ星カンパニー	0xja413qvj	1k	l5
+三ツ星ザンギ 居酒屋店(ミツボシザンギ)	1ddp01a0u0	1j	6d
+三ツ星スイーツ	0vfr20x83h	1h	eb
+三ツ星 デイサービスセンター	0uvxo0qolx	3c	pe
+八ツ星の丘	0t1ga0o864	3c	dm
+三ツ星ハウジング	0yt2c152g5	4a	bu
+三ツ星はり・きゅう院	0xibu169fb	4f	u8
+三ツ星ビル	0xzqa16t93	4b	9w
+三ツ星ベルト	0x46v0s1ho	4b	oj
+三ツ星ベルト工機	0vkgb0w6dp	47	3c
+三ツ星ベルト 神戸本社	0vesq0whg0	47	3d
+三ツ星ベルト販売	134rm18ufi	4b	h6
+三ツ星ベルト販賣	134rr18ufi	4a	h6
+三ツ星ベルト販賣 岡山営業所	0vcpg0turb	4a	mw
+三ツ星ベルト販賣 広島営業所	0urlk0qgfu	4b	pi
+五ツ星マイスターお米屋城北	0vk3v11zd4	5i	1cv
+三ツ星マート 三島駅前店	0wf1n14jdx	1k	1ca
+三ツ星マート 浜松店	0vmsg11zk4	1k	1cv
+三ツ星マート甲府駅前店	0xkrz13sqy	7	l7
+三ツ星マート 竜王店	0xk4l13opz	1k	l8
+三ツ星マート 都留店	0xb6j14i8s	1k	ld
+三ツ星マート 静岡店	0w2xm13hsy	1k	1dc
+三ツ星やきそば	0xgcd174nz	0	96
+三ツ星不動産	0v7do0x484	3d	e9
+三ツ星亭	0vjul0xubo	1b	gb
+二ツ星公園	0vhgx0w4v2	3g	3c
+三ツ星写真店	0xfli16ayb	28	u8
+三ツ星呉服店 大垣本店	0wxc90zmbv	55	lr
+三ツ星咖喱	0v1jk0xus6	1o	gq
+三ツ星商会	0w4dz0xswv	59	19
+三ツ星商会	0w4jl0xswl	59	19
+なかかわね三ツ星天文台	0waph12qtq	51	1cm
+三ツ星屋	0ydeu0ypmf	1a	11r
+三ツ星屋	1dfkm19rmr	7	6a
+三ツ星山	0wbhi12ocb	45	1cm
+三ツ星工業	0wcwi14vel	4b	1d1
+三ツ星幼稚園	0wohm10c28	49	s0
+三ツ星弁当 頂	0x5fp16237	l	10v
+三ツ星整骨院	0xnir172f7	50	92
+五ツ星整骨院	0wf7j14ipu	4f	1ca
+五ツ星整骨院	0wfvi14i7m	4f	1d9
+三ツ星村	0w73a12rvb	7	1cm
+三ツ星村	0xmil16h1e	1o	v0
+一ツ星歯科醫院 HITOTSUBOSHI Dental Office	0wyyw0zvzk	4n	lx
+三ツ星氷室	0zu6p16734	1d	vw
+三ツ星洋品店	0yd3915veq	55	c0
+三ツ星理容室	0xojl168al	50	um
+三ツ星甘実 しぜん堂	0wysa0yv5n	1a	xx
+三ツ星産業	0vgfe0xobj	2a	gt
+大衆肉割烹三ツ星用賀	0xhyp1630z	c	tz
+八ツ星秋田	15alx17yn3	3d	15z
+三ツ星美容室	0yit015p4j	50	dd
+三ツ星蒲鉾	0ve610w4uj	5i	30
+三ツ星薬局	0trwu0wgl2	54	ay
+三ツ星薬局 小学校前店	0ts0a0whbi	54	ay
+三ツ星薬局 御坊店	0trkh0whca	54	ay
+三ツ星製粉	0zhqs16nrn	w	vt
+三ツ星醤油醸造元 堀河屋野村	0trg30whd7	4a	ay
+三ツ星醤油醸造元 堀河屋野村	0trg60whd3	1o	ay
+三ツ星青果緑 広島本店	0uuqj0qpv8	5i	p7
+三ツ星靴下	0v5b40xp77	47	gx
+三ツ星食品	0xvx817451	l	9d
+三ツ星食器	0xodt16ewi	4a	u7
+三ツ星食堂	17ych1a2hf	8	1bh
+三ツ星餃子堂	0xqqj160sx	13	vc
+三ツ星館	1683j17260	3z	164
+湘南一ツ星高等学院	0wvck15ru4	5m	11d
+三ツ木	0vy4610pwx	3i	rr
+三ツ木	0x6sb0vsl9	31	3l
+三ツ木	0xrz715ixv	31	ux
+三ツ木	0y9nu15udk	31	cr
+三ツ木	0zpwz17j68	31	17t
+二ツ木	0vulc0uysr	31	35
+二ツ木	0z49h17etu	l	185
+八ツ木	16bbn18h6m	45	15q
+六ツ木	0wadp10vus	31	sq
+松戸二ツ木	0xwoi16p9e	5k	9v
+西三ツ木	0xwgi15gcc	31	bx
+一ツ木BLDG	0xljv16auk	4b	v3
+一ツ木 IC	0w6xq10gsk	2b	r1
+三ツ木ガラス店	0y0ks15neq	4a	cx
+三ツ木グリーンゴルフクラブ	0yw3l15b40	2l	16f
+ゼファー四ツ木ザナドゥ21	0xqao16ijb	3z	vf
+八ツ木の丘ガーデンシティ	0zky81705e	3d	w1
+八ツ木の丘動物病院	0zaku172xc	3k	vy
+三ツ木ハイツ	0xyfu15x3m	37	c7
+一ツ木ハイツ安井	0w6os10hk4	37	r1
+一ツ木ハイツ安井2	0w6m510hlh	37	r1
+一ツ木ハイツ安井3	0w6ns10hl9	37	r1
+一ツ木(バイパス経由専用)	0vrp90rvdh	31	pf
+境三ツ木ヒガンバナ群生地	0ywfo15b1l	3g	16f
+一ツ木ビル	0xys4165su	4b	bh
+赤坂一ツ木ビル	0xllu16atj	4b	v3
+一ツ木マンション安井	0w69u10hni	37	r1
+一ツ木マンション安井II	0w6p310hnk	37	r1
+一ツ木メゾン酒井	0w65l10i2l	37	r1
+四ツ木やぶそば	0xq2n16ihu	0	vf
+四ツ木一丁目	0xq2m16ihl	31	vf
+三ツ木一丁目児童遊園	0xrnm15j1k	3g	ux
+一ツ木 一里塚	0w6vo10ib3	57	r1
+一ツ木(三次駅経由専用)	0vrsr0rver	31	pf
+四ツ木中学校	0xqf516igz	3a	vf
+四ツ木二丁目	0xq5416ils	31	vf
+四ツ木五丁目	0xqxf16iz5	31	vf
+三ツ木五丁目児童遊園	0xs5l15j2d	3g	ux
+三ツ木交差点	0xrp015j10	31	ux
+三ツ木交差点	0yhr415qqn	31	dd
+刈谷警察署一ツ木交番	0w6gd10hms	58	r1
+品川警察署三ツ木交番	0xgry16a2y	58	u8
+東大和警察署三ツ木交番	0xs2t15in7	58	ux
+葛飾警察署 四ツ木交番	0xq5k16icy	58	vf
+三ツ木会館	0xgs816a60	3h	u8
+刈谷市営一ツ木住宅	0w71410h8b	37	r1
+三ツ木住販	0xleo15r1t	3d	uj
+三ツ木保育園	0xgpt16ack	49	u8
+三ツ木保育園	0xye315za9	49	cf
+木根川橋荒川堤防四ツ木側	0xpje16in4	46	vf
+三ツ木児童センター	0xgs616a35	3c	u8
+三ツ木児童公園	0xgqb169wu	3g	u8
+三ツ木児童遊園	0xgqg169wt	3g	u8
+岡崎市三ツ木児童遊園	0vxku10pf2	3c	rr
+港区立一ツ木児童遊園	0xlcm16aqo	3g	v3
+一ツ木公園	0w61610huu	3g	r1
+一ツ木公園	0xl6216aol	3g	v3
+一ツ木公園	0xyka165ft	3g	bh
+三ツ木公園	0xgs716a3p	3g	u8
+三ツ木公園	0y0wn15np3	3g	cx
+三ツ木公園	0yhs715qjp	3g	dd
+二ツ木公園	0xwv016q86	3g	9v
+東三ツ木公園	0y0iq15ntd	3g	cx
+六ツ木団地	0xued16ira	31	vj
+一ツ木園	0y1qd16veb	3c	9w
+三ツ木園製茶所	0xwg315g04	5i	bx
+武蔵村山市役所三ツ木地区図書館	0xrxs15ihi	3p	ux
+武蔵村山市立三ツ木地区図書館	0xrxq15ihi	3p	ux
+三ツ木地域運動場	0xrsd15j92	2s	ux
+三ツ木城跡	0y9vu15ugs	57	cr
+三ツ木大橋	0yw6w15b23	4m	16f
+一ツ木(奥池)	0vryl0rvj0	31	pf
+六ツ木小動物病院	0t22w0m5e5	3k	13a
+四ツ木小橋	0xpzt16i5p	4m	vf
+三ツ木屋酒店	0xq8g15fii	5i	v9
+三ツ木屋食堂	0y1gr1638s	8	bl
+三ツ木屋食堂	0y1wp1617e	8	bf
+一ツ木市民館	0w6fv10ho5	3h	r1
+シモダディスカウントセンター 三ツ木店	0xs1115iuq	2u	ux
+ジョーシン 一ツ木店	0w65010huu	3y	r1
+二ツ木庚申堂	0xwis16pkr	3m	9v
+三ツ木庭球場	0xrsx15j39	2s	ux
+一ツ木弘法道の碑	0w7it10hd3	3m	r1
+愛知銀行一ツ木支店	0w6hg10hcd	5g	r1
+碧海信用金庫一ツ木支店	0w65a10gyy	5g	r1
+髙野山大師教会一ツ木支部	0w6mi10hsb	40	r1
+日本空手道不動会刈谷一ツ木支部道場	0w6b710ho9	3d	r1
+四ツ木斎場	0xr5t16j45	3s	vf
+三ツ木橋	0xdsa169tp	4m	ue
+三ツ木橋	0yhkd15r23	4m	dd
+三ツ木橋	0yvzv15b2b	4m	16f
+四ツ木橋	0xe1215siy	4m	v6
+四ツ木橋	0xpxj16i31	4m	vf
+墨田区四ツ木橋	0xpr716hu4	4m	ub
+新四ツ木橋	0xplt16hue	31	ub
+新四ツ木橋	0xpum16i2s	4m	ub
+西三ツ木橋	0xvkn15g8h	4m	bx
+西三ツ木橋	0xwbr15g2n	4m	bx
+八広駅新四ツ木橋下自転車駐車場	0xpnw16hvx	5k	ub
+向島警察署 四ツ木橋交番	0xpmz16hqj	58	ub
+四ツ木橋児童公園	0xdyi15slg	3g	v6
+四ツ木橋南詰	0xpo216hqr	31	ub
+荒川四ツ木橋緑地	0xpmc16i54	3g	ub
+荒川四ツ木橋緑地少年サッカー場A面	0xp5f16ikm	2s	ub
+荒川四ツ木橋緑地少年サッカー場B面	0xp7616iix	2s	ub
+荒川四ツ木橋緑地少年野球場B面	0xoyv16irf	2s	ub
+荒川四ツ木橋緑地少年野球場C面	0xp0916ipx	2s	ub
+荒川四ツ木橋緑地少年野球場D面	0xp2216io4	2s	ub
+荒川四ツ木橋緑地少年野球場E面	0xp3h16imm	2s	ub
+荒川四ツ木橋緑地球技場	0xq3516hmw	2s	ub
+荒川四ツ木橋緑地競技場	0xq6f16hkc	2s	ub
+荒川四ツ木橋緑地野球場A面	0xq9q16hhw	2s	ub
+荒川四ツ木橋緑地野球場B面	0xqbm16hgo	2s	ub
+四ツ木橋野球場b面	0xq0b16i55	2s	vf
+二ツ木歯科	0xwh916p81	4n	9v
+二ツ木歯科医院	0xwg616pa5	4n	9v
+二ツ木消防センター	0xwj816pjy	4r	9v
+六ツ木町アパート18号棟	0xuhx16irn	37	vj
+六ツ木町アパート1号棟	0xuf216imn	37	vj
+一ツ木町落合集会所	0w6fg10ic0	3h	sd
+一ツ木神明社	0w6sz10hmw	40	r1
+七ツ木神社	0x0tz15qmc	4e	11d
+三ツ木神社	0yhgr15qnl	31	dd
+三ツ木神社の大欅	0yhjq15qno	57	dd
+一ツ木福祉センター	0w6hu10hk4	3c	r1
+三ツ木稲荷神社 大山祇社 満潮宮	0xgwb16a33	4e	u8
+三ツ木簡易郵便局	0txeq0ugrv	5d	q8
+三ツ木聖蹟桜ケ丘ビル	0xjmi15opu	4b	uc
+三ツ木自治会館	0y50q15k81	3h	de
+東三ツ木自治会館	0y0or15nht	3h	cx
+一ツ木薬局	0xlnc16aso	54	v3
+一ツ木薬局	0xyw1165ge	54	bh
+三ツ木薬師前/薬師前バス停	0xs1q15iqc	31	ux
+一ツ木製作所	0w6sb10i8m	47	r1
+四ツ木製麺所	0xq0o16jdj	7	vf
+刈谷市営一ツ木西住宅	0w6wq10gwb	37	r1
+三ツ木診療所	0xgrn16a4f	2h	u8
+六ツ木診療所	0xubs16ipj	4h	vj
+四ツ木診療所	0xq2516j1j	3l	vf
+上島珈琲店赤坂一ツ木通り店	0xlho16au1	1b	v3
+鳥貴族赤坂一ツ木通り店	0xlk716at4	7	v3
+赤坂一ツ木通郵便局	0xlkq16atx	5d	v3
+刈谷一ツ木郵便局	0w6gn10hmc	5d	r1
+六ツ木都住	0xv3616iti	31	vj
+刈谷上水道一ツ木配水場	0w6co10haz	47	r1
+赤坂一ツ木陵苑	0xll616ass	40	v3
+四ツ木駅	0xpv916igq	31	vf
+四ツ木駅バス停	0xpwk16if4	31	vf
+四ツ木駅前	0xpvp16ijg	5k	vf
+葛飾警察署四ツ木駅前交番	0xpvj16iea	58	vf
+四ツ木駅北口	0xpy716ify	5k	vf
+月極団地一ツ木駐車場	0xyo91662n	5k	bh
+二ツ杁調剤薬局	0wkcd104wi	54	s8
+二ツ杁駅前郵便局	0wkec104w6	5d	s8
+八ツ杉千年の森	0y1xm0yyc3	25	11u
+つ村	0vzsu0xrvk	1o	13
+八ツ松	0wb8w10eb1	31	rj
+貝塚市三ツ松	0uv8n0wz67	21	fs
+六ツ松グリーンタウン公園	0ud420tec3	3g	1dg
+貝塚警察署三ツ松交番	0uvp00wz4m	58	fs
+六ツ松亭	0ud9s0te6h	o	1dg
+三ツ松住宅35棟	0uvem0wylr	37	fs
+三ツ松住宅40棟	0uvfu0wyjs	37	fs
+三ツ松住宅41棟	0uvew0wyk3	37	fs
+三ツ松住宅42棟	0uve40wyku	37	fs
+三ツ松住宅45棟	0uvej0wynb	37	fs
+貝塚市立三ツ松保育所	0uvom0wyjs	49	fs
+一ツ松児童遊園地	0w3sl0y57l	3g	xh
+八ツ松公園	0vk4d0wxmp	3g	3j
+八ツ松公園	0wbbi10eqm	3g	rj
+西神南三ツ松公園	0vj3h0w8f2	3g	3c
+三ツ松団地	0uvit0wyhd	31	fs
+三ツ松団地28棟	0uvkn0wyib	37	fs
+三ツ松団地29棟	0uvjz0wyix	37	fs
+三ツ松団地30棟	0uvjz0wyjy	37	fs
+三ツ松団地31棟	0uvj40wyk1	37	fs
+三ツ松団地32棟	0uvhu0wyke	37	fs
+三ツ松団地33棟	0uvh70wykv	37	fs
+三ツ松団地34棟	0uvft0wyl5	37	fs
+三ツ松団地36棟	0uvje0wyi3	37	fs
+三ツ松団地37棟	0uvim0wyin	37	fs
+三ツ松団地38棟	0uvhq0wyix	37	fs
+三ツ松団地39棟	0uvgs0wyjc	37	fs
+三ツ松団地南	0uvek0wyjb	31	fs
+三ツ松団地折返場	0uv9b0wyly	31	fs
+三ツ松大橋	0uw050wyf1	31	fs
+オークワ 貝塚三ツ松店	0uvjo0wz00	2u	fs
+八ツ松東公園	0wb5t10etl	3g	rj
+三ツ松歩道橋	0uvt60wye5	31	fs
+三ツ松第2団地	0uvro0wyof	31	fs
+三ツ松第二住宅11棟	0uvpb0wyrg	4b	fs
+三ツ松第二住宅1棟	0uvtq0wypa	4b	fs
+三ツ松第二住宅2棟	0uvul0wypp	4b	fs
+三ツ松第二住宅3棟	0uvtr0wyqp	4b	fs
+府営貝塚三ツ松第二住宅4棟	0uvs80wypt	4b	fs
+三ツ松第二住宅5棟	0uvsr0wys3	4b	fs
+三ツ松第二住宅6棟	0uvs00wysd	4b	fs
+三ツ松第二住宅7棟	0uvrg0wyq3	4b	fs
+一ツ松製麺所	0u3bj0rui2	n	qg
+中津一ツ松郵便局	0t51z0o0ir	5d	df
+貝塚三ツ松郵便局	0uvgm0wyi5	5d	fs
+一ツ松鮮魚店	0tnel0nft5	5i	129
+八ツ林	0ya0y15q76	31	cc
+川島町上八ツ林	0ya6015qez	21	cc
+八ツ林バス停	0ya2g15q76	31	cc
+三ツ林ビル	0w4im0xs5f	3n	11
+四ツ枝橋	0vhjh11yv0	4m	1cv
+二ツ柳会館	15jc417y8s	3h	165
+二ツ柳農村公園	15jbx17y8d	3g	165
+一ツ根公園	0w7ps1085u	3g	s3
+深谷七ツ梅むら	0ypne15big	2o	cu
+八ツ梅公園	0x22y0zwoz	3g	lx
+七ツ梅酒造跡	0ypmz15bj1	1m	cu
+七ツ梅酒造跡	0yq0015bvw	1m	cu
+二ツ梨IC	0z0c10z786	2b	zi
+二ツ梨IC	0z0ir0z7w3	2b	zi
+二ツ梨町公民館	0z07d0z7at	3h	zi
+一ツ森	182pb16zbe	45	1bx
+七ツ森	11nay16yhh	3g	152
+七ツ森	12dax17ib7	45	ke
+三ツ森	0vppp0wojx	4a	38
+二ツ森	11n3n17bv4	45	152
+二ツ森	16n8718wu4	45	nm
+二ツ森	179fe19rsc	45	ng
+二ツ森	17srz174b3	45	15r
+八ツ森	14ch918cey	45	hf
+三ツ森アパート	13seh18x9g	37	hf
+二ツ森コース	17sku1744h	57	15r
+三ツ森だんご家	0vps10wohn	1c	38
+七ツ森ドライブイン	13hdc18rvo	7	hk
+七ツ森ペンション村	11nit16yfp	22	152
+三ツ森 まんじゅう店	0vpps0wokc	1g	38
+三ツ森之嶽	0drhv0gr8b	40	wb
+二ツ森亨ダンスアカデミー	0xn4t16cze	2s	u6
+二ツ森会館	17buv181if	3h	15w
+新潟市三ツ森児童館	12d45152pi	4c	t8
+一ツ森公園	15z7n178du	3g	164
+二ツ森公園	1711g17063	3g	15m
+秋田市一ツ森公園バーベキュー場	168o9172gk	3g	164
+秋田市一ツ森公園バーベキュー場	169cm170do	3g	164
+七ツ森古墳群	0rrep0o8o7	3m	dt
+二ツ森司ダンススクール	0xgob162d7	2s	tz
+七ツ森地域交流センター	169by1919e	3h	ny
+七ツ森墓地公園	167sw1901v	3g	oc
+七ツ森大橋	13hqr18mfz	4m	he
+三ツ森太閤通店	0vprk0wohj	1h	38
+雫石町立七ツ森小学校	1687d1919t	43	oc
+三ツ森山	11mcx17j62	45	14i
+二ツ森山	0xdjk11amk	45	li
+二ツ森山	12qd117qce	45	jr
+二ツ森山	1697819fjd	45	o0
+二ツ森山	16ycq196v5	45	nm
+三ツ森山(灰縄山)	0wdks12gg7	45	1cw
+宮城県七ツ森希望の家	13jvt18oqq	3c	hh
+八ツ森新城	13y1c19gfb	3m	hv
+三ツ森本店	0vptd0wohz	28	38
+三ツ森本店	0vptn0woif	1o	38
+白神自然学校一ツ森校	18cg1176tz	3t	1c7
+六ツ森楽器店	0va990tjpb	4l	mo
+七ツ森樹木葬	13j4l18oe0	40	he
+七ツ森湖畔公園	13hpn18lz6	3g	he
+七ツ森湖畔公園管理事務所	13hlx18mhv	3g	he
+三ツ森 炭酸泉店	0vply0wope	4a	38
+三ツ森炭酸泉店	0vplu0wopc	1i	38
+七ツ森神社	0vmmj12ftc	40	1d6
+二ツ森神社	0wbey0w8i4	40	2h
+二ツ森 (秋田県・青森県)	16bsh1745n	45	164
+三ツ森稲荷	0w5i30xrwx	40	11
+三ツ森簡易郵便局	12dwa152pt	5d	t8
+二ツ森貝塚館	18gze19hby	57	1bt
+三ツ森金の湯前店	0vpqk0woio	1i	38
+三ツ森 駅前店	0vpxb0wof0	1h	38
+八ツ森駅 跡地	138qu186pr	57	h3
+竹田警察署七ツ森駐在所	0rrpd0o6t3	58	dt
+四ツ樋	0vbbl0tqiy	3m	mw
+四ツ樋(南)	0vbb80tqjl	3m	mw
+高ツ樹	0wj6u10f59	7	rb
+みツ橋	0xkas15eoa	1h	u3
+エステート五ツ橋	134b618r84	57	h7
+ゴルフカフェ四ツ橋	0vgdz0x7qd	2l	et
+一ツ橋	0uu300r78w	31	pj
+一ツ橋	0x30v15jq4	4m	111
+一ツ橋	0x8kl0rqq4	31	oj
+一ツ橋	0xmqr16clu	4m	u6
+三ツ橋	0v6bs0reer	31	pj
+三ツ橋	0x08715xys	5j	10q
+三ツ橋	0xfgp0wbtv	31	x
+三ツ橋	0xrsw15kz5	31	ux
+三ツ橋	0yq4p15dny	4m	cu
+三ツ橋	0yrbm15j7k	31	cw
+二ツ橋	0x5ee15s9f	31	10r
+二ツ橋	0xkkf166rd	31	v2
+二ツ橋	0xxl7168j2	4m	cb
+二ツ橋	0xzr616dhx	31	d4
+二ツ橋	0yvac15pzg	4m	w3
+二ツ橋	0z60o14vnh	4m	16g
+八ツ橋	0x43j15fea	4m	100
+八ツ橋	0y6t7168ys	4m	bj
+四ツ橋	0v3w80x45m	4m	e1
+四ツ橋	0vgc20x7pl	31	et
+御車八ツ橋	0w4l60xsu3	5i	19
+本家八ツ橋	0w2xf0xsyj	5i	13
+本家八ツ橋	0w6h80xqpq	4a	12
+本家八ツ橋	0w7if0xut1	5i	18
+甘露納豆みツ橋	0xka115f4u	7	u3
+聖護院八ツ橋	0w5230xtry	7	19
+聖護院八ツ橋	0w53s0xtnn	5i	19
+聖護院八ツ橋	0w8ia0xpq9	28	14
+舎人二ツ橋	0xwds16dj3	4m	vj
+餅商一ツ橋	0ur8t0xn11	1i	g3
+四ツ橋AYクリニック	0vg6l0x7r1	3l	eb
+一ツ橋 IC	0xmpu16clt	2b	u6
+西尾八ツ橋 SWEETS CAFE	0w47y0xry6	1a	11
+四ツ橋YMビル	0vg8x0x7oq	4b	et
+四ツ橋カフェ	0vgio0x7ok	1a	et
+共立女子大学神田一ツ橋キャンパス 2号館	0xmy016ceb	3u	u6
+四ツ橋スターパーキング	0vg3h0x7n0	5k	et
+四ツ橋スタービル	0vg4e0x7mp	4b	et
+一ツ橋センタービル駐車場	0xmya16cis	5k	u6
+四ツ橋セントラルハイツ	0vfyw0x7io	4b	et
+四ツ橋せんべい	0ydkr15kdk	5i	co
+四ツ橋せんべい文化通り店	0ydj715lgu	1g	co
+四ツ橋せんべい本店	0ydks15kdm	1g	co
+二ツ橋の水辺	0x5cm15s5c	3g	10r
+舎人二ツ橋の由来	0xwaw16dia	3m	vj
+京山科八ツ橋の郷 京栄堂	0w3dv0xw3d	7	17
+三ツ橋ぱんじゅう	0v2220zt8n	7	2
+一ツ橋ビル	0xn0416cej	4b	u6
+三井四ツ橋ビル	0vg490x7p2	4b	et
+二ツ橋ビル	0uovl0u3st	3n	1dt
+四ツ橋ビルディング	0vgdt0x7qd	3n	et
+五ツ橋ファーマシー	134gg18r52	54	h7
+八ツ橋ふとん店	0vgyz0x45z	3x	en
+一ツ橋ホール	0xmzf16cdc	3i	u6
+四ツ橋中埜ビル	0vg3v0x7qx	4b	eb
+福山市立一ツ橋中学校	0v1vz0sq5f	3a	po
+西尾八ツ橋京都駅倉庫	0w4b10xs8f	7	11
+四ツ橋会 就労継続支援B型事業所オーダーメイド	0va3s0til5	3c	mo
+一ツ橋保育園	0t34p0szp0	49	1eo
+横浜市二ツ橋保育園	0x60215sii	49	10r
+二ツ橋児童遊園	0wu2515yko	3g	11f
+馬見塚三ツ橋児童遊園	0yw6y155zv	3g	16f
+一ツ橋公園	0vokd0x16q	3g	2j
+一ツ橋公園	13crr17o6n	3g	jx
+三ツ橋公園	0yz3v15xhh	3g	vp
+三ツ橋公園	1crgx17gy7	3g	5g
+九ツ橋公園	0vmkx11d65	3g	sp
+二ツ橋公園	0x5dg15sl2	3g	10r
+八ツ橋公園	0x3zp15fht	3g	100
+日吉二ツ橋公園	0wi3f105l6	3g	r7
+木場三ツ橋公園	0vogl0vjxm	3g	2r
+一ツ橋出口	0xmwt16cds	2b	u6
+二ツ橋北部土地区画整理事務所	0x5wg15scn	3d	10r
+二ツ橋北部自治会館	0x5px15sak	3h	10r
+二ツ橋医院	0x5nm15s8u	2h	10r
+三ツ橋南公園	0yypy15xgk	3g	vp
+二ツ橋南公園	0x58s15sd6	3g	10r
+二ツ橋南公園トイレ	0x57915sc5	2x	10r
+二ツ橋南公園 集会所	0x57g15sdn	3h	10r
+三ツ橋商事	0xrfz16dhu	4a	ve
+三ツ橋商事 リサイクル部	0xqyl16dr7	38	ve
+二ツ橋商店	12t8416ya4	4a	kk
+四ツ橋商都ビル	0vg4a0x7qk	4b	eb
+二ツ橋地名由来の碑・石橋供養塔	0x5iu15s4o	57	10r
+横浜市二ツ橋地域ケアプラザ	0x5br15sl4	3c	10r
+三ツ橋地蔵堂	0wfwn0yp8n	40	xm
+二ツ橋小学校	0x5uq15sja	31	10r
+アクセスジョブ四ツ橋 就労移行支援事業所	0vg5s0x7em	4c	et
+三ツ橋屋	0xsm015hmy	4a	v5
+八ツ橋屋	0w5440xtow	1h	19
+広瀬八ツ橋屋	0x75r0xdpa	4a	11w
+八ツ橋屋西尾為忠商店新新京極店	0w6160xsmk	4a	12
+本家八ツ橋嵐山店	0w6hj0xlqh	1o	16
+四ツ橋川崎ビル	0vg5z0x7r5	4b	eb
+四ツ橋平和ビル	0vg350x7qh	4b	et
+八ツ橋幼稚園	0x4zy15tbn	49	10m
+イオンフードスタイル 四ツ橋店	0vgdh0x7pi	2u	et
+ライフエステート 四ツ橋店	0vgf20x7hw	2u	et
+上島珈琲店四ツ橋店	0vgjl0x7qs	1b	et
+五十君商店四ツ橋店	0vgho0x7rw	3d	eb
+日産神奈川瀬谷二ツ橋店	0x5dy15s74	59	10r
+炭火焼鳥権兵衛四ツ橋店	0vgdq0x7ru	p	et
+肉屋金星四ツ橋店	0vgdu0x7ry	1o	et
+ティーバランス 四ツ橋店 パーソナルジム	0vgkl0x7j5	2s	et
+二ツ橋愛燐幼稚園	0x57o15s60	49	10r
+一ツ橋接骨院	0t3bf0sztp	4f	1eo
+三ツ橋搾油所	12zic18t0e	5i	h3
+四ツ橋新興産ビル	0vg8w0x7ps	4b	et
+四ツ橋昭和ビル	0vgez0x7ij	4b	et
+一ツ橋書店	0xo9616alu	4k	ul
+井筒八ツ橋本店	0w5r00xt06	4a	19
+西尾八ツ橋本店	0w6ug0xtim	7	18
+南蛮食堂四ツ橋本町店	0vgqu0x7q5	8	et
+井筒八ツ橋本舗	0w6q20xn3e	1h	16
+御殿八ツ橋本舗	0w51a0xtml	4a	19
+東山八ツ橋本舗	0w78k0xt76	1i	18
+都八ツ橋本舗	0w6o50xtis	1h	18
+井筒八ツ橋本舗 きょうこのみ店	0w4e20xrxn	28	11
+井筒八ツ橋本舗 三条店	0w62w0xsna	7	12
+井筒八ツ橋本舗京都ブライトンホテルスーベニアショップ	0w7ag0xrqf	4a	10
+井筒八ツ橋本舗大阪店	0vln90x4zp	1f	fq
+井筒八ツ橋本舗嵐山駅店	0w6ky0xlp1	1i	16
+井筒八ツ橋本舗新光悦	0weyv0x61u	7	1d
+井筒八ツ橋本舗 新光悦店	0wezp0x60j	4b	1d
+聖護院生八ツ橋 東京支店	0xhaq16biy	28	u8
+一ツ橋歯科クリニック	0xmsc16cnw	4n	u6
+四ツ橋歯科・矯正歯科クリニック	0vgd20x7rg	4n	et
+二ツ橋水辺公園	0x5cp15s5d	3g	10r
+本家八ツ橋清水南店	0w4zg0xtcn	7	19
+三ツ橋獣医科クリニック	0x3vo15zip	3k	10j
+横浜二ツ橋町	0x53215sbo	5k	10r
+八ツ橋発祥の地の碑	0w6rl0xtg9	57	18
+本家西尾八ツ橋祇園店	0w5ot0xt4w	1o	19
+二ツ橋神明社	0x5ip15sei	40	10r
+二ツ橋神明社公会堂	0x5iq15sek	4e	10r
+本家八ツ橋稲荷店	0w2z70xsnv	1f	13
+聖護院八ツ橋 稲荷店	0w2zi0xsw0	1i	13
+二ツ橋第二公園	0x56715s4q	3g	10r
+聖護院八ツ橋総本店	0w2xf0xswk	5i	13
+聖護院八ツ橋総本店	0w6tk0xtis	7	18
+聖護院八ツ橋総本店	0w6tv0xtiw	5i	18
+聖護院八ツ橋総本店京極店	0w62d0xslz	1h	12
+聖護院八ツ橋総本店 熊野店	0w6rl0xthi	5i	18
+四ツ橋 腎泌尿器科こじまクリニック	0vg900x7ou	2h	et
+本家西尾八ツ橋茶屋清水坂店	0w53m0xtpb	1h	19
+五ツ橋製菓 第一工場	0wk5l1031l	1g	qy
+八ツ橋西尾為忠商店	0w7hw0xuul	5i	18
+本家八ツ橋西尾 熊野店	0w6s20xtge	5i	18
+本家八ツ橋西尾老舗	0w6u90xtid	5i	18
+四ツ橋診療所	0vgfw0x7ku	3l	et
+二ツ橋谷公園	0x5hh15sbv	3g	10r
+二ツ橋谷公園 (やとこうえん)	0x5ha15sbu	3g	10r
+四ツ橋跡	0vgci0x7rs	3m	et
+旧名所 四ツ橋跡	0vgcr0x7ri	57	et
+西尾八ツ橋銀閣寺店	0w7hz0xut2	7	18
+本家八ツ橋銀閣寺本店	0w7if0xush	1f	18
+江戸城一ツ橋門	0xmoc16cm8	57	u6
+旧一ツ橋門石垣	0xmpq16cm5	57	u6
+四ツ橋食品	13hn417jn7	2u	kb
+四ツ橋駅	0vg6h0x7py	3b	et
+四ツ橋駅 (Yotsubashi Sta.)	0vgay0x7qp	3b	et
+四ツ橋駅 北改札	0vgdk0x7r8	3b	et
+二ツ橋駅跡	0x5ph15sdv	57	10r
+天理教四ツ水布教所	0t48b0m48e	40	13c
+二ツ江	13usq18ypd	31	hf
+パークビュー四ツ池	0vlcx1209y	57	1cv
+七ツ池	0uxf40skn8	46	po
+七ツ池	0uy0h0r7iu	46	pj
+七ツ池	0vamq0sd5r	57	pg
+七ツ池	0vzqu0xlya	46	1s
+七ツ池	0xpur18kod	3g	ac
+三ツ池	0v0kl0x3ab	46	e1
+三ツ池	0v3e20x9jj	46	e3
+三ツ池	0v3oh0xp15	46	gv
+三ツ池	0vj3i11fs7	46	sp
+三ツ池	0vkpj11ddm	46	sp
+三ツ池	0vo860xiir	46	f3
+三ツ池	0vpwc0x6iu	31	fq
+三ツ池	0vpyl0x6n1	46	fq
+三ツ池	0vqup0xo0f	31	fb
+三ツ池	0w8vf10ez1	46	sn
+三ツ池	0wg0f0ubxh	46	mt
+三ツ池	0wh6v10kxm	46	rz
+三ツ池	0whc710l3v	46	rz
+三ツ池	0wsm316k8u	31	9j
+上七ツ池	0uob80xakd	46	b4
+下七ツ池	0uo2l0xal0	46	al
+中七ツ池	0uo7s0xaks	46	b4
+二ツ池	0ux0h0wyvb	46	fs
+二ツ池	0v2430zv90	46	2
+二ツ池	0v6ir0xfdz	46	fm
+二ツ池	0vk2m0xsbm	46	gb
+二ツ池	0vu230xcny	46	fo
+二ツ池	10iaj10dhj	46	zd
+二ツ池	1fo9a1hwmh	46	7y
+八ツ池	0ukhb0twki	46	1dr
+北二ツ池	0v7c30xp66	46	gi
+四ツ池	0v08e0x210	46	f5
+四ツ池	0v6a30x4sh	46	e9
+四ツ池	0vles12084	46	1cv
+四ツ池	0vlg11200u	46	1cv
+四ツ池	0vrjl0vet8	46	2r
+四ツ池	0vrpn0vex7	46	2r
+四ツ池	0vrv10vez5	46	2r
+槇塚台三ツ池	0v1ix0x9b9	46	e5
+七ツ池1号	0w1mc10vep	46	rr
+七ツ池2号	0w1oa10vgb	46	rr
+七ツ池3号	0w1p510vfx	46	rr
+四ツ池Reborn接骨院	0vlko11zog	50	1cv
+三ツ池グラウンド	0xz0x160hc	2s	bk
+三ツ池グランド	0w6o30y6fz	3g	xt
+二ツ池セレトナ	0w7ha10dnn	4b	rm
+四ツ池ハイツ	0v63v0x4r5	37	e9
+四ツ池ファーマシー	0vlig11zzt	2y	1cv
+二ツ池プロジェクト	0x9d51649b	3g	10z
+四ツ池メディカルヴィレッジ	0vlkq12030	2h	1cv
+四ツ池レークゴルフセンター	0vrrr0vew0	2r	2r
+三ツ池(上段)	0ta4n0wzik	46	b9
+一ツ池上池	0vks10xo1h	46	gt
+三ツ池上池	0ujzu0x29r	46	ba
+三ツ池(下段)	0ta8l0wzec	46	b9
+一ツ池下池	0vkq50xnyo	46	gt
+三ツ池下池	0uk340x27f	46	ba
+三ツ池下池	0vmtq0um2h	46	mp
+三ツ池下池	0wf9l10i9w	46	rz
+三ツ池(中段)	0ta630wzeq	46	b9
+三ツ池中池	0uk0f0x27y	46	ba
+三ツ池中池	0vmz40ulxm	46	mp
+三ツ池保育園	0w4so108ys	49	s3
+東海市立三ツ池保育園	0w4so108yu	49	s3
+二ツ池児童公園	0wky40ys0u	3g	xu
+三ツ池児童館	0w4l8108zr	3h	s3
+三ツ池児童館	0wl5z0ys18	4b	xu
+東海市立三ツ池児童館	0w4la108zs	3h	s3
+豊郷町三ツ池児童館	0wl6b0ys0f	3h	xu
+一ツ池公園	0vl531205v	3g	1cv
+七ツ池公園	0uxnx0r7q0	3g	pj
+三ツ池公園	0vf8s0w96w	3g	39
+三ツ池公園	0vl7g0vumt	3g	2l
+三ツ池公園	0w31c10ce6	3g	s2
+三ツ池公園	0w4rb108sk	3g	s3
+三ツ池公園	0w6nb0y6fc	2s	xt
+三ツ池公園	0w88k10cju	3g	rm
+三ツ池公園	0wcib10i0y	3g	s4
+三ツ池公園	0wf9m10ia3	3g	rz
+三ツ池公園	0wuqo10qn5	3g	lq
+三ツ池公園	0x9rr164z1	3g	10z
+二ツ池公園	0w7lh10dou	3g	rm
+二ツ池公園	0wi2o10bz1	3g	r9
+二ツ池公園	0x9ke1648t	3g	10z
+二ツ池公園	0xrqs15n3e	31	ut
+四ツ池公園	0vlhk12046	3g	1cv
+四ツ池公園	0vlnw120fn	3g	1cv
+小鹿公園(二ツ池公園)	0w3gp13hpk	3g	1dc
+橫濱県立三ツ池公園	0x55115m50	3g	111
+野方三ツ池公園	0wf6z10idb	3g	rz
+三ツ池公園 カエルプール	0x9ah164x3	34	10z
+二ツ池公園グラウンド	0w7gh10drh	2s	rm
+野方三ツ池公園交流館	0wf8710ic6	3h	rz
+四ツ池公園児童広場	0vliz120ch	3g	1cv
+三ツ池公園入口	0x9h5165az	31	10z
+四ツ池公園入口	0vkyb120fn	31	1cv
+三ツ池公園北門	0xa4y1652x	31	10z
+四ツ池公園第2野球場	0vll7120iq	2s	1cv
+四ツ池公園自由広場	0vli1120ag	3g	1cv
+四ツ池公園陸上競技場	0vlq8120ek	2r	1cv
+四ツ池公園駐車場	0vli7120dj	5k	1cv
+三ツ池動物病院	0xa3n165l7	3k	10z
+三ツ池口	0x8zg164vg	31	10z
+三ツ池園地	0xz3e160b0	46	bk
+三ツ池奥池	0vn2k0um0j	46	mp
+三ツ池小学校	0w4zp108yz	43	s3
+市立三ツ池小学校	0w4z5108yu	43	s3
+三ツ池幼稚園	0xa9o1658b	49	10z
+三ツ池広場	0wl5a0ys1c	3g	xu
+豊郷町役場三ツ池教育集会所	0wl6a0ys0g	4c	xu
+東海市立三ツ池敬老の家	0w4tx108zs	3c	s3
+三ツ池整形外科	0wcju10hqf	2h	s4
+三ツ池第1公園	0x0c8107lh	3g	lm
+三ツ池老人憩の家「寿荘」	0wl1b0yrzx	3c	xu
+七ツ池自然公園	0vaom0sd5f	3g	pg
+愛進堂三ツ池薬局	0x058107qk	54	lm
+草津市三ツ池運動公園	0w6iw0y6ei	3g	xt
+三ツ池道	0x9rh165va	31	10z
+野方三ツ池集会場	0wf6710if6	3h	rz
+三ツ池駐車場	0xyye160i7	5k	bk
+エヴァーグリーン横浜三ツ沢	0x5g7160x8	3z	10v
+メゾン・シュプレー三ツ沢	0x5j7160vq	57	10v
+ラミアール三ツ沢	0x5gn1610k	3z	10v
+俺たちの丘三ツ沢	0x5ms160oa	2s	10t
+四ツ沢	10byu17o0f	45	14g
+富士市三ツ沢	0wis4142bw	7	1cj
+三ツ沢 IC	0x5xn160gz	2b	10j
+三ツ沢ガーデン山	0x6ep161fd	37	10t
+藤和三ツ沢コープ	0x5gs160xw	3z	10v
+三ツ沢せせらぎ緑道 水門広場	0x65v160nf	3g	10t
+三ツ沢ハイタウンクリニック	0x5gt160sq	2h	10v
+三ツ沢パークハウス	0x5jg160zx	3z	10v
+三ツ沢ホルモン食堂横浜	0x66t161aj	t	10t
+三ツ沢ホワイトハウス	0x5k9160yw	3z	10v
+三ツ沢モータース	0x65t161eh	59	10t
+ソフトバンク 三ツ沢上町	0x66m160wq	3y	10t
+三ツ沢上町ひろば公園	0x6eu160lx	3g	10t
+三ツ沢上町公園	0x6c7160mp	3g	10t
+三ツ沢上町歩道橋	0x65j160hz	4m	10j
+三ツ沢上町駅前	0x662160pg	31	10t
+三ツ沢上町駅自転車駐車場	0x65v160h3	2n	10j
+三ツ沢上町駅駐輪場	0x65s160h7	2n	10j
+三ツ沢下町公園	0x699161kb	3g	10t
+横浜市営駐輪場三ツ沢下町駅	0x66q161ir	5l	10t
+三ツ沢下町駅4番出口	0x65u161fm	4b	10t
+三ツ沢下町駅前	0x661161ff	31	10t
+三ツ沢中町	0x66416178	31	10t
+三ツ沢中町 バス停	0x66k1619n	1k	10t
+三ツ沢中町東公園	0x6dy161a1	3g	10t
+三ツ沢交番	0x65y1612v	58	10t
+神奈川警察署三ツ沢交番	0x66g16130	58	10t
+三ツ沢保育園	0x66p16106	49	10t
+グランシティ三ツ沢公園	0x5un16088	57	10j
+パークハイム三ツ沢公園	0x5j5160xe	3z	10v
+ライオンズマンション三ツ沢公園	0x5qj1619m	57	10v
+ル・グラン 三ツ沢公園	0x5l8160yt	3z	10v
+ワコーレ三ツ沢公園	0x5g1160yp	3z	10v
+ヴェラハイツ三ツ沢公園	0x5iy1613k	3z	10v
+三ツ沢公園	0x5qb160ks	1a	10t
+三ツ沢公園	0x5sk160m0	3g	10t
+二ツ沢公園	1331818q2v	3g	h3
+三ツ沢公園 Mitsuzawa Park	0x5ng160nk	3g	10t
+横浜市三ツ沢公園テニスコート	0x5q6160q2	2s	10t
+三ツ沢公園入口交差点	0x65k160is	3g	10j
+三ツ沢公園桜山	0x5us160dx	31	10j
+三ツ沢公園第三駐車場	0x5rn160s7	5k	10t
+三ツ沢公園自由広場	0x5v8160lx	31	10j
+三ツ沢公園軟式野球場	0x5mb160sa	2s	10v
+三ツ沢公園陸上競技場	0x3mp1637y	2r	10i
+三ツ沢公園陸上競技場	0x5o9160gu	2s	10j
+三ツ沢公園青少年野外活動センター	0x5rq160j0	2s	10j
+三ツ沢公園馬術練習場	0x5v8160p7	2s	10t
+三ツ沢出入口	0x5ra1615k	2b	10v
+三ツ沢出入口	0x5vu160k6	4c	10j
+三ツ沢南町	0x5s316116	31	10v
+三ツ沢南町公園	0x6291613x	3g	10t
+沢渡三ツ沢地域ケアプラザ	0x5vj161e9	3c	10t
+沢渡三ツ沢地域ケアプラザ前	0x5vd161ej	31	10t
+三ツ沢墓地	0x6bu160yc	3s	10t
+三ツ沢墓地	0x6gq160uf	3s	10t
+横浜市営三ツ沢墓地	0x6cw160zi	3s	10t
+四ツ沢大橋	0xfs513yt8	4m	l9
+三ツ澤家 本店	0x65v161jg	n	10t
+横浜市立三ツ沢小学校	0x65d16103	43	10t
+三ツ沢小学校前	0x666160z5	31	10t
+三ツ沢幼稚園	0x3na1636a	49	10i
+三ツ沢幼稚園	0x60r160zh	49	10t
+東北工業大学生活協同組合二ツ沢店	1332b18qla	4a	h3
+薬樹薬局三ツ沢店	0x5i1160o4	54	10t
+三ツ沢整形外科	0x66m161ho	2h	10t
+三ツ沢本線料金所	0x5rf160sg	4c	10t
+三ツ沢東町自治会館	0x60k161ax	3h	10t
+三ツ沢池	0x6e815zvy	31	10j
+三ツ沢池 バス停	0x6e815zw5	31	10j
+ニッパツ三ツ沢球技場	0x5ln160n1	2r	10t
+ニッパツ三ツ沢球技場・横浜fマリノス ゴール裏	0x5qa160kp	2s	10t
+ニッパツ三ツ沢球技場・横浜fマリノス ゴール裏	0xbk015uxs	2s	10y
+三ツ沢町上	0wjsy143d3	31	1cj
+八ツ沢発電所	0xh7814xs8	47	kp
+八ツ沢発電所施設第1号水路橋	0xgw514oji	4m	kv
+三ツ沢眼科	0x66q161hc	4x	10t
+八代四ツ沢砂防公園	0xfuf13ywz	3g	l9
+三ツ沢第一歩道橋	0x5q9160tl	4m	10v
+三ツ沢総合グランド入口	0x5pv160u8	31	10v
+三ツ沢総合グランド入口バス停	0x5px160u4	31	10v
+上野原町立八ツ沢老人福祉センター	0xk4z14tvq	3c	kp
+三ツ沢自動車整備工場	0x65u160qq	59	10t
+三ツ沢薬局	0x3xe1607s	54	10j
+三ツ沢西町	0x63d160jq	31	10j
+三ツ沢西町 バス停	0x65k160is	31	10j
+三ツ沢調剤薬局	0x66q1617b	54	10t
+三ツ沢貝塚	0x5uu16170	57	10t
+三ツ沼	0yh2q15com	31	c8
+三ツ沼	16k9p18rwp	46	nm
+二ツ沼	10xxo190e1	46	14p
+六ツ沼山	1ef081d41n	45	62
+二ツ沼直売所	10xnw190c9	4a	14p
+広野町二ツ沼直売所 のらっこ	10xng190ce	48	14p
+二ツ沼総合公園	10xrf190hd	3g	14p
+一秀家かツ泉 三原店	0umkv0voia	n	2o
+三ツ波	0xn5516d7j	3d	u6
+八ツ波製パン	0vims0zdoz	1f	l
+七ツ洞公園	0z8d617tgv	3g	18b
+八幡浜警察署四ツ浜駐在所	0sr2j0q4kc	58	qi
+五ツ浦	0xgiz174vp	3	96
+七ツ海	0xqdi16jc4	7	vf
+和良比四ツ海道幼児公園	0xjmq177e1	3g	9f
+八ツ淵の滝	0wq530y4bl	4u	xy
+三ツ渕中	0ws3w10792	31	rp
+小牧市役所三ツ渕保育園	0wrwp107jd	49	rp
+市立三ツ渕保育園	0wrwa107j6	49	rp
+三ツ渕児童遊園	0wsjz107g1	3c	rp
+小牧市立三ツ渕北保育園	0wsk71076k	49	rp
+三ツ渕南公園	0wryp1075r	3g	rp
+小牧市立三ツ渕小学校	0wrwv107hf	43	rp
+三ツ渕東	0ws44107fh	31	rp
+七ツ淵神社	0t6b90sz6f	57	1eo
+三ツ渕西	0ws3a10738	31	rp
+福玉精穀倉庫三ツ渕西(営)	0wsst1070w	4b	rp
+つ満亀商事	0xobt16fai	5i	u7
+八ツ溝	0wca814ltd	31	1cf
+八ツ溝菅原神社	0t9nq0ngjj	40	11z
+一ツ滝	0x8y90vdlf	4u	3l
+七ツ滝	0z8tl0zbzo	57	zr
+七ツ滝	1355r13kvi	4u	sy
+七ツ滝	13kqq16pgc	57	kg
+七ツ滝	13sbl16p5s	57	ko
+七ツ滝	19e4q17kwy	4u	1bc
+三ツ滝	0y3qq1158o	4u	lh
+四ツ瀬	0mbwr0mdo0	31	1fv
+一ツ瀬ダム	0q5v10o83n	46	ik
+一ツ瀬ダム展望所	0q6120o7vq	4b	ik
+三ツ瀬公園	09z9d0a4td	3g	wu
+一ツ瀬川	0pubo0oium	46	i7
+一ツ瀬川橋	0pw3t0ogws	4m	ik
+一ツ瀬川橋梁	0ptrh0olco	4m	i7
+一ツ瀬川河口	0ptp40omwt	46	ib
+一ツ瀬川河川敷	0pt680okzp	3g	i7
+一ツ瀬川漁協	0pyqv0ofvq	3o	ik
+一ツ瀬川県民ゴルフ場	0pu5e0ok40	2l	i7
+一ツ瀬川県民スポーツセンター	0pu380ok5l	2l	i7
+一ツ瀬川県民スポーツレクレーション施設	0pu3k0ok41	4b	i7
+三ツ瀬明神山	0w98y11uum	45	s1
+一ツ瀬橋	0puan0oj2m	4m	i7
+一ツ瀬青果市場	0puqz0oh22	5i	i7
+一ツ瀬鬼子母神	0pw1f0ohb3	40	ik
+一ツ瀬鼻	0suqd0ku60	4q	18v
+笠原八ツ無地	0yzyv17trn	31	17y
+笠原町八ツ無地第1児童遊園	0z05517u4n	3g	17y
+笠原町八ツ無地第2児童遊園	0z04517u39	3g	17y
+笠原町八ツ無地第3児童遊園	0z04p17u4d	3g	17y
+笠原町八ツ無地第4児童遊園	0z04817u0d	3g	17y
+笠原町八ツ無地第5児童遊園	0z0ao17u43	3g	17y
+笠原町八ツ無地第6児童遊園	0z0cg17ubl	3g	17y
+笠原町八ツ無地第7児童遊園	0z0a417u9h	3g	17y
+笠原町八ツ無地第9児童遊園	0z0ga17u6f	3g	17y
+三ツ玉	0wibi108z6	7	r5
+二ツ玉	0wj1z106zy	n	rk
+ウィルコムプラザ 知立八ツ田	0w4rv10k8p	3y	sd
+七ツ田の弘法桜	16aw9197z7	57	ny
+八ツ田児童クラブ (はやぶさクラブ)	0w4x810k9f	4b	sd
+四ツ田公園	0x50415u9e	3g	10m
+八ツ田小学校	0w4z910k7w	43	sd
+知立市立八ツ田小学校	0w4yr10k9s	43	sd
+正文館書店知立八ツ田店	0w4i810jzw	4k	sd
+正文館知立八ツ田店	0w4i010jzu	4k	sd
+四ツ田橋	0x50g15ua6	4m	10m
+八ツ田町公民館	0w4rx10ke3	3h	sd
+八ツ田神社	0w4ou10k2x	57	sd
+四ツ田稲荷	0wmk5166go	40	110
+王禅寺四ツ田緑地	0wye515yll	3g	10q
+王禅寺四ツ田緑地	0wyv515yl9	3g	10q
+王禅寺四ツ田緑地	0xeld15ud1	3g	10d
+王禅寺四ツ田緑地	0xgjq15qcl	3g	10d
+一ツ町歯科	0vjhc0wpc4	4n	3a
+一ツ町歯科医院	0vjh60wpci	4n	3a
+キューと うふ つ病院	0vet00x33l	4v	eq
+七光台と うふ つ病院	0y90316j6y	4v	ab
+八ツ白社(花岡神社奥ノ院)	0wsn110160	4e	r0
+二ツ盛	0tf570niya	7	13p
+三ツ目	0xft515ha9	31	v6
+三ツ目	101ft17yv7	31	17u
+下三ツ目	101dr17yq5	31	17u
+酒場三ツ目	0wvcd15ojf	1j	11d
+餃子二ツ目	0xif21616s	13	tz
+三ツ目ガード	0wdg514fn5	4m	1cu
+三ツ目ビル	0xmbk16fyk	37	v0
+三ツ目モータース	0xmbr16fyb	59	v0
+八ツ目や にしむら	0xhs4168r8	7	v7
+八ツ目や にしむら	0xq5416atj	7	vi
+八ツ目やまつもと	0xanv16a42	7	10a
+八ツ目や まつもと 梅屋敷店	0xd83169zq	7	ue
+四ツ目ランプ	0x70y11ixc	2b	li
+四ツ目ランプ	0x7f611jbl	2b	li
+本四三ツ目児童遊園	0xnn416g5u	3g	ub
+国分寺六ツ目古墳	0umkt0ty1m	3m	1dt
+三ツ目堂洋品店	0xr4w16c5s	4b	u5
+四ツ目屋セトモノ店	0yp7q15082	4a	cm
+六ツ目山	0ums70tynm	45	1dt
+三ツ目山公園	0xg2h15hbf	3g	v6
+三ツ目山公園	0xg7r15h7p	2n	v6
+三ツ目山西公園	0xg0515gxv	3g	v6
+四ツ目川遊砂工	0x62j11kor	46	li
+四ツ目本店	0rfml0my5h	1e	yp
+四ツ目橋	0xjrz166d0	3m	tz
+八ツ目漢方薬局 浅草店	0xoal16f6q	54	u7
+三ツ目珈琲	0xft915h98	1b	v6
+八ツ目製薬 江戸川工場	0xm7p16kh3	2a	uz
+苅谷動物病院三ツ目通り	0xmcg16g9u	3k	v0
+日高屋押上四ツ目通店	0xo5216gun	12	ub
+四ツ目饅頭	0ow4h0od7p	1g	id
+四ツ目饅頭	0owec0od19	1g	id
+四ツ目饅頭	0rikx0nc9g	1g	z7
+八ツ目鰻本舗	0xobj16f6n	9	u7
+三ツ相公園	0vo4v117z7	3g	sp
+三ツ相町公民館	0vo5j117yz	3h	sp
+三ツ相第三公園	0vo541184r	3g	sp
+三ツ相第二公園	0vnyx1184h	3g	sp
+三ツ矢	0vfes0r8dv	38	p5
+三ツ矢	0wt7h0ycx8	31	xy
+三ツ矢	0xws016m4o	4a	bs
+三ツ矢オートガス	0xo1516hkd	2e	ub
+三ツ矢オートサービス	0xra616jgx	3d	vf
+三ツ矢クリーニング	0xml616im3	2i	v0
+三ツ矢サイダー発祥の地	0vvmh0x1pp	57	2w
+三ツ矢ハウス	0otv00mmnl	3d	1gd
+八ツ矢はなの木薬局	0zf540zijb	54	zn
+三ツ矢パーキング	0xny216hk1	5k	ub
+三ツ矢ビル	0t6rt0mbr5	37	13b
+三ツ矢ビル	0vkbj0x7yt	4b	ep
+三ツ矢ビル	0wip210ajy	3n	r9
+三ツ矢ホーム	0ovg60ml30	3d	1gd
+三ツ矢交通	1876t17wzi	3d	1br
+三ツ矢印	0xq4b16av1	1k	vi
+三ツ矢商店	0xn5j16172	1v	ur
+三ツ矢商店	1591818chh	5f	15z
+三ツ矢団地前	0xzlp17n4b	31	9p
+三ツ矢堂製麺	0xgmc15knp	n	u3
+三ツ矢堂製麺	0xj3q167xt	n	v7
+三ツ矢堂製麺	0xnk415yyf	5j	uy
+三ツ矢堂製麺	0y0k415sy7	n	bq
+三ツ矢堂製麺	0y3qz15ray	n	cd
+三ツ矢堂製麺 Mitsuyado Seimen	0xk0p168eu	7	v2
+三ツ矢堂製麺 Round1前橋	0z30p14y63	7	16g
+三ツ矢堂製麺 あきる野店	0xp2g15ee5	7	tw
+三ツ矢堂製麺下北沢店	0xkj3165lh	7	tz
+三ツ矢堂製麺佐久平店	0yvpn13ku3	7	199
+三ツ矢堂製麺大山店	0xr6k168ch	n	uv
+三ツ矢堂製麺大森店	0xeme16a7j	7	ue
+三ツ矢堂製麺御徒町店	0xo3l16dw8	7	u7
+三ツ矢堂製麺池袋店	0xppw1698r	7	vi
+三ツ矢堂製麺流山店	0y0lf16pid	7	9z
+三ツ矢堂製麺深谷花園店	0yjud157r9	7	cu
+三ツ矢堂製麺渋谷店	0xk8t167x4	n	v2
+三ツ矢堂製麺溝の口ノクティ店	0xfn0161co	7	10c
+三ツ矢堂製麺蒲田店	0xcs51690b	7	ue
+三ツ矢堂製麺長野篠ノ井店	0zjgz12wmf	7	1at
+三ツ矢堂製麺静岡流通通り店	0w5ou13g85	7	1db
+三ツ矢堂製麺高田馬場店	0xobo168tj	7	um
+三ツ矢大神宮	0wz1t0yv7x	40	xx
+三ツ矢寿司	0w50b13ol3	3	1da
+六ツ矢崎浜オートキャンプ場	0wwzk0yfm8	2f	xy
+六ツ矢崎浜オートキャンプ場(運営:びわ湖高島観光協会)	0wwyc0yfoa	25	xy
+八ツ矢工業	0xnq516h06	4a	ub
+長浜信用金庫三ツ矢支店	0wz2x0yv7p	5g	xx
+三ツ矢文具店	0xnwc15jms	4a	uq
+八ツ矢新公園	0zfgx0zim1	3g	zn
+八ツ矢新第2号公園	0zfem0zimh	3g	zn
+三ツ矢橋歯科ファミリー矯正歯科	0w9xc0zrb8	4n	k
+三ツ矢消防設備	0vf400ttcg	59	mv
+三ツ矢消防設備	0vklb0xc9w	59	f1
+三ツ矢物流	0v7hq0xbxw	3b	fa
+三ツ矢物産	0xori16emm	4c	u7
+三ツ矢自動車学校	187oy17u4q	3u	1br
+三ツ矢菓子店	17ydo1a2aq	5i	1bh
+三ツ矢蒲鉾本舗	0vfbe0xcs5	5i	f9
+三ツ矢蒲鉾本舗山本本店	0vcnq0xh8a	1o	dy
+三ツ矢製菓	0wgbi1068q	1g	r6
+三ツ矢製麺所	0y0w015ta9	7	bq
+三ツ矢調剤薬局	0x0j615tzn	54	10l
+長浜三ツ矢郵便局	0wz710yvby	5d	xx
+三ツ矢酒店	0xnk3160fn	5i	ur
+三ツ矢鈑金	0xlaa16gn4	59	v0
+三ツ矢食品	0vdbz0xc12	47	ei
+一ツ石	10b6b162hh	31	vw
+七ツ石	18j8j17bq0	31	1c7
+三ツ石	0v1rr0zsvi	57	2
+三ツ石	0vylp133vi	31	1d5
+三ツ石オートキャンプ場	0x6v91092n	25	mi
+三ツ石オートキャンプ場	0xjsi102ad	25	mi
+三ツ石オートキャンプ場	0xp050zze2	25	mi
+三ツ石オートキャンプ場	0xp840zym6	25	mi
+二ツ石ダム	13y1g189ut	46	h9
+二ツ石ダム管理所	13xqx18f7d	4c	h9
+三ツ石のおに手形	168ps19c5j	1b	o0
+三ツ石ハイツ	137d918ofy	37	h7
+三ツ石ファーム	0xj9m168h3	o	v2
+七ツ石ふるさと伝承館	0zah216dbb	3h	wa
+二ツ石へき地保育所	0rh830r8kz	49	1e5
+三ツ石マンション	168qm19cbz	37	o0
+三ツ石児童公園	168vv19cea	3g	o0
+七ツ石内科	18j7i17bnm	4v	1c7
+三ツ石堤	0rjgu0m49m	46	18p
+七ツ石小屋	0xjku169rd	25	v2
+七ツ石小屋	0xwtr14oc5	21	kr
+七ツ石小屋	0xx9j14ned	3z	kr
+七ツ石山	0xxfj14n3p	45	kr
+三ツ石山	0ug430vbz7	45	qd
+三ツ石山	10etp14r8t	45	t3
+六ツ石山	0xwgv14tmt	45	uf
+六ツ石山山頂	0xvif156mk	45	vl
+三ツ石山 (鳴門市)	0ug3y0vbz9	45	qd
+三ツ石岬	0vcay14a6z	4q	1cg
+三ツ石森林公園	0yodt17arc	3g	179
+三ツ石橋	0zhbb165q6	4m	wa
+二ツ石橋	0vn9r11u4z	4m	1cv
+五ツ石歩道橋	0torl0ncxa	4m	129
+三ツ石歯科医院	1atnf18f3d	4n	4h
+三ツ石海岸	0wgoy14w0w	57	113
+七ツ石温泉	0shjo0om3s	4s	di
+三ツ石湿原	16jek18sw9	46	nm
+七ツ石神社	0xxfu14ne8	4e	kr
+三ツ石神社	168r919ca4	40	o0
+三ツ石神社の石樋	0wejb14j9s	57	1ca
+三ツ石神社駐車場	168rb19cch	5k	o0
+七ツ石稲荷神社	0shj40om3t	4e	di
+県道柏島二ツ石線開通記念碑	0rd6k0r3js	57	1e5
+三ツ石 自治会館	0um4g0qxoy	4b	p0
+三ツ石荘	0ugxv0vcu1	3z	qd
+一ツ石観光やな	0zml71770a	7	w6
+三ツ石避難小屋	16imz18six	21	nm
+三ツ石避難小屋	16jeq18sy2	21	nm
+七ツ石 雷電神社	0z5cf154md	40	16g
+三ツ石食堂	10ytk17gxy	8	15i
+一ツ石飲食店	0zmge176we	1o	w6
+四ツ神橋	17ykk19wif	4m	1bh
+多古の七ツ穴	0xflt0s2wu	3g	oj
+居酒屋四ツ竹	0fudw0ijwf	1j	1fm
+金井南谷ツ第3公園	0xdfj15pl8	3g	v6
+二ツ箭山	10lqv18rg4	45	13y
+二ツ箭山	10rsa18pn4	45	13y
+二ツ箭山	10t2v18qdg	45	13y
+壹ツ箭粟嶋神社	0zatm0zgpl	40	zj
+中川石油商店山二ツ給油所	12cvo14wsp	2e	ta
+八ツ繁歯科医院	0xlx316ih0	4n	v0
+八ツ繁歯科医院	0xmqk16j7x	4n	v0
+岡崎市六ツ美中保育園	0vyce10p9j	49	rr
+六ツ美中学校	0vyf710p4c	3a	rr
+岡崎市立六ツ美中学校	0vyet10p4x	3a	rr
+岡崎市立六ツ美中部小学校	0vyfx10p78	43	rr
+岡崎警察署六ツ美交番	0vyqj10pjr	58	rr
+岡崎市六ツ美体育館	0vyod10ph8	2s	rr
+岡崎市立六ツ美北中学校	0vz8a10qqx	3a	rr
+六ツ美北保育園	0vz3510q53	49	rr
+中日新聞六ツ美北専売店 岩瀬新聞店	0vzpt10piq	3d	rr
+岡崎市六ツ美 北部児童育成 センター	0vzd910qv7	3h	rr
+六ツ美北部学区こどもの家	0vzca10qv9	3h	rr
+岡崎市六ツ美 北部学区 市民ホーム	0vzdf10qvl	3h	rr
+岡崎市立六ツ美北部小学校	0vze410qnf	43	rr
+六ツ美南保育園	0vwxp10pcg	49	rr
+岡崎市六ツ美南保育園	0vwwk10pab	49	rr
+岡崎市立六ツ美南部小学校	0vwty10pdt	43	rr
+岡崎市六ツ美商工会	0vypq10phc	3o	rr
+六ツ美市民センター	0vypj10pim	3h	rr
+六ツ美 民俗資料館	0vypz10ph7	51	rr
+六ツ美瀬戸自動車	0vyl810po8	47	rr
+六ツ美自動車整備工場	0vyji10pce	59	rr
+六ツ美西部学区市民ホーム	0vzxw10qdn	3h	rr
+六ツ美西部小学校	0vzwu10qbb	43	rr
+六ツ美農機具センター	0vyjb10pdw	36	rr
+六ツ美郵便局	0vwz910plr	5d	rr
+六ツ美鍼灸院	0vyxi10pt3	4f	rr
+六ツ美食堂	0w29p10m0z	8	ro
+六ツ美養鶏加工協組	0vys410pik	3d	rr
+四ツ脚門	12zz618on8	3m	hb
+八ツ興屋	143zg16j8q	31	ko
+四ツ興野 IC	14iho16l89	2b	ki
+八ツ草公園	0x0if0zuyb	3g	lx
+岐阜市八ツ草公園野球場	0x0hj0zuxz	2s	lx
+八ツ草球場	0x0i90zuxy	2r	lx
+八ツ草調剤薬局	0x0hs0zv2x	54	lx
+一ツ葉	0pimm0ohrr	1j	i7
+三ツ葉	0vfut0x85h	1k	eb
+三ツ葉	0vm63117iu	5i	sp
+四ツ葉	0xk98167y5	4a	v2
+四ツ葉	12x91171jt	o	kc
+居酒屋四ツ葉	0xivu15yhs	1j	v4
+居酒屋四ツ葉	136ic18qad	5e	h7
+ラグゼ 一ツ葉(6/6 シーガイア・フォレスト・コンドミニアムへ名称変更)	0pky60oksh	57	i7
+一ツ葉PA (上り)	0pngg0olo2	2m	i7
+一ツ葉PA (下り)	0png00olpt	2m	i7
+四ツ葉オート	0zedh16lrd	59	vt
+三ツ葉グラウンド	0x9kd0wcnv	3g	t
+四ツ葉ドレス	14grp16fvp	55	ki
+四ツ葉のClover	0vu4v11cy0	50	sm
+四ツ葉のクローバー	0t0hx0m4nc	5i	13a
+四ツ葉のクローバー	0vb0p0xn8f	1a	fy
+三ツ葉ハイツ	0vdn00x78n	37	eu
+三ツ葉パーツ新潟南営業所	12a3x14z4q	59	tb
+三ツ葉パーツ新潟東営業所	12f9m14y2y	4b	ta
+四ツ葉ビル	11szy18x3m	4b	14a
+四ツ葉マンション	0vgvq0witl	37	36
+四ツ葉モーターサイクル	0wc1i10bp7	59	rj
+三ツ葉モータープール	0vdn00x78m	5k	eu
+三ツ葉亭	0xnsk1638k	5j	ur
+四ツ葉会 児童発達支援 もくもく	0v9710thcs	3o	mo
+三ツ葉会 楓荘	0r1c70p1i9	3c	ia
+一ツ葉保育園	0pjt10ojjs	49	i7
+三ツ葉保育園	0tohz0nh10	49	129
+三ツ葉台公園	0w2xj10t0o	3g	rr
+四ツ葉商会	1apsu18iu1	4a	4h
+四ツ葉園	0zrgv1193u	3c	is
+四ツ葉園授産部	0x77o0rvr7	3c	oj
+四ツ葉園更生部	0x76i0rvra	3c	oj
+三ツ葉園芸	0v9py0xf15	4a	dy
+小樽四ツ葉学園	1do0y193sm	3o	5i
+伊勢崎市立四ツ葉学園中等教育学校	0z0631563q	3u	16f
+伊勢崎市立四ツ葉学園(旧市立伊勢崎高)	0z0801562q	5m	16f
+四ツ葉寿司	136ig18q8w	3	h7
+三ツ葉屋	0xlpd15typ	4a	uj
+三ツ葉屋	0zw3c13d3y	7	197
+四ツ葉施術院	0vhq911zbp	50	1cv
+宮崎県道路公社一ツ葉有料道路 北線管理事務所	0poga0olxp	4c	i7
+一ツ葉松橋店	0r2tm0mxhr	1k	ye
+三ツ葉楽器	0z3b614yj8	47	16g
+大供四ツ葉歯科クリニック	0veq20tthj	4n	mv
+四ツ葉油化	0xmjz16e9k	4a	u0
+四ツ葉治療院	0x4bz121qr	50	1av
+一ツ葉海水浴場	0pkhf0okvo	4q	i7
+四ツ葉町第二公園	0zt3e10x18	3g	iv
+一ツ葉矯正歯科クリニック	0xbwr15vpb	4n	10y
+一ツ葉稲荷神社	0pk0o0ok77	57	i7
+四ツ葉荘	1332f18s8v	37	h6
+三ツ葉薬局	0xyjj16qqu	54	9z
+四ツ葉鍼灸接骨院	0w42h10rlz	4f	rr
+三ツ葉電機	0v2xr0xs40	59	gq
+三ツ葉養鶏	0w9250xox9	4a	14
+四ツ葉駐車場	11sz418x3j	5k	14a
+一ツ葉高校千葉キャンパス	0xgv7173t7	5m	96
+一ツ葉高校 名古屋キャンパス	0wip0108ud	5m	rf
+一ツ葉高校立川キャンパス	0xmwl15mbe	5m	vb
+一ツ葉高等学校	0r2zm0nixf	5m	yh
+一ツ葉高等学校	0r3sy0nk2n	5m	yh
+一ツ葉高等学校	0t4kt0mbn7	5m	138
+一ツ葉高等学校 代々木キャンパス	0xm811685q	5m	v2
+一ツ葉高等学校福岡キャンパス	0t4kq0mbn6	5m	138
+三ツ蔵(前蔵)	0ujqj0qy1l	57	p0
+三ツ蔵通本町	0wi7y1087g	31	r5
+三ツ藤	0xrew15iz1	31	ux
+三ツ藤三丁目児童遊園	0xro415ixg	3g	ux
+三ツ藤三丁目東児童遊園	0xrkb15iw0	3g	ux
+三ツ藤住宅	0xrg915j8s	31	ux
+三ツ藤住宅東	0xr8d15jla	31	ux
+聖光三ツ藤保育園	0xrnf15iqh	49	ux
+三ツ藤児童遊園	0xrdv15j78	3g	ux
+三ツ藤内科クリニック	0xrkk15izq	2h	ux
+三ツ藤南公園	0xr7315jf2	3g	ux
+三ツ藤橋	0xr3215jeg	31	ux
+三ツ藤自治会館	0xrei15jip	3h	ux
+武蔵村山三ツ藤郵便局	0xrg915j5o	5d	ux
+四ツ街道	0xreu15lx0	31	ut
+六ツ見橋	0xv9b10yi0	57	lh
+六ツ見食料品店宮本支店	0xvp010ynk	5i	lh
+七栄四ツ角	0xqan17jyv	31	9k
+三町四ツ角	0yslc14zzz	31	bu
+上堺四ツ角	0xh0517yrb	31	9l
+上河東四ツ角	0xh7g13q05	31	l5
+下田水四ツ角	0ua0j0rwua	31	qg
+下馬四ツ角	0wtsv15whw	31	11f
+両国四ツ角	0xojp17ncf	31	9k
+中四ツ角	0xz2y16oef	31	9z
+住野四ツ角	0xnd517j0b	31	93
+保田四ツ角	123jz157vp	31	tu
+保田窪四ツ角	0rg8i0n0zi	31	yp
+六ツ角	0t1f60mdqd	1k	137
+内野四ツ角	129th14l6f	31	td
+十文字四ツ角	1577u17zkv	31	15z
+原宿四ツ角	0wyez15t3o	31	10l
+吉沼四ツ角	0ylq316w76	31	17b
+四ツ角	0utuh0soet	31	po
+四ツ角	0wuvh15h5f	31	10e
+四ツ角	0x5rn15pxw	31	102
+四ツ角	0x9et169gb	31	10a
+四ツ角	10j62129sp	31	tn
+多久四ツ角	0tl3w0mnmu	31	12o
+大堀三ツ角	0xp2t17lz1	31	9k
+大町四ツ角	0wtol15wrk	31	11f
+工業団地四ツ角	0y7b51619r	31	bg
+成木一丁目四ツ角	0xy1j15bod	31	vl
+林四ツ角	0wm0s162wq	31	110
+桧原三ツ角	0t0is0m9wl	31	137
+横内四ツ角	0wye615h9c	31	10e
+気賀四ツ角	0vql811ucn	31	1cx
+沼垂四ツ角	12er814vbk	31	t7
+浜三ツ角	0s2f10loa2	31	2c
+白幡四ツ角	0xect17srq	31	9l
+砂取四ツ角	0reof0n04o	3m	yp
+谷田部四ツ角	0yd29170y1	31	17b
+金古四ツ角	0z5zb14q63	31	178
+鎌田四ツ角	0w11i13ck7	31	1dc
+青馬四ツ角	0xvof18boj	31	9t
+須賀四ツ角	0wu6315i2k	31	10e
+井尻六ツ角バス停	0t1gw0mdms	31	137
+林四ツ角バス停	0wm1c162wj	31	110
+横内四ツ角 バス停	0wygl15h9s	31	10e
+沼垂四ツ角バス停	12erk14vbq	31	t7
+四ツ角ベーカリー	10j63129tt	m	tn
+四ツ角まんなか公園	0zcsx14q8r	3g	16x
+四ツ角みなみ公園	0zcrc14qbk	3g	16x
+大町四ツ角中央商店街振興組合	11i7v16plf	3o	147
+三ツ角地蔵尊	0wdgd0ypo5	40	xm
+三ツ角屋	0whf30zzc0	n	qy
+六ツ角屋	0x9ep168s9	7	10a
+買取専門店大吉七隈四ツ角店	0t1rh0m7j1	4a	139
+四ツ角整骨院	0x9gq169h6	4f	10a
+六ツ角自動車整備工場	0x9g7168qm	59	10a
+浜三ツ角西	0s2gy0lo7v	31	2c
+町営四ツ角駐車場	0ygdw12rlw	5k	195
+山二ツ調剤薬局	12cjw14wy6	54	t7
+一ツ谷	0xouf13ihp	31	le
+三ツ谷	0w42x0zn70	31	6
+三ツ谷	0wg9y14nm9	31	1ca
+三ツ谷	0whke10aut	x	r9
+三ツ谷	0x8ou0rqhu	31	oj
+三ツ谷	0yus016x3c	31	186
+上四ツ谷	0xc8015g0s	31	114
+二ツ谷	0oc020mgv9	31	1fj
+二ツ谷	0wd5s14gbw	31	1cu
+六ツ谷	0y3qq1786g	31	18g
+四ツ谷	0vdaj0u3tp	31	mx
+四ツ谷	0vt7311gtr	31	ry
+四ツ谷	0wt8115900	31	zx
+四ツ谷	0xa6v15wf7	3b	10w
+四ツ谷	1333o18xa6	31	h6
+四ツ谷	183q01807p	31	1bq
+四ツ谷	187p117p6o	31	1br
+大衆割烹魚味四ツ谷	0xyd9163aj	c	bh
+座間四ツ谷	0x61k15k1x	31	10f
+東京新宿区四ツ谷	0xmcz16ab1	1v	um
+湖岸緑地 南三ツ谷	0wmsk0ym4p	3g	xj
+四ツ谷 Local	0xmex16a7w	50	um
+三ツ谷オアシス給油所	0yztf13o22	2e	1a3
+四ツ谷クリニック	0ww4115or3	2h	11d
+四ツ谷こども園	0xmdf169zj	49	um
+三ツ谷コミュニティセンター	0wa2z10eow	3h	sn
+四ツ谷コーヒースタンド	0xmey16a4n	1b	um
+上溝四ツ谷すこやか公園	0xd4c15grk	3g	116
+四ツ谷スタバル	0xmey16a4n	1k	um
+四ツ谷ちびっこ広場	0vdaj0u3s4	3g	mx
+四ツ谷デンタルオフィス	0xmke169z6	4n	um
+四ツ谷ネイルサロン【nailart irooori イロオリ】四谷三丁目	0xmcg16aqa	50	u6
+四ツ谷の立体水路	12sj616y2g	3m	kk
+三ツ谷 バス停	0vif811mha	31	1cz
+四ツ谷ファミリーハウス	0vdb00u3sm	3h	mx
+四ツ谷 ふく鶴	0xmdb16aab	1j	um
+上溝四ツ谷ふれあい公園	0xcyz15gtf	3g	114
+四ツ谷ふれあい橋	0xd1d15grn	4m	116
+仙台市下水局五ツ谷ポンプ場	132g418sta	4b	h6
+四ツ谷ポートレートギャラリー	0xmf016a9u	2g	um
+四ツ谷マンション管理総合支援事務所	0xmaf16alq	57	u6
+四ツ谷メディカルキューブ	0xmmi16amj	2h	u6
+田名四ツ谷やよい公園	0xc4515g32	3g	114
+四ツ谷レディスクリニック	0xmb616al2	2h	u6
+四ツ谷 れば屋	0xmgl16a7h	7	um
+山星四ツ谷一丁目店	0xmfh16a6r	7	um
+三ツ谷一里塚跡	0w3wb0zn3r	57	6
+四ツ谷一餅堂	0xmc616a57	3d	um
+四ツ谷三丁目	0xmhk169mq	3b	um
+四ツ谷三丁目	0xmnv16a38	3b	um
+三ツ谷下	0wg5q14nfe	31	1ca
+四ツ谷下東公園	0xm5815kw9	3g	up
+四ツ谷下西公園	0xm3h15koq	2n	up
+四ツ谷 中華火鍋 南国亭	0xmck16aix	1o	u6
+四ツ谷会館	155pj181i8	3h	15z
+四ツ谷児童遊園	0wp7b10fd4	3c	s0
+四ツ谷入口	0wy3r15ggh	31	10e
+四ツ谷入口	0y5cd15t41	31	cd
+四ツ谷入口(福島交通)	11ev117jcx	31	15f
+三ツ谷公園	0wa5x10ewc	3g	sn
+三ツ谷公園	0z6in16sl4	3g	vz
+二ツ谷公園	0x6ft162o1	3g	10t
+南二ツ谷公園	0x68b162s1	3g	10t
+四ツ谷公園	0wpf410f79	3g	s0
+四ツ谷公民館	0ww6j15otp	4c	11d
+四ツ谷前公園	0xm1x15kj6	3g	up
+四ツ谷北	0vdog0u3qz	31	mx
+一ツ谷大塚古墳	0yxzg13k4s	3m	19w
+三ツ谷工業団地	0wfw414nt2	31	1ca
+三ツ谷工業団地	0wg1r14nx3	47	1ca
+三ツ谷工業団地北	0wg5c14o2y	31	1ca
+一蘭四日市三ツ谷店	0w3yj0zn2x	7	6
+南国亭四ツ谷店	0xmbb16aix	12	u6
+天春四ツ谷店	0xmgu169k4	7	um
+金太郎四ツ谷店	0xmij16a2s	7	um
+雪梅花四ツ谷店	0xmdz16ab7	12	um
+鮨處八千代四ツ谷店	0xmdj16aaz	3	um
+二ツ谷接骨院	0zqx00zq55	4f	zf
+四ツ谷接骨院	0vrd81181k	4f	sm
+産経新聞四ツ谷・新宿専売所	0xmaw169li	4a	um
+六ツ谷橋	0y3st1786u	4m	18g
+四ツ谷橋	0vriq118bn	4c	sm
+四ツ谷橋	0xcyx15gwr	4m	114
+四ツ谷橋	0y2ny1705z	4m	17i
+二ツ谷池	0vwxl0wjkt	46	2f
+四ツ谷池	0vz8l0xt41	31	13
+京都向島四ツ谷池郵便局	0vz6h0xtb4	5d	1j
+三ツ谷沢公民館	178xp18epk	3h	169
+四ツ谷 牛タン 忍	0xmow16837	7	um
+四ツ谷用排水路	16cmt172my	46	164
+四ツ谷用排水路	16dep1721u	46	164
+土木遺産四ツ谷用水	135qd18of0	57	h7
+四ツ谷用水 聖沢掛樋	135ot18nki	57	h7
+二ツ谷町	0x61r162n7	31	10t
+四ツ谷町	0ysl212jed	3b	1ab
+四ツ谷町	0ytsv15yh8	31	176
+四ツ谷町公民館	0yskj12jgo	3h	1ab
+二ツ谷町歩道橋	0x6cp162ot	4m	10t
+四ツ谷直売所	0y97917fh0	3n	184
+三ツ谷研修会館	1b7ww172my	3i	47
+一ツ谷神社	0z16714ty8	40	178
+四ツ谷稲荷神社	0uzrh0zubx	40	2
+四ツ谷立体東	0xm1115krc	31	up
+三ツ谷簡易郵便局	0yhtg10rcz	5d	ml
+三島三ツ谷簡易郵便局	0wgao14nlk	5d	1ca
+四ツ谷簡易郵便局	0ymma13m86	5d	19a
+四ツ谷美食倶楽部	0xmf016a6t	7	um
+上溝四ツ谷花公園	0xczu15gt9	3g	114
+一ツ谷薬局	18lpg17u43	54	1be
+二ツ谷薬局	0wd7p14fkz	54	1cu
+四ツ谷農村公園	18an617stt	3g	1br
+四ツ谷通三丁目	0whl510d1t	31	r9
+四ツ谷通二丁目	0whsm10cze	31	r9
+日吉四ツ谷郵便局	0wlgy0xb98	5d	1d
+四ツ谷酒場 チムニー	0xmbi16aj6	1j	u6
+四ツ谷酒造	0t3af0odi4	1m	dm
+直心四ツ谷駅前店	0xmef16a96	1k	um
+直心四ツ谷駅前店	0xmna169c8	1k	um
+新宿四ツ谷駅睡眠障害・睡眠時無呼吸 はるスリープクリニック	0xmd916a5f	2h	um
+四ツ谷魚一商店	0xmd916ab1	7	um
+BEYOND 四ツ谷麹町店	0xmgm16au3	2s	u6
+一凛四ツ谷麹町店	0w39713dm1	1k	1db
+三ツ豆珈琲	0vmco0wuv1	1b	3j
+三ツ豆珈琲サテライトストア(ミツマメコーヒー サテライトストア)	0vlhs0wvlf	1b	3j
+三ツ豆珈琲 阪急夙川店	0vljk0wut0	1b	3j
+Puれいは~つ 豊中市庄内店	0vm1c0x5lm	50	fq
+矢ツ車留吉碑	0w6bh0xtjc	57	18
+三ツ輪タクシー	0wjvl108y5	2v	r8
+三ツ輪トーヨータイヤ	1dbx61g545	59	8k
+三ツ輪モータース	0twae0o53b	59	je
+五ツ輪 伊丹店	0vnc90x06d	3y	2j
+三ツ輪倉庫	1daod1g5j8	3d	8k
+三ツ輪化成工業	0xr4n16ikz	4a	vf
+三ツ輪商事	1anci18esw	5i	4h
+三ツ輪商会	0zoxn130bq	1i	1at
+三ツ輪商会 セルフ北見大通給油所	1f15k1f76i	2e	4q
+三ツ輪商会 セルフ北見大通給油所	1f1li1f5vn	2e	4q
+三ツ輪商店	0v66t0xbbf	2w	e8
+三ツ輪土地ビルディング	1d9g11g9aw	3d	8k
+三ツ輪屋精肉店 曽根本店	0vo4i0vob2	5i	3p
+三ツ輪屋総本店	0vgte0wi49	7	37
+神戸三ツ輪明石直売所	0vfzv0w2y9	5i	30
+五ツ輪 本店	0vmqg0wz7v	3y	2v
+五ツ輪武庫之荘本店	0vmqn0wz80	59	2v
+三ツ輪産業	0v53o0x96l	2a	e3
+三ツ輪産業 甲府支店	0xjxr13vwo	4h	l7
+三ツ輪精肉店	0uqdx0u489	5i	1dt
+三ツ輪精肉店	0vd4l0wbp1	5i	39
+三ツ輪精肉店	0zt0y117x6	5i	is
+三ツ輪製菓	0w53a0xqyd	1g	11
+三ツ輪食堂	0v0jv0tlge	8	mo
+三ツ輪食堂	0x9b91277m	8	1b0
+御食事処三ツ輪食堂	0veyr0x7zv	8	eo
+七ツ辻	0uz2g0xdco	31	fe
+三ツ辻	0umhb0u159	31	1dt
+三ツ辻	0vqcf0x9jp	31	e0
+伏見稲荷大社四ツ辻	0w3100xtph	4h	13
+四ツ辻	0vtbw0wedd	3b	2e
+四ツ辻	0vtl80we5w	31	2e
+四ツ辻	0w30t0xtpa	57	13
+四ツ辻の四ツ当たり	0w0470xs71	3m	13
+四ツ辻の辻ー	0w6710xzq1	7	xh
+四ツ辻公園	0wzuj15q8h	3g	11d
+四ツ辻大池	0w18s0wie1	46	2f
+四ツ辻(東高野街道)	0vmli0xjuj	3e	f3
+四ツ辻 (神姫バス)	0vtlj0we6a	3b	2e
+三田四ツ辻郵便局	0w1id0wisc	5d	2f
+四ツ辻集会所	0x08x15q4f	3h	11d
+三田警察署四ツ辻駐在所	0w1jc0wisa	58	2f
+めしや つ遊り	0tnw40rde4	3	qs
+山二ツ運動広場	12cjt14xdz	2s	ta
+郡山下ツ道JCT	0vbh60xu38	2b	g6
+郡山下ツ道JCT	0vbix0xusg	2b	ga
+大和古道 中ツ道横大路交差地	0v3oq0xwl1	57	gp
+四ツ道路	0uj1y0qxk8	31	p0
+山二ツ郵便局	12cqf14wzg	5d	t7
+三ツ郷屋	11eff14bkt	31	tr
+四ツ郷屋	128qd14h8r	57	td
+三ツ郷屋児童遊園	11elf14br6	3g	tr
+四ツ郷屋公民館	128nn14hhl	3h	td
+四ツ郷屋浜	128ze14gut	4q	td
+四ツ郷屋簡易郵便局	128ou14hax	5d	td
+新潟市四ツ郷海水浴場	128z814gwc	4q	td
+三ツ野	0xwhl15xok	4g	ci
+六ツ野	0z5et181eh	31	17c
+六ツ野スポーツの杜公園	0z5sc181lt	3g	17c
+六ツ野児童遊園地	0praj0ockq	3c	ik
+六ツ野公園	0z5pa180rx	3g	17c
+三ツ野薬局	1dprl1908e	54	5i
+七ツ釜	0t1g00lacs	57	1y
+七ツ釜	0wy7s12dhd	4u	1b0
+七ツ釜	15l6j18ibp	57	o5
+田代の七ツ釜	10dbu143iz	57	t2
+五ツ釜ALLEY RESTAURANTS	0t4530m4wn	1o	13c
+七ツ釜キャンプ場	10djt143pn	25	t2
+七ツ釜キャンプ場	10dk0143pu	2f	t2
+七ツ釜 ソテツの木 シュロ	0t16m0la5t	57	1y
+三ツ釜の滝	0xtrv1502b	4u	vl
+七ツ釜五段の滝	0xzzq1474f	4u	l1
+七ツ釜園地	0t1dw0la7v	57	1y
+七ツ釜滝	0ugdx0ymcu	2s	o
+七ツ釜避難小屋	14ywr16zz8	23	162
+四ツ長公園	117ni17nej	3g	15f
+くるめりあ六ツ門	0sjaj0mj49	2o	124
+ルネッサンス21久留米六ツ門	0sjbp0mj3p	57	124
+久留米六ツ門あけぼの商店街	0sjaa0mj9q	2o	124
+韓流屋台六ツ門 ポチャ	0sj9m0mj9r	14	124
+ライオンズマンション 六ツ門中央	0sj5t0mj97	57	124
+六ツ門・久留米シティプラザ前バス停	0sjbv0mj7x	31	124
+久留米市立六ツ門図書館	0sja20mj3n	3p	124
+六ツ門図書館	0sjan0mj3p	3p	124
+六ツ門大学	0sj9v0mj79	3u	124
+本格鉄板六ツ門家	0sja30mjbv	o	124
+ドコモショップ久留米六ツ門店	0sj1a0mj86	3y	124
+古賀久六ツ門店	0sjbg0mj46	7	124
+牛角六ツ門店	0sjci0mj4b	7	124
+百人一酒六ツ門店	0sjd70mj24	7	124
+菊竹金文堂六ツ門店	0sjbw0mj4k	4k	124
+六ツ門調剤薬局	0sj7r0mj87	54	124
+六ツ門饅頭	0sja40mj50	5j	124
+三ツ間農園 横浜高島屋店	0x5du161zn	1h	10v
+四ツ関会館	15acf17wcu	3h	15z
+市立八ツ面小学校	0vvvo10l9k	43	sj
+西尾市立八ツ面小学校	0vvw110l9p	43	sj
+八ツ面山	0vvs910ljx	45	sj
+八ツ面山公園	0vvqy10lm5	3g	sj
+八ツ面山雲母坑跡	0vvth10lm1	57	sj
+西尾八ツ面簡易郵便局	0vvu410l6i	5d	sj
+三ツ頭	0s3fs0p6x2	45	du
+二ツ頭	0umef0rotw	45	p2
+前三ツ頭	0y5ur13dbe	45	ks
+三ツ頭公園	0traz0mwpq	3g	12b
+三ツ頭山	0z6lt12xx8	45	193
+三ツ頭山頂	0yafc12xxt	45	1am
+すい~つ食ぱん 白雪庵	0uuw40qpp1	1f	p7
+三ツ館簡易郵便局	18kjp17jki	5d	1b7
+三ツ鳥居	0y4ms14ku1	40	d1
+つ麦	0ttyp0s994	7	qw
+づいき	0z94u0zmy3	7	zn
+瑞心門	0wsle15r3j	57	11d	づいしん もん
+づいちゃんの店	0v4g70qtc3	1i	pa
+づいちゃんの店本店	0v3vv0qtgg	1h	pa
+ヅウタ親水公園 トイレ	0wkp6170uj	2x	9e
+磨墨塚(スルスミ-ヅカ)	0wwrl10bwz	57	sa
+宝塚銘菓 づか乙女	0vqnm0wvz5	4a	2t
+ヅカ美容室	0x1my0zx1w	50	lx
+ヅカ美容院	0tro10yibv	50	m
+鉄板鍋 づくし 高知	0t1ln0szdr	7	1eo
+中部地区地域社会 づくり推進会議	0w3330zm8e	4c	6
+づけづけ	0vg1p0x89j	1k	eb
+づけや	0vhex0x8ll	7	eb
+づけや	0wil2108fi	7	r5
+づけ丼屋桜勘	0otp40mlh6	g	1gd
+づけ丼屋茶づけ屋桜勘	0ou8q0mmdp	g	1gd
+づけ麺秀中野店	0xnt0165db	7	u1
+たけた づこう フェリーターミナル	0tbh40osdj	3d	dj
+井ヅツ楽器	0v86k0x5sc	4k	e6
+豊年羽釜うどん づづっ 阿倍野店	0vdzg0x8v5	1	ex
+づなっち広場	0ztzc12vjb	3g	1at
+づぼら	0w89y0xtql	18	18
+金ぷら・づぼら	0vi240x7tv	7	ee
+づぼらや	0v4ks0xyvw	o	gp
+づぼらや	0w7wt10io0	7	r1
+づぼらや	0whsw105b6	1k	r7
+づぼらや弁当	0seai0oxng	l	dk
+づぼらや 道頓堀店	0vfuu0x866	7	eb
+づぼら亭	0tqy90nbun	7	128
+づぼら寿司	0udgb0q75u	3	jh
+づぼら屋	0wz060rd0a	38	od
+づぼら苑	0xuln16v0x	o	9v
+づぼら食堂	0vuhi0xfe2	8	fv
+づめかん下総中山店	0xoix16qra	1k	a6
+づめかん 浦安店	0xkro16mwb	7	a0
+づめかん 葛西店	0xkme16l92	1k	uz
+づめかん 西船橋店	0xo2d16s3o	1k	a6
+ヅメバー	0xmyc168fa	1k	um
+づゅる麺 AOYAMA	0xl72169wk	n	v3
+づゅる麺 池田	0xicq16903	7	v7
+ヅランドソレーユ A	0v2dk0skxt	37	po
+づんだおはぎ あおいくま	18ly918fsb	2c	1c5
+ヅーベット山	0sq980m6r8	45	2a
+志ヅ重	0wect10auc	4	ra
+テアス	0xlok168z3	4b	v2
+て・あっしゅ	0w9700xqr9	x	14
+エンマ テアッテリ	0y0m615f82	5b	db
+てあつい整体院	0u1yb0pf3r	4f	j8
+てあて	0sgn50onm6	3l	di
+てあてサロン柏整体院	0xzsu16so8	4f	9w
+てあてプロポーションクリニック	0vgh80x7u3	50	eb
+整体テアテマンドール石川 乾癬アトピーサポートセンター	10hth10f1i	4f	zd
+てあてや Esalen Massage and Bodywork	0xtls16acc	50	u5
+てあてるの芽	0ver90x2zt	3c	eq
+てあてルームももちはま店	0t4nw0m72u	50	13a
+てあてる我孫子鍼灸マッサージ院	0vamy0x8i9	4f	ed
+てあて 在宅マッサージ	0xmzy15m16	3c	vb
+てあて堂治療院	1dcqy19sxl	2h	6j
+てあて家	0xqdu164lv	50	vc
+てあて屋	0vn7i120ad	4f	1cv
+てあて屋 みわ整体	0x3gh1646c	4f	10i
+てあて廣田整体院	0vlwy0wvt8	4f	3j
+整体処 てあて庵	0vzsj0xmx0	4f	1s
+てあて整体院	0xr7515zh3	4f	vc
+てあて整骨院	0wc3f10rl4	4f	sq
+てあて治療院	0xfti161fq	4f	10c
+てあて自然整体院	0voxn0x5fb	4f	fq
+てあて鍼灸整骨院	0rcqn0l5at	4f	190
+てあて鍼灸整骨院	0t2mh0mbp0	4f	137
+テアトシス	0vj5h0x7pi	3	ee
+イル テアトリーノ ダ サローネ	0xk7x169i3	w	v3
+テアトル1・2・3	11amr17p3a	4i	15f
+郡山市テアトル1・2・3	11amq17p3e	4i	15f
+郡山テアトル6・7・8	11ao817p2j	4i	15f
+郡山市テアトル6・7・8	11ao917p2j	4i	15f
+ザ・ポケット	0xnp61656p	3i	u1	テアトルBONBON
+テアトルBONBON	0xnow1656g	3i	u1
+テアトルアカデミー	0x44g162v3	2s	10i
+テアトルアカデミー仙台校	135o318qoo	2a	h7
+テアトルアカデミー名古屋	0wibm10bmh	3i	r9
+テアトルアカデミー岡山	0veuh0tsmr	3i	mv
+テアトルアカデミー福岡校	0t4a30mc36	21	138
+テアトルアカデミー 第二スタジオ	0xp2d16928	3t	vi
+映像喫茶テアトルアジト	0vh4e0xmm4	1b	gt
+テアトル・エコー	0xjjk168td	2a	v2
+テアトルカフェ	0xkhp1689i	1a	v2
+アニメイト/テアトルサンク	0yfcq0yrfo	3n	11r
+テアトルサンク	0yfay0yrha	4i	11r
+テアトルサンク スクリーン4・5	0yfas0yrhk	4i	11r
+テアトルサンク チケットセンター	0yfao0yrhh	4i	11r
+銀座テアトルシネマ	0xlgn16df7	4i	u0
+御苑テアトルビル	0xmhe16924	4b	um
+新宿テアトルビル	0xmtm168gr	4b	um
+テアトル・フランセ	136el18qcx	37	h7
+テアトルボンボン	0xnp61656o	3d	u1
+テアトルメゾン豊中	0vomu0x59f	37	fq
+テアトル ル・ボア	0vlmi0wwuz	11	3j
+テアトル弘前	185ie17vhl	4i	1br
+テアトル弘前劇場	185im17vh5	4i	1br
+テアトル徳山	0u45n0payc	4i	jb
+テアトル新宿	0xmts168gl	4i	um
+テアトル本校	0xo7u16935	44	um
+テアトル梅田	0vio60x79d	4i	ee
+テアトル梅田	0vivr0x7zr	4i	ee
+テアトル石和	0xjq813yne	4i	l9
+テアトル神南	0xkqb1683i	4b	v2
+蒲田宝塚	0xcs016906	4i	ue	テアトル蒲田
+京橋テアトル試写室	0xlos16dla	4i	u0
+レミルフォイユドゥリベル テアトレ浦和店	0xzos164qx	4a	bl
+テアトロ	0vgny0x7w6	55	eb
+テアトロ	0xja50yebx	w	11o
+テアトロ	0xk92168bn	4j	v2
+路地テアトロ	0xlog167co	3i	v2
+テアトロアッカ	0xjx8163zm	w	tz
+テアトロ・アンジェロ	0optc0mk5i	2j	1gd
+テアトロ・アンジェロ	0ovxx0mkpa	2j	1gd
+テアトロ・アンジェロ	0oz8c0mlgp	2j	1gd
+テアトロ・アンジェロ	0ozsh0mnh7	2j	1gd
+テアトロ・アンジェロ	0p0pv0mgba	2j	1gd
+テアトロ エッフェ トウキョウ	0xkss16dhl	5i	u0
+テアトロクチーナ	0vd5d0w9ob	w	39
+テアトロ・ジーリオ・ショウワ	0xfso15t6w	3i	10d
+昭和音楽大学	0xfrl15t8k	3t	10d	テアトロ・ジーリオ・ショウワ・オーケストラ
+テアトロ・スタジアム	0xc8215xuu	2r	10w
+フットサルランド横浜都築テアトロスタジアム	0xc8h15xu8	2s	10w
+湘南テアトロデラルテ	0wujn15hlp	3i	10e
+テアトロ・ド・ソーニョ	0xdff169uc	44	ue
+テアトロ フリー デ アレー	0vo1n0w7fy	1o	2e
+テアトロ ポンテベッキオ	0v8ds0x6gg	w	e6
+さぬき市野外音楽広場テアトロン	0usl90ug8m	3i	1dd
+テアトロン	0uskz0ug84	3i	1dd
+テアトロン	0wze715n94	3i	11d
+てあとろん 新宿88	0xmpq168km	1k	um
+テアトロン音楽祭実行委員会	0um300ueim	3i	1dd
+テ・アルブル	0y539161oz	37	bg
+テアワセ-teawase-	0whhr1082z	28	r5
+てあーて・ながさき	0rqgv0lbo8	2h	18m
+ウィズ ティ	0wqrr10hzi	1b	s0
+オステリア ティ	0xn1h16du8	w	u6
+グリル ティ	0tqe10nimc	v	12c
+ケイ ティ	0xevv15gkf	1a	116
+ティ	0tful0wyqm	2c	b7
+ティ	0xzm516th3	5i	9w
+ティ&ティ	0ysqk12jbe	28	1ab
+ベルべティ	0vl2t0wvbw	2w	3j
+ボナぺティ	0xg4915psi	w	v6
+沖縄居酒屋食堂 てぃ	0xe7015irr	1j	114
+沖縄料理 てぃ	0ylk415k5k	19	cw
+美容室べティ	0v56n0x4yc	50	e9
+てぃ―だ	0x3ns15q1h	50	102
+てぃ〜だレンタカー	0d9120geqd	39	xe
+てぃ〜る〜む わかくさ	0xnfp16gw5	1e	ub
+ティア	0vgj00x9bx	50	eb
+ティア	0vzso10sjf	4a	rr
+ティア	0w09510siw	4a	rr
+ティア	0w9ep10cvb	4b	rj
+ティア	0w9q510gsh	4a	sn
+ティア	0wdhm106tt	4a	rg
+ティア	0we0k0zunr	4a	rv
+ティア	0wf0y102tb	4a	r6
+ティア	0wggl105tu	4a	r6
+ティア	0whji10512	4a	r7
+ティア	0wj4q105bp	4a	r7
+ティア	0wjae10ek5	4a	rb
+ティア	0wjld102fa	4a	qy
+ティア	0wl06105h7	4a	s8
+ティア	0xqvy16edf	4a	ve
+ティア	0xr6n16iu2	4a	vf
+ティア	0ylmf15pxm	1k	d7
+ティア.	0xl5a169pp	55	v3
+葬儀会館ティア	0wkqm108ww	3d	r8
+ティ&アイ	0xp94163d8	50	u1
+ティアイ	0oq010mkid	4a	1gd
+ティアイエム	0xsda16dxq	59	vj
+ティ・アイ・エム	0xtcn169na	4a	u5
+ティ・アイ・シィ計測器工業	0viqr0x6xm	4a	ee
+ティ・アイ・シー	0vi1d0x902	3d	ee
+ティ・アイ・シー	0wxcy15ts1	59	11f
+ティ・アイ・ディ 成田支店	0xtcy17kgi	2a	9p
+ティアイフォーム	0vyz410epi	4a	su
+ティ.アイ.プロス	0vyps0xt40	3d	1j
+ティ・アイ環境建設	12yga18si6	4a	hb
+ティアガルテン	0xxlq15k49	3k	bx
+神石高原ティアガルテン	0vlnd0sjpi	23	pn
+ティアグループ 東海典礼 上宿会館	0vsrw115jk	3d	sm
+ティアグループ 東海典礼 桜町会館	0vrbv116lw	3d	sm
+ティアコート	0vhn30xsld	37	gb
+ティアコートK	0xnmi16e4o	37	u7
+ティアコート五番館	0y3hv162xi	37	bi
+ティアコート 帝塚山	0vh1e0xq3r	37	gb
+ティアコート杉並	0xmq71648w	37	ur
+ティアゴ	0xfd015gph	1k	116
+ティアス	12cir14qeq	3d	td
+ティアスサナ	0xm2l169jq	1o	um
+ティアスタジオ仙台	134yt18q8h	3d	h7
+ティアスタジオ 阿佐ヶ谷	0xnav16399	3d	ur
+Teac ティアック	0xhe315mpb	3d	uc
+ティアックカスタマーソリューションズ	0xw8r15j1n	47	bx
+ティアックカスタマーソリューションズ (ティアック修理センター)	0xw9j15j20	3y	bx
+ティアック 修理センター	0xwda15j32	59	bx
+ティアット ラウンジ	0xbep16dc0	5i	ue
+ティアップ	0wenk0zthc	2c	rv
+ティア・ツリー	0ztm414yet	1o	16p
+ティアティアヘアーアトリエ	0vp0e0x9rk	50	e0
+ティア ティア豊橋南	0vkvz11arf	3d	sp
+ティアトル	0uuhm0qpq8	1k	p7
+ティアトルバレッタクラシックバレエ	1cioq1aaj3	3u	88
+ティアトロ×リミテ(teatro×limite)	0t36a0m7ld	50	139
+ティアドロップ	0xbal15okz	7	v6
+ティアドロップ 赤塚店	0xstx163p8	50	vc
+カフェ ティアナ	0vf9n0xarj	1a	er
+アルマ東京ティアハイム	0xqjc16lio	4c	vf
+ティアハイムコクア	0xlgc168xd	3k	v2
+ティアハイムどうぶつ病院	0xr3o169tf	3k	u5
+ティアファンタジア	0xyy212i9m	2t	198
+ティアフレイジア	0w3ed13dnn	55	1db
+ティアブランカ	0xsgg16ji0	w	vf
+ティアブル	0vk230wghc	50	38
+美容室 ティアヘアデザイン	0v8z10tg7l	50	mo
+ビストロ ティアボ	0vd270x9df	11	ex
+ティアマット	0xl7x16asr	50	v3
+ティアマリア	0w4sz10684	w	sc
+ティアマリア	0xkfd16axo	55	v3
+Tiam ティアム	0xili15sy3	1f	va
+てぃあめがね伊達店	1275g17y69	55	144
+ティアモ	0sdhy0ovk0	5e	dk
+ティアモ	0szjg0mccj	1k	13t
+ティアモ	0t2ef0t0uo	1k	1eo
+ティアモ	0t48g0mab4	1k	136
+ティアモ	0t89d0mwob	1k	13w
+ティアモ	0ttkc0s9po	55	qw
+ティアモ	0tyed0t10h	50	ql
+ティアモ	0wrmf10ae9	1k	rp
+ティアモ	0wxnr15wic	1a	10n
+ティアモ	0xkle177tu	y	9f
+ティアモ	0xrgi15w5z	1k	vg
+ティアモ	17beo16x5m	5e	167
+バー ティアモ	0xic616971	1k	u8
+ティアモ カウンターバー	0x2ua15id8	1k	100
+ティアモ美容室	0uamq0tclp	50	1ds
+FlowerHouse ティアラ	0v79o0x9k6	53	e4
+いづはらショッピングセンター ティアラ	0ufyx0jwr8	2o	18n
+エステティックサロン ティアラ	11svy18xb4	50	14a
+カフェ ティアラ	1d9iz1ga36	1a	8k
+ココネローズ ティアラ	0w00410wrb	50	rr
+シターラ ティアラ	0xmrn168f9	17	um
+スタジオ ティアラ	0v1kp0x6r8	3u	e5
+スナック ティアラ	18fju19l0i	5e	1bt
+ティアラ	0dbzr0ggnn	1k	xe
+ティアラ	0de6e0gl73	1p	x4
+ティアラ	0dpae0gk6g	4b	xc
+ティアラ	0qxoh0mu1i	37	y3
+ティアラ	0se440ozqw	1a	dk
+ティアラ	0touh0redx	1k	qs
+ティアラ	0u61c0ypnx	5e	a
+ティアラ	0uqor0u46h	1k	1dt
+ティアラ	0v2xm0styh	1k	po
+ティアラ	0v8gq0zfvw	1k	j
+ティアラ	0vcfy0xh2f	37	dy
+ティアラ	0vfi40xdd0	50	f9
+ティアラ	0vg440w3ci	50	30
+ティアラ	0vgwj0ttg5	4a	mv
+ティアラ	0vjvh0x2ym	1k	2v
+ティアラ	0vply0x3mk	5j	fq
+ティアラ	0vq3u0vetx	50	2r
+ティアラ	0w08z0xv2g	50	1j
+ティアラ	0w3fe13ehb	55	1db
+ティアラ	0w6260xsri	55	12
+ティアラ	0wvho15rrb	1k	11d
+ティアラ	0wzak15z3t	4b	10q
+ティアラ	0x5ql15nup	37	102
+ティアラ	0x5wq10amv	50	mi
+ティアラ	0xcrb15prg	50	v6
+ティアラ	0xhqf13ra3	7	l7
+ティアラ	0xkjh164jp	55	tz
+ティアラ	0xl4316cta	1k	u0
+ティアラ	0xn0i16gsq	5e	ub
+ティアラ	0xnqh15yvl	50	uy
+ティアラ	0xp6j16ff4	3d	u7
+ティアラ	0xp9515m23	4a	vb
+ティアラ	0xpz8164up	55	vc
+ティアラ	0xqcx16bsx	50	vi
+ティアラ	0xx9a167fo	50	d6
+ティアラ	0yjdp17c44	3k	17k
+ティアラ	0ykjw0yrkt	50	11l
+ティアラ	0yur115vzt	59	176
+ティアラ	0zanx182n0	w	17w
+ティアラ	0zi1j0zldy	55	zu
+ティアラ	1024811bak	55	j5
+ティアラ	131hu18q1i	37	h3
+ティアラ	132j815qz7	1k	tg
+ティ・ア・ラ	0yoll169en	50	17j
+フラワーショップ ティアラ	0xslw16ajs	53	u5
+ブリリアント ティアラ	0xkp0168d7	55	v2
+ヘアメイク ティアラ	0vqbq0w40r	50	2e
+ヘアーズ ティアラ	0sbx50p0ek	50	dk
+ホテル ティアラ	0u63y0uhie	3z	qc
+ホテル ティアラ	1f20v1c1jo	3z	65
+ラウンジ ティアラ	11syv18xce	5e	14a
+リリィ&ティアラ	0wsev0we4k	50	1n
+レオパレス ティアラ	1362018if5	37	h7
+厳原ショッピングセンター ティアラ	0ufzr0jwr1	2o	18n
+天使のティアラ	0uvlc0ruvb	50	ow
+理容室ティアラ	0ypqo15b0b	50	cu
+美容室 ティアラ	0y7ig15xwc	50	bt
+美容室 ティアラ	10pqb1478b	50	t2
+美容室ティアラ	0uai60v4xo	50	q9
+美容室ティアラ	0vr7911w4t	50	1cx
+美容室ティアラ	0w7po0y69u	50	xt
+美容室ティアラ	0w8od10qhr	50	sq
+美容室ティアラ	0wfz30zg5r	50	0
+美容室ティアラ	0xkls168re	50	v2
+美容室ティアラ	0xl5y15flq	50	u3
+美容室ティアラ	0y1vu16sti	50	9w
+美容室ティアラ	11rsv18wpz	50	14a
+美容室ティアラ	141kk19fcp	50	hv
+西洋旬菓子ティアラ	0sb8l0kv5s	1f	18j
+ティアラ21	0ylbw15ka3	2o	cw
+ティアラ21・ニットーモール 連絡 歩道橋	0ylbk15kcg	4m	cw
+わくわく広場 ティアラ21店	0ylcl15k8q	48	cw
+レンタルスペース ティアラ<秀プランテックグループ>	0xgfw168yy	2s	u8
+ティアラFCサイド	1dfoo19sg5	37	6a
+ティアラII	0wzpg15z54	4b	10q
+ティアラ・M	1d78j1fll5	1p	7j
+ティアラN5	1dfqm19qf8	37	6a
+ティアラN6	1dfsz19qa8	37	6a
+Tiara - ティアラ | 滋賀県 大津 草津 美容室 [ 美容院 / ヘアサロン ]	0wczp0y29k	50	xh
+ティアラウィメンズクリニック	0vn4w12n4a	2h	1cp
+ティアラウィメンズクリニック	0vn5t12mvn	2h	1cp
+tiara‐ティアラ(カフェ&レストラン)	0v80q0tfum	5j	mo
+ティアラ かまくら	0wtzr15wp1	3l	11f
+ティアラ ガーデンシティ セントコート	0w4se0xy2e	37	xh
+ティアラクラブ	0rdbt0mzfn	50	yr
+ティアラクリニック川越院	0y3hh15ree	2h	cd
+ティアラグループ	0vhzq0xapm	4a	ef
+ティアラ・コインランドリー瀬戸店	0tvvy0siek	2i	qp
+ティアラこうとう	0xmj216ha4	3w	v0
+ティアラコマーシャルモール博多店	0t3n60md7v	50	138
+ティアラコート	0wxdd15w4y	4b	11f
+ティアラコートWEST	0vdwa0x7u1	2n	eu
+ティアラ・サガン	0vj7c0x79g	4b	ee
+ティアラ・シエル店	0vfsd0ttvg	50	mv
+ティアラタワー 中島倶楽部	1del119ro5	37	6a
+ティアラトータルビューティーサロン	0z4gc15g44	50	16u
+ティアラドゥコフレ	0xjne169v1	55	v3
+ティアラ ドレッセ	0vg200ttht	55	mv
+ティアラネイル	0xq1l1698r	50	vi
+ティアラ・ネイル	0t4jt0mata	50	136
+ティアラ・ネイル警固店	0t4740m9q7	50	136
+ティアラハイツ日当平	0owoc0ml5s	37	1gd
+ティアラハウス	11icv16okw	37	147
+ティアラハウス旭ヶ丘	137ow18ryw	37	h5
+ティアラハウス松ヶ丘2	133d018p1w	37	h3
+ティアラハウス鶴ヶ谷	137jh18tjk	37	h4
+ティアラハウス鷺ヶ森	137ip18q2c	37	h7
+ティアラハウス鷺ヶ森 駐車場	137iw18q1s	5k	h7
+ティアラバレエスペース	0zqtb10yz5	2s	iv
+ティアラビューティサロン	0yqnb169hw	50	17j
+ティアラブティック佐世保	0s7r60kr0j	55	18j
+ティアラブティック佐賀 ガーデンテラス佐賀ホテル&リゾート内	0seyt0m0sv	55	1w
+ティアラブティック佐賀 天神店	0sf0j0m2ip	55	1w
+ティアラブティック千早	0t99q0mdso	55	13b
+ティアラブティック宮崎	0pi2u0oh0o	55	i7
+ティアラ・ブティック川越	0y5mi15mlq	28	de
+ティアラブティック福岡	0t0vm0mg4p	55	12l
+ティアラブティック諫早	0ri5j0ljxg	55	18y
+ティアラブティック長崎	0rbgn0l4ap	2y	190
+ティアラブティック長崎(ロイヤルチェスター長崎ホテル&リトリート内)	0rfsh0l4ck	55	190
+ティアラブティック飯塚	0t9ah0mvuq	55	13w
+メモリード ティアラプラザ 太田	0ywiu15j21	55	16l
+大分 ティアラ ヘアエクステ&ヘアカラー	0sdex0ovjw	50	dk
+ティアラペットクリニック	0x2vj163u9	3k	10i
+ティアラホテル札幌すすきの	1deo019rq2	1v	6a
+ティアラホーム	0xj91169ac	4b	v2
+ティアラマイプラザ	1dfzr19r3l	37	6b
+ティアラマナ	0vqfa0wvy2	50	2t
+ティアラ・マンション	0y3q9163bv	37	bi
+ティアラ メゾン ド 文京台	1dfzp1a2h5	37	6w
+アイラッシュサロン ティアラリュクス イオンタウン成田富里店	0xtfm17k4i	50	9p
+ティアラリュクス ネイル	0xjgr16of6	50	a0
+ティアラリュクス 勝どき店	0xkfb16dyg	50	u0
+ティアラリュクス 市川北口店	0xpw016o12	50	9n
+ネイルサロン ティアラ リュクス幕張リゾート店	0xj3r16y2j	50	99
+ティアラリュクス 本八幡店	0xp6r16poi	50	9n
+ティアラリュクス 長津田店	0x9e915sh7	50	10u
+ネイルサロン ティアラリュクス長津田店	0x95r15srt	50	10u
+ティアラリーン バイオプログラミング 京都高島屋店	0w5na0xspe	50	11
+Tiarange 〜ティアランジュ〜	0vh5t0x8ep	50	eb
+Tiarange(ティアランジュ)米子店	0x3ih0skyw	50	1f6
+ビューティーサロン ティアラー	13h7k19smk	50	hx
+ティアラ 三ノ宮店	0vhlg0wkf4	50	36
+ティアラ三軒茶屋	0xjjq165kr	37	tz
+ティアラ倉敷店	0vajt0tiqa	50	mo
+ティアラ公園	0xtsr16pxb	3g	9v
+美容室ティアラ円山店	1df7y19p3l	50	6a
+ティアラ吉川店	0y1d816j6t	3	c1
+ティアラ吉川店	0y1fu16jtn	3	c1
+ティアラ 国際通り店	0dbbm0ggdy	50	xe
+ティアラ城前	0w7jp10g90	37	r1
+ティアラ大宮ルミネ店	0y3bg1626c	55	bi
+ティアラ大津	0w4l80y3l2	57	xh
+ティアラ岡大前店	0vgz00tu2n	50	mv
+ティアラ岡本	0vkgo0wqqf	4b	3a
+ティアラ川村	0wd2o14fhs	4b	1cu
+永瀬永寿堂薬局 ティアラ店	0ufyj0jwrd	54	18n
+ティアラ 戸越銀座店	0xgus169jp	50	u8
+ティアラ 本店	0wd000y29m	50	xh
+ティアラ札幌	1di6d19phh	4a	6b
+ティアラ札幌パルコ店	1df9k19rmv	55	6a
+ティアラ橋本	0xfgn15g82	37	116
+ティアラ歯科	1dc0z19u9t	4n	6j
+ティアラこうとう	0xmj216ha4	3w	v0	ティアラ江東
+ティアラ治療院	0vv4113390	2h	1d5
+ティアラ溝の口弐番館	0xew6161mp	2n	10c
+ティアラ白金台	0xikv16a8i	50	v3
+ティアラ箱崎	0t6sd0mcfe	37	13b
+ティアラ美容室	0tss90n61d	50	12b
+ティアラ美容室	0ul6o0x2dw	50	ba
+ティアラ美容室	0usrp0qu82	50	pc
+ティアラ美容室	0w89t0y9tr	50	xn
+ティアラ美容室	0wx2s0ywk5	50	xx
+ティアラ美容室	0x8ge0ug2p	50	1f8
+ティアラ美容室	0xq9k15rha	50	uu
+ティアラ美容室	0y2bg16t77	50	9w
+ティアラ美容室	0y7qz168y9	50	bj
+ティアラ美容室	118gm13svc	50	th
+ティアラ美容室	17a7r16wxl	50	167
+ティアラ花園	13baz18yd7	37	h8
+ティアラ 茶屋町店	0vir90x7st	50	ee
+Tiara ティアラ 蒲田店	0xcrq169ld	50	ue
+スリーエフ ティアラ蓮田店	0ya50164dm	2k	d5
+ティアラ表参道店	0xkjh169i3	50	v3
+フラワーショップ ティアラ 西尾久店	0xrhb16c52	28	ve
+ティアラ豊中	0vovz0x656	37	fq
+ティアラ難波店	0vftz0x88h	4a	eb
+ティアラ青山通り店	0xklz168rg	50	v2
+ティアラ鶴見	0wr2f105wi	37	rs
+ティアリィ	0viyr11xg0	50	1cv
+ティアリィ	0woe2109xc	50	sl
+ティアリス	11adg17l0f	1k	15f
+ネイルサロン ティアリー	0uu3y0qxav	50	pc
+ティアリーネイル	0w3rp108kr	50	s3
+ティアルナ	15bzu186je	50	15z
+カフェ ティアレ	0wfoc109xt	1a	ri
+ティアレ	0viif128ph	50	1d3
+ティアレ	0vkqw0xchf	50	f1
+ティアレ	0vzgh10n0b	37	ro
+ティアレ	0wnc510c7c	37	s0
+ティアレ	0wv3q16l3v	37	9e
+ティアレ	0xjao16684	50	tz
+ティアレ	0xz8r16j11	50	bs
+ティアレ	12f1s14tm6	1k	t7
+パティスリー ティアレ	0xok115xfh	1h	uy
+ヘアーサロン ティアレ	1dj7b19qi5	50	6b
+ティアレスタジオ	0wu9515rma	2s	11d
+ティアレみなみ野	0xht815f9u	37	u3
+ティアレ神楽坂	0xnk516b1i	50	um
+ティアレ調剤薬局	1366x18poh	54	h7
+ティアロッサ	0xcvi169jz	50	ue
+ティアロレジデンス	0xk0i16eo7	57	u0
+ティアワン	0xkit1685c	4a	v2
+特許事務所ティアワン	0y85q16t2k	3d	17q
+ティアン	0tnv80rdlr	1o	qs
+ティアン	0vj8u0x7u4	1b	ee
+欧風民宿 ティアン	0zzfh149lm	1x	tj
+てぃあんだー	0xq7x164ia	7	vc
+てぃあんだー	1688019bkj	1j	o0
+ティアンド	0xkcx15z8a	55	vh
+仙川 ティアンド	0xk9n15w5e	55	vh
+ティアンドエイチ	0xq43168rm	4a	vi
+ティアンドエス	0xybb16hvl	3d	d4
+ティ・アンド・エス	0vdlh0xb9c	3n	ek
+ティ・アンド・エス日森	0xo9n16gky	4a	ub
+ティアンドエヌ	0vhi20x636	4a	es
+ティアンドエム	0u1fn0nlsg	59	j9
+ティアンドエムフーズ	0ott00mlol	1o	1gd
+ティアンドケイスポーツダンストレーニングクラブ	0xkr915yxj	2s	ty
+ティアンドケイ観光	0v0a70qq9u	3d	pb
+ティアンドティ	0vb7e0xd7h	1o	ei
+ティアンドティ	0xoq516n0y	55	uz
+ティアンドティ	10per179dh	3i	15e
+ティアンドティ・デザインラボ	0vj2a0x734	3d	ee
+ティアンドデイ	0ysl212gr8	47	1ab
+てぃアンドブレンドキッチン會	0wt6z15rki	1o	11d
+ティアンヌマリオバレエ	0xs9216jgh	2s	vf
+ティアンヌマリオバレエ	0xzvf16tia	3u	9w
+ティアンヘアスペース	135bq18stu	50	h4
+ティアン新宿店	0xmr11685c	55	um
+ティアーズ	0ou4p0mmcq	53	1gd
+ティアーズ	0repn0n1os	50	ys
+ティアーズ	18mw118h1t	1k	1c5
+ネイルサロン ティアーズ	0w43u0xsaq	50	15
+ヘアーサロン ティアーズ アップ	13iv319khs	50	hx
+ティアーズウィンドサーフィンスクール	0wkhz165hv	2t	110
+ティアーズガーデン	0vpg10xe3i	37	fo
+ティアーズサロン	0xnci16db1	50	u6
+家族葬のティアーズメモリー(藤沢善行斎場)	0wxm015qz2	3d	11d
+ティアード	0xk5m167mq	1k	v2
+ティアーモ	0xvqm16ozb	21	9v
+ティアーモ	10ahl16wi4	w	w5
+ジェラテリア ティアーラ	15vk019d8n	1d	o2
+ティ・アール	0wxuu157fh	37	118
+ティ・アールII	0wxum157fs	37	118
+ティ・アールコーポレーション	0viuz0xdq4	4a	ey
+ティアール 吉田店	11w9y14gp4	1h	tk
+ティア中川	0wg8q103at	3d	r6
+ティア 中村	0wif11042c	4a	r7
+葬儀会館ティア 中村	0wif81042a	3d	r7
+ティア住之江	0vaja0x6r9	3d	ec
+ティア 佳織の店	0wdy510rnr	1q	sq
+ティア健軍店	0rdx80n3ef	50	ys
+ティア加納	0x03r0zxjw	3d	lx
+葬祭会館ティア 半田北	0vyqs10btc	4a	r3
+ティア半田南	0vvp4109k3	4a	r3
+ティア厚別(旧 メモリアホール厚別)	1dcck1a0t5	3d	6d
+ティア又丸	0x3980zswg	3d	lx
+葬儀会館ティア又丸	0x39i0zswr	4a	lx
+ティア各務原	0x0uc106f9	3d	lm
+ティア名東	0whs110g8c	3d	rb
+ティア名港	0wdhk106tu	3d	rg
+ティア味美	0wn5y10ams	3d	s0
+ティア四條畷	0vl6t0xjce	4a	e2
+ティア四軒家	0wk9b10gp6	3d	rd
+ティア 四間家	0wk9i10gqc	4a	rd
+ティア 土に命と愛ありて 熊本本店	0redm0mxnz	1o	yp
+葬儀会館ティア土浦北	0yimo17b0k	4a	17k
+ティア多治見南	0wumt10on2	3d	lq
+葬儀会館ティア大幸	0wk2s10bno	3d	rf
+葬儀会館ティア 大野芝	0v5lc0x99a	4a	e3
+ティア大阪狭山	0v2y90xc86	3d	ez
+ティア如意申	0wodo10bdw	3d	s0
+ティア守山	0wkyf10dsl	3d	rd
+葬儀会館ティア 寝屋川	0vnrc0xgk3	4a	f3
+ティア 山王	0wh13107f2	4a	r5
+ティア岡崎上地	0vykt10sq2	3d	rr
+ティア岡崎中央	0w1yv10sqj	4a	rr
+ティア岡崎北	0w4ac10sb1	3d	rr
+葬儀会館ティア岡崎南	0vzsq10sja	3d	rr
+ティア岸和田	0uzsb0wyon	3d	f5
+ティア 布袋	0wtyr105ti	4a	s6
+ティア 弥富東	0wek60zwp4	4a	rv
+ティア御器所	0wgxb10aje	3d	re
+葬儀会館ティア御器所	0wgx910ajf	3n	re
+ティア春日井	0woa810dmo	4a	s0
+ティア東海名和	0w9dw10994	3d	s3
+ティア東青梅	0xufx15bkq	3d	vl
+ティア枚方	0vqrd0xkcq	3d	fb
+葬儀会館 ティア 枚方	0vqre0xkcl	4a	fb
+ティア 栄生	0wju51064n	4a	rk
+葬儀会館ティア 栄生	0wju01064j	3d	rk
+葬儀会館ティア桑名	0wajq0zn3z	3d	k
+ティア梅林	0x1i60zz49	3d	lx
+ティア橋本	0ur820xhyp	4a	b4
+葬儀会館ティア津	0vg140zee9	3d	l
+ティア津島	0wj5w0ztsf	3d	s7
+ティア浄心	0wkdo107bh	3d	rk
+葬儀会館ティア海津	0wmr50znkh	4a	m5
+ティア 港	0wejc104o4	4a	rg
+葬儀会館ティア 熱田	0weks1073o	3d	rh
+ティア瑞穂	0werr10aru	3d	ri
+ティア 甚目寺	0wlz3100zo	4a	qy
+ティア甚目寺	0wjlf102f7	3d	qy
+ティア町屋	0xqvt16edf	2y	ve
+ティア白石中央	1deww19uvd	3d	6h
+ティア相模大塚	0x5tu15nq9	4a	102
+葬儀会館ティア 相生山	0wdca10dp1	3d	rc
+ティア知多	0w3bn105s5	3d	sc
+ティア知立	0w5l610hrc	3d	sd
+ティア笠寺	0wd3710a35	3d	ra
+ティア緑	0wbe810cj1	3s	rj
+ティア緑P	0wbeh10chr	5k	rj
+ティア緑 第4P	0wbe310cly	5k	rj
+葬儀会館ティア美原	0v5vc0xbg1	4a	e8
+ティア自然食堂	0u3490rtiy	8	qg
+ティア芥見	0x4kx10434	3d	lx
+ティア蒲生	0vibd0xbs4	3d	ef
+ティア藤井寺	0v8140xg74	3s	fp
+葬儀会館ティア藤井寺	0v80v0xg74	3d	fp
+ティア蟹江	0wfka0zz0d	3d	si
+ティア西野山の手(旧 メモリアホール西野山の手)	1dgcn19m3m	3d	6i

@@ -1,0 +1,2592 @@
+高尾警察署館駐在所	0xihd15d5w	58	u3
+高尾警察署高尾下駐在所	0xhvg15aps	58	u3
+高尾警察署高尾駅前交番	0xj1b15btj	58	u3
+高尾通3	0vjts0wm9c	31	3b
+高尾通4	0vjn20wm2l	31	3b
+高尾郵便局	0osyg0nbzi	5d	1ge
+高尾野IC	0psey0m2s1	2b	1fg
+高尾野ダム	0ps3a0m3jo	57	1fg
+高尾野公園	0rmxq0ne63	3g	yb
+高尾野北IC	0pwd30m2f4	2b	1fg
+高尾野北IC	0pwlr0m2wt	2b	1fg
+鹿児島銀行 高尾野支店	0pule0m2q7	5g	1fg
+高尾野温泉センター	0pusg0m3pm	4s	1fg
+高尾野町在宅介護支援センター	0puqs0m3m5	3c	1fg
+高尾野町立大久保保育所	0puji0m3p8	49	1fg
+高尾野町 高尾野町立特別養護老人ホーム紅葉園	0puqm0m3kv	3c	1fg
+高尾野町立病院	0pun80m3n8	4v	1fg
+高尾野町立老人福祉センター	0puno0m30g	3c	1fg
+高尾野農村環境改善センター	0pup20m35n	4c	1fg
+高尾野郵便局	0pumj0m2kq	5d	1fg
+高尾金物店	0xrfx16luf	36	vf
+高尾釣具店	0utf00xu6e	4a	g2
+高尾鉄工所	0vli10x5af	47	fq
+高尾鍼灸マッサージ療院	0ouek0mmrd	4f	1gd
+高尾開山行基菩薩	0xhoz159dr	40	u3
+高尾院本堂	0xkes15asq	40	u3
+高尾霊園	0xi2o15bc3	3s	u3
+高尾霊園	0xkaw15g94	4c	u3
+高尾霊園	0xkum15eic	4c	u3
+高尾霊園犬猫墓地	0xhzg15bbe	4c	u3
+高尾霊園高乗寺	0xib115bcw	4c	u3
+高尾青年の家グループホーム	0xiey15avg	3c	u3
+高尾青年の家作業所	0xj2l15cqy	3c	u3
+高尾食堂 あめとつち	0xis0159ho	8	u3
+高尾駅入口	0xj1f15bsu	31	u3
+高尾駅前クリニック	0xixp15c3l	2h	u3
+高尾駅前交番	0xj1815btn	58	u3
+コケコッコー 高尾駅前店	0xj1415brk	1j	u3
+ドトールコーヒーショップ高尾駅前店	0xiyg15bwk	1b	u3
+高尾駅前歯科室	0xiyk15bxo	4n	u3
+タイムズ高尾駅前第4	0xiut15bsu	5k	u3
+タイムズ高尾駅前第5	0xiu315c4d	5k	u3
+高尾駅北口	0xixx15bq6	31	u3
+ファミリーマート 高尾駅北口店	0xizy15br9	2k	u3
+群言堂JR高尾駅北口店	0xiya15brk	3n	u3
+タイムズ高尾駅北口第2	0xizh15bkf	5k	u3
+高尾駅北口臨時自転車駐車場	0xizf15boq	2n	u3
+高尾駅北口薬局	0xiyt15bqj	54	u3
+高尾駅南口	0xiw415byk	31	u3
+高尾駅南口 バスターミナル	0xiwf15byh	3b	u3
+高尾駅南口 喫煙所	0xiw815byr	4a	u3
+サイゼリヤ 高尾駅南口店	0xiwp15bzi	1o	u3
+高尾駅南口自転車駐車場	0xj1e15c2f	2n	u3
+高尾駅西	0xiyq15bo9	31	u3
+高尾駒木野庭園	0xisq15ax3	2n	u3
+高尾鬼ケ原公園	0t9zd0mv9g	3g	13w
+高尾鮮魚店	0ssn50msls	5i	13f
+高居紙機	0w1ax0y606	59	xh
+アルファステイツ高屋	0vgbb0txht	4b	mu
+ココファン高屋	0vgam0txeu	3c	mu
+ゴルフメイト 高屋	0uzl20rgxp	2l	pj
+ゴルフメイト高屋	0uzgg0rgev	2l	pj
+フレスポ 高屋	0vg4u0txos	2o	mu
+ロイヤルコート高屋	0xbcs0vqkr	37	3l
+東池袋大勝軒 ○高屋	0xrh716fu8	7	vj
+高屋	0uq4k0tt26	31	1dk
+高屋	0vg780txih	31	mu
+高屋	0vgrr0raar	31	p5
+高屋	12o6618reu	31	h2
+高屋	1470z170ms	31	k5
+高屋IC	0uxia0rg85	4c	pj
+高屋IC	0uy5j0rfz6	2b	pj
+高屋IC/JCT	0uxw00rg10	2b	pj
+高屋JCT	0uxit0rg0t	2b	pj
+高屋JCT/IC	0uxhc0rfyp	2b	pj
+高屋JCT/IC	0uxib0rghm	2b	pj
+高屋JCT・IC	0uxo00rg6w	3b	pj
+イオン 高屋SC	0uz9h0reo2	2u	pj
+MIYAKEJr高屋TC	0vgfj0txrj	2s	mu
+高屋アミーゴ	0vg800ty1t	35	mu
+高屋クリニック	0vg880txag	2h	mu
+イオン高屋ショッピングセンター	0uzap0rekd	2u	pj
+高屋チャンスセンター	0vg870tx8k	2j	mu
+高屋バス停	0vg770tx8x	31	mu
+高屋マックスバリュチャンスセンター	0uz9g0reo0	2j	pj
+高屋よろず内科クリニック	0uzg10rehy	3l	pj
+高屋中央保育所	0uyor0rezw	49	pj
+高屋中学校	0v8xf0ssag	3a	mn
+税理士 高屋事務所	0w29v0xtdr	4b	13
+高屋伊勢田耳鼻咽喉科	0x16a0zrxr	2h	lk
+高屋会館	16b14184pz	3h	15q
+高屋保育園	0v6ee0xgbg	49	fm
+高屋保育所	0v32n0srhv	49	po
+高屋八幡山古墳	0v6f20xgi2	57	fm
+髙屋八幡神社	0wc6d0ytf2	40	xm
+高屋公会堂	0xbbm0vqn4	3h	3l
+高屋公園	0vgj60txom	3g	mu
+高屋公園	0xb560vqwz	3g	3l
+高屋公民館	0v90u0ssra	4c	mn
+髙屋医院	18mip18ga7	2h	1c5
+高屋南	0upq40tt61	31	1dk
+高屋南保育園	0v91n0sso5	49	mn
+高屋南公園	0v8vv0sso8	3g	mn
+高屋口	0xbjm0vqok	31	3l
+安閑天皇稜・高屋城跡	0v6kz0xgcz	4c	fm
+高屋大橋	0vgta0ram0	31	p5
+高屋大橋南	0vgoc0ratg	31	p5
+ポプラ高屋宮領店	0uy9g0retr	2k	pj
+高屋小学校	0v9l70ss62	43	mn
+高屋小学校	12ohs18rda	43	h2
+高屋局前	0uqdm0tt05	31	1dk
+高屋山	0r7iv0o5h6	45	ip
+高屋山	0xele0zd5b	45	m1
+高屋山	0xp4v0zllc	45	m2
+高屋山上陵(たかやのやまのえのみささぎ)伝承地	0pmf50ojd7	57	i7
+高屋山上陵(宮内庁比定地)	0pcfp0mx0f	57	1gc
+高屋川橋北詰	0v60c0snci	4m	po
+高屋工務店	16d2117426	4a	164
+高屋幼稚園	0uwj30radb	49	pj
+高屋幼稚園	0uy8v0rf8u	49	pj
+高屋幼稚園	0v9e60ssbh	49	mn
+リックコーポレーション タイム高屋店ブラヴォ	0vg5h0txze	36	mu
+ウォンツ高屋店(保険調剤窓口)	0v09q0rdm4	2y	pj
+高屋後山公園	0wwiq106ev	3g	s6
+高屋敷	0sith0mket	31	124
+高屋敷	13hw71911l	31	hi
+高屋敷	18foj184kl	31	1c5
+高屋敷二区公民館	0zq7z10yqi	4c	iv
+高屋敷児童公園	1644e19coy	3g	o0
+高屋敷北口	18g82184ii	31	1c5
+高屋敷土木システム	1dhoj19rcw	4a	6f
+高屋敷稲荷神社	11b4p17tsd	40	15f
+高屋敷肉店	0xlvi16dqy	7	u0
+高屋敷自動車鈑金塗装工業	17ze51a0y9	59	1bh
+高屋敷興業 瓦葺営業所	0y7mi16366	4a	bt
+高屋敷農村公園	184jk19y3z	3g	1bh
+高屋旅館	0v2tz0sr0w	1s	po
+高屋東	0vg7o0txqp	31	mu
+高屋東保育所	0v0380rhdl	49	pj
+高屋東工業団地	0v0230rimp	31	pj
+東広島市 高屋東市民センター	0uzil0rh3e	3h	pj
+高屋楽舎	0t7jr0ngov	4b	11z
+高屋橋	0yj3k0yp4m	4m	11r
+高屋歯科医院	186b519h37	4n	1bk
+髙屋歯科医院口腔機能管理クリニック	0wdvv0x5u5	4n	1d
+高屋池	0u5ec0rt6h	46	qg
+高屋温泉	0pv1i0odwb	1v	ik
+高屋理容室	0vgbz0txj9	50	mu
+高屋町	0wxlv0zm96	31	lr
+高屋町白市の町並	0uzfi0rhid	57	pj
+観音寺市 高屋神社	0uc110t97t	40	1ds
+高屋神社	0o6py0npv4	40	1g6
+高屋神社	0uc000t98h	40	1ds
+高屋神社	0v69o0xgea	4e	fm
+高屋神社下宮	0uc0u0t98o	40	1ds
+高屋神社中宮 鳥居	0uc9c0t9c0	40	1ds
+高屋神社 本宮	0ucnk0t9m8	40	1ds
+高屋稲荷神社	0wxk60zmbb	40	lr
+高屋稲荷神社	167ac19c36	4e	o0
+高屋築山古墳	0v6kx0xge1	57	fm
+高屋簡易郵便局	11js510y6k	5d	zm
+高屋自治会館	17dc218izt	3h	169
+高屋西地域センター	0uytq0reno	3h	pj
+高屋西小学校	0uynp0re84	31	pj
+高屋西町公園	0ww99105zx	3g	s6
+高屋西里公園	0wwnp10668	3g	s6
+高屋郵便局	0uqdw0tt06	5d	1dk
+高屋郵便局	0uztb0rf1d	5d	pj
+高屋郵便局	0v9900sshi	5d	mn
+高屋電器	0uz7l0rekh	3y	pj
+高屋駅前整骨院	0uypl0rep4	4f	pj
+高層住宅前	0x4ud15qks	31	102
+17号館(高層棟)	0xkh2168ud	3t	v2
+B1高層棟	0x91c15r9i	3t	v6
+B2高層棟	0x90i15r8l	3t	v6
+G1高層棟	0x91915rcj	3t	v6
+G2高層棟	0x8z315rfm	3t	v6
+G3高層棟	0x8y215rh6	3t	v6
+G5高層棟	0x8y315rfr	3t	v6
+J1高層棟	0x92415raw	3t	v6
+R1高層棟	0x95q15rf7	3t	v6
+R2高層棟	0x94t15rd0	3t	v6
+コンコルディア神戸 高層棟	0vhej0wkr4	3n	36
+高層棟	0vmsv0x9a6	3w	e0
+高層棟	0xx4h16or4	4b	9v
+高層気象台	0yf0m174wj	4c	17b
+高層測器実験棟	0yew3174x3	4b	17b
+荒神山特2高層配水池	0vldj0wp9n	47	3a
+GIGO高山	0ylks10yhz	2j	ml
+ISUZU高山	0ymcl10z33	59	ml
+Jaひだ高山	0yldf10z6z	o	ml
+auショップ高山	0ylbq10yiz	3y	ml
+きそば高山	0xr2q16rt4	0	9n
+たいら高山	0xg0a15xw2	31	109
+はらやまpark 高山	0yl6i10wmc	3g	ml
+はらやまpark 高山	0yl7110y8g	3g	ml
+らーめん 高山	0xp8e16hgf	n	ub
+アクトス高山	0ym0x10ypy	2p	ml
+イーグルコーヒー高山	0yjej1105v	1b	ml
+カントリーホテル高山	0ylie10z6o	3z	ml
+キッチン高山	0uznr0tkw2	7	mo
+キッチン高山	0xqgf165aw	1a	vc
+コーポ高山	0v27h0slvr	37	po
+コーポ高山	133v418u7n	37	h6
+ゴルフステーション高山	0odgc0ndbt	2l	1ge
+サンクチュアリコート高山	0yl4g10yay	1v	ml
+サンライズ高山	0ugpm0q78o	37	p3
+シャトー高山	0vlb50x7i5	37	ep
+セガワールド高山	0ylkk10yiy	2j	ml
+セミナーハウス高山	0zksz14n5h	21	177
+ソフトバンク高山	0yksb10zco	3y	ml
+ティールーム高山	10p3o179r7	1e	15e
+トピックケーステージ高山	0ym6411039	59	ml
+ハローワーク 高山	0ylm210z1f	4c	ml
+ハローワーク高山	0ylp810y8f	4c	ml
+ピュア高山	0yktd10yvm	4w	ml
+ベルマートキヨスク高山	0ylga10z4g	2k	ml
+ペンションぐっどらっく高山	0ykgh10vlx	22	ml
+ホテルアラウンド高山	0yvzp1087e	1v	m8
+ホテルアルファーワン高山	0yllz10zl6	3z	ml
+ホテル高山	0xtzd17k2b	1v	9p
+ライダーハウス高山	0ylck10vkd	1v	ml
+リゾートヴィラ高山	0yauo10d0s	3z	ml
+リゾートヴィラ高山	0yaz610csd	23	ml
+ルビットタウン高山	0ym3t10ysh	3d	ml
+レオネクスト高山	0v4ea0x8rp	37	e3
+レストラン高山	0yz9l13n0s	7	1a3
+レッドバロン高山	0yl5p10wmk	59	ml
+レディースクリニック 高山	1372g17k15	2h	k1
+京のおばんざい 髙山	0w5eo0xra0	8	11
+四等三角点中組 (高山)	0ypw614s5n	45	173
+手打めん 高山	0ydqo0ypln	0	11r
+民宿 高山	125y8133rh	1x	sy
+葵スイート高山	0ylr010zy0	3z	ml
+馳走 髙山	0xj3w16bg7	7	v3
+高山	0dbue0ggnv	1k	xe
+高山	0f42d1bkgs	45	uh
+高山	0objb0ngjy	31	1g6
+高山	0q9l80nbk2	45	xz
+高山	0qxj00mgii	45	y0
+高山	0r6za0mohh	45	yd
+高山	0rn4b0jgd6	45	18s
+高山	0tm7j0y8a0	45	d
+高山	0txjp0r334	45	qs
+高山	0u9350rol0	45	qg
+高山	0uksg0wclk	45	au
+高山	0ul7t0wrl3	2a	aw
+高山	0uli30o6z0	45	jl
+高山	0uncb0zhfs	45	4
+高山	0uqc40wqg9	45	fu
+高山	0ur5o0sijp	45	po
+高山	0utxc0szal	45	n7
+高山	0uv9o0syec	57	n7
+高山	0uwsq0nye8	45	jn
+高山	0v3a00tk5i	45	mo
+高山	0v4gd0x8vk	31	e3
+高山	0v92e0ty7d	45	mw
+高山	0v9ra0xmju	7	fy
+高山	0vc0o0s0c6	45	oy
+高山	0vek60ow3g	45	jm
+高山	0vg3j0uai8	45	n3
+高山	0vjj60u914	45	n3
+高山	0vkty0xp2s	31	gt
+高山	0vnz50rzij	45	pf
+高山	0vo780uu22	45	3m
+高山	0vt2s0trib	45	mv
+高山	0vvog0xppv	4b	1c
+高山	0vw8o12vwn	31	1cl
+高山	0vwu40x72x	31	fr
+高山	0vx7s12uwq	45	1cl
+高山	0w3np0re3c	45	ov
+高山	0w60b0xso8	7	12
+高山	0w9cn139er	45	1db
+高山	0w9xh0xt7m	45	18
+高山	0wacv0wyg5	45	2i
+高山	0wbid12xx3	45	1cm
+高山	0wbj213ifr	45	1da
+高山	0wc0w16j84	5i	9c
+高山	0wc2r0x45x	45	1d
+高山	0wd7q0tncm	45	n1
+高山	0wil110800	45	r5
+高山	0winw0x8kq	45	1d
+高山	0wkj20xqji	31	16
+高山	0wp6410c55	31	s0
+高山	0wuxw0uyps	45	1f7
+高山	0wvqg15psn	31	11d
+高山	0wz3h0u5eq	45	1f8
+高山	0x6fw15z17	31	10t
+高山	0x7yq0rpqa	31	oj
+高山	0x82b12ujr	45	1db
+高山	0xama15x9b	31	10w
+高山	0xe3f15yj4	31	109
+高山	0xeqy13a55	45	l4
+高山	0xg591745u	7	96
+高山	0xkdw11yz4	45	19m
+高山	0xw5q15vyj	3d	ch
+高山	0xzm615qgm	4a	cd
+高山	0zx8k15n9j	45	vw
+高山	10esj120gs	45	tn
+高山	11jeq16sby	45	147
+高山	11xsc17f30	45	15b
+高山	125z0133r3	1y	sy
+高山	137s21962m	31	h0
+高山	13954192bd	4g	hc
+高山	13cj61a3cj	45	hx
+高山	15y9419hel	45	o2
+高山	16tug19dgv	45	nt
+高山	17ssy18w5j	45	1bk
+高山	17tbu19mdw	45	1bl
+高山	18mlu18nwt	45	1c5
+高山	18p8s18ni1	45	1c5
+高山	1amaf172hj	45	3w
+高山	1bnyw16ijd	45	3r
+高山	1dpu81i6iq	45	6p
+高山	1e8361bt1f	45	5f
+高山2号緑地広場	0pghc0ogxh	3g	i7
+川島・高山IC	0zezf14oq8	2b	16x
+高山IC	0yn7510x6b	2b	ml
+高山IC	0yni710xdv	2b	ml
+高山IC	1299q14mlz	2b	td
+高山LUビル	0ylrz10z5k	4b	ml
+高山mxコース	1d77i1gfv0	2s	8k
+高山 NO3 BILD	0voys0x53t	3n	fq
+生駒市体育協会 高山S.C.	0vnnr0xo9x	2r	gt
+高山あかしあ公園	0xapl15xcv	3g	10w
+高山アニマルクリニック	0yn7d10ya5	3k	ml
+高山アパート	132n118oqr	37	h3
+高山アパート	133ti18si2	37	h6
+坂口石油 高山インターSS	0yn5r10xpg	2e	ml
+岐阜日産自動車 高山インター店	0ynl610yre	59	ml
+高山 うな金	0ylhn10zva	1o	ml
+高山エネルギー	0u1cw0peh9	2e	j8
+高山エネルギー 防府中央SS	0u4kj0otta	2e	jo
+ケイズハウス高山オアシス	0ylka10z85	1y	ml
+高山おもちゃ病院	0ymp8110ca	38	ml
+高山オート	0pv400omg5	59	ib
+高山 お宿 たうえ荘	0yo2v1183q	1s	ml
+高山カフェ	0yll410zq9	1a	ml
+高山カメラ	0whh40xi7i	4b	16
+高山カメラミュージアム	0ylmw10zoz	51	ml
+高山カラー Studio IN	0ylio10yb3	3d	ml
+高山カレー工房 Takayama Curry Factory	0xmka166mf	5i	v2
+高山ガクブチ	0witf10aby	4a	rf
+高山ガーデン	0t5z50rhh1	3g	qk
+高山くすのき公園	0xau615x82	3g	10w
+高山クリニック	0ux370vxub	2h	33
+高山クリニック	0vfx70xupp	2h	gb
+高山クリニック	0wcxs0y2d0	2h	xh
+高山クリニック	0xfjy161fv	3l	10c
+高山クリニック	0xfyg168sb	2h	u8
+高山クリニック	105yx16vvh	3l	vs
+高山グリーンホテル	0yl6o10yv7	1v	ml
+第2高山こばとの家	0xfvv15yb9	4c	109
+高山コミュニティセンター	0vwrn0x732	3i	fr
+高山コーポ東加古川	0vm3l0vuol	37	2l
+高山ゴルフ倶楽部	0zlo614lqr	2l	177
+高山サイエンスタウン	0vl210xpys	31	gt
+高山サイエンスプラザ	0vkwe0xpyq	51	gt
+Volkswagen 高山サテライトサービス	0yme910yoz	59	ml
+高山さとう内科	0wp4x10c48	2h	s0
+高山シティホテル フォーシーズン	0ylrv10zhh	1v	ml
+ミスタードーナツ高山ショップ	0ym3y10ysv	1h	ml
+タカラスタンダード 高山ショールーム	0ylg110yhw	4a	ml
+ヒマラヤ 高山シーズン館	0ylrv10yjb	2t	ml
+高山スポーツ接骨院 はり灸マッサージ院	0ymho10zbe	4f	ml
+高山そば道場	0w8640qm0z	0	of
+高山タイヤサービス	0ywc716okb	59	186
+高山ダイハツ	0yl8h10yk6	59	ml
+高山ダイハツ	0ym9510z3j	59	ml
+高山ダイハツ 本店	0ym9510z3e	59	ml
+高山ダム	0vm0r0ybe1	46	1e
+高山ダム	0vmdm0ybfe	46	1e
+独立行政法人水資源機構 高山ダム管理所	0vmdd0ybjl	4c	1e
+ルビットタウン高山チャンスセンター	0ym1r10yr3	2j	ml
+高山テレビサービス	0yfwu1651v	3y	bv
+高山トンネル	0vo4j0utzd	4c	3m
+高山ドライ	0obhk0nh0u	2i	1g6
+高山 なかばし	0yle810zk2	7	ml
+高山の池	0w91t1396x	46	1db
+高山の滝	0x70s12tkx	4u	1db
+ホテル・アルファーワン 高山バイパス	0yk9d10zkm	1v	ml
+EneJet 高山バイパスSS	0ymos10yjz	2e	ml
+高山バッティングセンター	0vlil11d2w	2s	sp
+ケーズデンキ 高山パワフル館	0ymoq10yjb	3y	ml
+高山パークシティホテル	0ylas10ztd	1v	ml
+高山ひまわり整骨院	11una14u1b	4f	t1
+高山ビル	0vgrf0wivj	4b	36
+高山ビル	0vrhg0xsv7	4b	z
+高山ビル	0xal2168lw	4b	10a
+高山ビル	0xo2t165dv	4b	u1
+高山ビル	1485o17iiq	4b	k6
+髙山ビル	0xg7x16atn	4b	u8
+高山フィン・ユール邸	0yjvx10xv7	51	ml
+高山ふれあいパーク	0zmof14moi	3g	177
+ウェディングパーク高山フローラ	0ymo210yva	55	ml
+高山ぶなの杜診療所	0ymb210zx9	2h	ml
+高山プリン亭	0ylh010zrx	5i	ml
+高山プリン亭	0ylh110zs0	1h	ml
+高山プレスシステムセンター	0xnfl16d9i	3d	u6
+高山ペットクリニック	0vdyw0xadf	3k	er
+高山ペットショップ 東広島店	0uvm70rbr2	35	pj
+高山ホワイト皮膚科クリニック	0xjis168m1	2h	v2
+高山ボデー	0sii70mkxl	59	124
+高山まつりの森	0yjs310yxi	51	ml
+高山マルシェ	0ylq110zcy	4a	ml
+高山マルシェ	0yqbq10wwl	4a	ml
+高山めん本舗	0yl5y10ru8	7	ml
+高山モータープール	0vhnu0xd7k	5k	ey
+ファミリーマート 高山やぶさめ通店	0obhq0ngs1	2k	1g6
+高山ラスク	0ylf910zud	1i	ml
+高山ランド	0xkhz1682g	2a	v2
+高山ランド会館	0xmqi168h5	3d	um
+飛騨の高山らーめん	0w2tu0zmb6	n	6
+飛騨の高山らーめん	0xngu1729y	n	92
+高山ラーメン	0w2ve0zmc1	n	6
+高山ラーメン	0x3h90zy8t	5j	lx
+高山ラーメン	0xn2e16gyv	n	ub
+高山らーめん さんまち	0ylet10zrl	n	ml
+高山らーめんじん	0ylkp10zgz	n	ml
+高山ラーメン じん	0ylfy10yv5	n	ml
+飛騨の高山ラーメン 京王八王子店	0xk6115gig	n	u3
+高山ラーメン 吉田屋	0waou10diw	n	rj
+飛騨の高山らーめん船橋店	0xnod16u19	n	a6
+飛騨の高山らーめん 西新井店	0xtdo16ezz	n	vj
+飛騨の高山らーめん 錦糸町店	0xn3g16h03	n	ub
+高山ラーメン 関亭	0x77w107py	n	mi
+飛騨の高山らーめん 青戸店	0xqzi16k5a	n	vf
+飛騨の高山らーめん高槻店	0vttp0xhi1	n	fv
+ホテルアソシア高山リゾート	0yk1w10yiw	1v	ml
+とよの高山ワイナリー	0vwsl0x78k	1m	fr
+高山わんわんパラダイスホテル	0ynxw11igp	1v	ml
+ローソン 高山一之宮店	0yh0e10y87	2k	ml
+ガスト 高山三福寺店	0ymcp10zw7	1o	ml
+ゲンキー 高山三福寺店	0ym8j11031	2y	ml
+メナードフェイシャルサロン・高山三福寺店	0ymjp10ztu	50	ml
+ローソン 高山三福寺店	0ym6611079	2k	ml
+ワークマン高山三福寺店	0ym7d110i7	55	ml
+高山上一之町郵便局	0ylfs10zv9	5d	ml
+高山上三之町古街	0yldh10zrz	57	ml
+セブンイレブン 高山上切町店	0yncl10xtk	2k	ml
+ファミリーマート 高山上岡本町店	0yl9q10yip	2k	ml
+高山上枝駅前郵便局	0yoie10yr5	5d	ml
+高山下一之町	0ylol10zt3	5k	ml
+高山下公会堂	0yqgl14sps	3h	173
+ローソン 高山下岡本店	0ymay10y9r	2k	ml
+セブンイレブン 高山下岡本町店	0ylwy10yl5	2k	ml
+高山不二夫デザイン研究所	0xp6x16er0	55	u7
+高山不動	0y5y4156yl	40	db
+高山不動尊	0y3id157j3	40	db
+高山不動尊常楽院	0y5w2156xn	40	db
+高山不動産	0xnru16cnl	3d	ul
+高山不動 (高貴山常楽院)	0y5xa156xy	40	db
+デイリーヤマザキ高山中切店	0ynr810ybi	1p	ml
+高山中央	0yg0116y94	31	17b
+高山中央ロータリークラブ	0yldm10zpc	3o	ml
+高山中央駐車場	0ylko10zd3	5k	ml
+高山中学校	0zqu513cwh	3a	1b3
+高山中橋	0yldo10zpw	4m	ml
+高山中橋	0yovx11lq1	4m	ml
+デイリーヤマザキ高山丹生川店	0ynne115hr	1p	ml
+ローソン 高山丹生川町店	0ynp0113xl	2k	ml
+高山事務所	0w2550xsfh	3d	13
+蒜山高原 高山亭	0wqx50t975	1v	n5
+高山亭	0zp7n138qb	7	1ax
+高山亭若槻店	0zrza132c4	7	1at
+高山亭 長野駅ティリア店	0zo6y12zdz	n	1at
+高山亭高井本店	0zpyc13bh2	7	1b3
+高山 仙台支店	13aep18lbi	3d	h5
+サンパルミュージック高山企画	0yn5310xyd	3i	ml
+高山俊一郎商店	0z85916k8r	5i	vo
+中日本高速道路 高山保全・サービスセンター	0ykm810m6q	3b	ml
+高山保育園	0obkl0nfwc	49	1g6
+高山保育園	0wvk415q1d	49	11d
+高山保育園	0xmno15yg3	49	ty
+高山保育園	0ym3x10zr9	49	ml
+高山保育所	0sje20qmrz	49	qv
+高山保育所	0xatd11e0r	49	li
+高山信用金庫	0yls310zru	5g	ml
+高山信用金庫さんまち通り支店	0ylh010zss	5g	ml
+高山信用金庫 三福寺支店	0ym6t110jj	5g	ml
+高山信用金庫下呂支店	0xvoa10yh3	5g	lh
+高山信用金庫 丹生川支店	0ynqs1140k	5g	ml
+高山信用金庫 国府支店	0yr2n10vtx	5g	ml
+高山信用金庫 岡本支店	0ylwl10yqx	5g	ml
+高山信用金庫 川西支店	0yllg10zhb	5g	ml
+高山信用金庫 日枝支店	0ykdp10zvg	5g	ml
+高山信用金庫 本店営業部	0ylrd10z79	5g	ml
+高山信用金庫桐生支店	0ymcj10z6h	3d	ml
+高山信用金庫 神岡営業部	0z09s112m5	5g	mj
+高山信用金庫駅前支店	0ylj110z6h	5g	ml
+高山兄弟商会	0xzrm15lhd	4a	cx
+高山児童遊園	0x10917b3o	3c	af
+高山八寿会 八光苑	0yf53110wy	3c	ml
+高山八幡宮	0vlqj0xp4y	40	gt
+高山八幡宮 Takayama Hachiman-gu	0vlod0xp22	31	gt
+高山八幡郵便局	0ylsy10zp0	5d	ml
+花ひろば高山八日町本店	0yltj10umh	28	ml
+高山八軒町1丁目	0ylay10zm6	5k	ml
+高山公共職業安定所	0ylq110y9v	3w	ml
+高山公園	0wp3a10c7x	3g	s0
+高山公園	0wwpf10ue3	3g	ln
+高山公園	0yxob15iuq	3g	16l
+高山公民館	0vk240vw12	3h	2y
+高山公民館	0vwse0x72r	3h	fr
+高山公証役場	0ylrx10z5i	4c	ml
+髙山公遺訓	0vjn10zdri	3m	l
+JAながの高山共選所	0zq1y13bww	5i	1b3
+高山内科クリニック	0uszl0qoov	2h	p7
+高山内科クリニック	0xqwh12eo6	2h	1b2
+高山内科循環器科	0wni40yrmy	2h	xj
+髙山内科明生会	0ytjn12fja	2h	1ab
+高山内科病院	0u5ov0ruu1	4v	qg
+高山 内科・胃腸科 医院	12inp18jq7	2h	i1
+高山圓	0xs3016945	o	uv
+高山写真	0xomb165yh	4a	u1
+高山写真館	0xmp116wu4	3y	a5
+真宗大谷派 高山別院 照蓮寺	0ylrn10zv9	40	ml
+高山利夫建築作業所	0z5c116lhv	4a	vo
+ファミリーマート 高山前田店	0oc5c0ng1q	2k	1g6
+高山前田簡易郵便局	0obby0nfjz	5d	1g6
+高山労働基準監督署	0ym0910z3g	4c	ml
+高山動物霊園	0yqft14st5	3s	173
+高山勝三商店	0xmtt16hrt	4a	v0
+高山包装	0ygso16l8u	4a	17l
+高山化成工業所	0veiu0xc56	4b	er
+高山北	0yg6916y21	31	17b
+高山北商工会	0yque10we4	3o	ml
+高山北簡易郵便局	0zrkg13d9n	5d	1b3
+高山北跨線橋	0ymdx10yx3	4m	ml
+高山区公会堂	0vsyk12i9y	3h	1cp
+高山医院	0vis60xeg0	2h	ey
+高山医院	0xn9d15x5j	3l	ty
+髙山千義神社	0v8g60sx0p	40	mn
+美容研究所・高山千雅子	0xijr16962	50	u8
+高山南保育園	0ykwe10z2n	49	ml
+高山南商工会	0yeb2110ys	3o	ml
+高山博愛堂薬品部	0txfr0nf22	2y	j9
+高山印刷	0xyhc15jvw	47	bx
+高山卸商業センター	0ymtf10ykf	3o	ml
+高山厚生病院	0ykyl111vw	4v	ml
+高山口	0vxr90x6hf	31	fr
+高山口	0wowr10c5q	31	s0
+高山古墳	0w5vs10cxx	57	rm
+高山台グラウンド	0v6is0xlfa	2s	gx
+高山台グランド	0v6hh0xlea	2s	gx
+高山台ハイツ3	0wyq816s76	57	9s
+高山台公園	0wym416s5x	3g	9s
+高山台集会場	0v6l10xly7	3h	gx
+高山右近	0vgl80xa21	3m	eb
+高山右近	0vtax0xhej	3e	fv
+高山右近ゆかりのイエズス会伏見教会への小道	0vzxj0xs81	4e	13
+高山右近像	0vtbe0xhet	57	fv
+高山右近像	0zw5010hai	3m	j4
+高山右近天主教会堂跡	0vtg00xheb	57	fv
+高山右近生誕之碑	0vwsq0x6v4	57	fr
+高山右近顕彰碑	0zw4z10haf	3m	j4
+高山司法書士事務所	0riza0ljru	3d	18y
+高山名古屋営業所	0wsyb107hf	5i	rp
+高山名物 みたらしだんご	0yli710zrc	1c	ml
+高山名産館	0yli910z5e	4a	ml
+ローソン 高山名田町店	0ykwh10zgt	2k	ml
+高山名田郵便局	0yl6j10zf9	5d	ml
+高山商事	0z8b016kl6	4b	vo
+高山商事	134qw18r0q	4a	h7
+高山商会	0x45e0yt20	59	xx
+高山商会	103lb13g9t	59	1a5
+高山商会自動車整備工場	0vkc40x0qg	59	2v
+高山商店	0vdpn0xfot	47	dy
+高山商店	0vglo0xajy	55	eb
+高山商店	0vsjl0vhpt	7	2r
+高山商店	0wc2210370	28	rg
+高山商店	0xn2z16eij	5i	u0
+高山商店	0xosf16elt	4a	u7
+高山商店	0xrcs162f5	5i	vc
+高山商店	0y1p1163bi	1j	bl
+高山商店	0z3g216aoe	4a	vx
+高山商店広島営業所	0utrx0qruo	4a	p9
+高山商店新所沢店	0xvnc15p51	1k	ch
+高山商店炭火焼	0xzoz164gw	1k	bl
+高山善光寺 (善光寺大本願飛騨別院)	0yl9x10zcy	40	ml
+高山団地入口	0wk7q142ft	31	1cj
+ゲンキー 高山国府店	0yr5l10vst	2y	ml
+国土交通省 高山国道事務所	0ylrm10ybk	4c	ml
+国土交通省 中部地方整備局 高山国道事務所 下呂維持出張所	0xvgh10yq5	4c	lh
+高山園	0xsb215iqq	5i	ux
+高山園	0yaco14wgb	1e	d1
+高山園芸	0w98d0xr5c	28	14
+高山園芸	1227u14wdl	4a	tc
+髙山種苗園芸センター	0vk4l11xki	4a	1cv	髙山園芸
+高山土公神陵	0w2m40z9h5	3m	r
+高山 在市	0ylp510ze4	o	ml
+日置市高山地区公民館・高山地区交流センター	0p3tq0ma37	3h	1fz
+高山地区公会堂	0xmtr15ye2	37	ty
+高山地区公民館	0p3sx0ma2q	3h	1fz
+高山地区駐車場	0vkss0xpzj	5k	gt
+高山地方法務局	0yls010z3k	4c	ml
+高山坊	0zvq612riw	1s	1at
+高山城	0svu50o67t	3m	dm
+史蹟 高山城址	0yl7r1101c	57	ml
+高山城 本丸館跡	0yl8711023	57	ml
+史跡 高山城 模型	0oban0niae	57	1g6
+高山城跡	0o9880ni6l	3m	1g6
+高山城跡	0vg200uasu	3m	n3
+高山城跡	0vmls0xowg	3m	gt
+高山城跡	0w5vl0urlh	45	2k
+高山城跡	0w79j0ut5x	45	2k
+高山城跡	0wwy110uol	57	ln
+髙山基礎工業	0vj3z11yba	3d	1cv
+髙山基礎工業	0vmg811wdu	47	1cv
+高山堂	0vdfd0u0jj	4a	mx
+高山堂	0vkug0x7zu	28	ep
+高山堂	0vkwg0ww5j	47	3j
+高山堂	0vmw20x05x	4a	2v
+高山堂	0vru00x4lr	5i	fl
+髙山堂(高山堂)	0vkwa0ww55	7	3j
+高山堂園田阪急プラザ店	0vmat0x3y2	1f	2v
+高山堂平野町店	0vhaq0x7z7	7	eb
+髙山堂 平野町店	0vhau0x7z1	5i	eb
+高山堂新大阪店	0vkse0x7xe	1i	ep
+高山堂武庫之荘店	0vmw30x05x	1i	2v
+高山堂箕面店	0vrtz0x4lq	1h	fl
+高山堂西宮北口店	0vlwp0wx1p	1h	3j
+高山堂 西宮本店	0vm6x0wxem	7	3j
+高山堂 西宮本店	0vmrw0wxfj	5i	3j
+高山堂西宮本店	0vmrv0wxff	7	3j
+高山塗装	0vsi8139gv	3d	1d0
+高山外科	0xbyy168kz	2h	ue
+高山外科・内科・眼科	0xl9715cvj	4x	u3
+高山外科・眼科医院	0xkum15eic	4x	u3
+高山外科眼科医院	0xl9515cvo	4x	u3
+高山大橋	0vkoz0xp1x	4m	gt
+高山大橋	0vl6v0ybuz	4m	1e
+高山大橋	0vnmz0ya8l	4m	1e
+高山大池跡	0wwpk10uce	57	ln
+高山天然温泉倶楽部	0oby00ngmw	4s	1g6
+高山孝治税理士事務所	1486317ine	3d	k6
+高山学園つくば市立真瀬小学校	0yf1j16xxa	43	17b
+高山学校前 Takayama Gakkoh Mae	0vlfw0xp4v	31	gt
+高山宮の浦	0sjae0qmop	31	qv
+高山宮の浦住宅前	0sj5u0qms9	31	qv
+高山宮川朝市	0zk6s0zo8k	4a	zu
+丹波 高山寺	0wjlj0w7p7	40	2h
+西叡山 高山寺	0sz6m0ommo	40	dw
+高山寺	0sz6l0omml	40	dw
+高山寺	0tfkk0wxwk	40	b7
+高山寺	0tg6s0wylp	3g	b7
+高山寺	0va5c0ssh8	40	mn
+高山寺	0vydn130e6	40	1d5
+高山寺	0w5pe0xpx6	40	16
+高山寺	0wa2o0xlpe	40	16
+高山寺	0yy1m12dgw	40	19q
+高山寺	0zo3212jke	40	19t
+高雄山 高山寺	0w9ys0xlvf	45	16
+高山寺 三重塔	0zo2h12jlb	40	19t
+史跡 高山寺境内	0wa110xls1	3m	16
+高山寺 多宝塔	0tg6z0wymr	40	b7
+高山寺石水院	0w5eo0xra0	57	11
+高山寺薬師堂	0x6jk0yyxo	40	xx
+高山寺集落センター	12kip15fsm	3h	tf
+高山小児科涸沼医院	0ywb717wf5	42	18c
+高山小公園	18vku17jh7	3g	1b7
+肝付町立 高山小学校	0obgf0ngld	43	1g6
+高山小学校	0obfm0ngks	43	1g6
+高山小学童保育所C	0xmng15ypn	49	ty
+高山小橋	129dw14lgb	4m	td
+高山屋台会館	0ym0q10zsw	51	ml
+高山展望台	0vehz0ow5v	4b	jm
+高山展望所	0sv330sr4u	57	1e2
+高山山ゆり園	0ylo610x92	3c	ml
+高山山王郵便局	0ykko10zpm	5d	ml
+セブンイレブン 高山山田町店	0ylyz10wnj	2k	ml
+高山山荘	0wq6u1643k	24	110
+高山岡本郵便局	0yloo10yo9	5d	ml
+高山岬	0vfp50ow1w	4q	jm
+高山岬灯台	0vfka0ow1s	3q	jm
+高山岳神明社	17j9h17qib	40	15w
+高山川水害史碑	0obia0ngew	3m	1g6
+高山工務店	0vdyf0xj2b	4a	f9
+高山工務店	0xumh15c3r	4a	vl
+高山工業所	129en14lop	4b	td
+高山巴士站	0ylj910z57	3b	ml
+岐阜 高山市	0ylwo11d1b	1k	ml
+高山市の車検のコバック 西之一色店	0yl2e10z0j	59	ml
+高山市ふれあい児童館	0yl3o10zji	3c	ml
+高山市 下水道センター	0ynkf10yjt	4b	ml
+高山市久々野多目的センター 虹流館(こうりゅうかん)くぐの	0yeb8110z4	4c	ml
+高山市 久々野支所	0yeb4110yy	4c	ml
+高山市保健センター	0yluh10z8z	4c	ml
+高山市公設地方卸売市場	0ymx010ynj	4c	ml
+パラカ 高山市名田町第2	0ylh610zf6	5k	ml
+高山市向陽園	0ymn11109r	3c	ml
+高山市営住宅	0xfz715ybd	2n	109
+高山市営岡本テニスコート	0ymi510y9b	2s	ml
+高山市図書館	0yln110zz7	3p	ml
+高山市図書館丹生川分館	0ynpj113p4	3p	ml
+高山市国民健康保険栃尾歯科診療所	0yto811jsp	4n	ml
+高山市国民健康保険秋神出張診療所	0yc2m119wu	2h	ml
+高山市国民健康保険荘川診療所	0yd1p10ce4	2h	ml
+高山市在宅介護支援センター	0ymit11073	3c	ml
+高山市城山児童センター	0ylh011007	3c	ml
+高山市宮川朝市	0yn5z113ge	5k	ml
+高山市山王児童センター	0ykqo10zjp	3c	ml
+高山市山王福祉センター	0ykqu10zpx	3c	ml
+高山市市役所 高根支所	0ydeu11h6s	4c	ml
+高山市庁舎駐車場	0ylt010z6x	5k	ml
+高山市広報	0ylud10z80	4c	ml
+高山市役所	0yle910lw8	4c	ml
+高山市役所	0ylua10z6q	4c	ml
+高山市役所 かじ橋駐車場	0ylmz10zlg	5k	ml
+高山市役所一之宮支所	0ygz510y7l	4c	ml
+高山市役所上宝支所	0ywny117rk	4c	ml
+高山市役所上宝支所 あかんだな駐車場	0ypmk11mnn	5k	ml
+高山市役所上宝支所上宝ふるさと歴史館	0ywsd117oy	51	ml
+高山市役所上野浄水場	0yo4x10zet	4c	ml
+高山市役所不動橋駐車場	0ym3x10zg3	5k	ml
+高山市役所丹生川支所中央屋内体育ふれあい施設	0ynak115gz	4c	ml
+高山市役所 久々野支所	0yeb3110z4	4c	ml
+高山市役所 企画課村半・若者等活動事務所	0yloe10zpw	4c	ml
+高山市役所国府小学校	0yqzx10wcs	43	ml
+高山市役所 国府支所	0yqvb10wb6	4c	ml
+高山市役所国府支所四十八滝総合案内所	0yprq10s5q	4c	ml
+高山市役所国府支所国府B&G海洋センタープール	0yr5c10w66	3d	ml
+高山市役所城山保育園	0ylh311004	49	ml
+高山市役所天満駐車場	0ykx310zhj	5k	ml
+高山市役所女性青少年会館	0ykr010zbj	4c	ml
+高山市役所学校給食センター	0ymir10zwb	4c	ml
+高山市役所朝日支所御岳自然休養林胡桃島キャンプ場	0yagh119yk	57	ml
+高山市役所松本家住宅	0ykz510zii	57	ml
+高山市役所清見支所 すのまたふるさと学校	0yhah10of8	4c	ml
+高山市役所清見支所公文書館	0ykxs10swa	4c	ml
+高山市役所清見支所学校給食清見センター	0ykly10tn1	4c	ml
+高山市役所空町駐車場	0ylmx10zza	5k	ml
+高山市役所荘川支所荘川体育館	0ybuh10ejk	4c	ml
+高山市役所資源リサイクルセンター	0ymp9110c9	4c	ml
+高山市役所飛騨高山ビッグアリーナ	0ym5o10xpx	2r	ml
+高山市役所高根支所野麦峠の館	0yejo11qdq	4c	ml
+高山市政記念館	0ylcw10zsb	57	ml
+高山市文化伝承館	0yl9p10zv2	51	ml
+新宮神社 高山市新宮町	0yla810w3n	4e	ml
+高山市昭和児童センター	0yltv10z8q	3c	ml
+高山市昭和老人福祉センター	0yltv10z8q	3c	ml
+高山市朝日町	0yhbi112ri	4c	ml
+高山市本町イサーン	0ylpu10zjs	15	ml
+高山市 本町通り商店街	0ylj310zk8	2o	ml
+高山市 東山中学校	0ym95110xm	3a	ml
+高山市母子福祉センター	0yltv10z8q	3c	ml
+高山・市民の森	0w96n1393a	3g	1db
+高山市民プール	0ymim10xsw	34	ml
+高山市民プール	0ymri10xms	34	ml
+高山市民文化会館	0ylen10yxb	3w	ml
+高山市民時報社	0ymbd10z3w	2a	ml
+高山市江名子川沿い	0ylts10zwt	46	ml
+高山市消防	0ymf110z54	4r	ml
+高山市消防本部	0ymet10z5f	4r	ml
+高山市相撲場	0ym5k10xkd	2r	ml
+高山市 真光寺	0yle310zg7	40	ml
+高山市 真光寺	0ym6y10ymw	40	ml
+高山市社会福祉協議会山王児童センター	0ykqx10zjg	3d	ml
+高山市社会福祉協議会荘川福祉センター	0ycui10clb	4c	ml
+高山市立三枝小学校	0ynuu10ycm	43	ml
+高山市立中山中学校	0ymjj10y68	3a	ml
+高山市立丹生川小学校	0ynu9113l5	43	ml
+高山市立北稜中学校	0ywl9117pb	3a	ml
+高山市立南小学校	0yld610yts	43	ml
+高山市立宮小学校	0ygzd10y3u	43	ml
+高山市立岩滝小学校	0yl2e116m7	43	ml
+高山市立新宮小学校	0ylks10w26	43	ml
+高山市立朝日小学校	0yhiq115yf	43	ml
+高山市立東小学校	0ym2d110q5	43	ml
+高山市立東山中学校	0ym90110vl	3a	ml
+高山市立松倉中学校	0yl9t10yb9	3a	ml
+高山市立栃尾小学校	0ytrm11jdq	43	ml
+高山市立江名子小学校	0yl0a111am	43	ml
+高山市立荘川さくら学園	0yd3k10c1z	43	ml
+高山市立荘川中学校	0yc0s10d94	3a	ml
+高山市立荘川小学校	0yd3v10c2i	43	ml
+高山市立西小学校	0ylvq10zdd	43	ml
+高山市総合福祉センター	0ylnh10yz4	2h	ml
+高山市臥龍公園	0yhc210yqt	3g	ml
+高山市荘川町六厩	0ylfj10zv1	4m	ml
+高山市街 古い街並	0ylik10zqb	57	ml
+高山市身体障害者福祉センター	0yltw10z8q	3c	ml
+高山市近代文学館	0ylmz10zza	51	ml
+歴史民俗資料館・高山市郷土館	0ylij10zxf	51	ml
+高山市障がい者就労支援事業所はたらこねっと	0yllk10yp4	4c	ml
+高山市風土記の丘史跡公園	0ymyn10wwv	3g	ml
+高山市 飛騨	0ykuq10z0o	1o	ml
+高山市 飛騨	0yl7e10ywp	1o	ml
+高山市 飛騨	0ylmf11048	1o	ml
+高山幼稚園	0objz0nh5j	49	1g6
+高山幼稚園	0vlih0xpbv	49	gt
+高山幼稚園	0yk0j1106o	49	ml
+高山幼稚園	0zmsm14lpb	49	177
+高山幼稚園(休園中)	0vwti0x75s	49	fr
+高山店	0ylhs10yhp	2w	ml
+バロー高山店桜や	0ym3u10ysq	28	ml
+高山庭	0xj4x16c1y	1o	v3
+高山建設	0pnof0nj7j	2y	i8
+高山建設	1chco1a7mv	4a	88
+高山建設工業 本社	16dsx16zu7	3d	164
+高山彦九郎	14jvj16i3p	3m	ki
+渡辺崋山と高山彦九郎の碑	0z0uh15jaw	3m	16l
+高山彦九郎先生終焉之地	0sjv50mjx4	57	124
+高山彦九郎墓	0sjrb0mjp9	3m	124
+高山彦九郎歌碑	0pv6w0onkt	3m	ib
+高山彦九郎歌碑	0q4h90o3l3	57	ij
+髙山彦九郎正之先生御直筆歌碑	0w63o0xt0w	57	19
+高山彦九郎皇居望拝之像	0w63n0xt0q	57	19
+高山彦九郎記念館	0yvwa15gtt	51	16l
+ローソン 高山後田店	0ob1e0nf3b	2k	1g6
+高山御嶽山	0ypz514rvt	45	173
+高山循環器科・内科	0ptvx0ohps	2h	i7
+ケアタウン高山・悠生	0ykpt10w25	3c	ml
+高山愛巳ピアノ聖楽教室	1dijq19kyc	41	6i
+高山技研	0vdu90xdf1	47	f9
+高山捻子製作所	0vedk0xcud	4b	f9
+高山接骨院	0w9c113p62	4f	1da
+高山接骨院	0x7yx16549	4f	10z
+飛騨農協 高山支店前	0ylcb10z8l	31	ml
+JAながの 高山支所	0zq4313c28	5g	1b3
+クレア高山整体院	0yl2110z30	4f	ml
+高山整体院	0y3ju163or	4f	bi
+高山整体院・鍼灸治療院	0yz06155hc	4f	16f
+高山整体院・鍼灸治療院	0yzcc15582	4f	16f
+ひだ高山整形外科	0ylq610ypw	2h	ml
+高山整形外科	0w0bf0xmd2	2h	1s
+高山整形外科	0x2vk160ge	2h	10k
+高山整形外科	0xgtg15uuq	2h	108
+高山整形外科	0xz3416euo	2h	d4
+高山整形外科	0ysb71541z	2h	cm
+高山整形外科医院	0zlvu18aqj	2h	17v
+高山整形外科病院	0xsje16lbf	2h	vf
+高山整形外科駅前クリニック	0xsq616l4w	2h	vf
+高山整骨院	0w2x60xw0m	4f	17
+高山整骨院	0xk0115fq4	4f	u3
+高山整骨院	0xu4f161e1	4f	c3
+高山整骨院	1daba19ywb	4f	6g
+髙山整骨院	0xc1916b95	4f	ue
+高山文庫	0viu10x8qg	4k	ee
+高山施術院	0y5ij15k6z	2h	de
+高山旅館	17zi71a4h3	3z	1bh
+デイリーヤマザキ 高山日枝店	0ykd010zus	2k	ml
+デイリーヤマザキ高山昭和町店	0yllo10yzl	2k	ml
+高山昭和館	0ylom10zsi	51	ml
+高山時計店	0to7d0rcgc	55	qs
+高山書店	0xjis16mtu	4k	a0
+高山有明簡易郵便局	0oavj0npx4	5d	1g6
+高山木材	0xmeu15y5l	4a	ty
+高山木材	0xmjb15y5n	3n	ty
+高山木材工業	12f7s18sf3	3d	hl
+高山本店	0t8gs0n60p	5i	134
+高山本店	0xn3e16chl	4k	u6
+高山本浦	0sjs00qn61	31	qv
+高山本町2丁目商店街	0ylhu10zj4	1k	ml
+高山本町美術館	0yljm10zly	51	ml
+JR高山本線	0y8xn110xa	3b	lh
+高山本線 加茂川橋梁	0x3u210gu6	4m	mc
+高山本線 新神通川橋梁	0zszk10vh9	4m	iv
+高山本線 第10益田川橋梁	0y4yw10x3g	4m	lh
+高山本線 第11益田川橋梁	0y59k10yl0	4m	lh
+高山本線 第12益田川橋梁	0y6zj10zp4	4m	lh
+高山本線 第13益田川橋梁	0y7q010zpl	4m	lh
+高山本線 第14益田川橋梁	0y81w10ztj	4m	lh
+高山本線 第15益田川橋梁	0y8vh110m5	4m	lh
+高山本線 第16益田川橋梁	0y9m4110zy	4m	lh
+高山本線 第17宮川橋梁	0yh3w10yce	4m	ml
+高山本線 第17益田川橋梁	0ya2x111bp	4m	ml
+高山本線 第1益田川橋梁	0xmjg10svl	4m	lh
+高山本線 第2飛騨川橋梁	0xg3v10t7q	4m	m9
+高山本線 第3飛騨川橋梁	0xgwz10sjq	4m	m9
+高山本線 第9益田川橋梁	0y4u510voe	4m	lh
+高山本線第一井田川橋梁	0zrg110szv	4m	iv
+高山本線第一井田川橋梁	0zrke10t0e	4m	iv
+高山本線第二井田川橋梁	0zozf10re0	4m	iv
+長野県 高山村	0zpey13ivd	4c	1b3
+高山村みどりの村キャンプ場	0zkbv14msn	2s	177
+高山村保健福祉総合センター	0zqw413e0o	3c	1b3
+高山村保育所	0zmta14lpm	49	177
+高山村児童館	0zmxt14mwr	3h	177
+高山村公民館	0zr0q13cy9	3h	1b3
+高山村 北部農業者トレーニングセンター	0zrlg13d50	2s	1b3
+高山村北部運動広場	0zrmr13d3q	2s	1b3
+高山村商工会	0zmx614lpb	3o	177
+高山村商工会館	0zqzg13cvs	3h	1b3
+高山村在宅介護支援センター	0zmtb14lpm	3c	177
+高山村役場	0zmgy14lp2	4c	177
+高山村役場	0zr0q13cwy	4c	1b3
+高山村役場 いぶき会館	0zmwk14lot	4c	177
+高山村役場信州高山温泉郷観光協会	0zqoz13hns	3b	1b3
+高山村役場基幹集落センター	0zmh614itc	4c	177
+高山村役場揚水場	0zjnu14nhe	4c	177
+高山村歴史民俗資料館	0zqru13ek3	51	1b3
+高山村水中のしだれ桜	0zp8n13ccp	57	1b3
+高山村立高山中学校	0zmyp14lu8	3a	177
+高山村立高山小学校	0zqmk13chz	43	1b3
+高山村雷滝	0zo6z139gc	46	1ax
+高山村青少年センター	0zrm913d54	2s	1b3
+高山村高山中学校	0zqut13cxk	3a	1b3
+高山東海道由比	0ylrg10ze3	7	ml
+高山松之木簡易郵便局	0ym3a110xd	5d	ml
+高山板金工業	144ho19bbu	4a	hv
+高山林盛堂宮川朝市店	0ylre10zmz	7	ml
+高山果樹園	0skbe0my8k	1m	124
+高山果樹園	0skcu0myl1	3d	124
+EneJet高山桐生SS	0ympw10z2c	55	ml
+カメラのキタムラ 高山・桐生店	0ymep10z3z	3y	ml
+飛驒花里之湯 高山櫻庵	0yl9h10z67	1v	ml
+高山桜庵	0yl9310z6a	1v	ml
+高山櫻庵	0ylif10z4i	1v	ml
+高山梱包	0w8w710on8	3d	sq
+和歌山県朝日夕陽百選 高山森林公園	0ussq0xf8n	3m	b4
+高山植物園	1f95g1gvor	3g	5y
+高山植物展望所	18b9z18q1e	57	1c5
+高山植物監視員詰所	15vrj1a2ns	4b	o3
+髙山樗牛	1452g16hsc	3m	ko
+高山樗牛ここに住む	0wti915v8d	3m	11f
+高山樗牛住居碑	0wti915v8f	57	11f
+高山橋	0ow0o0mjie	4m	1gd
+高山橋	0srih0ox8n	4m	dp
+高山橋	0wvhz15q96	57	11d
+高山橋	0x6f215v7a	4m	10m
+高山橋	0x6g015yz2	4m	10t
+高山橋	0xh9q163gn	4m	tz
+高山橋	1d88j19d7g	4m	6c
+高山橋	1ewul1d57c	4m	3z
+高山機工	0va0i0tudm	4b	mw
+高山機工	13dhc18xj4	3d	h8
+高山歯科	0uw3m0qt9q	4n	pd
+高山歯科	0vf8u0xccf	4n	er
+高山歯科	0vn860vsrq	4n	2l
+高山歯科	0w7a00xzms	4n	xh
+高山歯科	0x2rs160dj	4n	10k
+高山歯科	0y75y15k8c	4n	c4
+高山歯科クリニック	0xf7r168v9	4n	ue
+高山歯科クリニック	0xu4t1681h	4n	u5
+デッグ 高山歯科医院	168uw173tl	4n	164
+高山歯科医院	0sb8a0mi42	4n	13g
+高山歯科医院	0sytc0mcmm	4n	13t
+高山歯科医院	0vhi50x656	4n	es
+高山歯科医院	0vpc90vqve	4n	2l
+高山歯科医院	0w0xg0y41m	4n	xh
+高山歯科医院	0w7aq0xzn4	4n	xh
+高山歯科医院	0x2rv160dc	4n	10k
+高山歯科医院	0x7b015ocs	4n	102
+高山歯科医院	0y0c715syp	4n	bq
+高山歯科医院	0y3bh164g6	4n	bo
+高山歯科医院	0ytfl12ht1	4n	1ab
+高山歯科医院	0zieb16jfv	4n	vt
+高山歯科医院	15pno1840m	4n	15u
+高山歯科医院	17z2f1a35y	4n	1bh
+髙山歯科医院	0xf0b165z2	4n	ue
+高山歯科室	0wi7g108l6	4n	r5
+高山歯科診療所	0w41u0xnm2	4n	1a
+髙山歯科診療所	12eyt14tpl	4n	t7
+高山民宿組合	0ykx010y0j	1x	ml
+高山民謡連合会	0ym8z10zzr	3i	ml
+高山氷業	0xrun16bbs	5i	u5
+デイリーヤマザキ高山江名子店	0ykri111l0	2k	ml
+高山池	0x5040ukih	46	1f8
+高山泌尿器科	1d25x1dq88	2h	5n
+高山泌尿器科クリニック	0stad0mn3k	2h	12r
+高山泌尿器科 五条クリニック	0syq00mkdl	2h	12m
+高山法務合同庁舎	0ylr610z5k	4c	ml
+高山洋服店	0xmd716a5u	55	um
+高山活版社	0sdrr0ouw8	3d	dk
+高山流水-立体山水画	0xkat16a8a	3e	v3
+高山消防署	0ymer10z5g	4r	ml
+高山消防署上宝分署	0yttd11i5d	4r	ml
+高山消防署丹生川出張所	0ynrb113na	4r	ml
+高山消防署国府分署	0yr8s10w44	4r	ml
+高山消防署大野分署	0yelv111hf	4r	ml
+高山消防署清見出張所	0ykvf10t1e	4r	ml
+高山消防署白川出張所	0yvm61083g	4r	m8
+高山消防署荘川出張所	0yd3410cd3	4r	ml
+高山清	0uugv0qptf	3d	p7
+高山清掃事業	0ymzh10yug	4h	ml
+高山温泉	0zml814mj5	4s	177
+高山温泉ドーム	0oask0ngyp	4s	1g6
+ホルモン高山 湯島本店	0xo0q16dhc	t	ul
+高山溜池	0vnc10xov9	46	gt
+高山漢方内科	0t4o40ma5m	2h	136
+高山濃飛バスセンター	0ylif10z4o	3b	ml
+高山濃飛バスターミナル	0yli710z4u	30	ml
+高山牧簡易郵便局	0zqrn13enj	5d	1b3
+高山珈琲	0skmb0n1jq	1b	11y
+高山珈琲	0xn2l16df5	1b	u6
+高山珈琲店	0whjh13zny	1b	1cj
+高山理容	0rgnd0myqw	50	yp
+高山理容店	0xmvd15kma	50	vb
+高山 琉球別邸	0dbu40ggjj	1k	xe
+高山生活環境保全林	0ty490pety	3g	j8
+高山産婦人科・内科	0wy3x15kdu	2h	104
+高山産業	0vej70tufi	3d	mv
+高山産業	0vli90wvt4	2e	3j
+高山産業	0xfrx160q6	3d	10c
+高山産業	0xs3b15j34	5i	ux
+高山産業	0y6uo16k07	28	ab
+高山産業	132zx18nq1	3d	h3
+髙山産業	0ugby0o775	3d	jl
+高山産業 西大寺支店	0vdsu0u3z4	3d	mx
+高山町在宅介護支援センター	0obxg0ngol	3c	1g6
+高山町在宅介護支援センター花神荘	0oafv0neqj	3c	1g6
+高山町 (鹿児島県)	0obpf0ngqi	4c	1g6
+高山畳店	0xloh166mr	3x	v2
+高山病院	0swf50ml0n	4v	13h
+高山病院	0tenj0n08k	4v	135
+高山病院	0ugpv0wjqf	4v	au
+高山皮フ科形成クリニック	0xizr13rah	2h	l7
+高山皮膚科	0xrqu164bb	3l	vc
+高山眼科	0utsl0qrep	4x	p9
+高山眼科緑町医院	0z1lb14q7s	4x	178
+高山眼科 駅前医院	0yzfc14qub	4x	178
+高山自動車短期大学	0yluj10xsi	41	ml	高山短期大学
+高山短期大学附属幼稚園	0ylh310z10	49	ml
+高山短期大学附属幼稚園	0ym3u10xvz	49	ml
+高山短期大学附属幼稚園	0yn4c10ynv	49	ml
+高山短期大学飛騨自然博物館	0ylxp10xtd	51	ml
+高山石材店	0w9oi13pdf	4a	1da
+高山石材店	0xkyg15atr	4a	u3
+高山石油ガス	0u1dk0pef8	4a	j8
+高山石油ガス リフォーム事業部	0ty1l0pk48	4a	ja
+高山石油セルフ 佐野赤坂町SS	0yxwe15xst	2e	vp
+高山石油 下松港油槽所	0u0p20pf6x	4b	j8
+高山石油 太田122号バイパス給油所	0yzb615k7m	2e	16l
+高山石油太田別所給油所	0yxso15fm2	2e	16l
+高山石油太田熊野給油所	0yy2y15jma	2e	16l
+コメリ 高山石浦店	0yj4811095	36	ml
+ファミリーマート 高山石浦店	0yjrh1100k	2k	ml
+高山石浦郵便局	0yjl91102j	5d	ml
+高山-磁石石	0vegu0owiw	45	jm
+高山社 奥宮	0wwku0zefs	40	lp
+高山社情報館	0yqbg14so6	51	173
+高山社跡	0yq9e14shk	57	173
+高山社跡用駐車場	0yqfx14sop	5k	173
+高山神社	0vggo0y0ph	40	gb
+高山神社	0vjkv0zdo2	3m	l
+高山神社	0wx8j0zf2g	4b	lp
+高山神社	0yxr215ivk	40	16l
+高山神社	0zn55181wt	40	17v
+高山神社	17rvd1a13w	40	1bh
+高山神社々務所	0vjlz0zdo0	4b	l
+高山神社入口	18v8y17m8e	31	1b7
+高山神社 鳥居	0vjkw0zdnx	4e	l
+高山祭りミュージアム	0yjs410yx3	51	ml
+高山祭博物館	0yk2610z0f	51	ml
+高山祭屋台会館	0ylzy10ztk	51	ml
+髙山種苗園芸センター	0vk4l11xki	4a	1cv
+高山稲荷	0wv5s15nsl	4e	11b
+高山稲荷神社	0xht416am7	40	v3
+高山稲荷神社	0xhvl16axj	40	v3
+高山稲荷神社	18vjb17jd7	40	1b7
+高山竹林園	0vm4p0xp0k	3g	gt
+ナビパーク高山第2駐車場	0xatr15x74	5k	10w
+高山 筏橋	0ylgl10zok	4m	ml
+高山簡易郵便局	0vlj80sruz	5d	nf
+高山簡易郵便局	12mrx172hb	5d	jt
+高山米店	0yadj17kc2	5i	188
+高山米穀ミートセンター	0yjew1103p	4a	ml
+高山米穀協業組合	0yltv10z9x	3d	ml
+エディオン 高山米穀家電センター	0ylip10yum	3y	ml
+高山米穀店	0ysir12hzz	5i	1ab
+高山米穀店	11hzl18zhn	5i	150
+高山精肉店	0xaqn14g38	5i	ld
+高山紙店	0wa600u15n	4g	n1
+髙山組	0rrtv0odiy	45	dt
+岐阜新聞社ひだ高山総局	0ylhg10zfi	3d	ml
+高山緑ヶ丘郵便局	0ylg910xe0	5d	ml
+高山緑地	0vlq511d0e	3g	sp
+高山線開通50周年記念	0zpss10s4q	57	iv
+高山織物整理	0x7es14bd6	55	kw
+高山美容室	0yfqo1798s	50	17k
+高山美容室	12cld14w3g	50	t7
+高山老街	0yl8j10z1z	57	ml
+高山老街 Takayama Ekimae Dori	0ylji10za4	57	ml
+高山自動車	0obfn0nhek	59	1g6
+高山自動車	0v2qr0x6gm	59	e5
+高山自動車	0x6ev17hn3	59	a8
+高山自動車	0xepe15o0d	59	v6
+高山自動車	0xicn15xsa	59	v4
+髙山自動車	0ram70mveg	59	yr
+高山自動車商事	0ye8u165zk	59	bv
+高山自動車学校	0ymgg112a1	3r	ml
+高山自動車工業	1avh817566	59	6x
+高山自動車整備工場	0yw2714z45	59	178
+高山自動車整備工場	17btm19ngv	59	ng
+高山自動車短期大学	0yluj10xsi	41	ml
+高山自転車商会	0whjk0xi55	52	16
+高山航空公園	0ufpt0txo8	3g	1dr
+高山芝	0vklw0xp2f	31	gt
+セブンイレブン 高山花岡町店	0ylyh10z4l	2k	ml
+高山花川町	0yli210zia	5k	ml
+高山苺園	0zj9714cru	3g	16s
+高山茶園	0wb3d0w8jg	1e	2h
+高山草月堂	0vgto0wip8	4g	37
+高山荘	0xkpo14bj6	24	l6
+高山荘	0xlg814b2a	24	l6
+高山荘華野	0vpqy0wonm	1s	38
+高山菓子店	1dqa819016	1i	5i
+コスモファーマ高山薬局	0zn1613h0d	54	1b3
+高山薬局	0xfzr168hp	54	u8
+高山薬局	0y69f1688d	54	bj
+高山裁断	0xt8l16e0f	4a	vj
+高山裏避難小屋	0x8do12vuj	3z	1db
+高山製粉	0yatq12txs	5i	1an
+高山製菓	0vlb00xp0x	5i	gt
+高山製菓	0wc0t16j85	1g	9c
+高山製麺	15o0u1728g	5i	162
+高山西IC	0yla210sk8	2b	ml
+高山西IC	0yla510t6n	2b	ml
+高山西保育園	0yle010zev	49	ml
+高山西原霊園	10put146ct	3s	t2
+高山西高等学校	0ymg310x38	5m	ml
+高山西高等学校ウインドアンサンブル部	0ylms10zl6	3u	ml
+飛騨・高山観光コンベンション協会観光事業部	0yl6r10zjp	3d	ml
+高山観光バス	0oezw0nde5	3b	1g6
+高山観光バス	0ym8x1104m	3b	ml
+みやざき高山観光バス福岡支店	0svkn0mmwe	3b	13h
+大峯会 高山診療所	0vfnb0x991	2h	eb
+高山診療所	0vfpe0x98b	2h	eb
+岐阜大学流域圏科学研究センター高山試験地	0ylku11cat	4c	ml
+高山謝罪しろ!看板	0wz8g15cos	57	zy
+高山警察署	0yluz10z3x	58	ml
+高山警察署	0ymft10zkq	58	ml
+高山警察署上宝駐在所	0ywcs117sh	58	ml
+高山警察署上枝駐在所	0yoj310yrl	58	ml
+高山警察署丹生川駐在所	0ynmu114lb	58	ml
+高山警察署久々野警部補交番	0yefc110se	58	ml
+高山警察署国府駐在所	0yqzr10vxe	58	ml
+高山警察署大八賀駐在所	0ym6h111lh	58	ml
+高山警察署奥飛騨交番	0yttq11i3w	58	ml
+高山警察署安川交番	0yllb10zo3	58	ml
+高山警察署宮駐在所	0yh4d10yyq	58	ml
+高山警察署平瀬駐在所	0yo6d1086g	58	m8
+高山警察署新穂高臨時派出所	0ywkd11o2x	58	ml
+高山警察署朝日駐在所	0yhf6116nl	58	ml
+高山警察署清見駐在所	0ykmr10ugc	58	ml
+高山警察署石浦交番	0yjjv11034	58	ml
+高山警察署緑ヶ丘駐在所	0yli010x4a	58	ml
+高山警察署荘川駐在所	0yd0810cdg	58	ml
+高山警察署駅前交番	0ylgu10z4e	58	ml
+高山警察署高根駐在所	0ydeu11h24	58	ml
+高山警察署鳩ヶ谷警察官駐在所	0yvkz107zv	58	m8
+高山警察署鳩ヶ谷駐在所	0yvl1107zx	58	m8
+高山豊年稲荷神社	17gac181vn	40	15w
+高山質屋	0tevs0mg72	3n	12d
+高山質店	0sxfv0mjvh	38	13h
+高山質店	0t2kk0mbo2	4a	137
+高山質店	0t4200m4u7	4a	13c
+高山質店 チケットショップ姪浜店	0t4200m4ud	38	13c
+高山質店 久留米 上津バイパス店	0sh5v0mjcl	38	124
+高山質店 天神店	0t4gf0mar5	38	136
+高山質店 太宰府インター店	0t0rp0mh39	38	12l
+高山質店 小倉店	0tqqr0nbke	38	128
+高山質店 小倉東インター店	0tnu50nd6y	38	129
+高山質店 熊本インター店	0rivr0n3ub	38	ys
+高山質店 百年橋通店	0t3o90mbtv	38	138
+高山質店 福重店	0t2yz0m3ra	38	13c
+高山質店販売久留米店	0sk1r0mjgj	2w	124
+高山質店販売古賀店	0tevs0mg6x	38	12d
+高山質店販売 姪浜店	0t4200m4u7	38	13c
+高山質店販売 春日店	0t0uc0medn	2w	12x
+高山質店 販売黒崎店	0tpj20n2cw	38	127
+高山質店買い取りセンター 板付インター店	0t1vz0memv	37	138
+高山質店買取センター 久留米店	0sk0k0mjf1	38	124
+高山質店買取センター千早店	0t8ue0md3o	38	13b
+高山質店買取センター春日店	0t0u50med4	38	12x
+高山質店 買取センター 筑紫通店	0t2dw0me0u	38	138
+高山質店 黒髪店	0rh3l0mz2h	38	yp
+高山赤十字病院	0yl5b10ze2	4v	ml
+神奈川中央交通 茅ヶ崎営業所藤沢操車所	0wvmb15prb	3b	11d	高山車庫
+高山車庫	0wvlo15prh	31	11d
+高山輪業商会	12ldd1877s	52	hw
+高山農園	0xz3d0yn2p	5a	11u
+高山連合橋郵便局	0ym8j10zdn	5d	ml
+高山運動公園	0q9d60nbag	3g	xz
+高山運動広場	0vlqv11dpq	3g	sp
+高山運輸倉庫沼田出張所	0zpgz14rm9	3b	16w
+高山部落公民館	129bs14lo3	3h	td
+高山郵便局	0obph0ngqw	5d	1g6
+高山郵便局	0vkac0xozp	5d	gt
+高山郵便局	0ylfx10ze8	5d	ml
+高山郵便局	0zn2a14mqn	5d	177
+高山郵便局	0zq0313bwq	5d	1b3
+高山郵便局貯金 保険	0ylfz10zeb	5g	ml
+高山郷土料理「脇陣」 "Wakijin" Takayama-city	0ylsm10zac	d	ml
+高山重商店田島駅前給油所	10vd516dsd	2e	149
+高山金属商事	0x1bd15j4y	4a	111
+高山釣具店	0w4j513ob1	2t	1da
+高山鉄道記念公園	0obt40ng6w	3g	1g6
+高山鍼灸整骨院	1ebyf1ay7n	4f	7o
+高山鍼灸院	0veyi0xbbd	4f	er
+高山関東支店	0y38915zkn	5i	bn
+高山陣屋	0ylcc10zlw	51	ml
+高山陣屋前	0ylbg10znx	31	ml
+マツモトキヨシ 高山陣屋前店	0ylcd10zoj	2y	ml
+名鉄協商 高山陣屋西パーキング	0ylag10zdr	5k	ml
+高山陶園	0vvve103s2	4a	rt
+髙山電気工事	0vbm00twho	4a	mw
+高山霊園	0vlm111dsw	4c	sp
+高山額椽店	0wic4107e0	4a	r7
+高山額縁店	0wic0107di	4a	r7
+高山食品	0vkuf0xdig	5i	f1
+高山食品	15had16wn4	2u	162
+高山食品店	0xnrx16a8q	2k	um
+高山養護老人ホーム 国見園	0obj10nhg5	3c	1g6
+高山館	0ztzg12a9f	1s	1ai
+レジデンスホテル 高山駅前	0yljr10z50	3z	ml
+ダイコクドラッグ 高山駅前店	0ylf210z6t	2y	ml
+ファミリーマート 高山駅前店	0yli810z6g	2k	ml
+日本海庄や 高山駅前店	0ylg310z6s	1j	ml
+十六銀行 高山駅前支店	0ylhe10z76	5g	ml
+高山駅 白山口	0ylgi10z1m	31	ml
+高山駅西交流広場	0ylgh10z1h	3g	ml
+マクドナルド高山駅西店	0ylix10yzh	1p	ml
+スギドラッグ高山駅西店(保険調剤窓口)	0yljl10yti	2y	ml
+高山駐車場	0xtuo15ebd	5k	vl
+高山高架橋	0yvvi160uc	4m	vp
+高山高校前	0obak0nfjt	31	1g6
+高山高等学校	0obf00nffb	5m	1g6
+高山鮮魚店	0xbko17bsx	5i	98
+高山麺業	0z31o14ygm	3d	16g
+高山鼻	0utdt0szo5	4q	n7
+高屹山	0x2ze0zw5h	45	lx
+高屹山	0yepc113xq	45	ml
+高岑院	0z4jt14wgy	40	16g
+JA高岡	0zrto10e0b	4b	j4
+MPC高岡	0zw9210ic9	41	j4
+Tohoシネマズ 高岡	0zufd10h0n	4i	j4
+Volkswagen 高岡	0zumr10hgs	59	j4
+アグリピア高岡	0zsqj10egl	48	j4
+アミティーイングリッシュスクール高岡	0zve510hc1	3u	j4
+イオンラウンジ 高岡	0zud710h3n	2u	j4
+イリオス高岡	0zrod10e84	59	j4
+ウイング・ウイング高岡	0zvvc10gv4	3h	j4
+オックス高岡	0zw4p10de0	2l	j4
+オティックス高岡	0w8zt10n2n	3d	sq
+オークスセレモニーホール高岡	0zulv10gu6	3d	j4
+オートサロン高岡	0wz0l0rca2	59	od
+オートテラス高岡	0zunh10haz	59	j4
+キッチンクミン高岡	0wga40yhpx	5i	xv
+クルン高岡	0zvtw10gwk	2o	j4
+ゴルフ高岡	0w81710me5	2l	sq
+サイエンスホーム高岡	0zzsv10jma	4b	j4
+サンケア高岡	0zurf10hen	3c	j4
+サンスポーツランド高岡	0pl050o9vv	3g	i7
+ジャパンスイミングスクール高岡	0zw3q10irv	3d	j4
+ジュートピア高岡	0zuoj10gyo	44	j4
+スーパーオートバックス高岡	0zy2s10img	4a	j4
+ソラエ高岡	0zvsv10gzu	2o	j4
+タイヤガーデン高岡	0zw3s10imy	59	j4
+ダスキン 高岡	0zxi010iyx	3d	j4
+トレジャーランド高岡	0zwu310fs9	2j	j4
+ハローワーク高岡	0zx3l10hqb	3d	j4
+ビッグエコー高岡	0zx6x10hty	3i	j4
+ピアノクラウド高岡	0zug510gxj	4a	j4
+ブラステック高岡	0zugi10gxn	4a	j4
+ホテルアルファーワン高岡	0zvwe10h31	1v	j4
+ホテルクラウンヒルズ高岡	0zvn510gul	1v	j4
+ホテルセブンセブン高岡	0zvmq10gwl	1v	j4
+ホテルニューオータニ高岡	0zw0f10h00	1v	j4
+ホンダカーズ高岡	0zthw10in6	59	iw
+ホンダカーズ高岡	0zvs210ekb	59	j4
+ボディーショップ高岡	0xygv0yoqq	59	11k
+ボールパーク高岡	0zu5n10caz	2s	j4
+ライダース高岡	0zx7010gys	59	j4
+リオネットセンター高岡	0zv8g10gwd	4a	j4
+リオネットセンター高岡	0zw0u10gbh	3n	j4
+和食処 高岡	0y0i413bbk	7	ks
+富山日野自動車 高岡	0zy3d10jja	59	j4
+民宿 高岡	0swef0xrjm	1x	ap
+高岡	0tn7k0r9kt	31	qs
+高岡	0uu9k0rcsb	31	pj
+高岡	0vz6c0vz05	31	2m
+高岡	0xahx12agl	31	1b0
+高岡	0xof71638v	37	ur
+高岡	0yas4170m4	31	17a
+高岡	0yblm1704p	3b	17b
+高岡	0ykly176if	31	17k
+高岡	187a117mse	31	1br
+高岡	1bu6p18y8j	2k	5e
+高岡西部総合公園野球場「ボールパーク高岡」	0zp1x10w7i	2r	iv
+高岡西部総合公園野球場「ボールパーク高岡」	0zwha10i8t	2r	j4
+高岡1号古墳	0xap412ac1	57	1b0
+サンライトイン高岡3	0zx7l10ijy	37	j4
+ニューオータニ高岡 Cafe&dinning QOO	0zwfs10i9w	1a	j4
+高岡IC	0zv9t10cir	2b	j4
+高岡IC	0zvqh10d03	2b	j4
+高岡PA (上り)	0zq7x10i3i	2m	j1
+高岡PA(上り) IC	0zqe310i7u	2b	j4
+高岡PA (下り)	0zqbi10i52	2m	j4
+高岡PA(下り) IC	0zq6d10i1b	2b	j1
+イオンモール高岡 Tohoシネマズ	0zoyn10dyj	2u	j1
+高岡アスコン合材センター	0ztb910gwa	2a	j4
+エニタイムフィットネス高岡あわら町店	0zwtc10h8f	2p	j4
+ガスト 高岡あわら町店	0zwtf10hh1	7	j4
+バーミヤン高岡あわら町店	0zwfs10i9w	12	j4
+バーミヤン高岡あわら町店	0zwnt10g6w	12	j4
+バーミヤン高岡あわら町店	0zwtg10hh1	12	j4
+Tohoシネマズ 高岡	0zufd10h0n	4i	j4	高岡イオン
+ミッシュローゼ 高岡イオン	0zuia10h3c	1h	j4
+高岡イオンチャンスセンター	0zxcv10i4e	2j	j4
+高岡いわせの郵便局	0zwza10ixv	5d	j4
+ジョイフル 高岡インター店	0zvf210do2	7	j4
+スズキアリーナ高岡インター店	0zvpr10ebl	59	j4
+スーパードーム高岡インター店	0zvgy10dvp	2j	j4
+ローソン 高岡インター店	0zvbq10dba	2k	j4
+日産富山 高岡インター店	0zvl110e5t	59	j4
+高岡エクール	0zuv410hoq	2a	j4
+高岡おとぎの森館	0zuif10fqe	3g	j4
+高岡オフィスパーク	0zq9810fmu	31	j4
+高岡オフィスパークの公園(菜の花フェスティバル会場)	0zq7010fn1	3g	j4
+高岡オートキャンプ場	1cetq18cvd	2f	8d
+高岡オートキャンプ場	1cevl18co2	25	8d
+高岡カトリック幼稚園	0zwft10i41	49	j4
+高岡カントリー倶楽部	0zqdq10j7v	2l	j1
+高岡カントリー倶楽部	0zqh110joo	2l	iw
+富山大学 高岡キャンパス	0zybv10hfd	3t	j4
+シダックス高岡クラブ	0zxa910hjp	3i	j4
+高岡クリニック	0vbjc0x8m3	2h	ed
+高岡クリニック	0vkwv0x7gr	3l	ep
+高岡クリニック	0vl9g0x7a9	2h	ep
+高岡クリニック	0x6dw16yrc	3l	9m
+高岡グラウンド	0w89710m7x	3g	sq
+高岡グランドピアノ	0zvrb10gx6	3i	j4
+高岡ケーブルネットワーク	0zwor10fv7	3d	j4
+高岡コミュニティセンター	0w86g10m6q	4b	sq
+高岡コミュニティセンター第二駐車場	0w86o10m3w	5k	sq
+高岡コミュニティセンター駐車場	0w85110m6s	5k	sq
+高岡コミュニティーセンター	16spe171ro	3h	15s
+高岡ゴルフセンター	0plzl0o998	2l	i7
+高岡サニーマートチャンスセンター	0sxb60ssyh	2j	1e2
+高岡シティホール	0zwo610hf1	3d	j4
+Tohoシネマズ 高岡	0zufd10h0n	4i	j4	高岡ショッピングセンター
+イオン高岡ショッピングセンター	0zul610gz6	2u	j4
+タカラスタンダード高岡ショールーム	0zv5f10gwx	4a	j4
+高岡スカイボウル	0zztt10fs5	2s	iz
+イオンモール高岡 スターバックスコーヒーイオンモール高岡店	0zuff10h0v	1b	j4
+イオンモール高岡 スターバックスコーヒーイオンモール高岡店	0zuff10h0v	2u	j4
+高岡すぱいらる 高岡海洋堂テリア	0zvy910gst	28	j4
+インテック高岡センター	0zunx10h2e	3d	j4
+高岡タイヤ商会	0zx4410ftc	59	j4
+手をつなぐ高岡・たかおか福祉作業所	0zufu10can	3c	j4
+スズキアリーナ高岡 タナベ自動車	0zvyt10iy0	59	j4
+高岡テクノドーム	0zu8l10h4j	44	j4
+高岡トロフィー	0zw8v10gw5	28	j4
+高岡トーエープラザチャンスセンター	0zwif10fj4	2j	j4
+高岡どうぶつ病院	0yb121708y	3k	17a
+高岡ねがいみち駅伝	0zwdl10hb7	2s	j4
+高岡のむら食堂	0zwt010iut	8	j4
+高岡の森古民家カフェ 山の子	187b117mr6	1a	1br
+ごはんや高岡の里	0vz7g0vyx7	7	2m
+高岡の里福祉会	0w3sq0vjfz	3o	2r
+第2高岡ハイツ	0vklh0x0to	37	2v
+高岡ハイボール	0zw1410gtf	1k	j4
+高岡 はま寿司	0zux010h9k	3	j4
+高岡パーキングエリア	0zqap10i4l	32	j4
+髙岡ビル	0vhe60x7sw	3n	et
+髙岡ピアノ教室	0y0xq164ll	3r	bl
+高岡ふれあい公園	0vxhz0zk8j	3g	r
+ニューオータニ高岡フード	0zvdd10dfa	3	j4
+高岡フードパーク	0zs8f10fjv	1o	j4
+ゴルフパートナー 高岡ベイウエストゴルフクラブ店	0zyh410jgn	2t	j4
+高岡ほうりん保育園	0vy9s0zjkp	49	r
+高岡ほうりん認定こども園	0vy9u0zjkg	49	r
+高岡ホンダ自販 砺波山王店	0znky10cfn	4a	j1
+ファミーユ高岡ホール	0pml70o81s	3d	i7
+高岡ボーイズ室内練習場	0zvpl10dev	2s	j4
+高岡マンテンホテル駅前	0zvuv10gur	1v	j4
+レーベン高岡ミッドライズタワー・アネックス(テナント)会	0zvzj10gs5	3i	j4
+高岡みなみハートセンター前	0zr3q10e09	31	j4
+高岡みなみ公園	0tmtl0r9to	3g	qs
+高岡モータース	0v52d0y77t	59	gc
+高岡モータース	0vglc0qx1p	59	oz
+高岡モータープール	0v7ez0x7sr	5k	e4
+高岡モータープール	0vg7w0whgb	5k	3d
+高岡モータープール	0vltl0ww4l	5k	3j
+高岡ヤンマー	0w75x10o5m	47	sq
+イオンモール高岡 ユーズランド	0zug710h0m	2u	j4
+高岡ライオンズクラブ	0zv1b10h7y	3o	j4
+高岡ライオンズクラブ	0zvrs10gxq	3o	j4
+高岡レディースケアクリニック	1de4o19qjy	2h	6a
+高岡ロイヤルテニスクラブ	0zy2d10ipp	36	j4
+高岡ろう学校	0ztlj10f5g	3u	j4
+高岡ワイン倶楽部	0zvz010gww	1k	j4
+手をつなぐ高岡・ワークスいちのせ	0zseb10eto	3c	j4
+手をつなぐ高岡・ワークスえびさか	0zyyb10fil	3c	j4
+高岡三菱自動車販売	0zsqt10elz	59	j4
+高岡三菱自動車販売	0zwn110hjc	59	j4
+ウエルシア高岡上北島店	0zvd010ecc	2u	j4
+吉野家 高岡上北島店	0zvo110e8q	1o	j4
+高岡不動産センター	0zvjb10g0q	3d	j4
+高岡丑製紙研究所	0t1hp0ss1y	2a	1du
+ホンダカーズ高岡中古車センター	0zxtt10ij7	59	j4
+高岡中央保育園	0pmoz0o7s1	49	i7
+高岡中央公園	0tn9t0r9ko	3g	qs
+ドコモショップ 高岡中央店	0zwrb10hh6	4d	j4
+高岡中学校	0phm60o1it	3a	im
+高岡中学校	0pn1w0o7x0	3a	i7
+高岡中学校	0w81510mgv	3a	sq
+高岡中学校	0zi7x0znny	3a	zu
+ピザーラ 高岡中川店	0zwcv10i6f	y	j4
+高岡中川郵便局	0zw9k10hsd	5d	j4
+ローソン 高岡中新湊口店	0zyoy10m4z	2k	iw
+セブンイレブン 高岡中曽根店	0zxz410lx6	2k	j4
+ファミリーマート 高岡中曽根店	0zy0610l9b	2k	j4
+ローソン 高岡中曽根店	0zxza10m4o	2k	j4
+高岡中曽根店	0zxyn10lzs	1p	j4
+ENEOS 高岡中曽根店(ENEOSモビリニア)	0zxwi10lrk	2e	j4
+高岡丸の内郵便局	0zwgn10h3k	5d	j4
+高岡二上山キャンプ場	0zz3x10guy	25	j4
+高岡二区	0zbdp17ymp	31	18b
+テキサスハンズ 高岡二塚店	0ztv610gzt	y	j4
+高岡二塚郵便局	0ztol10gdx	5d	j4
+高岡二塚郵便局	0zu5310grj	5d	j4
+高岡五福町郵便局	0zx0q10gqk	5d	j4
+ウエルシア高岡井口本江店	0zvh810hx6	2y	j4
+高岡交差点	0y12x17mjt	31	9p
+ウエルシア高岡京田店	0zuq210h2a	2y	j4
+エニタイムフィットネス高岡京田店	0zupd10h3n	2p	j4
+ローソン 高岡京田店	0zuqf10gxq	2k	j4
+買取大吉 高岡京田店	0zupb10h32	2y	j4
+高岡仏壇仏具センター	0zq1110wjd	47	iv
+高岡仏壇仏具センター高岡店	0zwrn10h7h	4a	j4
+高岡伝統産業青年会	0zwpe10haw	3i	j4
+ウエルシア 高岡佐野店	0zup310fou	2y	j4
+カナショク 高岡佐野店	0zuxd10f1s	2e	j4
+タージ・マハール 高岡佐野店	0zutu10flf	17	j4
+ウエルシア高岡佐野店(保険調剤窓口)	0zup410fou	2y	j4
+ウエルシア高岡佐野店 (調剤薬局)	0zup310fou	54	j4
+高岡佐野郵便局	0zuo010fnb	5d	j4
+高岡保育園	0yklz176y3	49	17k
+高岡保育園	0zvy510g8o	49	j4
+高岡保育所	0w3ei0vkqh	49	3g
+高岡信用金庫	0zw5610gfh	5g	j4
+高岡信用金庫 下田支店	0zwwv10ive	5g	j4
+高岡信用金庫 和田支店	0zvsf10em1	5g	j4
+高岡信用金庫富山支店	0zr4y10vzv	5g	iv
+高岡信用金庫 市場支店	0zurs10gaz	5g	j4
+高岡信用金庫戸出支店	0zr7510e7b	3d	j4
+高岡信用金庫本店	0zw5g10gfe	3n	j4
+高岡信用金庫 東部支店	0zw3w10gzt	5g	j4
+高岡信用金庫 江尻出張所	0zxdx10i43	5g	j4
+高岡信用金庫 福岡支店	0zt8t10a9o	5g	j4
+高岡信用金庫 立野支店	0zuow10ck2	5g	j4
+高岡信用金庫 野村支店	0zw9d10i9f	5g	j4
+高岡信用金庫 駅前支店	0zvzt10gsw	5g	j4
+高岡公共職業安定所	0zx3w10hqm	3w	j4
+高岡公園	0p4g80mrzf	3g	1ft
+高岡公園	0p7440mu8j	3g	1ft
+高岡公園	0vson1348a	3g	1d5
+高岡公園	0vxqn0zk9f	3g	r
+高岡公園	0w7ls10kea	3g	sq
+高岡公園グラウンド	0wcs910bfz	3g	ra
+高岡公園ふれあいバスターミナル	0w7qm10kk0	3b	sq
+高岡公園体育館	0w7rx10kgy	2s	sq
+高岡公園児童サッカー場	0w7kb10khx	2s	sq
+高岡公園少年サッカー場	0w7il10kg7	2s	sq
+高岡公園野外グランド	0w7p010kdy	3g	sq
+高岡公園野球場	0w7mj10ke2	2s	sq
+高岡公民館前	0tn840r9f3	31	qs
+カーマホームセンター 高岡六家店	0zvlm10e0d	36	j4
+高岡内免郵便局	0zwse10g74	5d	j4
+Threeppy ひらせい高岡内島店	0zv0e10d1j	2w	j4
+ひらせいホームセンター 高岡内島店	0zv1010d1k	36	j4
+高岡内科	0t1bh0ss5t	2h	1du
+イオンモール高岡内郵便局	0zufp10gwg	5d	j4
+高岡冷蔵小杉工場	0zs3c10kpo	47	iw
+生石公民館 高岡分館	0tn8l0r9fe	3h	qs
+サンケア高岡北	0zxkq10ed6	3c	j4
+高岡北IC	0zxsq10dxo	2b	j4
+高岡北IC	0zycd10e9c	2b	j4
+高岡北矯正歯科	0voue0w63k	4n	2e
+高岡区検察庁	0zwbb10how	4c	j4
+高岡医院	0vew40z82t	3l	l
+高岡医院	0w3lt0xodq	2h	1a
+高岡医院	0w4yb0y28h	2h	xh
+マリブウィッグ イオンスタイル高岡南	0zudy10h3q	2o	j4
+高岡南星町郵便局	0zvb010fiz	5d	j4
+高岡南町郵便局	0zvur10g64	5d	j4
+高岡南部老人憩の家	0sx4z0srt9	3c	1e2
+高岡南錬成館	0zs0v10ecm	3u	j4
+高岡南高校	0zrgq10e51	5m	j4
+高岡南高校前	0zrk610e3h	31	j4
+高岡南高校	0zrgq10e51	5m	j4	高岡南高等学校
+高岡厚生センター	0zv3u10hhu	4c	j4
+高岡口簡易郵便局	0owy10nuh8	5d	1g0
+出光 高岡口給油所 大津石油店	0owxr0nufw	2e	1g0
+県定 高岡古城公園	0zwau10hkm	3m	j4
+県定 高岡古城公園	0zwg410hl5	3m	j4
+高岡古城公園	0zwct10hed	3g	j4
+高岡古城公園動物園	0zw8c10hft	3j	j4
+高岡古城公園 北口駐車場	0zwks10hhz	5k	j4
+高岡古城公園芸術の森記念碑	0zw7910hc8	3m	j4
+高岡台整体院	0vy4w0zjrg	4f	r
+河井・高岡合同事務所	0us3p0qgs1	3d	p8
+高岡吉久簡易郵便局	0zyss10k5o	5d	j4
+キングファミリー 高岡向野店	0zx0z10hnq	55	j4
+高岡向野郵便局	0zxeu10h9b	5d	j4
+高岡向陵高校	0zwob10j3a	5m	j4
+高岡商工レストラン松楓	0zwp310hb2	1o	j4
+高岡商工会議所	0zwpe10hb2	3o	j4
+高岡商工会議所伏木支所	0zzyd10kj8	3o	j4
+高岡 商店	0u5hf0v70m	4b	pz
+高岡商店	0xz3x185ug	5i	aj
+高岡商店	107id11c3u	4a	j6
+髙岡商店前	0xs47182j1	31	aj
+カネコメ高岡商店花咲工場	1dwtz1itj0	5i	6p
+富山県立高岡商業高等学校	0zx2510f6u	5m	j4	高岡商業高校
+富山県立高岡商業高等学校	0zx2510f6u	5m	j4	高岡商業高等学校
+高岡問屋センター簡易郵便局	0zuu910hou	5d	j4
+タニコー 高岡営業所	0zwkl10h2n	4a	j4
+トヨタ 高岡営業所	0zxwu10in1	59	j4
+日産部品北陸販売 高岡営業所	0zuvx10emh	59	j4
+ウエルシア高岡四屋店	0zx7r10fzg	2y	j4
+ガスト 高岡四屋店	0zxan10fxx	7	j4
+日産富山 高岡四屋店	0zx6r10fwe	59	j4
+高岡団地公民館	0tniy0r9bw	3h	qs
+高岡国道維持出張所	0zt7q109ud	4c	j4
+高岡園地展望台	0sflp0ue06	57	1ea
+県民カレッジ高岡地区センター	0zvws10gub	4c	j4
+高岡地域地場産業センター	0zxbo10guu	2a	j4
+高岡古城公園	0zwct10hed	3g	j4	高岡城
+高岡城 土橋 石垣	0zwa510hb5	57	j4
+高岡城址	0zwee10hbp	57	j4
+らくやん高岡城東店	0zwbg10i3o	50	j4
+サイゼリヤ 高岡城東店	0zw9l10i2r	1o	j4
+国指定史跡 高岡城跡	0zw4z10hab	3m	j4
+高岡城跡	0vwvx1271j	3m	1cw
+高岡城跡公園	0vxzs0zk7b	3g	r
+高岡城跡碑	0zw5010hae	57	j4
+高岡外国語学院	0zw8v10gld	3r	j4
+サンスポーツランド高岡多目的グラウンド	0pkzv0o9wx	2s	i7
+ボールパーク高岡(多目的広場)	0zu8510cev	2s	j4
+高岡大仏	0zw3h10h1s	3e	j4
+坂下町電停 (高岡大仏口)	0zw9310gvi	3b	j4
+高岡大和	0zvt410hjd	4w	j4
+高岡大和	0zwfs10i9w	4w	j4
+ゑびすや高岡大和店	0zw3510gt1	7	j4
+長岡小嶋屋 高岡大和店	0zw3210gsv	7	j4
+高岡大敷組合	0sfar0uegk	3o	1ea
+高岡大明神	0yxr317ssc	40	189
+高岡大明神 八大龍王 白龍大神	0vkk30xj3o	40	ea
+高岡大橋	0zvvy10j6e	57	j4
+高岡大衆酒場	0zvyi10gy8	1j	j4
+高岡天神前	0tn9f0r9re	31	qs
+高岡西高校	0zwhq10fv0	5m	j4	高岡女子高校
+ウエルシアフジイ 高岡姫野店	0zydf10mj4	2y	j4
+メガネハウス高岡姫野店	0zxxn10mam	4y	j4
+ウエルシア高岡姫野店 (調剤薬局)	0zy1v10me2	54	j4
+高岡子育て支援センター	0zw2v10gsg	4c	j4
+日本航空高等学校:高岡学習支援センター	0zv5110ip3	3u	j4
+高岡守山郵便局	0zyjq10fw8	5d	j4
+高岡守護町郵便局	0zxq410gm6	5d	j4
+吉野家 高岡宝町店	0zx1y10hqz	1o	j4
+高岡宮前公園	0tn680r8u0	3g	qs
+天丼てんや 高岡宮田町店	0zwas10fca	a	j4
+高岡家	133oy17kv3	7	k1
+ホンダカーズ高岡 射水南店	0zu4s10lnt	59	iw
+ホンダカーズ高岡 射水南店	0zyss10mj2	59	iw
+タリーズコーヒー 高岡射水店	0zx4410kf1	1b	iw
+高岡小学校	0owef0nt63	43	1g0
+高岡小学校	0pmmv0o7rv	43	i7
+高岡小学校	0vtiz0vfg7	43	2r
+高岡屋	0ouj70mmow	4a	1gd
+高岡屋	0w14p13fqs	5i	1dc
+高岡屋	0w6n60y7dv	2y	xt
+高岡屋	0xo4016dxn	5j	u7
+高岡屋	10jvq18rgm	1o	13y
+高岡屋中原工場	0w1t413exx	5i	1dc
+高岡屋呉服店	0w2nw10qjj	55	rr
+高岡屋常川畳店	0xkdh15mj6	4a	up
+高岡屋常川畳店	0xmm9169dd	4a	um
+氷見うどん高岡屋本舗麺工房	105b210dbg	5i	iz
+高岡屋根工事	0u5fd0ypkm	4a	a
+高岡屋金物店	0zsrh10wr1	4a	iv
+高岡山	12u2b17cg8	45	jt
+高岡山1号緑地	0vyfr0zjqg	3g	r
+高岡山4号緑地	0vy270zk0u	3g	r
+高岡山7号緑地	0vyd90zjn4	3g	r
+高岡山8号緑地	0vycn0zjm9	3g	r
+高岡山中央公園	0vy7j0zjrh	3g	r
+高岡山公園	0veuk0z6ou	3g	l
+高岡山北公園	0vyg70zk8u	3g	r
+高岡山南公園	0vy390zk1w	3g	r
+松本魚問屋 高岡山町店	0zw9910goc	28	j4
+高岡岩坪温泉	0zxqi10d44	5k	j4
+高岡工務店	0vtd80vfgd	4a	2r
+トヨタ自動車 高岡工場	0w9og10kyi	47	sq
+三五 高岡工場	0wapp10kck	47	qz
+高岡工業	0ugup0r6aw	3d	p0
+高岡工芸高校	0zwie10hp7	5m	j4
+高岡工芸高校	0zwie10hp7	5m	j4	高岡工芸高等学校
+高岡市	0zwr210hpn	4c	j4
+高岡市あわら町	0zwzx10hid	5i	j4
+高岡市おぜ保育園	0zt5810dpy	49	j4
+高岡市かぐら保育園	0zy8h10mam	49	j4
+高岡市きずな学園	0zx2y10hz7	3c	j4
+高岡市サッカー・ラグビー場	0zu7x10gj0	2r	j4
+高岡市ストックヤード	0zy0x10fk5	38	j4
+高岡市たんぽぽ苑	0zwt010ezu	3c	j4
+高岡市だいご在宅介護支援センター	0zsab10crx	3c	j4
+高岡市のセレクトショップ・ネイルサロン -	0zvji10ha5	50	j4
+高岡市はおか保育園	0zwth10ezx	49	j4
+高岡市ふくおか総合文化センター	0zt6n109ws	3i	j4
+高岡市ふれあい福祉センター	0zvxt10fui	3h	j4
+高岡市万葉歴史館	0zzyi10jaj	51	j4
+高岡市中央保育園	0zwko10h5m	49	j4
+高岡市中心商店街活性化センターわろんが	0xzt115fj3	3d	db
+高岡市二上保育園	0zxxd10glp	49	j4
+高岡市二上霊苑	0zysc10ht2	3s	j4
+高岡市二塚保育園	0ztp210gcd	49	j4
+高岡市五位山交流館	0zvwp105yt	4c	j4
+高岡市伏木児童館	1000110jzr	3h	j4
+高岡市伏木古府保育園	0zz9z10j65	49	j4
+高岡市伏木消防署	100c810juq	4r	j4
+高岡市伏木老人福祉センター	100i310js1	3c	j4
+高岡市佐野保育園	0zu6810f07	49	j4
+高岡市北部保育園	0zxgh10h7u	49	j4
+高岡市医師会	0zvt010h05	4c	j4
+高岡市医師会在宅介護支援センター	0zwgt10h69	3c	j4
+高岡市古城公園	0zqf110yc3	3g	iv
+高岡市営中央駐車場	0zvsl10gsz	5k	j4
+高岡市営城光寺陸上競技場	0zyzl10i2m	2r	j4
+高岡市営弓道場	0zwcz10hcw	2r	j4
+高岡市営御旅屋駐車場	0zw5q10gvc	5k	j4
+高岡市営長慶寺室内プール	0zxyy10fj9	34	j4
+高岡市営高岡中央駐車場	0zvtw10gsq	5k	j4
+高岡市地方卸売市場	0zuth10g6n	5i	j4
+高岡市埋蔵文化財センター	0zxce109rm	51	j4
+高岡市城光寺野球場	0zyvo10i34	2r	j4
+高岡市基幹型在宅介護支援センター	0zwqn10hpp	3c	j4
+高岡市太田保育園	101xo10hoj	49	j4
+高岡市守山保育園	0zyje10flr	49	j4
+高岡市定塚保育園	0zw6310htm	49	j4
+高岡市・射水市の格安車検専門店:「車検の速太郎」高岡店	0ztzq10gqz	59	j4
+高岡市山町筋防災施設	0zw9810gnc	4b	j4
+高岡市川原保育園	0zwjo10gcw	49	j4
+高岡市役所	0zw2x10gt3	4c	j4
+高岡市役所	0zwrb10hpy	4c	j4
+高岡市役所 コミュニティセンター伏木コミュニティセンター	1002b10klv	3h	j4
+高岡市役所 その他の教育施設福岡歴史民俗資料館	0ztpy108id	4c	j4
+高岡市役所その他の教育施設高岡市福岡町島田邸	0ztga10aiu	4c	j4
+高岡市役所 その他の教育施設高岡市鋳物資料館	0zwh510g7r	4c	j4
+高岡市役所その他の教育施設高岡市青年の家	0zxl910iht	4c	j4
+高岡市役所 その他の施設	0zsp410ef1	4c	j4
+高岡市役所その他の施設福岡勤労者福祉会館	0zt9a10a30	3o	j4
+高岡市役所 二上まなび交流館	0zykv10h86	4c	j4
+高岡市役所 伏木気象資料館	0zzpi10k15	51	j4
+高岡市役所 公害センター	0zy0810fm7	4c	j4
+志貴野中学校前電停 (高岡市役所前)	0zwv410hjh	3b	j4
+高岡市役所医療・福祉きずな子ども発達支援センター 発達支援室	0zx2t10hzt	4c	j4
+高岡市役所医療 福祉保育園牧野みどり保育園	0zy1710lgj	49	j4
+高岡市役所医療 福祉保育園牧野みどり保育園	0zym210ldw	49	iw
+高岡市役所図書館 スポーツ施設赤丸トレーニングセンター	0zv6m10axe	2s	j4
+高岡市役所学校五位中学校	0zur510d0w	3a	j4
+高岡市役所学校西条小学校	0zwiy10fso	43	j4
+高岡市役所支所中田支所、中田コミュニティセンター	0zrx610hfa	4c	j4
+高岡市役所支所中田支所、中田コミュニティセンター	0zs3810gxd	4c	j4
+高岡市役所 福岡さくら会館	0ztk610afj	4c	j4
+高岡市役所福岡庁舎	0zt5u109v0	4c	j4
+高岡市役所福祉保健部健康増進課福岡健康福祉センター	0zt7q109w7	4c	j4
+高岡市役所 総務部総務課福岡防災センター	0ztk9109pr	4c	j4
+高岡市役所駐車場	0zwrs10hnx	5k	j4
+タカノホーム 高岡市志貴野しらとり台モデル	0zx4910i5p	3d	j4
+高岡市急患医療センター	0zwh810h6z	2h	j4
+高岡市戸出保育園	0zre610e5j	49	j4
+高岡市戸出児童センター	0zr0010e0a	3c	j4
+高岡市戸出市野瀬538	0zs7d10eeo	59	j4
+高岡市 戸出支所	0zr6010e8c	4c	j4
+高岡市戸出東部保育園	0zr6b10ev2	49	j4
+高岡市戸出消防署	0zrjl10f72	4r	j4
+高岡市戸出西部保育園	0zr9d10d95	49	j4
+高岡市木津の庄	0zvd710exu	21	j4
+高岡市木津地域交流センター	0zvjd10fid	3h	j4
+高岡市東部老人福祉センター	0zvh610irp	3c	j4
+高岡市民会館	0zw9910h90	3i	j4
+高岡市民体育館	0zwdm10hkt	2s	j4
+高岡市民病院	0zwx910hx2	4v	j4
+高岡市民病院 外来者用駐車場	0zwx810hsq	5k	j4
+高岡市水道公園	0zvpn10fzn	3g	j4
+マツモトキヨシ 高岡市江尻店	0zxl310i98	54	j4
+高岡市消防団 下関分団	0zvaz10gow	4r	j4
+高岡市消防団能町分団	0zyws10k3h	4r	j4
+高岡市消防本部	0zwrh10hk5	4r	j4
+高岡市消防本部 戸出消防署	0zrjf10f6b	4r	j4
+高岡市牧野保育園	0zyjs10kyq	49	iw
+高岡市牧野老人福祉センター	0zya910l4y	3c	j4
+高岡市生涯学習センター	0zvw310gtx	3t	j4
+高岡市 生涯学習センターホール	0zvw110gu8	3h	j4
+高岡市男女平等推進センター	0zvw810gtq	4c	j4
+高岡市相撲場	0zwa310hcr	2r	j4
+高岡市相続相談「不動産相続の相談窓口」	0zv4t10gec	3d	j4
+高岡市福岡にぎわい交流館	0zt9110ahg	3w	j4
+高岡市福岡歴史民俗資料館	0ztql108ju	51	j4
+高岡市福岡消防署	0zt7p10a89	4r	j4
+高岡市福岡町下老子 フェルヴェール 本店	0x3jh1638n	1o	10i
+高岡市福岡行政センター	0zt69109wy	4c	j4
+高岡市立j福岡公民館	0ztis10aox	3w	j4
+高岡市立万葉小学校	0zyey10gak	43	j4
+高岡市立下関小学校	0zvcv10h6s	43	j4
+高岡市立中央図書館	0zvwo10gtt	3p	j4
+高岡市立中田中学校	0zrcs10gss	3a	j4
+高岡市立中田図書館	0zs2t10h83	3p	j4
+高岡市立中田小学校	0zra210hqw	43	j4
+高岡市立二塚小学校	0ztlw10ggz	43	j4
+高岡市立伏木図書館	0zzzw10k86	3p	j4
+高岡市立佐野公民館	0zu4l10f2y	3h	j4
+高岡市立南条小学校	0zufa10emh	43	j4
+高岡市立博労小学校	0zvx210fzf	43	j4
+高岡市立博物館	0zw6b10hd6	51	j4
+高岡市立古府小学校	0zzfq10jbo	43	j4
+高岡市立国吉中学校	0zws010d5r	3a	j4
+高岡市立太田小学校	101wx10hlj	43	j4
+高岡市立定塚公民館	0zw5u10hq2	3h	j4
+高岡市立定塚小学校	0zvxl10hhr	43	j4
+高岡市立小勢公民館	0zt0210da6	3i	j4
+高岡市立川原小学校	0zwhd10ghx	43	j4
+高岡市立平米小学校	0zwhf10gwr	43	j4
+高岡市立成美公民館	0zx6610h7e	4h	j4
+高岡市立成美小学校	0zwt010gwo	43	j4
+高岡市立戸出中学校	0zqqv10ect	3a	j4
+高岡市立戸出図書館	0zr0510e1a	3p	j4
+高岡市立戸出東部小学校	0zr8i10eto	43	j4
+高岡市立木津小学校	0zvno10ffh	43	j4
+高岡市立東五位小学校	0zv9410d2q	43	j4
+高岡市立横田小学校	0zw8610f7u	43	j4
+高岡市立牧野中学校	0zy8710l14	3a	j4
+高岡市立牧野小学校	0zy8a10lry	43	j4
+高岡市立石堤小学校	0zvuv10b8n	43	j4
+高岡市立福岡中学校	0zt0p1099g	3a	j4
+高岡市立福岡図書館	0zt6m109ww	3p	j4
+高岡市立福岡小学校	0ztnm10ag1	43	j4
+高岡市立芳野中学校	0zvgj10hbl	3a	j4
+高岡市立西条小学校	0zwjx10ft7	43	j4
+高岡市立野村小学校	0zvz310ieh	43	j4
+富山県立高岡高等学校	0zwj010hyg	5m	j4	高岡市立高岡東部女子高等学校
+高岡市立高陵中学校	0zvvk10hn8	3a	j4
+高岡市立高陵小学校	0zvun10hmw	43	j4
+高岡市竹平記念体育館	0zwk710et8	2p	j4
+高岡市総合教育支援センター	0zwhd10gxz	43	j4
+高岡市美術館	0zwjh10hrx	51	j4
+高岡市老人保養センター百楽荘	0zxkv10edu	3c	j4
+高岡市能町保育園	0zxar10ihz	49	j4
+高岡市藤子・F・不二雄 ふるさとギャラリー	0zwjl10hsa	51	j4
+高岡市衛生公社	0zygs10jjy	3d	j4
+高岡市衛生公社テックリサイクルセンター	0zyiy10jt5	3d	j4
+高岡市西部保育園	0zwhw10fo5	49	j4
+高岡市西部児童センター	0zwbb10ffz	3c	j4
+高岡市議会議事堂	0zwsl10ho7	4c	j4
+高岡市護國神社	0zw8010h93	3m	j4
+高岡市農業センター	0zsp310ef3	3d	j4
+高岡市農業協同組合(JA高岡) さと山支店	0zx2p10d2r	5g	j4
+高岡市農業協同組合(JA高岡) 中田支店	0zri510hdb	5g	j4
+高岡市農業協同組合(JA高岡) 伏木支店	0zzq010k80	5g	j4
+高岡市農業協同組合(JA高岡) 佐野支店	0zufu10fi4	5g	j4
+高岡市農業協同組合(JA高岡) 戸出支店	0zrmn10e94	5g	j4
+高岡市農業協同組合(JA高岡) 本店	0zwqd10hdf	5g	j4
+高岡市農業協同組合(JA高岡) 立野支店	0zunx10cgu	5g	j4
+高岡市農業協同組合(JA高岡) 西部支店	0zwuu10fcx	5g	j4
+高岡市農業協同組合(JA高岡) 高岡病院支店	0zvy910fdj	5g	j4
+高岡市農業協同組合営農部農産物直売所あぐりっち矢田店	0zz2910j4e	5i	j4
+JA高岡市農産物直売所 あぐりっち 佐野店	0zufy10fje	48	j4
+高岡市野村児童センター	0zran10fio	3c	j4
+ディーシーエム 高岡市野村店	0zw5b10irc	36	j4
+高岡市鋳物史料館	0zwh310g7y	51	j4
+高岡市長生寮	0zqve10i26	3c	j4
+高岡市障害者福祉センター	0zvxg10fu8	3c	j4
+高岡市高岡消防署	0zwrf10hk8	4r	j4
+高岡市高岡消防署南部出張所	0zvlz10fyz	4r	j4
+高岡市高岡消防署牧野出張所	0zxti10lp6	4r	j4
+日本年金機構 高岡年金事務所	0zwdw10hzb	4c	j4
+高岡幼稚園	0pmmc0o7ih	49	i7
+高岡幼稚園	0vf7m0z7ri	49	l
+高岡幼稚園	0vn500xkpr	49	dx
+高岡幼稚園	0vn6n0xkxn	49	dx
+高岡幼稚園	0vteo0vfgz	49	2r
+高岡幼稚園	0w3g70vkq0	49	3g
+高岡幼稚園(高岡西幼稚園)	0vtq60veug	49	2r
+高岡広小路郵便局	0zwqy10haj	5d	j4
+ブランシェ 高岡店 × 椿	0zvjr10h67	50	j4
+カラオケまねきねこ 高岡御旅屋通り店	0zw2s10gv7	2d	j4
+菜香厨房 高岡御旅屋通り店	0zw2810gvo	12	j4
+高岡御車山会館	0zw6r10gha	28	j4
+高岡徽章綬製作所	0xp5t16es3	28	u7
+高岡志貴野ライオンズクラブ	0zuuq10hoj	3o	j4
+高岡愛育園	0zwwy10dj8	3c	j4
+高岡戸出シティホール	0zrm410dy0	3d	j4
+ファミリーマート 高岡戸出光明寺店	0zqdf10dwp	2k	j4
+もみかる高岡戸出店	0zrdj10dvu	50	j4
+ウエルシア 高岡戸出店	0zqxm10dv6	2y	j4
+ジョイフル 高岡戸出店	0zquw10dwh	1o	j4
+タージ・マハール高岡 戸出店	0zrhr10dls	5j	j4
+パリミキ 高岡戸出店	0zqpe10dyk	4a	j4
+岩本屋 高岡戸出店	0zqv510dwd	7	j4
+ウエルシア高岡戸出店(保険調剤窓口)	0zqxp10dv9	2y	j4
+ウエルシア高岡戸出店 (調剤薬局)	0zqxm10dv6	54	j4
+富山地方法務局 高岡支局	0zwmp10hw7	4c	j4
+北陸銀行 高岡支店営業課	0zw4m10gpc	5g	j4
+高知銀行 高岡支店・宇佐支店	0sxcf0srso	5g	1e2
+ホクタテ高岡支社	0zx3p10hnh	3n	j4
+東京海上日動火災保険 高岡支社	0zwkv10has	3d	j4
+日本基督教団 高岡教会	0zw9c10gxr	4e	j4
+横田石油 高岡整備	0vt7p0vf4e	59	2r
+高岡文化ホール	0zwg210hy4	3i	j4
+高岡斎場	0zpxc10fxw	3d	j4
+高岡早川	0zw4710ev9	2w	j4
+かみきりどころ 高岡旭ヶ丘店	0zxi710hzp	50	j4
+高岡旭ケ丘簡易郵便局	0zxi310i8z	5d	j4
+セカンドストリート高岡昭和店	0zwo910g0d	38	j4
+ドミノ・ピザ高岡昭和町	0zwns10fy5	y	j4
+眼鏡市場 高岡昭和町店	0zwrc10fly	4y	j4
+高岡木材市場	0zuvt10l3h	3d	iw
+高岡木津バローチャンスセンター	0zvnm10fr2	2j	j4
+あかのれん 高岡木津店	0zvmx10fqk	55	j4
+インデアンカレー 高岡木津店	0zv0110f7c	m	j4
+バロー高岡木津店	0zvnh10fs4	5i	j4
+ガスト 高岡木津新店	0zuzg10fv2	1o	j4
+大野屋 高岡木舟町店	0zw7s10gl8	5i	j4
+高岡末広町	0zvzn10gv6	5k	j4
+高岡末広町第2	0zw0t10gu4	5k	j4
+ファミリーマート 高岡本丸町店	0zwja10h9b	2k	j4
+高岡本町郵便局	0zwe110gry	5d	j4
+高岡東	0ykh4176o4	31	17k
+高岡 東北営業所	12v1d18t36	3d	hm
+高岡東口	1879o17n0i	31	1br
+セブンイレブン 高岡東海老坂店	0zymk10fra	2k	j4
+高岡根公民館	0ykmc176g5	3h	17k
+あっぷるぐりむ 高岡横田店	0zw3p10f97	8	j4
+ミスタータイヤマン高岡横田店	0zwpm10fke	59	j4
+メガネハウス高岡横田店	0zwbs10fef	4y	j4
+高岡横田郵便局	0zwdc10fzh	5d	j4
+高岡橋	0tn4r0r8zg	31	qs
+高岡橋	0vxux0zkav	57	r
+高麗川・高岡橋 Takaoka Bridge	0y28d15ej7	4m	cj
+高麗川・高岡橋 Takaoka Bridge	0y2uo15fqs	4m	cj
+高岡機工	0xoev15u8w	4a	ui
+高岡武道館	0zvj810hgk	4h	j4
+高岡歯科	0w02210qsi	4n	rr
+高岡歯科	1dc1c1ga50	4n	8k
+高岡歯科医院	0pjok0oh2j	4n	i7
+高岡歯科医院	0v1bl0xv9g	4n	gq
+高岡歯科医院	0vb7s0xcd3	4n	ei
+高岡歯科医院	0voui0w63l	4n	2e
+高岡歯科医院	0w02b10qsu	4n	rr
+高岡歯科医院	0xnpm15x8g	4n	uy
+高岡民芸	0zw3510bcl	3i	j4
+ウエルシア高岡江尻店	0zxk410i7u	2y	j4
+シャトレーゼ 高岡江尻店	0zxfq10i3w	1i	j4
+ローソン 高岡江尻店	0zxk810ibn	2k	j4
+高岡河川敷グランド	0vvbw0zbfv	2s	1
+高岡河川敷グランド	0vwdp0zjno	2s	r
+焼肉蔵 高岡泉が丘店	0zuvp10f5z	o	j4
+ポプラ 高岡泉ヶ丘店	0zuwr10f3y	2k	j4
+高岡法科大学前	0zq8e10fqv	31	j4
+高岡法科大学大学祭実行委員会	0zq8r10fu0	3t	j4
+高岡法科大学(法学部)	0zq9m10fun	3t	j4
+高岡消化器内科	0u5ks0v815	2h	pz
+ゴルフパートナー高岡清水店	0zvhz10gqu	2s	j4
+シャトレーゼ高岡清水店	0zvkx10g3r	1f	j4
+au Style 高岡清水町	0zvqu10g46	3y	j4
+ゴルフパートナー 高岡清水町店	0zvdo10g0d	2t	j4
+高岡温泉	0pkp00o8hm	4s	i7
+高岡温泉やすらぎの郷	0pkpj0o8i4	7	i7
+高岡測量設計	13aw818sjb	3d	h5
+高岡然屋らーめん	0vi3x0x7sj	5j	ee
+ローソン高岡熊野町店	0zxbl10gwd	2k	j4
+高岡珈琲	0v6jg0xcnc	1b	e8
+高岡珈琲店	0xr3k15nb3	2c	ut
+ビッグボーイ高岡瑞穂店	0zwn610fiy	q	j4
+高岡産婦人科	0xqc616je0	2h	vf
+神明宮(高岡町)	0w8r110mck	40	sq
+高岡町パーキング|パークダイレクト	0zifg0zow2	5k	zu
+高岡町児童遊園	0w88h10m99	3g	sq
+高岡町在宅介護支援センター	0pnh00o7ki	3c	i7
+富山県、氷見・高岡界隈	107d310e4z	57	iz
+かごしま高岡病院	0oubg0mlzd	4v	1gd
+サンバリー高岡病院	0zxtd10inm	2h	j4
+志貴野会サンバリー高岡病院	0zxsw10inj	4v	j4
+高岡病院	0vteo0vf9e	4v	2r
+髙岡登記事務所	0x43x0vvkj	3d	3l
+高岡眼鏡店	0vjss0x6t8	4y	ep
+高岡眼鏡店	0vluo14pq7	4y	1ct
+高岡短期大学	0zya810hgk	3t	j4
+高岡砺波スマートIC	0zp3i10fkr	2b	j1
+高岡砺波スマートIC	0zp7m10g0d	2b	j1
+高岡社会保険事務所	0zwdw10hzc	3w	j4
+高岡神社	0sc520s4oo	40	1e1
+高岡神社	0v55i0t3iv	40	n2
+高岡神社	0vuc50vgfu	40	2r
+高岡神社	0vy4h0zkcf	40	r
+高岡神社	0vz030t7id	40	n5
+高岡神社	0vzvm0t7ui	57	n5
+高岡神社	0xap512ac0	40	1b0
+高岡神社前	0vubv0vggs	31	2r
+高岡神社鳥居	0vfhk0z7uo	4e	l
+御菓子司 高岡福信	0vhf70x7vx	1g	et
+高岡福信	0vhf50x7vw	5i	et
+コスモス 高岡福岡店	0ztvq10bd9	2y	j4
+ドラッグストアコスモス 高岡福岡店	0ztvs10bbw	2y	j4
+高岡福音キリスト教会	0zvsi10g94	4e	j4
+高岡税務署	0zvvg10fx3	4c	j4
+高岡稲荷	0vwx41272k	40	1cw
+JA高岡立野支店	0zufh10cp4	5g	j4
+高岡龍谷高等学校	0zwpc10ibt	5m	j4
+タイムズホテルニューオータニ高岡第2	0zw2l10gzw	5k	j4
+高岡第一	0sf0f0ue97	31	1ea
+高岡第一公園	0tn9i0r90y	3g	qs
+高岡第一学園福岡ひばり幼稚園	0zsp210ay3	49	j4
+高岡第一学園附属ひばり幼稚園	0zwcq10exr	49	j4
+高岡第一学園附属第一幼稚園	0zwyh10fo5	49	j4
+高岡第一学園附属第三幼稚園	0zunm10esz	49	j4
+高岡第一学園附属第二幼稚園	0zzfg10jg3	49	j4
+高岡第一学園附属第五幼稚園	0zxtq10loh	49	j4
+高岡第一学園高岡法科大学	0zq8n10fu4	3t	j4
+高岡第一小学校 ことばの教室	0sxmy0ss3w	43	1e2
+高岡第一高校	0zx3610frn	5m	j4
+高岡第一高等学校	0zx2710fn3	5m	j4	高岡第一高校
+高岡第一高校 野球場	1019e10fto	2s	j4
+高岡第一高等学校	0zx2710fn3	5m	j4
+高岡第一高等学校野球場	1014a10g00	2r	j4
+高岡第二	0sf6y0uec2	31	1ea
+高岡第二小学校	0sy400sqwb	43	1e2
+高岡簡易裁判所 刑事係	0zwc410hn5	56	j4
+高岡簡易郵便局	0tnbp0r9s5	5d	qs
+ローソン 高岡米島店	0zyck10il4	2k	j4
+高岡米店	0vsgl12yqj	5i	1cl
+高岡米店工場	0vtd3131br	5i	1cl
+高岡細巾織物	0ymmm0yvug	47	11l
+横田石油 高岡給油所	0vt7t0vf6e	2e	2r
+高岡総合健診センター	0zwi910g95	2h	j4
+高岡美幸町郵便局	0zwvc10feo	5d	j4
+高岡耳鼻咽喉科クリニック	0wusd0vucj	2h	31
+高岡耳鼻科	0tm1e0rfis	3l	qs
+高岡聖歯科医院	0sucp0qmma	4n	qj
+高岡職安前	0zx4d10ht5	31	j4
+高岡育児園	0vz9a0vz6q	49	2m
+高岡能町郵便局	0zxzr10ilu	5d	j4
+高岡自動車学校	0zvzl10isk	41	j4
+高岡自工	0ufd50qvi0	59	p0
+セブンイレブン高岡花見	0plpi0o9w0	2k	i7
+ローソン 高岡花見橋店	0plih0obcs	2k	i7
+高岡芳野郵便局	0zvce10hau	5d	j4
+高岡若富郵便局	0zvu110ep6	5d	j4
+幸楽苑 高岡荻布店	0zxlx10iba	5j	j4
+ゲオ高岡蓮花寺店	0zw0i10iur	4k	j4
+ジョーシン 高岡蓮花寺店	0zvd710i8h	3y	j4
+高岡蓮花寺簡易郵便局	0zvhh10igx	5d	j4
+高岡藩陣屋跡	0y1c017mt9	57	9p
+高岡街区公園	16spg171qk	3g	15s
+高岡表具店	0xrqn16xhu	4a	a6
+高岡被服	0uzsp0tk1u	55	mo
+髙岡製パン	0rdrv0n29v	1f	ys
+高岡製作所	0vynr0xt9t	47	1j
+高岡製作所	0zwb010ctb	3d	j4
+高岡西公民館	0vtu40vevh	3h	2r
+高岡西幼稚園	0vtqm0veux	49	2r
+高岡西洋医学東亜医学医院	0x7mo16zi0	2h	9m
+ブックオフ高岡西町店	0zwi310fif	4k	j4
+高岡西部中学校	0zwri10fby	3a	j4
+ボールパーク高岡	0zu5n10caz	2s	j4	高岡西部総合公園野球場
+イオンモール高岡 西館	0zuhm10gob	2u	j4
+高岡西高校	0zwhq10fv0	5m	j4
+高岡西高校	0zwhq10fv0	5m	j4	高岡西高等学校
+高岡診療所	0vij30x2he	2h	2v
+高岡調剤薬局	0vf0g0z8es	54	l
+高岡警察署	0pmjc0o8a4	58	i7
+高岡警察署	0zwpj10hdh	58	j4
+高岡警察署中田交番	0zre710heq	58	j4
+高岡警察署二塚駐在所	0ztox10gau	58	j4
+高岡警察署伏木幹部交番	0zz7u10jjy	58	j4
+高岡警察署伏木港警備派出所	0zzun10kkf	58	j4
+高岡警察署佐野駐在所	0zu3k10f3k	58	j4
+高岡警察署八代駐在所	0ps1m0o8dn	58	i6
+高岡警察署北俣駐在所	0pt6l0o9es	58	ik
+高岡警察署国吉駐在所	0zwu410dlp	58	j4
+高岡警察署国富交番	0pp1j0o9uq	58	i6
+高岡警察署太田駐在所	101u010hsc	58	j4
+高岡警察署守山駐在所	0zyim10fgj	58	j4
+高岡警察署川口駐在所	0pllb0o4w2	58	i7
+高岡警察署御馬出交番	0zw0u10ggx	58	j4
+高岡警察署志貴野交番	0zxau10h6j	58	j4
+高岡警察署戸出交番	0zror10e8x	58	j4
+高岡警察署新高岡駅前交番	0zuk610gnd	58	j4
+高岡警察署木脇駐在所	0poy20ocux	58	i6
+高岡警察署横田交番	0zwa910fdk	58	j4
+高岡警察署清水交番	0zvk910gdx	58	j4
+高岡警察署福岡町交番	0zt9310a8c	58	j4
+高岡警察署穆佐駐在所	0pkpv0oa8b	58	i7
+高岡警察署綾駐在所	0ppuf0o4vk	58	ih
+高岡警察署能町交番	0zxqt10jau	58	j4
+高岡警察署西五位駐在所	0zttu109p7	58	j4
+高岡警察署西高岡駐在所	0pmff0o3s0	58	i7
+高岡警察署野村交番	0zwb910isy	58	j4
+高岡警察署高岡交番	0pmkk0o81x	58	i7
+高岡警察署高岡地区交通安全協会	0pmii0o88k	58	i7
+高岡警察署高岡西交番	0zv6210d3q	58	j4
+高岡警察署高岡駅前交番	0zvrs10gwx	58	j4
+高岡護国神社	0pmr30o7ox	40	i7
+高岡運動広場グラウンド	0w8a010m8e	2s	sq
+高岡運動広場テニスコート	0w8an10m6t	2s	sq
+高岡運動施設前	0y1ep17n3g	31	9p
+高岡邪宗門	0zw6a10gkn	1b	j4
+高岡邪宗門	0zwfs10i9w	1b	j4
+高岡郡梼原町	0soyn0rpet	4c	1ef
+高岡郡梼原町	0spbh0rpfy	4c	1ef
+高岡郵便局	0pmo10o82d	5d	i7
+高岡郵便局	0zv8w1316t	5d	1b1
+高岡郵便局	0zw4010gfg	5d	j4
+セブンイレブン高岡郵便局前	0pmms0o80s	2k	i7
+高岡郵便局貯金	0zw3s10geu	3v	j4
+高岡郵便発祥之地	0zw9410gm7	57	j4
+Auショップ高岡野村	0zw0d10irm	3y	j4
+au Style 高岡野村	0zw0810iqx	3y	j4
+ローソン 高岡野村北店	0zxcg10j23	2k	j4
+DCM 高岡野村店	0zw5p10iq3	36	j4
+そよかぜ農産物直売所 高岡・野村店	0zx4710iyt	48	j4
+もみつぼ5高岡野村店	0zw4a10ily	50	j4
+インデアンカレー 高岡野村店	0zxch10j0p	m	j4
+オフィスボックス 高岡野村店	0zwq810is0	4g	j4
+ゲオ高岡野村店	0zwop10iqm	3y	j4
+セカンドストリート 高岡野村店	0zwom10iqr	38	j4
+ドコモショップ高岡野村店	0zwpn10itw	3y	j4
+ドラッグトップス 高岡野村店	0zx6h10ivz	2y	j4
+ファミリーマート 高岡野村店	0zwmv10iqd	2k	j4
+メガネハウス 高岡野村店	0zwsa10it7	4y	j4
+リ・ポイント 高岡野村店	0zwoa10iqb	38	j4
+番やのすし 高岡野村店	0zwyq10ixk	3	j4
+高岡野村郵便局	0zw2v10igj	5d	j4
+ファミリーマート 高岡金屋町店	0zwkk10g3u	2k	j4
+高岡金網	0zwl710g15	3d	j4
+高岡銅器センター越中	0zwqz10j6u	47	j4
+高岡銅器展示館	0zve510dcd	2g	j4
+高岡銅器展示館	0zwrb10fko	28	j4
+高岡鋳物発祥地	0zwgq10g7y	57	j4
+高岡鋳芸	0v80n0xf4r	28	fm
+高岡鍼灸整骨院	0pmjs0o7qq	4f	i7
+Compoff+高岡鐘紡店	0zv7w10fxd	4k	j4
+ブックオフ 高岡鐘紡店	0zv7x10fxe	4k	j4
+カメラのキタムラ 高岡・鐘紡町店	0zv5f10fx9	3y	j4
+ハードオフ高岡鐘紡町店	0zv4810g35	55	j4
+マツダオートザム高岡長沢	0zu2f10bmv	59	j4
+高岡関野神社	0zvxt10gly	4e	j4
+高岡電気工業	0y52j16iri	4b	c1
+高岡食品工業	0vjc20x251	1h	2v
+高岡食料品店	0wbd40y80a	2u	xi
+高岡養護学校	0zzf210flg	3u	iz
+Toritetsu高岡駅前	0zvsp10guw	7	j4
+アパホテル高岡駅前	0zvsc10h1p	5k	j4
+スマイルホテル高岡駅前	0zvo110gtr	1v	j4
+ホテルルートイン高岡駅前	0zvto10h25	1v	j4
+ホテル・アルファーワン 高岡駅前	0zvsq10gyv	3z	j4
+高岡駅前	0zvti10gxn	31	j4
+レーベン高岡駅前 THE TOWER	0zvun10h09	4b	j4
+高岡駅前バス停	0zvtl10gxi	31	j4
+NPC高岡駅前パーキング	0zvxj10gxd	5k	j4
+ローソン 高岡駅前店	0zvx610h06	2k	j4
+秋吉 高岡駅前店	0zvwm10gzn	7	j4
+高岡駅前東自転車駐車場	0zvsl10gzy	5k	j4
+高岡駅前郵便局	0zvw510h0n	5d	j4
+スーパーホテル高岡駅南	0zvkm10h5o	1v	j4
+ソフトバンク高岡駅南	0zvkd10h6g	3y	j4
+チケットパーク高岡駅南No.2	0zvn310h1s	5k	j4
+高岡駅南クリニック	0zvji10h00	3l	j4
+高岡駅南口	0zvom10gyy	31	j4
+高岡駅南口バスのりば	0zvo410gz1	3b	j4
+もみかる高岡駅南店	0zv5p10ha3	50	j4
+カラオケまねきねこ 高岡駅南店	0zviz10h8n	2d	j4
+カーマホームセンター 高岡駅南店	0zuj010h1f	36	j4
+ココス 高岡駅南店	0zvji10h4b	1o	j4
+チョリチョリ高岡駅南店	0zv0u10gw6	17	j4
+ドラッグフジイ 高岡駅南店	0zupe10h7t	2y	j4
+ホームセンタームサシ高岡駅南店	0zvod10hda	36	j4
+メガネハウス高岡駅南店	0zuyg10h8o	4y	j4
+万さく 高岡駅南店	0zuyy10han	7	j4
+高岡駅南店	0zvle10hf3	1p	j4
+名鉄協商 高岡駅南第2	0zvmq10h28	5k	j4
+NPC24H 高岡駅南第2パーキング	0zvm910gv0	5k	j4
+高岡駅南郵便局	0zvg310gu1	5d	j4
+高岡駅南駐車場	0zvo110gtf	5k	j4
+高岡駅古城公園口	0zvs710gxh	3g	j4
+高岡駅東	0zvuu10h32	5k	j4
+高岡駅東第2	0zvvr10h5b	5k	j4
+高岡駅東第3	0zvrz10h5g	5k	j4
+高岡高校通 高速バスのりば	0sxau0sras	3b	1e2
+高岡高等学校	0sx9f0srfq	5m	1e2
+高岡高速バスターミナル	0zph410fz5	30	j1
+高岡 魚人	0zvny10gvt	7	j4
+高岡魚介前	0sf9z0uecy	31	1ea
+高岡魚苑	0pmuy0o28a	1v	i7
+岩野目・高岨合同森林事務所	17g8617tmy	3d	15w
+高岨集会所	17m9617ol2	3h	15w
+高岩	0yxw314156	45	16n
+高岩の磨崖仏	0twvc0yano	57	m
+高岩公園	0w3xr0xxm7	3g	17
+高岩公園	0y9az164yg	3g	d5
+高岩公園	0yczd1661z	3g	cy
+高岩公園 ステージ	0ycxz1664u	3i	cy
+高岩公園 テニスコート	0ycyv165zi	2s	cy
+高岩内科医院	0yyj716gmf	2h	vu
+高岩商店	0yzo6162ra	2e	vp
+高岩商店	0z3eb1698c	5i	vx
+髙岩商店	14wki17vkc	5f	160
+高岩四所神社	0xf9014gsq	40	kv
+高岩在宅介護支援センター	0ycvm166b5	3c	cy
+高岩大橋	105ok174dz	57	vs
+高岩天満宮	0yded166jw	40	cy
+雲峯山 高岩寺	13opl15vdj	40	tg
+高岩寺	0xq6l16asw	40	vi
+高岩寺	0xx1a159o1	40	vl
+高岩寺	1224z14yu2	40	tc
+高岩寺	12dj21744i	40	ke
+高岩展望台	17xu31ac8k	57	1bh
+高岩展望台	17yqe1a21t	57	1bh
+高岩山	0r9b10m0fl	45	191
+高岩山	0yhf314zxt	45	da
+高岩山頂	0rha10m6wj	45	18p
+高岩岬	10q9j0zrfn	4q	zk
+高岩旅館	0t7o40sihz	1s	1du
+高岩東児童公園	0w3t90xxpv	3g	17
+高岩河川公園入口	105qn17489	31	vs
+高岩神社	0r5z50m190	40	18k
+高岩神社	0r9as0m0e0	40	191
+高岩簡易郵便局	0si0n0knof	5d	18j
+高岩簡易郵便局	17vwf19vky	5d	1bh
+高岩診療所	0t7o90sii3	3l	1du
+高岩鍼灸院	0xn8j167v4	4f	um
+高岩院	0w7z614kvo	40	1cd
+高岩院	0wawm14nv9	40	1cd
+高岩隧道	0zjld14uc5	57	16x
+高岩集会所	0ydeb166jh	3h	cy
+高岱寺	0uvdt0s9w5	7	p6
+おたふく 高岳	0wisb109bq	1k	rf
+ヨウジガ高岳	0m85h0mm4b	45	1fv
+レクサス高岳	0wiuf1094z	59	rf
+高岳	0i5mt0krgp	45	1fs
+高岳	0qypz0no2z	45	y3
+高岳	0r49q0isgj	45	18h
+高岳	0r7kw0l1d4	45	190
+高岳	0rasc0ly0h	45	191
+高岳	0rhr10lhsx	45	18y
+高岳	0rm5x0nss7	45	za
+高岳	0spll0l74c	45	1y
+高岳	0unhc0pcwi	45	jb
+高岳	0vfc40q1bz	45	oz
+高岳	0wiu110972	31	rf
+高岳	0wj8t109mb	1o	rf
+高嶽	0uf7q0p1q1	45	jf
+高岳KANAMEビル	0wivm1097v	3n	rf
+高岳デンタルオフィス	0wiva1099h	4n	rf
+高岳バス停	0wiwd1093l	31	rf
+高岳児童館	0wiw21098a	3o	rf
+高岳寺	0vpgt137kf	40	1d0
+高岳寺	0ylz50yvos	57	11l
+高岳寺	0ym0f0ywf4	40	11l
+高岳寺	0ymlc0ywu0	57	11l
+高岳寺	17avn17foy	40	167
+Takadakeyama - 高岳山	0r4w90mzfx	45	ye
+高岳山	0uv3w0p9b8	45	jf
+高岳山	16t5r171zs	45	15s
+高岳山	1736j172s5	45	15m
+高嶽山	0usn90ol6g	45	jm
+高岳山 晴雲寺	0rf6u0m7eh	40	18p
+曹洞宗 高嶽山 松庵寺	16y3g171hr	40	15m
+高嶽山福昌寺	16yvd17h6e	40	15n
+高岳山覺傳寺	0wy3q0ycww	40	xy
+高岳山頂	0qpxk0mrd1	45	y3
+高岳眼科	0wimc109vj	4x	rf
+高岳眼科	0witu109ct	4x	rf
+高岳神社	0vtpu0vfc5	40	2r
+高岳神社社務所	0vtpo0vfc4	3o	2r
+高岳福祉会館	0wivs1098e	3h	rf
+高岳 葵接骨院・あおいラボ	0wivj106cz	4f	r7
+高岳製作所北関東営業所	0yztk16j41	47	vu
+持名山 高岳院	0wiyr1095n	40	rf
+高岳院・伯母様聖観音	0x0as15cek	4e	zy
+高岳院跡	0x0up15bxi	40	zy
+高岳館	0vvt70xe39	3t	fv
+サンパーク高岳駅前	0wisu10967	3g	rf
+高岳駅前	0wiv6109bh	5k	rf
+ローソン 高岳駅南	0witn109a4	2k	rf
+コーポ高岸	0v70m0x8gh	37	e4
+高岸ビル	0uxzl0xdgl	4b	fe
+高岸ぶどう園	0vqeq0uu2m	4a	3m
+高岸公園	0veum0x7yo	3g	eo
+高岸公園	0xhjf15m8i	3g	uc
+高岸公園老人憩の家	0vewa0x7xb	3c	eo
+高岸写真場	0xxc61675o	3y	d6
+高岸北公園	0w6no0xuiy	3g	18
+高岸南公園	0w6ma0xuif	3g	18
+高岸南公園 トイレ	0w6mh0xuhy	3g	18
+高岸塗装	0yssw153i2	3d	cm
+高岸寺	0zh9l0zoyz	40	zu
+高岸寺	1alsi195wh	40	4h
+高岸小児科医院	0t18w0mfb1	42	138
+高岸工務店	0up230u2oq	3d	1dt
+高岸工務店	0w1no0xmtg	4a	1f
+高岸工務店一級建築士事務所	0w1g10xngd	4a	1f
+高岸幼稚園	0ser70m1js	49	1w
+高岸畳店	0w3c70y3sk	4a	xh
+高岸税務会計事務所	0vtvw0xh8g	3d	fv
+高岸第2公園	0xhj015m6k	3g	uc
+高峠	186i619020	45	1bk
+高峠つつじヶ丘公園	0ooyl0n212	3g	1fo
+高峠つつじヶ丘公園	0op9s0n2l9	3g	1fo
+高峠山	0thtw0ulc9	45	qa
+おやき高峯	0ysge12i26	1o	1ab
+ラフィネ高峯	0wiiz105f6	2n	r7
+高峯	0pjbs0oh72	1j	i7
+高峯	0wijd105f5	7	r7
+高峯	0yfkq0s1uv	45	on
+高峯	0z5gf177z3	45	17x
+高峯公園	0vvny108kd	3g	r3
+小諸市高峯財産区、高峯土地改良区記念碑	0z22i13icm	3m	19w
+高峯山	0z4gw176y3	45	17x
+高峯山	0z5iw13k5y	45	19w
+曹洞宗 高峯山天寧寺	0xv7515au3	40	vl
+高峯山山頂	0z5rr13kic	45	19w
+高峯山山頂	0z66x13kcp	45	19w
+高峯山観音堂	0x4ik1250j	40	1b0
+高峯神社	0xva615ak5	40	vl
+高峯神社	0z5e213jyt	45	19w
+高峯神社一ノ鳥居	0z3rg13ih4	40	19w
+高峯聖地公園	0z2c813ka6	3s	19w
+ジュネス高峰	0xtot15n1t	37	ch
+ドミール高峰	0xtsr15n4v	37	ch
+ブロッサム高峰	0trsk0n6wl	57	12a
+高峰	0risz0lhq1	31	18y
+高峰	0s2830jitu	45	18s
+高峰	0t3gw0xy81	45	ap
+高峰	0wj5t0ve6f	45	2s
+高峰	0xu2915mza	31	ch
+高峰	134c517lgm	7	k1
+高峰	16dhk1aebs	45	nr
+高峰	1e7sa1bxfl	45	42
+麺道 高峰	11b5k17l2h	n	15f
+ドミール高峰2	0xtt415n46	37	ch
+高峰SA IC	0vbj50y1vc	2b	gb
+高峰SA (下り)	0vbml0y1qa	2m	gb
+高峰クリニック	0zpcx10sm1	2h	iv
+手打ちそば 高峰そば工房	12jcu16qvo	0	kl
+高峰パークタウン	0zoc0176pm	3g	w6
+高峰マウンテンパーク スキー場	0z63013kvg	2s	19w
+高峰マウンテンロッジ	0yzsc13hrd	23	19w
+高峰マウンテンロッジ	0z62e13l6g	23	19w
+高峰レストラン	0vblx0y1qn	1o	gb
+高峰公園	0sy8z0mh85	3g	12m
+高峰公園	0w23p103th	3g	sc
+高峰公園	0xtpb15n3n	3g	ch
+高峰公園	0zw5e10gd4	3g	j4
+高峰堂	0xn5a167v1	4g	um
+旧・高峰家	0zihk0zpda	4b	zu
+高峰寺	0r2ic0mo4h	40	ye
+高峰寺	0saze0lhpq	40	26
+髙峰寺	1d3wp1b3ns	40	56
+高峰小学校	0xao215e4h	43	10g
+高峰小学校前	0xalq15e6i	31	10g
+高峰展望台	0rpe30lisy	45	18m
+茨城県桜川市・高峰山	0z3w617rwu	45	17y
+高峰山	0u2pr0ylxa	45	a
+高峰山	0v4j90ybdx	45	gc
+高峰山	0vbok0y2e8	45	gb
+高峰山	0vyve0xwut	45	1j
+高峰山	0xbvr11iro	45	li
+高峰山	0xu6g1543a	45	vl
+高峰山	0z5f013k5p	45	19w
+高峰山	0z5ye13le1	45	19w
+高峰山	0z64f13ihs	45	1a8
+高峰山	0zmvx11crb	45	j2
+高峰山	13p9r1a382	45	hx
+高峰山	16bew194rr	45	ny
+高峰山	17ikr174im	45	167
+高峰山MTBワールド	0z4gw1771f	2s	17x
+曹洞宗 高峰山 大通寺	0v5wr0taot	40	mo
+高峰山 雲光寺	0xg1j0vojt	40	3l
+高峰整備	0wj0f0vc7o	59	2s
+高峰木材	0p3c00ojzk	47	i7
+高峰村	0xabw15e7m	4c	10g
+高峰橋	0vblr0y1qx	4m	gb
+高峰歯科	0xpkz1735d	4n	92
+高峰歯科医院	0xeo016a7h	4n	ue
+高峰歯科医院	0xkvf163my	4n	tz
+高峰温泉	0tl6p0kr6u	4s	18l
+高峰湖	0xb2n11gdz	46	li
+高峰湖	0xbbo11g6l	46	li
+高峰生菓子店	0zfq50zhjx	1f	zn
+高峰神社	0x31o0ulkx	40	1f8
+高峰神社	0z5ep13k5q	40	19w
+高峰第三公園	0wh4410d63	3g	r9
+高峰簡易郵便局	12jqg16rh3	5d	kl
+高峰脇2号公園	0w2741048f	3g	sc
+高峰荘	0z04f13vc9	1s	1ap
+高峰記念公園	0trjz0n9is	3g	128
+高峰譲吉博士住居跡	0zinu0zp2o	57	zu
+高峰郵便局	0xam315e4j	5d	10g
+高峰駐在所	0xao215e2h	58	10g
+高峰高原Azプロスノーボーディングスクール	0z61113l3g	2s	19w
+高峰高原スキースクール	0z5r113l30	2s	19w
+高峰高原チェリーパークライン	0z4rp13kxd	45	19w
+高峰高原チェリーパークライン	0z5qz13l2e	45	19w
+高峰高原ビジターセンター	0z5tj13l4f	3b	19w
+高峰高原ホテル	0z5r713l2s	1v	19w
+高峰高原ホテルアネックス	0z5rh13l3b	4b	19w
+高峰高原温泉ランプの宿	0zken13ogw	50	16m
+STAGEX高島	0wwcy0yfsb	21	xy
+STAGEX高島	0wwgo0yfqm	3z	xy
+あっと高島	0wwnj0ydbq	4c	xy
+とんかつ 高島	0yyjd16son	b	186
+らーめん高島	0z15c16ay0	n	vx
+アイビス高島	0y93x0ymui	47	11x
+エネオス 高島	0vy8z14aqe	2e	1ce
+エルダーホーム高島	0vh3x0twh6	3c	mu
+エルディム高島	0yicy15pvm	37	dd
+ジプシー高島	0wsef0ybfm	1v	xy
+ジャパンラーメン高島	0vpni0vg5y	n	2r
+スーパー高島	0r4o80kwoz	5i	190
+ハローワーク高島	0wumg0yc5o	3d	xy
+パワー・ツール高島	1dek519y1d	4a	6h
+ファミーユ高島	0wdf310fsb	37	rc
+プラント高島	0wv410yctp	2w	xy
+ヘアーサロン髙島	0vsan0yro9	50	3
+ミートショップ高島	0yfbi0yqjy	5i	11r
+レークヴィラ高島	0ws2l0ybfm	37	xy
+円月島	0tcd00wvn1	57	b9	高嶋
+堂ヶ島	0vom91483q	57	1d8	高島
+寿し高嶋	15ds1183wg	3	15z
+高島	0r4m80kwut	33	190
+高島	0rscf0n1o4	31	z5
+高島	0s4ey0paba	1o	du
+高島	13ab718xke	31	h8
+高嶋	0t7vj0mwjl	7	13w
+高嶋	0z6pj15gg7	55	16u
+高島11ビル	0xlf916ata	4b	v3
+タイムズ 高島1丁目	0x4wk1628a	5k	10v
+高島b&g海洋センター	0wt0x0yarg	2s	xy
+高島BI	0xjry169rd	4b	v3
+高島いやしの湯	0r4q10kwq0	50	190
+高島インダストリーズ	0xn5316d4b	3d	u6
+高島おきよ館	0uxkw0syab	51	n7
+第1高島ガード (第1高島架道橋)	0x52516207	4m	10v
+第4高島ガード (第4高島架道橋)	0x4u616252	4m	10v
+高島キャンプ場	0sfy10plpz	25	dk
+高島キャンプ場	0sg9c0plhe	25	dk
+高島キャンプ場	0sg9j0plia	2f	dk
+高嶋キャンプ場	0xrm50wi34	25	x
+高島クリニック	0vffg0xccu	2h	f9
+高島クリニック	0vgje0x85a	3l	eb
+高島クリニック	0vmg20wz9w	3l	2v
+高島クリニック	0vwxk0xljq	3l	f6
+高嶋クリニック	0tppq0n2je	2h	127
+髙島クリニック	0xojj16746	2h	um
+高島グラウンド	0vous135b6	2s	1ch
+高島シゲノブビル	0wdh814f6w	4b	1cu
+高島とんちゃん発祥の店 鳥中本店	0wuso0ycpr	5i	xy
+高島トンネル	0x4qj161z2	1k	10v
+大和町5高島パーキング	1341v18uf0	5k	h6
+高島パーキング	0xn5515lvo	5k	vb
+高島ビル	0wdh914f8q	4b	1cu
+高島ビル	0xn7l168ck	3n	um
+高島ビル	0xnqy16drc	3n	u7
+高嶋ビル	0xkx016c7r	4b	v3
+VILLAGE / 高島びれっじ	0ws9u0ybif	2o	xy
+高島びれっじ	0ws930ybji	57	xy
+高島ビール	0w4tp0xs4c	4a	11
+高島ふれあい多目的運動公園	0r49l0kwsa	2s	190
+高嶋プリペア	0ykg70yu6y	47	11l
+高島プール	1dri3191bi	34	5i
+第2高島マンション	1dl1z19qy8	37	6b
+高島マンション	0vl4e0x1zu	37	2v
+高嶋マンション	0zsew10xci	37	iv
+高島みちくさ市場	0wukb0ycvr	48	xy
+高島メガネ店	11tma16l41	4y	14e
+高島モータース	13xnp18s4q	59	hf
+高島モーター商会	0utwv0qn5t	59	pe
+高島ラーメン	0vhea0twh2	n	mu
+高島リボン	0y8o20yp7n	47	11x
+高島一丁目	0wdmg10fgk	31	rc
+高島三中前歩道橋	0xu81164ds	4m	uv
+高島不動産販売	0vpu60wx00	3d	2t
+044.高島中央公園	0x523162nx	2n	10v
+高島中央公園	0x51w162p4	3g	10v
+高島中央公園愛護会	0x522162qx	3g	10v
+高島中央歩道橋	0x522162n6	4m	10v
+高島中学校体育館(高島学園)	0ws8i0yb1z	3a	xy
+高島九郎平工業所	0y91i0ymub	47	11x
+高島二丁目歩道橋	0x51z1626u	4m	10v
+高島二小前歩道橋	0xtzz1653q	4m	uv
+岡山中央警察署署 高島交番	0vgzs0tx3z	58	mu
+高島交番	0x4v11624t	58	10v
+076.高島交番横	0x4v81624u	2n	10v
+高島交番横	0x4v81624u	2n	10v
+やきとり高島亭	0s97r0mcnz	p	130
+高嶋会計	0wo3i10d7w	3d	s0
+高島保育園	0svrx0lenu	49	1y
+高島保育所	0s8630kk35	49	18j
+高島公園	0r54v0kwyn	3g	190
+高島公園	0s8650kk4k	3g	18j
+高島公園	0vh7q0twf1	3g	mu
+高島公園	0wdjf14f74	3g	1cu
+高島公園	0wln310ddk	3g	rd
+高島公園	0wlwh102km	3g	s8
+高島公園	0ydle12tk4	3g	1an
+高島公園展望台	0qu6f0mo4y	57	y3
+高島公園 無料駐車場	0ydmk12ti9	5k	1an
+高島公民館	0svni0lex2	3h	1y
+高島公民館	0vhl20tx64	3w	mu
+高島六の橋	0xter167ar	3b	uv
+高島六の橋	0xtnl165c3	3b	uv
+高島六の橋	0xts6165f1	31	uv
+高島内燃機工業	0vsn80vg4b	59	2r
+高嶋内科	0vmn50vsvf	2h	2l
+高島内科クリニック	0vdhh0x9qs	2h	ex
+高島内科クリニック	0vu160xgw2	2h	fv
+高島刃物店	0u0ty0v9nk	4a	py
+佐世保市立相浦小学校 高島分校	0s7su0kjwa	3u	18j
+水上警察隊 高島分注所	0wrwh0ybtf	58	xy
+高島別荘入口	0wkbo16hjn	31	9j
+高島刺繍店	0x5mx0rz4g	4a	oj
+高嶋前	13ab618xk6	31	h8
+高島労働安全衛生コンサルタント	0vbg10tsys	2a	mw
+高島動物共存会	0r4jw0kwqx	3k	190
+高嶋動物病院	0xqpf1694a	3k	vi
+高島医院	0rbi30l2kp	2h	190
+高島医院	0wvwk104da	2h	s6
+高嶋医院	0vxhh0xtps	2h	1j
+高嶋医院	0z3bw17sb7	2h	17y
+高嶋医院前	0z3ck17saw	31	17y
+高嶋古城趾	0ye2y12u7q	57	1an
+高島古墳群	0qu670mo5p	57	y3
+コンフォール高島台2	0x5sb16204	3z	10t
+高島台センチュリーマンション	0x5qs1623a	3z	10t
+高島台ハウス	0x5rf1626x	3z	10t
+高島台公園	0x5ut161z7	3g	10t
+高島呉服店	0vp7e0vhrg	28	2r
+高島商会	0xt6l16i2v	3d	vj
+高島商店	0qptl0nwrj	3n	ig
+高島商店	0tsi10md57	2u	12o
+高島商店	0w8800xqok	5f	14
+高島商店	0x3ar163un	4a	10i
+高島商店	0x4np161s6	4a	10v
+高島商店	0yuhy16cpx	1f	vu
+高島商店	145si18inj	5i	hf
+高島商店	1ftga1c0wu	1v	53
+高嶋商店	13hyo17izr	2u	kb
+高島回漕店	0uxi90sxyq	3n	n7
+高島団地公園	1e7ex1avxw	3g	5a
+高島団地簡易郵便局	0sr3d0mk5m	5d	1z
+高島図書室	0wsli0ybf0	3p	xy
+高島園地キャンプ場	0s8ax0kk1a	3g	18j
+高島園地 番岳	0s7uz0kjp8	3g	18j
+高島園地 番岳山頂広場	0s7ri0kjnx	3g	18j
+高島地区老人憩の家	0s80q0kk1b	3c	18j
+高島地域地場産業振興センター	0wwvc0yd9g	3d	xy
+高島地域雇用創造協議会	0wwv60yd97	3o	xy
+高島城	0ydmz12tj5	3m	1an
+高島城のキハダ	0ydm512tld	57	1an
+高島城のフジ	0ydl412tk2	3g	1an
+高島城入口	0ydkn12teb	3b	1an
+高島城 多門跡	0ydld12tjy	57	1an
+史跡 高島城本丸	0ydmp12tky	3m	1an
+高島城舞台	0ydle12ti3	57	1an
+高島堂薬局	0xo4d16cq8	54	ul
+高島塗料店	0xjg0161r3	4a	tz
+高島塗装工業所	0xrhg16htz	3d	vf
+滋賀県大津.高島子ども家庭相談センター	0w5q40y1u2	3h	xh
+イエローハット 高島安曇川店	0wuf00ycea	4a	xy
+高島実業	0xzgn18fxb	3d	183
+蒲焼割烹 高嶋家	0xmfg16e3w	c	u0
+高島小児科医院	0ystf12ioe	2h	1ab
+高島小学校	0yvng15p1a	43	174
+高島小学校	1ds33190do	43	5i
+Dior高島屋	0vfho0x85x	55	eb
+Durban 高島屋	0x5cv161wl	55	10v
+FOODMAISON 高島屋	0vfcg0ttxl	5i	mv
+JR高島屋	0wixs10aob	4w	rf
+elegance 高島屋	0vfij0x82l	4a	eb
+いよてつ高島屋	0sci70qxea	4w	qn
+いよてつ髙島屋	0tnjq0rcom	4w	qs
+きっちん 高島屋	0w1s110pfh	1o	rr
+なんば高島屋	0vfi00x8c4	4w	eb
+めがね高島屋	0vgv00pdyq	55	oo
+コーチいよてつ高島屋	0tnki0rct9	55	qs
+フード高島屋	0y6f30yowr	4a	11x
+マリークヮント 高島屋	0w5k80xspx	55	11
+ユーハイム 高島屋	0wili106q1	1f	r7
+二子玉川 髙島屋	0xi76164cj	4w	tz
+二子玉川 髙島屋	0xj48165sc	4w	tz
+人形の高島屋	0sj8u0mjnx	4a	124
+叙々苑なんば高島屋	0vfjd0x82e	o	eb
+肉の高島屋	0ye120yp0f	5i	11r
+高島屋	0qu3t0mo3v	4b	y3
+高島屋	0sue20qmnp	4w	qj
+高島屋	0vfju0tu0y	4w	mv
+高島屋	0w2h60xlla	4w	1a
+高島屋	0x2q00skrz	4b	1f6
+高島屋	0xnhf15lxo	4w	vb
+高島屋	0xnwz166se	3d	u1
+高島屋	0y00016szg	4w	9w
+高島屋	0ye0l0ysa9	5i	11r
+高島屋	0ye250yrtu	5i	11r
+高島屋	1690c19bgs	1h	o0
+高島屋	1ftgg1bzql	4a	53
+高嶋屋	0x71i0ziv3	36	m1
+高嶋屋	0yzsy14i14	7	16n
+高嶋屋	1exjl1by04	4a	65
+魚群探知機 高島屋	0vfia0x81t	7	eb
+JR高島屋 12F 喫煙所	0wiku106nl	4a	r7
+高島屋23区	0x5cx161wm	55	10v
+いよてつ高島屋4F サンリオ	0tnk40rcrd	4a	qs
+フレイバー高島屋JR名古屋店	0wik4106ox	1h	r7
+高島屋S.C西館アレーナホール	0xgtr162cj	4a	tz
+髙島屋tibi	0x5c9161vv	55	10v
+高島屋 T館	0y00w16sx1	4w	9w
+高島屋あさぬま	0w5nu0xsqw	7	11
+ユーハイム 高島屋おおたかの森店	0y0la16pii	1i	9z
+高島屋ガーデンアイランド	0xh2k162kq	4w	tz
+高島屋グループ センチュリーアンドカンパニー 東海事業部	0wiei106z9	3d	r7
+高島屋グループ センチュリーアンドカンパニー 西日本事業部	0vfnz0x81i	3d	eb
+高島屋グループ本社ビル	0xlvs16dvd	4b	u0
+高島屋グループ本社第2ビル	0xlv516dvi	4b	u0
+高島屋 ホテルニューオータニ 高島屋ショップ	0xlyu16ars	4w	u6
+いよてつ髙島屋 スカイカフェ	0tnk30rcsj	1a	qs
+いよてつ高島屋 スカイドーム	0tnka0rcsu	1r	qs
+髙島屋スペースクリエイツ	0w5lr0xskd	3d	11
+高島屋スペースクリエイツ 中四国営業所	0uun80qpit	4a	p7
+タカシマヤタイムズスクエア	0xmgh1688m	4b	v2	高島屋タイムズスクエア
+いよてつ高島屋たばこ売場	0tnkl0rcti	5i	qs
+横浜 高島屋 バーバリーチルドレン	0x5b9161ws	55	10v
+高島屋ビル	0y2ft17048	4b	17i
+高島屋ファーム	0xlxn16dqd	4w	u0
+髙島屋ファーム	0x5ck161xv	5i	10v
+高島屋 ふかや花園プレミアムアウトレット店	0ykw3159f2	4w	cu
+いよてつ高島屋 フードコート	0tnkj0rcqt	1o	qs
+髙島屋プレミアムラウンジ	0wim4106p0	4w	r7
+高島屋ベーカリー	117s11901z	m	14k
+高島屋マックレガー	0y01016sxn	55	9w
+高島屋 リュミエール	0vfik0x85y	1h	eb
+難波 高島屋 ルイヴィトン	0vfie0x851	4w	eb
+高島屋ローズサロン	0x5d1161xu	1a	10v
+高島屋ローズサロン 彦根	0wqet0yuq2	2w	xj
+高島屋 二子玉川店	0xi9u1647c	4w	tz
+ゴディバ 高島屋京都	0w5n80xsp7	1h	11
+MALEBRANCHE 高島屋京都店	0w52e0xtqc	1i	19
+RF1 高島屋京都店	0w5oa0xspx	l	11
+とらや 高島屋京都店	0w5ol0xspy	5i	11
+カルティエブティック髙島屋京都店	0w4hx0xsdg	55	11
+クイーンズウェイ 高島屋京都店	0w5nn0xsou	50	11
+グラマシーニューヨーク 高島屋京都店	0w5ny0xsq6	2y	11
+ジルスチュアート 高島屋京都店	0w5pg0xso7	4a	11
+バトンドール 髙島屋京都店	0w5p40xsq2	1i	11
+ロクシタン 髙島屋京都店	0w5ne0xsox	4a	11
+五感 高島屋京都店	0w5ol0xsqf	5i	11
+大垣書店 高島屋京都店	0w67d0xso1	4k	12
+資生堂美容室 高島屋京都店	0w5mk0xsn3	50	11
+髙島屋 京都店	0w5n50xsou	4w	11
+高島屋京都店5階スポーツ売場	0w5ok0xso8	2t	11
+高島屋京都店6階美術画廊	0w5bx0xsye	2g	19
+高島屋京都店6階美術画廊	0w5ol0xsqe	2g	11
+高島屋京都店 イプサコーナー	0w5mm0xspd	1a	11
+いよてつ高島屋 今治店	0u52l0rv57	4w	qg
+高島屋 仏具売り場	0x5dl161zw	28	10v
+高島屋別館時計サロン	0vf9x0x84r	5i	eo
+マサムラ・高島屋前	0x1on0zx2t	7	lx
+高島屋前	0vfiv0tu0m	31	mv
+高島屋前	0x2qi0skr6	3b	1f6
+いよてつ髙島屋 北海道展	0tnka0rcs7	44	qs
+いよてつ髙島屋 北藤原別館	0tnin0rcid	4b	qs
+高島屋南路上アートギャラリー	0x1nz0zx2i	2g	lx
+いよてつ髙島屋南館	0tniq0rcsl	4w	qs
+高島屋友の会	0xzry16ss0	4w	9w
+高島屋 古潭ラーメン	0v8ss0x66l	n	e6
+高島屋史料館	0vfdt0x8hp	51	eb
+高島屋史料館TOKYO	0xlxe16dpd	51	u0
+高島屋呉服店	0vgic0peic	55	oo
+高島屋呉服部	0xlx516drq	55	u0
+高島屋 味百選	0x4z1161y7	4a	10v
+いよてつ高島屋 喫煙所	0tnkp0rcus	4a	qs
+高島屋 地下食料品売場	0yzkv14qwb	5i	178
+丸善 髙島屋堺店	0v8n80x6s3	4k	e6
+髙島屋 堺店	0v8pv0x6sp	2h	e6
+ゴディバ 高島屋大宮	0y3c0162e6	1h	bi
+高島屋大宮 大黒天宝くじ	0y3bp162dg	2j	bi
+ビオマルシェ高島屋大宮店	0y3c8162ct	5i	bi
+鶴屋吉信 高島屋大宮店	0y3ct162d5	7	bi
+麺食館 髙島屋大宮店	0y3cf162e3	12	bi
+高島屋大宮精肉店	0ygyt0yrfv	5i	11r
+FAS 高島屋大阪店	0vfgh0x84y	4a	eb
+FAUCHON 高島屋大阪店	0vfjb0x84g	1f	eb
+FORMA 高島屋大阪店	0vfir0x82s	1h	eb
+PECK 高島屋大阪店	0vfkd0x82g	1f	eb
+Q-pot. 高島屋大阪店	0vfpi0x833	4w	eb
+covermark高島屋大阪店	0vfht0x83g	4a	eb
+guerlain 高島屋大阪店	0vfik0x84c	4a	eb

@@ -1,0 +1,2598 @@
+磐梯山SA (下り) IC	11l7n16xrv	2b	152
+ENEOS 磐梯山SA下り線SS	11l3a16xeg	2e	15a
+磐梯山ゴールドライン	11pxt16y9q	3d	15a
+磐梯山ゴールドライン	11swy16z2j	57	148
+磐梯山SA	11l4g16xse	2m	152	磐梯山サービスエリア
+磐梯山サービスエリア下り線	11l2316xh2	4b	15a
+磐梯山下りSA	11l2z16xhe	1o	15a
+磐梯山 五色沼	11u4e1726m	45	148
+磐梯山 八方台登山口	11r4w16yxf	45	148
+磐梯山噴火記念館	11umz171by	51	148
+磐梯山噴火記念館前	11ulu171cz	31	148
+磐梯山慧日寺資料館	11nht16u2o	51	15a
+磐梯山眺望箇所(桧原湖)	11wp716z62	57	148
+磐梯山破裂罹災没之墓	11z1g16y3p	3m	148
+磐梯工業	0xdu1169s1	47	ue
+磐梯更科そば そばさだ	11ngx16vml	0	15a
+磐梯朝日國立公園-吾妻小富士	122ih17tp3	3g	15b
+磐梯朝日国立公園天神濱駐車場	11jp41748s	5k	152
+磐梯桧原湖畔ホテル	11uvi16z0k	1v	148
+磐梯横向温泉マウント磐梯	11uhb17f57	1v	15b
+磐梯檜原湖畔ホテル東京予約センター	0xpxm168by	1v	vi
+磐梯河東IC	11m4g16tal	2b	15a
+磐梯河東IC	11m8i16sp2	2b	147
+ローソン 磐梯河東インター店	11m9816t4k	2k	15a
+ゆとりろ磐梯熱海	11hgt17f8h	1v	15f
+磐梯熱海インターチェンジ	11i5r17h5u	2b	15f	磐梯熱海IC
+磐梯熱海アイスアリーナ	11gu917gq6	2s	15f
+磐梯熱海インターチェンジ	11hsy17hmd	2b	15f
+磐梯熱海インターチェンジ	11i5r17h5u	2b	15f
+磐梯熱海スポーツパーク	11j5217iuk	2s	15f
+磐梯熱海スポーツパーク アイススケート場	11h8017gku	2s	15f
+磐梯熱海スポーツパーク 多目的グランド	11h5t17gs1	2s	15f
+磐梯熱海大橋	11glk17hbn	4m	15f
+磐梯熱海大橋	11gt117h8j	4m	15f
+ローソン磐梯熱海店	11gj217icf	2k	15f
+磐梯熱海温泉	11gvg17g4q	50	15f
+ふくしま磐梯熱海温泉ホテル華の湯	11g0e17n1z	1w	14s
+磐梯熱海温泉湯のやど楽山	11hln17eyf	1s	15f
+磐梯熱海温泉 熱海荘	11hfs17g6t	1t	15f
+磐梯熱海 温泉神社	11gzf17g1y	50	15f
+磐梯熱海温泉紅葉館きらくや	11gx317g0t	1v	15f
+磐梯熱海温泉萩姫の湯栄楽館	11gxc17fz6	50	15f
+磐梯熱海温泉観光協会	11gtr17g4e	3d	15f
+磐梯熱海温泉 足湯	11hi417fih	50	15f
+磐梯熱海温泉 足湯	11hly17f6c	50	15f
+磐梯熱海温泉金蘭荘花山	11h0o17fpd	1v	15f
+磐梯熱海総合運動場体育館	11h6017gpy	2s	15f
+磐梯熱海観光物産館	11gur17g7b	51	15f
+磐梯町 こども館	11n5n16ub6	3d	15a
+磐梯町ふれあいセンター	11n6c16uik	34	15a
+磐梯町交流館	11mvp16v28	3h	15a
+磐梯町保健医療福祉センター・瑠璃の里介護老人保健施設りんどう	11mqx16trw	3c	15a
+磐梯町医療センター	11mq316trf	4v	15a
+磐梯町役場	11n3o16uc7	4c	15a
+磐梯町立磐梯中学校	11n4p16umi	3a	15a
+磐梯町立磐梯第一小学校	11myb16u6m	43	15a
+磐梯町立磐梯第二小学校	11ny116s55	43	147
+磐梯町観光協会	11n5416ucn	3d	15a
+磐梯神社	11evo16ope	4e	147
+磐梯神社	11nos16ueh	40	15a
+磐梯神社狛犬	11np716uep	4e	15a
+磐梯荘	11nik1730o	1s	152
+磐梯観光タクシー	11l4h170yl	2v	152
+磐梯観光船 長浜営業所	11k4m16ys6	2s	152
+磐梯貨物	11kdy16ok3	4b	147
+磐梯軒	0y4bi165uk	12	bo
+磐梯郵便局	11n5q16ub9	5d	15a
+磐梯酒造	11mt616u1z	1m	15a
+磐梯釣公園	11mqh171kl	4h	152
+磐梯陶房	11nwb16yck	4a	15a
+磐梯食堂	11oxm16xsa	8	15a
+磐梯食堂赤関店	0x1tl15wof	8	10l
+磐梯高原	11sbh16tjs	45	14e
+磐梯高原リゾートイン ぼなり	11quf17bj5	1v	152
+磐梯高原曽原湖キャンプ場	11wsj170vz	25	148
+磐梯高原柏屋	11mrl173wu	7	152
+磐梯高原駅	11tzg17061	31	148
+磐椅神社	11nt1173av	40	152
+磐椅神社授与所(社務所)	11nsw173b6	4e	152
+農業生産法人 磐植	10n2c18q5s	4a	13y
+磐澤稲荷神社	14jej19aqn	40	nh
+磐津地神社	0satg0p2nj	57	dk
+磐清水市民センター	14lhj19oyw	3o	nh
+磐清水簡易郵便局	14loo19qkc	5d	nh
+アンフィニ磐渓サッカー場	1dcqc19mnj	2s	6a
+磐瀬の杜の碑	0v9n30xmcr	57	fy
+磐瀬公園	0t2xl0mbnw	3g	137
+Forestpark磐田	0vk5e122f8	3k	1cv
+HIDE GYM磐田	0vjcs12af1	2s	1d3
+もってきーな磐田	0vkkx125v3	2j	1d3
+ららぽーと磐田	0vm43128oq	2o	1d3
+イオンタウン磐田	0vkgf12bfk	2o	1d3
+エクレール磐田	0vkd5128r3	37	1d3
+サンサーラ 磐田	0viy6128x7	50	1d3
+サーラプラザ磐田	0vjw612a0h	36	1d3
+ジュビロショップ 磐田	0vk4y12b79	2t	1d3
+スタジオアクス磐田	0vje9129wt	4h	1d3
+ソフトバンク イオンタウン磐田	0vkgq12bee	3y	1d3
+ドコモショップ ららぽーと磐田	0vm6i128rx	3y	1d3
+ドンキボーテ磐田	0vi8z129gn	2w	1d3
+ハローワーク磐田	0vkfz129eu	3d	1d3
+ハートセンター磐田	0vldo129ye	2h	1d3
+ペンスタ磐田	0vjtv12964	4a	1d3
+リッツハウス磐田	0viuy129p6	3c	1d3
+レッドバロン磐田	0vko612b29	59	1d3
+ワークピア磐田	0vjqm129op	4h	1d3
+丸亀製麺ららぽーと磐田	0vm3n128p9	n	1d3
+光麺ららぽーと磐田	0vm5n128pn	7	1d3
+磐田AST気功クリニック	0vjml127rw	4f	1d3
+磐田FMSTAGE	0vjcx129zj	3i	1d3
+磐田IC	0vm0z129s7	2b	1d3
+磐田IC	0vm6c12adw	2b	1d3
+磐田アピタチャンスセンター	0vjnl129tu	2j	1d3
+グランサックス磐田 アピタ店	0vjo0129vo	4a	1d3
+ワルツ 磐田アピタ店	0vjnp129vc	1b	1d3
+磐田イオンタウンチャンスセンター	0vkgw12bdz	2j	1d3
+ホテルルートイン磐田インター	0vl8u129z7	1v	1d3
+リサイクルマート磐田インター店	0vjn2129fi	4a	1d3
+リサイクルマート磐田インター店	0vl4112a17	38	1d3
+工具屋源さん 磐田インター店	0vl4i12a0u	38	1d3
+磐田インター・掛川インター	0vn7a11wbb	31	1cv
+磐田カイロプラクティック院	0vj5y129ut	4f	1d3
+磐田カルチャースイミングセンター	0vjed12a6q	34	1d3
+インマヌエル磐田キリスト教会	0vk4u12a2z	4e	1d3
+磐田グランドホテル438	0vl2c12bme	3n	1d3
+磐田グランドホテル新館	0vl1l12bnk	3n	1d3
+磐田こころのクリニック	0vjr712926	2h	1d3
+磐田ゴルフガーデン	0vl0d129z9	2l	1d3
+シャンデール磐田サロン	0vkqw12bhh	55	1d3
+磐田しんとうし病院	0visl129f2	2h	1d3
+磐田し立磐田福田みなみしまスポーツセンター	0vhmk12bt3	2r	1d3
+磐田し立磐田福田みなみしまスポーツセンター	0vky91251i	2r	1cv
+磐田スイミングスクール	0vjf2129vj	34	1d3
+磐田スポーツ交流の里ゆめりあ球技場	0vmjz129wt	2s	1d3
+磐田センター薬局	0vnet129u4	54	1d3
+ららぽーと磐田チャンスセンター	0vm52128kj	2j	1d3
+磐田どうぶつの郷	0vo0u12a9c	3k	1d3
+磐田ななつぼし	0vjm1127yy	50	1d3
+磐田ひとこと食堂	0vk67127wg	8	1d3
+ららぽーと磐田 ミニバスターミナル	0vm5y128qx	3b	1d3
+磐田メイツクリニック	0vi9k12a3c	2h	1d3
+磐田メイツ睡眠障害治療クリニック	0vjak1278t	2h	1d3
+磐田メンズ脱毛専門BOYZ	0vk4u127gm	50	1d3
+磐田モータース	0vipb129xk	59	1d3
+ゴルフパートナー 磐田リバーサイドゴルフ店	0vkkf12cqt	2y	1d3
+メガトンカラオケ磐田上岡田	0vi4e129h5	1a	1d3
+磐田上岡田ピアゴチャンスセンター	0vi741297r	2j	1d3
+ガスト 磐田上岡田店	0vifv129d9	1o	1d3
+ドコモショップ磐田上岡田店	0vilh129f5	3y	1d3
+ローソン 磐田上岡田店	0viix129e6	2k	1d3
+浜松日産自動車 磐田上岡田店	0vigg129d8	59	1d3
+眼鏡市場 磐田上岡田店	0vi62129ew	4y	1d3
+セブンイレブン 磐田下神増店	0vqmk1288t	2k	1d3
+磐田中京接骨院	0vhhj12ap8	4f	1d3
+ヤクルト磐田中央センター	0vjtv12a0l	5i	1d3
+ABC 磐田中泉店	0vipv1294d	2j	1d3
+どんどん磐田中泉店	0virc129be	1o	1d3
+スギドラッグ磐田中泉店(保険調剤窓口)	0vjhg1290p	2y	1d3
+磐田中泉郵便局	0vj2m128xa	5d	1d3
+磐田中部小学校	0vja0129f0	43	1d3
+磐田中部小学校 ことばの教室	0vjmr12991	43	1d3
+磐田中部幼稚園	0vix21296h	49	1d3
+あさひな 磐田事業所	0vkhd12bs9	4a	1d3
+セブンイレブン 磐田二之宮店	0viv8129zx	2k	1d3
+吉野家 磐田二之宮店	0vj9212a01	1o	1d3
+磐田二之宮郵便局	0vj6x129t0	5d	1d3
+auショップ 磐田今之浦	0vjuc129xc	3y	1d3
+ABC磐田今之浦店	0vjfe12a48	2j	1d3
+BOOKOFF 磐田今之浦店	0vk42129xf	4k	1d3
+カメラのキタムラ 磐田今之浦店	0vjsl129yq	3y	1d3
+ゲオ磐田今之浦店	0vk2o129ys	38	1d3
+スタジオマリオ 磐田・今之浦店	0vjsm129ym	2y	1d3
+ニュー・クイック 磐田今之浦店	0vjwz129sp	5i	1d3
+ラビット磐田今之浦店	0vk54129x6	59	1d3
+磐田信用金庫富士見町支店	0vkw112amd	3d	1d3
+磐田信用金庫山梨支店	0vott12dsk	3d	1d6
+磐田信用金庫 本店	0vj3d129jb	5g	1d3
+磐田信用金庫東部台支店	0vkmp12bh6	5g	1d3
+磐田信用金庫森町支店	0vsnw12fbr	3d	1cs
+磐田信用金庫浜松南支店	0vi4r120ej	5g	1cv
+磐田信用金庫浜松南支店	0viij121mu	5g	1cv
+磐田信用金庫西支店	0vipi128rr	5g	1d3
+磐田信用金庫 鹿島支店	0vtjj1264q	5g	1cw
+セブンイレブン 磐田元天神店	0vll712aqh	2k	1d3
+磐田兎山公園野球場	0vjni12cf0	2s	1d3
+ジュビロ磐田加茂グラウンド	0vl7m12896	2s	1d3
+セブンイレブン 磐田加茂西店	0vl8a1273i	2k	1d3
+磐田労働基準協会	0vjxp129jr	4c	1d3
+磐田労働基準監督署	0vkfd129fq	4c	1d3
+磐田化学工業	0vjgm128gx	2a	1d3
+磐田化学工業 大須賀工場	0vhjl12ifc	47	1cp
+ホンダカーズ磐田北	0vqlj128am	59	1d3
+磐田北保育園	0vkq912a26	49	1d3
+磐田北小学校	0vkkm12a00	43	1d3
+磐田北幼稚園	0vkm8129ws	49	1d3
+磐田卓球場ラリーナ	0vkcb12913	2p	1d3
+Auショップ磐田南	0vipi129c9	3y	1d3
+磐田南保育園	0vjin1298h	49	1d3
+磐田南幼稚園	0vhnz128xb	49	1d3
+ファーマーズマーケット磐田南部どっさり市	0vhv01279h	48	1d3
+遠州豊田パーキングエリア	0vlz7128kc	32	1d3	磐田原パーキングエリア
+磐田原病院	0vmgq129i1	4v	1d3
+磐田周智地区学校生活協同組合	0vk10128o7	4a	1d3
+磐田商工会議所	0vjk7129h3	3o	1d3
+ジェイテクトセールス 磐田営業所	0vkkz12au6	4a	1d3
+遠州鉄道 磐田営業所	0vkwq12bhw	3b	1d3
+知久家 磐田国府台店	0vjqe12926	l	1d3
+磐田在宅医療クリニック	0vlx7129v7	2h	1d3
+磐田地方合同庁舎	0vkfu129fh	4c	1d3
+磐田城山球場	0vk1412afc	2s	1d3
+ジュビロ磐田大久保グラウンド	0vmk212a0e	2s	1d3
+天然温泉 磐田天神の湯	0vl2412bly	4s	1d3
+磐田天竜川グラウンド	0voza127qw	2s	1d3
+セブンイレブン 磐田天龍店	0visq128sl	2k	1d3
+ピッカーズコスモセルフ磐田天竜店	0vit1128rl	59	1d3
+磐田室内装飾	0x9hq16882	3d	10a
+ウエルシア 磐田富丘店	0vkux1296y	2y	1d3
+セブンイレブン 磐田富士見台店	0vkd512aun	2k	1d3
+磐田富士見郵便局	0vkbw12aus	5d	1d3
+磐田小僧伽	0vjnb129nz	40	1d3
+磐田小売酒販組合	0vl7712bws	5i	1d3
+ファミリーマート磐田小立野	0vk76126y1	2k	1d3
+磐田屋そば店高塚支店	0vhdr11vzo	0	1cv
+磐田岡田郵便局	0vhsm129ha	5d	1d3
+ウエルシア 磐田岩井店	0vkuo12beo	54	1d3
+幸楽苑 磐田岩井店	0vkpp12b4m	n	1d3
+松屋 磐田岩井店	0vks912b6h	2y	1d3
+アイ・テック 磐田工場	0vftp12i3x	47	1cp
+スズキ磐田工場	0vlq212b4h	4b	1d3
+ブリヂストン 磐田工場	0vn5r128tx	47	1d3
+リサイクルクリーン 磐田工場	0vnz1129eh	3d	1d3
+高砂香料工業 磐田工場	0vjfa128dq	47	1d3
+マーゴビューティーエステ磐田市	0vk8n129fa	50	1d3
+東新町 (磐田市)	0vih212cf8	57	1d3
+磐田市iプラザ	0vjya1298r	4c	1d3
+磐田市で頭痛、肩こり、ゆがみ、不妊でお悩みなら、赤とんぼ整骨院	0vjie127re	4f	1d3
+浜松市・磐田市の不動産売買専門の「不動産のアクア」	0w5ai13e7z	3d	1db
+磐田市の中古車販売・買取り	0vjbz128wc	59	1d3
+磐田市の住宅リフォーム・修理なら	0vgs9128a5	3d	1d3
+磐田市バス 豊田町駅 バス停	0vj65126zy	31	1d3
+磐田市ふれあい	0vjyv128o2	57	1d3
+磐田市リフレU	0vgay12a1y	50	1d3
+磐田市中泉	0vj62129ir	21	1d3
+磐田市中泉 中泉歴史公園	0vkmq12bmm	3g	1d3
+磐田市交通公園	0vjvk129ot	4h	1d3
+磐田市兎山児童館	0vjhq12cg4	3h	1d3
+磐田市南公民館	0vhrn129aw	4c	1d3
+磐田市向笠	0vmlm12aoj	21	1d3
+リベーラ磐田市営駐車場	0vj8c129gd	5k	1d3
+磐田市埋蔵文化財センター	0vklq129fm	51	1d3
+磐田市 多文化交流センター「こんにちは!」	0vimh12c11	3h	1d3
+磐田市岩田交流センター	0vnvw127op	3h	1d3
+磐田市役所	0vjn2129fi	4c	1d3
+磐田市役所交流センター 田原交流センター	0vkmp12bmq	3h	1d3
+磐田市役所交流センター 青城交流センター	0vjqy1274y	4h	1d3
+磐田市役所公民館御厨公民館	0vj4f12c2p	4c	1d3
+磐田市役所公民館豊田西公民館	0vkz3126ph	4c	1d3
+磐田市役所子育て支援センターのびのび	0vj6z129ig	4c	1d3
+磐田市役所岩田小学校	0vnei127xb	43	1d3
+磐田市役所磐田兎山公園野球場	0vkel1292u	3g	1d3
+磐田市役所福田コミュニティセンター	0vfpq12bps	3h	1d3
+磐田市役所福田中学校	0vfnb12b70	3a	1d3
+磐田市役所福田健康福祉会館	0vg9x12a24	4c	1d3
+磐田市役所福田屋内スポーツセンター	0vhmz12brn	34	1d3
+磐田市役所 福田支所	0vgtt12bpr	4c	1d3
+磐田市役所 竜洋支所	0vgk2126pj	4c	1d3
+磐田市役所竜洋海洋センター	0vefs125u5	3g	1d3
+磐田市役所総合体育館	0vk90128yj	2s	1d3
+磐田市役所 西館	0vjoa129dn	4c	1d3
+磐田市役所 豊田農村環境改善センター	0vjqy1274y	4c	1d3
+磐田市急患センター	0vhwc129kn	2h	1d3
+磐田市新造形創造館	0vkps1277z	51	1d3
+磐田市旧見付学校	0vkdr129ur	51	1d3
+磐田市服部ピアノ教室	0vlbg1294g	4h	1d3
+磐田市民文化会館 かたりあ	0vkn5127bt	3h	1d3
+磐田市消防団豊岡方面隊第四分団	0vqp3128do	4r	1d3
+磐田市消防本部	0vjlt12a57	4r	1d3
+磐田市消防本部・消防署	0vjlk12a57	4r	1d3
+磐田市消防署	0vjlt12a57	4r	1d3
+磐田市消防署東部分遣所	0vlri12ba2	4r	1d3
+磐田市消防署福田分遣所	0vh5m12bu2	4r	1d3
+磐田市消防署竜洋分遣所	0vg8r1266r	4r	1d3
+磐田市消防署豊岡分遣所	0vs6c128zl	4r	1d3
+磐田市消防署豊田分遣所	0vkhz1279n	4r	1d3
+磐田市着物着付け加工販売 kimonoはじめ花くら	0vju7127v0	4a	1d3
+磐田市社会福祉協議会いわたボランティアセンター	0vjy812942	3o	1d3
+磐田市社会福祉協議会在宅介護支援センター	0vjlo129cg	3c	1d3
+磐田市福田支所	0vgtt12bpq	4c	1d3
+磐田市立ひまわり幼稚園	0vh5x12akt	49	1d3
+磐田市立中央図書館	0vkkk129d2	3p	1d3
+磐田市立 中泉こども園	0vjjq129d7	49	1d3
+磐田市立南部中学校	0vhiu1283b	3a	1d3
+磐田市立向陽中学校	0vnhu12ai4	3a	1d3
+杏林堂薬局 磐田市立病院前	0vnew129sp	54	1d3
+カフェコア 磐田市立病院店	0vnkq129u8	1a	1d3
+磐田市立神明中学校	0vjn212c8c	3a	1d3
+磐田市立福田こども園	0vgdi12b31	49	1d3
+磐田市立福田こども園	0vgzf12b96	49	1d3
+磐田市立福田図書館	0vgm012bjg	3p	1d3
+磐田市立福田小学校	0vi9c129bc	43	1d3
+磐田市立竜洋中学校	0vgo6126o1	3a	1d3
+磐田市立竜洋図書館	0vgxt126hy	3p	1d3
+磐田市立竜洋西小学校	0vgdx125j8	43	1d3
+磐田市立総合病院	0vnlj129u0	4v	1d3
+磐田市立総合病院併設助産施設	0vnjp129tr	3c	1d3
+磐田市立西小学校付属幼稚園	0vjih128z6	49	1d3
+磐田市立西貝交流センター グラウンド	0vj5512b38	2s	1d3
+磐田市立豊岡中学校	0vsir128dj	3a	1d3
+磐田市立豊岡図書館	0vr5112973	3p	1d3
+磐田市立豊田中学校	0vkxv127oe	3a	1d3
+磐田市立豊田北部小学校	0vlax127hl	43	1d3
+磐田市立豊田南中学校	0vjmw12764	3a	1d3
+磐田市立豊田南小学校	0vjv21277y	43	1d3
+磐田市立豊田図書館	0vkpi127c3	3p	1d3
+磐田市立豊田東小学校	0vllt128ge	43	1d3
+磐田市竜洋昆虫自然観察公園	0vfv1128ij	3g	1d3
+磐田市総合体育館	0vk98128yo	2s	1d3
+磐田市老人ホーム楽寿荘	0vk1i12are	3c	1d3
+磐田市興徳寺	0vjuy126u2	40	1d3
+磐田市西光寺	0vk68129h8	57	1d3
+磐田市豊岡体育館	0vri6127zo	2s	1d3
+磐田市豊岡支所	0vszn128qq	4c	1d3
+磐田市豊岡総合センター	0vrid12871	2r	1d3
+磐田市陸上競技場	0vkb11296z	2r	1d3
+磐田市香りの博物館	0vjgb126yx	51	1d3
+磐田市鮫島海岸	0vf201296a	4q	1d3
+ららぽーと磐田平面駐車場	0vm6s128o5	5k	1d3
+ココス 磐田弥藤太島店	0vk5x1279d	4h	1d3
+カトリック磐田教会	0vk0512999	4e	1d3
+磐田整体・けんこう堂	0vj64129k4	4f	1d3
+ファミリーマート 磐田新出店	0vilz12cku	2k	1d3
+スマートアグリカルチャー磐田 本社	0vlur128na	4b	1d3
+ローソン 磐田本郷店	0viwd1272c	2k	1d3
+磐田東中学校・高等学校	0vjwq12ahe	5m	1d3	磐田東中学校
+磐田東中学校・高等学校	0vjwq12ahe	5m	1d3
+磐田東大久保運動公園テニスコート	0vks512ay4	3g	1d3
+磐田東中学校・高等学校	0vjwq12ahe	5m	1d3	磐田東高校
+磐田東中学校・高等学校	0vjwq12ahe	5m	1d3	磐田東高等学校
+磐田温水プール	0vig7127r8	34	1d3
+磐田物産	0vjld128vj	5i	1d3
+磐田物産 大須賀工場	0vg9012mbv	4b	1cp
+ウエルシア 磐田白羽店	0vg84125r5	2y	1d3
+ウエルシア磐田白羽店 (調剤薬局)	0vg86125r5	54	1d3
+アドフィットネス 磐田福田店	0vgcy12bcm	2p	1d3
+コインランドリーデポ磐田福田店	0vguw12cc9	2i	1d3
+コスモス 磐田福田店	0vgog12br5	2y	1d3
+ジョイフル 磐田福田店	0vgcr12bkg	7	1d3
+ドラッグストアコスモス 磐田福田店	0vgp912bsp	2y	1d3
+Navi 磐田福田給油所	0vgej12bup	2e	1d3
+セブンイレブン 磐田福田西店	0vgdt12bi8	2k	1d3
+磐田税務署	0vjsu129je	4c	1d3
+磐田稗原グラウンド	0vjg712d0c	2s	1d3
+磐田聖マリア幼稚園	0vk161298k	49	1d3
+磐田脳神経外科病院	0vljq129y3	4v	1d3
+磐田若葉乗馬クラブ	0vlgw12a6n	2s	1d3
+磐田荘	0vi3d12069	37	1cv
+ライフデリ 磐田袋井店	0vjr5129xb	1o	1d3
+ライフデリ 磐田袋井店	0vjr5129xb	2u	1d3
+NTN 磐田製作所	0vjcc12ahp	3b	1d3
+NTN磐田製作所	0vjnr12bmg	47	1d3
+磐田西幼稚園	0vjj7128yx	49	1d3
+セブンイレブン磐田西貝塚店	0vkl612bin	2k	1d3
+スズキアリーナ磐田見付	0vk7c12a84	59	1d3
+Ja 磐田見付どっさり市	0vkhz129g3	48	1d3
+あかのれん磐田見付店	0vl4i129y1	55	1d3
+かつさと 磐田見付店	0vk9t12agc	7	1d3
+マックスバリュ 磐田見付店	0vkd4129pj	2u	1d3
+和食さと磐田見付店	0vl3q129xh	7	1d3
+磐田見付郵便局	0vkbl12a0g	5d	1d3
+藤接骨院 磐田見付院	0vlfd12b9p	4f	1d3
+磐田警察署	0vk8i128va	58	1d3
+磐田警察署三川駐在所	0vpu712bif	58	1d6
+磐田警察署十束駐在所	0vhah12680	58	1d3
+磐田警察署千手堂駐在所	0vhsv128ls	58	1d3
+磐田警察署 向陽交番	0vnep12ah4	58	1d3
+磐田警察署富岡駐在所	0vmcb1280u	58	1d3
+磐田警察署山梨交番	0vp5m12dnh	58	1d6
+磐田警察署御厨駅前交番	0vjlz12c1q	58	1d3
+磐田警察署御厨駐在所	0vjei12c0s	58	1d3
+磐田警察署浅羽交番	0vivz12fl5	58	1d6
+磐田警察署 磐田駅前交番	0vj3m129c1	58	1d3
+磐田警察署福田交番	0vgm112cfr	58	1d3
+磐田警察署竜洋交番	0vg4z126cp	58	1d3
+磐田警察署袋井交番	0vls412eyy	58	1d6
+磐田警察署西貝駐在所	0vix712b42	58	1d3
+磐田警察署豊田交番	0vkjg1279n	58	1d3
+磐田警察署長野駐在所	0vh0x127u9	58	1d3
+カインズモール 磐田豊岡	0vqpx1285y	2o	1d3
+ベイシアフードセンター磐田豊岡店	0vqpl1287i	5i	1d3
+ウエルシア磐田豊岡駅前店	0vsu7128mw	2y	1d3
+au Style 磐田豊田	0vk1u1273i	3y	1d3
+イエローハット磐田豊田店	0vk4t127ev	4a	1d3
+コインランドリーボーテ磐田豊田店	0vjot1272e	2i	1d3
+ジョイフル 磐田豊田店	0vjmm12825	1o	1d3
+セブンイレブン 磐田豊田店	0vlj71288t	2k	1d3
+浜松日産自動車 磐田豊田店	0vjo21281b	59	1d3
+ゲオ磐田豊田店レンタル館	0vjo91272j	4k	1d3
+磐田農業高校	0vjg7129lt	5m	1d3
+磐田郵便局	0vjw0129jl	5d	1d3
+コトブキハヤマ 磐田配送センター	0vnf1127f2	3d	1d3
+磐田鉄工センター協組	0vhui12940	3d	1d3
+東洋整体 磐田院	0vjgd128py	4f	1d3
+丸益産業 磐田集荷場	0vo6x12a37	5i	1d3
+磐田電工 秋田工場	15sqe1715w	47	162
+磐田青果市場	0vk5f128ub	3v	1d3
+磐田駅バスターミナル 磐田駅前総合案内所	0vj31129ga	3b	1d3
+磐田駅前	0vj4w129f2	5k	1d3
+にぱち 磐田駅前店	0vj4l129eq	1j	1d3
+ガッツレンタカー磐田駅前店	0viuy129sw	39	1d3
+九州魂 磐田駅前店	0vj68129gy	1j	1d3
+酒夢来 磐田駅前店	0vj4o129f5	1j	1d3
+チケパ 磐田駅前第6	0viyx129rs	5k	1d3
+タイムズ磐田駅南口	0vj06129hf	5k	1d3
+磐田駅南口バスターミナル	0vj0t129hf	3b	1d3
+磐田駅南口駐車場(金重渡辺商店)	0vj03129jo	5k	1d3
+TOKAIモバイルショップ磐田駅南店	0vir0129bi	3y	1d3
+コスモス 磐田駅東店	0vj23129jt	2y	1d3
+ドラッグストアコスモス 磐田駅東店	0vj29129mt	2y	1d3
+ローソン 磐田駒場店	0vfw31269r	2k	1d3
+ローソン 磐田駒場店	0vhij125ob	2k	1d3
+磐田麺屋さすけ	0vhzr12al7	n	1d3
+磐石そば店	0w19513f2a	0	1dc
+磐石ローヤルゼリー	0rezb0n153	3d	yp
+磐石別神社	16ghe171ya	40	164
+磐石温泉 磐石山荘	1bfrl17nlu	4s	4f
+磐石岳	1bfu117mh1	45	4f
+磐石橋	0wfqq14oq2	57	1ca
+磐神社	14t85194ga	40	nq
+磐窟渓	0vn140stsy	57	nf
+磐窟渓ダイヤモンドケイブ	0vph20t6t3	57	nf
+ナビ 磐船	0vo0c0xmac	37	dx
+酒見神社の磐船	0wtse0zzwx	4e	r0
+磐船口	0vmsq0xmnu	3b	dx
+磐船合同医療ビル	0vo8i0xm81	2h	dx
+磐船 囲碁・将棋 クラブ	0vo0s0xma0	4b	dx
+磐船宮	0y22b0ylr4	40	11u
+名勝 磐船峡	0vm940xmpo	3m	dx
+磐船明神社	0vlxp0xmwv	3m	dx
+磐船神社	0vly70xmwt	4e	dx
+磐船神社	0wmnc0s50d	40	oh
+磐船神社	0zbfn1851v	40	17w
+磐船神社前	0vlsz0xn08	3b	dx
+市指定史跡 磐船祭祭祀遺跡復元記念	0y1td167mv	3m	bm
+磐船稲荷大明神	0ve310x945	4e	ex
+磐船稲荷大明神	0vft30x9ob	40	eh
+磐船阪神薬局	0vo8j0xm7r	54	dx
+磐船駅北1号公園	0vo9g0xm4p	3g	dx
+磐船駅北2号公園	0voa30xmem	3g	dx
+磐裂根裂神社	0z5e016i7h	40	vo
+磐裂根裂神社	0zd3d16i5j	40	vr
+磐裂根裂神社(亀和田町)	0zbpa16c00	40	wa
+磐裂神社	0zcqw16grg	40	vr
+磐裂神社	0zn3415n6o	4e	vw
+磐裂神社	0zt9p168e1	40	vw
+磐裂神社	0zwlg1601x	3m	vw
+郡山総合車両センター	119hs17otn	3d	15f	磐越東線営業所
+郡山総合車両センター	119hs17otn	3d	15f	磐越東線営業所郡山車両派出所
+磐越自動車道道 上り 西会津 パーキング	11o9r1648c	5k	15d
+磐越自動車道 阿賀野川サービスエリア上り	120oz15eo3	2k	tt
+磐越自動車道阿賀野川サービスエリア下り	120mn15eax	5k	tt
+磐越西線一ノ戸川鉄橋	11t5716e42	3b	14e
+磐越西線 大工川橋梁	11l2p16p2s	4m	147
+磐越西線日橋川橋梁	11ngj16reo	4m	147
+磐越西線早出川橋梁	1205b155og	4m	sx
+磐越西線 田付川橋梁	11t1e16lmo	4m	14e
+磐越西線 藤田川橋梁	11erk17lkj	4m	15f
+磐越西線 逢瀬川橋梁	11azz17par	4m	15f
+磐越道 上り 五百川Pa	11h5o17k62	5k	15f
+磐越道 上り 五百川Pa	11h9317jn4	5k	15f
+磐長姫神社	0vm8s0wzd8	40	2v
+福島県立磐城高等学校	10klo18r3f	5m	13y	磐高
+磐高入口	10kdc18r44	31	13y
+磔台	0xf3016avu	57	u8
+磔川原	0z068146m6	57	16n
+ライブハウス磔磔	0w5hm0xsem	3i	11
+磔磔	0r2i20p1yj	7	ia
+磔磔	0w5hv0xsfd	3i	11
+寺号標(磧運寺)	0xr9s16d0d	40	ve
+磨Detailing	0vz6q0vsnw	59	2n
+磨々矢	0pj5x0ohea	7	i7
+魚男 磨き	0xfah15gtk	7	116
+京都癒し磨きスペシャリティサロン My nana	0w5rz0xry9	50	12
+磨きのプロ職人集団 小林研業	11zde14lu1	4b	te
+磨きの町のラーメン屋味我駆	11w3m14gme	n	tk
+だる磨きらら亭	0w81s10qdt	3	sq
+磨き処 jin	0z6m915dmo	4a	16u
+Migaki-磨き屋-	0uzd30qlot	59	pb
+ガレージ磨き屋	0spil0mtyl	59	12y
+磨き屋Progressive	0x1f215p28	59	11a
+車の磨き屋さん	0djp00gom6	59	x3
+磨き屋ヴァイス	0u3770ort3	59	jo
+磨き屋一番館	11txk14hwl	3d	tk
+磨き屋本舗	0ve7q0tu0y	3x	mv
+車の磨き屋 閻魔	11z0i14j9j	59	tk
+磨き工房A・S・Eファクトリー	0t42c0t6jr	4c	1eo
+だる磨らーめん	0w5sv10j1c	n	sd
+磨ゐ土	0xo2y169rm	1o	um
+RYO磨亭	0xzm516h9m	7	d4
+RYO磨亭	0xzr416g94	7	d9
+だる磨亭	0xk8k16zkm	5e	9a
+和牛割烹 磨匠ながやま 赤坂	0xlej16ay6	c	v3
+串揚げ 磨呂	0xxcy1676e	7	d6
+海鮮処 磨呂	0ysw50ykgt	5j	11l
+磨呂の館	0vwux0w7ec	7	2m
+磨呂舎鈴川店	135p017n1g	7	k1
+磨呑汝	0xk6v1680d	1o	v2
+磨味坊	0xz7z15r96	12	bq
+手打ちそば 磨墨(するすみ)	0xt3e16b6a	0	vj
+磨墨塚	0xend16994	3m	ue
+磨墨塚(スルスミ-ヅカ)	0wwrl10bwz	57	sa
+磨墨塚史跡公園	0wwrd10bxj	3g	sa
+磨墨庵	0xylc10hx2	7	mg
+磨季	0suhg0qmlp	5e	qj
+カービューティープロ磨屋	0rrqv0ph0j	59	dh
+磨屋	0v5ur0zq8r	59	2
+磨屋工房	0x6uf15yzp	59	10t
+ゲストハウス磨屋町	0vg0a0tufg	1y	mv
+磨屋町カド	0vfh00tui7	10	mv
+磨屋町キッチン Paco	0vfdk0tufe	w	mv
+あなぶき磨屋町ビル	0uqve0u3xu	4b	1dt
+合田不動産 磨屋町ビル	0uqw70u3xz	4b	1dt
+タイムズ磨屋町第5	0vfh30tuit	5k	mv
+磨屋町薬局	0uqui0u42v	54	1dt
+磨屋町谷田商店	0vfh80tui1	1o	mv
+磨屋町酒場炉端 コニ式	0vfgj0tues	1j	mv
+磨崖クルス	0ryx20p1yy	57	du
+太山寺 磨崖不動明王	0vi0i0wavy	40	3e
+小松の磨崖不動明王	0som80nbc4	40	do
+押井の磨崖仏	0wknx119h6	57	sq
+江無田の磨崖仏	0s4pi0p9n4	57	du
+波打薬師 磨崖仏	13is218x2s	57	hi
+磨崖仏	0uuyf0xa88	3e	e1
+磨崖仏	0vx450v74a	40	2d
+磨崖仏	0wt2x161k2	3e	110
+磨崖仏	0ydqo14mhm	3e	d1
+長厳寺 磨崖仏	0yrmh14jjx	57	170
+関の磨崖仏	0z8v3157lo	57	16u
+高岩の磨崖仏	0twvc0yano	57	m
+高縄の磨崖仏	0z8f9157ul	3e	16u
+鮭立の磨崖仏	117uh15ock	40	15g
+鮭立の磨崖仏	118gi15orb	57	15g
+佐貫観音 磨崖仏 国指定史跡	0zwel16fqe	40	vw
+一願不動 磨崖仏(岩船寺 奥院不動)	0vjqw0y1m6	40	1m
+鷹取山の磨崖仏(正)	0wt2x161k5	57	110
+御手水観音の磨崖仏群	0rmuj0lkw1	4e	18y
+磨崖名号碑(伝一遍上人名号碑)	0tn3e0xrve	57	b7
+磨崖碑	0urqp0y4td	57	gf
+磨把炉	0x6ls14ap5	1k	kw
+食堂 磨泉城	0x0t50v6mm	8	3o
+ヘアサロン磨法の手	0w0bo0zm6j	50	6
+磨洞温泉湯処森乃泉	0vi3k0zbui	50	l
+磨理ビューティーサロン	0uhxq0r2ce	50	p0
+磨田自転車	0vfp90xaq2	52	el
+磨石山	0wsap0rtle	45	ou
+磨研-Detailing Product	11u9q16ml2	59	14e
+磨臼山	0uh3k0tk3y	45	1di
+だる磨西八王子店	0xiyd15bwh	1k	u3
+だる磨西八王子店	0xkum15eic	1k	u3
+磨里書房南店	0wgd41081o	4k	rh
+磨針峠望湖堂 道標	0wrxp0ywm4	57	xj
+磯LABO	0t3zu0mafi	n	136
+磯premium 磯	0yngb16bah	59	17j
+磯々亭	18mw318h8l	7	1c5
+磯あそび 木更津本店	0wy9316q9v	7	9s
+磯あぶり	0zsfn10vyk	7	iv
+磯あられ	0yyqj1838p	5i	17p
+磯イチゴ園	0z2iv17fiv	57	185
+磯おろし戸隠そば草薙店	0w4wd13i68	0	1dc
+居酒屋 磯かつ	0sudy0p3i8	1j	dj
+磯かつ	0sncq0kgxd	1b	18r
+磯ぎよしひだり	0t54i0mb0g	7	138
+磯ぎよし 天神店	0t4sa0ma1d	4	136
+磯ぎよし 薬院店	0t3pr0mah2	4	136
+磯ぎんちゃく	0whxm10en0	7	r9
+磯くら	0ud020ojzf	4	jf
+磯くら	0xbtt15vq9	4	10y
+磯くわはら館	0owcu0mo01	7	1gd
+磯ヶ沢	13fxd18ovq	31	he
+タイヤサービス磯ヶ谷	0xa05165re	59	10z
+Aml磯ケ谷ゴルフクラブ	0x4mg176gd	2l	9m
+磯ケ谷写真館	10nfe134ak	3y	sw
+磯ケ谷病院	0x4br176t4	4v	9m
+磯ケ谷養鶏園	1063l16qcx	4a	w5
+すしの磯げん	0xp7416y2e	3	a6
+磯げん	18je819gwb	1o	1bt
+磯・コパカバーナ海岸	0ow8o0mo08	4q	1gd
+磯ごや	0wbja14fn3	7	1cu
+磯しぎ	0pjbw0ohbo	1k	i7
+磯しぎ	0wvpf15rcm	1k	11d
+磯しげ	0sni10kh22	7	18r
+磯しん	0xr8y15qca	18	uu
+磯じま	18myl18h9l	1k	1c5
+磯じまん	0abe50bbk7	3	wy
+磯じまん	0xmrr16d6q	7	u6
+磯じまん	0xqyz16jyz	7	vf
+磯じまん 本社	0vjdf0xa9m	47	ew
+磯じゅう	18mlb18gzy	7	1c5
+磯じん	0yzf617uhb	7	17y
+磯すき亭市	0yvg513lzq	7	199
+磯すし	0vpqu0wx1t	5j	2t
+磯ずし	0sxyw0tqa3	3	1e9
+磯ずし	0vmhr122oa	3	1cv
+磯タイヤ	0xhj5162gn	59	tz
+海鮮寿司 磯っこ	0wz67161wi	5j	10s
+磯っこ	0wz8f161va	3	10s
+磯っこ商店	0t4ht0mcd2	5e	138
+磯っぺ	0wtnx15fm5	7	10e
+磯っぺ里	0vng90vsvz	1k	2l
+磯っ子	0t6ev0mg2d	7	13k
+磯っ子	0tr1x0yfcq	7	m
+磯っ子	0triu0yht6	7	m
+磯っ子	0uqit0ro5a	7	pp
+磯っ子	0vgez0x641	1k	et
+磯っ子	0vupq0xm4h	7	fb
+磯っ子	17ygx1a2fp	1k	1bh
+磯っ子 志摩の喰い処	0upo8102e5	7	e
+磯っ子食堂	19d6l18qit	8	1b8
+磯つつじ公園	0v4by0zspg	3g	2
+磯で楽	0vnyb122c2	7	1cv
+ながしま磯とり料理	0xr6m15qnv	7	uu
+磯どり	0rtym0mcvu	1k	z4
+磯な	0rf4x0n069	7	yp
+磯なぎ荘	0xmwz18atx	1s	9r
+磯のお台所ふらり テラッセ納屋橋店	0wibc107es	7	r7
+磯のがき大将ももたろう	0xpfu188q2	3	9r
+磯のがってん寿司	0vgm90wjoa	3	36
+磯のがってん寿司	0w9ia10bnp	5j	rj
+磯のがってん寿司	0w9l510bmi	3	rj
+磯のがってん寿司	0xu2215qm4	3	ch
+磯のがってん寿司 イオンモール四條畷店	0vlw30xi2b	3	e2
+磯のがってん寿司 岩槻店	0y823167pj	3	bj
+磯のがってん寿司東武練馬店	0xspp16544	3	vc
+磯のがってん寿司 柏増尾台店	0xwz516soq	3	9w
+磯のがってん寿司 流山青田店	0y2s416p5z	3	9z
+磯のがってん寿司 神戸ハーバーランド店	0vgpg0wjmt	3	36
+磯のがってん寿司神戸垂水小束山店	0vfkg0waa9	3	39
+磯のがってん寿司神戸菊水店	0vgue0whdw	3	37
+磯のがってん寿司 船橋夏見台店	0xp6316ujh	5j	a6
+磯のがってん寿司 野田店	0y6mw16lqt	3	ab
+磯のれん 海銭亭	1dllx19d1u	3	5i
+磯の力錦通店	0w5su0xs7o	4	12
+四国中央市 磯の匠	0tyyi0t1iw	1o	ql
+磯の匠	0tz0j0t0qm	1o	ql
+磯の匠	0up570tohq	7	1dk
+磯の味処 いそべ	0wiag17l13	4	94
+磯の味 黒之瀬戸	0pxof0lt5g	7	1gb
+磯の味黒進	0qn0k0oywn	7	ie
+磯の坊お食事処	0uwwe0rb2f	8	pj
+磯の坊本店	0uv2c0qqzf	7	pd
+磯の宝海苔本舗	0vhra0x8ru	5i	ee
+寒沢	0ytqc16b9e	31	vu	磯の宮
+磯の家	0peed0lvwc	1s	1g7
+磯の家	0rxwc0me5w	7	12k
+磯の家	0u0rp0nfob	7	j9
+磯の家	0valc0ti7d	7	mo
+磯の家	0vgha0x750	4	et
+磯の家	12ned133k0	7	sy
+磯の宿	0vypz16prk	1v	9c
+磯の宿 そとぼう	0wba8172iy	3z	ak
+磯の宿まきた	0w9k614vc9	3b	1d1
+磯の宿峯松	0w37i148y1	1s	1cu
+活魚料理民宿 磯の屋	0t4k90lnxd	1x	13l
+磯の屋	0xil80vc2d	1v	3o
+糸島 磯の屋	0t4ka0lnxl	7	13l
+芥屋の磯の屋	0t29s0luyn	1o	13l
+芥屋の磯の屋	0t2dn0ls0v	1o	13l
+磯の屋 はなれ	0t4mg0lnx6	7	13l
+磯の川	0tuu50rcpq	31	qs
+マリンパーク磯の浦	0uk9y0wcqv	4a	au
+ROYALSURF・磯の浦サーフィンスクール事務局	0uk9x0wcqj	3h	au
+オーシャン磯ノ浦マリーナ	0uk760wd2x	59	au
+磯の浦 中梅駐車場	0ukcb0wcke	5k	au
+磯の浦海水浴場	0uk9e0wcpj	4q	au
+磯の浦自治会館	0ukcs0wcvp	4c	au
+磯ノ浦駅前ゲストハウス 月と空moon and sky	0ukbo0wcpv	1y	au
+磯ノ海	0vc500xafh	7	ek
+磯の湯	18m4w17uav	4s	1be
+磯の湯温泉	18m3v17tsk	50	1be
+磯の茶屋	0t2gl0t0qo	1c	1eo
+磯の蔵	11aiy17oko	1k	15f
+磯の音氷見っ子	106dg10em5	1v	iz
+山和荘 磯ノ香	0xmtv0w7sf	4h	x
+磯の香	0vgvm11rov	5e	1cv
+磯の香	0vzdb149ie	1v	1ce
+磯の香	0wi3q140cb	1v	1cj
+磯の香り	0u7r80ofcy	7	jf
+磯の香り本舗 小野徳	14ic01a9cs	3d	ht
+磯の香公園	0u0sw0ohxa	3g	jf
+磯はな	0xhf21683u	3	v7
+磯はな	0xntq16cnb	3	ul
+磯はな	1bybi191ei	1b	5e
+磯はなび	101am10in7	1v	j4
+みなとの磯はる食堂	0wbub14f3m	8	1cu
+博多旬工房 磯はん	0t1qn0ma9h	4h	137
+磯はん	0t1qp0ma9o	5j	137
+磯はん	0xl5o16fep	7	v0
+磯はん	0xnna160gr	3	ur
+磯ビル	0xhnr169lq	4b	u8
+磯ビーチハウス	0ow800mnz2	4b	1gd
+テクノパーキング 磯ビーチパーキング	0ow820mny6	5k	1gd
+磯ふじ	0x5ir15k1z	7	111
+磯べえ	0u7lb0ofdn	1k	jf
+磯べゑ 上野店2号店	0xo5o16dwq	5e	u7
+磯ペットクリニック	0xuzo16e6b	3k	vj
+磯みね	0vjyn0xf0j	1o	ft
+磯むかし	0w6tc0xo5j	1k	16
+ぎんざ磯むら	0xl5m16d2e	7	u0
+ぎんざ磯むら 本店	0xl5h16d9x	7	u0
+ぎんざ磯むら横浜関内店	0x3z4162zo	7	10i
+ぎんざ磯むら 藤沢店	0wvca15rkl	7	11d
+ぎんざ磯むら 関内駅前店	0x3r91634h	7	10i
+漁茶屋 磯め	0zqmy0zv0w	4	zl
+磯もみじ	0usfn0qefl	7	pi
+磯や	0p1760ojfu	7	id
+磯や	0qey60lf7o	1s	yc
+磯や	0wtdi15e69	5j	103
+磯や	0xvy816ciz	7	vj
+磯や	0y84g169wt	1o	ck
+磯や	179ty1ansh	1k	ni
+磯やき亭	1i3ma19hxv	5j	4k
+磯やき亭	1i82r193vx	1o	7p
+磯や錦店	0wio6108eo	o	r5
+磯よし	0vso90x5ui	5j	fl
+磯よし	0z2wa17ykx	7	17y
+磯よし	15lj91b2fm	8	no
+磯よし	1689w19au6	7	o0
+磯らぎ	0t4ni0mc0d	7	138
+磯ラーメン 三陸亭	15fq21a5xn	n	o7
+カラオケスナック 磯ん子	0x00y161hh	1l	10s
+すしの磯一	0xxx416rul	3	9w
+活魚料理 磯一	0xr3j169j7	4	uv
+磯一	0vgpg14o82	3	1cb
+磯一	0vkus0x7qq	7	ep
+磯一	0xlej16d7l	7	u0
+磯一	0xol016fcq	7	u7
+磯一商店	0uk760zzji	5i	e
+居魚家 磯一市場	0vlhn0x7o9	4	ep
+磯万	0pgj00npp6	3	im
+磯萬	0t0yj0p5ux	7	dj
+磯上チャンスセンター	0v1ra0wzry	2j	f5
+磯上のヤマザクラ	10b7e17al1	45	w7
+磯上モータープール	0vhm10wkk3	5k	36
+磯上体育館	0vhn60wksc	4b	36
+磯上公園	0vhlv0wkrx	3g	36
+磯上公園	0vkts0wte9	3g	3i
+磯上公園前	0vhlz0wkuk	31	36
+磯上公園前バス停	0vhm80wkuf	31	36
+磯上公園北	0vho10wkrp	5k	36
+磯上公園球技場	0vhm00wksh	2r	36
+磯上商事	10e6t18qhq	4a	13y
+磯上市営住宅	0vhk30wkpi	2n	36
+磯上橋	0vhs10wl56	4m	36
+磯上通2丁目	0vhs30wl14	5k	36
+タイムズ 磯上通第5	0vhqz0wl0w	5k	36
+磯並社	0y9pt12uip	40	1am
+すしの磯丸	0w5os14wgf	3	1cc
+すしの磯丸	0wdak14w1s	3	1d1
+漁師めし 磯丸	17zg71a36i	4	1bh
+磯丸	0xmbc16edj	4	u0
+磯丸 仲見世店	0wdav14w1k	3	1d1
+すしの磯丸伊東店	0wda214wgd	3	1d1
+磯丸 伊東店	0w4a314xbh	2o	1cc
+ビストロ磯丸会館	0zoa212zax	11	1at
+磯丸水産	0ou9m0mmgo	4	1gd
+磯丸水産	0uuje0qpqh	1j	p7
+磯丸水産	0vfte0x819	5e	eb
+磯丸水産	0wusp15gz8	5e	10e
+磯丸水産	0x0y515zyo	7	10q
+磯丸水産	0x586161vn	5e	10v
+磯丸水産	0xbc315of8	5e	v6
+磯丸水産	0xe6315ion	4	114
+磯丸水産	0xg9n174fy	1j	96
+磯丸水産	0xhtl169tw	1j	u8
+磯丸水産	0xizq1610g	5e	tz
+磯丸水産	0xjaa168pw	4	v2
+磯丸水産	0xkem167wl	5j	v2
+磯丸水産	0xl1q15q8p	4	uj
+磯丸水産	0xllg16awu	4	v3
+磯丸水産	0xlwo16722	1j	v2
+磯丸水産	0xmjo167ud	5e	um
+磯丸水産	0xmun168as	5j	um
+磯丸水産	0xn01167xg	5j	um
+磯丸水産	0xn9j16gw3	5j	ub
+磯丸水産	0xndx15m0u	4	vb
+磯丸水産	0xo3f16ds7	5j	u7
+磯丸水産	0xoc216l3q	7	uz
+磯丸水産	0xode16f9m	5j	u7
+磯丸水産	0xtg417jii	7	9p
+磯丸水産	0y3b21621c	5e	bi
+磯丸水産	0y3zy15rbk	5e	cd
+秋葉原 磯丸水産	0xn8f16dnu	4	u6
+磯丸水産 なんばセンター街店	0vfo30x848	1j	eb
+磯丸水産 なんば南海通り店	0vfl70x88y	4	eb
+磯丸水産 なんば御堂筋店	0vfu10x89h	4	eb
+磯丸水産 ひばりヶ丘北口店	0xrhe15w2z	7	vg
+磯丸水産 プリンセス大通り店	0wi7q108d8	4	r5
+磯丸水産一番町店	135ae18qel	7	h7
+磯丸水産三宮生田ロード店	0vhp30wk6r	1k	36
+磯丸水産三宮駅前店	0vhrh0wka9	7	36
+磯丸水産 三条河原町店	0w62x0xssi	4	12
+磯丸水産三軒茶屋店	0xiyf165v0	3	tz
+磯丸水産上石神井南口店	0xpfr15zno	7	vc
+磯丸水産上通店	0rfxc0myfv	1j	yp
+磯丸水産上野店	0xo7c16dwe	4	u7
+磯丸水産 下北沢南口通り店	0xkds165k7	7	tz
+磯丸水産両国西口店	0xn3h16f7p	1k	ub
+磯丸水産中洲国体道路店	0t4ot0mb28	4	138
+磯丸水産中洲川端店	0t4xv0mazj	4	138
+磯丸水産亀有北口中通り店	0xsl116jdp	7	vf
+磯丸水産二子玉川店	0xgo7162cu	7	tz
+磯丸水産 京急川崎店	0xael1683r	4	10a
+磯丸水産京急鶴見店	0x8ks166ic	4	10z
+磯丸水産京橋店	0vi4j0xamv	1j	ew
+磯丸水産今池店	0wiev10b03	1j	r9
+磯丸水産 仙台名掛丁店	1354t18r4y	4	h7
+磯丸水産代々木店	0xm2816890	4	v2
+磯丸水産伊勢佐木町店	0x3o5162tf	4	10i
+磯丸水産伏見店	0wid7107rd	4	r5
+磯丸水産保谷南口店	0xr3315xrx	4	vc
+磯丸水産元住吉オズ通り店	0xcz7164mx	7	107
+磯丸水産八王子店	0xk6z15g47	7	u3
+磯丸水産六本木店	0xki316aox	4	v3
+磯丸水産北千住西口駅前店	0xr8916g3z	4	vj
+磯丸水産北心斎橋店	0vghj0x83t	1o	eb
+磯丸水産 十三西口駅前店	0vjsd0x6lu	4	ep
+磯丸水産 十条銀座商店街店	0xs61169pq	4	u5
+磯丸水産千日前店	0vfqz0x88o	1k	eb
+磯丸水産千葉中央公園前店	0xggh174k9	7	96
+磯丸水産 千葉駅前店	0xgkd1747y	1o	96
+磯丸水産吉祥寺南口店	0xnmj15yok	7	uy
+磯丸水産吉祥寺駅北口店	0xnpu15ypi	4	uy
+磯丸水産名駅三丁目店	0wip6106wl	1k	r7
+磯丸水産名駅柳橋店	0wih91073b	4	r7
+磯丸水産堺東駅前店	0v8n10x6pq	7	e6
+磯丸水産大久保駅前店	0xniy167v0	4	um
+磯丸水産大名店	0t4do0ma2l	4	136
+磯丸水産大和店	0x5me15ppc	7	102
+磯丸水産大塚北口店	0xpyf16a6n	1k	vi
+磯丸水産大宮すずらん通り店	0y3du162bi	1k	bi
+磯丸水産大宮南銀座通り店	0y383162bo	1k	bi
+磯丸水産大森東口店	0xeqy16a9q	4	ue
+磯丸水産 大船店	0wwr215v5d	1j	11f
+磯丸水産 大阪駅前第2ビル店	0vi610x7to	4	ee
+磯丸水産 天満駅前店	0viof0x8uk	4	ee
+磯丸水産 天王寺北口店	0ve8o0x93h	1j	eh
+磯丸水産姫路みゆき通り店	0vs5k0vhku	4	2r
+磯丸水産小倉魚町店	0trdh0nbkn	1k	128
+磯丸水産尼崎中央商店街店	0vjtn0x1ao	7	2v
+磯丸水産 山形駅前店	133ze17kks	1j	k1
+磯丸水産川口店	0xved169mk	7	cb
+磯丸水産川崎たちばな通り店	0xaak1686e	1k	10a
+磯丸水産川崎駅前店	0xa9s167xx	1k	10a
+磯丸水産巣鴨北口店	0xq2916b0c	1k	vi
+磯丸水産平井南口店	0xnw816j5g	7	uz
+磯丸水産 戸越銀座店	0xgw8169bf	5e	u8
+磯丸水産所沢店	0xu8e15qg2	4	ch
+磯丸水産新小岩ルミエール店	0xoka16kfe	7	vf
+磯丸水産新市街店	0rfld0my1n	4	yp
+磯丸水産新所沢東口駅前店	0xvon15pah	7	ch
+磯丸水産新橋烏森通り店	0xku216cdi	7	v3
+磯丸水産春日部西口店	0y8zv16c1k	7	ck
+磯丸水産有楽町日比谷店	0xlba16cp1	7	u6
+磯丸水産本厚木北口店	0x3f715i76	1k	100
+磯丸水産本厚木店	0x39615i4k	4	100
+磯丸水産 札幌狸小路店	1df2m19rkv	1j	6a
+磯丸水産 東久留米北口駅前店	0xrnq15v6j	4	us
+磯丸水産東久留米北口駅前店	0xs5d15v7r	7	us
+磯丸水産東大和市駅前店	0xq2i15nmm	4	ut
+磯丸水産 東新宿店	0xnhq168lw	4	um
+磯丸水産東武川越店	0y3nq15r9c	4	cd
+磯丸水産 松戸西口店	0xu1i16nig	1j	9v
+磯丸水産松戸西口駅前店	0xtx116ngr	7	9v
+磯丸水産柏東口店	0xzrn16szg	7	9w
+磯丸水産 栄女子大店	0wifo108xg	1j	r5
+磯丸水産桃谷商店街店	0vezn0xa7a	4	eh
+磯丸水産桜木町駅前店	0x43g162p3	4	10i
+磯丸水産 梅田お初天神前店	0vi8b0x81b	4	ee
+磯丸水産横浜西口南幸店	0x57t161nq	1k	10v
+磯丸水産横浜鶴屋町店	0x5ik1623t	4	10t
+磯丸水産横須賀中央駅前店	0wqxe165rg	4	110
+磯丸水産歌舞伎町東通り店	0xmxu168ac	4	um
+磯丸水産武蔵境すきっぷ通り店	0xnmg15w1p	1o	uy
+磯丸水産武蔵小杉南口店	0xdq6164ui	7	107
+磯丸水産 池袋サンシャイン通り店	0xpps169ai	4	vi
+磯丸水産池袋芸術劇場前店	0xpqs168n0	3i	vi
+磯丸水産池袋西口店	0xpyn168vo	4	vi
+磯丸水産 沼津南口店	0wd7z14f3v	1j	1cu
+磯丸水産 浅草橋駅前店	0xopi16egs	7	u7
+磯丸水産浅草橋駅前店	0xn9k16epz	4	u7
+磯丸水産浅草観音通り店	0xoay16fkc	4	u7
+磯丸水産浜松有楽街店	0viqy12028	3	1cv
+磯丸水産 浦和西口店	0xzqs164k1	1k	bl
+磯丸水産渋谷マークシティ横店	0xk68167zn	4	v2
+磯丸水産 渋谷新南口店	0xk1e168et	4	v2
+磯丸水産溝の口駅前店	0xfoq161d3	1j	10c
+磯丸水産町田	0xbgy15oik	1k	v6
+磯丸水産相模大野店	0xaj115nnk	7	115
+磯丸水産 祐天寺駅前店	0xil8167e3	1j	v7
+磯丸水産神田北口店	0xmsq16di5	4	u6
+磯丸水産 秋葉原店	0xn7v16dnx	5e	u6
+磯丸水産立石店	0xqdf16jla	7	vf
+磯丸水産綱島西口店	0xauk162wl	7	10p
+磯丸水産 聖蹟桜ヶ丘東口駅前店	0xjn615onb	4	uc
+磯丸水産 自由が丘しらかば通り店	0xgae165jx	4	v7
+磯丸水産蒲田東口店	0xcv3169e4	7	ue
+磯丸水産蒲田西口店	0xcrf1694s	1o	ue
+磯丸水産藤沢南口本通り店	0wvez15rsh	1k	11d
+磯丸水産 西新宿1丁目3号店	0xmjz167x9	1k	um
+磯丸水産西船橋店	0xo3g16s18	4	a6
+磯丸水産西鉄久留米店	0sj910mjxm	7	124
+磯丸水産赤羽南口店	0xtdi169ri	4	u5
+磯丸水産 越谷ツインシティ店	0y1zs16era	1j	d9
+磯丸水産追浜駅前店	0wtrd162aq	7	110
+磯丸水産道頓堀店	0vftw0x88g	4	eb
+磯丸水産郡山駅前店	11ag717p2e	3	15f
+磯丸水産金山店	0wgk41089v	4	r5
+磯丸水産錦店	0wikn1089r	1k	r5
+磯丸水産錦糸町	0xmhs16hyh	1k	v0
+磯丸水産錦糸町店	0xn0q16gsm	1k	ub
+磯丸水産 長野駅前店	0zoa212zac	1k	1at
+磯丸水産門前仲町店	0xl7h16fj0	4	v0
+磯丸水産 静岡紺屋町店	0w3bk13en5	4	1db
+磯丸水産食堂	0w2py10lyu	8	ro
+磯丸水産食堂	0wzo115i6a	8	10e
+磯丸水産食堂	0x4gi163be	8	10i
+磯丸水産食堂	0x5ej16216	8	10v
+磯丸水産高円寺純情商店街店	0xnze1646p	4	ur
+磯丸水産高槻店	0vtu30xh7l	7	fv
+磯丸水産高田馬場駅前店	0xohz168g6	3	um
+磯丸水産鶴ヶ峰北口店	0x61r15wah	7	10m
+磯丸熱海平和通り店	0wda814vz1	3	1d1
+磯乃	0vv7o139qi	1o	1d0
+磯乃家	0s8ee0qcl5	1y	qn
+磯乃家	0vhrw0x85m	1o	eb
+磯乃家旅館	16kpy16c9l	1s	163
+磯乃屋	1gdhq19x7l	3z	83
+磯乃屋	1gdl519x7f	1v	83
+磯乃湯温泉	18m3m17tso	4s	1be
+磯乃瀬	0ut650qkjk	7	pe
+磯乃羊羹本舗	0uxyp0tku9	1g	mo
+磯乃羊羹本舗 田中花正堂	0uxyn0tkul	5i	mo
+磯乃茶屋	0obvv0nni8	1c	1fq
+磯乃華	0yex90yp2u	7	11r
+海鮮鮨処 磯乃香	0xm2r15r15	3	uj
+磯乃香	1e22117v1s	1y	7u
+海産物の磯久	0tj7h0mzdg	5i	127
+磯久	0xryq15v89	7	us
+磯久クリニック	0y2f516jf7	2h	c1
+海鮮うまいもんや 磯之家鹿児島中央駅本店	0oubn0mlgz	4	1gd
+磯也ひもの店	0wda714vzi	5i	1d1
+磯五郎	0y3rs133n8	7	19s
+磯亭	0a9s30bb9t	7	wy
+磯亭	0uj8i0qxgq	7	p0
+磯亭	0vary132lj	7	1cn
+磯人	0t3nc0makz	1k	136
+磯人	0wv2w15mzi	7	11b
+磯倉	0xrax0zdmg	45	m1
+磯元食堂	0suf90lcpc	8	1y
+磯光	0vgk0128ep	7	1d3
+磯光郵便局	0tegx0mwiu	5d	12p
+磯八	0sjfo0mj4m	7	124
+磯八	0vku80x81m	7	ep
+磯八	0x1rx17jp9	1k	a8
+磯八	0x5br0rzrb	1o	oj
+磯八	104ie10exn	7	iz
+磯八	10pyf17jip	1k	14y
+磯八丸	0qray0ozsc	2t	io
+磯八 矢沢店	0x0fu15uzg	7	10l
+磯八 踊場本店	0x0ke15uce	7	10l
+磯八食品	0vdls0x7tn	1o	eu
+磯八食品	0vdv50x7ls	1p	eu
+磯公会堂	0v6vc0tnvy	3h	mw
+磯公民館	0wt1d0yul3	3h	xs
+磯六	0shvw0mjcg	7	124
+磯兵衛	0vjpe1187l	3	sp
+磯兵衛	14ifc16k0i	3	ki
+磯内科クリニック	0y36o16ow8	3l	9z
+磯内膳の墓	0w8nn153di	57	1d1
+磯処瑞賢	0w5p00yh8f	7	xo
+磯分内農村モデル公園 (標茶カバ公園)	1e3l81gmsq	3g	6t
+磯分内郵便局	1e3m11gmty	5d	6t
+磯切そば更科平岸店	1dc4o19tn9	0	6j
+磯切りそば そば処鳥花雪	1d8ai19dmx	0	6c
+磯切りそば まつもとや	0z4va15h8y	0	16u
+更科そば磯切中央店	1dep019qpu	0	6a
+磯前屋 和食	0z3rf17v9t	5j	17y
+磯前建設	0z3sn17u87	3d	17y
+磯前柳大明神	16rod1721h	40	15s
+磯前神社	119vf18aw2	40	154
+磯前神社	1584f17q8k	40	15z
+磯前神社	168or175eq	40	164
+磯前神社	16oyf170m0	40	161
+磯前神社	16vkw171wp	40	15m
+磯前神社	177v016zvb	40	167
+磯割烹の宿山市	0w32g148uy	1v	1cu
+磯動物病院	10a8716vzs	3k	w5
+磯勘	10k2n18ru0	1j	13y
+磯勢	0xg56165m8	3	tz
+かみ磯北第1ふ頭	1dfl219rpc	4	6a
+磯医院	0z2um17bqf	2h	185
+磯医院	104u217475	3l	vs
+磯千鳥酒造	0v3cy0t0yh	1m	n7
+セントラルホテル 磯原	0zzmi18gp3	1v	17h
+ひたちなか磯原Aコープ	0zzpe18egq	5i	17h
+磯原シーサイドホテル	100qf18hxh	1v	17h
+磯原シーサイドホテル	101zo18iwc	1v	17h
+磯原スイミングスクール	1008d18fi2	34	17h
+磯原まんじゅう	0zzo318gfu	1g	17h
+磯原中央公園	0zzr418g7y	3g	17h
+北茨城市立 磯原中学校	0zzo818fsm	3a	17h
+磯原割烹喜平	100q818hxf	c	17h
+磯原地区公園	100bq18ghd	3g	17h
+磯原地区公園野球場	100eh18gg9	2r	17h
+磯原海岸	1006b18hny	4q	17h
+磯原海岸	100q218hyi	4q	17h
+磯原海岸広場	1000118hjk	3g	17h
+磯原温泉	0zzzk18hie	50	17h
+磯原自動車工場	0zzdc18gos	59	17h
+磯原跨線橋	0zzeh18ghi	4m	17h
+磯原郷英高校ラグビー部	0zzxy18giv	5m	17h
+茨城県立 磯原郷英高等学校	0zzzh18ggr	5m	17h
+磯原鍼灸院	0zh0q0zp8l	4f	zu
+磯口旅館	0oxyu0kt2k	1s	1g7
+麺や磯右ェ門	120jn153tq	n	sx
+磯合	0z3ix186za	31	17c
+磯吉	0pwv10ltu9	7	1gb
+磯吉	0sll60n202	1k	11y
+磯吉	0vtul13467	3	1d5
+磯吉	0w6ts13mdd	7	1da
+磯吉	0xl8p15r2y	7	uj
+磯吉	0xs3a16i0g	1j	vj
+湊や磯吉食堂	0xepf162ld	8	107
+湊や磯吉食堂	0xk161686h	8	v2
+磯吉食堂	0widf107ub	8	r5
+磯吉食堂	0xwab15ze8	5e	cl
+湊や 磯吉食堂 大塚南口店	0xpry16a8x	8	vi
+湊や磯吉食堂江坂店	0vms70x7mp	8	e0
+居酒屋・磯味もり	0dc7s0gh03	1j	xe
+磯和歯科医院	0vlo40xfz9	4n	ft
+磯商店	0yj0416tvc	4a	17s
+磯善	0vmjh135fe	7	1ch
+磯善	0y48513ip8	3	ks
+磯善	0z08i184la	7	17p
+磯善	0z4qh14vjh	1k	16g
+磯善	11dka188k8	7	154
+磯善	134t118rnd	5e	h4
+磯喜	18lmy17t7f	1k	1be
+磯四季	0yixm0ry87	7	or
+磯園	0vhgj0xfik	12	f9
+磯坪	0zg6x1882u	31	17v
+磯垣タタミ	0w8bt0xrxy	4a	10
+磯城嶋公園	0v47i0xzvn	3g	gp
+ウエルシア磯城田原本店(保険調剤窓口)	0v61f0xuyb	2y	gu
+奈良県立磯城野高等学校	0v73d0xu4c	5m	gu	磯城野高等学校
+磯城野高等学校	0v7300xu5p	5m	gu
+磯埼灯台	0z3y0187hq	3q	17c
+磯壁新池	0v4tm0xn7e	46	gv
+磯壁簡易郵便局	0v5dg0xncv	5d	gx
+菅原神社	0ow510mnxc	40	1gd	磯天神
+磯天神菅原神社	0ow4t0mnxw	4e	1gd
+磯太郎駒込店	0xqgp16bn5	3	u5
+sweets 磯子	0wyvp160t7	1h	10s
+たすけあい磯子	0wyfs15zo5	3c	10s
+アネックス磯子	0wzmz161d2	37	10s
+カーチス 磯子	0wy2c161am	59	10s
+サンパレス磯子	0wzo0161c7	37	10s
+サンホワイト磯子	0x0vq16238	57	10s
+スズケン磯子	0wyig15zif	3d	10s
+スターゲイツ磯子	0x0x3161t4	37	10s
+ソフトバンクショップ 磯子	0x0gd161lu	3y	10s
+タイムズヨークマート磯子	0x05m161nc	5k	10s
+ダイア磯子	0x0oq16227	3c	10s
+テラハウス磯子	0x0nk16179	37	10s
+ドーミー磯子	0x0oa1616e	4b	10s
+ハートランド磯子	0wzod161g0	37	10s
+パテラ磯子	0wzqi161fp	37	10s
+ヒルサイド磯子	0wznl160on	4b	10s
+ブルックハイツ磯子	0x0id161up	37	10s
+ホンダドリーム磯子	0wz0g161yt	59	10s
+メイプル磯子	0wzn2161gi	37	10s
+メディカル・リハビリホームくらら磯子	0x10e1623m	3c	10s
+リプゼ磯子	0wze2161bp	37	10s
+レッドバロン磯子	0x1d6162dt	59	10s
+有美 ステージ磯子	0x1d8161ta	3z	10s
+磯子	0zk9q189qk	7	17v
+磯子2丁目	0x0ws1628m	31	10s
+磯子2丁目(ハイツ磯子付近)	0x16a162ad	2n	10s
+まいばすけっと 磯子2丁目店	0x0v5161zm	5i	10s
+まいばすけっと 磯子3丁目店	0x0da161lz	2u	10s
+ライオンズマンション磯子 No.5	0wzlz161ko	37	10s
+磯子アイランドビル	0x0d7161pd	2o	10s
+イーショップ磯子カワサキ	0wy0t1609v	4a	10s
+磯子カンツリークラブ	0wxx4160qp	2l	10s
+磯子カントリー	0wxcz16191	1a	10s
+磯子カントリー	0wxky160h5	1a	10s
+磯子カントリー倶楽部	0wyyz16210	4h	10s
+磯子グリーン歯科	0x1qp1626j	4n	10s
+磯子けんこうこどもクリニック	0x0go161ix	42	10s
+磯子コスモス福祉会 中原苑	0wzew161az	3c	10s
+磯子コンクリート	0x37a1636t	4a	10i
+ヤクルトビューティエンス磯子サロン	0x1ip1624l	4a	10s
+磯子しおかぜ診療所	0x0b3161lp	2h	10s
+磯子スカイマンション	0wzeu161d0	37	10s
+磯子スポーツセンター	0wyzx1622y	2s	10s
+磯子スポーツセンターロビー	0wyzw1622m	2p	10s
+横浜市 磯子センター	0x0ow161z2	3h	10s
+磯子センター前	0x0n4161z5	31	10s
+磯子センター薬局	0wz8e160g0	54	10s
+磯子センチュリーマンション	0x03a161h6	4b	10s
+磯子テックランド店	0x1cv162eu	1p	10s
+磯子フラット	0x23f161tz	31	10s
+磯子プリンス跡地	0x0hx161gc	21	10s
+磯子ほうさい殿	0x0cf161tz	4a	10s
+スターゲイツ磯子ミカ	0x0x0161t0	37	10s
+磯子七福神 寶生寺	0x2ep161t6	40	10s
+磯子七福神 密蔵院	0x1mn1627f	40	10s
+磯子七福神 真照寺	0x1ft161yr	40	10s
+磯子七福神 福禄寿	0x2ie161vk	40	10k
+磯子七福神 金剛院	0x1hu1610o	40	10s
+磯子七福神 金蔵院	0x0zt161v9	40	10s
+ファミリーマート 磯子三丁目店	0x0je161y0	2k	10s
+ととやみち磯子上中里	0wy11161ah	5i	10s
+魚屋路 磯子上中里店	0wy13161bc	3	10s
+磯子上町	0x2951626g	5k	10s
+磯子上町公園	0x25g162ab	3g	10s
+タイムズ磯子下町	0x1qy162iz	5k	10s
+磯子下町	0x1nv162qn	5k	10s
+磯子下町公園	0x1pb162h4	3g	10s
+キッズパートナー磯子中原	0wzgp161a8	49	10s
+まいばすけっと 磯子中原1丁目店	0wzj5161iv	2k	10s
+ケアパートナー磯子中原グループホーム	0wzhc1619e	3c	10s
+磯子中原ローレルコート	0wza61619y	37	10s
+磯子中原団地公園	0wzho161hr	3g	10s
+銘菜館 磯子中原店	0wzlz161kr	12	10s
+磯子中原駐車場	0wzay161o7	5k	10s
+磯子中央病院	0x0tq16205	4v	10s
+ライオンズマンション磯子丸山	0x29j161xm	37	10s
+LAWSON磯子丸山一丁目店	0x2b4161xd	2k	10s
+ファミリーマート 磯子丸山二丁目店	0x22i1626g	2k	10s
+エニタイムフィットネス 磯子丸山店	0x1ya1623u	2p	10s
+マンマチャオ 磯子丸山店	0x1y01624b	2i	10s
+ヨコサン磯子丸山店	0x27o161z1	5i	10s
+ローソン 磯子丸山店	0x29o16244	2k	10s
+吉野家 磯子丸山店	0wwwi162b4	1p	10x
+吉野家 磯子丸山店	0x22q1627i	1p	10s
+業務スーパー 磯子丸山店	0x273161zs	2u	10s
+ナビパーク 磯子丸山第2	0x2ao1621v	5k	10s
+プラスパークス磯子丸山第2	0x22d1622v	5k	10s
+ナビパーク 磯子丸山第6	0x2271622j	5k	10s
+タイムズ 磯子丸山複合施設	0x1yc1624f	5k	10s
+ローソン 磯子久木町店	0x19e1626d	2k	10s
+ローソンストア100 磯子久木町店	0x19u16277	2k	10s
+ローソン 磯子二丁目	0x11t1622k	2k	10s
+磯子交通安全協会	0x1931628s	58	10s
+磯子亭	0uk9v0wcqu	7	au
+磯子人道橋	0x1l2162fa	4m	10s
+磯子公会堂	0x0h2161rx	3h	10s
+磯子出口	0x0ct161vt	2b	10s
+笹下城跡(磯子区NO.41遺跡)	0wz7y160e3	3m	10s
+間宮氏氷取沢陣屋跡(磯子区NO.56遺跡)	0wx8x160sl	3m	10s
+磯子区の海岸線の変化	0x1hk16320	57	10s
+磯子区丸山ルートストレージ	0x1xc1628f	4a	10s
+磯子区休日急患診療所	0x1t11623k	2h	10s
+磯子区医師会居宅支援センター	0x18f162af	3c	10s
+磯子区医師会訪問看護ステーション	0x18c162a9	3c	10s
+磯子区地域子育て支援拠点 いそぴよ	0x0a0161nj	49	10s
+ザ・パーク磯子区岡村	0x1pj161ug	5k	10s
+磯子区役所	0wywx16243	4c	10s
+磯子区役所	0wzxd1612q	4c	10s
+磯子区役所	0x0fv161r9	4c	10s
+食彩工房 磯子区役所店	0x0gn161s4	8	10s
+磯子区役所杉田地区センター	0wz0i161lk	3h	10s
+磯子区役所根岸地区センター	0x1x2162cd	4c	10s
+磯子区役所根岸地域ケアプラザ	0x1x7162c8	3o	10s
+磯子区役所浜中学校コミュニティハウス	0wyng16171	3h	10s
+磯子区役所 滝頭地域ケアプラザ	0x1u91622l	3o	10s
+磯子区役所磯子土木事務所	0x0e3161v3	4c	10s
+磯子区杉田	0wz6l161qr	3g	10s
+磯子区栗木	0wybq160zx	21	10s
+磯子区民テニスコート	0x0l8161z2	2s	10s
+磯子区民文化センター 杉田劇場	0wz6q161sx	3i	10s
+磯子区民文化センター 杉田劇場	0x4ke166xm	3h	10z
+タイムズ 磯子区総合庁舎	0x0h2161t7	5k	10s
+磯子区総合庁舎	0x0g9161ru	3w	10s
+磯子区総合庁舎前	0x0h9161re	31	10s
+磯子区障害者地域活動ホーム	0x0pl16235	3c	10s
+磯子南パークホームズ	0wzme161gy	37	10s
+磯子台	0x0ia161j0	31	10s
+磯子台公園	0x0lr161lw	3g	10s
+磯子台団地	0wx9z160o9	31	10s
+磯子台橋	0wy8r1615m	4m	10s
+磯子台紅取公園	0x0iq161fb	3g	10s
+磯子台紅取第二公園	0x0i7161bl	3g	10s
+ブルーレッカー 磯子営業所	0wxlu15zxn	59	10q
+磯子図書館	0x0gd161su	3p	10s
+磯子土木事務所	0x0e1161uz	3w	10s
+磯子地区センター	0x0pd161yl	3o	10s
+磯子家	0x03m161jd	7	10s
+磯子将棋センター	0wzv91614k	28	10s
+磯子屋	0vkc30wqsi	5e	3a
+プライムコート磯子屏風ヶ浦	0wzng161gb	37	10s
+磯子山田公園	0x0zr161g5	3g	10s
+磯子山田第二公園	0x118161dy	3g	10s
+ハックドラッグ磯子岡村店	0x14f16134	2y	10s
+ワールドプラスジム 磯子岡村店	0x16k160vv	2p	10q
+磯子峯第二公園	0x17v161pi	3g	10s
+磯子峰公園	0x16m161kv	3g	10s
+神奈川県立磯子工業高等学校	0wzj8160pm	5m	10s	磯子工業高校
+磯子工業高校前	0wzr7160pc	31	10s
+磯子工業高等学校	0wzkm160pg	5m	10s
+神奈川県立磯子工業高等学校	0wzj8160pm	5m	10s	磯子工業高等学校
+ローソン 磯子広地町	0x1no16255	2k	10s
+れこっず磯子広町店	0x0zj1617c	1k	10s
+ハックドラッグ磯子広町店	0x10716170	2y	10s
+ダイクマ磯子店チャンスセンター	0x1bv162dn	2j	10s
+マルエツ磯子店前	0x0i3161hu	2n	10s
+磯子悠レディースクリニック	0x0jx161v9	2h	10s
+磯子接骨院	0x018161i4	50	10s
+旧:磯子斎場	0x1uc16210	3d	10s
+団地北(磯子方面)	0wz89160vf	31	10s
+ケアパートナーアスウェル磯子杉田	0wz59161il	3c	10s
+買取大吉 磯子杉田2丁目店	0wywz161hr	38	10s
+日産神奈川販売 磯子杉田店	0wz9t161q5	2y	10s
+磯子根岸つり船センター	0x15c162m0	57	10s
+ナビパーク磯子森第3駐車場(カッパ堂跡)	0wzoz1617b	5k	10s
+掘割川 磯子橋	0x1kz1627y	46	10s
+掘割川 磯子橋	0x1l5162e5	46	10s
+磯子橋	0x1ke162f2	31	10s
+磯子泌尿器科クリニック	0x0jy161v9	2h	10s
+磯子浜西郵便局	0x0uu1622z	5d	10s
+磯子海づり施設	0x0gf163nb	2n	10s
+磯子・海の見える公園	0x114162i9	3g	10s
+磯子海釣り施設	0x0gz163q1	4h	10s
+磯子消防署	0x18q16279	2n	10s
+磯子消防署杉田消防出張所	0wzi3161ox	4r	10s
+ファミリーマート 磯子滝頭三丁目店	0x1sq16273	2k	10s
+磯子火力発電所	0x0lz163j5	47	10s
+J-Power 磯子火力発電所 Isogoエネルギープラザ&はまかぜ広場	0x0io163g2	51	10s
+磯子眼科	0x0c0161ov	4x	10s
+磯子眼科医院	0x0bu161ot	4x	10s
+アネックス磯子第2	0wzn7161ch	37	10s
+磯子耳鼻咽喉科クリニック	0x0gr161cv	2h	10s
+磯子腰越公園	0x1ie161ys	3g	10s
+磯子自転車バイク保管場所	0x04i161os	52	10s
+磯子花壇	0x1881623s	53	10s
+ナビパーク 磯子西町第1	0x1i3162rq	5k	10s
+ナビパーク 磯子西町第2	0x1hy162r0	5k	10s
+磯子調剤薬局	0x08h161mg	54	10s
+磯子警察署	0x19k16293	58	10s
+磯子警察署 丸山交番	0x23h1626t	58	10s
+磯子警察署前	0x1c016294	31	10s
+磯子警察署杉田交番	0wz4i161vi	58	10s
+磯子警察署洋光台交番	0wykj1602a	58	10s
+磯子谷第一公園	0x0ug161dr	3g	10s
+磯子谷第二公園	0x0y1161l3	3g	10s
+磯子車庫	0wzx3161iw	31	10s
+マルチメディア磯子車庫前	0wzvb161ia	3b	10s
+磯子車庫前	0wzu7161ie	31	10s
+磯子郵便局	0wzr8161ji	5d	10s
+磯子酒場 ぼっちまん	0x08z161mh	1j	10s
+ローソン 磯子間坂バス停前店	0x0tr161yn	2k	10s
+磯子間坂公園	0x0oc161rc	3g	10s
+磯子間坂第二公園	0x0i3161ml	3g	10s
+磯子霊園	0x1v3162p3	3s	10s
+ファミリーマート 磯子願行寺前店	0wzct161hk	2k	10s
+磯子風月堂	0x14w1622j	7	10s
+磯子馬場町	0x1xr162fx	5k	10s
+磯子馬場町第2	0x1vj162gy	5k	10s
+磯子駅	0x098161ox	31	10s
+ローソン 磯子駅前	0x00v161hv	2k	10s
+日高屋 磯子駅前	0x09d161p6	7	10s
+磯子駅前バスターミナル	0x0a1161ph	3b	10s
+磯子駅前中央歩道橋	0x09c161qd	4m	10s
+磯子駅前交番	0x08i161pd	58	10s
+サイゼリヤ 磯子駅前店	0x07b161o2	1o	10s
+ハックドラッグ磯子駅前店	0x0b3161ny	2y	10s
+磯子駅前接骨院	0x053161kl	50	10s
+タイムズ 磯子駅前第3	0x0bi161o9	5k	10s
+磯子駅前第二歩道橋	0x0f4161tb	4m	10s
+磯子駅東口	0x07y161ra	5k	10s
+磯子駅東口	0x0aj161uz	31	10s
+磯子駅第2	0x0eu161tp	5k	10s
+磯子駅第二自転車駐車場	0x0fh161u2	2n	10s
+磯子駅自転車駐車場	0x0d4161s4	5k	10s
+神奈川県立磯子高等学校	0wy061610w	5m	10s	磯子高校
+神奈川県立磯子高等学校	0wy061610w	5m	10s	磯子高等学校
+磯季節料理店	0yfkk0yrar	7	11r
+磯孫	0uk461019s	7	e
+磯宮八幡	0uqlk0roef	31	pp
+磯宮八幡宮	0uqjz0roi2	44	pp
+磯宮八幡神社	0uy720ros3	3o	ow
+日置のハダカガヤ(磯宮八幡神社の裸榧)	0wakg0wr1y	57	2i
+磯家	0sjgc0nfic	1k	do
+磯家	0vfn50tu38	1k	mv
+磯家	0wif916h94	n	9j
+磯家 たいこま	0xkjs16bid	7	v3
+磯家真栄里店	09amm08z4q	7	x7
+磯家福山店	0v1vf0sn74	7	po
+磯家食品(筑後飴本舗)	0sc4q0mdt0	5i	12j
+磯富士	0s6nn0krgz	1o	18j
+磯寿し	0selh0m3fg	3	1w
+磯寿し	0ta2o0mxf7	3	13w
+磯寿し	0utqh0qrix	3	p9
+磯寿し	0vhoa0wkqu	3	36
+磯寿し	0vmhj122p3	5j	1cv
+磯寿し	0wdmz10a1m	3	ra
+磯寿し	0wml60zobz	3	m5
+磯寿し	0x0mf0ywfv	3	xx
+磯寿し	0x2m21744m	3	9m
+磯寿し	10xks108jc	3	zo
+磯寿司	0r47x0l1wl	3	190
+磯寿司	0vm3z0x2su	3	2v
+磯寿司	0vmkm119sg	3	sp
+磯寿司	0vndh11baa	3	sp
+磯寿司	0vux310k2o	3	sj
+磯寿司	0w0ah10fd6	3	su
+磯寿司	0w5a610kgn	3	sd
+磯寿司	0x8s61663j	3	10z
+磯寿司	0xj4416edf	3	v0
+磯寿司	0xwd5167di	3	d6
+磯寿司	0yv2a14ehr	3	16o
+磯寿司	0zrje10vzn	3	iv
+磯寿司	12ede14sp8	3	t7
+磯寿司	13e3l1964v	3	hq
+磯寿司	13tof18xjk	5j	hf
+磯寿司	1anm818fjb	3	4h
+磯寿司 くるくる丸尼崎店	0vjt50x1ct	3	2v
+磯寿司 くるくる丸阪神西宮店	0vl2m0wvkp	3	3j
+磯寿司北新地店	0vhz40x7w2	3	ee
+磯寿司回転寿司	0vgpa0wjo8	3	36
+磯寿司武庫之荘店	0vm6x0wzt8	3	2v
+磯小学校	0yq3j0sivn	43	ot
+磯小屋	0vkce0wqsi	7	3a
+磯小屋 住吉店	0vjqh0wpml	1j	3a
+磯尾医院	0vifh0wl12	2h	36
+磯尾川橋	0vy5x0yn8o	4m	xq
+磯尾百貨店	0xn1911wzy	4w	19m
+磯尾美容室	0wfj40wbex	50	2h
+磯屋	0dn900grpl	7	x3
+磯屋	0rsg40qw2v	1y	qo
+磯屋	0t5is0nzon	3	df
+磯屋	0wtxp15kql	2t	11b
+磯屋	0x9p7173mo	7	9m
+磯屋	0y69e16kfi	7	ab
+磯屋	104n316w7y	7	vs
+磯屋	1az1w176g9	7	6x
+磯屋水産	14ipf1a8u7	5i	ht
+磯屋製菓	0w3g316rnz	1g	9c
+磯屋製菓	0ztxf18edq	1g	18e
+磯屋食料品卸部	0you616r0o	4a	17d
+中ノ磯展望台	0um6j0ziva	57	4
+リバージュ磯山	0xnec16bjg	1o	u6
+磯山	0wsnp0yul6	45	xj
+磯山	0z6fg16wt2	45	vz
+タキ磯山セルフステーション	0vriu0ziu6	2e	r
+磯山タイル工業	0y142167bx	4a	bm
+磯山ビーチ	0vqfb0zimm	4q	r
+磯山公園	0owsr0moj4	3g	1gd
+百五銀行「磯山出張所	0vqxv0zija	5g	r
+磯山四丁目公園	0vrin0ziuz	3g	r
+磯山展望緑地	12cnf18uzg	3g	14q
+磯山弁財天	0z2v915vpl	4e	vp
+磯山弁財天堂 鐘撞き堂	0z2u915vpv	4e	vp
+磯山桜づつみふれあい公園	0z11s169ls	3g	vx
+磯山歯科	0xmnr168lw	4n	um
+磯山海岸	0vt0d0zkk1	4q	r
+磯山皮膚科医院	0xj5g13x46	2h	l9
+磯山神社	0zcet16c8t	4e	wa
+磯山自動車販売	0yem6176ug	59	17b
+磯山観光いちご園	0xxtv18avr	5a	9t
+磯山 調剤薬局	0vr4g0ziw9	54	r
+磯岡橋	0zc1q16o6e	4m	vn
+磯岡跨道橋	0zblh16o6m	4m	vn
+磯島	0vroi0xjgy	31	fb
+磯島	13dxf196ci	3g	hq
+磯嶋	118ji13sg9	7	th
+磯島Aグラウンド	0vs5z0xjb4	2s	fb
+磯島Bグラウンド	0vs4l0xja2	2s	fb
+磯島Cグラウンド	0vs3c0xj92	2s	fb
+磯島クリニック	0uqbo0u46n	2h	1dt
+磯島ゴルフセンター	0vs550xjgj	2l	fb
+磯島公園	0vjtj0ws56	3g	3a
+磯島公園	13dwv196c5	3g	hq
+磯島実験池	0vse90xjdu	46	fb
+磯島小グラウンド	0vs230xj89	2s	fb
+磯島小学校	0vrz80xjex	43	fb
+磯島屋	10xp714mew	7	tv
+磯島歯科	0vhe20wkhc	4n	36
+磯島歯科医院	0uqb60u5ep	4n	1dt
+喜多方食堂 磯崎	0xliz16kbo	8	uz
+磯崎	0t0ui0qm14	31	qj
+磯崎	0to7q0r8kr	31	qs
+讃岐うどん 磯崎	0vm8j0xap5	1	em
+磯崎タイヤ商会	0x3ad15if3	59	100
+磯崎トンネル	0t0qc0qlt8	1k	qj
+松島町立 磯崎保育所	13e8y196ha	49	hq
+磯崎区民集会所	0tryo0yker	4b	m
+磯崎医院	0vrti0x0j8	3l	2w
+磯崎口	0z428186lw	31	17c
+磯崎商店外商部	0z55b17sq5	2k	17y
+磯崎夏樹俳句碑	169q7174qx	3m	164
+磯崎大橋	13e0q196cd	4m	hq
+磯崎家	0xbtu16bp9	7	ue
+磯崎家	0xtk016a5e	7	u5
+磯崎家	0y8qr16ixd	7	ab
+磯崎家宗庵 岩槻駅前店	0y6pg167l0	7	bj
+磯崎家宗庵 本店	0y760168fq	7	bj
+磯崎家製菓和洋菓子店	0y0dt16f1b	1g	d9
+磯崎小学校入口	0z3se187js	31	17c
+磯崎山公園	12cx018uy3	3g	14q
+磯崎幼稚園	0z3uy187f5	49	17c
+磯崎建材店	0v5ec0t4ar	4a	n2
+磯崎整体治療院	0wxan15hpk	4f	10e
+磯崎新建築展示室	0sdn40ovtq	2g	dk
+磯崎板金工業所	0xqgt16bek	4a	vi
+磯崎橋前	188q416pei	31	1bx
+磯﨑治療院	0wx1l15hyg	4f	10e
+磯崎海岸	0z3z5187gb	3q	17c
+磯崎海岸公衆トイレ	0z3bc187cf	2x	17c
+磯崎港	0trrl0ykok	3b	m
+磯崎漁協	0z46y187cp	3o	17c
+磯崎漁業組合	13dyi196ew	5i	hq
+磯崎漁港公衆トイレ	0z466187ec	2x	17c
+磯崎灯台	0z3y1187hh	3q	17c
+磯崎灯台下	0z41a187i3	31	17c
+磯崎瓦店	0w74i0xqzh	4a	10
+磯崎畳店	0v5fi0t4bg	4a	n2
+磯崎皮膚科クリニック	0z1yf17tc5	3l	17y
+磯崎眠亀記念館	0v8tv0tmk3	51	mo
+磯崎神明神社	0wez717abl	40	ak
+磯崎神社	0te8a0md1g	40	12w
+磯崎神社	0u24d0os2h	4e	jo
+磯崎神社	0wjtf10ubf	40	sq
+磯崎神社	0yv4e0yr75	40	11h
+磯崎神社	0z3yb187h0	57	17c
+磯崎神社	17cdv174pk	40	167
+磯崎神社前	0z43g1871c	31	17c
+磯崎神社 御旅所	0wt6k0yunt	40	xs
+磯崎稲荷	15b7b1aw61	40	oa
+磯崎米店	0xo4a167m8	5i	um
+磯崎荘	0vdat14hjp	1s	1cg
+磯崎郵便局	0z3xn1870h	5d	17c
+磯崎郷土資料館	13e6n196ci	51	hq
+磯崎酒造	0s2vk16e21	5i	u2
+磯崎食品商事	0z12d184u1	5i	17c
+磯崎駅	0z3qm186wb	31	17c
+牛骨拉麺 磯川	0xo1v16doq	n	u7
+磯川ビル	0xwup15ybb	4b	ci
+磯川医院	0vigv0xdrf	3l	ey
+磯川木材店	0xrnj16h6d	31	vf
+磯川緑地公園	0z8yy16opd	3g	vn
+磯川緑地公園 北駐車場	0z9qm16p0j	5k	vn
+神奈川県立磯子工業高等学校	0wzj8160pm	5m	10s	磯工
+やま磯 工場	0urp10quhc	47	pl
+磯工芸館	0owcl0mo12	2g	1gd
+磯市	10id017ooj	8	14v
+味の磯平	0xg9x16anj	7	u8
+小料理 磯平	0uujf0p419	7	jf
+磯平	0vn930xh6j	1k	f3
+磯平	0xggu16bd8	1j	u8
+食事処・磯平	0vm5n11zvq	8	1cv
+磯平 すずらん通り店	0xgas16auz	1j	u8
+磯平二葉町店	0xgb416aae	1o	u8
+磯幸寿司	0yfq015tjl	3	dd
+磯幸支店	0xl6m16gtf	1k	v0
+磯店	0ress0kzd0	2u	190
+仙巌園	0owhb0modx	51	1gd	磯庭園
+ジョイフル 磯庭園前店	0owb00mnzi	7	1gd
+磯弁	0xny715mjl	l	vb
+磯御殿	0owic0mocw	57	1gd
+磯心	0vn170x9xx	7	e0
+磯成神社	0wahu0y1ko	40	xh
+カマクラおみや・磯揚げまる天	0wucg15wq8	4a	11f
+磯揚げ まる天	0w81910wvh	l	rr
+磯揚げ まる天	0w8f110jn6	l	r1
+磯揚げ まる天	0wu6615wnj	1p	11f
+磯揚げ まる天	0x4y114d53	5j	l3
+磯揚げ まる天	0x4yz171pp	l	9m
+磯揚げまる天	0v25p0ztnk	4a	2
+磯揚げ まる天 巣鴨店	0xq7716aqd	5i	vi
+伊勢・磯揚げ まる天 熱海店	0wdbo14w0s	5i	1d1
+磯揚げ まる天 近鉄鳥羽駅店	0v1te103m9	l	s
+磯揚げまる天関店	0vt400z5n2	7	1
+磯整備センター	0ynkv16b95	59	17j
+磯整骨院	0zrxl16si5	4f	vm
+磯文	0xn7517451	3	9a
+いよや磯料理	0okev0o2fj	7	i4
+みよし 磯料理	12y3418ra5	4	hb
+大浜 磯料理	0u45f0rtsy	4	qg
+大浜 磯料理	0u6ik0ruij	4	qg
+磯料理 あじ彩	0rngv0lcul	4	18m
+磯料理 あづま	0yscv12hji	4	1ab
+磯料理 あみもと 大吉	0wkg4150p4	4	105
+磯料理あらき	0p5m80okmg	4	i7
+磯料理いさみ	0xmz3141qv	4	l1
+磯料理いそや	0yywa184mq	4	17p
+磯料理 いっちゃん	0xq6516quo	4	9n
+磯料理 うお咲	0wd1w14vts	4	1d1
+磯料理 かねあ	0wfuq161a1	5j	zv
+磯料理と仕出し 大浜	0u7oz0rtzs	4	qg
+磯料理と露天風呂の宿竹虎	0vcld14h4c	21	1cg
+磯料理 にしき家	0x9kp173h1	4	9m
+磯料理のにしむら	1ehnu1aye2	4	7d
+磯料理の定宿柏屋旅館	0vnka103u4	1s	sg
+磯料理の宿伝平	0w3dp16ebk	4	ai
+磯料理の田子	0zfkh1803u	4	17u
+磯料理 まるけい	0whm3108cc	4	r5
+魚屋の磯料理 まるとし	0wkku16ho4	4	9j
+磯料理 マルト本店	0vygs14afb	4	1ce
+磯料理みずるめ	0vy9r16mzl	4	9c
+磯料理 みなと家	0voe0137rj	4	1d0
+磯料理 みはる	0wu3s15p2g	4	11d
+磯料理 みやした	0w8p01537b	4	1d1
+磯料理 やまおか	0x5a30rzmj	4	oj
+磯料理ゑび満	0vg4l14lox	4	1cb
+磯料理一吉丸	0wk72150nq	4	105
+磯料理 中石亭	0w8oq15373	4	1d1
+磯料理 丸だい 仙水	0wspu15r68	4	11d
+磯料理伊清	0wuzc16ncp	4	9e
+磯料理伊豆海	0w7zi14hxt	4	1cu
+磯料理元海	0xh6d15y3r	4	108
+磯料理光力	0zf03187qd	4	17v
+磯料理 八代	0xgts172yt	4	96
+磯料理 八宏の店	0w71s13may	4	1da
+磯料理 加代	0pjaj0oha6	4	i7
+磯料理助六	0ydgq15l8l	4	co
+磯料理 升や	0xgeh174bk	4	96
+磯料理厨	0vala132sn	4	1cn
+磯料理味っ子	0rrlc0phwh	4	dh
+磯料理味っ子	0rrxo0pi24	4	dh
+磯料理味処旬	0vgb414lv5	4	1cb
+磯料理味処旬	0vlwn148z3	4	1cr
+磯料理 夢幻海	0vgff14ls0	4	1cb
+磯料理大漁丸	10p8617ac8	4	155
+磯料理大西	0w8ol1539v	4	1d1
+活魚・磯料理 天金寿し	13m4917p5y	3	k9
+磯料理壽	0yzfy183cg	4	17p
+磯料理 旅館 いそや	0yywm184mm	3z	17p
+磯料理・旅館 やまに	0wpnp169y7	4	110
+磯料理星倉	0p5q80okw5	4	i7
+磯料理朴亭	0wh2c17ivx	4	94
+磯料理松月	0zx3z10xfv	4	iv
+きむら磯料理・江の島	0wsk515r8v	4	11d
+磯料理海山	0y19u187y5	4	183
+磯料理海峡	0xq70164iw	4	vc
+磯料理 海花亭	0wjbm16h8c	4	9j
+磯料理白浜	0vxyn16mo8	4	9c
+磯料理 美咲き	0vgkl14lsi	4	1cb
+磯料理 荒磯	0vdkh12v4n	4	1cn
+磯料理 菖蒲 あやめ	0yq0y16t97	4	17d
+磯料理萩の間	0z1ii184b7	4	17c
+磯料理赤沢丸昌	0vu6614wls	4	1cc
+磯料理辻	0vfq714m35	4	1cb
+磯料理 鈴木丸	0w8ol1538r	4	1d1
+磯料理銚子屋	0xnyy18djt	4	9r
+磯料理長久	0wdoc1739y	4	ak
+磯料理 離宮	0w81c14hm1	4	1cu
+磯料理 魚とし	0vjow0wnvu	4	3b
+磯料理魚のかねあ	0wfuo161a2	4	zv
+磯料理魚伝	0whct150zf	4	117
+串かつ 磯料理鳥かつ	0xs5315v9i	4	us
+磯料理黒潮	0vvbd139bw	4	1d0
+磯新食堂	1002318g5y	8	17h
+磯方自動車サービスステーション	0vllp0rff3	59	ox
+磯明ナカミセ	0vvlr10eji	5i	se
+すしの磯春	0xkdp15zcl	3	vh
+磯春松	0z50714vnq	7	16g
+磯時計	0tca40wwp2	1v	b9
+磯木山	0wsvk0xioe	45	1d
+磯木薬局	185d217vur	54	1br
+磯木調剤薬局	185ct17vwb	54	1br
+磯本農園	0t5e50lu7t	48	13l
+サープラス磯村	0w5ot10f81	37	r1
+磯村	18xxj19tbe	7	1bi
+磯村アパート	0wque164cb	37	110
+磯村クリニック	0xh5w165vm	3l	v7
+磯村クリニック	0xpgd18acp	2h	9r
+磯村クリニック	0zovx12zpl	2h	1at
+磯村ビル	0xl5c16bxp	4b	v3
+磯村ビル	0xl5j16bxt	21	v3
+磯村ビル	0xnlq16dnk	4b	u6
+磯村不動産	0w5fu10eve	3d	r1
+磯村八幡神社	0wcpk1739q	40	ak
+磯村医院	0wsra104im	2h	r0
+磯村商会	0xp9s16jcm	55	vf
+磯村商店	0vyju103nx	4a	rt
+磯村屋	0x2ti162pc	7	10k
+磯村政次郎商店	0xo2j16f4f	5i	u7
+中日新聞 磯村新聞店	0wdhi10jcj	3n	s4
+磯村歯科	0v0550wy8w	4n	f5
+磯村歯科クリニック	0wt43100c8	4n	r0
+磯村歯科医院	0whss108gj	4n	r5
+磯村歯科医院	0wsts104bb	4n	r0
+磯村無線	0weya10spi	3y	sq
+磯村石油 東片端給油所	0wj2q1092c	2e	rf
+磯村社会保険労務士事務所	0w5xm10exf	2a	r1
+海鮮居酒屋寿司の磯松	0xhyh16bg9	3	v3
+磯松	0vkkf12amy	3	1d3
+磯松	0xz2s16m3u	5e	bs
+磯松	1968p17k8r	31	1be
+磯松中学校	0uzff0r8vh	31	pj
+磯松北口	196lr17k9l	31	1be
+磯松南口	1961417k7k	31	1be
+磯松商店	11k9r17thj	4a	14s
+磯松団地	0uync0r8zp	31	pj
+磯松崎	0n3o60m1b0	4q	1fb
+磯松池	0uz8l0r8jv	46	pj
+磯松海岸	1967517k5e	4q	1be
+磯栄ビル アーバン武蔵小杉	0xdup164lo	4b	107
+磯根崎	0wqdj16jel	4q	9j
+磯根崎ー富津市	0wqfm16jiv	4q	9j
+磯次郎	0wipc108ck	1k	r5
+磯正鮨	0zyft10lvi	3	iw
+磯歯科	0y1yf17xr6	4n	aj
+磯 歯科医院	0xenj15s9z	4n	v6
+磯歯科医院	0xeu915sam	4n	10d
+磯歯科医院	0xqyj16de0	4n	ve
+磯汐寿司	11sdk14mvn	3	sv
+磯江不動産	0xeqi165ol	3d	ue
+磯池	0ungw0x2u8	46	ba
+磯沼ミルクファーム	0xiwj15evy	5a	u3
+磯沼牧場 セレオ八王子北館	0xk1715g85	5a	u3
+磯泉	0qub40llv6	1k	z3
+磯波	0vj1010ako	7	r4
+磯波	0wcbk172tv	1y	ak
+磯波風	107yp10gh6	21	iz
+磯津地区公民館	0t0yc0qlzc	3h	qj
+磯津橋	0vzx00znpu	4m	6
+磯津海岸	0w02f0zoek	4q	6
+磯津郵便局	0t10u0qlxq	5d	qj
+すしの磯浜	0xt1m1685k	3	uv
+グリーンピース磯浜	0rxja0mdgg	28	12k
+居酒屋 磯浜	0wv1516niy	5e	9e
+磯浜	0tuc00sikp	7	qp
+磯浜	0vlwf0wwv6	1k	3j
+磯浜	0zwtd16r1k	7	w0
+磯浜	1ex041c1mg	1k	65
+アトリエ磯浜102	0ow3u0mnzb	2g	1gd
+磯浜ビル	0ow3g0mnyz	37	1gd
+磯浜古墳群	0yz08183b9	57	17p
+磯浜売店	0wvbk162y5	2k	10x
+筑波銀行大洗・磯浜支店	0yz2f182sz	5g	17p
+磯浜新道	0yysi1834n	31	17p
+磯浜旅館	0w0iw16rim	1s	9c
+磯浜海水浴場	12d7318v1b	4q	14q
+磯浜海防陣屋跡	0yywa1838g	57	17p
+磯浜漁業 本店	0xmwi16d8q	1j	u6
+磯浜灯台	0yyq4184jv	3q	17p
+磯浜緑地公園	0tjmq0njho	3g	13o
+磯浜駐車場	0wv9j162w2	5k	10x
+磯浜魚業	0xmyx16d4x	1k	u6
+住友金属鉱山 磯浦工場	0twl40sdmk	47	qp
+磯浦工場前	0tw8d0sdbp	31	qw
+磯浦町	0twd50se2l	31	qp
+磯海楽	0u5bd0rurw	7	qg
+磯海水浴場	0ou680mm8n	4q	1gd
+磯海水浴場	0ove70mnn3	4q	1gd
+磯海水浴場	0ow5m0mo0y	4q	1gd
+名水百選 磯清水	0xcvv0wjvy	3m	1l
+磯清水	0xcvr0wjw4	3m	1l
+磯清水茶屋	0xcu10wjx1	2c	1l
+磯清水記	0xcvz0wjw4	3m	1l
+釣り船、磯渡し 第七むつ丸	12iye1332a	2s	sy
+磯渡り	0xly316fkq	57	v0
+磯源フィッシングパーク	0wqd416uqh	4h	9e
+磯源寿し	12e7o174lp	3	ke
+磯潮	0xzr216t7z	1k	9w
+磯火焼博多廊	0t4wk0matv	1k	138
+磯炙	0zsj410w34	7	iv
+磯焼きわかたけ	0w4go0xrvx	7	11
+三浦の磯焼き屋	0wj1j162y8	1j	zv
+磯焼き 浜キチ 梅田	0vio50x7mp	1k	ee
+磯焼き酒場宝	0v89m0xfdu	1j	fp
+磯焼なかさと	13dgd1952w	4	hq
+磯焼亭	1i3mr19hyn	7	4k
+たこやきと磯焼 成坂	0vi5k0xal1	i	ew
+磯爽風	1116113f1v	7	sw
+磯物語	0vryn0x5sr	1k	fl
+磯王園	0xhpb13zuh	3d	l9
+磯甚	0tt1f0yjp0	7	m
+磯産婦人科医院	0x59p15zcr	2h	10j
+クリニック磯田	0w4ln0xs61	2h	11
+森脇(磯田)	0w73y0ru9o	31	pf
+磯田	0u5ha0ubrt	50	q8
+磯田オート	0yiiq16yx8	59	17b
+磯田ビル	0xjvn1685i	4b	v2
+磯田や	0yxpc16fzq	7	vu
+磯田や	0z0kw16kgy	18	vu
+磯田内科	0x0i0161r4	2h	10s
+磯田園	13hur17p64	5i	ka
+磯田園 なるぱーく店	0wbww10bmt	1b	rj
+磯田園上地店	0vy3110saj	1b	rr
+磯田園 佐久平店	0yvub13kp1	1b	199
+磯田園 刈谷店	0w5js10fmi	1b	r1
+磯田園 名東店	0wkgh10f8s	1b	rb
+磯田園岡崎ニュース店	0vztg10tkc	1o	rr
+磯田園巣鴨店	0xq5a16as0	1a	vi
+磯田園 東根店	13hud17p3x	4a	ka
+磯田園津島本店	0wixu0zw7m	1a	s7
+磯田園 茶禅庵	0xq5f16as5	5i	vi
+磯田園製茶	0ved610y9y	47	sb
+磯田園製茶 フィールフーズランド豊橋店	0vm0g118j0	1b	sp
+磯田園製茶八事店	0wfzi10cwg	1a	re
+磯田園製茶岡崎店	0w27r10scr	1e	rr
+磯田園製茶浦和店	0xykk16412	1a	bh
+磯田園製茶 田原店	0vg55110w1	1b	sb
+磯田園 豊明店	0w9df10gb1	1b	sn
+磯田屋	0vb400xbyr	1k	ei
+磯田屋商店	0x3po15ik3	28	100
+磯田山	18p5k186hl	45	1c5
+磯田建設機工	0x9dr167ml	4a	10a
+磯田接骨院	0vp4s0viju	4f	2r
+磯田歯科医院	0v7ff0x7xj	4n	e4
+磯田歯科医院	0xvqd169zb	4n	cb
+磯田畳工店	13e83196g5	3d	hq
+磯田組	1c9ih1b7hf	3d	64
+磯田自動車工業所	0vn7n11a5x	59	sp
+磯田電材( ) 緑営業所	0xagx15uhh	3d	10y
+磯町児童公園	0v4ap0zsoe	3g	2
+磯病院	0vp9b0vyt8	4v	2l
+磯病院	0xpzp16f8w	2h	ve
+磯目工業	0xf9o15znm	4a	10c
+磯矢硝子工業 京都工場	0vlcr0xuri	47	1m
+磯矢邸	0sr7t0owpc	3m	dp
+磯砂山	0xbqe0w8cq	45	x
+高野山真言宗 磯砂山 笛原寺	0xe9g0w933	3o	x
+磯磯	0xo0x164bs	7	ur
+磯神	106lz17hag	31	17o
+磯神社	0rnkw0mjho	40	yu
+磯神社	0v4c00zso2	40	2
+磯神社社務所	0v4b10zsp8	40	2
+磯祿	0rcix0l57q	1j	190
+久寿餅 磯福	0xapf16a5k	5i	10a
+南伊勢海鮮市場 磯笛	0wii71084d	4	r5
+磯笛	0vg1v0x8dt	7	eb
+磯笛	0vozh0xhya	1k	f3
+磯笛公園	0vy4d16n6d	3g	9c
+磯笛岬展望台	0unm40zv2r	57	e
+磯笛峠	0unnq0zvbf	31	e
+磯節発祥の地	0yz37184og	57	17p
+磯簡易郵便局	0wt4c0yura	5d	xs
+天ぷら 磯美家	0xlge1693z	a	v2
+磯美家 本店	0xl3p169e2	7	v3
+磯脇興業	0ve750x3zb	4b	eq
+磯膳まえだ苑	0vnox14tq5	1v	1cq
+磯膳よしえい	0wb6z172fg	7	ak
+磯自動車鈑金工業	10d7t16ygg	59	w5
+磯自慢酒造	0vug4139sh	1m	1d0
+ISJ 磯自販	0z81w17a45	59	185
+磯舟	0un0o0zwfc	3	e
+磯舟	0vkuc0x875	7	em
+磯舟	0vsey12ydy	7	1cl
+磯舟	0xirr175ep	1k	9b
+磯舟	0xlsg15egu	3	u3
+磯舟	17b9e16wxw	1k	167
+磯舟焼いか	17qgd16sud	7	15r
+磯舟食堂	11moz16cv1	8	145
+磯良神社	13qe718pw1	40	hz
+磯花	0t26t0lv01	1k	13l
+磯苑	0wdhb10a30	1k	ra
+磯若	0vsov0xevv	3	fv
+磯若	0vsow0xf7b	5j	fv
+磯茶屋うおたか	0zqmw18c0p	7	17v
+磯華亭	0vgg014lqa	7	1cb
+グループホーム磯葉の家	0vbk4130ew	2h	1cn
+磯蔵	0daes0gmpg	7	wc
+磯蔵一宮店	0wsze105at	7	r0
+磯蔵酒造	0z2ye17bql	1m	185
+海鮮炉端 磯蔵 関店	0x5xt10ayl	4	mi
+磯藤	0vsnr12y8h	7	1cl
+磯見整形外科医院	0wthn15yk0	2h	11e
+磯見海産港工場	0qd620mgg0	5i	z2
+磯詩樹	0xnjd168rv	1a	um
+あら磯 諏訪分店	0ydzu12tud	1k	1an
+ロイヤル磯谷	0wf9s10ezk	37	rc
+磯谷ガレージ	0w6q90xqaw	5k	12
+磯谷ベロリ橋	0xodl0z9wi	4m	m1
+磯谷モータース	0xkpo1430o	59	l1
+磯谷会館	1b4z818s7y	3h	4h
+磯谷川第一発電所	1b3sq18r8k	47	4h
+磯谷川第二(水力)変電所	1b4xh18s6x	47	4h
+磯谷整体 操法 柏室	0y03a16sqx	4f	9w
+磯谷歯科診療所	0xnxn16a0e	4n	um
+磯谷温泉	1b0na18tnp	50	4h
+磯谷煙火店	0w02910xy1	4a	rr
+磯谷社会保険労務士事務所	0xxp416qxd	4a	9w
+磯谷自動車	0vsbw115cs	59	sm
+磯谷郵便局	1czyq17m8i	5d	5g
+シーサイド磯貝	10omq12mya	7	tn
+磯貝	0t3xi0m6fs	1k	13a
+磯貝	0weq0175w4	31	ak
+磯貝	0xnvo16eh2	55	u7
+鼈甲 磯貝	0xnkf16he4	55	v0
+磯貝P月極駐車場	0wuxv16ni1	5k	9e
+磯貝クリニック	0xo2k169ac	2h	um
+アジアン磯貝じゃこくじら	0t4ss0mc00	1k	138
+磯貝べっ甲専門店	0xngz16fg1	4j	ub
+磯貝ミシン商会	0xni616j8i	28	uz
+磯貝めんちゃんこのかきごや	0t4ph0mafy	k	136
+磯貝モータース	1d8z11a14t	59	4n
+磯貝内科	0vla70x88c	2h	ep
+磯貝動物病院	0xlup16hlv	3k	v0
+磯貝医院	0vzml10emi	2h	su
+磯貝医院	0w5i913j1y	2h	1da
+磯貝医院	0xwb015z00	3l	cl
+磯貝医院	0y1wa162r8	2h	bf
+磯貝十郎左ヱ門宅阯	0vlzf0uu4s	3m	3m
+磯貝十郎左衛門宅阯	0vlzr0uu1c	57	3m
+磯貝商店	0w7cb0ybiz	55	xn
+磯貝嘉市商店	1bp341cb4r	5i	5z
+磯貝園芸	0va1k10njp	3d	sb
+磯貝工房	0whsx10dvw	4l	r9
+磯貝建材	0yyk014fmn	3d	16n
+磯貝彫刻	0w0w710p6d	28	rr
+磯貝機械店	0xnc216g9a	38	ub
+磯貝歯科	0xfgt174ti	4n	96
+磯貝歯科医院	0vv4i10sau	4n	ru
+磯貝歯科医院	0vyay0wabp	4n	2m
+磯貝歯科医院	0vz600w3f7	4n	2m
+磯貝歯科医院	0wfun109mf	4n	ri
+磯貝歯科医院	0wfwb100pt	4n	r6
+磯貝歯科医院	0wy7y16zy3	4n	9s
+磯貝理容	0w3rd0xqdf	50	15
+磯貝畳工業所	0yy1516u9r	4a	186
+磯貝眼科クリニック	0vi7s1234b	4x	1cv
+磯貝矯正歯科医院	0xwiu16ils	4n	by
+磯貝米店	0w60810iw8	5i	sd
+磯貝精米店	0weqw175x1	5i	ak
+磯貝繊維	0xtb816c5q	4a	vj
+磯貝製作所	0vyfk10eue	3d	se
+磯貝製作所 西尾上矢田工場	0vtvu10ibj	47	sj
+磯貝電気工事	0ypaj0yvmo	4a	11h
+磯貝鮮魚店	10ogt12l4m	5i	tn
+キッチン 磯路	0vopo115jl	7	sp
+ソーシャルコート磯路	0vfj60x4jz	37	eq
+旬鮮酒菜 磯路	0x2qc160c7	5e	10k
+磯路	0vh0d11r12	5e	1cv
+磯路	0z19017zqt	1k	17y
+磯路2丁目	0vfpz0x4t6	31	eq
+磯路中央公園	0vfm20x4tb	3g	eq
+磯路中央運動場	0vfnc0x4uv	2s	eq
+磯路会館老人憩の家	0vfif0x4ry	3c	eq
+磯路保育所	0vfji0x4yn	49	eq
+UR磯路公園	0vfit0x4va	2n	eq
+タイムズ 磯路第2	0vfml0x505	5k	eq
+北川温泉 磯辺	0vsdg14vuj	4	1cq
+磯辺	0m5420muhn	31	1fv
+磯辺	0ou9s0mmfl	7	1gd
+磯辺	0tfmd0wwpl	1y	b7
+磯辺	0wj3t102jg	3	rn
+磯辺	0xoxt15j1x	4a	uq
+磯辺2丁目	0xhmn16zwj	5k	99
+磯辺5丁目	0xics17045	31	99
+磯辺7西桜公園	0xiiy16z6g	3g	99
+磯辺8丁目 バス停	0xi1m16z8t	31	99
+磯辺クリニック	0x8f815jiz	2h	115
+磯辺スポーツセンター	0xhs316zzv	31	99
+磯辺スポーツセンター	0xhvh17029	2n	99
+磯辺スポーツセンター・サッカー場	0xhsv17027	2s	99
+磯辺ふとん店	0vjm20wr5w	4a	3a
+磯辺スポーツセンター	0xhs316zzv	31	99	磯辺一丁目
+磯辺三丁目	0xhxq16zum	31	99
+磯辺中央	0xi8i16zh4	31	99
+磯辺中学校	0xi6o16zez	3a	99
+個室料亭 磯辺亭	0uqh70vxz0	c	32
+磯辺児童公園	0xi461708r	3g	99
+磯辺八丁目	0xi0a16z7y	31	99
+磯辺公団	0xih116zkq	31	99
+磯辺公園	0xhxj17089	2n	99
+磯辺公民館	0xhw416zzv	3h	99
+磯辺公民館	0xify170ur	3h	99
+磯辺内科医院	0w7uj0xugu	2h	18
+磯辺商店	0xboj16bun	5i	ue
+磯辺四丁目	0xi3u1701f	31	99
+サンアール磯辺 場外馬券売場	0urzg1007t	2s	e
+磯辺夏目動物病院	0xi3t1701s	3k	99
+磯辺小学校	0vkg61182w	43	sp
+磯辺小学校	0xo4l16r16	43	a6
+磯辺山	0thg90mn3d	45	12o
+磯辺工務店	0xjb8166lr	4a	tz
+磯辺建設	0wp7913wmz	3d	1ci
+磯辺料理 さかい	0uuj60qpsz	4	p7
+磯辺校区市民館	0vkfm117zv	3h	sp
+磯辺校区市民館図書室	0vkfk117zu	3p	sp
+磯辺校区市民館駐車場	0vke1117zl	5k	sp
+磯辺橋	0xid616ywj	31	99
+磯辺歯科クリニック	0xs1k1671v	4n	uv
+磯辺民俗資料館	0x8o315jbz	51	115
+磯辺池	0uo4p0x7od	46	al
+ヤックスドラッグ磯辺海浜薬局	0xhzt16z7r	54	99
+磯辺満商店	0xnn316f2z	27	u7
+磯辺白百合幼稚園	0xi5h16zs8	49	99
+磯辺眼科医院	0xpgw16aby	4x	vi
+磯辺石油ガス	1d4ir1a8xm	4a	5w
+磯辺神社	0vojf14u62	40	1cq
+磯辺神社	0w0t90vv3d	40	2n
+磯邊神社	0wfty16iq7	40	ad
+磯辺第2公園	0xhvm1700c	2n	99
+磯辺第3公園	0xhnv16zre	2n	99
+磯辺第三公園	0xho216zse	3g	99
+磯辺第二公園	0xhwe1700b	3g	99
+磯辺自治会集会所	0xi2m1708y	3h	99
+磯辺通	0vhj50wkt3	5k	36
+千葉県立磯辺高等学校	0xhqh16zpg	5m	99	磯辺高校
+磯辺高校	0xhom16zje	31	99
+千葉県立磯辺高等学校	0xhqh16zpg	5m	99	磯辺高等学校
+磯辺鮨	0xpfm15wn1	3	vg
+磯近公会館	0x33f0s81u	3h	oj
+磯遊木工	0wxag0rbzy	4a	od
+磯道A	0r7y00l3zm	37	190
+磯道児童公園	0yzg3183zx	3g	17p
+磯道町	0r7zs0l3u6	31	190
+磯道町 バス停	0r8040l3tt	31	190
+おすし 磯部	0xl4g1673i	3	v2
+なんですい 磯部	0zbhn12wuo	1o	19d
+エスペランサ磯部	0usqd100lt	37	e
+シマデンカ 磯部	0usr3100l3	3y	e
+シャルム磯部	0y5v0161xv	37	bg
+ステーションホテル磯部	0usxb100lz	1v	e
+ハローナースステーションサテライト磯部	0x8hp15jqn	3c	115
+リゾートイン磯部	0usrj100oo	1s	e
+リゾートイン磯部	0usrk100og	4b	e
+磯部	0vp6n14une	31	1cq
+磯部	0x8ii15jjj	31	115
+磯部	0ynju16b4j	31	17j
+磯部	0zewx1801t	31	17u
+磯部Kb Stadium	0urbj1015g	2j	e
+磯部ガーデン	0yxr614e9m	1v	16n
+磯部クリニック	0wh0f14630	2h	1cj
+磯部クリニック	0yrb215e5m	3l	cu
+磯部コミュニティーセンター	0ykax0yu6a	3h	11l
+磯部ステーション	0uu1u0zzxo	4c	e
+磯部の御神田	0uth71011z	3m	e
+磯部の浜 港南公園	10pvt12owd	3g	tn
+磯部ハイツ	0xlp0162s3	37	ur
+磯部バスセンター	0uswu100fg	3b	e
+ファミリーマート 磯部バスセンター前店	0ustv100hy	2k	e
+磯部パーキング	0wtgs15ejs	5k	103
+磯部ビル	0vcu30w9nk	4b	39
+磯部ビル	0wgpn10881	4b	r5
+磯部ビル	0xanf15zlx	4b	10w
+磯部ふれあい公園	0uskz101j3	3g	e
+磯部ふれあい公園	0uu5g100xn	3g	e
+磯部プール	0utfm1010m	4b	e
+磯部ミニ公園	0zb9l12x9x	31	19d
+磯部モータース	0utdh100vn	59	e
+磯部やな	0yxt414efi	7	16n
+磯部ラジオ店	0webq13uer	3y	1da
+磯部レディースクリニック	0txcb0o3mh	2h	je
+磯部ろうそく店	0w2ed10sef	2w	rr
+磯部不動産鑑定	0wtkl15vlj	3d	11f
+磯部中学校	0usj60zz8x	3a	e
+磯部会館	0zbf812xcu	3h	19d
+磯部住宅土地	0x3tr162he	3d	10i
+磯部児童公園	0xo8j17cen	3g	91
+磯部児童公園	0yxzw14f6i	3g	16n
+磯部八幡宮	0x8sm15jpi	40	115
+磯部公園	0yxou14ec1	3g	16n
+磯部公民館	0vi0m12u96	3h	1d4
+磯部公民館	0yka60yu67	3h	11l
+磯部公民館	0zbg412ww2	3h	19d
+磯部内科	0wjfn10b3h	2h	rf
+磯部内科クリニック	0vj6v122b5	2h	1cv
+磯部内科クリニック	0wihc108sh	3l	r5
+磯部内科医院	0wjfi10b3k	2h	rf
+磯部刺繍店	0xsh416g8w	55	vj
+磯部医院	0xc1y14iwq	2h	ld
+磯部医院	0xua916867	2h	u5
+磯部十字路	0xydw17l00	31	9p
+磯部十文字西	0zepj17zyt	31	17u
+磯部商店	0vymn103ms	4a	rt
+磯部商店	0w1a60vh2x	1i	2r
+磯部商店	0xjhe15hvi	4a	u3
+磯部商店	0z8qw179th	5f	185
+磯部図書室	0ut7u100ok	3p	e
+磯部園	0xdzl1698x	5i	ue
+磯部土屋薬局	0zbvg12wt9	54	19d
+磯部地区公民館	10q0n12p2a	3h	tn
+磯部城址城山公園	0yxju14fbv	3g	16n
+磯部堰	0x8kv15jb8	46	115
+磯部堰成り 相模野潤う	0x8kv15jbc	3m	115
+磯部塗装店	1cht31a5br	4a	88
+磯部大橋	0zkhy0zoov	4m	zu
+磯部大神宮	0wsls16ijy	40	9j
+磯部小学校	0ut5j100gf	43	e
+磯部小学校	0yk2b0yudc	43	11l
+磯部小学校	10pwf12p58	43	tn
+糸魚川市立 磯部小学校	10px512p4k	43	tn
+磯部島	0yj9w0yvvj	31	11l
+ハピラインふくい 磯部川橋梁	0ykef0ys6x	4m	11l
+信越半導体 磯部工場	0yxf614ehi	47	16n
+磯部幼稚園	0uszz100jc	49	e
+磯部幼稚園	0ut3l100fa	49	e
+磯部幼稚園	0yxxo14ex8	49	16n
+磯部建設 本社資材部	0zuvt166zq	3d	vw
+磯部提	0zr1h10v3t	w	iv
+磯部提	0zrd110vab	w	iv
+志摩市役所 磯部支所	0ut8710024	4c	e
+磯部新田公園	0xjov16zug	3g	9a
+磯部昌良税理士事務所	0wvl615vvt	3d	11f
+磯部有料駐車場	0y3oc162wd	5k	bi
+磯部桜川公園	0yazn15lol	3g	co
+磯部桜川公園	0z2qv175so	3g	17x
+磯部歯科	0x72t15xf3	4n	10j
+磯部歯科医院	0wevm0yiqa	4n	xv
+磯部歯科医院	0wjfi10b3f	4n	rf
+磯部歯科医院	0xjt713rir	4n	l7
+磯部歯科医院	0xo4z16f35	4n	u7
+磯部歯科医院	0xpvh16f8w	4n	ve
+磯部歯科医院	0z298175tl	4n	17x
+磯部温泉会館	0yubj14g47	50	16o
+磯部温泉会館	0yxqc14e8e	4s	16n
+磯部温泉入口 (おりば)	0yyd714ed6	31	16n
+磯部温泉入口 (のりば)	0yybk14e8n	31	16n
+磯部温泉 夕焼け小焼けのお宿 高台旅館	0yxzs14e4e	1t	16n
+磯部温泉赤城神社	0yxro14edv	4e	16n
+磯部湯	0z4wf14v3u	50	16g
+磯部用水記念碑	0ykc60yu8m	3m	11l
+磯部町	0zex017zx0	57	17u
+磯部町一丁目	0zrnx10ve8	31	iv
+磯部町三丁目	0zrg810vbu	31	iv
+磯部町上之郷	0utnr1011j	57	e
+磯部町健康福祉センター	0ut270zzkl	3c	e
+磯部町公園	0zrpd10v90	3g	iv
+磯部町四丁目	0zrcy10vf5	31	iv
+磯部町恵利原	0utue100bl	57	e
+磯部町東	0zel7180a3	31	17u
+磯部町檜山	0ur2y0zxg2	57	e
+磯部町穴川	0uses1011o	57	e
+磯部町緑地	0zkc70zp8c	3g	zu
+磯部町迫間	0ut8110024	57	e
+磯部畑野商店横	0zbct12x7c	31	19d
+磯部畜産	10fy913xup	5i	ti
+磯部畳商店	0xlx715y2r	3x	ty
+磯部百花園徳川店	0wjsh10a2x	28	rf
+磯部百花園本店	0wfrb109nv	28	ri
+磯部皮膚科医院	0wq8r10ch3	2h	s0
+磯部真砂町ビル	0x3sb1632s	4b	10i
+磯部石油店	0xx4r15ly3	2e	bx
+磯部神社	0utc6100lj	40	e
+磯部神社	0w0z90vuw9	40	2n
+磯部神社	0z44q16nw0	40	vo
+ファミリーマート 磯部穴川店	0urbf1017q	2k	e
+磯部笑店	0wvs61623i	7	10x
+磯部簡易郵便局	122gn18zr2	5d	156
+磯部紙工	0ve9a0xcg4	4b	f9
+磯部組	0vt230zhqx	3d	r
+磯部胃腸科内科	0uytm0wwya	2h	fs
+磯部自動車整備工場	0tuob0ngd2	59	12c
+磯部自動車鈑金塗装	0v46m0xxv8	59	gp
+磯部自転車商会	0vix512b4d	52	1d3
+磯部自転車商会	0wh3h0ztn5	52	rw
+磯部興業	0xwh716cnw	3d	cb
+磯部茶屋	0yycu14e96	1c	16n
+磯部表具店	0ww6n15fpb	4a	10e
+磯部表具店	0wytg15426	4a	118
+磯部西幼稚園	0yk3n0yues	49	11l
+磯部詩碑公園	0yxsl14edr	3g	16n
+磯部質店	0z0ko15o9u	4a	w3
+磯部輝石華道茶道教室	0yp0u17gv6	4c	182
+磯部郵便局	0ustl100li	5d	e
+磯部郵便局	0yxpe14edk	5d	16n
+磯部郷土民俗資料館	0x8re15jd0	51	115
+磯部釣具店	0we4w13tzz	2t	1da
+磯部頭首工	0x8k715j3l	46	115
+磯部頭首工公園	0x8j815jb0	3g	115
+磯部飯浜簡易郵便局	0usa7102vb	5d	e
+磯部館跡	0ynko16b0e	57	17j
+磯郵便局	0ypxg0siox	5d	ot
+磯里	0wt8t15drn	1v	103
+磯里	0xnd11722n	5e	92
+磯重	0x01d15pw2	7	11d
+BAR 磯野	185jx17vja	1k	1br
+磯野きもの学園	0x37u162xr	3u	10i
+磯野ブリキ店	0xnaj1720p	4a	92
+磯野ブルーベリー園 (茨城県) Isono blueberry Farm	0z98n17mtk	5a	17m
+磯野保	12n5r133qh	3p	sy
+磯野入口	0z9ry17ns6	31	17m
+磯野医院	0zhdp187zs	3l	17v
+磯野台グラウンド	0x8ri15l6m	2s	115
+磯野台体育施設(体育館)	0x8tb15l7d	2s	115
+磯野商会	0vkx4120ft	59	1cv
+磯野商店	0uo1v0tmxb	5i	1dm
+磯野商店	0xpaj16tz8	5i	a6
+磯野圭甫茶道教授	0xial165kj	4c	tz
+磯野塗装	0v5r60xb6d	4a	e8
+磯野家	0vfxs0x4yb	7	eq
+磯野家	0w4zr16kg3	1k	ai
+磯野家	0xkm216ddr	7	u0
+磯野家	0xp1e185z4	7	9r
+鮨 磯野家	0vgdf0x7xn	3	eb
+磯野寺	0x61x0yqwm	40	xx
+磯野屋菓子舗	0zj9310vqs	1h	iv
+磯野工務店	0xhzo13szk	3d	l7
+磯野担二郎	0w5gx0xpq6	n	16
+磯野旅館	199sq17gd3	1s	1bc
+磯野梅三郎	0w5ge0xpq8	3	16
+磯野機械	0w5be0xqe5	4a	11
+磯野歯科医院	0ulep0x2vu	4n	ba
+磯野歯科医院	0w0d50xpkz	4n	13
+磯野水産白浜本店	0tbg40wvvv	4	b9
+磯野池	0wtze15de4	46	10e
+磯野治療院	0vkts0ul9y	50	mp
+磯野漁太郎 難波店	0vfk90x86w	5j	eb
+磯野研究館	0xmxv15o9c	4b	ua
+磯野第二駐車場	0w38d0xq85	5k	15
+磯野米穀店	0vk810ws8a	2u	3a
+磯野自動車工業	1crut1bg1y	59	3s
+磯野製麺	0uuol0qrcr	47	pd
+磯野鈑金塗装工業所	0xr6g16edf	59	ve
+磯野開化堂	0xatq0wkez	1o	1l
+磯金	0tw180nhqw	1k	12c
+磯金漁業部枝幸港	1df1a19rty	7	6a
+あじか磯釣センター	0snff0kinn	2s	18r
+磯釣センターかまて 本店	0vlal0pg5w	2t	oo
+太海フラワー磯釣りセンター	0wbbn172qx	3g	ak
+磯銀	0vhbk0x7u9	5e	et
+磯銀寿し	180nw1a0ww	3	1bh
+磯銀鮨	0xxb616ohv	3	9v
+叡福寺北古墳	0v4dh0xir1	3m	ff	磯長墓
+磯長山 叡福寺	0v4au0xiu6	3m	ff
+宗祖良忍聖應大師 磯長御廟	0v4b80xis2	3m	ff
+磯長村戰歿英霊之墓	0v4av0xish	3m	ff
+磯長郵便局	0v4bf0xj9c	5d	f0
+叡福寺北古墳	0v4dh0xir1	3m	ff	磯長陵
+磯間商店	0xihu15emx	4a	u3
+磯間嶽	0ob4y0lyi4	45	1fi
+磯間書店	0xjwu15egf	4k	u3
+磯間書店	0xk6k15e7l	4k	u3
+磯間浦安神社	0teql0wyqf	40	b7
+磯間漁港	0teih0wywj	4t	b7
+磯陣	11ai517p1o	4	15f
+磯電機工業所	0xnna16g8i	59	ub
+磯電気商会	0xp2x16ha5	3y	ub
+磯電気工事店	10ci5177uu	3y	w7
+磯食品	0zbpp16yti	5i	vz
+磯食堂 さなか	0vkbw0wqri	5e	3a
+磯香	0ovxx0mks4	7	1gd
+磯香	0smes0kxp6	7	18v
+磯香の宿ふたみ家	0vdaw14hes	1y	1cg
+磯香るやすらぎの宿青倉亭	0w40316sdw	1s	9c
+レストラン磯香瀬	0wfu31615g	7	zv
+サン・ビレッジ磯馴	0ve540wf9h	37	3e
+磯馴橋	0zzmd18g4w	4m	17h
+磯駒	0vktl132d6	7	1d2
+磯駒海苔	0w1gr13bol	5i	1dc
+鮨・磯魚料理安さん 神戸大丸店	0vhdn0wk47	3	36
+武 磯魚料理店	0xwhe168f0	4	cb
+磯鮨	0tz280t1hd	3	ql
+やきとり磯鳥	0xzzt17xph	5e	aj
+磯鳥児童遊園	0s8u10mcne	3c	130
+磯鳥橋	0s8o40mcqv	4m	130
+磯鳥橋	0tsb10n97q	4m	128
+磯鶏	1621h1b2nc	57	nr
+磯鶏保育所	162cs1b23y	49	nr
+磯鶏郵便局	162gl1b2nz	5d	nr
+磯鶏駅 公衆トイレ	162n91b2iw	2x	nr
+磯鷸之庄	0rf4s0mydu	7	yp
+磯鷸之庄 上通り店	0rg2l0myfw	7	yp
+礁崎	0sck00r8wz	31	qt
+礎の石孤児院	0xhjf169w8	3o	u8
+Spot10 近代医学の礎を築いた医学者	0seot0m2qr	57	1w
+礎不動産	12es014tux	3d	t7
+礎会館	0xk5r16ch9	4b	v3
+礎公園	12f3c14u73	3g	t7
+新潟市中央消防署 礎出張所	12f3n14ubf	4r	t7
+平和の礎刻銘者名検索所	0d29t0gk0c	3d	xa
+礎國神社	0vlep12g0i	40	1d6
+平和の礎 歩兵第八聯隊慰霊碑	0vb9g0x5zk	3m	ec
+ウォーターフロント礎町	12euo14txx	37	t7
+礎町	12es514txk	31	t7
+礎町通	12f0o14u3p	1k	t7
+礎町郵便局	12etk14tyr	5d	t7
+久保丁門跡出土 礎石	11pfv17suw	57	143
+佐倉城の礎石	0xp6s17by5	57	91
+大手門の礎石	0z7i416fmw	57	vr
+大手門跡の礎石	10pv317bml	57	155
+小川と百々橋の礎石	0w8080xrj3	57	10
+島根県尋常中学校の礎石	0x6do0ryvp	3m	oj
+旧天守閣の礎石	0uvay0qpdf	57	p7
+江戸の礎石	0xmye16dh6	57	u6
+江戸幕府蔵屋敷の礎石	0xmxs16c6s	57	u6
+王子神社鳥居の礎石	0x4pl15gx6	57	100
+百々橋の礎石	0w8090xriy	3m	10
+百万一心 礎石	0vg7c0r8ah	57	p5
+礎石	0vzx40vm3w	40	2r
+天守の礎石(天守台より移動)	0uvaj0qpdh	3m	p7
+百々橋の礎石(室町小学校内)	0w7tz0xs0a	57	10
+御所ヶ谷神籠石 礎石建物跡	0tb5o0nfdj	57	11z
+礎石建物跡	0wjfd0ynzt	57	xm
+建物の礎石 (汐留遺跡)	0xkvy16d15	57	u0
+筑前国分尼寺跡 礎石(移設)	0sz7o0mifz	57	12m
+南蛮寺の礎石類(姥柳町出土)	0w7qb0xs1t	57	10
+国の礎碑	0wyhi155hz	3m	118
+南風原町平和の礎 祈和の塔	0d9pv0gkie	3g	wq
+名古屋発殿の礎福島正則公	0wi9t107eq	3e	r7
+礎電気	0xpti16epr	4a	ve
+礒之屋	0ozlv0mngo	1o	1gd
+礒合住宅前	0z3bm187d2	31	17c
+礒垣胃腸科外科医院	0wa0t13pev	2h	1da
+あさかクリニック	104ma16wtd	4v	vs	礒外科小児科医院
+あさかクリニック前	104le16wuo	31	vs	礒外科小児科医院前
+礒宮八幡神社	0uqmk0roj4	40	pp
+礒山久理ピアノ教室	0xucq16nre	41	9v
+礒山電機	0vhkx0twum	3y	mu
+礒崎神社	0w2zt0vti6	40	2n
+礒崎神社	0wsoy0yubb	40	xj
+礒﨑神社	0w33a0vs0z	40	2n
+礒崎神社 太鼓倉	0wsr20yuau	4e	xj
+礒川内科	0v3on0t21q	2h	nd
+礒川商事	0xati160rj	2e	10p
+礒川食料品店	0vt5b0vh8y	4a	2r
+仙巌園(礒庭園)前	0owde0mo4f	31	1gd
+礒本商店	0urjl0qpbx	1v	p9
+礒村	0w4o40xs2y	4a	11
+礒村建材店	0u3hp0osrz	4a	jo
+初代市長 礒村彌右衛門之寿像	0vtgm0xh0s	3e	fv
+礒歯科医院	0zipi16ofm	4n	vt
+礒歯科医院	0zqto131t3	4n	1at
+礒歯科医院	10dqp16z82	4n	w5
+礒歯科医院駐車場	10dpy16z88	5k	w5
+礒田	0xma116ee1	7	u0
+礒田歯科クリニック	0vfy80wguk	4n	3d
+礒笛	0vzy616rdd	4	9c
+礒谷式力学療法総本部	0xnu8165ni	4f	u1
+礒谷療法力学整体療院	0rgoj0n3a4	4f	ys
+礒辺ビル	0xbuc16bls	37	ue
+礒邉食品	0xbol16buh	4a	ue
+メゾン礒部	0y5np162mw	37	bg
+礒部バスセンター	0usw3100hk	31	e
+礒部 新川給油所	0tsd20n6n8	2e	12a
+礒部歯科医院	0x9xt15tkz	4n	10u
+礒部神社	1096s10c8k	4e	iz
+寿司の礒部衛	0vjpa1187e	5j	sp
+礒野ホルモン店	0ziv810vvn	5i	iv
+礒野商会	0xcms15po1	28	v6
+礒野商店	0u39y0osvn	4a	jo
+礒野商店山口支店	0ubh50oosx	3d	jf
+礒野池	0v38x0xpsn	46	g7
+礒金醸造工場	0u0y00ocqm	5i	jf
+藤井石油・礦油	0u25x0ne7v	4a	j9
+礪氣整体院オクザキ健康工房	0wywc15bhq	4f	118
+礪波	0xp2516da2	1o	u7
+礪波サナトリウム福井病院	0zn7810e6m	4v	j1
+礪波季節保育園	1g7vn1c38h	49	4z
+ローソン 礪波江波店	0zx8o10exg	2k	j4
+礪波福祉会 特別養護老人ホームやなぜ苑	0zoj210ff2	3c	j1
+礫山古墳	0sieh0mmg1	3m	124
+礫島神社	0vmwd11mke	40	1cx
+いきいき礫川	0xoa316bpv	2n	ul
+礫川公園	0xo1216c07	3g	ul
+礫川地域活動センター	0xoci16bxw	2n	ul
+礫川寿会館	0xoan16brd	3c	ul
+文京区立 礫川小学校	0xo8o16br4	43	ul
+礫川浮世絵美術館	0xo2516c17	51	ul
+大洗海岸の礫浜	0yyqf184j5	4q	17p
+礫浦簡易郵便局	0uoi20zqh9	5d	4
+礫石原公園	0rf6o0m3i8	3g	18p
+創作和食 示右 たすく	0vnqm0x68t	1j	fq
+示庵	0yi26171oa	7	17b
+示現寺	0x0m215m4g	40	11d
+示現寺	0x11t15m7d	40	11d
+示現寺	11zzt16mfa	40	14e
+護法山示現寺	11zz916men	40	14e	示現寺
+示現山千光寺	0vb0u0tmy0	40	n0
+示現山 満願寺	0w6lr0xu96	40	18
+示現於片岡初祖達磨霊像	0vtz90xnhy	3m	fb
+示現流兵法	0oub90mm6p	51	1gd
+示現流兵法所史料館	0oubc0mm6k	51	1gd
+示現流・自顕流 展示室	0owfz0moa1	4b	1gd
+示現流・薬丸自顕流展示室	0owg50moa3	51	1gd
+示現神社	0tkor0mkpo	40	12o
+示範教室	1dgtm19qlz	3t	6b
+示西院	0y2wx0ypyj	57	11u
+示野イオン	0zjdm0zm6u	2o	zu
+示野中中央公園	0zj5m0zm75	3g	zu
+示野中橋	0zix80zm8y	4m	zu
+示野中橋	0zj3u0zllq	4m	zu
+示野中青島公園	0ziz00zm26	3g	zu
+示野公園	0zjg00zlms	3g	zu
+示野南公園	0zj3w0zlq8	3g	zu
+示野南小公園	0zizh0zlp5	3g	zu
+示野橋	0zj5g0zlfo	4m	zu
+示野機器工場団地児童公園	0zjis0zlek	3g	zu
+示野歯科医院	0zk6r0zqu2	4n	zu
+示野珈琲	0zsm010w8k	1b	iv
+示野町児童公園	0zjfo0zlf7	3g	zu
+示野町西小緑道	0zjff0zlgy	3g	zu
+示野神社	0zj5a0zlwq	40	zu
+示野薬局	0zju50zqnm	54	zu
+心体育道 示錬学舎	0ou8h0mkv1	2s	1gd
+礼TEN	0zhnz0zovy	7	zu
+礼ちゃん	0uhxr0q6w5	7	p3
+礼ちゃん食堂	1c7gt1dw3c	8	57
+礼三	0xkg6169wo	1k	v3
+礼三郎 広島風お好み焼き	0vkoi0x0ke	h	2v
+礼仁	0xv8z1749u	1k	9d
+礼内科	0w41j13gqb	2h	1dc
+礼分島緑ヶ丘公園キャンプ場	1ibj0193t7	3g	7p
+礼千	0xk9h16zly	1j	9a
+礼受	1f9351abwk	31	7h
+礼受厳島神社	1f9dk1ac6y	40	7h
+礼受牧場 トリム	1f9gq1acih	1o	7h
+礼受牧場 駐車場	1f9fe1acij	5k	7h
+礼受簡易郵便局	1f8iu1abin	5d	7h
+礼受駅跡	1f8ie1abiw	57	7h
+礼堂	0ux5a0xvxm	4b	gy
+礼堂	0vbmt0xqfg	4b	gl
+礼堂	0vge80xtzy	4b	gb
+ラウンジ礼子	0hyn80kcgw	5e	1fs
+礼子	0vi080x7ze	1k	ee
+礼子	0xoh216f21	1k	u7
+礼子	0xsse168b9	3i	uv
+ヒムと礼子の幸せ食堂ふぁーい	0vcx50x7vu	8	eu
+礼子塾	0wadv0zrvi	3r	k
+礼屋 AYA アヤ	0x88f166kq	1k	10z
+天地・礼心	0t4ai0mahc	12	136
+東方薬膳学院、天地・礼心 養生文化館	0t47l0ma48	51	136
+25-礼拝	0yarm15k9f	3e	co
+礼拝	0r3nw0mukv	4b	ye
+礼拝	11f471408e	31	th
+ひたち平和記念墓地公園・礼拝堂	0zaij17h9d	4c	185
+ルオー礼拝堂	0xwvg13c4q	4e	ks
+春秋苑 礼拝堂	0xg8z15vlw	4e	108
+礼拝堂	0vl8k0qnhk	40	oz
+礼拝堂	0wxoy14izj	4b	1ck
+礼拝堂	0xd8115pyq	3u	v6
+礼拝堂	138me18p2n	40	h7
+青山学院ガウチャー礼拝堂	0xke3168ss	3t	v2
+静岡英和女学院 礼拝堂	0w40a13e76	4b	1db
+礼拝堂・管理事務所	1d54p19tfc	4b	6c
+プレイヤールーム	0uvpt0ws7c	40	fg	礼拝室
+礼拝室	0xt1y17p4i	40	9p
+礼拝室	1cw4c1agac	40	4r
+寺院・礼拝所	1apba18gbi	40	4h
+礼拝石	0w66l0xued	3e	18
+礼拝郵便局	11f5q1408x	5d	th
+礼振峰	1dufa1bmzz	45	5f
+クリエイト礼文	1332a17lj0	4a	k1
+ホテル礼文	1i834193y3	1v	7p
+礼文おみやげセンター	1i80i193x7	28	7p
+礼文デジタルテレビジョン・FMラジオ中継局	1i7y6193f4	3q	7p
+礼文ハイヤー	1i829193wg	39	7p
+礼文ハイヤー車庫	1i8c31940z	3n	7p
+礼文はなや	1i8f11941z	28	7p
+創価学会 礼文会館	1i99o194kt	4b	7p
+礼文商業協同組合	1i85i193z1	3d	7p
+ニッポンレンタカー 礼文営業所	1i85f193z3	39	7p
+宗谷総合振興局 礼文地区水産技術普及指導所	1i8uf194bx	4b	7p
+礼文岳	1idr5191m3	45	7p
+礼文島うに工房	1iitp1934l	4a	7p
+礼文島三井観光ホテル	1i8eo19425	1v	7p
+礼文島 民宿 ・居酒屋 香栄丸	1i8571941e	1x	7p
+礼文島 民宿海憧	1iiu81933j	1x	7p
+礼文島温泉 うすゆきの湯	1i86f19415	4s	7p
+礼文島金田岬	1ikkv192xd	3g	7p
+礼文森林事務所	1i8tv194bp	3d	7p
+礼文滝	1i9lx191fc	57	7p
+礼文町	1i8ea19416	57	7p
+礼文町スポーツ文化交流センター 輝交流館	1iirv1933j	3h	7p
+礼文町商工会	1i857193yy	3d	7p
+礼文町商工会館	1i85d193z2	4b	7p
+礼文町庁舎	1i8bz19409	4c	7p
+礼文町役場	1i8e61941v	4c	7p
+礼文町役場 船泊支所	1iirp1932u	4c	7p
+礼文町町民センター	1i8ex1942a	3n	7p
+礼文町町民活動総合センター(ピスカ21)	1i84i193xw	3h	7p
+礼文町立船泊中学校	1iiok1931a	3a	7p
+礼文町立船泊小学校	1iile192zk	43	7p
+礼文町立須古頓小学校跡地	1ikbk18y23	57	7p
+礼文町立香深中学校	1i8hq193yq	3a	7p
+礼文町立香深井小学校	1ib8w193ui	43	7p
+礼文町総合公園	1iiry192y1	3g	7p
+礼文町船泊支所	1iirx1933k	4c	7p
+礼文町船泊歯科診療所	1ijb1193bk	4n	7p
+礼文町郷土資料館	1i845193xi	51	7p
+礼文町香深歯科診療所	1i8gi19415	4n	7p
+礼文町高山植物園	1ihle194nh	3g	7p
+礼文町高山植物培養センター	1ihky194mb	3d	7p
+礼文石油	1i8pm194as	2e	7p
+礼文神社	1ij70193b4	4e	7p
+礼文空港	1ik49193en	4z	7p
+礼文空港(休止中)	1ijwy193kd	3b	7p
+礼文自動車整備工場	1i8v2194da	47	7p
+礼文船泊デジタルテレビジョン中継局	1ik0w19312	3q	7p
+礼文船泊デジタルテレビジョン中継局(民放)	1ik1j1931g	3q	7p
+礼文荘	1iilr192j8	1s	7p
+礼文華 キャンプ場	1cdtu184yx	25	8d
+礼文華小学校	1cedn184w0	43	8d
+礼文華海岸	1ce4x186jo	4q	8d
+礼文華海浜公園	1cduf184x4	3g	8d
+礼文華海浜公園	1ce3i185bh	3g	8d
+豊浦 礼文華 漁港	1ce3y185dg	4t	8d
+礼文観光レンタカー	1i833193wm	39	7p
+礼文郵便局	1ceal1851j	5d	8d
+礼文香深郵便局	1i8c5193zt	5d	7p
+北海道礼文高等学校	1ifl8194q9	5m	7p	礼文高校
+北海道礼文高等学校	1ifl8194q9	5m	7p	礼文高等学校
+礼文高等学校	1ifj8194q9	5m	7p
+イケダ礼服	0ve4q0xb3y	4a	er
+オータニ礼服	0vkwp0x6nu	55	ep
+礼服レンタル レンタルのやました糸魚川配送センター	10iwx12amo	28	tn
+礼木公園	0w3yz10dag	3g	s2
+礼林寺	0xrrx16s4y	40	9n
+礼正寺	0x5fi15nao	40	11a
+礼武卓球道場	0xl3g16lh2	2r	uz
+礼湯泉源	0upme0ny30	57	jn
+礼漢方鍼灸院	0v0ys0xept	4f	f2
+礼禧や	0xdfm166y8	3y	ue
+礼羽	0ykrn15zc9	31	bz
+礼羽コミュニティセンター	0yklw15yyq	3h	bz
+礼羽コミュニティセンター前	0ykky15yzp	31	bz
+礼羽幼稚園	0ykmr15yyt	49	bz
+礼羽東	0yk6015zjz	31	bz
+礼羽西	0ykb815za2	31	bz
+礼花	0xr8z16fxj	1k	vj
+礼華	0xmh9168zq	12	um
+礼華 四君子草 - しくんしそう	0xldk16cmi	12	u6
+礼華青彎居	0xl1e169d5	5j	v3
+礼華 青鸞居	0xl1b169co	12	v3
+礼誠堂 はり・きゅう整骨院	0y0bw15ks5	4f	cx
+礼讃	0vihs1203m	8	1cv
+礼通公園	0vslz11anx	3g	sm
+喫茶 礼門	0w3oa13e89	1b	1db
+礼音	0w0na10rlx	1k	rr
+礼香寺	1i8dy193nv	40	7p
+礼香寺	1i8gs1941z	40	7p
+礼駒内橋	1csi317i0y	4m	5g
+YASHIRO 社 DINING BAR	0vfwa0x85z	1o	eb
+社)fukucier	11icx16pu5	2h	147
+(社)Japan Ballet Workout Association	0xl7b169tz	2s	v3
+社PA (上り)	0vz950w5eq	2m	2m
+社PA(上り) IC	0vz8s0w554	2b	2m
+社PA (下り)	0vz620w5fh	2m	2m
+社PA(下り) IC	0vz830w5oa	2b	2m
+DodRun(社PA下り内)	0vz670w5fs	3g	2m
+イメージデザイン社/アイデコリス	0dm9r0glmn	4a	ws
+宝くじチャンスセンター 社イオン	0vyup0w2dn	4a	2m	社イオンチャンスセンター
+社イオンチャンスセンター	0vyt90w2ge	2j	2m
+ソーデン社 イーコム事業部.	0vc0c0tp9v	3d	mw
+ソーデン社イーコム事業部	0vc0w0toq4	3y	mw
+社オートメ	0vy7h0w2g9	4a	2m
+(社)かおりの里かおり園	0s9cn0me03	3c	130
+社が丘公園	0wioe10h5h	3g	sr
+セイコー社クリーニング	0vh1t0wj4e	2i	36
+ウイルテック 社サポートセンター	0w04e0w2d9	2y	2m
+屋上のお社さま	0xcpl160qy	40	10w
+ソーデン社 シュリコム事業部/ネットワーク事業部	0vbb00toek	3d	mw
+城西の社 ショッピングモール	0yytj15fs6	2o	16l
+オリオン社 スタジオ	0zjya0zpwt	3d	zu
+社スポーツレーン	0vyxa0w2g3	2s	2m
+社たかはし内科クリニック	0vi5011wlb	2h	1cv
+大宮の社の地	0xm0t1639n	57	ur
+社ノ木	0ts0l0nfcp	1h	12c
+社ノ木	0ts2b0nf03	1h	12c
+くにひろ社ノ木クリニック	0ts230nf12	2h	12c
+社ノ木中央薬局	0ts200nf0l	54	12c
+社ノ木二丁目バス停	0ts140nfak	31	12c
+サンキュードラッグ 社ノ木薬局	0ts2i0nf9f	54	12c
+さかい社の杜クリニック	0v8sv0x772	2h	e6
+社の灯	0v8710xfbw	2c	fp
+ゆずりは飲温所・社の足湯	0zrvt148n8	4s	16e
+社 バスターミナル	0vyyv0w2ml	3b	2m
+かじやまちの社ビル	0oty80mmbf	4b	1gd
+ガイビ社ビル	0winp10apf	3n	r9
+オリオン社プラス	0vjzf0x79f	28	ep
+(社)マチグラフィー	0xo0t1656z	3d	u1
+社)みえ円満相続支援センター	0w2m20zm1f	3d	6
+社(やしろ) らーめん 初代 社 七飯店	1awh618dba	n	3u
+(社)やどかりの里大宮東部生活支援センター	0y3k6164ub	3c	bo
+社万部山	1bq5r1cedd	45	5z
+社上久米郵便局	0vz6x0w7py	5d	2m
+社上本町	0vz6b0w2ny	31	2m
+(社)世界全極真 東京清水道場	0xp7o15rbp	4h	ug
+カメリア社中	14u0b1ak0x	5i	np
+ゆかい社中そらぐみ	0u4fj0v6ew	4a	pz
+千都の社中央	0xere15rjh	31	v6
+社中央保育園	0ye2d0yotb	49	11r
+社中央公園	0vywl0w392	3g	2m
+社中央公園	0yeek0yoew	3g	11r
+社中央第二保育園	0yeg00yody	49	11r
+社中学校	0yevc0yosh	3a	11r
+社中学校	0yfpq0yrb8	3a	11r
+宮町通り 社乃風	0yajl12u3i	4a	1an
+日本社会事業大学	0xsic15t1s	3t	v1	社事大
+大人の社交BAR どろんじょ	0wiad108cw	3i	r5
+リバース横雲 (社交ダンスおしえます)	127gb152ws	3i	tu
+Nagisa社交ダンスクラブ	0w65t0xzzd	1k	xh
+社交ダンスシューズ マジェスト WEB本店	0y13b162i0	2t	bf
+社交ダンススクールスタジオ21	0t38u0mbcp	2s	137
+かみはら社交ダンススタジオ	0s6tv0ozid	3r	dk
+社交ダンススタジオM	0t4ze0madc	2s	136
+社交ダンススタジオ Sora	0xmd116htd	2s	v0
+社交ダンススタジオ ダンスゾーン	1326h17kce	2s	k1
+社交ダンスホール ダンスサロンメモリー	0xq52168xj	2s	vi
+上田ダンススクール 社交ダンス・レンタルスタジオ	0whum13zbn	2s	1cj
+社交ダンス 安信ダンス教室	0t3zg0ma7z	2s	136
+社交ダンス 広島デザインスタジオbhm	0v0pq0qoaq	2a	pb
+かわい社交ダンス教室	1689519bi6	2s	o0
+社交ダンス教室	13t8418xc1	3u	hf
+社交ダンス教室 スタジオこまち西京極本校	0w55e0xohq	2s	16
+社交ダンス教室 トゥヒール	0vgru0x5do	2s	en
+アート社交ダンス練習場	0vjcj0ws2q	2s	3a
+山の社交場てっぺん茶屋	171sl1aj42	1c	ni
+まちの社交場暮らしの道具オケ	0zj4d12vt8	1o	1at
+山形屋 社交室	0ouim0mmk9	4w	1gd
+社交酒場 イム	0wi1f108dy	1j	r5
+メディカル・プリンシプル社 京都支社	0w5re0xrzs	3d	12
+社人堂みどり児童遊園地	0w2qu0y3y4	3g	xh
+社会 あいざと会	0u96m0uzac	2h	pt
+産総研 社会イノベーション棟	0y2dm16r13	3t	9w
+社会インフラ材料学研究室&スマートインフラ研究所	0vl8r12hut	3t	1d6
+社会 かりゆし会	0dda60gnmc	2h	xb
+社会 こぶし ウトナイ病院	1clw41aiph	2h	88
+社会 ささき会	0vhjg0xd2k	2h	ey
+朝日企業 社会システム営業第一部	0vhog0x9al	4a	ee
+社会 ジャパンメディカルアライアンス	0x3ym15jt3	2h	111
+社会 ジャパンメディカルアライアンス 職員専用駐車場	0x3u215jxr	5k	111
+わかたけ社会センター	0xwn816vg3	3c	9w
+デンソー 社会ソリューション / Denso	0w52k10gdv	4a	r1
+足立明るい社会づくりの会	0xtbk16h4e	3o	vj
+社会 へいあん 平安病院	0dd3u0gk03	4v	x4
+社会 ペガサス	0v6g20x544	2h	e9
+社会を明るくする運動発祥の地	0xlbm16cxp	57	u0
+社会 一成会 木村病院	0xqtz16ebr	4v	ve
+社会 三宝会南港病院ケアプランセンター	0vc6p0x67i	4v	ec
+社会 三宝会平野東図書館前病院	0vcf90xcl7	2h	ei
+社会 三思会 とうめい栄町クリニック	0x3fb15hhj	3l	100
+社会三思会愛川クリニック	0xa2315ggc	2h	10g
+社会 三栄会 中央林間病院 健診センター	0x8mf15ohs	2h	102
+きしろ社会事業会 鎌倉プライエムきしろ	0wxfu15sl4	3c	10l
+社会事業大学	0xsi715t7c	31	v1
+社会事業大学前	0xsn315taq	31	v1
+社会事業大学前バス停	0xsmu15tb1	31	v1
+東京科学大学 社会人アカデミー	0xj3o16bpb	3t	v3
+社会人のつながりと交流をつくるAgite(アジト)北九州市	0tpp90n2xk	1a	127
+社会人交流カフェ~原宿ゆるカフェ会	0xl9m168d8	1a	v2
+社会人力開発センター	0vi6g0x81g	3u	ee
+社会人学習室	0xjn115vso	3h	vh
+社会人講師による個別指導 マチ塾(武蔵新城)	0xenf162pv	3r	107
+社会 仁愛会 もこもこ保育園	0dej60gjuk	49	x4
+社会 令和会	0rfgi0myr7	2h	yp
+社会 佐藤会 弓削病院	0rjus0n4b2	2h	yq
+しらかば社会体育館	0yl5j13lpf	2s	19a
+住田町 社会体育館	1516y1a8pn	3h	nl
+佐久穂町しらかば社会体育館	0yl4i13lpo	2p	19a
+社会体育館	0wibe0sj0t	2s	1ez
+社会体育館	0xpff12ffv	2s	1b2
+社会保険センター 浜松	0vinp120vl	3u	1cv
+社会保険下関厚生病院	0tx390nekw	4v	j9
+社会保険中京病院	0wdu51085a	4v	ra
+JCHO 東京山手メディカルセンター	0xns9167zl	4v	um	社会保険中央総合病院
+社会保険久留米第一病院	0sjn10mj7s	4v	124
+コザ社会保険事務所	0dkqu0gpuj	3w	x3
+社会保険事務所	0ucyr0oj9f	5k	jf
+社会保険事務所	0wex814iyh	31	1ca
+社会保険事務所入口	0rjwt0licy	31	18y
+社会保険事務所入口	0wdrq14ftd	31	1cu
+社会保険事務所前	0u5uf0ruge	31	qg
+社会保険二本松病院	11pa517rsl	4v	143
+社会保険二瀬病院	0t9u90mu6n	4v	13w
+社会保険京都病院	0w8gp0xryi	4v	14
+社会保険健康センター	0z4db16abn	3h	vx
+タカギ社会保険労務士	12brd14ozu	3n	td
+いまにし社会保険労務士・FP事務所	1dno119we1	4a	6b
+すずき社会保険労務士・fp事務所	0vnj11231p	3d	1cv
+社会保険労務士オフィス スギモト	0x67g15xzl	3d	10j
+社会保険労務士オフィス内田	0vahe0tiva	3d	mo
+社会保険労務士オフィス新潟	129mu14lfw	3d	td
+社会保険労務士 くぼた労務行政事務所	0vi120x96l	2y	ee
+社会保険労務士シモダイラ事務所	0xr7j16j23	2y	vf
+行政書士・社会保険労務士とみの法務事務所	0tpbu0ncbq	3d	128
+社会保険労務士なおざき博子事務所	0t6c30mfzp	3o	13k
+行政書士・社会保険労務士にしむら労法務事務所 三重県津市	0vjeu0ze83	3d	l
+社会保険労務士ふかがわ事務所	0qxrr0mt4l	3n	y3
+社会保険労務士 マコト事務所	0xzst16stv	3d	9w
+社会保険労務士みつぼし事務所	0w3xa0xng5	3d	1a
+社会保険労務士・中小企業診断士久保事務所	0xn1316dz3	3d	u6
+MTW社会保険労務士事務所	0vf3p0yplt	4b	3
+Naka 社会保険労務士事務所	0x2sh10i93	3d	ll
+Naka 社会保険労務士事務所	0x41p10j04	3d	mc
+Ymt社会保険労務士事務所	0x5ko161p2	3d	10t
+いいじま社会保険労務士事務所	0xo3n161dn	3d	ur
+おひさま 社会保険労務士事務所	0y39m15r2q	2a	cd
+おもろ社会保険労務士事務所	0d8sl0ggxo	3d	xd
+かなまき社会保険労務士事務所	0xy2x15hsd	3d	bx
+かなみ社会保険労務士事務所	0vs8t0x1ja	3d	2w
+くろかわ社会保険労務士事務所	0vc6o0xfqp	3d	dy
+げんき社会保険労務士事務所	0x0uu0zwz6	3d	lx
+さとう社会保険労務士事務所	1023o12ztm	3d	19b
+しのざき社会保険労務士事務所	0t37c0miv7	2a	12n
+たや社会保険労務士事務所	0wwho15v29	3d	11f
+つかはら社会保険労務士事務所	0x6zo15xpz	3d	10j
+ななおり社会保険労務士事務所	0vgrb11s47	3d	1cv
+ななお社会保険労務士事務所	0vrfu0vgxr	3d	2r
+はまだ社会保険労務士事務所	0xktb16cnm	3d	v3
+ひぐち社会保険労務士事務所	0yitc184ii	3d	18c
+ひまわり社会保険労務士事務所	0tq550n6g6	3d	126

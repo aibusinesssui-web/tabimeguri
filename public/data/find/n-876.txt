@@ -1,0 +1,2600 @@
+国立駅北口バス停	0xndi15oh4	31	ua
+国見小学校前 バス停	1367x18odd	31	h7
+国道下鳥羽 バス停	0w0mz0xqw2	31	13
+国道中山 バス停	0w3500xlq4	31	1a
+国道南笠 バス停	0w4yp0y602	31	xt
+国道尻手バス停	0xa8e166vs	31	10z
+国道平戸バス停	0x1uw15xb4	31	10l
+国道招提バス停	0vsrh0xn21	31	fb
+国際基督教大学入口バス停	0xmda15vla	31	ty
+国際展示場駅入口バス停	0xiab16f9p	31	v0
+国領七丁目バス停	0xj7915x6a	31	vh
+国領駅バス停	0xjj515x4b	31	vh
+園生町交差点 バス停	0xjjx172zw	31	97
+園田バス停	0dkg40gpjd	31	x3
+園芸高校前バス停	0xh0m1648w	31	tz
+土井団地バス停	0t8kq0mfny	31	13b
+土佐堀一丁目バス停	0vhg10x7ep	31	et
+土佐堀二丁目バス停	0vha10x741	31	et
+土呂駅西口バス停	0y5b8162sl	31	bg
+土居仲バス停	0sgin0r1q8	31	qn
+土居町バス停	0t5440mb3u	31	138
+土庄本町バス停	0v1on0uen0	31	1dj
+土支田二丁目バス停	0xsdd16164	31	vc
+土支田八幡前バス停	0xshc161gj	31	vc
+土橋駅バス停	0w9w910ps6	31	sq
+土浦一中前バス停	0ygze17a6s	31	17k
+土盛バス停	0i4ow0ktqb	31	1fs
+地下鉄あびこ バス停	0vaj60x8zj	31	ed
+地下鉄住之江公園駅前バス停	0vb8d0x5yq	31	ec
+地下鉄八田バス停	0wgxh104fg	31	r6
+地下鉄動物園前バス停	0vear0x8eq	31	eo
+地下鉄守口 バス停	0vl9o0xd0f	31	f1
+地下鉄小路 バス停	0vf8o0xcc7	31	er
+地下鉄平針 バス停	0wew310gaj	31	rc
+地下鉄月寒中央駅前バス停	1dd2n19uxp	31	6j
+地下鉄白石駅バス停	1de7519uxl	31	6h
+地下鉄白石駅バス停	1dekv19vg9	31	6h
+地下鉄自由ヶ丘バス停	0wiy910d6z	31	r9
+地下鉄花園町バス停	0vdvl0x7sp	31	eu
+地下鉄長居バス停	0vb930x93u	31	ed
+地蔵前 バス停	0wvr815x00	31	11f
+坂下二丁目バス停	0xtpl166u3	31	uv
+坂本坂上バス停	0wqjj164qn	31	110
+坂本比叡山口駅バス停	0waw20y0n4	31	xh
+坂本町バス停	0rd880l5ba	31	190
+坂瀬バス停	0t3vv0mgaz	31	12v
+坪井バス停	0ut9d0qgjj	31	p8
+垂水港バス停	0olyu0mx2g	31	1fo
+垳公民館バス停	0xvca16ivn	31	by
+城ヶ島大橋バス停	0wgdr1629f	31	zv
+城下町長府バス停	0u02m0nk2e	31	j9
+城北団地バス停	0x9740uhhk	31	1f8
+城北橋バス停	0ui4h0wihd	31	au
+城南バス停	0ww7z15o8r	31	11d
+城南一丁目バス停	0ww5015om7	31	11d
+城南宮前 バス停	0w1jr0xr9m	31	13
+城南島二丁目バス停	0xe8u16due	31	ue
+城南島四丁目バス停	0xe6j16efs	31	ue
+城山バス停	0x2b315kfr	31	111
+城山公園 バス停	0xj5b15rry	31	va
+城山公園バス停	0x39v15mgp	31	11a
+城戸 バス停	0ulz30xr5t	31	g3
+城端駅前バス停	0zeu310837	31	iu
+城西三丁目バス停	0t3u20m7bh	31	13a
+城西小学校 バス停	0xcgs17mgl	31	9u
+城西病院 バス停	0whls105b0	31	r7
+城見一丁目バス停	0vhnj0xafi	31	eb
+埼大裏バス停	0xzqy160s0	31	bk
+埼玉古墳公園前バス停	0ykaq15qq0	31	d7
+埼玉大学バス停	0y06b160wd	31	bk
+堀切五丁目バス停	0xrd416hxi	31	vf
+堀川バス停	0rjgm0mzkj	31	yq
+堀川三条 バス停	0w61k0xreh	31	12
+堀川上立売 バス停	0w7va0xrfd	31	10
+堀川下立売バス停	0w6y60xrf0	31	10
+堀川小学校前 バス停	0vi1n0x94j	31	ee
+堀川小学校前 バス停	0wykr154d0	31	118
+堀川御池バス停	0w68z0xrhi	31	12
+堀江六丁目バス停	0xjy116mzp	31	a0
+堀江団地入口バス停	0xjjb16l4h	31	uz
+堀田通五丁目バス停	0wfh8109il	1k	ri
+堂崎天主堂入口バス停	0rc3o0ixaf	31	18h
+堅田駅バス停	0weps0y40l	31	xh
+堰場バス停	0xilb15m73	31	u3
+堺町バス停	0t29r0t0t3	31	1eo
+堺町御池 バス停	0w6920xsb7	31	12
+堺筋本町バス停	0vgsh0x8h5	31	eb
+堺駅南口バス停	0v8y40x5g6	31	e6
+塔原バス停	0ut3e0x2kq	31	fs
+塚原バス停	0pg7s0nsg6	31	im
+塚原バス停	0qtb90o9vq	31	il
+塚本駅前バス停	0vj4o0x5mr	31	ev
+塚脇 バス停	0vvff0xf6b	31	fv
+塩久津バス停	0w8zy14ir6	31	1cu
+塩付通五丁目バス停	0wgjq10axw	31	re
+塩小路高倉バス停	0w4f70xsbi	31	11
+塩川バス停	0e48i0h47u	31	wr
+塩浜町 バス停	0va4j0x56g	31	e6
+境木中学校前 バス停	0x35c15xyl	31	10j
+境橋バス停	0xv2o14w1x	31	uf
+境橋バス停	0xvup14xid	31	uf
+境谷大橋 バス停	0w2pk0xlil	31	1a
+増泉一丁目バス停	0zhnq0zo5o	31	zu
+壬生寺道バス停	0w5ow0xqtn	31	12
+壱岐農協前バス停	0t2uw0m4iv	31	13c
+壺屋バス停	0db6n0ghke	31	xe
+変電所バス停	0xwvl16az9	31	cb
+夏見 バス停	0vc0u0yisq	31	5
+夏見北 バス停	0xong16uca	31	a6
+夏見北 バス停	0xpvn16w8b	31	a6
+夏見台団地バス停	0xox616ugc	31	a6
+夕凪バス停	0vfc70x4do	31	eq
+夕焼小焼 バス停	0xl4i156l7	31	u3
+外原バス停	10o710zzo2	31	zd
+外堀通バス停	0wj2i1083r	31	r5
+外堀通バス停	0wk42105rd	31	rk
+外旭川市営住宅前 バス停	16c1v172dw	31	164
+外環三条 バス停	0w4ik0xwgw	31	17
+多々良中央中学校 バス停	0t7xb0mevk	31	13b
+多摩川大橋バス停	0xco5167tp	31	ue
+多摩川駅バス停	0xeoz165pf	31	ue
+多比バス停	0w9b714igw	31	1cu
+多治米五丁目 バス停	0v0aa0snss	31	po
+多治見駅前バス停	0wva210p67	31	lq
+多治見駅北口バス停	0wvbg10ozo	31	lq
+多田神社前バス停	0vuhp0x0kg	31	2w
+多磨霊園裏門バス停	0xml515taj	31	ui
+多賀郵便局入口バス停	0zh9w18820	31	17v
+大下バス停	0xpsc16e4p	31	ve
+大串バス停	0rv9u0kusg	31	18x
+大久保一丁目 バス停	0xmeb16yop	31	a5
+大久保二丁目バス停	0xni5168fa	31	um
+大久保団地 バス停	0xm1z16ydz	31	a5
+大久保通りバス停	0xnk0168pf	31	um
+大久保駅前バス停	0vgwe0w0py	31	30
+大久手バス停	0whyg10auj	31	r9
+大井水産物埠頭前バス停	0xf1516dos	31	ue
+大井町駅バス停	0xg7716arc	31	u8
+大井競馬場駅前バス停	0xfe516bje	31	u8
+大倉バス停	0x0mt1532w	31	118
+大内宿入口バス停	1158a16kgb	31	141
+大内観音入口バス停	0w77413j5q	31	1da
+大原バス停	0wen20xxea	31	18
+大口バス停	0pul30mqmi	31	1ff
+大名二丁目バス停	0t4kt0m9xk	31	136
+大和田二丁目バス停	0xkni15hqz	31	u3
+大和町バス停	0xs78168q9	31	uv
+大坂台バス停	0wznd15uha	31	10l
+大垣駅北口バス停	0wxtj0zma5	31	lr
+大場坂上バス停	0xcwm15vig	31	10y
+大場町バス停	0xdju15vka	31	10y
+大安寺 - バス停	0vfzb0xwhw	31	gb
+大宝橋バス停	0vqr410hjs	31	sj
+大宮五条バス停	0w53u0xr79	31	11
+大山バス停	0dght0gly4	31	wx
+大山崎町体育館前 バス停	0vy2l0xn7q	31	1i
+大山東町 バス停	0xr6q168pe	31	uv
+大山祇神社前 バス停	0ujg80rvf0	31	qg
+大岡交番前バス停	0x1iq160fa	31	10k
+大岩バス停	0zppx119ti	31	is
+大岳バス停	0t9ht0m5ii	31	13b
+大岳鍾乳洞入口バス停	0xrz61536f	31	tw
+大島三丁目 バス停	0xml116i1b	31	v0
+大島三丁目バス停	0x9hz169an	31	10a
+大島五丁目バス停	0xmhe16ike	31	v0
+大崎町 バス停	0s85b0kns3	1k	18j
+大川反車庫前 バス停	168zl171mm	31	164
+大川橋バス停	0x7vg168s9	31	10a
+大工町三丁目バス停	0z42k17u21	31	17y
+大師橋下バス停	0xbk616b8r	31	ue
+大平バス停	0de920gjgk	31	x4
+大平台バス停	0wns614vod	31	119
+大平車庫バス停	0wb1d14ixw	31	1cu
+大徳寺前バス停	0w8k30xr4b	31	14
+大慶山 バス停	0xp7016x2j	31	a6
+大成町 バス停	0vm780xhlc	1k	f3
+大成町二丁目バス停	0y1o616hdu	31	d9
+大手町バス停	0xm7e16d1y	31	u6
+大手町西バス停	0tqnm0nakg	31	128
+大手門三丁目バス停	0t4ln0m978	31	136
+大曲バス停	0rcvh0lasy	31	190
+大曽一丁目 バス停	0zidq16mpo	31	vt
+大曽十文字バス停	0ziuy16mpy	31	vt
+大曽根バス停	0wk7y10az8	31	rf
+大杉町 バス停	0wg7e0yhls	31	xv
+大村駅前 バス停	0roaa0lcmv	31	18m
+大栄バス停	0xyiw17ty9	31	9p
+大棚バス停	0xbrr15ztd	31	10w
+大森東中学校バス停	0xdap16aua	31	ue
+大森町 バス停	1anxb18fvg	1k	4h
+大森町バス停	0vgih0xwmz	31	gb
+大森駅バス停	0xex916a8s	31	ue
+大楠バス停	0t3630mbo2	31	137
+大楠芦名口バス停	0wnf21619v	31	110
+大樹寺 バス停	0w3yl10str	31	rr
+大橋バス停	0rdxp0l4yl	31	190
+大橋バス停	0rlag0lhl6	31	18y
+大正坂バス停	0vkpa11yzq	31	1cv
+大江二丁目バス停	0rg5u0mzp0	31	yp
+大池バス停	0x2ai15z10	31	10k
+大河原バス停	0t27p0m3y3	31	13c
+大治西条バス停	0winm1011w	31	qy
+大沼バス停	0xaw715m5t	31	115
+大泉学園駅北口バス停	0xr8v15zbu	31	vc
+大泉寺バス停	0xffa15lqm	31	v6
+大泉町二丁目バス停	0xs4l160uh	31	vc
+大泉第一小学校バス停	0xsg9160co	31	vc
+大波止バス停	0rbkk0l5r6	31	190
+大洗海岸バス停	0yz48184nn	31	17p
+大洗駅入口バス停	0yyvz182ni	31	17p
+大津ヶ丘一丁目バス停	0xybc16vff	31	9w
+大津京駅バス停	0w78i0xzie	31	xh
+大津和バス停	0vfuv0w7fl	31	3c
+大津橋 バス停	0wj5o108cz	31	r5
+大津通バス停	0wiz0108hf	31	r5
+大津駅バス停	0rlm30naf1	31	yb
+大洲町 バス停	0xoyv16o4n	1k	9n
+大洲駅前バス停	0sz370qvzl	31	qm
+大浜バス停	0wmjz168zi	31	110
+大浜中バス停	1dpn718n5v	31	4d
+大浦中学校前 バス停	0raiu0l6ei	31	190
+大淀中三丁目バス停	0visk0x6xc	31	ee
+大清水 - バス停	0wbb610fld	31	rj
+大滝入口 バス停	0vpgj14l7h	31	1ct
+大滝町バス停	0wr3u165oe	31	110
+大瀬岬バス停	0w77u149ku	31	1cu
+大田中央バス停	0uhca0ob4k	31	jl
+大田入口バス停	0yfey14wu0	31	d1
+大田市場 バス停	0xe3t16clr	31	ue
+大田市場北門バス停	0xecr16crg	31	ue
+大田町バス停	0tqzh0ncak	31	128
+大町二丁目バス停	11b0217otu	31	15f
+大町温泉郷 バス停	0zf98126co	31	19n
+大畑バス停	0vgvy120qk	31	1cv
+大畠駅バス停	0txew0q3ws	31	jj
+大石小学校バス停	0vyiy0y3w3	31	xh
+大石橋バス停	0w3tx0xs2p	31	15
+大社町バス停	0vmfa0wvqc	31	3j
+大神宮前バス停	0x06m15dm3	31	zy
+大縄橋バス停	0wwg215fi7	31	10e
+大蓮本通商店街西口バス停	0vdb80xdz2	31	f9
+大蔵バス停	0tppt0n701	31	126
+大街道バス停	0to020rd9u	31	qs
+大街道口バス停	0tnns0rdae	31	qs
+大観山 バス停	0wjl614tty	31	119
+大詫間バス停	0s8wb0m60x	31	12i
+大谷宿 バス停	0x37815kh9	31	111
+大谷小学校バス停	0x3gy15l4n	31	111
+大谷田陸橋バス停	0xtaw16j6z	31	vj
+大谷県営住宅バス停	0y4lv1660b	31	bo
+大豆田バス停	0zihi0znoy	31	zu
+大輪バス停	0wa051295d	31	1cw
+大迫団地バス停	0uwbd0qn2s	31	pe
+大通三丁目バス停	168bt19bej	31	o0
+大運橋通バス停	0vd9o0x5jt	31	eg
+大邸バス停	0x2v615nqs	31	11a
+大里 バス停	0s2t316eg8	31	u2
+大里東口バス停	0ttes0nfyb	31	12c
+大里桃山町バス停	0ts110nfut	31	12c
+大野口 バス停	0v0yz0xbfv	31	ez
+大野新道入口 バス停	1apw818ftr	31	4h
+大野港バス停	0zlsp0zldy	31	zu
+大野港バス停	0znbc0znsp	31	zf
+大門 バス停	0ugos0xdpn	31	be
+大門バス停	0trld0nash	31	128
+大門町 バス停	0w4k40xpco	31	16
+大阪国際大学前バス停	0vr8u0xolf	31	fb
+大阪城大手前バス停	0vh9a0x9j4	31	eb
+大須本町通バス停	0whpi1085c	31	r5
+大須赤門通バス停	0whsh108h6	31	r5
+大館鳳鳴高校前バス停	17g7r183dq	31	15w
+大高駅バス停	0warf10b1k	31	rj
+大黒町中央 バス停	0x6iq16659	31	10z
+大黒税関前バス停	0x4tl166p2	31	10z
+天久保二丁目バス停	0yi51173eq	31	17b
+天使幼稚園バス停	0wvv11628f	31	10x
+天保山バス停	0vemb0x2lj	31	eq
+天台バス停	0x6d315l87	31	10f
+天山バス停	0svzh0mmk9	31	13h
+天山橋 バス停	0tm4s0rdwj	31	qs
+天川川合バス停	0uj790xzen	31	g9
+天文館バス停	0oub90mmcr	31	1gd
+天文館空港バス停	0oubn0mmdd	31	1gd
+天沼車庫バス停	0y31a1637m	31	bi
+天満橋バス停	0vhhf0x98t	31	eb
+天王台駅南口バス停	0y0ph16ycp	31	9q
+天王橋団地バス停	0xpr415jed	31	vb
+天王橋通りバス停	0xvfm16l05	31	bs
+天王町 バス停	0x4ol160pb	31	10j
+天白消防署バス停	0we9u10f7a	31	rc
+天神前バス停	0x1nn161cs	31	10s
+天神前バス停	0xm2b15g4k	31	u3
+天神四丁目バス停	0t4v80majh	31	136
+天神大和証券前バス停	0t4qh0magm	31	136
+天神山 バス停	0xqf115xpq	31	vg
+天神山バス停	0syzn0me9k	31	12x
+天神日銀前バス停	0t4tf0magm	31	136
+天神橋バス停	0vhie0x8xo	31	eb
+天神橋バス停	0wxgb15wvl	31	10n
+天神橋バス停	0x2bo16238	31	10s
+天神橋八丁目バス停	0vjeh0x8qm	31	ee
+天神橋六丁目バス停	0vj5n0x8ss	31	ee
+天神町バス停	0vfsr0tuv8	31	mv
+天神町バス停	0wgrz1629c	31	zv
+天竜二俣駅バス停	0vuke126zd	31	1cw
+天竜区役所バス停	0vvej126o7	31	1cw
+天谷バス停	0wznl15y0q	31	10q
+天都山流氷館 バス停	1fftl1fy9x	31	7w
+太子(バス停)	0waej10e22	3b	sn
+太子道バス停	0w6k20xpv6	31	12
+太宰府バス停	0sz5l0mkln	31	12m
+太宰府市役所前バス停	0sypj0mk0l	31	12m
+太平二丁目バス停	0xni416gqt	31	ub
+太平台バス停	0wupe15ps8	31	11d
+太平四丁目バス停	0xnj716h5d	31	ub
+太田川橋バス停	0v2ic0qt4t	31	pa
+太田窪バス停	0y024165t9	31	bm
+太秦広隆寺前 バス停	0w6hf0xnwr	31	16
+太秦東口バス停	0vnc10xis3	31	f3
+太間町 バス停	0wadg0y1d6	1k	xh
+奄美市役所バス停	0hyer0kckk	31	1fs
+奈佐原バス停	0vuu00xehb	31	fv
+奈保山御陵バス停	0viot0xx8e	31	gb
+奈良交通押熊バス停	0vk2e0xsxq	31	gb
+奈良北団地折返場バス停	0xcv415qik	31	10y
+奈良橋バス停	0xbxw15rvj	31	10y
+奈良橋バス停	0xrgj15mzl	31	ut
+奈良町バス停	0xcnl15rg7	31	10y
+奥戸四丁目バス停	0xpou16klz	31	vf
+奥池 バス停	0vnxg0wrfz	31	3i
+奥沢口 バス停	1doqn190yq	31	5i
+奥浅草バス停	0xoq116fdb	31	u7
+奥湯本入口バス停	0wmr814x3w	31	119
+女体入口バス停	0xqez12e20	31	1b2
+女満別十字街バス停	1f95h1ftbn	31	58
+如意谷住宅前バス停	0vswi0x6j9	31	fl
+妙善寺バス停	0vhau0ttf6	31	mv
+妙心寺北門前 バス停	0w7el0xp1a	31	16
+妙正寺池バス停	0xovv161u1	31	ur
+妙法寺バス停	0x2ke15voa	31	10l
+妻田バス停	0x4t015hps	31	100
+妻籠橋 バス停	0xdv711pl5	31	19e
+姉ヶ崎駅西口バス停	0x6bv16ye8	31	9m
+姫路城大手門前バス停	0vsgi0vhx3	31	2r
+子合バス停	0x6hy15g2c	31	100
+子安台市場前バス停	0x7ev164mo	31	10t
+子安小学校入口バス停	0x78b164ev	31	10t
+子母口住宅前バス停	0xdga162lc	31	10c
+子飼本町 バス停	0rgn00mzba	31	yp
+学園前 バス停	1ap4318jy8	31	4h
+学園大和町三丁目バス停	0vh8g0xr1t	31	gb
+学園大通りバス停	0tpuw0myhc	31	127
+学芸付属小学校バス停	0xhg9164tf	31	tz
+学芸高校前バス停	0vjoa11zz7	31	1cv
+宇佐八幡バス停	0szu80odjo	31	dm
+宇佐駅 バス停	0t04r0ogig	31	dm
+宇和島駅前バス停	0schx0qxq5	31	qn
+宇喜田バス停	0xl3k16k8e	31	uz
+宇地泊バス停	0dfm90gkdc	31	wx
+宇山バス停	0uqv90vwqk	31	32
+宇津木台東バス停	0xmlx15hxy	31	u3
+宇美営業所バス停	0t2ph0miom	31	12n
+宇美町役場入口バス停	0t2vt0mivy	31	12n
+宇部中央バス停	0twoq0o3le	31	je
+宇都宮東高校バス停	0zfd616p9m	31	vt
+守口車庫前バス停	0vkux0xcfz	31	f1
+安佐動物園前 バス停	0v2k90qo3l	31	pb
+安倉バス停	0vqba0wya4	31	2t
+安宅一丁目バス停	0u5mu0v8fm	31	pz
+安房神社前バス停	0vzx616ild	31	ai
+安曇川駅バス停	0wuqm0yc2d	31	xy
+安楽橋バス停	0pbqe0n22d	31	1gc
+安積二丁目 バス停	117ew17nhl	31	15f
+安積黎明高校 バス停	11aju17nse	31	15f
+安良沢バス停	0zwft15ypr	31	vw
+安行出羽バス停	0xz4l16cx7	31	cb
+安行吉蔵 バス停	0xz2416dr5	31	d4
+安部山入口バス停	0toca0nd8m	31	129
+安里バス停	0dbrn0ghlu	31	xe
+安間バス停	0vkf3124pu	31	1cv
+宗像大社前 バス停	0tnbz0mj9x	31	12o
+宗岡公民館バス停	0xy4e15zrn	31	cf
+宗谷岬バス停	1ipaz1b0ov	31	7t
+定山渓大橋バス停	1d8cl19d3m	31	6c
+定山渓車庫前 バス停	1d7s619cpd	31	6c
+宝仙寺前バス停	0xn7q166el	31	u1
+宝塚バス停	0vqtq0wvq6	31	2t
+宝塚西高校前バス停	0vp3e0wuh6	31	2t
+宝当桟橋バス停	0sttu0ldqx	31	1y
+宝性寺バス停	0xjzx161l5	31	tz
+宝木団地バス停	0zk6p16ja6	31	vt
+宝満尾バス停	0t3ss0mf22	31	138
+宝町バス停	0rceo0l5he	31	190
+実籾本郷入口 バス停	0xm5d16zwc	31	a5
+室戸営業所バス停	0sfv10ucwf	31	1ea
+宮下公園バス停	0xkna1687s	31	v2
+宮下橋バス停	0xzk4168b6	31	cb
+宮下町 バス停	0y4yk15rpz	1k	cd
+宮之浦 バス停	0mcc80mnlp	31	1fv
+宮内バス停	0xqa8174b7	31	92
+宮前バス停	0szb50mkt8	31	12m
+宮前橋バス停	0xjy2164x5	31	tz
+宮古空港バス停	0a8su0bcta	31	wy
+宮古駅前バス停	163i01b1fm	31	nr
+宮地駅前バス停	0rqa50ntsg	31	za
+宮城学院前 バス停	138fb18oxn	31	h7
+宮城野バス停	0wp4014tso	31	119
+宮崎神宮 バス停	0pkve0ohh2	31	i7
+宮崎駅バス停	0pjf60oi3g	31	i7
+宮本町交番前バス停	0zf6x16ka6	31	vt
+宮沢 バス停	0x42015ry7	31	10r
+宮沢湖温泉 バス停	0y0qe15foz	31	db
+宮田バス停	0tf2p0muxa	31	12p
+宮田町 バス停	0x4qz160lj	1k	10j
+宮町二丁目バス停	135td18rex	31	h7
+宮野木市営住宅 バス停	0xk72172gv	31	9a
+宿川原バス停	0vssj0xbjv	31	fo
+宿根木バス停	125xj133ma	31	sy
+寄井中バス停	0txqm0ur2h	31	q6
+富ヶ谷バス停	0xkxg167dl	31	v2
+富ヶ谷二丁目バス停	0xkos1673s	31	v2
+富塚車庫バス停	0vju911xqv	31	1cv
+富士五合目バス停	0wzt9145el	31	kw
+富士塚バス停	0x8e81631j	31	10p
+富士山静岡空港バス停	0vpk412ytn	31	1d2
+富士市役所前 バス停	0wht914149	31	1cj
+富士街道バス停	0xqg815zgn	31	vc
+富士見中央公園バス停	0y72v15m3c	31	de
+富士見台一丁目バス停	0xq0c162ja	31	u1
+富士見台第一団地バス停	0xm8b15ojz	31	ua
+富士見橋バス停	0uqpm0vwe5	31	32
+富士見橋バス停	0wrp615yh3	31	11e
+富士見温泉バス停	0zasa14xbn	31	16g
+富士見町 バス停	0uu4c0qpiq	31	p7
+富士見町三丁目バス停	0xkbg15vym	1k	vh
+富士見町都営住宅バス停	0xs1h1681z	31	uv
+富士通バス停	0xjsb16y3p	31	99
+富士重工前バス停	0xm9z15vlp	31	ty
+富士駅前バス停	0wh4g13z61	31	1cj
+富山市役所前バス停	0zs7i10w62	31	iv
+富山市民病院前バス停	0zp2u10vut	31	iv
+富山市民病院前バス停	0zplj10vxe	31	iv
+富岡 バス停	1aqw918hal	31	4h
+富沢町バス停	0xmnn16ehr	31	u0
+富田団地バス停	0vroy0xfws	31	fv
+富田団地東バス停	0vrpm0xg7y	31	fv
+富田林駅前バス停	0v35m0xfrz	31	f2
+寒川神社臨時バス停	0wycr15jfg	31	104
+寒川駅南口 バス停	0wxr815jst	31	104
+寛政バス停	0x83w167x8	31	10z
+寝屋川公園駅 バス停	0vmiu0xju2	31	f3
+寝屋川車庫バス停	0vncq0xgk6	31	f3
+寺尾駅入口バス停	12bgk14nsk	31	td
+寺泊車庫前 バス停	11szh147ru	31	tr
+寺町一丁目 バス停	0zgqc0zpdz	1k	zu
+対馬小路バス停	0t5b20malf	31	138
+寿町 バス停	0ur420u40m	31	1dt
+寿町バス停	0rnmw0lcco	31	18m
+寿町二丁目バス停	0t1350mf9b	1k	138
+専用道城戸 バス停	0um2x0xr4a	31	g3
+小中島バス停	0vm2f0x3ih	31	2v
+小久保バス停	0y4z015qvh	31	cd
+小仏バス停	0xisb157ya	31	u3
+小仙波町四丁目バス停	0y3v015s6c	31	cd
+小伝馬町バス停	0xmnp16e5o	31	u0
+小作駅西口バス停	0xtak15dc8	31	vd
+小倉駅前バス停	0tro00nbsu	31	128
+小出石 バス停	0wgp40xy84	31	xh
+小台二丁目 バス停	0xrre16cq5	31	vj
+小台町バス停	0xrwr16cvz	31	vj
+小名浜車庫バス停	10bqv18trl	31	13y
+小向 バス停	0xbgr167x0	31	ue
+小園バス停	0vlm80x3jg	1a	2v
+小坂小学校前バス停	0wvxg15vp4	31	11f
+小坂総合運動公園バス停	0usf50twyl	31	1dt
+小坪海岸バス停	0wsb515wxr	31	11e
+小学校バス停	0xreo16no3	31	9n
+小学校前バス停	0w7s814l6i	31	1cd
+小室旧官舎前 バス停	0xuw0170q7	31	a1
+小山田バス停	0xfo615kya	31	v6
+小山高専入口 バス停	0yzeu16iqr	31	vu
+小岩警察署入口バス停	0xqap16mm2	31	uz
+小岩駅通りバス停	0xpd816m7q	31	uz
+小峰団地入口バス停	0zg1k1874s	31	17v
+小島バス停	0raxe0l6nq	31	190
+小島町バス停	0xaor16cwu	31	ue
+小嶺車庫バス停	0tmgm0n1oe	31	127
+小川寺前バス停	0xpu315orf	31	ug
+小幡上筋バス停	0wfs90yhl8	31	xv
+小幡町資料館前 バス停	0wfyz0yhfk	31	xv
+小日向四丁目バス停	0xoos16b2m	31	ul
+小曽根一丁目バス停	0vkof0wyg4	31	3j
+小月駅バス停	0u5iy0nna5	31	j9
+小木バス停	0wr0p107rl	31	rp
+小本駅バス停	0wgxk1050c	31	r6
+小杉駅前バス停	0zu7u10mvn	31	iw
+小林バス停	0ve3e0x5pt	31	eg
+小林公園前バス停	0vduj0x66c	31	eg
+小柿 バス停	0w4z30wpfb	31	2f
+小樽商大前 バス停	1dphi18yw8	31	5i
+小樽駅前 バス停	1dpw618zza	31	5i
+小橋町バス停	0vfmk0x9wa	31	eh
+小沢バス停	0xb0615fe7	31	10g
+小浜バス停	0vqd10wxg5	31	2t
+小涌園バス停	0wnuy14tn8	31	119
+小渡バス停	0wn5o117r2	31	sq
+小港橋バス停	0x2u916590	31	10i
+小滝橋バス停	0xo6u167mw	31	um
+小牧市役所前 バス停	0wrt210924	31	rp
+小牧市民病院 バス停	0wrm2109ca	31	rp
+小田原合同庁舎前 バス停	0wpne151vh	31	105
+小田原駅前 バス停	0wp511524w	31	105
+小田原駅東口 バス停	0wp4y1523q	31	105
+小田踏切バス停	0x93c168g9	31	10a
+小田部五丁目バス停	0t2y10m521	31	13a
+小石川四丁目バス停	0xoid16b6r	31	ul
+小立野三丁目 バス停	0zgyv0zqt8	31	zu
+小笹二丁目バス停	0t2dt0m9mh	31	136
+小袋谷 バス停	0wvro15vlw	31	11f
+小谷バス停	0wywp15l12	31	11d
+小谷戸 バス停	0xqal15vye	31	vg
+小豆沢一丁目バス停	0xt561684k	31	uv
+小豆餅北 バス停	0vmo311zz2	31	1cv
+小野 バス停	0w1ok0wnjo	31	2f
+小野山 バス停	0w4ur0y6tr	31	xt
+小野町バス停	0x7nr166sk	31	10z
+小野神社前 バス停	0xfo215nzb	31	v6
+小野路 バス停	0xfmg15ncl	31	v6
+小金井橋バス停	0xobf15t8l	31	ui
+小金湯 バス停	1d83c19h7h	31	6c
+小黒二丁目バス停	0w3cf13fv1	31	1dc
+少林山入口 バス停	0z04i14mmq	31	178
+尼崎東警察署前バス停	0vl340x28l	31	2v
+尼御前バス停	0z1qe0yzhk	31	zg
+尾引坂バス停	0vr3m0rpwf	31	pf
+尾張一宮駅前バス停	0wsrf10058	31	r0
+尾張中島バス停	0wt5e0zweu	31	r0
+尾張旭向ヶ丘バス停	0wmtm10i7c	31	rq
+尾野原口バス停	0thgh0x3eb	31	b7
+屋板郵便局前バス停	0zeb016n3s	31	vt
+山下バス停	0xtgr16nr2	31	9v
+山下公園前バス停	0x3rc1645p	31	10i
+山中バス停	0wgvy10by6	31	re
+山中橋バス停	0y29r165dj	31	bm
+山中池バス停	0uvga0r99d	31	pj
+山中町 バス停	0w8ie0xwq0	31	xh
+山久保バス停	0y0jq1624g	31	bf
+山之内四丁目バス停	0v9y80x87h	31	ed
+山代温泉東口 バス停	0yx4t0z2ls	31	zg
+山伏塚 バス停	0rhza0myep	31	yq
+山伏町バス停	0xnd116acc	31	um
+山商口バス停	0v2dr0zvpo	31	2
+山坂三丁目バス停	0vc6d0x9ki	31	ek
+山守 バス停	0v5ix0skmo	31	po
+山家道バス停	0svoj0mn2x	31	13f
+山岸小学校前バス停	1694719daw	31	o0
+山崎バス停	0wvqn15ul1	31	11f
+山形市役所前バス停	134jz17lg5	31	k1
+山東バス停	0vvpr1271a	31	1cw
+山王バス停	0tqam0n6in	31	126
+山王一丁目バス停	0t3ua0mcy2	31	138
+山王三丁目バス停	0xeil169t0	31	ue
+山王下バス停	167v819d0n	31	o0
+山王町バス停	0wtm115eqm	31	103
+山田堤付バス停	12b4v14rdk	31	td
+山谷バス停	0x28f15xya	31	10l
+山階南小学校 バス停	0w3q70xvrb	31	17
+岐阜公園歴史博物館前 バス停	0x2v90zy64	31	lx
+岐阜市役所南庁舎前 バス停	0x1xs0zxa9	31	lx
+岐阜清流高等特別支援学校前 バス停	0x4kl104sh	31	lx
+岐阜羽島駅 バス停	0wts20zrhx	31	me
+岡バス停	0usa60xn65	31	g3
+岡南営業所バス停	0vdy80tugp	31	mv
+岡南小学校前バス停	0vdpi0tugd	31	mv
+岡大入口バス停	0vh350tu29	31	mv
+岡山大学筋 バス停	0vgug0tu0s	31	mv
+岡山放送前 バス停	0vgpd0tu5g	31	mv
+岡山駅前バス停	0vflk0tu54	31	mv
+岡崎橋バス停	0vgzg0x756	31	et
+岡崎警察署前 バス停	0w0yl10s9i	31	rr
+岡崎道バス停	0w6pj0xu12	31	18
+岡崎駅西口 バス停	0vzo710ru7	31	rr
+岡本西小入口 バス停	0zl7k16pog	31	vt
+岡沢下バス停	0x5xk1608z	31	10j
+岡田バス停	0x26w15ihz	31	100
+岡田一本杉 バス停	0x2hl15ijs	31	100
+岩井堂バス停	0xxt315cyu	31	vl
+岩倉村松バス停	0wc210xtyt	31	18
+岩園橋バス停	0vlew0wtfy	31	3i
+岩屋橋バス停	0re4j0l4yv	31	190
+岩戸公園前バス停	0x26a0zz42	31	lx
+岩手県立大学前バス停	16fuq19azs	31	ny
+岩根橋バス停	0xziu15djn	31	db
+岩槻駅西口バス停	0y6qd167gz	31	bj
+岩田橋バス停	0vjjy0zdwn	31	l
+岩間街道口バス停	0z3rs17s1q	31	17y
+峠バス停	0wx0b153sg	31	118
+峯小学校前バス停	0x4wq1608x	31	10j
+峰岡町バス停	0x51k15zzc	31	10j
+峰谷バス停	0xpbm15cyg	31	tw
+峰谷橋バス停	0xtl814ra4	31	uf
+島原口バス停	0w4n60xrfi	31	11
+島廻橋バス停	0t1e20m90j	31	139
+島廻橋バス停	0t1ry0m9ol	31	137
+島根大学前 バス停	0x6sy0s0e2	1a	oj
+島瀬町 バス停	0s8cw0ku43	31	18j
+島田バス停	0weps10dum	31	rc
+島田住宅バス停	0wdqy10f82	31	rc
+島田黒石バス停	0wdhn10fnr	31	rc
+島越バス停	0x0o915ycz	31	10q
+崇福寺入口バス停	0rb3s0l6iu	31	190
+崎本部バス停	0e7ko0gwk1	31	x1
+崎津 バス停	0qe9p0lhhk	31	yc
+嵐山公園バス停	0w6bv0xloi	31	16
+嵯峨嵐山駅前 バス停	0w6zl0xly3	31	16
+嶺公園 バス停	0z9yk14zlv	31	16g
+嶽 バス停	0veio0txfi	31	mu
+川久保バス停	0vxs30xhgh	31	fv
+川井橋 バス停	0x79j15t30	31	10m
+川反入口バス停	169ez1748w	31	164
+川口小学校バス停	0xmr215bv3	31	u3
+川口町バス停	0ygsu17at8	31	17k
+川和高校入口バス停	0xb2315wtc	31	10w
+川和高校前 バス停	0xaz515wsg	31	10w
+川崎町役場口バス停	0t5hp0n6hp	31	12t
+川崎競馬場前バス停	0xahm168kg	31	10a
+川崎駅西口バス停	0xaew167py	31	10b
+川棚温泉バス停	0ub3c0nfub	1v	j9
+川津 バス停	0x6uu0s0kq	31	oj
+川湯温泉 バス停	0tlul0xt33	1v	b7
+川越駅東口バス停	0y3g315rd1	31	cd
+川間駅南口バス停	0y8xt16idt	31	ab
+川鶴団地バス停	0y4l715lgw	31	cd
+巣鴨駅前バス停	0xq2116azt	31	vi
+工学院大学西バス停	0xm2415efq	31	u3
+工業団地 バス停	0yltf15rph	31	d7
+工業団地入口バス停	0wzu715oxu	31	11d
+左京山 バス停	0waui10cm7	31	rj
+左石 バス停	0saxv0ku3k	31	18j
+左近山入口バス停	0x53615vum	31	10m
+左近山第1バス停	0x51715wbc	31	10m
+左近山第4バス停	0x4hy15wyr	31	10j
+左門町バス停	0xm6i169ll	31	um
+己斐バス停	0uuxw0qmzy	31	pe
+巴橋 バス停	0vqht0rjik	31	ox
+巻潟東バス停	1213o14lcb	31	te
+巽北一丁目 バス停	0veo50xbci	31	er
+市原市役所前 バス停	0x7qh1741l	31	9m
+市営霊園 バス停	0xrpx16sw6	31	9n
+市営高丘団地バス停	0vna411y4d	31	1cv
+市川学園 バス停	0xq2r16r25	31	9n
+市役所バス停	0wjg6108go	31	r5
+市役所前 バス停	0rbq10l65w	31	190
+市役所前バス停	0rfvy0my73	31	yp
+市役所前バス停	0tx770sh1j	2x	qp
+市役所前バス停	0ujep0qxkw	31	p0
+市役所前バス停	0vota0x0a0	31	2j
+市役所前バス停	0wyac1571b	31	118
+市役所谷戸山公園前バス停	0x76f15lfs	31	10f
+市政資料館南バス停	0wj5l108r3	31	rf
+市政資料館南バス停	0wk40109tn	31	r8
+市文化会館前バス停	0sgfd0m28i	31	1w
+市民会館 バス停	0xgw3174jm	31	96
+市民会館前バス停	0xdde15iv0	31	114
+市民病院前バス停	0wtib100t2	31	r0
+市民病院前バス停	0wvcv15f5h	31	10e
+市沢町 バス停	0x56m15xjr	31	10m
+市立博物館前バス停	0xcwz15oxj	31	v6
+市立川崎高校前バス停	0xa3b1694j	31	10a
+市立川越高校入口バス停	0y2pi15r4n	31	cd
+市立病院前 バス停	0w53u0xq58	31	11
+市立病院前 バス停	1dg8019q4i	31	6a
+市立病院前バス停	0x3y515hws	31	100
+市立病院前バス停	17g9m1821l	31	15w
+市貝町役場バス停	0zgf717372	31	vv
+布引南 バス停	0udh50wjtl	31	au
+布施新町二丁目バス停	0y1yr16vgv	31	9w
+希望ヶ丘入口バス停	11b6g17le5	31	15f
+希望ヶ丘四丁目バス停	0wj8e10dpt	31	r9
+帝京大学中高校 バス停	0xhwv15k1k	31	u3
+帝京大学構内バス停	0xivw15mo8	31	uc
+帝京大学病院バス停	0xrxh1699n	31	uv
+師崎港 バス停	0vi2p10dl4	31	r4
+帯屋町バス停	0t2ch0t0lb	31	1eo
+帯広駅西口 バス停	1d4g31dq9u	31	5n
+常光寺バス停	0vk880x3cw	31	2v
+常盤町バス停	0vj101209f	1k	1cv
+常磐公園前バス停	1eyj81bxgo	31	65
+幌別中央バス停	1c161198eg	31	7i
+幕張総合高校バス停	0xjcy16z60	31	99
+幕張西二丁目バス停	0xkrl16y1g	31	9a
+幡ヶ谷保健相談所 バス停	0xlw71666c	31	v2
+幡代バス停	0xlsx166my	31	v2
+干隈バス停	0t1w30m6ni	31	13a
+平井七丁目バス停	0xoke16j1d	31	uz
+平井小学校バス停	0vdf40tw0v	31	mu
+平作町 バス停	0wppz16434	31	110
+平和公園バス停	0wivi10e3j	31	r9
+平和台バス停	0x2hx15y99	31	10l
+平和台二丁目 バス停	0xs6i16509	31	vc
+平和学園前バス停	0wuiv15ner	31	11b
+平和島入口バス停	0xeiu16av0	31	ue
+平和橋バス停	0xpp816jdx	31	vf
+平和町 バス停	0zgbv0zpjx	31	zu
+平城札所前 バス停	0rs8k0qxdu	31	qo
+平城高校 バス停	0vjtx0xurq	31	gb
+平塚駅北口降車専用バス停	0wutg15h3u	31	10e
+平子橋バス停	0wdx510c3d	31	ri
+平尾バス停	0v5c90xdbs	31	e8
+平山バス停	0tbxu0menb	31	12w
+平岸駅前バス停	1ddcn19ssm	31	6j
+平成町バス停	0re0v0mxvw	31	yr
+平方上野バス停	0y6nw15xbt	31	bt
+平方郵便局前 バス停	0y68s16e8t	31	d9
+平松バス停	0xq3j15wmv	31	vg
+平林寺バス停	0xu9p15y48	31	ci
+平津三叉路 バス停	0xeo915w7p	31	109
+平田町バス停	0wj89109la	31	rf
+平町バス停	0xh5u166yj	31	v7
+平良山手集会所前バス停	0urq30qfl0	31	pi
+平部バス停	0waz210c8y	31	rj
+平野 バス停	09v01099sy	31	x7
+平野バス停	0x2ak14imt	31	l0
+幸二丁目 バス停	0xlwe16phw	31	9n
+幸地バス停	0ddgj0glcz	31	x4
+幸町 バス停	0zhga0zpce	31	zu
+幸町バス停	0tsi30n7g4	31	12a
+幸町二丁目バス停	0xav81680w	31	10b
+幸町第五 バス停	0xhdz17200	31	99
+幸神バス停	0tovt0n2d9	31	127
+幼稚園入口バス停	0x6d615les	31	10f
+幾春別町バス停	1dutm1b27o	31	3v
+広坂バス停	0zhxf0zpd6	31	zu
+広大中央口 バス停	0uvis0r8zr	31	pj
+広大北口 バス停	0uvjv0r8sz	31	pj
+広小路バス停	0vitz120da	31	1cv
+広小路本町バス停	0wif910856	31	r5
+広尾バス停	0v37q0spsl	31	po
+広尾病院前バス停	0xjey169q2	31	v2
+広尾高校前バス停	0xjrm1693i	31	v2
+広島駅前バス停	0uuwb0qqio	31	p9
+広栄バス停	0deko0gl6e	31	x4
+広江バス停	0sab40m2ld	31	1w
+広河原 バス停	0wpxw0xqpp	31	1d
+広田神社前バス停	0vmbn0wvtt	31	3j
+広見団地入口 バス停	0wjq0141jf	31	1cj
+広路通一丁目バス停	0wgy310aym	31	re
+庄内通一丁目バス停	0wkrj107aa	31	rk
+庄内駅前バス停	0vm4j0x657	31	fq
+庄栄町バス停	0wduw14fcf	1k	1cu
+庚申前 バス停	0w61b0xowz	31	16
+庚申塚バス停	0xq2e15z6w	31	vc
+府庁前バス停	0w6r40xrr7	31	10
+府立大学前 バス停	0w8sp0xsp4	31	18
+庭瀬駅通り バス停	0ve490tozo	31	mv
+建勲神社前 バス停	0w8ke0xqwb	31	14
+建設技術展示館前バス停	0xuhd16rqq	31	9v
+廻沢バス停	0xjo8161f7	31	tz
+廿軒家会館 バス停	0wked10chu	31	rd
+弁天二丁目バス停	0vfyt0x4lz	31	eq
+弁天島温泉バス停	0vhhn11q7w	1v	1cv
+弁天橋バス停	0xbol16btf	31	ue
+弁天町駅前バス停	0vft90x50l	31	eq
+弁天通りバス停	0xtee169h9	31	u5
+引地橋 バス停	0ww6z15q3f	31	11d
+弥勒寺 バス停	0wvof15shx	31	11d
+弥永一丁目バス停	0szzl0md1o	31	137
+弥生一丁目バス停	0t3kr0m6bu	31	13a
+弥生二丁目バス停	0xoo016cwb	31	ul
+弥生町 バス停	1anqd18dsx	31	4h
+弦巻中学前バス停	0xihv1645c	31	tz
+彦三バス停	0ziwo0zpe4	31	zu
+後川下バス停	0w6sw0wqxk	31	34
+後楽園前 バス停	0vfx00tv4z	31	mv
+後藤寺 バス停	0t7ql0n58b	31	134
+御井町バス停	0siqh0mmc7	31	124
+御代志バス停	0rm710n1gy	31	y7
+御土居 バス停	0w4040xqt9	31	15
+御塔坂下バス停	0xki515vyi	31	vh
+御室仁和寺バス停	0w7kq0xogu	31	16
+御嶽神社 バス停	0xnmp16xn8	31	a6
+御幣島住宅前バス停	0vjud0x4k2	31	ev
+御幸小学校前バス停	0xbdc167gf	31	10b
+御幸木部 バス停	0rbmb0myvq	31	yr
+御成台入口 バス停	0xhl817a6i	31	9b
+御成台公園バス停	0xig417ald	31	9f
+御成町四丁目バス停	17gqe182at	31	15w
+御所山バス停	0x4i8161rk	31	10v
+御手洗公園前バス停	0tpai0n2du	31	127
+御用邸バス停	0wb2514gau	31	1cu
+御花前バス停	0s7cl0maas	31	130
+御蔵山 バス停	0vzzl0xvry	31	1j
+御薬園 バス停	11hn016qv1	31	147
+御陵町 バス停	0w3uk0xmns	31	1a
+徳丸七丁目バス停	0xtmi16585	31	uv
+徳丸六丁目バス停	0xtfu165cv	31	uv
+徳光バス停	0zfxa0zfbg	31	zn
+徳山駅前バス停	0u2bu0pejg	31	j8
+徳川園新出来バス停	0wjgq10anr	31	rf
+徳延神社前バス停	0wvi015em2	31	10e
+徳重交通広場 バス停	0wcqj10fkk	31	rj
+忍野八海バス停	0x4sq14d03	31	l3
+志井入口バス停	0tn0e0nafn	31	129
+志木駅東口バス停	0xwz215ycn	31	cf
+志段味支所北バス停	0woeh10h4r	31	rd
+忠敬橋バス停	0y21j17xhr	31	aj
+忠霊塔 バス停	0w3o713n2x	31	1da
+忠霊塔 バス停	1dcxj19us5	31	6j
+恩多辻バス停	0xrng15r7w	31	uu
+恵山御崎 バス停	1apuu19duv	31	4h
+恵庭市役所通 バス停	1d1lr1a8s1	31	5w
+恵庭駅通 バス停	1d1a31a96u	31	5w
+恵比寿三丁目バス停	0xj5f169qc	31	v2
+恵比寿二丁目バス停	0xj6m169kp	31	v2
+恵泉女学園大学入口バス停	0xgi515nky	31	uc
+恵美須町バス停	0scdp0qxht	31	qn
+惣利南口 バス停	0sygr0mfm3	31	12x
+愛名 バス停	0x3xq15fds	31	100
+愛宕一丁目バス停	0t3yj0m5kk	31	13c
+愛宕一丁目バス停	0xkth16buy	31	v3
+愛宕町一丁目バス停	0qxte0p0fg	31	ia
+愛宕神社バス停	0tmu80n0tl	31	127
+愛宕神社バス停	0trcd0na8e	31	128
+愛宕神社前バス停	0t40a0m5kw	31	13c
+愛川田代局前バス停	0xa3215ccj	31	10g
+愛甲橋バス停	0x23715fxs	31	100
+愛知学院大学前 バス停	0whvd10j43	31	rz
+愛知工業大学バス停	0wjgz10o7p	31	sq
+愛知県図書館バス停	0wj3p107l9	31	rk
+慈啓会前 バス停	1ddm519pbn	31	6a
+慈林バス停	0xxxz16btu	31	cb
+慈雲堂前バス停	0xp6n15ybi	31	vc
+慶応中高等部前バス停	0wza015mx4	31	11d
+慶応大学本館前バス停	0wzbc15n3d	31	11d
+慶応義塾東門バス停	0xjk016bj7	31	v3
+成城警察署前バス停	0xjng161n5	31	tz
+成増三丁目バス停	0xte5162z8	31	uv
+成増四丁目バス停	0xtw81639w	31	uv
+成増駅入口バス停	0xtd7162oi	31	uv
+成増駅南口バス停	0xtdd162v5	31	uv
+成子坂下バス停	0xn09167ef	31	um
+成瀬台バス停	0xcjm15qxs	31	v6
+成瀬駅バス停	0xaqs15qjq	31	v6
+成瀬高校入口バス停	0xbdm15ql4	31	v6
+成田湯川駅バス停	0xv2x17hoa	31	9p
+成相寺山門前バス停	0xf410wjxo	31	1l
+我那覇バス停	0d8jg0gfhg	31	xd
+戸倉中学校下バス停	1aotb18lgf	31	4h
+戸塚台 バス停	0wyu815twr	31	10l
+戸塚安行駅バス停	0xzp116c4m	31	cb
+戸塚工業団地 バス停	0x1l015us2	31	10l
+戸塚西公民館バス停	0y0io16aev	31	cb
+戸寺バス停	0wdmt0xwz1	31	18
+戸山町バス停	0xniv169fk	31	um
+戸張バス停	0xzq316unf	31	9w
+戸次バス停	0s6u30ozfd	31	dk
+戸田バス停	0w3bq148v2	31	1cu
+戸田バス停	0wfy5100co	31	si
+戸田公園駅東口バス停	0xvs1166dl	31	cg
+戸田翔陽高校バス停	0xwet165bn	31	cg
+戸町バス停	0r9mp0l4wp	31	190
+戸町番所跡 バス停	0ra0z0l4zh	31	190
+戸祭台二号 バス停	0zjgp16m17	31	vt
+戸隠奥社入口バス停	0zwwj12qzp	31	1at
+房山 バス停	0xwor16pyy	31	9v
+扇山公民館前バス停	0shvk0okuk	31	di
+扇橋バス停	0t69h0mf3d	31	13k
+扇橋三丁目バス停	0xm3h16h8x	31	v0
+扇沢駅バス停	0zhp411zd3	31	19n
+扇町バス停	0x86s16a4y	31	10a
+手稲金山 バス停	1dks619gg8	31	6e
+手稲駅通 バス停	1djw219isz	31	6e
+手稲高校前 バス停	1dl3q19kmr	31	6e
+打上公園 バス停	0vmba0xjzj	31	f3
+折尾駅西口バス停	0tpoq0myjb	31	127
+折戸口団地前バス停	0tww80nj6n	31	12c
+折立 バス停	135ge18lp0	31	h7
+押上バス停	0xo4916gpa	31	ub
+押切バス停	0w7lm13k5z	31	1da
+押熊北口バス停	0vjud0xsvp	31	gb
+拝島橋北バス停	0xnoj15h2y	31	uq
+挟又局前バス停	0zjfr16iv6	31	vt
+掛川北病院バス停	0voxe12kjj	31	1cp
+掛川駅前バス停	0vnn312lxd	31	1cp
+摂南大学バス停	0vof70xgq2	31	f3
+摩耶埠頭バス停	0vi090wmwb	31	3b
+播磨田 バス停	0wb1z0y9zw	31	xi
+支所前バス停	0xx8u16ocp	31	9v
+支笏湖 バス停	1cta119vib	31	4r
+放水路土手下バス停	0xs7d16f4v	31	vj
+敏馬バス停	0vig50wm9d	31	3b
+教育文化会館バス停	0vimz11zsf	31	1cv
+数寄屋橋バス停	0xld416cvc	31	u6
+文化会館入口バス停	0xaee15f4t	31	10g
+文花三丁目バス停	0xodm16hnj	31	ub
+斎場御嶽入口バス停	0d80j0grwc	31	wo
+斐川東中入口 バス停	0x08x0rk0g	31	od
+新下関営業所バス停	0u2pc0ne4h	31	j9
+新丸子駅西口バス停	0xe7b1653s	31	107
+新井四丁目バス停	0xonk165c7	31	u1
+新代田駅前 バス停	0xkj91650f	31	tz
+新光 バス停	1dnpg194u5	31	5i
+新八代駅前バス停	0qtwz0msml	31	y3
+新内バス停	0ui3z0wju3	31	au
+新加茂橋バス停	0uqtk0vvvj	31	32
+新北野中学校前 バス停	0vjbx0x68s	31	ep
+新十津川役場バス停	1eh0l1avxo	31	61
+新吉原橋バス停	0wzti15z86	31	10q
+新和歌浦 バス停	0ueso0whtu	31	au
+新善町 バス停	0xyzd16e5z	31	d4
+新大工町 バス停	0rbz00l6y7	1k	190
+新大縄橋バス停	0wwkb15fjc	31	10e
+新安城 バス停	0w4en10m9n	31	ro
+新宿一丁目北バス停	0xmry168x1	31	um
+新宿追分バス停	0xmqp168df	31	um
+新小岩一丁目バス停	0xoju16kk3	31	vf
+新小岩駅東北広場バス停	0xovh16kfa	31	vf
+新居町駅バス停	0vhtp11nmq	31	1cz
+新屋敷バス停	0t4tx0mgd9	31	12v
+新山口駅新幹線口バス停	0u7e40ofeh	31	jf
+新山崎橋 バス停	0vxu10xms0	31	1i
+新岩国駅バス停	0ucyj0q1ga	31	jh
+新川 バス停	0vn33119ur	31	sp
+新川バス停	0se240ovhu	31	dk
+新川二丁目バス停	0xlg516edu	31	u0
+新川口バス停	0xmge15ciw	31	u3
+新川団地南口バス停	0xl9x15y30	31	ty
+新川崎交通広場バス停	0xbxo165r8	31	10b
+新川崎駅バス停	0xbyw165ve	31	10b
+新師崎 バス停	0vit510dd7	31	r4
+新庄下橋バス停	0vlmj0x178	31	2v
+新庄橋北 バス停	0ux3d0qp1g	31	pb
+新座栄バス停	0xtfa15yo7	31	ci
+新所原駅バス停	0vk2111h3v	31	1cz
+新所沢駅東口バス停	0xvoo15p9k	31	ch
+新木場三丁目バス停	0xidq16ig7	31	v0
+新木場南 バス停	0xi8s16i0y	31	v0
+新東谷橋南 バス停	0wp2q10ijp	31	rd
+新松戸七丁目バス停	0xxk816nn2	31	9v
+新栄町 バス停	0xmmq16zvm	31	a5
+新検見川駅南口 バス停	0xjo1170vq	31	9a
+新橋バス停	0v1w30socz	31	po
+新橋六丁目バス停	0xkei16cbv	31	v3
+新橋駅北口バス停	0xkx116cj7	31	v3
+新浜 バス停	0vzz90y40y	31	xh
+新浜一丁目バス停	0xljp16ops	31	9n
+新清水バス停	0w6pm13mjo	31	1da
+新港入口バス停	0rgk80m7ac	31	18p
+新港東口バス停	0zy8810ovd	31	iw
+新港車庫前バス停	0xh0d1727c	31	99
+新湯崎バス停	0tb620wvg9	31	b9
+新潟駅前バス停	12e9414uqd	31	t7
+新狭山駅北口バス停	0y0vv15ngp	31	cx
+新狭山駅南口バス停	0y0tt15niu	31	cx
+新生田川バス停	0vi0w0wl25	31	36
+新田一丁目バス停	0xt7v16b1i	31	vj
+新田坂下バス停	0xcix162mv	31	10p
+新田塚バス停	0yhen0yqok	31	11r
+新田暁高校バス停	0yyui15bpf	31	16l
+新田駅東口バス停	0xz8y16fl6	31	d4
+新甲陽バス停	0vn5t0wvex	31	3j
+新甲陽口バス停	0vmu80wvbv	31	3j
+新町バス停	0ou9v0mmq4	31	1gd
+新町商店街入口バス停	0xnbk16of8	31	uz
+新町御池 バス停	0w6810xrtr	31	12
+新県庁前バス停	0x3z1163lm	31	10i
+新石川二丁目 バス停	0xdce15xdf	31	10y
+新羽橋 バス停	0xa6t161jm	31	10p
+新習志野駅 バス停	0xktt16w7w	31	a5
+新舞子駅 バス停	0w1i1102it	31	sc
+新葵橋バス停	0w7yg0xsv2	31	10
+新蒲田三丁目バス停	0xcbf168kg	31	ue
+新豊田駅前バス停	0wc7110rm4	31	sq
+新越谷駅東口 バス停	0y0ya16f1f	31	d9
+新那須 バス停	10mhn16vt5	31	w7
+新郷支所バス停	0xx8716d4z	31	cb
+新郷農協バス停	0xx4116cwh	31	cb
+新都市病院前 バス停	1arx818g4d	31	4h
+新開入口バス停	0xylb1626b	31	bk
+新開地バス停	0vggk0wifo	31	37
+新静岡伝馬町バス停	0w3go13eoj	31	1db
+新高円寺バス停	0xn8r1643i	31	ur
+新高岡駅 バス停	0zuli10gmu	31	j4
+新高洲橋 バス停	0xiep170yv	31	99
+於部屋バス停	0xhdj15r58	31	va
+日丘橋バス停	0xhfp166hs	31	v7
+日体大バス停	0xchx15sl4	31	10y
+日体高前バス停	0vo0p120tr	31	1cv
+日出学園 バス停	0xpy816ovh	31	9n
+日原 バス停	0v69x0pd5x	31	ol
+日吉台三丁目 バス停	0wbv10y13x	31	xh
+日吉台西 バス停	0vvkm0xgkw	31	fv
+日吉大社前 バス停	0wavt0y0at	31	xh
+日吉駅前バス停	0whwd0x8b0	31	1d
+日向岡入口 バス停	0wvrz15dep	31	10e
+日和山 バス停	0xjy20vrsv	31	3l
+日大二高バス停	0xobi162ft	31	ur
+日大前バス停	0y3l41652t	2n	bo
+日大歯科病院バス停	0xvtx16net	31	9v
+日大病院バス停	0xr70167g3	31	uv
+日大習志野高校 バス停	0xp0l16zjo	31	a6
+日大芸術学部所沢校舎正門前バス停	0xw7715scq	31	ch
+日影バス停	0xisc158wb	31	u3
+日御碕バス停	0x2jg0r2l9	31	od
+日明病院前バス停	0truo0n9i3	31	128
+日暮里駅前バス停	0xpmj16dkv	31	ve
+日曹橋バス停	0xl0w16hqz	31	v0
+日本女子大東門 バス停	0xi6w15vom	31	108
+日本橋三丁目バス停	0xluh16dn2	31	u0
+日本橋南詰バス停	0xm5o16ds8	31	u0
+日本触媒前バス停	0x9ps16c6y	31	10a
+日清製粉前バス停	0x7n1168z4	31	10a
+日清食品前バス停	0xn2v168m7	31	um
+日産自動車前バス停	0xobe160pl	31	ur
+日産車体前バス停	0vvp40xsjb	31	1j
+日立台バス停	0xyvm16tev	31	9w
+日立和敬寮前 バス停	0x08715w1m	31	10l
+日立造船前バス停	0x8r816bh2	31	10a
+日置橋バス停	0whho107d5	31	r6
+日赤前バス停	0t3bw0mbkd	31	137
+日赤病院入口バス停	0vdcn0tu93	31	mv
+日赤病院前 バス停	0rg510n2lq	31	ys
+日赤病院前バス停	0vi170wlp6	31	36
+日野 バス停	0w0gu0xw89	31	13
+日野小学校前バス停	0wzak15ywy	31	10q
+旧三ヶ日高校前バス停	0vqju11llp	31	1cx
+旧才樫バス停	0wec20vcf9	31	2s
+旧荒浜小学校前バス停	131zv18yus	31	h6
+旧落合村バス停	0yxyt10oej	31	mj
+旧葛西橋バス停	0xlis16iux	31	v0
+早大正門バス停	0xo31169pv	31	um
+早津江バス停	0saxp0m5gq	31	1w
+早稲田バス停	0xoaj169p0	31	um
+早稲田公園入口 バス停	0xz2816mcn	31	bs
+早良体育館前バス停	0t0650m4zj	31	13a
+旭二丁目バス停	0vdyy0x78b	31	eu
+旭山公園前 バス停	1ddiv19ojc	31	6a
+旭川医大前バス停	1ev1c1bzd1	31	65
+旭川空港バス停	1eqhp1c4kb	31	6l
+旭町 バス停	1d9mr1g9uq	31	8k
+旭町バス停	0x36815imd	31	100
+旭硝子前 バス停	0x6z415yf9	31	10t
+旭警察署バス停	0vjyt0xb06	31	ej
+旭農協前 バス停	0xfm215grz	31	116
+昇町バス停	0szy80me50	31	12x
+明大入口バス停	0xgqa15wo0	31	108
+明治公園バス停	0xlo51691n	31	v2
+明治団地 バス停	10iuo18s14	31	13y
+明治坑バス停	0tcd20n0hc	31	13w
+明治大学正門前バス停	0xgpr15wea	31	108
+明治学院前バス停	0xih616agk	31	v3
+明治学院大学南門バス停	0wz8615w9i	31	10l
+明治小学校前バス停	0wwbd15ph6	31	11d
+明治村 バス停	0wvon10etv	31	sa
+明治通りバス停	0xoti16hif	31	ub
+明石町バス停	0xkz216e4z	31	u0
+明石駅南口バス停	0veag0w4ti	31	30
+明神前 バス停	0x7kb165oy	31	10z
+明神町バス停	0vfvy0wf2o	31	3e
+明神町二丁目バス停	0xjzh15gvf	31	u3
+星ヶ丘住宅バス停	0whts10f21	31	r9
+星久喜坂下バス停	0xflj176nz	31	96
+星和台一丁目 バス停	0v9jf0xohw	31	gr
+星川小学校前バス停	0x4v015zms	31	10j
+星川駅前バス停	0x4rf15zt3	31	10j
+星槎中学高校前バス停	0x8ia15s85	31	10m
+星槎道都大学前 バス停	1d92x1a6e9	31	4n
+星陵高校前バス停	0vdzq0w9ap	31	39
+春光園バス停	0vr730xbmn	31	fo
+春吉バス停	0t4kw0matk	31	136
+春日丘西バス停	0vp410x16d	31	2j
+春日井駅バス停	0wo7b10ejp	31	s0
+春日台三丁目バス停	0xa1h15fr2	31	10g
+春日台入口 バス停	0x9t315g9i	31	10g
+春日大社表参道バス停	0vguh0xy7i	31	gb
+春日町一丁目バス停	0xr2e1641f	31	vc
+春日神社バス停	0xmu71612r	31	ur
+春日西 バス停	0x6zt0ryo5	31	oj
+春日駅前バス停	0xo2d16c3s	31	ul
+春竹町 バス停	0retp0myf6	31	yp
+春里町バス停	0wigz10cyo	1k	r9
+春香 バス停	1dm6e19at4	31	5i
+昭和 バス停	1arkn18ft5	31	4h
+昭和大学江東豊洲病院前バス停	0xjm016frz	31	v0
+昭和学院 バス停	0xpzv16px9	31	9n
+昭和島一丁目バス停	0xdnd16btx	31	ue
+昭和新道バス停	0xxh615yp5	31	cf
+昭和橋バス停	0xh8216bjt	31	u8
+昭和橋バス停	0xxge16b37	31	cb
+昭和町 バス停	0rev70l5o7	31	190
+昭和町バス停	0tpur0n8bt	31	126
+昭和町三丁目バス停	0xr7s16c0l	31	u5
+昭和電工前バス停	0x8h2169xx	31	10a
+昭和高台 バス停	1aqwz18ggf	31	4h
+時計台前 バス停	1dfjh19rrf	31	6a
+普天間市場入口前バス停	0dhf00gnuh	31	wx
+普門 バス停	0wfiv0y3od	31	xh
+晴山バス停	0qc7i0n8xa	31	xz
+晴海三丁目バス停	0xk1616eb9	31	u0
+智恵光院中立売バス停	0w7c60xqzm	31	10
+曙町バス停	0uupt0qrr3	31	pd
+曲松団地入口バス停	0zdda185z8	31	17v
+曲渕バス停	0sxi10m2of	31	13a
+曲漁港前バス停	10qoj10ew6	31	zd
+曽束 バス停	0vy220y0u2	31	xh
+曽谷春雨橋 バス停	0xr6d16pdj	31	9n
+最乗寺前 バス停	0xbew15zgd	31	10w
+最戸町バス停	0x1gb15zvv	31	10k
+月ヶ丘 バス停	0yapr15jkr	31	co
+月夜野 バス停	0xb1g14ysr	31	lc
+月山八合目 バス停	13u5616wio	31	ko
+月照寺入口 バス停	0x5vb0rykb	31	oj
+月見ヶ丘バス停	0x8pu165sp	31	10z
+月見町バス停	0t7wk0mcmt	31	13b
+有城南 バス停	0v83z0tl23	31	mo
+有明二丁目バス停	0xios16f4l	31	v0
+有明小中学校前バス停	0xiw516ffv	31	v0
+有栖川 バス停	0w6ip0xmrn	31	16
+有楽町駅前バス停	0xliv16cvw	31	u6
+有野公園前バス停	0vr4x0wn2f	31	38
+有馬駅前バス停	0vpx40wog9	31	38
+朔日町バス停	17yk01a2fp	31	1bh
+望地バス停	0x4ik15lcc	31	111
+望洋台 バス停	1dn5j192h4	31	5i
+朝志ヶ丘バス停	0xx1j15z19	31	cl
+朝日バス停	1foqr1cf6x	31	53
+朝日一丁目 バス停	0wga30y48h	1k	xh
+朝日一丁目バス停	0xvqr16b2y	31	cb
+朝日橋バス停	0shhl0omb5	31	di
+朝日西バス停	0svdz0mncx	31	13f
+朝霞市役所バス停	0xuxw15zwq	31	cl
+木内前バス停	169gu174hj	31	164
+木売場バス停	0x4bh15htk	31	100
+木戸口 バス停	0wn0r0xzxh	31	xh
+木曽南団地バス停	0xd5x15mc6	31	v6
+木曽呂バス停	0xzxo169qy	31	cb
+木月四丁目バス停	0xcqj164io	31	107
+木沢記念病院バス停	0x3f610hi0	31	mc
+木町交番前バス停	0tqb50nagm	31	128
+木町通一丁目バス停	135mk18q01	31	h7
+木負東口バス停	0w6wr14gtn	31	1cu
+木負農協バス停	0w6zd14gm9	31	1cu
+末吉橋バス停	0xaov165ht	31	10z
+末広町 バス停	1bvxd1bx28	31	5z
+末広町バス停	0sdb10ovd5	31	dk
+末盛通二丁目バス停	0wi7y10cgw	31	r9
+本八幡駅南口バス停	0xoxd16pi1	31	9n
+本厚木駅バス停	0x3dy15i4y	31	100
+本坊主 バス停	0sizz0okla	31	di
+本多一丁目バス停	0xtqr15x3l	31	ci
+本多町バス停	0zhn60zpg2	31	zu
+本太坂下バス停	0y0ck165b5	31	bl
+本山中町バス停	0vkai0wrgn	31	3a
+本山営業所前 バス停	0rew90mx6m	31	yt
+本川町バス停	0uuv90qoou	31	p7
+本所一丁目バス停	0xnn016fj1	31	ub
+本所吾妻橋バス停	0xo3616g6i	31	ub
+本江町 バス停	0zibm0znic	31	zu
+本牧三渓園前バス停	0x1rx165b7	31	10i
+本牧緑ヶ丘バス停	0x28u164cq	31	10i
+本牧車庫前バス停	0x1ic165jb	31	10i
+本田技研西 バス停	0vmgl11ync	31	1cv
+本町 バス停	0w2et10sc8	31	rr
+本町バス停	0tgs00krrf	31	18l
+本町バス停	0voo00x1ow	31	2j
+本町バス停	0w38q14xg9	31	1cc
+本町一丁目 バス停	0ydui15lcn	1k	co
+本町二丁目 バス停	0ydl415ldr	1k	co
+本町二丁目バス停	135by18qvh	31	h7
+本町四丁目 バス停	0uv3l0qt0l	31	ph
+本町田バス停	0xdcg15o8h	31	v6
+本町通三丁目バス停	168od19bn4	31	o0
+本羽田三丁目 バス停	0xboh16ao2	31	ue
+本荘 バス停	0x1fx0zvpm	31	lx
+本蓮沼駅バス停	0xsq91689j	31	uv
+本郷五反田橋バス停	0x0pr15jz5	31	111
+本郷南バス停	0vhri122an	31	1cv
+本郷横町バス停	0xke015f05	31	u3
+本郷町バス停	0x2qp164ou	1k	10i
+札幌大通 バス停	1dfbc19rpu	31	6a
+札幌小学校バス停	1dgud19u93	31	6f
+札幌駅前バス停	1dfu519rjf	31	6a
+札幌駅北口バス停	1dg2p19rg4	31	6b
+札所十三番 バス停	0y9yo14wdy	31	d1
+朱雀四丁目 バス停	0vjoh0xvb2	31	gb
+朽木学校前 バス停	0wwhs0y3yt	31	xy
+杁中バス停	0wggu10c9l	31	re
+杉久保住宅バス停	0x2d615l2s	31	111
+杉山神社入口バス停	0xbiq165tg	31	10b
+杉戸中学校前バス停	0yd3k16ab8	31	cn
+杉本観音 バス停	0wu9a15xrf	31	11f
+杉田バス停	0tuwh0neku	31	j9
+杉田平和町バス停	0wyv7162fo	31	10x
+村井バス停	0wtho0y2fb	31	xy
+村田バス停	0smmf0mh25	31	2b
+来島海峡バス停	0u7y20rtgc	31	qg
+来川 バス停	0uirx0vvfy	31	2o
+杭全バス停	0vdl80xaxp	2n	ek
+東まましたバス停	0wv1514z0w	31	zz
+東ヶ丘バス停	0sy990mkvc	31	12m
+東三条駅前バス停	11s9314o0j	31	sv
+東三番丁南バス停	0ul4p0whkk	31	au
+東上平井バス停	0xp7e16jvq	31	vf
+東中島三丁目バス停	0vkqi0x8as	31	em
+東久留米総合高校バス停	0xs4w15tvl	31	us
+東二番丁南バス停	0ul4x0whi1	31	au
+東京医大病院前バス停	0xmzw167fy	31	um
+東京口バス停	0zrf512ic6	31	1at
+東京女子大前 バス停	0xo4e15zog	31	ur
+東京女学館前バス停	0xk0a169ew	31	v3
+東京学園高校通りバス停	0xhts1689j	31	v7
+東京放送入口バス停	0wp1r14pzo	31	119
+東京都市大付属中高前 バス停	0xico160ln	31	tz
+東京都市大付属小学校前バス停	0xia3160og	31	tz
+東京都市大前 バス停	0xfid16463	31	tz
+東京都市大東入口バス停	0xfhg164h2	31	tz
+東京都最南端のバス停	0f4s71bkn1	31	uh
+東仙道バス停	0vgkg0pkta	31	oo
+東仲町バス停	0xzu2164uq	31	bl
+東佐味バス停	0uv380xok4	31	g3
+東佐賀バス停	0sems0m3oy	31	1w
+東光町バス停	0t4wc0mcdo	31	138
+東公園口 バス停	0w1n710u9z	31	rr
+東北沢バス停	0xksh16612	31	tz
+東区役所バス停	0wj77109z9	31	rf
+東原 バス停	0x0um15tu6	31	10o
+東原バス停	0xof2163ck	31	ur
+東口商栄会通りバス停	0xbtn15vqu	31	10y
+東口郵便局バス停	0y8xf164hg	31	d5
+東名中里バス停	0wiah145p2	31	1cj
+東名厚木上りバス停	0x27e15go0	30	100
+東名厚木下りバス停	0x26515goc	30	100
+東名古屋病院バス停	0wg6y10gw5	31	rz
+東名向ヶ丘バス停	0xf7j15y8f	31	109
+東名富士 バス停	0wj451412m	31	1cj
+東名岡崎 バス停	0w18m10usp	31	rr
+東名岡津バス停	0vnlf12io0	31	1cp
+東名岩津バス停	0w68a10t2h	31	rr
+東名御殿場バス停	0ws6414ltv	31	1co
+東名日進バス停	0wfvb10l9j	31	rz
+東名松田バス停	0wwh5150dr	31	10h
+東名浜松北 バス停	0vm4y121nh	31	1cv
+東名綾瀬バス停	0x3yo15md6	31	11a
+東名菊川バス停	0vlwj12rkf	31	1d4
+東名蒲原バス停	0wehu13ulh	31	1da
+東名裾野 バス停	0wl0w14ihy	31	1d7
+東名豊川バス停	0vssy11bdp	31	sm
+東名豊田バス停	0wawa10ou8	31	sq
+東名足柄バス停	0wur314nwm	31	1co
+東名静岡バス停	0w1ds13f23	31	1dc
+東名高速厚木バス停	0x1xf15g28	31	100
+東向島広小路バス停	0xp2p16h93	31	ub
+東和五丁目バス停	0xtck16ir4	31	vj
+東品川一丁目バス停	0xhan16bci	31	u8
+東員駅 バス停	0wbdy0zjwl	31	i
+東土川橋 バス停	0w1d50xozc	31	15
+東大寺学園バス停	0vjbv0xu4b	31	gb
+東大橋バス停	0t21o0mcnx	31	137
+東大病院前バス停	0xo9s16czz	31	ul
+東大裏バス停	0xkct1676r	31	v2
+東大谷バス停	0w1l813iim	31	1dc
+東寺東門前 バス停	0w3z90xr8c	31	15
+東寺道 バス停	0w40z0xrl3	31	15
+東小岩六丁目バス停	0xq1o16mwy	31	uz
+東小樽バス停	1dodg1935o	31	5i
+東山バス停	0vspx12qqq	31	1cp
+東山バス停	0vtsm0xmm7	31	fb
+東山一丁目バス停	0xjde167ln	31	v7
+東山公園 バス停	1aqmk18ir3	31	4h
+東山田駅入口バス停	0xcan160jv	31	10w
+東山駐車場 バス停	0dsnm0gsjw	31	wb
+東島屋 バス停	0vglo0x3pq	31	en
+東平尾バス停	0t4fh0meog	31	138
+東平尾公園入口バス停	0t4k50mezp	31	138
+東御蔵山 バス停	0vzwx0xw74	31	1j
+東扇島東公園バス停	0x86c16dh4	31	10a
+東新宿駅前バス停	0xn8w168n0	31	um
+東日原バス停	0xyce14tga	31	uf
+東日暮里五丁目バス停	0xpmr16dvo	31	ve
+東明寺橋バス停	0y53m15rab	31	cd
+東有岡バス停	0vo9b0x264	31	2j
+東本町バス停	0vj7q0x237	31	2v
+東桑間バス停	0uqq80vum8	31	32
+東楢原バス停	0xljm15e7n	31	u3
+東橋 バス停	1dfrj19tjv	31	6h
+東武日光駅バス停	0zw8w161t3	31	vw
+東池袋二丁目バス停	0xpvw169n2	31	vi
+東海大学前駅南口バス停	0wy6h15b02	31	118
+東海駅西口バス停	0zahg182t7	31	17w
+東淵江庭園バス停	0xtxz16irt	31	vj
+東玉川学園四丁目バス停	0xcks15q74	31	v6
+東田大通入口バス停	0tq1a0n6cd	31	126
+東町バス停	0w0dt0xuhb	31	13
+東白楽 バス停	0x6p1162m2	31	10t
+東矢倉南バス停	0w5hc0y7av	31	xt
+東砂六丁目バス停	0xlbx16ix9	31	v0
+東福寺 バス停	0w3ya0xsz1	31	19
+東笠之原バス停	0oerd0ncp6	31	1ge
+東筑紫短大前バス停	0tqr60n9tr	31	128
+東習志野二丁目北 バス停	0xn56170on	31	a5
+東芝前バス停	0xlyc15qgi	31	uj
+東花見バス停	0tgpa0mfz2	31	12d
+東草津バス停	0w6vv0y83q	31	xt
+東葛西六丁目バス停	0xkc316m25	31	uz
+東蔵前 バス停	0w5ac10sww	31	rr
+東諸口バス停	0vilw0xe8i	31	ey
+東谷バス停	0xzwo1686p	31	cb
+東起橋 バス停	0wewo103k0	31	r6
+東通六丁目バス停	0ttao0nfw7	31	12c
+東郊通三丁目バス停	0wgrz109cd	31	re
+東部浄水場バス停	0xvyg1673e	31	cg
+東部病院前バス停	0xtgq16fn8	31	vj
+東野保育園バス停	0xjmb16nj0	31	a0
+東野南 バス停	0vpyc0x0cz	31	2j
+東金町四丁目バス停	0xt4316lh3	1k	vf
+東長岡バス停	0xtdy15fv1	31	v5
+東長洲バス停	0vjrz0x2za	31	2v
+東陽橋南バス停	0xkmy16h1f	31	v0
+東集会所 バス停	0xq1316y6r	31	a6
+東雲一丁目バス停	0xjbs16fws	31	v0
+東電前バス停	0x97216cjh	31	10a
+東電東扇島バス停	0x7kr16bun	31	10a
+東静岡駅南口 バス停	0w4bm13gs3	31	1db
+東風祭バス停	0wog11508t	31	105
+東駅バス停	0txt20nfeq	31	j9
+東高前 バス停	1dfhr19u0b	31	6h
+東高校入口バス停	0x8d8163zk	31	10z
+東高校前 バス停	0x8bq1649a	31	10z
+杷木バス停	0sn250n67h	31	12y
+松ヶ丘住宅前バス停	0y1ap16sfn	31	9w
+松ヶ崎バス停	0y0u116srk	31	9w
+松ヶ崎駅前バス停	0w9e00xt5c	31	18
+松上バス停	10k8e17hm1	31	155
+松任海浜公園バス停	0zfu20zfe6	31	zn
+松原 バス停	0w3o20y2zw	31	xh
+松原バス停	0xk3g16439	31	tz
+松尾バス停	0dbkp0gh0n	31	xe
+松尾大利町 バス停	0w4qz0xmu9	1k	1a
+松尾鉱山資料館 バス停	16ols18yo1	31	nm
+松山駅前バス停	0tnx70rby3	31	qs
+松島五丁目バス停	0t7ru0mdes	31	13b
+松島公園前バス停	0vgk80x6je	31	et
+松島水族館前 バス停	0yu1p0ylw4	31	11l
+松崎バス停	0oonj0mjk6	31	1gd
+松本弁天バス停	0xoie16lsc	31	uz
+松本空港入口バス停	0ycil12tr3	31	1an
+松橋駅前 バス停	0r49f0mvd5	31	ye
+松永駅北口 バス停	0uz060sf24	31	po
+松江町二丁目バス停	0y4hs15rha	1k	cd
+松江第一中学校前バス停	0xmkm16kwr	31	uz
+松浦橋バス停	0std30le7n	31	1y
+松籟団地バス停	0x4me0zzeg	31	lx
+松茂バス停	0ubb30v8r8	31	q1
+松葉町二丁目バス停	0y20b16tcy	31	9w
+松蓮寺バス停	0x5lq15h1x	31	100
+松虫バス停	0vd6l0x8qs	31	ex
+松見坂上バス停	0xjze16704	31	v7
+松陰神社前 バス停	0uvyv0ognh	31	jm
+松陰神社前バス停	0xiz3164ko	31	tz
+松風町 バス停	1anyp18ftu	31	4h
+板付バス停	0t35j0mecp	31	138
+板付七丁目バス停	0t2570meqe	31	138
+板倉東洋大前駅西口バス停	0yroy16429	31	16t
+板橋一丁目バス停	0xr6g169cg	31	uv
+板橋区役所バス停	0xrdd168p1	31	uv
+枚方公園口バス停	0vquw0xigq	31	fb
+枚方公園駅前 バス停	0vqu00xirf	31	fb
+枚方大橋北詰 バス停	0vrbz0xi7p	31	fv
+枝光バス停	0tqwh0n6ev	31	126
+柄杓田バス停	0ttby0njtr	31	12c
+柊野別れ バス停	0wacg0xr9b	31	14
+柏原営業所バス停	0szho0m9on	31	137
+柏尾バス停	0x1o915wd4	31	10l
+柏木町 バス停	1bygj18z64	31	5e
+柏木町 バス停	1bymu1906i	31	5e
+染地三丁目 バス停	0xin915wus	31	vh
+柚木バス停	0sb8t0kxj6	31	18j
+柱曙バス停	0vzjo10sdg	31	rr
+柱本団地 バス停	0vpk30xfsa	31	fv
+柳島妙見山法性寺入口 バス停	0xo1s16h0h	31	ub
+柳橋バス停	0t41e0mb3x	31	136
+柳生橋 バス停	0vmfe119so	31	sp
+柳町バス停	0wef314ffl	31	1cu
+柳窪一丁目 バス停	0xray15sd2	31	us
+柳通りバス停	0vjtd120nf	31	1cv
+柴原口バス停	0vpw20x56k	31	fq
+柴又一丁目バス停	0xrsd16lac	31	vf
+柴町バス停	0ww4f16371	31	10x
+柿坂バス停	0su0q0ntme	31	df
+柿生中学校下バス停	0xert15skf	31	10d
+柿生駅入口バス停	0xf1y15sew	31	10d
+栂池高原 バス停	0zwal12ayt	31	19x
+栄公民館前バス停	0xtgy15yzu	31	ci
+栄区役所前 バス停	0wxg915wmb	31	10n
+栄橋バス停	0xm9616589	31	u1
+栄田バス停	0rjre0lim4	31	18y
+栄町 バス停	11aal17oxx	31	15f
+栄町バス停	0stit0ldwr	31	1y
+栄町一丁目 バス停	18mtq18i63	31	1c5
+栄町一丁目バス停	0xvch16a0l	31	cb
+栄町二丁目バス停	0z4ax17ui7	1k	17y
+栗原町バス停	0xtge16eju	31	vj
+栗林公園前 バス停	0ups00u3tp	31	1dt
+栗田谷バス停	0x6e41620c	31	10t
+根岸台バス停	0x1y916317	31	10i
+根岸橋バス停	0xy5q165ak	31	bh
+根洗バス停	0vpy611xlu	31	1cv
+桂中学前 バス停	0w4ge0xmv7	31	1a
+桂坂口 バス停	0w3nm0xkv0	31	1a
+桂川小学校前 バス停	0w4zs0xnkd	31	1a
+桂徳大寺 バス停	0w4i90xns8	31	1a
+桂浜バス停	0sxmf0t3dc	31	1eo
+桂高校前 バス停	0w3bt0xntd	31	1a
+桃山南口 バス停	0w03i0xtsw	31	13
+桃山学院大学 バス停	0uz0b0x4og	31	e1
+桃花園 バス停	0wr3j10fq2	31	s0
+桃谷駅前 バス停	0vezt0xa0m	1k	eh
+桐ヶ谷バス停	0wziz15pjc	31	11d
+桑園小学校前 バス停	1dfss19pq5	31	6a
+桑川町バス停	0xl9016lmg	31	uz
+桑野三丁目 バス停	11b5217mg9	31	15f
+桔梗山バス停	0wunb15vhi	31	11f
+桜ヶ丘バス停	0xybu16b4o	31	cb
+桜ヶ丘二丁目バス停	0x46s15zig	31	10j
+桜丘中学バス停	0xizl162lh	31	tz
+桜丘高校前バス停	0x48l15z5o	31	10j
+桜区役所バス停	0xzh91611c	31	bk
+桜台バス停	0xbuf15tus	31	10y
+桜台上バス停	0xbv615u4h	31	10y
+桜台中学校 バス停	0xvec1734t	31	a1
+桜台第二公園バス停	0xc4u15u3h	31	10y
+桜坂バス停	0t3mp0m9fe	31	136
+桜堂 バス停	0x0fs15wsf	31	10l
+桜塚バス停	0vokx0x5m7	31	fq
+桜宮高校バス停	0vkb80x9vv	31	ew
+桜山バス停	0wg9e10adu	31	re
+桜島口バス停	0orqx0mxve	31	1fo
+桜木町 バス停	0w8480xppj	31	14
+桜木町駅西口バス停	0x41v162ss	31	10i
+桜本バス停	0x9nj169nh	31	10a
+桜本町一丁目バス停	0wdqq10atj	31	ra
+桜橋 バス停	0yt0512jcr	31	1ab
+桜橋バス停	0vi5l0x7lq	31	ee
+桜橋バス停	0xo6315vzt	31	uy
+桜町 バス停	1cd5b18mig	31	71
+桜美林学園東バス停	0xe6315lk9	31	v6
+桜花台バス停	0w4l40zewy	31	6
+桜通りバス停	0xd8515w32	31	10y
+桜通大津 バス停	0wisa108dc	31	r5
+桜道バス停	0wv3515mm4	31	11b
+桜道バス停	0x1tx165a6	31	10i
+桶川市役所入口バス停	0yayr15xcd	31	cr
+桶川新道バス停	0y6di15wq3	31	bt
+梅北町バス停	0v7du0x7nd	31	e4
+梅宮大社前 バス停	0w5lj0xn31	31	16
+梅島二丁目バス停	0xt6816fl4	31	vj
+梅田小学校前バス停	0xqkp16iwi	31	vf
+梅美台二丁目バス停	0vjrs0xy0e	31	1m
+梅美台西バス停	0vjf70xxtl	31	1m
+梶原東バス停	0vv530xjqd	31	fv
+棒鼻 バス停	0w1ab0xrx3	31	13
+森ヶ崎十字路バス停	0xcy916bne	31	ue
+森下五丁目 バス停	0xmam16g95	31	v0
+森林科学園バス停	0xj8s15bo6	31	u3
+森田 バス停	0vhtm11z7t	31	1cv
+椋本バス停	0vqn20z7dy	31	l
+植木谷戸バス停	0wwea15u8c	31	11f
+植物園北門前 バス停	0w9cu0xser	31	14
+植田一本松バス停	0wg8d10evv	31	rc
+植田車庫前 バス停	0vjfy1180v	31	sp
+椚田バス停	0xi9s15e5f	31	u3
+椥辻駅 バス停	0w3c10xwa3	31	17
+椿前バス停	0tlgk0re43	31	qs
+楠木町バス停	0uvsq0qp24	1k	pe
+極楽バス停	0whdl10hfo	31	rb
+極楽橋バス停	0vhy00xbw7	31	ef
+楽園町バス停	0wh6210cje	31	re
+楽音寺バス停	0vdts0xilt	31	dy
+榊原温泉口駅バス停	0vgao0z1hc	31	l
+榎戸バス停	0wxoq15yx9	31	10q
+榎町 バス停	0yl6v15je7	31	cw
+榛名橋バス停	0xhzc15e0n	31	u3
+榛名湖バス停	0zauq14fj3	31	178
+槙尾中学校前 バス停	0ux9u0x77a	31	e1
+樋之池公園前バス停	0vmad0wu4y	31	3j
+樋川 バス停	0da2b0gi9l	31	xe
+権之助坂バス停	0xicb168xd	31	v7
+権太坂上 バス停	0x37h15yh2	31	10j
+権現前バス停	0tfih0y9lg	31	az
+権田原バス停	0xlpl169mm	31	v3
+横丁 バス停	0x7fy15twt	31	10m
+横代北町二丁目バス停	0tnr60nd3f	1k	129
+横大路車庫前 バス停	0vzqa0xqtu	31	13
+横山中学バス停	0xjjo15dnj	31	u3
+横山町バス停	0w0uu126xo	31	1cw
+横島バス停	0rii60lg2g	31	18y
+横川バス停	0wcrx0xyoh	31	xh
+横川バス停	0xkn015dmk	31	u3
+横川三丁目 バス停	0uvtk0qosm	31	pe
+横川橋 バス停	0xnqk16gio	31	ub
+横川駅前バス停	0uvuu0qonm	31	pe
+横浜さとうのふるさとバス停	0x5lc165tb	31	10z
+横浜新道今井町バス停	0x3sj15xo9	31	10j
+横浜税関前バス停	0x40x163mo	31	10i
+横浜駅バス停	0x59k16295	31	10v
+横須賀線小杉駅バス停	0xdnd16575	31	107
+樫田校前バス停	0w1yf0xeye	31	fv
+樹林公園バス停	0xt6t160sa	31	c3
+樽町中央バス停	0xafd163c2	31	10p
+橋場二丁目 バス停	0xplo16g9t	1k	u7
+橋場町バス停	0ziqj0zpv2	31	zu
+橋本バス停	0t29p0m4hw	31	13c
+橋羽西バス停	0vjqp123gd	31	1cv
+橘通一丁目 バス停	0pix60ohba	31	i7
+橿原神宮前駅西口バス停	0v1hy0xulb	31	gq
+橿原神宮駅東口 バス停	0v1jz0xuqo	31	gq
+櫃石バス停	0uwvt0tled	31	1dk
+次大夫堀公園前バス停	0xhyw160gh	31	tz
+次屋バス停	0vl2x0x3ga	31	2v
+次郎丸団地バス停	0t1920m4ri	31	13a
+歌島橋バス停	0vj7s0x4jc	31	ev
+歌舞伎町バス停	0xmwy1689c	31	um
+正福寺前バス停	0xfnn162m8	31	10c
+武相台バス停	0x7te16260	31	10p
+武蔵ヶ丘中央 バス停	0rjuj0n31e	31	yq
+武蔵ヶ丘団地入口 バス停	0rjiq0n30t	31	yq
+武蔵境駅南口バス停	0xmmf15y93	31	ty
+武蔵境駅南口バス停	0xnjw15w2g	31	uy
+武蔵小山駅バス停	0xh8y168cs	31	u8
+武蔵浦和駅バス停	0xynw163zl	31	bh
+武蔵関駅バス停	0xpir15ykl	31	vc
+武蔵関駅入口バス停	0xpkr15yni	31	vc
+殿町バス停	0xayv16c6y	31	10a
+殿町小学校前 バス停	0xauk16cpo	31	ue
+比叡平 バス停	0w7do0xxgb	31	xh
+毛馬橋バス停	0vjol0x9mw	31	ee
+民家園バス停	0xhd0161rj	31	tz
+水元五丁目バス停	0xuic16kf7	31	vf
+水元公園バス停	0xtr916ktq	31	vf
+水内川井バス停	0v6jp0qftx	31	p8
+水前寺公園前バス停	0rer40n09w	31	yp
+水垂バス停	0vpy914kxd	31	1ct
+水根バス停	0xuol14tol	31	uf
+水江町バス停	0x8gn16bb4	31	10a
+水泉荘前 バス停	139a018led	31	h5
+水深団地バス停	0xxk71650d	31	cg
+水源地跡 バス停	0rcpz0l6zl	31	190
+水産試験場 バス停	1dpro18iii	31	4d
+水神橋 バス停	0wztu15vtz	31	10l
+水車橋バス停	0xhzt1669o	31	tz
+水道局目黒営業所前バス停	0xi7r167g7	31	v7
+水道町バス停	0rft80myor	31	yp
+水道路バス停	0wtep15wpy	31	11f
+水郷体育館前バス停	0yfei17c7d	31	17k
+氷川町二丁目バス停	0xvrp164nc	31	cg
+氷川神社バス停	0y0an168gc	31	bm
+氷川神社前バス停	0xw4416di9	31	vj
+永代二丁目バス停	0xldx16f6f	31	v0
+永代橋バス停	0xlnj16enu	31	u0
+永安寺前バス停	0xhjt160zg	31	tz
+永寿総合病院バス停	0xo6v16e4g	31	u7
+永山高校バス停	0xh0b15om6	31	uc
+永楽町バス停	0w7cf13ley	31	1da
+汐田橋バス停	0vmat118xz	31	sp
+汐留バス停	0wr5g1655u	31	110
+汐鶴橋バス停	0x8hu166p8	31	10z
+江北一丁目バス停	0xsv716d56	31	vj
+江北六丁目団地前バス停	0xtik16dgk	31	vj
+江北四丁目バス停	0xt0f16de1	31	vj
+江南駅 バス停	0wvaa105u6	31	s6
+江南高校前バス停	0wvfa15fu3	31	10e
+江口君堂前バス停	0vmjt0xbty	31	em
+江古田二又バス停	0xq73165z9	31	vc
+江向バス停	0wlai107q3	31	rk
+江島町バス停	0smh80mgg1	31	2b
+江川一丁目バス停	0xav116bas	31	10a
+江川町バス停	0xbkq164yu	31	10b
+江戸崎駅バス停	0y7ii17k1b	31	184
+江戸川区役所前バス停	0xo0516l0j	31	uz
+江戸川橋バス停	0xo6b16ap1	31	ul
+江戸川臨海郵便局前バス停	0xj9316l4j	31	uz
+池上八丁目バス停	0xd8a167ra	31	ue
+池上町バス停	0x97z16awh	31	10a
+池上駅前バス停	0xdk8168bp	31	ue
+池之端二丁目 バス停	0xol916d9z	31	u7
+池尻大橋バス停	0xjmu166y5	31	v7
+池州橋バス停	0wq3o0ytk7	31	xj
+池田西バス停	0vrqx0x262	31	fd
+池袋二又交番バス停	0xpvs168jw	31	vi
+池袋四丁目バス停	0xqgf168s0	31	vi
+池袋車庫バス停	0xptq167yp	31	vi
+池袋駅東口バス停	0xppd1692z	31	vi
+汲沢中央 バス停	0x06k15u31	31	10l
+汲沢団地入口 バス停	0x0g515u82	31	10l
+沖縄大学前バス停	0dahd0gi5z	31	xe
+沢渡大橋バス停	0yn8m11ucb	31	1ab
+沢見一丁目バス停	0trqm0n80n	31	12a
+河内磐船駅 バス停	0vo5t0xm72	31	dx
+河原町バス停	0uuhu0qoez	1k	p7
+河原町三条バス停	0w6160xsra	31	12
+河原町五条バス停	0w54c0xskb	31	11
+河原町今出川 バス停	0w7ky0xss9	31	10
+河原町御池バス停	0w6990xsq6	31	12
+河原町正面 バス停	0w4s10xsdu	31	11
+河合小橋バス停	0we9c1000q	31	rg
+河和駅バス停	0vnxg10929	31	sg
+河田町バス停	0xnd6169jb	31	um
+河辺駅入口 バス停	0xu9915c5j	31	vl
+河辺駅南口 バス停	0xtwq15c0s	31	vl
+油壺バス停	0wht2161o7	31	zv
+油壺入口バス停	0wh30162ld	31	zv
+油山牧場バス停	0sydm0m8my	31	13t
+治田 バス停	0w7560y970	31	xn
+沼南車庫バス停	0xx7e16x06	31	9w
+沼津港食堂街バス停	0wbue14f64	31	1cu
+沼田料金所前バス停	0uxxc0qlkp	31	pb
+泉ヶ丘北バス停	0v2mp0x8u3	31	e5
+泉ヶ丘団地バス停	0vjd40za26	31	l
+泉ヶ丘駅南バス停	0v2jz0x8zc	31	e5
+泉丘高校前バス停	0zg500zok8	31	zu
+泉二丁目バス停	0zgsx0zo6h	31	zu
+泉佐野駅前 バス停	0uvzm0wtwu	31	fg
+泉区総合庁舎前バス停	0x1k315rgz	31	10o
+泉水橋 バス停	0wtzp15ygh	31	11f
+泉涌寺道 バス停	0w4260xt4g	31	19
+泉町一丁目バス停	0z3rv17v1p	31	17y
+泉町三丁目バス停	0xn0715pt7	31	uj
+泉町三丁目バス停	0z3u117uty	31	17y
+泉町南バス停	0vla911zkn	31	1cv
+泉蔵院前バス停	0ww8w15hkd	31	10e
+泉警察署前バス停	0x2cp15s9b	31	10o
+泉谷寺前バス停	0x8mz15zn5	31	10p
+泉高校前 バス停	13ajp18q1p	31	h5
+法務局前 バス停	0wzeb15urc	31	10l
+法務局前バス停	0t4n10m9ph	31	136
+法善寺交番バス停	0xtho1693i	31	u5
+法華塚バス停	0xtbr17m6k	31	9p
+法蓮佐保山三丁目 バス停	0vi920xxa7	31	gb
+法隆寺門前 バス停	0vbhf0xq44	31	gl
+波崎工業団地 バス停	0xzii18fqf	31	183
+波積バス停	0w8160qfiu	31	ok
+泪橋バス停	0xpnn16fqk	31	ve
+洗切バス停	0rhjh0m6s6	31	18p
+洗谷団地 バス停	0uzvy0sn90	31	po
+洛北高校正門前 バス停	0w8ya0xsve	31	18
+洞川温泉バス停	0ukuf0y13z	1v	g9
+津久井消防署前バス停	0xfnw157ea	31	116
+津久野駅前バス停	0v61b0x5li	31	e9
+津田西町 バス停	0vqj90xn3c	1k	fb
+津田駅 バス停	0vq2j0xn85	31	fb
+津田駅東口 バス停	0vq200xnb3	31	fb
+津知バス停	0vklg0wseo	31	3i
+津駅西口バス停	0vktx0zdwe	31	l
+流橋バス停	0y1j016fre	31	d9
+流通団地一丁目バス停	0y1k816g0o	31	d9
+流通団地北バス停	0xxqq16keo	31	bs
+浄土寺 バス停	0w7cs0xuif	31	18
+浄心町バス停	0wk8p10795	31	rk
+浄明寺バス停	0wu7615y0e	31	11f
+浄水場バス停	0xkf115v4m	31	vh
+浄水場前バス停	0xfsl16551	31	tz
+浄瑠璃寺 バス停	0vjfz0y0sz	31	1m
+浅生市場前バス停	0tsc40n76o	31	12a
+浅生通りバス停	0tsbo0n7ay	31	12a
+浅田三丁目バス停	0x8lp167zc	31	10a
+浅草一丁目バス停	0xoc016f6j	31	u7
+浅草七丁目バス停	0xoth16fx7	31	u7
+浅草三丁目バス停	0xoq616fbn	31	u7
+浅草二丁目バス停	0xonv16fkm	31	u7
+浅草寿町バス停	0xo7n16f58	31	u7
+浅草雷門南バス停	0xo5y16fhb	31	u7
+浅草駅バス停	0xoax16fnc	31	u7
+浅野学園前バス停	0x76g164xn	31	10t
+浅間下バス停	0x5aq161c0	31	10v
+浅間尾根登山道口バス停	0xp8o14uyr	31	uw
+浅間温泉入口 バス停	0yuks12jp3	1v	1ab
+浅間町バス停	0xma315scg	31	uj
+浅間神社バス停	0wm5p165xw	31	110
+浅間神社バス停	0xikf171ll	31	97
+浅間神社バス停	0xn7p16j74	31	v0
+浅間神社前バス停	0x5ww14a7r	31	kw
+浅香バス停	0v9sr0x8q6	31	ed
+浜バス停	0x18i1626r	31	10s
+浜佐呂間 バス停	1fm0o1fbfv	31	4q
+浜口町 バス停	0rdc40l546	31	190
+浜松城公園入口バス停	0vjb011zvp	31	1cv
+浜松学院大住吉バス停	0vkd411zv4	31	1cv
+浜松学院大学バス停	0vjvj11yrs	31	1cv
+浜松学院高校バス停	0vkea11zxd	31	1cv
+浜田山小学校バス停	0xm74162ld	31	ur
+浜田山駅南バス停	0xm03162ed	31	ur
+浜田山駅西バス停	0xm3n162cj	31	ur
+浜竹バス停	0wvcz15nxq	31	11b
+浜野駅東口バス停	0xbyn175f5	31	96
+浜須賀入口バス停	0wuio15n9b	31	11b
+浦上天主堂前 バス停	0rdtj0l5cy	31	190
+浦佐駅西口バス停	10sn514k1l	31	t3
+浦和南高校バス停	0xxpe164wu	31	bh
+浦和学院高校入口バス停	0y315168c3	31	bm
+浦和工業高校バス停	0xz9m162i4	31	bk
+浦和東高校バス停	0y3ml168jc	31	bm
+浦和東高校入口バス停	0y3cj1688t	31	bm
+浦島丘中学校下バス停	0x6ru163jh	31	10t
+浦志バス停	0t2gp0lvzy	31	13l
+浦高前バス停	0y14z16484	31	bl
+浪速西三丁目バス停	0veux0x73k	31	eu
+浮島 バス停	0x62b0wzxu	31	1r
+浮谷バス停	0y5eh168yn	31	bj
+海光町 バス停	0wdnz14wkl	31	1d1
+海南駅前バス停	0uc4p0wlw7	31	b5
+海吉バス停	0vf4c0tz4j	31	mx
+海外バス停	0wgr2161o8	31	zv
+海岸一丁目バス停	0xk0p16cn5	31	v3
+海岸橋バス停	0wtd815wb9	31	11f
+海浜公園西口バス停	0z5ji184sl	31	17c
+海浜匠町 バス停	0vahq0x2fm	31	ec
+海浜幕張駅南口 バス停	0xjgv16ycr	31	99
+海浜打瀬小学校 バス停	0xise16yif	31	99
+海老名駅バス停	0x4bq15kap	31	111
+海部観光松茂駐車場バス停	0ub8j0v941	31	q1
+海響館前バス停	0twnu0ng41	31	j9
+消防学校 バス停	1dior19nwd	31	6i
+消防学校前 バス停	0rp870law8	31	18m
+淀姫神社 バス停	0utlb0so78	31	po
+深井駅バス停	0v55d0x7sq	31	e3
+深大寺バス停	0xkkw15wp4	31	vh
+深川五中前バス停	0xjqp16fna	31	v0
+深沢バス停	0wuy615tz2	31	11f
+深沢一丁目バス停	0xh6n16551	31	tz
+深草西浦町 バス停	0w26v0xsor	31	13
+添田駅バス停	0t3020n9o9	31	133
+清川二丁目バス停	0xpez16fu3	31	u7
+清新小学校前バス停	0xe3q15hvn	31	114
+清明山バス停	0wjdd10bvy	31	r9
+清正公前バス停	0xit216agw	31	v3
+清水三丁目バス停	0xovz161gg	31	ur
+清水口バス停	0wjjk1093r	31	rf
+清水四丁目バス停	0t2wv0mchc	31	137
+清水町 バス停	0w89o0xtb0	31	18
+清水町バス停	0t2zq0mbua	31	137
+清水谷町バス停	0vg9z0x9yw	31	eh
+清水道バス停	0w59f0xtdd	31	19
+清洲橋バス停	0xm7l16eyu	31	u0
+清浄寺バス停	0wr2415xzo	31	11c
+清田団地 バス停	1d9qy19wy7	31	6g
+清田真栄 バス停	1dajg19yey	31	6g
+清見 バス停	0ykvz10sn0	31	ml
+清風町南口 バス停	0wfyi0y3mh	31	xh
+済生会習志野病院南 バス停	0xmqj16ysz	31	a5
+済美高前バス停	0tnme0rchh	31	qs
+渋川儀光バス停	0vzxj11wy7	31	1cx
+渋谷図書館入口バス停	0xjze168uh	31	v2
+渋谷橋バス停	0xjij168xe	31	v2
+渋谷神宮前郵便局バス停	0xlba168s3	31	v2
+渕町 バス停	0rcnr0l4vd	31	190
+渡田向町バス停	0x9j51687o	31	10a
+渡田小学校前バス停	0x96m168sh	31	10a
+温根湯 バス停	1ex7s1edx6	31	4q
+温泉口 バス停	0uyvc0sa6x	31	p6
+温泉駅バス停	0w7o214kvh	31	1cd
+測点 バス停	0vk2r11aum	31	sp
+港一丁目バス停	0t4qw0m9fv	31	136
+港二丁目バス停	0t4sc0m8z6	31	136
+港北区総合庁舎前 バス停	0x9ex162x6	31	10p
+港北小学校前バス停	0x83p16388	31	10p
+港南台入口バス停	0wyr515yq6	31	10q
+港南四丁目バス停	0xi3h16bys	31	v3
+港晴バス停	0vexq0x3hp	31	eq
+港橋バス停	0w60z13mre	31	1da
+港銀座通りバス停	0t4w70m8ud	31	136
+湊三丁目バス停	0xl3b16e5a	31	u0
+湊大橋バス停	0z1a9183wa	31	17c
+湊川公園西口バス停	0vgo00wi7j	31	37
+湖北駅南口バス停	0y0an17178	31	9q
+湖畔前バス停	100og15mwo	31	vw
+湖辺底 バス停	0e0p70h28u	31	wr
+湖陵高校前 バス停	1d99a1gbgo	31	8k
+湘南日向岡バス停	0wvno15d1l	31	10e
+湯ヶ島温泉 バス停	0vwnm14k3n	1v	1ce
+湯倉神社前 バス停	1aond18kb9	31	4h
+湯島四丁目バス停	0xnzj16d1y	31	ul
+湯崎バス停	0tb9j0wvqj	31	b9
+湯川小学校前バス停	1aom218kme	31	4h
+湯川温泉電停前バス停	1aojf18jwv	31	4h
+湯田温泉バス停	0uczi0ok3s	1v	jf
+湿生花園前バス停	0wq1e14qjq	31	119
+源道寺バス停	0wm7913x3m	31	1ci
+溜池バス停	0xl5616bfz	31	v3
+滑石口バス停	0rg8o0l3rm	31	190
+滝原宮前 バス停	0usoy0z6uc	31	8
+滝子通二丁目バス停	0wg8h109nk	31	re
+滝山五丁目 バス停	0xr0j15suv	31	us
+滝川駅前 バス停	1ehhz1axww	31	7d
+滝沢町 バス停	1apj718ks0	31	4h
+滝野川三丁目バス停	0xqxr16adh	31	u5
+漁港山銀前バス停	0tw820nelr	31	j9
+潮江北口バス停	0vl4x0x326	31	2v
+潮見台 バス停	1dopi191mt	31	5i
+澄川駅南口 バス停	1dbw219sp2	31	6c
+瀬ヶ崎バス停	0wu5s161yh	31	10x
+瀬ヶ崎バス停	0y16l164ux	31	bl
+瀬名川西バス停	0w5wj13hp6	31	1db
+瀬尻バス停	0w74u128ez	31	1cw
+瀬崎中央バス停	0xw3o16gfc	31	d4
+瀬戸駅前バス停	0wmts10n9m	31	s9
+瀬田駅バス停	0w4d00y4tf	31	xh
+瀬相バス停	0heys0jte4	31	1g4
+瀬谷入口バス停	0x7v915qeo	31	10r
+灘区役所前バス停	0vj7x0wnvx	31	3b
+点野三丁目南バス停	0vnzk0xg2e	31	f3
+烏丸七条バス停	0w4ki0xs0r	31	11
+烏丸丸太町 バス停	0w6r40xs1o	31	12
+烏丸鞍馬口 バス停	0w8aq0xs0b	31	10
+烏山駅前バス停	0zord17759	31	w6
+無動寺 バス停	0wajf0xyey	31	xh
+焼山バス停	183os18z46	31	1bk
+焼津西バス停	0vutb136tr	31	1d0
+熊バス停	0w28y120d6	31	1cw
+熊川団地バス停	0xom315fvf	31	v9
+熊本大学前バス停	0rgqo0mzkv	31	yp
+熊谷駅バス停	0ylei15k3r	31	cw
+熊野橋バス停	0vgwq0whye	31	37
+熊野町バス停	0vlsf0wxxc	31	3j
+熊野町西バス停	0vpd60x6bi	31	fq
+熊野神社前バス停	0w6qp0xtih	31	18
+熱海後楽園バス停	0wc9514w1a	30	1d1
+片上バス停	0tujf0ngfo	31	12c
+片倉城址バス停	0xj5y15g2s	31	u3
+片倉町バス停	0x775160yd	31	10t
+片岡バス停	0wx5w15czg	31	10e
+片柳小学校バス停	0y3lo165ot	31	bo
+片江営業所バス停	0t15n0m8nk	31	139
+片江小学校前バス停	0t1pb0m8fr	31	139
+片田江バス停	0sehf0m366	31	1w
+片町バス停	0vqpn11u0j	31	1cx
+片町バス停	0zhsg0zoyp	31	zu
+片野保育園前バス停	0tqab0nbnw	31	128
+片野駅バス停	0tpoq0nbj6	31	128
+牛久駅西口バス停	0y8o61762e	31	181
+牛巻バス停	0wf8x109jb	31	ri
+牛田早稲田団地 バス停	0uwea0qr8g	31	pd
+牛臥入口バス停	0wb8p14g87	31	1cu
+牛隈バス停	0t2sk0mzwv	31	12f
+牟礼前バス停	0xm2g15zde	31	tz
+特攻観音入口バス停	0ocr00mcw8	31	1fj
+犬蔵小学校前バス停	0xf2g15xsx	31	109
+狛江駅南口バス停	0xi5e15ykn	31	v4
+狩場町バス停	0x2tm15ygk	31	10j
+狩川橋バス停	0wr0415222	31	105
+狭山市駅東口バス停	0xzie15lyq	31	cx
+猪名寺バス停	0vndk0x2ar	31	2v
+猪子石原バス停	0wk7910f5k	31	rb
+猪子石西原バス停	0wk4b10eq6	31	r9
+猫実バス停	0xkef16nli	31	a0
+猫洞通二丁目バス停	0wief10dhb	31	r9
+猿ヶ京バス停	0zuj114h7w	31	16b
+猿江二丁目バス停	0xmc416h01	31	v0
+猿田彦橋 バス停	0w64j0xop9	31	16
+獅子ヶ谷バス停	0x97v1643q	31	10z
+獅子浜中バス停	0w9ko14h4j	31	1cu
+獨協大学前駅東口バス停	0xygj16fu7	31	d4
+玉名温泉 バス停	0rqb20mmll	31	yu
+玉堤バス停	0xfeu16487	31	tz
+玉堤小学校バス停	0xflp163t4	31	tz
+玉川温室村バス停	0xf8z164q1	31	tz
+玉川田園調布バス停	0xftk165cd	31	tz
+玉橋バス停	0v18d0tv13	31	n4
+玉江橋バス停	0vhmv0x71r	31	ee
+玉泉洞前バス停	0d5sz0gluq	31	wo
+玉葉橋下バス停	0y3q216l5f	31	c1
+王子四丁目バス停	0xrl816azc	31	u5
+王子町バス停	0sdyw0ouha	31	dk
+王子駅前バス停	0xrkn16b1a	31	u5
+王寺町役場前 バス停	0va1o0xnyc	31	gs
+王寺駅南口バス停	0va8z0xnrp	31	gs
+王禅寺五差路バス停	0xfis15trc	31	10d
+王禅寺口バス停	0xe2v15tq1	31	10d
+理想郷 バス停	0wgeh14wcc	31	1d1
+琉大入口高速バス停	0deno0gn2a	31	wx
+琉大北口バス停	0deka0gn2a	31	wx
+琉銀本店前バス停	0dbk60ggit	31	xe
+琴浦 バス停	125ve1349o	31	sy
+瑞光二丁目バス停	0vlur0xb4r	31	em
+瑞江斎場バス停	0xmzi16mrz	31	uz
+瑞穂二丁目バス停	0zdvb16oye	31	vt
+瑞穂町役場入口バス停	0xsus15h9n	31	v5
+瑞穂第一小学校 バス停	0xsow15hfu	31	v5
+瓜内東 バス停	0vhe3120oi	31	1cv
+瓢箪山バス停	0wkoz10czk	31	rd
+瓦木支所前バス停	0vlj80wxrx	31	3j
+生國魂神社バス停	0vfis0x95h	31	eh
+生松台入口バス停	0t2c50m2tq	31	13c
+生玉寺町バス停	0vfct0x94f	31	eh
+生田駅前バス停	0xgvx15vul	31	108
+生田高校前バス停	0xfsc15vq2	31	108
+生石バス停	0se0k0ou1y	31	dk
+生野消防署前 バス停	0veho0xb2s	31	er
+産業展示館バス停	0vlgz12513	31	1cv
+用賀バス停	0xi0c162w7	31	tz
+田中町バス停	0uu5v0qps1	31	p7
+田中町バス停	0vg8f0xxie	31	gb
+田主丸中央 バス停	0slkk0mwxk	31	124
+田井バス停	0vo2f0xi6c	31	f3
+田井バス停	0vw3p0xqbb	31	u
+田井小学校 バス停	0vo8x0xhle	31	f3
+田代向バス停	0wze5150hg	31	10h
+田原台一丁目バス停	0vkqa0xmxt	31	e2
+田原台九丁目西バス停	0vjsr0xm26	31	e2
+田口バス停	0wcl011nqn	31	sk
+田吉バス停	0pgkr0ohtm	31	i7
+田園調布五丁目バス停	0xf3w164tx	31	ue
+田園調布五丁目バス停	0xfjb164ix	31	tz
+田園調布学園大学前バス停	0xf8f15ukz	31	10d
+田園調布本町バス停	0xesa1666v	31	ue
+田宮バス停	0vqpd0xjoe	31	fb
+田家入口 バス停	1aq4c18h45	31	4h
+田島五丁目バス停	0ve1t0xb0u	31	er
+田島十字路 バス停	0z9mf14vot	31	16g
+田崎町バス停	0redl0mwdr	31	yt
+田村三丁目バス停	0t0t90m4r4	31	13a
+田沢湖駅前バス停	1681318exg	31	15q
+田町バス停	0tr680napg	31	128
+田町駅前バス停	0xjb816bno	1k	v3
+田端変電所 バス停	1f1nl1f9d8	31	4q
+田蓑橋バス停	0vhq30x7ci	31	ee
+田迎小学校前 バス停	0rdaj0myzs	31	yr
+田近三丁目バス停	0vtht0xn70	31	fb
+田野浦バス停	0twsj0njkm	31	12c
+田隈新町第二バス停	0t1e70m5l0	31	13a
+由木中央小学校バス停	0xhx615jng	31	u3
+甲南高校前 バス停	0otcr0mlvv	31	1gd
+甲子園警察署前バス停	0vjx80wxhm	31	3j
+甲浦郵便局前バス停	0v9940tx2d	31	mw
+男鹿駅前 バス停	16mce16jim	31	163
+町上津役バス停	0tmo90n1m0	31	127
+町屋一丁目バス停	0xqwq16ee5	31	ve
+町屋三丁目バス停	0xr9616en1	31	ve
+町谷原バス停	0x9qa15qa0	31	v6
+畑宿バス停	0wlrr14uve	31	119
+畜産試験場 バス停	0yjdd15h8a	31	cw
+番所橋 ー バス停	0rdcl0lbr2	31	190
+番沢バス停	10kpt17gvs	31	155
+畷生会病院 バス停	0vln20xiln	31	e2
+登別 バス停	1c4km19e0l	31	7i
+登呂遺跡バス停	0w23613gbf	31	1dc
+登山口 バス停	0uc7u0wtw0	31	bb
+登戸駅入口バス停	0xhey15xqw	31	108
+登立口 バス停	0rehx0l68e	31	190
+登美ヶ丘三丁目バス停	0vjfq0xrc4	31	gb
+白井駅南口バス停	0xtw016zfk	31	a1
+白保中学校前バス停	09bv50934h	31	x7
+白倉バス停	0xqj8150gp	31	uw
+白坂東バス停	0xbp2162im	31	10p
+白壁バス停	0wjl7109l7	31	rf
+白妙町バス停	0x341162bd	31	10k
+白子駅西バス停	0vsm80zk1h	31	r
+白山 バス停	0x4fu15fi2	31	100
+白山二丁目バス停	0xoqw16bjl	31	ul
+白山神社 バス停	0wkhv10b9l	31	rf
+白山神社前 バス停	0renf0mzg0	31	yp
+白岩大門バス停	0wt2j15dc9	31	103
+白島バス停	0vswc0x74g	31	fl
+白島九軒町バス停	0uvqh0qpx0	31	p7
+白川三丁目 バス停	0vr990xg14	31	fv
+白川公園前 バス停	0rg4e0mypq	31	yp
+白川公園前バス停	0whwn107th	31	r5
+白幡仲町バス停	0x76h1635j	31	10t
+白河バス停	0xm2t16gao	31	v0
+白浜バス停	17yzy1a9yb	31	1bh
+白百合幼稚園前バス停	0wvip16144	31	10x
+白石駅前バス停	0x84p168ig	31	10a
+白秋碑前バス停	0wfsv1621z	31	zv
+白萩町 バス停	134ch18tbc	31	h4
+白衣観音前 バス停	0yyln14ol5	31	178
+白野江二丁目バス停	0tvbc0nl6j	31	12c
+白銀町バス停	0tqco0nb5l	31	128
+白髪橋バス停	0vgds0x709	31	et
+白鳥一丁目バス停	0xqzk16jaj	31	vf
+白鳥四丁目バス停	0xr8416jho	31	vf
+白鳥町 バス停	1apps18gpr	31	4h
+百万遍バス停	0w7mi0xth6	31	18
+百合丘高校前バス停	0xfpc15vdq	31	108
+百花園前バス停	0xpau16h1o	31	ub
+百草団地バス停	0xjaa15mc3	31	uc
+百道中央公園西口バス停	0t4ey0m6jz	31	13a
+百道浜四丁目バス停	0t4fw0m6ep	31	13a
+皇后崎バス停	0tpqv0n14v	31	127
+皇徳寺小学校前バス停	0ors10mhpc	31	1gd
+皿山四丁目バス停	0t0w60manm	31	137
+益子駅前バス停	0zaab17230	31	vy
+盤渓 バス停	1dcl919mnx	31	6a
+目白五丁目バス停	0xp82167k0	31	vi
+目白台二丁目バス停	0xota169p8	31	ul
+目白大学バス停	0y4rm16919	31	bj
+目白警察署前バス停	0xoyd168xr	31	vi
+目白駅前バス停	0xp2k168jl	31	vi
+目覚町バス停	0rcvz0l59u	31	190
+目達原バス停	0ska80mb5f	31	1x
+目黒不動尊バス停	0xhu1168op	31	v7
+相倉口バス停	0z7sb10b1v	31	iu
+相原 バス停	0xg2d15fku	31	v6
+相模原総合高校入口バス停	0xefc15ejj	31	116
+相模大野駅北口バス停	0xaew15nq8	31	115
+相模湖駅バス停	0xh07154nw	31	116
+相模神田バス停	0wyez15i7k	31	10e
+相沢 バス停	0x5wv15rqq	31	10r
+相生橋バス停	0xti4166lm	31	uv
+相野駅前バス停	0w1dg0whd6	31	2f
+省線門 バス停	0zjqy18a0b	31	17v
+県公社東原団地前バス停	0x6tf15nc8	31	10f
+県庁前 バス停	0vh2o0xxmv	31	gb
+県庁前バス停	0ory20mml2	31	1gd
+県庁前バス停	0req00n0tl	31	yp
+県庁前バス停	0t25a0t06g	31	1eo
+県庁前バス停	0t2ta0t07o	31	1eo
+県庁前バス停	0uhqu0wii2	31	au
+県庁前バス停	0vfce0tv6a	31	mv
+県庁北口バス停	0dbg00ggkr	31	xe
+県庁南口バス停	0db800ggoe	31	xe
+県庁市役所前バス停	135m218qda	31	h7
+県庁通りバス停	0uqi70u3x0	31	1dt
+県庁通りバス停	18mz218gfa	31	1c5
+県民会館前バス停	0x5tr0rz77	31	oj
+県界バス停	0rrx10lv8h	31	22
+県病院前 バス停	0pjm80ogus	31	i7
+県立北部病院前 バス停	0e4q00h4cr	31	wr
+県立病院入口バス停	0sb5q0ov2y	31	dk
+県立美術館 バス停	0w4r213j94	31	1dc
+真々地 バス停	1cw511adnq	31	4r
+真名瀬バス停	0wq9a15y44	31	11c
+真和志支所前バス停	0db6i0gi56	31	xe
+真如堂前 バス停	0w6wg0xuh5	31	18
+真玉橋バス停	0da3h0ghqm	31	xe
+真福寺小学校バス停	0xeyz15t28	31	10d
+真芳寺バス停	0wze515ika	31	10e
+真野新町バス停	12ik613bob	31	sy
+真駒内本町 バス停	1db5c19r7y	31	6c
+真駒内競技場前 バス停	1dai019qtj	31	6c
+矢作 バス停	0xgbf17635	31	96
+矢場町バス停	0whwo108e9	31	r5
+矢峰営業所前 バス停	0sbem0kvv5	31	18j
+矢崎 バス停	0wxwj15eet	31	10e
+矢板駅前バス停	100to16q0b	31	w0
+矢田行基大橋バス停	0vajb0xa2r	31	ek
+矢賀入口バス停	0uuos0qrvb	31	pd
+矢賀駅入口バス停	0uux30qsdq	31	ph
+矢野駅前バス停	0urf10quzh	31	pc
+知多半田駅 バス停	0vx7w10a26	31	r3
+知恩院前バス停	0w5wp0xtez	31	19
+知立駅北バス停	0w60k10iyv	31	sd
+石丸新町バス停	0t3kq0m4jq	31	13c
+石井橋バス停	0vhj50whzz	31	37
+石切橋バス停	0xo3p16asd	31	ul
+石原二丁目バス停	0xngk16ftk	31	ub
+石原町 バス停	0tjua0na53	31	129
+石城町バス停	0t5lt0mat9	31	138
+石山中央 バス停	1d8bs19qch	31	6c
+石山六区 バス停	1d6wu19pdl	31	6c
+石山駅バス停	0w3u00y2x5	31	xh
+石島バス停	0xly016gnc	31	v0
+石川山田バス停	0wz8715pkc	31	11d
+石川橋バス停	0wg4y10bgs	31	re
+石川橋バス停	0wy9k15ozx	31	11d
+石橋バス停	0raku0l5rh	31	190
+石段街口バス停	0zd3d14jnw	31	16x
+石狩庁舎前 バス停	1dnyj19oo1	31	7n
+石田 バス停	0w0nv0xvpv	31	13
+石神バス停	0x8lt15wq1	31	10u
+石見交通本社前 バス停	0vg7u0peei	31	oo
+砂山東バス停	0vii6120qd	31	1cv
+砂山町公会堂バス停	0vi51120ka	31	1cv
+砂川八番 バス停	0xp7515mve	31	vb
+砂川市立病院前 バス停	1ecst1ayab	31	7o
+砂川石山 バス停	1efgn1b02s	31	7o
+砥用中央 バス停	0r1mn0naf1	31	z1
+砧中学校下バス停	0xi5z160cu	31	tz
+砧公園緑地入口バス停	0xi01162cb	31	tz
+砧本村バス停	0xh5j16117	31	tz
+硯町 バス停	0vem40w3mg	31	30
+磊々峡 バス停	1320n18g07	31	h3
+磯上公園前バス停	0vhm80wkuf	31	36
+磯道町 バス停	0r8040l3tt	31	190
+社会事業大学前バス停	0xsmu15tb1	31	v1
+祇園 バス停	0w5ov0xtbl	31	19
+祇園三丁目バス停	0tplf0n4ge	31	126
+祇園町のバス停	0t4wa0mbit	31	138
+祐天寺バス停	0xii9167ms	31	v7
+祐徳神社バス停	0s1490lo0i	31	2c
+神代高校バス停	0xk4z15zan	31	vh
+神吉口バス停	0wd7i0xf4g	31	1d
+神地バス停	0w1290x7qj	31	v
+神大寺入口バス停	0x6gi160me	31	10t
+神大正門前 バス停	0vkcy0wnhc	31	3b
+神奈中多摩車庫バス停	0xfvz15jna	31	u3
+神奈川中学校下バス停	0x7cg1637x	31	10t
+神奈川公会堂入口バス停	0x6iy162rh	31	10t
+神奈川大学バス停	0wwao15a7s	31	10e
+神学校バス停	0xekq15nnm	31	v6
+神宮前六丁目バス停	0xkrx168c1	31	v2
+神宮道バス停	0w6450xtt9	31	19
+神屋町バス停	0t5hj0maw6	31	138
+神崎公民館前バス停	0wb2b0von9	31	3f
+神幸町バス停	0tr2u0nd3o	31	128
+神戸大学正門 バス停	0vkgc0wnea	31	3b
+神戸市役所前バス停	0vhko0wkim	31	36
+神戸駅南口バス停	0vgns0wj38	31	36
+神明下バス停	0wva415ek9	31	10e
+神明中学校入口バス停	0wwe515h6d	31	10e
+神明町バス停	0y59815r4g	31	cd
+神明町バス停	11sav14n3h	31	sv
+神木不動バス停	0xfx115yuj	31	109
+神木天満宮バス停	0xfl415z7v	31	109
+神木本町 バス停	0xfs915z0b	31	109
+神根公民館バス停	0xz0b16a0a	31	cb
+神橋バス停	0zwn6160s3	31	vw
+神殿バス停	0vfc70xwmk	31	gb
+神泉苑前バス停	0w6940xr3q	31	12
+神津小学校前バス停	0voe20x2mj	31	2j
+神田天満宮バス停	0vmm40xgab	31	f3
+神田小学校バス停	0vmgl0xgpe	31	f3
+神田練塀町バス停	0xnhz16dsd	31	u6
+神谷町駅前バス停	0xkjg16bi3	1k	v3
+神陵台バス停	0vfg00w85a	31	3c
+神隠バス停	0xayx160kf	31	10p
+祥泉寺バス停	0xes2158ra	31	116
+福増北口バス停	0ziel0zj55	31	zu
+福大前バス停	0t1cg0m7vr	31	139
+福大若葉高校前バス停	0t4u20m8ew	31	136
+福山市立大学 バス停	0v1ey0soja	31	po
+福岡女子大前バス停	0tad80mdlb	31	13b
+福岡女子高前バス停	0t51s0m53u	31	13c
+福岡女学院バス停	0t0970mdss	31	12x
+福岡駅バス停	0zt7x10ahg	31	j4
+福島バス停	0sbiq0mmxe	31	125
+福島七丁目バス停	0viac0x6sj	31	es
+福島交通原町駅前バス停	11sxp18y04	31	14a
+福栄二丁目バス停	0xlcw16ohg	31	9n
+福江バス停	0vcoc10nql	31	sb
+福浜バス停	0t5500m7z3	31	136
+福渡口バス停	10cv216ixr	31	w5
+福王子バス停	0w7mh0xo6i	31	16
+福石観音前 バス停	0s7ee0kv1t	31	18j
+福重バス停	0t2y70m453	31	13c
+福間駅前バス停	0ti0c0mh56	31	13e
+秀峰学校前 バス停	0ysd512j9w	31	1ab
+秋ヶ瀬橋バス停	0xxsk160m6	31	cf
+秋保大滝バス停	135zp185qw	31	h3
+秋吉台バス停	0uib20o8ee	31	jl
+秋津新町 バス停	0rdya0n2pb	31	ys
+秋田大学前バス停	16a1t175fi	31	164
+秋葉神社上社臨時バス停	0w3ss12a77	31	1cw
+秦八丁 バス停	0vn2u0xhxi	31	f3
+秦北口 バス停	0vndw0xi1j	31	f3
+秦野高校前バス停	0wxfj15a00	31	118
+秩父橋バス停	0ybuv14wqj	31	d1
+秩父湖 バス停	0y68e14j6g	31	d1
+税関前バス停	0vh3b0wkps	31	36
+稲佐山 バス停	0rcg10l3ub	31	190
+稲佐山公園バス停	0rcg40l3tz	31	190
+稲城大橋北バス停	0xk4215tha	31	uj
+稲武バス停	0wlye11j0o	31	sq
+稲毛海岸駅 バス停	0xhy9170sf	31	99
+稲津バス停	0vmog0x663	31	fq
+稲田一丁目 バス停	0zqpf131jx	31	1at
+稲田堤駅入口バス停	0xi7j15v7u	31	108
+稲荷前 バス停	0vrtv11a2y	31	sm
+稲荷前 バス停	0wwjo15hi7	31	10e
+稲荷台 バス停	0xs7n168tf	31	uv
+稲荷大社前バス停	0w2z10xspd	31	13
+稲荷山 バス停	0vil70tngv	31	mv
+稲荷木 バス停	0xo1i16ozc	31	9n
+稲荷横丁 バス停	0xoaj1624o	31	ur
+稲荷町バス停	0uujs0qq9g	31	p9
+稲荷神社バス停	0xnvw15o7g	31	u9
+稲葉台 バス停	0w5480xxu1	31	xh
+穂波バス停	0t7iv0mve6	31	13w
+穴観音バス停	0t23e0maot	31	137
+空港二丁目交差点バス停	0xbi616cvx	31	ue
+空港入口バス停	0xbmu16byh	31	ue
+空港駅バス停	0uxwx0wo5d	31	fg
+空港駅バス停	0uxyj0wol9	31	fg
+窪之庄バス停	0vdhg0xxp0	31	ga
+立岩バス停	0zl9a16hxm	31	vt
+立岩入口バス停	0zkwf16hdp	31	vt
+立木観音前 バス停	0vz1z0y3v3	31	xh
+立正大学 バス停	0yizc15i9w	31	cw
+立正大学付属立正中高前バス停	0xemp168hm	31	ue
+立花一丁目バス停	0xnvt16ht4	31	ub
+立花大正民家園入口バス停	0xo2e16ikn	31	ub
+立花小学校バス停	0vlol0x0x6	31	2v
+立花支所 バス停	0vlsr0x0lm	31	2v
+立花駅前バス停	0tmx40rdmi	31	qs
+立葉バス停	0vfga0x70t	31	eo
+立野入口バス停	0wp7m169iu	31	110
+立野町バス停	0xoea15yz2	31	uy
+竜岡門バス停	0xo1u16czd	31	ul
+竜泉寺口バス停	0wmec10ei7	31	rd
+竜王高速バス停	0xkxl13p3y	31	l8
+竜禅寺町バス停	0vhwl120mc	31	1cv
+競技場入口バス停	0xwox16995	31	cb
+競技場北口バス停	0rivn0licl	31	18y
+竹原中央バス停	0uqof0rnx2	31	pp
+竹園二丁目バス停	0ygp0174m1	31	17b
+竹島三丁目バス停	0vk8q0x4cz	31	ev
+竹崎区バス停	0rrn10lwjw	31	22
+竹林院前バス停	0us1j0y026	31	g5
+竹田久保町バス停	0w2ii0xs69	31	13
+竹田出橋バス停	0w23t0xs3x	31	13
+竹越バス停	0wjt510dw6	31	r9
+笠井上町バス停	0vo57125im	31	1cv
+笠原車庫前バス停	0wsty10rgi	31	lq
+笠寺西門 バス停	0wd2t10aq5	31	ra
+笠間一丁目 バス停	0wwyr15v7r	31	10n
+第一三共前バス停	0wwec15gjn	31	10e
+第一二島バス停	0tryg0n0xh	31	12b
+第一大山バス停	0dga70glgq	31	wx
+第三小学校前バス停	0xct415og9	31	v6
+第二城間 バス停	0df1w0gj1q	31	x4
+第二小学校入口 バス停	0xopj16zdp	31	a6
+第二阪奈生駒バス停	0vfw90xoem	31	gt
+第五中学校 バス停	0xmic16xdx	31	a5
+第六中学校バス停	11bnj17ltt	31	15f
+第四小学校前バス停	0xbv715nvf	31	v6
+笹下港南中央通バス停	0x0he15zte	31	10q
+笹丘一丁目バス停	0t2yb0m8rs	31	136
+笹久保上バス停	0y4j0169dj	31	bj
+笹原小学校バス停	0xj5g1626v	31	tz
+笹堀バス停	0x19p16110	31	10s
+笹山団地中央バス停	0x72115xpn	31	10j
+笹津 バス停	0zi1w10w5k	31	iv
+笹目バス停	0wtmh15vzj	31	11f
+笹貫バス停	0oqcu0mkvu	31	1gd
+等々力バス停	0xgha163sl	31	tz
+等々力七丁目バス停	0xgps164yv	31	tz
+等持院南町 バス停	0w7ex0xpbk	31	14
+等持院道 バス停	0w7b80xphn	31	14
+筋湯 バス停	0s3z30nz33	31	dg
+筑池バス停	0x6re15ukn	31	10m
+筑波大学病院 バス停	0ydpd173jc	31	17b
+筑波大学西バス停	0yijq1731v	31	17b
+筑波山口バス停	0yqjl171e0	31	17b
+筑紫野市役所前バス停	0swqu0mk88	31	13h
+筒瀬下バス停	0v3ce0qqxi	31	pa
+箕島駅バス停	0u6vg0wf19	31	b3
+箕田公民館前バス停	0ygqa15roo	31	dd
+箕谷バス停	0vmvr0whpr	31	38
+箕輪町バス停	0xbq0163ui	31	10p
+箕輪辻バス停	0xabu15eov	31	10g
+箱崎駅西口バス停	0t6r50mci8	31	13b
+箱根ヶ崎三丁目 バス停	0xt3e15gwi	31	v5
+箱根町港(バス停)	0wk1o14s0e	3b	119
+築地三丁目バス停	0xkuu16dgx	31	u0
+築地五丁目バス停	0xklb16d7m	31	u0
+築地町バス停	0uqrk0vx5b	31	32
+築地銀座バス停	0xl0l16dbm	31	u0
+築港口バス停	0t5p50mb2j	31	138
+築港新町バス停	0vaw20tvrs	31	mw
+築港銀座バス停	0v2co0twiw	31	n4
+篠原小学校 バス停	0vh2911ue4	31	1cv
+篠原池バス停	0x7pi161pg	31	10p
+篠篭田バス停	0y0l816stx	31	9w
+簗瀬五丁目東バス停	0zgxd16npf	31	vt
+簗瀬東バス停	0zgui16nhw	31	vt
+簗瀬町十文字バス停	0zh3y16nzh	31	vt
+簗瀬町十文字バス停	0zhps16n9g	31	vt
+米原駅西口バス停	0wtoz0ywuz	31	xs
+米子空港 バス停	0x80v0sdzi	31	1ew
+米屋町バス停	0udv60oljd	31	jf
+米津海岸西バス停	0vfrh11yrs	31	1cv
+米町バス停	0tr980nbuw	31	128
+米野口 バス停	0wveb0zmhx	31	lr
+粕屋警察署前 バス停	0t7ey0mhup	31	13k
+粟生間谷西四丁目バス停	0vtm10x8cf	31	fl
+精華町役場バス停	0vmua0xu3p	31	1p
+精進橋バス停	0x9zk15w7e	31	10w
+糸満小学校前バス停	0d5170gg6u	31	xa
+紀三井寺バス停	0uegb0wjr5	31	au
+紀寺町 バス停	0vg8n0xxuf	31	gb
+紅梅三丁目バス停	0tpn60n3ek	31	127
+紅葉ヶ丘バス停	0wpe014spy	31	119
+紅葉坂バス停	0x4b3162lj	31	10i
+納屋橋バス停	0wid8107hc	31	r5
+納戸町バス停	0xn8116aoj	31	um
+納沙布岬 バス停	1e4dy1jbm2	31	6p
+紙敷車庫バス停	0xta416qwz	31	9v
+紫原三丁目 バス停	0orpf0mktt	31	1gd
+紫原中学校前バス停	0osb70mk9y	31	1gd
+細川 バス停	0w7gz10tch	31	rr
+細川 バス停	0wr9x0y1i9	31	xy
+細江町バス停	0twid0nfds	31	j9
+細田踏切バス停	0xqiq16l58	31	vf
+細谷戸第5 バス停	0x6kt15rll	31	10r
+細谷新道口バス停	0zkc516kkc	31	vt
+細野口バス停	0wewx0xj90	31	16
+紺屋町バス停	0tr270nbjz	31	128
+紺屋町バス停	0wo24169g9	31	110
+経堂駅バス停	0xjo916363	31	tz
+綱島東四丁目バス停	0xb9w163ph	31	10p
+網屋町バス停	0t6o50mc4o	31	13b
+網屋立筋バス停	0t6yr0mbxd	31	13b
+綾瀬市役所バス停	0x35815mz1	31	11a
+綾瀬車庫バス停	0x21m15mow	31	11a
+綾瀬車庫バス停	0x28q15n3i	31	11a
+綾瀬駅バス停	0xs7r16hmp	31	vj
+総合体育館前バス停	0y30w16gx1	31	d9
+総合運動公園南門バス停	0zds616koq	31	vt
+緑ヶ丘中央 バス停	0x49k15ghe	31	100
+緑ヶ丘中央 バス停	1dal519swq	31	6c
+緑ヶ丘住宅バス停	0wlt710e7g	31	rd
+緑ヶ丘入口 バス停	0rhiq0n1ff	31	yq
+緑ヶ丘団地 バス停	1d9o61a0yi	1a	4n
+緑ヶ原 バス停	0vw2u0xsul	31	1j
+緑台中央(バス停)	0zngp0zn7r	31	zf
+緑地バス停	0xfit15xg6	31	109
+緑市民病院バス停	0wbpf10cng	31	rj
+緑恵台上バス停	0vv4a125bz	31	1cw
+緑町バス停	0wp0p1529a	31	105
+緑町バス停	0xo2n15ls2	31	vb
+緑野小学校前 バス停	0xp7h164vf	31	u1
+練馬駅バス停	0xq6h164do	31	vc
+美ヶ原温泉 バス停	0ytjl12kuv	1v	1ab
+美原高校前バス停	0v5jw0xcv2	31	e8
+美合 バス停	0vzi110v34	31	rr
+美山台バス停	0vdum0wax2	31	39
+美立橋バス停	0x4a115wwg	31	10j
+美術館バス停	0vj7011zhe	1a	1cv
+美都総合支所入口バス停	0vfv90pott	31	oo
+美野島三丁目バス停	0t3pd0mc07	31	138
+群馬大学荒牧バス停	0z7w814tqo	31	16g
+羽沢団地前 バス停	0x76415zm8	31	10t
+羽沢横浜国大駅前バス停	0x6dx15ys2	31	10j
+羽田整備場 バス停	0xc8j16c8e	31	ue
+羽田空港二丁目バス停	0xbjw16cfl	31	ue
+羽衣町バス停	0x3oa162xv	31	10i
+羽衣町二丁目バス停	0xmyn15n3e	1k	vb
+羽黒随神門 バス停	143c316seb	31	ko
+習志野 バス停	0xoje16zrf	31	a6
+習志野車庫バス停	0xo5a16zwd	31	a6
+習志野高校入口 バス停	0xmyk170e9	31	a5
+老司バス停	0t0hp0mcjz	31	137
+老袋バス停	0y5zu15v16	31	cd
+耕三寺 バス停	0unuz0s21t	31	p6
+聖一之橋バス停	0xv9q16ehj	31	vj
+聖橋バス停	0xvux1641p	31	cg
+聖母女学院前 バス停	0w2ac0xsxx	31	13
+職業安定所前バス停	0xdaz15j4y	31	114
+肥後橋バス停	0vhmo0x7n1	31	et
+肥後町 バス停	0w0hj0xrxm	31	13
+胡屋バス停	0dkwo0gpwk	31	x3
+能登洲崎バス停	11kja111xu	31	zm
+脇バス停	10ch310jfc	31	iz
+脇山口バス停	0t3yw0m794	31	13a
+脇田バス停	0oqnw0mlc8	31	1gd
+脇田町バス停	0y3sv15r5k	31	cd
+腰越バス停	0woo916awy	31	110
+臨海車庫バス停	0xjav16kap	31	uz
+臨港線踏切バス停	0we5q106jp	31	rg
+自動車免許試験場前バス停	0t0pz0mam6	31	137
+自由ヶ丘南三丁目バス停	0tjb20mp8s	31	12o
+自衛隊前バス停	0rer00n26g	31	ys
+臼杵石仏バス停	0s2530p7lc	31	du
+臼田坂下バス停	0xecd169d9	31	ue
+興亜池公園 バス停	0vks30w7l2	31	3c
+興善町バス停	0rbn00l61d	31	190
+興野公団住宅前バス停	0xsxd16ebc	31	vj
+舎人団地バス停	0xw5x16cxf	31	vj
+舞子駅前バス停	0vd6h0w81d	31	39
+舞子高校前バス停	0vev70w9cm	31	39
+舞岡中学校前 バス停	0x16k15w2y	31	10l
+舞岡町入口バス停	0x13f15vub	31	10l
+舞岡高校前バス停	0wzyw15wzr	31	10q
+舞浜駅バス停	0xigy16m90	31	a0
+舞鶴橋バス停	0sdly0owzg	31	dk
+舞鶴町バス停	0sdji0owgs	31	dk
+舟渡四丁目バス停	0xums1664w	31	uv
+舟渡水辺公園バス停	0xunc165w6	31	uv
+航研前バス停	0xlvn15x1t	31	vh
+航空管制部前バス停	0tbh20m9na	31	13b
+航空隊入口バス停	0dkf30gm5h	31	wn
+船戸バス停	0xxx316nab	31	9z
+船戸下バス停	0v5n10xcqj	31	e8
+船戸北公園 バス停	0y0o016vfs	31	9q
+船戸木戸バス停	0y43316r3h	31	9w
+船戸跨線橋北詰バス停	0ujg70wtd0	31	aw
+船橋 バス停	0v38y0x14i	31	fi
+船橋海浜公園バス停	0xlde16skv	31	a6
+船見町 バス停	1anlj18d0g	31	4h
+芝三丁目バス停	0xxpx167q2	31	cb
+芝三丁目北バス停	0xjr016bqj	31	v3
+芝久保四丁目バス停	0xppx15umg	31	vg
+芝五丁目バス停	0xjkg16bsi	31	v3
+芝原バス停	0y1a4167fl	31	bm
+芝山千代田駅バス停	0xrlg17q0z	31	a7
+芝山団地入口 バス停	0xotk16wju	31	a6
+芝浦三丁目バス停	0xiz516bxj	31	v3
+芦名橋バス停	0x1171621c	31	10s
+芦屋川バス停	0vkuj0wtg8	31	3i
+芦屋病院前バス停	0vm3s0wt4m	31	3i
+花咲橋バス停	0x4oo162cb	31	10v
+花園町 バス停	1ap8718jxz	31	4h
+花崎駅南口バス停	0yj0c162zj	31	bz
+花水小学校前バス停	0wu5a15grr	31	10e
+花津留バス停	0sdsp0oxlb	31	dk
+花畑団地バス停	0xvk816grv	31	vj
+花畑小学校前バス停	0xuhs16htt	31	vj
+花見台バス停	0x4a315yx1	31	10j
+花見川通り バス停	0xih616yqi	31	99
+芸大前 バス停	0w3j20xkoo	31	1a
+苔寺道 バス停	0w4ve0xmtt	31	1a
+苗木バス停	0x9qk11glf	31	li
+苗穂駅 バス停	1dfx319tg0	31	6a
+苗鹿 バス停	0wbqe0y22e	31	xh
+若木台団地バス停	0tij90mjkr	31	13e
+若松入口 バス停	0dbvd0ggq6	31	xe
+若松町 バス停	0vyua10ro9	31	rr
+若松町西 バス停	0vsx012x7p	31	1cl
+若林一丁目バス停	0xj1i16597	31	tz
+若林三丁目バス停	0xiyi164xt	31	tz
+若柴バス停	0y24g16s0k	31	9w
+若柴西バス停	0y22t16rsu	31	9w
+若草町バス停	0vhfl0wdxr	1k	3e
+若葉台中学校前バス停	0x8gv15sw1	31	10m
+若葉台中学校前バス停	0x8z215sxx	31	10u
+若葉台近隣公園前バス停	0x87l15sxr	31	10m
+若葉町バス停	0xk8015ziv	31	vh
+若葉町団地バス停	0xp6t15o76	31	ug
+苦楽園五番町 バス停	0vmiy0wtms	31	3j
+苦楽園麓バス停	0vmed0wu0a	31	3j
+茂木港バス停	0r8af0l8q1	31	190
+茅場町 バス停	0xlv416e7m	31	u0
+茨城県庁前バス停	0z0wz17tgq	31	17y
+茨大前バス停	0z5cy17t93	31	17y
+茨島四丁目 バス停	167ua172rt	31	164
+茶ヶ崎 バス停	0w73v0xzvm	31	xh
+茶屋ヶ坂バス停	0wjjw10cmz	31	r9
+茶屋町バス停	0wusm15khv	31	11b
+草加園バス停	0xxv316etq	31	d4
+草加西町バス停	0xx6h16f5t	1k	d4
+草加駅東口バス停	0xxar16g3a	31	d4
+草加高校入口バス停	0xzdg16glt	31	d4
+草野小入口バス停	0xjwa174r6	31	97
+荏原病院前バス停	0xf7r167g3	31	ue
+荏田高校前バス停	0xbsx15wxt	31	10w
+荒井沢公園前 バス停	0wwhb15x22	31	11f
+荒尾団地前 バス停	0rgrm0mvr7	31	yt
+荒川三丁目バス停	0xq6116ebo	31	ve
+荒川区立第三中学校前 バス停	0xqco16gmk	31	ve
+荒川土手バス停	0xsn716cvz	31	vj
+荒川大橋バス停	0xupv16a4e	31	cb
+荒川橋 バス停	0xkac13rxi	31	l7
+荒川沖駅西口バス停	0ycxk177zj	31	17k
+荒戸一丁目バス停	0t4mc0m8ry	31	136
+荒木町バス停	0xmj1169mf	1k	um
+荒生田バス停	0tpue0n7kn	31	126
+荒神町 バス停	0uum10qquj	31	p9
+荒立バス停	0x86816553	31	10z
+荷田子バス停	0xpgp1541n	31	tw
+荻窪一丁目バス停	0xmu3161ve	31	ur
+荻窪四丁目バス停	0xncn161ob	31	ur
+荻野新宿バス停	0x6b915gea	31	100
+菅原橋バス停	0xolx16lk4	31	uz
+菅原神社前バス停	0vnxc0xgxp	31	f3
+菅沢バス停	0xu9e15w55	31	ci
+菅生バス停	0xrm215ca3	31	tw
+菅田町バス停	0x88815ydc	31	10t
+菅野六丁目 バス停	0xpyu16omw	31	9n
+菊井町バス停	0wj4h106z2	31	rk
+菊名小学校入口バス停	0x8pp163am	31	10z
+菊名橋 バス停	0x81f16306	31	10p
+菊名駅前バス停	0x8ra162sr	31	10p
+菊川駅前 バス停	0vmzq12rgy	31	1d4
+菊池産交 バス停	0rtjs0n5rr	31	z5
+菜園場町バス停	0t28s0t1hl	31	1eo
+菱沼 バス停	0wvgp15mvm	31	11b
+萩ヶ丘 バス停	1338t18qce	31	h3
+萩中公園前バス停	0xbsp16avj	31	ue
+萩丸 バス停	0x0tl15sot	31	10o
+萩町バス停	0ytl212iw9	31	1ab
+萱場公園入口バス停	0x98y15t8d	31	10u
+萱島駅 バス停	0vlx70xgmx	31	f3
+落合橋 バス停	0wgn314vte	31	113
+落合橋バス停	0vqcv11ujq	31	1cx
+葉山小学校バス停	0wqc715z54	31	11c
+葉桜バス停	0wrqy15zib	31	11e
+葛西南高校前 バス停	0xjuu16l5x	31	uz
+葛西橋西詰 バス停	0xl9a16iy7	31	v0
+葛野大路御池 バス停	0w68v0xout	31	16
+蒜山犬挟バス停	0wrtx0tfpg	31	n5
+蒲生四丁目東バス停	0viap0xbnp	31	ef
+蒲生桜小橋バス停	0vi7f0xauf	31	ef
+蒲田五丁目バス停	0xcrw169n8	31	ue
+蒲田駅バス停	0xctd169de	31	ue
+蓑毛バス停	0wze1158mi	31	118
+蓑毛バス停	0x1hb157o3	31	118
+蓬谷戸バス停	0xejm15vd1	31	10y
+蓮乗寺バス停	0z1zq17wum	31	17y
+蓮根橋バス停	0xucd166il	31	uv
+蓮池バス停	0t5d90mbd1	31	138
+蓮生寺前バス停	0x9ew15wcg	31	10u
+蓮田駅西口バス停	0y95c164fc	31	d5
+蓮華谷バス停	0ugnv0xezb	31	be
+蓼倉橋 バス停	0w8eg0xtbw	31	18
+蔦屋書店前 バス停	1asd818fzm	31	4h
+蔵前一丁目 バス停	0xngo16ewg	31	u7
+蔵宿バス停	0sama0l41v	31	25
+蔵敷団地バス停	0xf3w15wtw	31	109
+蔵本バス停	0t5ad0mb1e	31	138
+蔵王苅田山頂バス停	12us417tmz	31	k1
+蕨野バス停	0wfcg13cqs	31	1db
+蕨駅東口バス停	0xxec167i1	31	cb
+蕪島海浜公園 バス停	180nl1a7i1	31	1bh
+薩摩町中区役所前バス停	0x3ru163o8	31	10i
+薬園町バス停	0rgpk0mz08	31	yp
+薬王寺町バス停	0xn4916a02	31	um
+薬王院前 バス停	0z22717wcj	31	17y
+薬院二丁目バス停	0t41g0ma2r	31	136
+薬院大通りバス停	0t3xa0mabd	31	136
+薮田バス停	1077g10fsh	31	iz
+藤ヶ丘幼稚園前 バス停	0wws7104hu	31	s6
+藤原 バス停	0vu8z0xm5b	31	fb
+藤原橋 バス停	0s7db0kvje	31	18j
+藤塚バス停	0woln10hrd	31	rd
+藤塚町バス停	0x48v15y6v	31	10j
+藤山台バス停	0wr9o10ipi	31	s0
+藤崎一丁目 バス停	0xa94169v4	31	10a
+藤崎四丁目バス停	0x9wn169px	31	10a
+藤崎宮前バス停	0rge10myro	31	yp
+藤崎森林公園入口 バス停	0xmqe16y8o	31	a5
+藤枝駅前バス停	0vtt5134co	31	1d5
+藤棚バス停	0x47m161dg	31	10v
+藤森一丁目バス停	0wjet10gbi	31	rb
+藤江バス停	0zjvd0zmhb	31	zu
+藤田医科大学病院バス停	0wavd10fuy	31	sn
+藤田川バス停	0vpau0xk86	31	fb
+藤田西バス停	1322818wbp	31	h6
+藤野西通車庫 バス停	1d7p719lip	31	6c
+蘇我二丁目 バス停	0xdev17585	1k	96
+蚊ヶ瀬 バス停	0w2q20xw5q	31	17
+蛇穴 バス停	107x717fx2	31	17o
+蛇骨野 バス停	0wo0e14u51	31	119
+蛍茶屋 バス停	0rbwm0l7cu	31	190
+蛎殻町バス停	0xm1u16eba	31	u0
+蟹ヶ谷バス停	0xcuw162hm	31	10c
+行徳橋南詰 バス停	0xnhs16p6u	31	9n
+行橋今川バス停	0tdfn0nhq3	31	13p
+術科学校前バス停	0uj9y0qqrn	31	pk
+衣ヶ原バス停	0wbhn10pjx	31	sq
+衣川バス停	0wdtg0y3io	31	xh
+衣笠十字路バス停	0wp3f165ed	31	110
+衣笠校前バス停	0w7rt0xpu2	31	14
+表門 バス停	0xwvz16r88	31	9v
+袋井駅南口 バス停	0vlfm12f6b	31	1d6
+袋町 バス停	0uuev0qp42	31	p7
+袋町通本町バス停	0wilp1085m	31	r5
+袖ヶ浦団地入口 バス停	0xlof16wq3	31	a5
+裁判所バス停	0vlln0x06v	31	2v
+裁判所前 バス停	0w6qx0xsdk	31	12
+裁判所前バス停	0y4ya15rjy	31	cd
+裾野駅バス停	0winx14j0p	31	1d7
+西ヶ原バス停	0xz2v168dm	31	cb
+西上尾第二団地バス停	0y77715xcz	31	bt
+西上尾車庫バス停	0y81115wsq	31	bt
+西中野バス停	0y3n1164c9	31	bo
+西五反田四丁目バス停	0xhlw168tz	1k	u8
+西京極 バス停	0w51a0xoc8	31	16
+西京極午塚町バス停	0w5bc0xocy	31	16
+西伊場バス停	0vi9t11y4c	31	1cv
+西体育館前バス停	0t2tp0m43e	31	13c
+西八王子駅入口バス停	0xk7915e7v	31	u3
+西公園前バス停	0wtgm15ape	31	103
+西六郷二丁目バス停	0xbtm168m2	31	ue
+西加平バス停	0xtgw16h7l	31	vj
+西区役所前 バス停	1dgc719nfi	31	6i
+西南女学院下バス停	0trby0n9bo	31	128
+西参道バス停	0zwrn1601p	31	vw
+西合志バス停	0rkt00n0dz	31	y7
+西堺警察署前バス停	0v5db0x54x	31	e9
+西大和団地南バス停	0xteq16100	31	c3
+西大寺駅バス停	0vfaj0u33n	31	mx
+西大島駅前バス停	0xmka16hti	31	v0
+西大曽根バス停	0wk4o10ack	31	r8
+西大橋バス停	0vggh0x7gm	31	et
+西大橋西詰 バス停	0w4sz0xnuf	31	1a
+西大路五条バス停	0w55n0xpw0	31	16
+西大路八条バス停	0w47o0xpy2	31	11
+西大路四条バス停	0w5p40xpvb	31	16
+西宝伝バス停	0v9ml0u823	31	n3
+西宮北口バス停	0vlqi0wwwr	31	3j
+西寺前 バス停	0w3zu0xqcc	31	15
+西小倉駅前バス停	0tri60nb0m	31	128
+西小泉駅バス停	0yugs15lkh	31	16k
+西尾駅バス停	0vuxe10k5p	31	sj
+西山バス停	0vpfv0ygi8	31	3
+西山台二丁目 バス停	0re8r0l78z	31	190
+西山台入口 バス停	0re1y0l6zk	31	190
+西山台団地バス停	0re8x0l6ps	31	190
+西山台団地バス停	0re8y0l742	31	190
+西山小学校 バス停	0whn610f4u	31	rb
+西山本通二丁目バス停	0whh610fgu	31	rb
+西川口五丁目バス停	0xvv61688g	31	cb

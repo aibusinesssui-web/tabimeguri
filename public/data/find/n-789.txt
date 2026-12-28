@@ -1,0 +1,2598 @@
+テニスコート	0xotn16cnt	2s	ul
+テニスコート	0xpnp16uxv	2s	a6
+テニスコート	0xqmj16nz4	2s	9n
+テニスコート	0xqn615obb	2s	ut
+テニスコート	0xqnk17cds	2s	91
+テニスコート	0xrtf1664n	2s	uv
+テニスコート	0xsse15w6r	2s	us
+テニスコート	0xtyx164t0	2s	uv
+テニスコート	0xurl15qco	2s	ch
+テニスコート	0xuu015esg	2s	vl
+テニスコート	0xxag16oad	2s	9v
+テニスコート	0xxf516rlr	2s	9w
+テニスコート	0xxk716nqj	2s	9v
+テニスコート	0xxtw15vp5	2s	c7
+テニスコート	0xyv7160rg	2s	bk
+テニスコート	0xzta16hzj	2s	d4
+テニスコート	0xztb1610v	2s	bk
+テニスコート	0xzy716blo	2s	cb
+テニスコート	0y07s15zu0	2s	bk
+テニスコート	0y0ff16bpn	2s	cb
+テニスコート	0y5og1617q	2s	bg
+テニスコート	0y6181777q	2s	18g
+テニスコート	0y6tj168j1	2s	bj
+テニスコート	0y86p121b6	2s	1a7
+テニスコート	0y9r814tqv	2s	d1
+テニスコート	0y9v315ul0	2s	cr
+テニスコート	0ya5m15jp4	2r	co
+テニスコート	0yauh164a3	2s	d5
+テニスコート	0yb9o12z3l	2s	1am
+テニスコート	0ycmx16769	2s	cy
+テニスコート	0ycn6168xr	2s	c5
+テニスコート	0yh2116bzl	2s	ce
+テニスコート	0yhch1671p	2s	bv
+テニスコート	0yibl0ys3f	2s	11r
+テニスコート	0yiio0yrgn	2s	11r
+テニスコート	0yiwj0yw13	2s	11l
+テニスコート	0yiyf15hvy	2s	cw
+テニスコート	0yj4c163zi	2s	bz
+テニスコート	0yk39172d2	2s	17b
+テニスコート	0yk3r12h51	2s	19k
+テニスコート	0yo2n15awq	2s	cu
+テニスコート	0yrl515tj2	2s	176
+テニスコート	0ywkx13d09	2s	199
+テニスコート	0yz3m16iyu	2s	vu
+テニスコート	0yzln153sp	2s	16f
+テニスコート	0z15n159ui	2s	16f
+テニスコート	0z22r17sc6	2s	17y
+テニスコート	0z8w8153ns	2s	16g
+テニスコート	0z9tc13ibj	3g	1a8
+テニスコート	0ze0716kgs	2s	vt
+テニスコート	0zg4016kmx	2s	vt
+テニスコート	0zgtl16oo3	2s	vt
+テニスコート	0zp8m132qe	2s	1at
+テニスコート	0zpct12jwf	2s	1at
+テニスコート	0zvl713ddm	2s	197
+テニスコート	0zvsp134f8	3g	1b1
+テニスコート	10cs816jbp	2s	w5
+テニスコート	10ibk10eq8	2s	zd
+テニスコート	10wun183qk	2s	14o
+テニスコート	10yvt17mq8	2r	15h
+テニスコート	11nad171ql	2s	152
+テニスコート	11yct17n2u	2s	15b
+テニスコート	12fv915hl2	2s	tf
+テニスコート	12ghv14z83	2s	ta
+テニスコート	12h7515g7x	2s	tf
+テニスコート	12s7w15xf1	2s	ts
+テニスコート	12tcf16yn1	2s	kk
+テニスコート	132zq18qgh	2s	h3
+テニスコート	133br17hlh	2s	k1
+テニスコート	1364618hem	2s	h7
+テニスコート	136gr17m2s	2s	k1
+テニスコート	13ez817ghq	2s	jy
+テニスコート	13jus19nu1	2s	hx
+テニスコート	14d971a8q6	2s	ht
+テニスコート	14dcw19deq	2s	nh
+テニスコート	14hu016hd5	2s	ki
+テニスコート	14jqx199qd	2s	nh
+テニスコート	15kas170u4	2s	162
+テニスコート	1621817b54	2s	164
+テニスコート	166sl1995e	2s	o0
+テニスコート	169jn177sz	2s	164
+テニスコート	16ftl16ywa	2s	164
+テニスコート	16nqq172dk	2s	161
+テニスコート	17amu19mto	2s	ng
+テニスコート	17gox17eru	2s	167
+テニスコート	18449183ml	2s	1bq
+テニスコート	185r117y43	2s	1br
+テニスコート	1atsf17549	2s	6x
+テニスコート	1bdfb183cx	2s	6q
+テニスコート	1cz0u188qv	2s	3t
+テニスコート	1d1461dnx1	2s	5n
+テニスコート	1d7mz19m38	2s	6c
+テニスコート	1dc8o1gahg	2s	8k
+テニスコート	1dg0c19qoc	2s	6b
+テニスコート	1e0zl1axhb	2s	7z
+テニスコート	1e7bt1axqm	2s	5a
+テニスコート	1ew2a1bu3p	2s	65
+テニスコート	1eykj1c53f	2s	65
+テニスコート	1ff7h1fyot	2s	7w
+テニスコート	1hc511amcx	2s	59
+テニスコート	1hcnq1amcl	2s	59
+トライサクセス呉テニスコート	0ujpb0qxct	2s	p0
+バラ公園テニスコート	0x0xm0zlxz	2s	lr
+バードハミング鳥越テニスコート	0z3860zlpa	2s	zn
+パッションコート(テニスコート)	0xmq015esj	2s	u3
+パロマ瑞穂テニスコート	0wf7d10bhy	2s	ri
+ヒルトン小田原 テニスコート	0wl831504m	2s	105
+ビクトリーコート(テニスコート)	0xmkb15ex1	2s	u3
+フットサルコート兼テニスコート	0t0oc0lwnz	2s	13l
+ベルサンピアみやぎ泉 テニスコート	13cys18pt9	2s	hk
+モエレ沼公園 テニスコート	1djz019x2a	2s	6f
+モエレ沼公園テニスコート	1devt19opi	2s	6a
+ロート奈良テニスコート	0vicb0xxh1	2s	gb
+ヴォーリズ学園テニスコート	0wgat0yhzf	2s	xv
+一関市運動公園テニスコート	14jr2199os	2r	nh
+七ヶ浜町民テニスコート	1388d19536	2s	h0
+七尾市和倉温泉運動公園テニスコート	10m2p10aj8	2r	zd
+七生自然学園テニスコート	0xkhh15n92	2s	up
+万徳テニスコート	0s9at0ktrj	3u	18j
+三俣テニスコート	0z5v414w8y	2s	16g
+三城公園テニスコート	0wxgt0zo7w	2r	lr
+三好公園テニスコート	0wclc10lu0	3g	qz
+三木町総合運動公園テニスコート	0uikq0ubis	2s	1dd
+三栖公園テニスコート	0w08n0xrev	2s	13
+三芳町総合運動場テニスコート	0xx7e15uro	2s	br
+三菱電機テニスコート	0rihp0l3c4	2s	18t
+三菱電機鎌倉製作所 テニスコート	0wvog15tyf	2s	11f
+三角町公園テニスコート	0xm1y1732p	2s	9a
+三郷健民グラウンド テニスコート	0va200xm6c	2s	fy
+三里木町民センター テニスコート	0rkfy0n4yn	2s	z6
+三鷹市 新川テニスコート	0xlww15xrg	2s	ty
+上並榎テニスコート	0z0ms14ozo	2s	178
+上吉羽中央公園 テニスコート	0yh5e16bgt	2s	ce
+上尾市民体育館 テニスコート	0y7nm15ylj	2s	bt
+上平公園テニスコート	0ya1r15zpp	2s	bt
+上水公園テニスコート	0xp8u15ovr	2s	ug
+上河内テニスコート	0zr4v16nmn	2s	vt
+上狛駅東テニスコート	0vm5o0xwu6	2s	1m
+上田市丸子公園テニスコート	0yzqz13598	2s	193
+上谷総合公園テニスコート	0yf9o15vmh	2s	dd
+上越総合運動公園テニスコート	10pzd135u2	2s	sw
+上野運動公園テニスコート	0voe50yk7e	2s	3
+上高田テニスコート	0xos4166du	2s	um
+下丸子公園テニスコート	0xdbd166km	3g	ue
+下川町民テニスコート	1g2yk1cift	2s	41
+下松工業高テニスコート	0u1vl0per6	2s	j8
+下梅沢テニスコート	0zw7j1168z	2s	j0
+下河原テニスコート	0yw2r14znk	2s	178
+下清戸運動公園テニスコート	0xtkh15vvh	2p	v1
+下総運動公園テニスコート	0y0vd17moh	2s	9p
+不入斗公園テニスコート	0wq5c1654l	3g	110
+与能テニスコート	0zgr816yfp	2s	w1
+世田谷公園 テニスコート	0xj4w166im	2s	tz
+世田谷区立大蔵第二運動場テニスコート	0xhp01621j	2s	tz
+世田谷区立大蔵第二運動場テニスコート	0xi4i161f1	2s	tz
+世田谷区立大蔵第二運動場テニスコート	0xi9u1647c	2s	tz
+世田谷区立大蔵第二運動場テニスコート	0xiol161ye	2s	tz
+世田谷区総合運動場テニスコート	0xi9u1647c	2s	tz
+世田谷区総合運動場テニスコート	0xk8k1666p	2s	tz
+世田谷総合運動場テニスコート	0xi581619i	2s	tz
+中の島テニスコート	0vm740x9hb	2s	e0
+中京高等学校 テニスコート	0wwx8110h5	2s	m6
+中央公園 テニスコート	0vy7y0wk8g	2s	2f
+中央公園テニスコート	0pj9j0oick	2s	i7
+中央公園テニスコート	0s58a0lkh1	2s	23
+中央公園テニスコート	0xpak15ps4	2s	ug
+中央公園テニスコート	0xt4115thc	2s	v1
+中央公園テニスコート	0yzls0z04b	2s	zg
+中央運動公園テニスコート	0vm2z0wvyy	2s	3j
+中山町民テニスコート	13ayl17gee	2s	js
+中津川市役所中津川公園テニスコート	0x4le11fq6	2s	li
+中津川運動公園テニスコート	10ghv13zev	2s	ti
+中町テニスコート	0xvoi167qb	2s	cg
+中町テニスコート	0xw13167bl	2s	cg
+中野市営テニスコート	0zwy913egm	2s	197
+中電テニスコート	0twno0pz9q	2s	jj
+中高テニスコート	0xoqg15y6o	2s	uy
+串本古座高校 テニスコート	0sutp0xtep	2s	ap
+串間市営テニスコート	0okzh0o1l4	2s	i4
+丸一鋼管テニスコート	0vckb0xdov	2s	ei
+丸子テニスコート	0yzvj135e1	2s	193
+丸山公園テニスコート	0scj10qymf	2s	qn
+丹後公園テニスコート	0wbtf10aah	2s	ra
+久喜市総合体育館 テニスコート	0yeuw164un	2s	bv
+久峰総合運動公園テニスコート	0prjq0ok42	2s	i7
+久御山中央公園テニスコート	0vwed0xqdn	2s	u
+久留米市役所テニスコート	0sjps0mkct	2s	124
+久米川テニスコート	0xsfj15qzs	2s	uu
+亀山公園テニスコート	0ue5l0olj3	2s	jf
+亀岡運動公園テニスコート	0w6ic0xbpk	2s	v
+亀戸中央公園 テニスコート	0xnh916in0	2s	v0
+二日市公園テニスコート	0vdz90tuu0	2s	mv
+二色の浜テニスコート	0uygf0wvoc	2s	fs
+二色の浜公園テニスコート	0uygg0wvoy	2s	fs
+二見テニスコート	0v3cv0zy98	2s	2
+五十公野公園テニスコート	12fz915hdm	2s	tf
+井の頭恩賜公園西園テニスコート	0xn2c15y0g	2s	ty
+京華学園テニスコート	0y2pf163so	2s	bi
+京都外大テニスコート	0w5v50xoo6	2s	16
+京都府立大学 テニスコート	0w91j0xsiv	2s	18
+人工芝テニスコート	0ye1b15wkz	2s	c0
+今川公園テニスコート	0x60w15uzh	2s	10m
+今治市営スポーツパーク テニスコート	0u3he0rrsx	2s	qg
+今泉清掃工場 今泉テニスコート	130ru18um9	2s	h6
+今津運動公園テニスコート	0t5va0lyl6	2s	13c
+仙元山テニスコート	0ynlu15axk	2s	cu
+仙元山公園テニスコート	0yo3515awk	2s	cu
+仙石原テニスコート	0wpe214pz0	2s	119
+伊丹市立松崎中学校テニスコート	0vnso0wzkz	2s	2j
+伊予銀行 テニスコート	0tlna0rau6	2s	qs
+伊勢崎市赤堀テニスコート	0z3k41588i	2s	16f
+伊勢市営テニスコート	0v1i80zuey	2r	2
+伊勢館公園野球場 テニスコート	14tvb19svd	3g	nh
+伊奈テニスコート	0y9tx16321	2s	bw
+伊東園ホテル テニスコート	0vmkv148tw	2s	1cr
+伏見港公園テニスコート	0vzlx0xrtu	2s	13
+住之江公園テニスコート	0vbhs0x67y	3g	ec
+住吉公園テニスコート	0vb9l0x7di	3g	ed
+住吉公園テニスコート	0vbje0x6z5	3g	ec
+住吉公園テニスコート	0vjhb0wpkt	2s	3a
+佐賀市役所佐賀市立体育館・テニスコート	0sd2u0m25n	2s	1w
+佐賀市立東与賀運動公園テニスコート	0sb320m1yt	2s	1w
+作新学院テニスコート	0zih816k35	2s	vt
+保土ヶ谷公園 テニスコート	0x4jk15z2t	2s	10j
+信州大学 テニスコート	0ytzp12jd8	2s	1ab
+信愛テニスコート	0uhtx0wj8l	2s	au
+倉吉市営テニスコート	0x2l40tmsc	2s	1es
+倉敷運動公園テニスコート	0v9wg0tgp7	3g	mo
+倉渕テニスコート	0z8ep148pi	2s	178
+元和泉市民テニスコート	0xi1z15y5a	31	v4
+元塩公園テニスコート	0wbvp109wu	2s	ra
+光が丘公園 テニスコート	0xsfm162og	2s	vc
+光ヶ丘テニスコート	14ksd16hrm	2s	ki
+児子沼公園テニスコート	0zfwp16gc5	2s	wa
+入船公園テニスコート	0x7sz167n3	2s	10z
+入間市中央公園テニスコート	0xwb215jeg	2s	bx
+八代市テニスコート	0quyt0mmsy	2s	y3
+八代市鏡テニスコート	0qxb30msna	2s	y3
+八千代総合運動公園テニスコート	0xp42173wj	2s	92
+八千穂高原テニスコート	0yiwv13gbu	2s	19a
+八女工業高校テニスコート	0sbs80mhtq	2s	13g
+八戸市南郷区役所陸上競技場・テニスコート	17qjk19xrj	2r	1bh
+八戸市東運動公園 テニスコート	17vqy19zh5	2s	1bh
+八条親水公園テニスコート	0xylm16i94	2s	by
+八橋公園 テニスコート	169pm172o3	2s	164
+八潮北公園テニスコート	0xgpv16c80	2s	u8
+八王子公園テニスコート	0y18y160zb	2s	bk
+八王子市上柚木公園テニスコート	0xh8d15ich	2s	u3
+八王子市別所公園テニスコート	0xh2515krt	2s	u3
+八王子市殿入中央公園テニスコート	0xhpc15cvi	2s	u3
+八部公園テニスコート	0wuml15puw	2s	11d
+八雲山村広場テニスコート	0x0g20s2r9	2r	oj
+公立鳥取環境大学テニスコート	0x4bm0uk6x	2s	1f8
+六番川水の公園テニスコート	0vbmp0tzzg	2s	mu
+内山運動公園テニスコート	0xvc115vh6	3g	v1
+内灘町総合公園テニスコート	0zpuw0zozi	2s	zf
+内裏谷戸公園テニスコート	0xgig15ikv	2s	u3
+内野テニスコート	0xuvk174q4	2s	9d
+内間木公園 テニスコート	0xwz1160vp	2s	cl
+円山テニスコート	1devs19nue	2s	6a
+初芝テニスコート	0v5yd0x9pv	2s	e7
+判官館森林公園テニスコート	1by5j1bss1	2s	60
+別府市営公園テニスコート	0sgmo0ompg	2s	di
+別所公園テニスコート	0xh2n15kto	2s	u3
+前嶋みなと公園テニスコート	0x6cv0wzm0	2s	1r
+前橋総合運動公園テニスコート	0z3o7152jg	2s	16g
+加木屋テニスコート	0w4dc1081t	2s	s3
+加西南テニスコート	0vugq0vw0d	2s	2n
+助松公園テニスコート	0v42p0x1kk	3g	fi
+勅使テニスコート	0wbat10h53	2s	sn
+勤労者第2テニスコート	0zfyr12sn6	2s	19d
+勧修寺公園テニスコート	0w2rl0xvxx	2s	17
+勸修寺テニスコート	0w2ri0xvy0	2s	17
+北テニスコート	0wos710o84	2s	s9
+北テニスコート	0xf9615nyf	2s	v6
+北テニスコート	0zh890ztac	2s	zu
+北名古屋市 二子テニスコート	0wniw106uy	2s	r2
+北川総合運動公園テニスコート	0r7hu0p1xm	2s	ia
+北斗館/北テニスコート	0xdg015q6l	3t	v6
+北杜市高根総合グラウンド テニスコート	0xydt13huk	2s	ks
+北泉テニスコート	0yrmp154fd	2s	cm
+北海道函館工業高等学校テニスコート	1apgb18ihy	2s	4h
+北緑地公園 テニスコート	0xjj115sx7	2s	va
+北谷町営テニスコート	0dixv0gmmb	2s	wn
+北部公園テニスコート	0x5cx15lou	2s	111
+北野田テニスコート	164w617bms	2r	164
+北野総合運動場テニスコート	0xudy15mje	2s	ch
+北門テニスコート	0xo0l15ryc	2s	ui
+十文字テニスコート	157hi17znw	2s	15z
+千代台公園テニスコート	1ap1j18gxa	2s	4h
+千代田橋緑地テニスコート	0wk0k10daa	2s	r9
+千倉テニスコート	11xrp18yeb	2s	14a
+千波テニスコート	0z38i17v5b	2s	17y
+千波公園テニスコート	0z36z17v9y	2s	17y
+千種公園テニスコート	0wizd10bfd	2s	r9
+千葉県スポーツセンター テニスコート	0xjq8174rq	2r	97
+半田市営臨海公園テニスコート	0vwh110bj4	2s	r3
+半田市役所半田運動公園 テニスコート	0vxsl106r1	2s	r3
+南1条テニスコート	1dfck19spc	2s	6a
+南伊東テニスコート	0w29z14wne	2s	1cc
+南公園 テニスコート	0ysw915ld0	2s	16k
+南原文化会の公園&テニスコート	0z0oi13vsi	3g	1ap
+南平テニスコート	0xutg16ar1	2s	cb
+南有馬運動公園テニスコート	0r30s0lybs	2s	18k
+南浜テニスコート	0tx4h0pyw4	2s	jj
+南町テニスコート	1g7lz1ai7q	2s	83
+南相馬市テニスコート	11tl718yzo	2s	14a
+南部健康運動公園テニスコート	0tpyk0vaqr	2s	qb
+南部屋内テニスコート	0yp6e12heg	2s	1ab
+南部総合公園テニスコート	0yvp012eot	2s	19q
+博多の森テニスコート	0t3v90mfmz	2s	138
+印旛中央公園テニスコート	0xtj617cca	2s	9d
+印旛西部公園テニスコート	0xsdh177v9	2s	9d
+厚別南公園テニスコート	1dcn01a15s	2s	6d
+厚木テニスコート	0x42x15iea	2s	100
+厚木市南毛利テニスコート	0x37u15fso	2s	100
+厚沢部町テニスコート	1azhx17cqj	2s	4w
+厚生会館附設テニスコート	0y9lx17iv3	2s	188
+双子川テニスコート	0ut7l0wrw8	2s	fh
+口之津簡易テニスコート	0r17t0ltyz	2s	18k
+口論義運動公園 テニスコート	0wi4w10jjf	2s	rz
+古川緑地テニスコート	0vvz310lu8	2s	sj
+古河公園テニスコート	0vjsp0zd3s	2s	l
+古河公園内テニスコート	0vjjk0zdbs	3g	l
+古河市市営テニスコート	0ynxs1688k	2s	17j
+古町テニスコート	0yvrr135ak	2s	1as
+古賀市立久保テニスコート	0tfqc0mgon	2s	12d
+古道公園内テニスコート	0vilr0zdrv	2s	l
+可児市役所 Kybテニスコート	0x16510ipw	2s	ll
+吉岡町緑地運動公園テニスコート	0z8ua14std	2s	16j
+名古屋商科大学テニスコート	0wh3k10n71	2s	rz
+名古屋大学職員用テニスコート	0wh5z10d95	2s	r9
+名寄テニスコート	1g64f1c4fk	2s	4z
+名島運動公園テニスコート	0t8le0mcok	3g	13b
+向島テニスコート	0vz0m0xtc4	2s	1j
+吹上公園テニスコート	0whm010acw	2s	r9
+和歌山信愛女子短期大学附属高等学校山東テニスコート	0uevu0woam	43	au
+和泉短期大学テニスコート	0xbx415k2s	2s	114
+品川区民公園テニスコート	0xf8716b37	3g	u8
+哲学堂テニスコート	0xp601661y	2s	u1
+唐津河畔公園テニスコート	0sse00lfci	3g	1y
+善南公園テニスコート	0wcx3104bs	2s	rg
+善福寺川緑地テニスコート	0xmq0162tx	2s	ur
+善行テニスコート	0wxr815phb	2s	11d
+四谷テニスコート	0xk5o15olk	2s	uj
+国体記念テニスコート	14l1216i68	2s	ki
+国分寺市民戸倉第二テニスコート	0xo2u15pm3	2s	u9
+国士舘大学 テニスコート	0xgdg15oks	2s	uc
+国士舘大学テニスコート	0xfba15pyx	2s	v6
+国民宿舎しおさいテニスコート	0w62z16tdx	2s	9c
+国際交流公園テニスコート	12npw15kw8	2s	tp
+国際広場球技場(テニスコート)	0w9ob0x95z	2s	v
+国領川緑地テニスコート	0txz50shol	2x	qp
+土中学校 テニスコート	0xxlr16tdd	2s	9w
+土岐市総合公園テニスコート	0wtxs10w0o	2s	ln
+土岐総合公園テニスコート	0wt6k10uc7	2r	ln
+土浦市水郷テニスコート	0yfnj17buu	2r	17k
+地域文化広場テニスコート	0w7co10p8j	3g	sq
+坂出市営テニスコート	0uncz0tou5	2s	1dk
+坂出第一高校テニスコート	0uo6j0tp6a	2s	1dk
+坂本児童公園 テニスコート	0wbet0y10u	2s	xh
+城北テニスコート	0w4uh13e3n	2s	1db
+城北市民テニスコート	0zkyw0zp7p	2s	zu
+城山テニスコート	0wmbx10hvp	2s	rq
+城山テニスコート	0xd3m0wgrm	2r	t
+城山テニスコート	0zpuh12zq9	2s	1at
+城山公園テニスコート	0rdu60mtuu	2s	yt
+城山公園テニスコート	0xixi15rss	2s	va
+城山湖テニスコート	0xfvv15bmu	2s	116
+城東テニスコート	0zf370zrwh	2s	zu
+埼玉県県民活動総合センター テニスコート	0yc5o160sp	2s	bw
+埼玉県立三郷北高等学校テニスコート	0xyij16lht	3u	bs
+埼玉県立熊谷女子高校テニスコート	0yls715kfs	2s	cw
+報徳学園テニスコート	0vnql0wy1x	2s	3j
+堺市立初芝テニスコート	0v5xp0x9rs	2s	e7
+塩焼中央公園テニスコート	0xmaq16pqx	2s	9n
+境川遊水地テニスコート	0wzqm15r8g	2s	10o
+墨田区文花テニスコート	0xo6016hmi	2s	ub
+壁打ちテニスコート	0sj060qzx4	2s	qn
+壁打ちテニスコート	0wqtw166lw	2s	110
+壁打ちテニスコート	0x3910s03e	2s	oj
+壁打ちテニスコート	153h417wcx	2s	160
+夏の雲公園庭球場・テニスコート	0xrr2162sm	2s	vc
+多摩川住宅テニスコート	0xive15x9b	2s	vh
+多摩川六郷橋緑地テニスコート	0xb0h168rg	2s	ue
+多摩川河川敷テニスコート	0xf4j164n0	2s	tz
+多摩東公園テニスコート	0xhiy15pji	2s	uc
+多治井テニスコート	0v66t0xd9b	2s	e8
+多治見市役所笠原向島テニスコート	0wsuf10s88	4c	lq
+多賀城市市民テニスコート	137jd191eu	2s	hd
+夜の森公園テニスコート	11smh18wwj	2s	14a
+夢ヶ丘公園テニスコート	0ud6y0nfzl	2s	j9
+大久保歯車工業 藤塚寮・テニスコート	0x8oh15hw2	2s	100
+大久野島テニスコート	0unvp0ruhb	2s	pp
+大井埠頭テニスコート	0xf4k16c4g	2s	u8
+大仙市総合公園テニスコート	15nys17ssy	2r	15u
+大佐山テニスコート	0v7ey0sgol	2s	po
+大原テニスコート	0sjl60ngua	2s	do
+大原運動公園テニスコート	10f2314ctl	2s	t3
+大同塗料 滋賀工場 テニスコート	0wa0s0y8dg	2s	xi
+大同電設IRIEテニスコート	1bu4p18yp2	2s	5e
+大和ゆとりの森テニスコート	0x31g15ow9	2s	102
+大和田公園 テニスコート	0y4ig163gn	2s	bi
+大塚園テニスコート	0xhpw1623y	2s	tz
+大子広域公園テニスコート	0zzhu17m2k	2s	17o
+大宮第二公園 第2テニスコート	0y42o163ff	2s	bi
+大宮第二公園テニスコート	0y487163l8	2s	bi
+大山あけまの森テニスコート	0x20s0sxjr	2l	1ex
+大師テニスコート	0xafp16adx	2s	10a
+大平公園 テニスコート	0xg8b15jdw	2s	u3
+大府市営テニスコート	0w6ua10bpz	2s	rm
+大徳テニスコート	0zk210zlfm	2s	zu
+大曽公園テニスコート	0vwro1066z	3g	rt
+大東市立テニスコート	0vj480xi6e	2s	ea
+大東文化大学 テニスコート	0yan115itt	2s	co
+大東総合運動場テニスコート	0veg712pjb	2s	1cp
+大松山運動公園テニスコート	0z7vh16k4d	2s	vo
+大江山運動公園テニスコート	0x6lr0wcyo	2s	t
+大沼テニスコート	0y7ow16bpf	2s	ck
+大泉町南公園テニスコート	0yt6h15kj2	3g	16k
+大泉緑地 テニスコート	0v7j20xa8y	2s	e4
+大洗一中テニスコート	0yz2o183m2	2s	17p
+大津テニスコート	0wp65100sw	2s	sf
+大津テニスコート	0wpe61679i	2s	110
+大津ヶ丘中央公園テニスコート	0xy7v16vg2	2s	9w
+大津橋小園テニスコート	0wj5p1087h	2s	r5
+大洲運動公園テニスコート	0seb30oxqi	2r	dk
+大洲運動公園テニスコート	0sel60owyg	2r	dk
+大浦崎公園テニスコート	0udpl0qwoq	2r	p0
+大玉村民テニスコート	11l2617ngc	2s	14s
+大聖寺テニスコート	0yy8l0yybf	2s	zg
+大谷公園 テニスコート	0thto0ks67	2s	18l
+大豆島テニスコート	0zn3k133j3	2s	1at
+大野テニスコート	0v0mj0xbic	2s	ez
+大野台テニスコート	0x8zi17d5x	2s	98
+大野台南テニスコート	0xbgp15k09	2s	114
+大阪狭山市立大野テニスコート	0v0mv0xbi1	3g	ez
+大館市役所長根山運動公園テニスコート	17gd3184b8	2s	15w
+大鰐あじゃら公園テニスコート	17yig183dx	2s	1bo
+大黒ふ頭テニスコート	0x4zs166cs	2s	10z
+天沼テニスコート	0y3ms163vg	2s	bo
+天王町南公園テニスコート	0x4l2160gu	2s	10j
+天神テニスコート	0xpl615sdz	2s	ug
+太平公園硬式テニスコート	1dldl19ro4	3g	6b
+太田テニスコート	167a4194hs	2s	ny
+太陽が丘 テニスコート	0vv3a0xvj3	2s	1j
+夫婦池公園テニスコート	0vqv00x2sm	2s	fd
+奈井江商業テニスコート	1e6s71awj0	2s	5a
+奈義町総合運動公園テニスコート	0wemt0uf01	2s	mt
+奈良県立医科大学テニスコート	0v2ri0xtqq	2s	gq
+奥田公園テニスコート	0wnde101kv	2s	sf
+奥越ふれあい公園 テニスコート	0y7pp0zcsm	2s	11m
+姫路市立田寺テニスコート	0vu960vgf9	3g	2r
+姫路書写テニスコート	0vvae0vf7r	2s	2r
+姫路獨協大学 テニスコート	0vvcr0vhlz	2s	2r
+宇土市運動公園テニスコート	0r6nt0muzs	2s	yd
+宇部西高校テニスコート	0tzn60o30z	2s	je
+守口市営大枝公園テニスコート	0vkhi0xd9x	2s	f1
+守山市民テニスコート	0wae80y8sd	2s	xi
+安城市総合運動公園 テニスコート	0w3fc10mr0	2s	ro
+安来運動公園テニスコート	0x0s70setu	2r	oh
+安達体育館 テニス コート	11rdz17ucj	2s	143
+宗像中央公園テニスコート	0tlyq0mmqu	3g	12o
+実籾テニスコート	0xmpe17056	2n	a5
+実践女子大学テニスコート	0xl4o15k3p	2s	up
+宮元公園テニスコート	0xst716ip6	2s	vj
+宮園テニスコート	0urm10qdab	2s	pi
+宮城テニスコート	134tw18t1v	2s	h4
+宮城県宮城野原公園総合運動場テニスコート	134td18t2u	2s	h4
+宮城県総合運動公園テニスコート	13ayw18wyo	2s	h8
+宮城総合運動場テニスコート	0z8vr153nv	2s	16g
+宮城野テニスコート	0woz714tr0	2s	119
+寄テニスコート	0x0on150m3	2s	10h
+富勢運動場テニスコート	0y1ow16us6	2s	9w
+富原運動公園テニスコート	1e9hu1c6en	3g	3y
+富士宮市民テニスコート	0wper13vx9	2s	1ci
+富士山公園テニスコート	0z7f416o5x	2s	vn
+富士川緑地公園 テニスコート	0wezu13xc6	2s	1cj
+富士森公園テニスコート	0xjpg15eyw	2s	u3
+富士見テニスコート	0xaai168wl	2s	10a
+富田中学校テニスコート	0t9r10wzog	3u	b9
+富谷市総合運動公園 テニスコート	13g6l18r7q	2s	hk
+富里市営運動場テニスコート	0xnpu17mru	2s	9k
+寒河江市民テニスコート	13ezk17gk2	2s	jy
+寺田公園テニスコート	0yfsf161b8	2s	bv
+対馬市峰総合運動公園テニスコート	0uzvl0jymx	2s	18n
+専修大学玉名高等学校 テニスコート	0rot40mj1r	2s	yu
+小山テニスコート	0xsfl15umr	2s	us
+小山中学校テニスコート	0wxb114p2n	2s	1ck
+小山市運動公園テニスコート	0yypq16jwy	4c	vu
+小山田桜台団地テニスコート	0xf1115l72	2s	v6
+小布施町営テニスコート	0zsgy13915	2s	19u
+小平中央公園テニスコート	0xpb915q00	2s	ug
+小平市立天神テニスコート	0xpkj15sf9	2s	ug
+小松川高校テニスコート	0xnk416jq4	2s	uz
+小林総合運動公園 テニスコート	0pq0t0nh5v	2s	i8
+小浜高等学校テニスコート	0rbss0lvnj	2s	191
+小牧市さかき運動場テニスコート	0wr2t106xx	2s	rs
+小畑川テニスコート	0w2se0xll9	2s	1a
+小真木原テニスコート	1442916gs6	2s	ko
+小郡テニスコート	0u96o0oemj	2s	jf
+小郡市テニスコート	0sqi80mnfo	2s	12r
+小金井市 上水公園 テニスコート	0xo5615t1j	2s	ui
+小金井市テニスコート	0xoc215s1s	2s	ug
+小雀公園テニスコート	0wxqt15tdt	2s	11f
+小須戸運動広場テニスコート	120zq14x24	2s	tc
+尼崎記念公園 テニスコート	0vkld0x233	2r	2v
+尾山台団地テニスコート	0y7b6163j5	2s	bt
+尾島公園テニスコート	0yu8v15esk	2s	16l
+尾道市立大学テニスコート	0uwtk0s7m7	2s	p6
+屋上テニスコート	0xapf15rjb	2s	v6
+屋内テニスコート	0vsvg0zeik	4b	r
+屋内テニスコート	0vzl50qans	4b	om
+屋内テニスコート	0w9qg0yety	2s	xw
+屋内テニスコート	0z89v0zgo0	2s	zr
+山内テニスコート	15buv1871m	2s	15z
+山口市大海テニスコート	0u2mb0okn6	2s	jf
+山口維新公園テニスコート	0uc8i0oinq	2r	jf
+山吹運動公園テニスコート	0zkot18158	2r	17u
+山家テニスコート	0sw3w0mouw	2s	13h
+山形村テニスコート	0yno212bhh	2s	19z
+山形県立長井高等学校 テニスコート	12sb616y1m	2s	kk
+山形県総合運動公園テニスコート	12xvk17hkh	2r	jr
+山方運動公園テニスコート	0znd417owa	2s	17t
+山本高校 テニスコート	0vdc20xh7m	2s	dy
+山根公園テニスコート	0tud20sj03	2s	qp
+山辺町総合中央公園 テニスコート	1371j17ffv	2s	k2
+山辺町総合中央公園 テニスコート	137b817f6z	2s	k2
+岐阜市役所野一色テニスコート	0x14h100gt	2s	lx
+岡崎学園テニスコート	0w2wf10t70	2s	rr
+岡田川テニスコート	0vzyj109g8	2s	ss
+岩代中学校テニスコート	11kfq182mj	2s	143
+岩内高等学校テニスコート	1d8q317z3t	2s	5k
+岩国市テニスコート	0uc8r0q4bi	2s	jh
+岩手県営運動公園テニスコート	16a3r1998f	3g	o0
+岩見沢市東山公園テニスコート	1dpfx1ao1j	2s	5l
+岸和田中央公園テニスコート	0v09q0x0an	2s	f5
+峰の原高原テニスコート	0zh7o13ca2	2s	1ax
+島上条公園テニスコート	0xmft13p4e	2s	l8
+島本町東大寺テニスコート	0vwwo0xku6	2s	f6
+島本町東大寺テニスコート	0vx2o0xjsk	2s	f6
+島根大学 テニスコート	0x72n0s0fl	2s	oj
+島根県立松江南高等学校 テニスコート	0x3e30s0i9	2s	oj
+川崎市立幸高等学校 テニスコート	0xb411674j	2s	10b
+市原市臨海テニスコート	0x9if1720g	2s	9m
+市営テニスコート	0scvw0qyfv	2s	qn
+市営テニスコート	0sup40qmz7	2s	qj
+市営テニスコート	0wp1c151j7	2s	105
+市営テニスコート	0y0h1164oc	2s	bl
+市営テニスコート	12trg16xoo	2s	kk
+市営南大分テニスコート	0sb7u0ov2u	2s	dk
+市営向原テニスコート	0sern0ozye	2s	dk
+市営日吉原テニスコート	0sdit0p7l2	2s	dk
+市営日岡テニスコート	0seon0oz7k	2s	dk
+市営柏の葉テニスコート	0y2ta16pz1	2s	9w
+市営桃園テニスコート	0sdxj0p0a7	2s	dk
+市営舞鶴テニスコート	0se1x0owyi	2s	dk
+市民の森テニスコート	0sbaa0mhpu	2s	13g
+市民の森公園テニスコート	0sbby0mhq5	2s	13g
+市民ふれあい公園テニスコート	0wux416j39	2s	9j
+市民グラウンド テニスコート	0vlj80xjvk	2s	e2
+市民体育館テニスコート	0wjb614jd9	2s	1d7
+市民多摩川テニスコート	0xita15w9k	2s	vh
+市民深大寺テニスコート	0xlow15wrg	2s	vh
+市立豊中病院 テニスコート	0vqag0x4q1	2s	fq
+布津テニスコート	0r77m0m6t7	2s	18k
+布津町テニスコート	0r7890m6tb	2r	18k
+帝塚山学園第2テニスコート	0vhu80xqv2	2s	gb
+帯広の森テニスコート	1d22p1dlkd	2s	5n
+常盤公園テニスコート	0x5l615zlh	2s	10j
+幕張舟溜跡公園テニスコート	0xk7m16z0c	2s	9a
+平城第一テニスコート	0vj3b0xvhb	2s	gb
+平城第二テニスコート	0vjmo0xutw	2s	gb
+平岡学園テニスコート	0sqr40mmlq	2s	12r
+平岸高台テニスコート	1dbxr19t9b	2s	6c
+平戸橋いこいの広場テニスコート	0wemc10u9s	2s	sq
+平田テニスコート	0wp6q0znjl	2s	m5
+平野運動場テニスコート	0xsjf16ghg	2r	vj
+平野運動場テニスコート	0xtvl16g6x	2r	vj
+幸手市神扇公園テニスコート	0yfln16bq9	2s	ce
+幸手総合公園テニスコート	0yh1q16byl	2s	ce
+広域公園テニスコート	0uyps0qjzz	31	pb
+広報会館テニスコート	0y9al17j2n	2s	188
+広島工業大学 藤垂園テニスコート	0usjr0qipd	2s	p8
+広島市広島翔洋テニスコート	0uv0i0qpgf	2s	p7
+広島広域公園テニスコート	0uyns0qk28	2s	pb
+広島文化学園大学 テニスコート	0uxl40qog7	2s	pb
+広島翔洋テニスコート	0uuzp0qpfr	2s	p7
+広川町民テニスコート	0u2n10wios	2s	ax
+広瀬公園 テニスコート	0qq3j0lumu	2s	yc
+広畑テニスコート	0vpht0vd4a	2s	2r
+庄内緑地公園 テニスコート	0wltm1070l	2s	rk
+庄口公園テニスコート	0re2z0n1tt	2s	ys
+府中市市民テニスコート	0v71k0sezf	2s	pg
+府中市押立テニスコート	0xkd615tin	2p	uj
+府立岸和田高等学校テニスコート	0uzr00wy20	2s	f5
+庵治深間テニスコート	0uqf20u7sa	2s	1dt
+弘前学院テニスコート	183i517v0n	2s	1br
+弾正公園テニスコート	0w7tb0y5iv	2s	xt
+御代田町テニスコート	0yym313ou6	2s	1a3
+御殿場市中央テニスコート	0wtla14j0b	2s	1co
+徳島大学 テニスコート	0u6890v7dd	2s	pz
+徳島県立 徳島科学技術高等学校 テニスコート	0u6xh0v4tf	2s	pz
+志度総合運動公園 テニスコート	0upgd0uf7p	2s	1dd
+志段味テニスコート	0wnf510h13	2s	rd
+愛国学園テニスコート	0xqry16m10	2s	vf
+愛知県森林公園 第3テニスコート	0wnga10k8t	2s	rq
+愛野運動公園 テニスコート	0rgim0lrtx	2s	191
+慶應義塾健康保険組合テニスコート	0xbpm1647t	2s	10p
+慶應義塾普通部テニスコート	0xc3a1637q	2s	10p
+成瀬クリーンセンター テニスコート	0xap915rhh	2s	v6
+戴星学園テニスコート	0t2qk0op42	2s	dw
+手賀の丘公園テニスコート	0xyaq16zum	2s	9w
+折笠テニスコート	0zovn18by2	2s	17v
+押洞テニスコート	0xaon126jl	2s	1b0
+掖谷公園テニスコート	0vufb0wlsu	2s	38
+教職員用テニスコート	0xkd91675x	2s	v2
+敬和学園大学 テニスコート	12hg415cnd	2s	tf
+文化学園八王子テニスコート	0xmyy15d9f	3n	u3
+文教テニスコート	0wfd214jo0	2s	1ca
+新井田公園テニスコート	17xrq1a45b	2s	1bh
+新宝満川地区テニスコート	0skxb0mkf5	2s	124
+新宮苑テニスコート	0usu70qhx8	2s	p8
+新屋敷公園テニスコート	0rfvp0myz8	2s	yp
+新川テニスコート	0xlxd15xs5	2s	ty
+新庄中学校テニスコート	0v1ve0xooi	2s	gv
+新杉田公園 テニスコート	0wywo16260	2s	10s
+新東谷調整池テニスコート	0xyl316nh7	2s	9z
+新横浜公園テニスコート	0x90y160ct	2s	10p
+新潟市東町テニスコート	125pl150rj	2s	tc
+新潟県発電管理センター テニスコート	12txw15opa	2s	tg
+新狭山公園テニスコート	0y0in15kju	3g	cx
+新狭山公園テニスコート	0y17x15ngs	3g	cx
+新田高校テニスコート	0xsu716bck	2s	vj
+日光市小倉山森林公園テニスコート	0zwth161og	2s	vw
+日吉原テニスコート	0sdis0p7l5	2s	dk
+日居城野テニスコート	15lfn197pg	2s	o3
+日岡山公園第二テニスコート	0vnz90vuvn	3g	2l
+日岡山第1テニスコート	0vo7c0vuzb	2s	2l
+日岡山第2テニスコート	0vnzq0vuuu	2s	2l
+日岡山第一テニスコート	0vo9d0vv2y	2s	2l
+日本大学稲城総合グラウンド テニスコート	0xgwh15r6s	2s	va
+日本平運動公園テニスコート	0w4bo13mbi	2s	1da
+日生運動公園テニスコート	0vl860umsg	2s	mp
+日立市市民運動公園テニスコート	0zj201890k	2s	17v
+日置テニスコート	0t3440x2pl	2s	b9
+早宮スポーツ テニスコート	0xrot164sd	2s	vc
+早田テニスコート	0x3au0zwkg	2s	lx
+早稲田公園テニスコート	0xz3416m7j	2s	bs
+早稲田大学庭球部東伏見三神記念テニスコート	0xpaq15xk9	2s	vg
+早稲田大学所沢キャンパス テニスコート	0xtzf15ksm	2s	ch
+早稲田大学軟式庭球部所沢テニスコート	0xuc915ktz	2s	ch
+旭公園 テニスコート	0w1he104ai	2s	sc
+旭出公園テニスコート	0wbyo10czu	2s	rj
+旭川大橋下流右岸広場硬式兼軟式テニスコート	1eygv1bv7y	2s	65
+旭川市花咲テニスコート	1f0p71bymg	3g	65
+旭川花咲テニスコート	1ezev1bxwc	2s	65
+旭町テニスコート	0sk3j0mj35	2s	124
+明和町テニスコート	0v6f50zohz	2s	2
+明石海浜公園 テニスコート	0vhrw0vw6n	2r	30
+明石海浜公園 テニスコート	0vhx20vwrx	2r	30
+明神池テニスコート	0vsel122pl	2s	1cx
+明野テニスコート	0xss913j22	3g	ks
+星が台テニスコート	0wue910qyn	2s	lq
+星ヶ峯中央公園テニスコート	0ot4l0mi5q	2s	1gd
+春日テニスコート	0vqd20xluc	2s	fb
+春日テニスコート	0yhc8173cn	2s	17b
+春日井市中央公民館テニスコート	0wo5s10cd7	2r	s0
+春日公園テニスコート	0szym0mfus	2s	12x
+春日公園テニスコート	14rgi19v0a	2s	nh
+春日野テニスコート	0upzt0r4kc	2s	pj
+昭北テニスコート	0ur4t0qg66	2s	pi
+昭和の森テニスコート	0x8w617ght	2s	98
+昭和の森公園テニスコート	0x8w117ghq	3g	98
+昭和テニスコート	0w55710kt0	2s	sd
+昭和公園テニスコート	0xnjv15jqc	2s	uq
+昭和四日市石油 - 株テニスコート	0w05z0zmtt	2s	6
+昭和電工テニスコート	0z26f16lex	2s	vo
+智山公園 テニスコート	0y14n15k8e	2s	cx
+月寒公園硬式テニスコート	1dd2f19u2h	2s	6j
+服部緑地テニスコート	0vo780x6nn	2s	fq
+服部緑地公園テニスコート	0vfqb0x8f4	2s	eb
+朝倉市甘木テニスコート	0ss7i0muzm	2s	12y
+朝日テニスコート	0xvtg16b8g	2s	cb
+朝日テニスコート	1foku1cfmo	2s	53
+朝日山公園テニスコート	12tqr18oo3	2s	hm
+朝日町テニスコート	0ur4c0u54u	2r	1dt
+朝霞市役所滝の根テニスコート	0xvbl15zix	4c	cl
+木ヶ崎公園 テニスコート	0wkkc10bjy	2s	rf
+本宿臨時テニスコート	0y7un167mc	2s	bj
+本林テニスコート	0w49610j00	2s	sd
+本渡運動公園テニスコート	0qov60lutr	2s	yc
+本牧市民公園テニスコート	0x1bf16556	2s	10i
+本羽田公園 テニスコート	0xbje16b09	2s	ue
+本荘北中学校テニスコート	15lap16ybh	2s	162
+本蓼川第2テニスコート	0x30s15oic	2s	11a
+杉戸町南公民館テニスコート	0ybse16c54	2s	cn
+村上第1公園テニスコート	0xpzz174jd	2s	92
+東テニスコート	0wxa20zt70	2s	lx
+東テニスコート	0zgke0ztfo	2s	zu
+東久留米市立小山テニスコート	0xsff15um5	2s	us
+東京工業大学 テニスコート	0x9ce15rd6	2s	10u
+東京工業大学 テニスコート	0xg9i166p4	2s	v7
+東伏見室内テニスコート	0xpaw15xlh	2s	vg
+東光台テニスコート	0yhpe170ks	2s	17b
+東出雲中央公園 テニスコート	0x1ws0s7f9	2r	oj
+東初富テニスコート	0xt6016wdz	2s	ae
+東大久保テニスコート	0vkpo12b09	2s	1d3
+東大谷高等学校テニスコート	0v30m0x974	43	e5
+東山テニスコート	0x2ij0sm55	4b	1f6
+東山テニスコート	14pyy19ju4	2s	nh
+東広島運動公園 テニスコート	0utkv0ra7r	2s	pj
+東新潟火力発電所 テニスコート	12ks9158f8	2s	to
+東浜テニスコート	0vjuf0wu4b	2s	3i
+東浦文化広場テニスコート	0w2e310db3	2s	s2
+東町テニスコート	0xqoi15xif	2s	vg
+東町運動公園テニスコート	0z3yb17tu5	2r	17y
+東白髭公園テニスコート	0xr6u160js	3g	vc
+東白鬚公園テニスコート	0xpwr16gto	2s	ub
+東苗穂公園テニスコート	1dhf619w0g	3g	6f
+東部テニスコート	0ubw80wqtn	2s	b5
+東部テニスコート	0zg3s12whg	2s	19d
+東部総合運動場テニスコート	0t19u0t5cv	2s	1eo
+東野川市民テニスコート	0xjc315z06	2s	v4
+東金沢テニスコート	0zkez0zqd9	2s	zu
+東長野運動公園テニスコート	0zp7x132pt	2x	1at
+東開テニスコート	0opeh0mkg2	2s	1gd
+東雲運動広場テニスコート	0vqw00xf57	2s	fo
+松任総合運動公園 テニスコート	0ze950zhxb	2s	zn
+松山テニスコート	0rdgi0l4vy	2s	190
+松山テニスコート	13ovp193vo	2s	hf
+松山市湯月公園テニスコート	0toom0rexi	2s	qs
+松崎町営テニスコート	0vnle148n7	4h	1d8
+松本市浅間テニスコート	0yuee12k1m	2r	1ab
+松阪市東部テニスコート	0v8y70zjuf	2s	j
+板屋テニスコート	0x47a0zugj	2s	lx
+板橋区加賀テニスコート	0xrp1169jf	2s	uv
+板橋区立新河岸テニスコート	0xupu164ty	2s	uv
+柊野テニスコート	0wb4n0xqum	2s	14
+柏しいの木台公園テニスコート	0xvhw16tz7	2s	9w
+柏の葉公園テニスコート	0y2py16qv5	3g	9w
+柏学園テニスコート	0y00416ug4	2s	9w
+柏崎市白竜公園テニスコート	1188713sig	2s	th
+柳城中学校テニスコート	0s7gp0majq	2s	130
+柳川市民テニスコート	0s7gf0mavf	2s	130
+柳川瀬公園 テニスコート	0w55z10reh	2s	rr
+柳川高校テニスコート	0s7nr0maiz	2s	130
+柳泉園組合 テニスコート	0xrn615s7f	2s	us
+柳田テニスコート	0vot70xcnt	2s	f8
+柴崎駅前テニスコート	0xjsk15xob	2s	vh
+栄西公園テニスコート	1dje519rjr	3g	6f
+栗原市一迫テニスコート	146c918wv1	2s	hs
+栗原西中テニスコート	1469r18vup	2s	hs
+桃山台テニスコート	0vp6t0x7nv	2s	e0
+桃配運動公園テニスコート	0wxmr0zcml	2s	mh
+桐ヶ丘テニスコート	0xtjj168yh	2s	u5
+桐ヶ丘体育館テニスコート	0xtj2168wq	2s	u5
+桐林テニスコート	0x5xn126kq	2s	1b0
+桜井スポーツランド テニスコート	0u10c0ryuj	2s	qg
+桜田運動公園テニスコート	0yi57166o7	2s	bv
+桜美林学園 矢部テニスコート	0xe8g15l6y	2s	v6
+桝池テニスコート	0wcxd10ipy	2s	s4
+桧原運動公園 テニスコート	0t0570m9q9	2s	137
+梅ヶ島金山温泉・テニスコート	0wr1q13b4t	2s	1db
+森合テニスコート	122uy17tvt	2r	15b
+森合テニスコート	126ok17xo6	2r	144
+植田水処理センター テニスコート	0wf4y10e2d	2s	rc
+植田水処理センター テニスコート	0wgyr10fl0	2s	rb
+椚田運動場テニスコート	0xifu15ebj	2s	u3
+樋之池テニスコート	0vm8a0wu3m	2s	3j
+樟蔭女子大学 テニスコート	0vfhz0xdyp	2s	f9
+横井山緑地テニスコート	0wgxm102sa	3g	r6
+横手台テニスコート	0y0hx15cgl	2s	cj
+横浜商科大学高等学校テニスコート	0x6o615wo7	2s	10m
+横浜国立大学 テニスコート	0x5o715zy3	2s	10j
+横浜市山手公園テニスコート	0x2xv1644s	2s	10i
+橋本市立運動公園テニスコート	0upt40xgzd	2s	b4
+橿原公苑テニスコート	0v25i0xujp	2s	gq
+櫛形テニスコート	0xgty13kh2	2s	kt
+武庫川女子大学 テニスコート	0vj6z0wy41	2s	3j
+武石テニスコート	0yw7r132mc	2s	193
+武蔵野通研 テニスコート	0xozr15x5v	2s	vg
+武雄市天神崎テニスコート	0sa520lhnw	2s	26
+比叡山高校 テニスコート	0wapm0y05y	2s	xh
+毛呂山町役場川角公園テニスコート	0y6u415fpk	2s	ct
+水原テニスコート	12706157i2	2s	tu
+水原テニスコート	1277c156pj	2s	tu
+水島緑地福田公園テニスコート	0v5cq0tijt	2s	mo
+水源公園テニスコート	0vwpq10hy3	2s	se
+水郷テニスコート	0yfop17bty	2s	17k
+江川テニスコート	0xyne16bg4	2s	cb
+江差高校テニスコート	1ayvc176mj	2s	6x
+江戸川区立松江テニスコート	0xmjo16kzt	2s	uz
+江戸川区立谷河内テニスコート	0xnhz16nfv	2s	uz
+池子の森テニスコート	0wt5115zf6	2s	11e
+沖縄県総合運動公園 テニスコート	0divr0grsx	2s	x3
+河内農業構造改善センター テニスコート	0zo1p16o81	2s	vt
+河川敷テニスコート	0twzp0si3y	2x	qp
+河川敷テニスコート	0vo8c0vtam	2s	2l
+河東テニスコート	11msz16rr0	2s	147
+沼津市昭和運動公園 テニスコート	0whac14eh8	2s	1cu
+沼辺公園テニスコート	0y29x16k83	2s	c1
+泉南市りんくう南浜テニスコート	0utic0wpbu	2s	fh
+洞峰公園テニスコート	0yfd0174j5	2s	17b
+洞戸テニスコート	0xfwx103lc	2s	mi
+津山高校テニスコート	0waop0u09t	2s	n1
+津高等学校テニスコート	0vjsg0zcja	3u	l
+流域下水道処理場広場テニスコート	0xldz15nia	2s	ua
+流山市営草芽田公園 テニスコート	0xzfj16out	2s	9z
+流通東公園テニスコート	0vsgi0wngh	2s	3j
+浅利テニスコート	0xed413r3q	2s	kq
+浅間山運動公園テニスコート	0wniy16mnk	2s	9j
+浜佐呂間テニスコート	1fm251fblw	2s	4q
+浜山公園テニスコート	0wxbu0rc7e	3g	od
+浜山公園テニスコート	0wypo0r896	3g	od
+浜山公園テニスコート	0x3w50rzrm	3g	oj
+浜田森林総合公園テニスコート	164oe171fr	3g	164
+浜甲子園テニスコート	0vix10wxda	2s	3j
+浜町テニスコート	0vrll10w6r	2s	sh
+浦和北公園 テニスコート	0y0gx163n2	2s	bl
+浦安市総合運動公園 テニスコート	0xj0416nxt	3g	a0
+浦安市総合運動公園 テニスコート	0xjc916ojn	3g	a0
+浦安総合運動公園テニスコート	0vadg0ttsx	3g	mw
+海の中道テニスコート	0ta9r0m7qx	2s	13b
+海南市下津テニスコート	0u9750wha9	2s	b5
+海星学院高等学校 テニスコート	1bxue192rd	2s	5e
+淀川河川公園毛馬地区テニスコート	0vk0x0x9ch	2s	ew
+淀川河川公園赤川地区テニスコート	0vkk20x9zy	2s	ew
+深大寺テニスコート	0xlp115wq4	2s	vh
+深田運動公園テニスコート	0xa0h0ru7w	3g	oj
+清和県民の森 テニスコート	0wm3w16xcy	2s	9e
+清川村運動公園テニスコート	0x62y15c27	3g	112
+清水ヶ丘公園 テニスコート	0x37o160uz	2s	10k
+清須市立清洲中学校テニスコート	0wmli103nq	2s	s8
+渋川総合運動公園 テニスコート	0zc6o14loy	2s	16x
+渋江公園テニスコート	0xq6p16j1q	2s	vf
+湖南農業高校テニスコート	0w6km0y6ze	2s	xt
+湖陵総合公園テニスコート	0wsvn0r6c7	2s	od
+湘南国際村テニスコート	0wt1t15wwd	2s	11f
+湘南国際村西公園テニスコート	0woyb160qi	2s	110
+湯川テニスコート	11nfa16mko	2s	151
+湯川村営テニスコート	11nex16mkh	2s	151
+湯布院中学校テニスコート	0sevx0obc7	2s	ds
+湯河原海浜公園 テニスコート	0wgep14yqz	3g	113
+滝山公園 テニスコート	0xqyu15tga	3g	us
+滝野川体育館テニスコート	0xr1l16bhv	2s	u5
+滝野川公園 テニスコート	0xqyo16bhn	2s	u5
+漁船員テニスコート	0vvnz13act	2s	1d0
+潮田公園テニスコート	0x8df16718	2s	10z
+瀬峰トレーニングセンター テニスコート	13znu194sj	2s	hs
+瀬戸市民公園Aテニスコート	0wneq10ng0	2s	s9
+瀬戸市民公園Aテニスコート	0wnvt10m20	2s	s9
+瀬戸市民公園Bテニスコート	0wobd10m3g	3g	s9
+灘崎町総合公園テニスコート	0v6e70tq1o	2s	mw
+熊本城公園テニスコート	0rgbk0mxk9	2s	yp
+熱海自然郷テニスコート	0wazo14u8v	1v	1d1
+燕市吉田テニスコート	11xnx14gxy	2s	tk
+片山テニスコート	0v8i40xhtp	2s	fc
+牡丹台 テニスコート	110ts17pkl	2s	15i
+牧の原公園テニスコート	0xvyl178g6	2s	9d
+牧原公園 テニスコート	0vydv111hi	2s	rr
+物見山テニスコート	0z9800zgxl	2s	zr
+狭山台中央公園テニスコート	0xzcz15nla	2s	cx
+猪名川公園テニスコート	0vn8i0x46v	2s	fq
+玄海町テニスコート	0sv860l49r	2s	28
+玉川テニスコート	0xddz165gy	2s	107
+玉川中学校テニスコート	0w4u50y7g7	2s	xt
+玉川高校テニスコート	0w50u0y7h1	2s	xt
+玉村町総合運動公園テニスコート	0yxps14z2s	2r	16z
+玉村町総合運動公園テニスコート	0yz6r14wxz	2r	178
+玉造浄水場テニスコート	0y1yl17vyr	2s	aj
+王子公園テニスコート	0vj8i0wlxv	2s	36
+瑞浪市民テニスコート	0wy3b10y84	2s	m6
+瑞穂運動場テニスコート	0wf8110bi4	2s	ri
+生目台テニスコート	0piom0odpo	2s	i7
+生駒山麓公園テニスコート	0vijq0xlo3	2s	gt
+田井西公園テニスコート	0vobf0xhug	2s	f3
+田代テニスコート	17hq817u1j	2s	15w
+田原台テニスコート	0vjj60xmtx	2s	gt
+田尻地区公民館テニスコート	13v7e192ih	2s	hf
+田川市民テニスコート	0t7lz0n61q	2s	134
+田辺テニスコート	0vqzi0xsm5	2s	z
+田辺公園テニスコート	0vqzg0xsmq	2s	z
+田辺市わかしおテニスコート	0tf9z0wye4	2s	b7
+田辺市文里テニスコート	0telo0wz79	2s	b7
+由比川テニスコート	0wdtg13ses	2s	1da
+町営 テニスコート	0v26c0xhx8	2s	ff
+町営テニスコート	0yame157wa	2s	bp
+町田木曽団地テニスコート	0xd5a15nce	2s	v6
+番匠免運動公園テニスコート	0xy8016kvq	2s	bs
+白井市立 十余一公園 テニスコート	0xv8k173it	2s	a1
+白子町テニスコート	0xiwe1724p	2s	97
+白子町営テニスコート	0x3xk17q99	2s	a2
+白山テニスコート	0t2b10sz73	2s	1eo
+白山郷公園テニスコート	0z9nt0zmf1	2s	zn
+白岡市市民テニスコート	0ycyv165zh	2s	cy
+白根テニスコート	122d614s0p	2s	t9
+白根総合公園テニスコート	122d714s1j	2s	t9
+白梅テニスコート	0w7370tfzp	2s	n5
+白浜町テニスコート	0t3650x2r1	2s	b9
+白浜町営テニスコート	0t31y0x2t5	2s	b9
+白石東公園内テニスコート	1ddx319y0n	2s	6h
+白糠テニスコート	1d7on1fltv	2s	7j
+白羽テニスコート	0vgf9120c2	2s	1cv
+白鳥中央公園 テニスコート	0ui4i0usw9	2s	1do
+百花台公園 テニスコート	0rgyl0m2cq	2s	18p
+百間川緑地 テニスコート	0vglp0tw41	2s	mu
+的場池テニスコート	0tnwt0n189	2s	127
+皇子が丘テニスコート	0w6zs0xz30	2s	xh
+皇子山テニスコート	0w6y20xzf5	2s	xh
+盛岡市営太田テニスコート	167a3194i1	2p	ny
+盛岡市営松園テニスコート	16cge19ct5	2s	o0
+盛岡市渋民運動公園テニスコート	16jmo19d7d	2s	o0
+相原中央テニスコート	0xgfx15emf	2s	v6
+相生中央公園テニスコート	0vqdc0v09o	2s	35
+相馬市役所角田公園テニスコート	125ls18v4g	2s	156
+県営生島テニスコート	0usjd0tx80	2r	1dt
+真室川町総合テニスコート	14esd17fp5	2r	kd
+真室川町総合運動公園 テニスコート	14epq17foq	2s	kd
+矢板運動公園 テニスコート	100le16o0b	2s	w0
+知覧平和公園テニスコート	0ocs70md2i	3g	1fj
+石坂テニスコート	0zttv10uxl	2s	iv
+石山緑地テニスコート	1d8eu19qt7	2s	6c
+石川県西部緑地公園テニスコート	0zijl0zkvm	2s	zu
+石巻専修大学テニスコート	13iju19ja3	2r	hp
+石手川テニスコート	0tmm40rcqi	2s	qs
+石河内テニスコート	0q6z60oh1w	2s	i9
+石神井公園 テニスコート	0xqib160xt	2s	vc
+石神井公園テニスコート	0xqao160jv	2r	vc
+砂入り人工芝テニスコート	0ybsd166jk	2s	cy
+砂川市日の出テニスコート	1ebfr1ayie	2s	7o
+硬式テニスコート	0vnnp11a8g	2s	sp
+硬式テニスコート	0xgzu15cok	2s	v6
+碑文谷テニスコート	0xhus166kf	3g	v7
+碧南市臨海公園 テニスコート	0vvrg10e4v	2r	se
+磐田東大久保運動公園テニスコート	0vks512ay4	3g	1d3
+磯子区民テニスコート	0x0l8161z2	2s	10s
+社宅テニスコート	0ugmt0q75t	3g	p3
+社家業平公園テニスコート	0x22f15j8h	2s	111
+祇園原テニスコート	0z4rx16kdy	2r	vo
+祖父江の森テニスコート	0wogx0zupt	2s	sf
+神之池テニスコート	0y2g318ahv	2r	183
+神奈川大学 テニスコート	0x6o0161sa	2s	10t
+神宮寺公園テニスコート	0xuhe17hk8	2s	9p
+神宮東テニスコート	0wfp01093b	2s	rh
+神戸総合運動公園テニスコート	0vgg90wbc3	2s	39
+神戸総合運動公園テニスコート	0vhvw0wkov	2r	36
+神戸総合運動公園テニスコート	0vhzc0wk62	2r	36
+神戸西テニスコート	0vfb00w41s	2r	3c
+神栖市海浜公園テニスコート	0y2j118eog	2s	183
+神田公園テニスコート	0w4fp10gk2	2s	r1
+福井市わかばテニスコート	0yfqj0yoqo	2s	11r
+福井運動公園テニスコート	0yef20yopn	2s	11r
+福太郎テニスコート	0xtvj16vqk	2s	ae
+福岡大学テニスコート	0t1660m7s8	2s	139
+福岡大学附属大濠高等学校テニスコート	0t24j0m8j1	2s	139
+福岡工業大学 テニスコート	0tck80mecy	2s	12w
+福岡市東部水処理センター テニスコート	0t7y40md16	2s	13b
+福東テニスコート	0xp6c15h5o	2s	uq
+福生市南公園テニスコート	0xoy315fmf	2s	v9
+福生市営競技場テニスコート	0xr3215efh	2s	v9
+秋ヶ瀬公園 テニスコート	0xz4716105	2s	bk
+秋津テニスコート	0xl7w16vw2	2s	a5
+稚内市役所緑テニスコート	1if7i1aguz	2s	7t
+稲毛海浜公園テニスコート	0xgsz170h1	2n	99
+稲永テニスコート	0wbus1041n	2s	rg
+稲沢市祖父江の森テニスコート	0woix0zuqw	2s	sf
+空口公園テニスコート	0x1nc0rw91	2s	oj
+空港東第四公園テニスコート	0tm740r93y	2s	qs
+立場テニスコート	0x12815sqq	2s	10o
+立沼テニスコート	0y88l16c98	2s	ck
+竹内貸テニスコート	0z99l13t73	2s	175
+竹内貸テニスコート	0z9jc13sys	2s	175
+竹早テニスコート	0xoqw16b43	2s	ul
+笛吹市役所石和中央テニスコート	0xid713xe5	2s	l9
+第1テニスコート	12ase14lb3	2s	td
+第2テニスコート	12akn14le1	2s	td
+第3テニスコート	0ukqs0wh8f	2s	au
+第3テニスコート	0uvi70r8qe	2s	pj
+第一生命相娯園テニスコート	0xkip15zs6	2s	tz
+第一総合運動場(テニスコート)	0vs3a0x59x	2n	fl
+第一運動公園テニスコート	0wsjm15zm9	2s	11e
+等々力テニスコート	0xeim16496	2s	107
+等々力緑地テニスコート	0xei016496	2s	107
+筑北村やすらぎテニスコート	0z7bd12lb4	2s	1ak
+筑後広域公園 テニスコート	0s8ct0mgyp	2s	120
+筑波大学 テニスコート	0yijk173c4	2s	17b
+箕面市立第二総合運動場市民テニスコート	0vssl0x84g	2s	fl
+篠崎公園テニスコート	0xooa16ngu	2s	uz
+米山テニスコート	0t6090o1c0	2s	df
+維新百年記念公園テニスコート	0ucag0oilr	2s	jf
+綾町てるはの森テニスコート	0pr4o0o3mx	3g	ih
+綾西テニスコート	0x2q015m20	2s	11a
+総合スポーツセンター テニスコート	0xukh16h06	2s	vj
+総合スポーツセンター テニスコート	0z8i614tbl	2s	16g
+総合テニスコート	0wuul108q9	2s	rl
+総合運動公園 テニスコート	11fbc16pdj	2s	147
+総合運動公園テニスコート	13avo17o2o	2s	jx
+総社市北公園陸上競技場テニスコート	0vi0y0tgvt	2s	n8
+緑が丘テニスコート	0vo1m0w7ye	2s	2e
+緑が丘テニスコート	0wtg0159bh	2s	zx
+緑の休暇村テニスコート	0xbnr150ju	2s	lc
+緑ヶ丘テニスコート	0xkxg15zgx	2s	vh
+緑ヶ丘テニスコート	12kti188su	2s	hw
+緑ヶ丘公園テニスコート	1cjxz1aa5g	2s	88
+緑丘テニスコート	0vz7j10tb0	2s	rr
+美作テニスコート	0w5qr0uahn	2s	n9
+美作高校テニスコート	0waow0u0ml	2s	n1
+美原公園テニスコート	104x916vcm	2s	vs
+美浜テニスコート	0xjwp16okz	2s	a0
+美浜運動公園テニスコート	0xkrl16n7y	2s	a0
+美里遺跡の森テニスコート	0ynnz153po	2s	d2
+群馬総合運動場テニスコート	0z5gb14pet	2s	178
+羽久手公園テニスコート	0vxpa10f6q	2s	se
+羽曳野市立茶山テニスコート	0v6oo0xfpc	2s	fm
+羽曳野市立茶山テニスコート	0v7ps0xgnc	2s	fm
+羽田パーク テニスコート	0xc6k16c19	2s	ue
+羽黒テニスコート	1448w16nec	2s	ko
+習志野市実籾テニスコート	0xmq41705i	2s	a5
+習志野市秋津テニスコート	0xl9d16vt7	2s	a5
+能都健民テニスコート	112fl10pyz	2s	zq
+膳所城跡公園テニスコート	0w4zf0y2g0	2s	xh
+興徐テニスコート	0v9md0toxp	2r	mw
+舎人公園 テニスコート	0xuyp16dcq	2s	vj
+舞鶴テニスコート	0se1v0owyj	2s	dk
+舞鶴公園テニスコート	0t4b70m97j	2s	136
+芝久保テニスコート	0xpxp15uiq	2r	vg
+芝久保テニスコート	0xq0x15wl4	2r	vg
+芝公園テニスコート	0xjv116bpm	2s	v3
+芝園テニスコート	0xkgt16wrz	2s	a5
+花巻広域公園運動広場テニスコート	15nur194on	2s	o3
+花泉テニスコート	14dae19f62	2s	nh
+芳野台南公園テニスコート	0y6di15uaq	3g	cd
+苗鹿公園テニスコート	0wbig0y1zb	3g	xh
+若宮大通公園テニスコート	0whvb10939	2s	r5
+若泉運動公園第1テニスコート	0ytl3153zp	2s	cm
+若泉運動公園第2テニスコート	0ytm51542x	2s	cm
+若葉台公園テニスコート	0xhlv15qlh	2s	va
+若郷湖テニスコート	116hn16oqa	2s	147
+苫小牧 緑ヶ丘テニスコート	1cjxd1aa5t	2r	88
+茨城県立水戸第三高校 テニスコート	0z3et17wfg	2s	17y
+茨木市福井テニスコート	0vv170xgfe	2s	fv
+茶山テニスコート	0v7ps0xgmv	2s	fm
+草加市市営吉町テニスコート	0xwh916gpf	2s	d4
+草津東高校テニスコート	0w7u70y83m	2s	xt
+荒尾市運動公園のテニスコート	0rtqq0mf8g	2s	z4
+荒山公園テニスコート	0v2s40x7sv	2s	e5
+荒川自然公園テニスコート	0xqq516dz7	3g	ve
+荒越公園テニスコート	0wfp3106uf	2s	r6
+菅野終末処理場テニスコート	0xq6816pnr	2s	9n
+菊川市和田公園(テニスコート)	0vn6912t3e	2s	1d4
+菊川市尾花運動公園テニスコート	0vlrh12qla	2s	1d4
+菖蒲池テニスコート	0wi3f10imy	2s	sr
+萩の台公園 テニスコート	0pptd0ohp2	3g	i7
+落合テニスコート	17d8s16w5r	2s	167
+葛岡山テニスコート	12qjb18l47	2s	hr
+蓮田松韻高校テニスコート	0yak61666z	2s	d5
+藤の台テニスコート	0xdak15onj	2s	v6
+藤岡テニスコート	0wkoe10w0l	2s	sq
+藤岡テニスコート	0wkxg10vsb	2s	sq
+藤澤テニスコート	14fno19rfk	2s	nh
+藤阪テニスコート	0vr410xn6u	2s	fb
+蘇南公園テニスコート	0wv4i105gs	2s	s6
+蘇南公園テニスコート	0wwxd103l9	2s	s6
+行田市総合公園テニスコート	0ymh415oyz	2s	d7
+補助テニスコート	0p4mc0mpvd	2s	1ft
+裾野市運動公園テニスコート	0wnhn14hta	2s	1d7
+西の丸テニスコート	0u6du0v6l4	2r	pz
+西九条テニスコート	0vgsv0x549	2s	en
+西公園テニスコート	0wdd10y21a	2s	xh
+西公園テニスコート	0wm9r163wb	2s	110
+西公園テニスコート	0wx2i0zlaa	2s	lr
+西宮中央運動公園 テニスコート	0vm4b0ww0q	2s	3j
+西宮市流通東テニスコート	0vsg80wngo	2s	3j
+西岡中央公園テニスコート	1dbk019tps	2s	6j
+西庶路テニスコート	1d97b1fpv8	2s	7j
+西御門テニスコート	0wusd15xcs	3g	11f
+西条市東予運動公園テニスコート	0txe40s0wf	2s	qw
+西毛総合運動公園 テニスコート	0z0lz14j6e	2s	16n
+西浜テニスコート	0vjo80wtg1	2s	3i
+西田テニスコート	0siyx0mhjk	2s	124
+西砂テニスコート	0xpsc15hlz	2s	vb
+西福岡病院のテニスコート	0t3pk0m253	2s	13c
+西菅公園 テニスコート	0xhlm15uwm	2s	108
+西葛西テニスコート	0xjz616knl	2s	uz
+西部公園テニスコート	0wamk0tx8b	3g	n1
+西金沢テニスコート	0zhcv0zlr7	2s	zu
+西院公園テニスコート	0w5je0xp3h	2s	16
+西階テニスコート	0qxsw0oy02	2s	ia
+見晴台テニスコート	0wi2a14m45	3g	1ca
+角田市中央公園テニスコート	12imk18lj9	2s	i1
+設楽町田口テニスコート	0wcey11nhy	2s	sk
+読谷村福祉テニスコート	0dpse0glhq	2s	xc
+調整池テニスコート	0w5ql10hqr	2s	sd
+諏訪テニスコート	0xlf715ckt	2s	u3
+諏訪公園テニスコート	0rxlb0mczi	2s	12k
+諫早商業高校テニスコート	0ritq0lix8	2r	18y
+護摩堂ふれあい広場テニスコート	11z7q14wcw	2s	tl
+谷原中西側テニスコート	0y6vh16bqv	2s	ck
+谷田部テニスコート	0yd9v1717p	2s	17b
+豊中高校テニスコート	0vpil0x5sw	2s	fq
+豊住テニスコート	0xlh116gos	2s	v0
+豊坂テニスコート	0vuzf10rk6	2s	ru
+豊崎高架下テニスコート	0vjfc0x7zk	2s	ee
+豊海 テニスコート	0xjt616dnp	2s	u0
+貝塚市公園墓地テニスコート	0uvkq0x0de	3g	fs
+赤城テニスコート	0yjj315tcq	2s	dd
+赤沢テニスコート	0vup514xjv	2s	1cc
+赤磐市熊山運動公園テニスコート	0vptf0u6ho	2s	nc
+越前市役所体育施設等中央公園テニスコート	0y2vg0ympu	2s	11u
+越谷草五公園 テニスコート	0y2zs16gz9	2s	d9
+軟式テニスコート	0to920rfcq	2s	qs
+軟式テニスコート	0xgza15cq4	2s	v6
+軽井沢プリンスホテルウエスト テニスコート	0z0ia13xsq	2s	1ap
+軽井沢会テニスコート	0z27c13y2c	2s	1ap
+軽井沢町追分第二運動場テニスコート	0z0x813q7p	2s	1ap
+軽米町営運動場テニスコート	17jxg19zww	2s	o6
+追浜公園テニスコート	0wtwh1630v	2s	110
+逆井運動場テニスコート	0xwo616ue7	2s	9w
+通曲公園テニスコート	0wcax10fr5	2s	rj
+運動公園内テニスコート	1d8nv180bk	2s	4g
+那珂川市テニスコート	0sxbo0mcxk	2s	13t
+那覇市営奥武山テニスコート	0dal90gg7n	2s	xe
+郡家テニスコート	0vu4y0xfhq	2s	fv
+郡山公園テニスコート	0vs5u0xbhj	2s	fo
+郷土の森テニスコート	0xjwv15qw1	2s	uj
+都市農業公園テニスコート	0xtzw16bsg	2s	vj
+都町公園テニスコート	0xgm5175yz	2s	96
+都立木場公園テニスコート	0xlm416gdz	2s	v0
+都立浮間公園 テニスコート	0xui7167fh	2s	uv
+都立野川公園 テニスコート	0xlwe15ufn	2s	vh
+配水池テニスコート	0t0v50mi6b	2s	12l
+里庄町全天候型テニスコート	0v48i0t1vl	2s	nd
+野々市中央公園テニスコート	0zf3e0zku3	2s	zt
+野口多目的テニスコート	0xutn16ym4	2s	a1
+野寄テニスコート	0wplh10678	2s	r2
+野寄テニスコート	0wqly104qz	2s	rs
+野寄テニスコート	0wr9m105gs	2s	rs
+野幌総合運動公園テニスコート	1dg5n1a5bo	2s	6w
+野田川運動公園テニスコート	0xa0b0wcqa	2s	t
+野畑テニスコート	0vqsz0x5d8	2s	fq
+金仙寺テニスコート	0vrvp0wox0	2s	3j
+金岡公園テニスコート	0v85u0x8ml	2s	e4
+金沢医科大学テニスコート	0zp8x0zoog	2s	zf
+釧路市民テニスコート	1dcrf1gbrd	2s	8k
+鈴鹿市体育館テニスコート	0vuif0zjwc	2r	r
+鉢ヶ崎テニスコート	11dws114mr	2s	zm
+錦ヶ丘公園運動施設テニスコート	0rf1o0n1sg	2s	ys
+錦田テニスコート	0wf1f14lew	2s	1ca
+鐘山スポーツセンター テニスコート	0x56g14bd8	2s	kw
+長井市営テニスコート	12tr016xpn	2s	kk
+長崎県立田平公園テニスコート	0smhg0kiyl	2s	18r
+長泉町中土狩テニスコート	0wg3c14io4	2s	1d9
+長滝テニスコート	0uukx0wu50	2s	fg
+長生の森テニスコート	0x4hp17fqd	2s	a8
+長生の森公園テニスコート	0x4ly17fty	2s	a8
+長良川テニスコート	0x3ez0zy19	2s	lx
+長野市城山テニスコート	0zpto12zq8	2s	1at
+長野市西和田テニスコート	0zpb1131jd	2s	1at
+長野市長野運動公園テニスコート	0zp80132qw	2s	1at
+門田緑地テニスコート	11fq916o3g	2s	147
+門真市立テニスコート	0vjdd0xf72	2s	ft
+関東天然瓦斯開発テニスコート	0x25217iy5	47	a8
+関西大学彦根荘 テニスコート	0wpyq0yrkg	2s	xj
+関西学院テニスコート	0vnc60wvws	2s	3j
+阪南市立テニスコート	0urbt0wo43	2s	fu
+阿賀野川ふれあい公園テニスコート	12fwc151kk	2s	t8
+雨山テニスコート	0w5vv0ydvi	2s	xo
+雲仙公園テニスコート	0rb070lzn8	2s	191
+雷管テニスコート	0qxag0p1l1	2s	ia
+雷管テニスコート	0r02g0p1nn	2s	ia
+雷管テニスコート	0r0yp0p1vw	2s	ia
+電源開発国分寺テニスコート	0xnb515po2	2s	u9
+電源開発国分寺テニスコート	0xnld15pcz	2s	u9
+霊仙寺湖テニスコート	0zw1m12zh7	46	1b1
+霞ヶ浦テニスコート	0w48k0zokh	2r	6
+青山運動場テニスコート	0xl0x169hr	2s	v3
+青葉山テニスコート	134ff18pil	2r	h3
+青雲中学校 テニスコート	0uqbf0vw08	2s	32
+静内川右岸緑地公園 テニスコート	1bvsn1bys5	2s	5z
+静山テニスコート	1dkrf1encn	2s	69
+静清信用金庫 古庄テニスコート	0w4xe13hkv	2r	1db
+靭公園テニスコート	0vh600x6zi	2s	et
+靭公園テニスコート	0vm440x7s7	2r	e0
+須坂高校テニスコート	0zoep138hs	2s	1ax
+須賀川牡丹台テニスコート	110ta17pjb	2s	15i
+館ヶ丘テニスコート	0xhwy15c8x	2s	u3
+香久山テニスコート	0wg1e10hpi	2s	rz
+香川高専 テニスコート	0uiba0t871	2s	1dg
+駒沢テニスコート	0xhgs1659z	2s	v7
+高塚テニスコート	0v6ee0xp3b	2s	gx
+高山市営岡本テニスコート	0ymi510y9b	2s	ml
+高岡運動広場テニスコート	0w8an10m6t	2s	sq
+高岩公園 テニスコート	0ycyv165zi	2s	cy
+高根テニスコート	0xybs13hsh	2s	ks
+高森寺岡公園テニスコート	13b7y18nhr	3g	h5
+高森町テニスコート	0xc1t12blp	2s	1b4
+高洲テニスコート	0xinp16o67	2s	a0
+高洲中央公園テニスコート	0xigt16ony	2s	a0
+高浜テニスコート	0xh6f170nx	2s	99
+高田公園テニスコート	10o3l134js	2s	sw
+高知市総合運動場テニスコート	0t1pb0t06x	2s	1eo
+高砂テニスコート	1bya71935i	2s	5e
+高見山テニスコート	0v17r0udu0	2s	1dj
+高館テニスコート	17ib11820k	2s	15w
+鳴尾浜臨海公園テニスコート	0vi6w0wxt2	2s	3j
+鴨池県立テニスコート	0osaf0mmzj	2s	1gd
+鶴ヶ岱テニスコート	1d94l1gao7	2s	8k
+鶴川第2テニスコート	0xexw15q0s	2s	v6
+鶴舞公園テニスコート	0whil109ko	2s	re
+鶴間公園テニスコート	0x8op15q2v	2s	v6
+麗澤大学 テニスコート	0xxez16rlg	2s	9w
+麻布テニスコート	0xjp616a7c	2s	v3
+黒浜公園テニスコート	0yakc165xb	2s	d5
+黒須市民運動場テニスコート	0xyxt15j98	2s	bx
+テニスコート1	0utk90rad1	2s	pj
+軟式テニスコート1	0vnli11a91	2s	sp
+テニスコート10	0utku0ra87	2s	pj
+テニスコート11	0utkv0ra7q	2s	pj
+テニスコート12	0utkv0ra7a	2s	pj
+テニスコート(13~16)	0ucbz0oikq	2s	jf
+テニスコート13~20	10coi16xso	2s	w5
+テニスコート(1~4)	0uc950oink	2s	jf
+テニスコート1~8	10cs916xry	2s	w5
+テニスコート2	0utka0rack	2s	pj
+軟式テニスコート2	0vnp911ahu	2s	sp
+テニスコート3	0utka0rac3	2s	pj
+テニスコート4	0utka0raba	2s	pj
+テニスコート5	0utka0raat	2s	pj
+テニスコート(5~8)	0uca00oimm	2s	jf
+テニスコート6	0utka0raac	2s	pj
+テニスコート(6面)	0x7k20t8zu	2s	1f5
+テニスコート7	0utk20ra6a	2s	pj
+テニスコート7面	0y4js138jf	2s	19s
+テニスコート8	0utk20ra5s	2s	pj
+テニスコート9	0utk20ra5a	2s	pj
+テニスコート(9~12)	0ucb30oilm	2s	jf
+テニスコート9~12	10cqc16xuj	2s	w5
+スポーツの森 テニスコートA	0xf3c16c1v	2s	u8
+テニスコートA	0sen90owz6	2s	dk
+テニスコート at ゴールデンスパ・ニューオータニ	0xlva16aso	2s	u6
+南テニスコートA (クレー)	0v5sz0x3c8	2s	fw
+大野台南テニスコート Aコート	0xbbp15k51	2s	115
+テニスコートB	0selr0ox51	2s	dk
+南テニスコートB (クレー)	0v5s40x3bk	2s	fw
+大野台南テニスコート Bコート	0xbh415k00	2s	114
+平野運動場テニスコートC	0xtzm16g4a	2s	vj
+南テニスコートC (ゴムチップハード)	0v5v20x3ay	2s	fw
+南テニスコートD (ゴムチップハード)	0v5to0x39v	2s	fw
+明治神宮外苑 テニスコート No.1	0xlpm169jt	2s	um
+テニスコート (アンツーカー)	0v6ed0x3la	2s	e9
+三井串木野テニスコート(いちき串木野市庭球場)	0p4600m2pb	2s	1f9
+黄檗公園テニスコート(オムニ)	0vyo80xw6l	2s	1j
+森下緑地グランド(テニスコート(オムニ2面))	0yee315ygi	2s	bv
+七北田公園テニスコート クラブハウス	139i018riu	3d	h5
+三木山総合公園テニスコートクラブハウス	0vp7t0w56h	2s	2e
+三段池テニスコートクラブハウス	0wtou0wfr2	4b	1n
+上越市 総合運動公園 テニスコートクラブハウス	10pzi135u0	2s	sw
+寝屋川公園 テニスコートクラブハウス	0vn4y0xjsm	2s	f3
+秋津テニスコートクラブハウス	0xl9h16vt6	3w	a5
+吉井運動公園テニスコート(クレー)	0yutq14q4e	2s	178
+小平市天神テニスコート・グラウンド	0xpo715sf7	2s	ug
+岐阜市役所加納公園テニスコート.サッカー場	0x08j0zxb7	4c	lx
+習志野市芝園テニスコート・フットサル場	0xkhh16woa	2s	a5
+南郊公園 テニスコートみなと	0weje106nv	2s	rh
+等々力テニスコート付近	0xeii164bq	2n	107
+テニスコート・体育館専用駐車場	0xani15rix	5k	v6
+東新川駅テニスコート側改札	0twa50o4lr	4b	je
+体育施設国体記念テニスコート・光ケ丘球技場・光ケ丘多目的グラウンド	14l0w16i68	2s	ki
+城山公園テニスコート入口	0xw45160ff	2n	cl
+市民テニスコート入口	0xkwf15zbk	31	vh
+テニスコート前	0rdux0muo9	31	yt
+テニスコート前	0vj720wedp	31	38
+テニスコート前	0vk1y0wswx	31	3i
+テニスコート前	0x04g160ur	31	10s
+テニスコート前	0z36117v9r	31	17y
+六中テニスコート前	0xnyy15wa5	31	uy
+東野川テニスコート前	0xjci15z0q	31	v4
+金岡公園 テニスコート前	0v85g0x8r9	2n	e4
+岡村公園テニスコート前バイク駐輪場	0x1gf161b0	5l	10s
+テニスコート前 バス停	0x04r160ui	31	10s
+大和公園 テニスコート北側	0vjhx0wo66	3g	3b
+北名古屋市総合運動広場テニスコート(北名古屋稲葉篤紀ふるさと広場テニスコート)	0wniw106ut	2s	r2
+Agreテニスコート北谷	0dixt0gmm9	2s	wn
+くにじまテニスコート受付	0vkbk0x8ez	2s	em
+山内中央公園テニスコート(土)	0sa7s0lb3o	2s	26
+テニスコート場	14ndi16qtf	4b	ki
+吉良テニスコート場	0vprf10kmk	2s	sj
+小金井市テニスコート場	0xobw15s2m	2s	ug
+栗山池テニスコート場	1533a16qut	2s	15l
+西砂テニスコート場	0xpt415hmd	2s	vb
+鳴沢村屋内テニスコート場	0x6hw142tp	2s	lf
+テニスコート壁打	16glt170rr	2s	164
+富士見公園テニスコート 壁打ちコーナー	0xa9z1691j	2s	10a
+野寄テニスコート・大地プール	0wqp2104qw	2s	rs
+放送大学テニスコート(奥)	0xjsq16yyo	2s	9a
+テニスコート審判台	0w7ke0xtqe	3m	18
+テニスコート専用駐車場	0vixw11x9w	5k	1cv
+室根テニスコート(屋内)	14kya19ysu	2s	nh
+室根テニスコート(屋外)	14kyd19yu7	2s	nh
+福山竹ヶ端運動公園テニスコート 更衣室	0uyis0spa8	2s	po
+本郷テニスコート・本郷ゲートボール場	11em716m6i	2s	146
+若葉台公園 テニスコート横	0xhn015qmj	2n	va
+越谷総合公園(テニスコート横)	0y30s16gx4	2n	d9
+テニスコート横駐車場	0xfi6172gy	5k	96
+南郊公園テニスコート(熱田)	0wejs107d4	2s	rh
+テニスコート (砂入人工芝)	0v6de0x3kx	2s	e9
+初芝テニスコート管理事務所	0v5x00x9qv	4b	e7
+広島広域公園テニスコート管理事務所	0uyhm0qkbz	2p	pb
+大横川テニスコート管理棟	0xmyd16ggn	4b	ub
+大白公園テニスコート管理棟	0uarv0yvc5	2s	o
+浦安テニスコート管理棟	0vaeq0ttr7	4b	mw
+浦安市役所運動公園テニスコート管理棟	0xi2j16mtk	2s	a0
+茶山テニスコート管理棟	0v7qb0xgnj	4b	fm
+テニスコート管理棟(受付)	0x37x15fvg	3w	100
+借宿緑地テニスコート 簡易トイレ	0z0bl15mwi	2x	w3
+二六荘テニスコート跡	0crhf0o6zg	57	wm
+のびの里テニスコート跡地	0wzvh160z5	2s	10s
+テニスコート跡地	1edcx1ayhl	2s	7o
+わかどり テニスコート通り店	0z28n13xzm	7	1ap
+テニス利用者専用駐車場	0vh7m11wzw	5k	1cv	テニスコート駐車場
+北テニスコート駐車場	0vk4e0ufay	5k	mp
+城山公園テニスコート駐車場	0xiww15ru8	5k	va
+港北公園 テニスコート駐車場	0wdpw106z6	5k	rg
+テニスコード	0sw7o0xtsv	2s	ap
+ジップ/テニス・ゴルフ・スイミングスクール・フィットネスクラブ	0xeex15rxl	2s	v6
+ジップ/テニス・ゴルフ・スイミングスクール・フィットネスクラブ	0xexe15sie	2s	10d
+ラスティ寝屋川 テニス&ゴルフスクール	0vnn70xi4x	2s	f3
+ル・パラディ テニス&ゴルフ鳳	0v5ec0x53n	57	e9
+テニス・サッカースクール埼玉北本	0yc5t15w34	2s	c0
+テニスサポートセンター	0xkgi15zaa	2t	vh
+テニスサポートセンター 三鷹店	0xnk615xf7	2t	ty
+テニスサポートセンター仙川店	0xkp915zc2	2t	vh
+テニスサポートセンター 渋谷店	0xk3j1683x	2t	v2
+テニスサポートセンター緑ヶ丘店	0xl5v15zec	2t	tz
+テニスサロンローランギャロス	0u3lo0v5p1	2s	pz
+武蔵野テニスシティー	0xmez161jn	2s	ur
+アローザ テニスショップ	0vfko0xcz1	2t	f9
+コウチ テニスショップ	0uguy0q78i	2t	p3
+プリンス・フィード テニスショップ	0vmc50wuoc	2t	3j
+金沢テニスショップ	0xn9v16cdl	2t	u6
+阪神テニスショップ	0vkid0x17i	2t	2v
+テニスショップ 3rise	0sd8x0ox1s	2t	dk
+テニスショップ bouncer立川店	0xlqi15lu8	2t	up
+テニスショップNEO	0xjt315w30	2t	vh
+テニスショップNest	0vksb0wv09	2t	3j
+テニスショップRYO	0xige163fs	2t	tz
+テニス ショップ TOPS	0w1o80xnki	2t	1f
+テニスショップ アイ	0wugz15lxr	2t	11b
+テニスショップ アド	0y15z16uiy	4a	9w
+テニスショップアド	0xzvw16sv2	2t	9w
+テニスショップ・ウェイ	0xgcw15sid	2t	va
+テニスショップ エムズ	0xx0i168ff	2t	d6
+テニスショップ エムズ	0xx811688c	2t	d6
+テニスショップオーレ	0vito0xwcz	2t	gb
+テニスショップ クロスライン	0wojr107ek	2t	r2
+テニスショップ スミレ	0xkfy165fr	2t	tz
+テニスショップ・スリースター	0vgc40ttg1	2t	mv
+テニスショップたけがわ	0vnoy118mv	2t	sp
+テニスショップ タツヤ	0twm20o3su	2t	je
+テニスショップツルヤ	0vf080xa32	2t	eh
+テニスショップ「テニスユナイテッド」	0xgb616auy	2t	u8
+テニスショップトップ土浦店	0ygva17b1q	2t	17k
+テニスショップトパーズ21	0vxvy0wk43	2t	2f
+テニスショップ ハッチ	134rv18rnr	2t	h4
+テニスショップバウンサー 王子店	0xrk316amk	4h	u5
+テニスショップ ビッグホッグストアー	0xpgs16mm2	2t	uz
+テニスショップピュエリ	0sdfy0ovrt	2t	dk
+テニスショップ ファイン	0xnna15ym4	2t	uy
+テニスショップフォレストヒルズ	0vfdc0tu9x	4a	mv
+テニスショップ フジイ	0sh0c0omyk	2t	di
+テニスショップフラシーノ	0x7430ui6f	2t	1f8
+テニスショップ プラス	0vt770xeof	2t	fv
+テニスショッププロエース	0t2uw0m64u	2t	13a
+テニスショップベスト	0z3mo16ah0	2t	vx
+テニスショップミズキ	0tng50rd3d	2t	qs
+テニスショップ ラケットワールド梅田	0vhxl0x7yl	2t	ee
+テニスショップラックたまプラーザ店	0xdyp15wvj	2t	10y
+テニスショップラリー	0vfrh0whew	2t	3d
+テニスショップリブ	0uzxx0xv1n	2t	gm
+テニスショップ東京浅草	0xon916fy6	2t	u7
+テニスショップ高輪	0xhvd16anr	2t	v3
+ロコ辻堂テニス&スイミングスクール	0wvn615ox8	3n	11d
+テニススクェアあたご	0xuoy15w9a	2r	ci
+テニススクェア和光	0xu8116168	2s	c3
+テニススクェア石神井	0xpw9160dv	2s	vc
+テニススクエア アップデイト	0um6u0u48c	2s	1dt
+テニススクエア富士見台	0xqrp16252	2s	vc
+3plusテニススクール	0tyqs0rzi4	3u	qw
+Hitテニススクール	0xl9216ilh	2s	v0
+I&Oテニススクール	0t36d0m8wu	2s	136
+Itc Nicc テニススクール	0vjlh0wva1	2s	3j
+Itcいぶきの森テニススクール	0viyx0w95b	2s	3c
+Itc大原山公園テニススクール	0vlqw0wfzd	2s	38
+JACKテニススクール	0wed20yphf	2s	xm
+Ken'sテニススクール	0xjn816yrv	2s	99
+MTG 関町テニススクール	0xp5415zxk	2s	vc
+NICCテニススクール	0vjlg0wv9v	2p	3j
+Syt月見野テニススクール	0xxbe15mzm	2s	cx
+Y2テニススクール	0xbzf167vw	2s	10b
+fun テニススクール	0xvbi16j94	2s	by
+いぶきの森テニススクール	0viot0w8kc	2s	3c
+ひろせテニススクール	0xhza15omj	2s	uc
+べんてんひろばitcテニススクール	0vfqq0x8mc	2r	eb
+べんてんひろばitcテニススクール	0vfwa0x76n	2r	eo
+みなみ坂テニススクール	0uriq0qgfc	2s	pi
+グリーンエイト テニススクール	0xi30162ma	2s	tz
+コートピア大泉テニススクール	0xs0515zdg	2s	vc
+コープこうべ協同学苑テニススクール	0vv900wm76	2s	38
+スポーツクリエイトにしこくテニススクール	0xne115phv	2p	u9
+セブン7CC 武蔵小杉テニススクール	0xdt3164tc	2s	107
+セブンカルチャークラブ 浦和 テニススクール	0xzse164mj	2s	bl
+ニューフロンティアテニスクラブ|仙台市泉区のテニススクール	1eyd71c3w2	2s	65
+ビッグK テニススクール	0xoux15yti	2s	vc
+ビッグKテニススクール	0xqvw16kw5	2s	vf
+ボーンズウエスト横浜テニススクール	0wzxj15tsz	2s	10l
+マーズテニス 神戸 テニススクール	0vn120wint	2s	38
+マーズテニス 神戸 テニススクール	0vnnj0wkuv	2s	38
+メガロス小平テニススクール	0xphr15qrm	2s	ug
+メガロス玉川学園テニススクール	0xc8l15r0h	2s	v6
+ラスティ高槻テニススクール	0vskw0xhra	2s	fv
+ロシニヨオルこいわテニススクール	0xpj116msp	2s	uz
+ヴィスカヤ須磨テニススクール	0vdzz0wfmd	2s	3e
+上福岡西友テニススクール	0y0xr15tiw	2s	bq
+上野山テニススクール	0z58714x9y	2s	16g
+中央林間テニススクール	0x9a615opk	2s	102
+中野島テニススクール	0xhrb15wd7	2s	108
+八王子テニススクール	0xixg15m7i	2s	u3
+北本総合公園 テニススクール	0ydwp15wgo	3g	c0
+坂戸テニススクール	0y8t515lzl	2s	c4
+城山公園テニススクール	0vxrd0wn4f	2s	2f
+大和公園 テニススクール	0vjgd0wo77	2r	3b
+大和公園テニススクール	0xm5f16asb	3g	u6
+姫路書写テニススクール	0vvbe0vf7z	2s	2r
+山梨県 RISEテニススクール	0xhcp13npj	2s	kt
+山陽テニススクール	0v3yu0sq0j	2s	po
+嵐山テニススクール	0w69l0xm2u	2s	1a
+彩テニススクール	0yib616534	2s	bv
+掖谷公園テニススクール	0vuot0wluj	2s	38
+日吉テニススクール	0xbux16412	2s	10p
+春日公園テニススクール	0szzi0mfvm	2s	12x
+東大宮テニススクール	0y6au164ev	2s	bo
+東戸塚松原テニススクール	0x30315xa3	2s	10l
+松原テニススクール	0x2zi15xay	2s	10l
+甲子園テニススクール	0vjyb0wx29	2s	3j
+甲風園テニススクール	0vmfb0www0	2s	3j
+稲穂テニススクール	0xq2t15zlh	2s	vc
+紀三井寺公園テニススクール	0ud470wk7i	3g	au
+都田公園テニススクール	0xaai15x4h	2s	10w
+雁の巣テニススクール	0t6qz0mbtl	2s	13b
+テニススクールWinner	0tlvu0rbei	2s	qs
+テニススクール(コパン近江八幡)	0wen70yifk	2s	xv
+ナス Nas テニススクール サンマルシェ	0wrdt10jep	2s	s0
+テニススクールジョイナス北野田	0v3wr0x8z4	2s	e3
+T-style26テニススクールなまずの郷校	0ti030mhof	2s	13e
+テニススクール・ノア	0veps0x8dh	2s	eo
+テニススクール・ノア HAT神戸校	0vi9q0wm0l	2s	36
+テニススクール・ノア 京都西校	0w4tk0xpc9	2n	16
+テニススクール・ノア 名谷校	0vebj0wapf	2s	39
+テニススクール・ノア 国分寺校	0xnwk15r4o	2s	u9
+テニススクール・ノア 大阪南千里校	0voy30x8ac	2s	e0
+テニススクール・ノア 大阪天下茶屋校	0vdb90x7nk	2n	eu
+テニススクール・ノア 大阪横堤校	0viko0xdl2	2n	ey
+テニススクール・ノア 大阪池田校	0vr250x37q	2n	fd
+テニススクール・ノア 大阪深江橋校	0vgsu0xcjc	2n	ef
+テニススクール・ノア 大阪通天閣前校	0vep70x8dp	2n	eo
+テニススクール・ノア 大阪都島校	0vjd90xa82	2n	ew
+テニススクール・ノア大阪阿波座校	0vgn20x6q9	2s	et
+テニススクール・ノア 大阪阿波座校1	0vgnq0x6qb	2n	et
+テニススクール・ノア 大阪阿波座校2	0vgmv0x6qm	2n	et
+テニススクール ノア 天下茶屋校	0vdam0x7me	2s	eu
+テニススクール・ノア 姫路校	0voks0vjye	2s	2r
+テニススクール・ノア 宮前平校	0xejx15yvc	2p	109
+テニススクール・ノア 尼崎塚口校	0vlne0x1jx	2n	2v
+テニススクール ノア岡山	0vdmj0ttbm	2p	mv
+テニススクール・ノア岡山校	0vdkf0tsnn	2s	mv
+テニススクール・ノア岡山校	0vdmj0ttbi	2s	mv
+テニススクール・ノア御影校	0vj900wp7l	2s	3a
+テニススクール・ノア東戸塚校	0x1h515xas	2s	10q
+テニススクール・ノア 武蔵浦和校	0xyd71640k	2s	bh
+テニススクール・ノア溝の口	0xfm4161gj	2s	10c
+テニススクール・ノア 溝の口校	0xfli161gn	2s	10c
+テニススクール・ノア神戸名谷校	0vecs0wapi	2s	39
+テニススクール・ノア 神戸御影校	0vj8s0wp7v	2n	3a
+テニススクール・ノア 西宮校	0vihm0wxms	2n	3j
+ホワイチー スポーツ テニス スクール プロショップ	0w2h60xokv	2s	15
+べんてんひろばItcテニススクール&ボルタリング	0vg090x51s	2s	eq
+テニススクールラフ 那珂川春日校	0sykq0mdjl	2s	13t
+テニススクールルネサンスふじみ野	0xzgk15ud9	2s	bq
+Otsテニススクール 入谷校	0x6e115kq0	2s	10f
+funテニススクール八潮	0xvaz16j8r	2s	by
+OTSテニススクール南町田	0x94015qpg	2s	v6
+松原テニススクール印西	0xv60175wg	2s	9d
+テニススクール埼玉スポーツセンター	0xwx215vel	2p	br
+みなみ坂テニススクール大州会場	0uudv0qrva	2s	p9
+Dテニススクール志木校	0xxav15wz5	3d	c7
+テニススクール成城	0xje115zyg	2s	tz
+レック インドア テニス スクール新百合ヶ丘	0xg2a15td1	2s	10d
+テニススクール 東京グリーンヒルズ	0xeqo16861	2s	ue
+LIVERAテニススクール柏	0xzab16tav	2p	9w
+みなみ坂テニススクール 桜尾会場	0urjz0qged	2s	pi
+テニススクール梅塾	0verf0xce3	2s	er
+ティスタイル26 テニススクール開催日程【名島校】【なまず校】	0t8o40mcmk	2r	13b
+メッセ美原テニススタジアム	0v47x0xdpd	2s	e8
+せつテニススタジオ	1eyqa1bt3s	2s	65
+テニススタジオサウル	0vkd20wqwn	2t	3a
+テニススタジオスーパーショット早稲田	0xnum169me	2t	um
+テニススタジオ スーパーショット 東大前店	0xol416ckv	2t	ul
+テニスステーション	0w6rw0xssv	2t	10
+バド&テニスステーション Akita	16a95173mw	2s	164
+ジョイスポーツ(テニスステーションUbe)	0twg50o5nl	2s	je
+ジョイスポーツテニスクラブ テニスステーションube	0twc80o3yh	2s	je
+テニスステーションファイン吉祥寺駅前店	0xnna15ym9	2t	uy
+バド&テニスステーション上田	0z5mj133mu	2s	193
+バド&テニスステーション下関Gooppy	0tzgm0nf9z	2t	j9
+テニスステーション武蔵野	0xnrj15w0q	2t	uy
+バド&テニスステーション金沢	0zi6m0zoen	2t	zu
+Rtrテニスストリート	0vf690wbni	2t	39
+スポルトクオーレ テニスストーリー	0vl1f0xfxf	2s	ft
+スポルトクオーレ テニスストーリー	0w8at0y90e	2s	xn
+テニススペース・ナチュラル	11can17mdb	2t	15f
+Itcうつぼテニスセンター	0vh3q0x7da	2r	et
+かわのえテニスセンター	0tm0b0rb4z	2s	qs
+かわのえテニスセンター	0u0xy0t58t	2s	ql
+テニスセンター	0vo7t0x6mv	2s	fq
+テニスセンター	0z8bo0zgnp	4b	zr
+久宝寺緑地テニスセンター	0vcni0xdvc	2s	dy
+備前テニスセンター	0vk2m0ufdq	2s	mp
+千歳テニスクラブ テニスセンター	0xjoc1611d	2s	tz
+和歌山テニスセンター	0ufxm0whgu	2s	au
+大神子テニスセンター	0u2pf0v9gu	2s	pz
+岡山県備前テニスセンター	0vjxc0ufif	2r	mp
+昭和の森テニスセンター	0xoph15i5j	2s	uq
+木戸ヶ岡文化公園テニスセンター	0w9o20yez1	2s	xw
+東山テニスセンター	0wgrk10drk	2s	re
+東山公園テニスセンター	0wgub10dnk	31	re
+江坂テニスセンター	0vmeo0x77k	2s	e0
+石手川テニスセンター	0tmo10rcst	2s	qs
+神辺テニスセンター	0v7a90so9z	2s	po
+船橋村テニスセンター	0zsqj113b6	2s	j3
+長沢テニスセンター	0xfw715wjp	2s	109
+靭テニスセンター	0vh1v0x7ay	2s	et
+靱テニスセンター	0vh1o0x7cg	2s	et
+高輪テニスセンター	0xhuq16aol	2s	v3
+テニスセンター ウィン	0yekq0yt77	2s	11r
+テニスセンターコート	0w9nr0yev9	2s	xw
+白子テニスセンターコート	0x2kk17pd5	2s	a2
+松江向島テニスセンタープラザ	0x5nz0rzzp	2s	oj
+テニスセンタープラザ向島	0x5o00rzyz	2s	oj
+テニスセンター 和歌山西浜校	0ufxq0whgt	2s	au
+テニスセンター大阪泉佐野校	0ux1x0wvif	2s	fg
+テニスゼロ和光	0xurh162tt	2s	c3
+テニスゼロ浦和	0y1b4166gf	2s	bm
+テニス・ソフトテニス・バドミントン用品専門店 ピジョン	0vfhq0xekx	2t	f9
+テニスゾーン戸坂	0uxi40qrtm	2s	pd
+テニステクニカルスクールウイッシュ	0ztq010h4c	2s	j4
+テニス・ディーヴォ	0tn1m0nf1g	2s	129
+TACテニスドーム	0vfca0xa2t	2s	eh
+南愛知テニスドーム	0vpf410734	2s	sg
+テニスドームかしわ台 junleo	0x55h15lz9	2r	111
+テニスナビ	0velc0x8i3	2s	eo
+NPOテニスネットワーク	0xkpa15zc2	2s	vh
+テニスのトリヤマ	0w64q0xslc	2t	12
+Toaテニスの杜(名張市民テニスコート)	0vccc0yj07	2s	5
+テニスの森	16f9117cd2	4b	164
+山形市西公園 テニスの森	133n717h05	2s	k1
+有明テニスの森	0xihq16eqz	31	v0
+有明テニスの森	0xish16ewf	31	v0
+テニスの森フォレスト	0v8ah0xfe6	2t	fp
+有明テニスの森公園	0xifg16ev6	3g	v0
+知覧テニスの森公園	0ofwa0mig8	3g	1fj
+有明テニスの森公園駐車場	0xii016etm	5k	v0
+テニスハウス	0w9m60xt5p	2t	18
+テニスハウスfun	0y8uc16djp	2s	ck
+テニスハウス ウイナー	0tm0p0rbf5	2t	qs
+テニスハウスウッディ	0vsrf0x8ee	2t	fl
+テニスハウス 巻馬	0y1vi13a82	1v	ks
+テニスハレ大宮	0y49b165ub	2s	bo
+テニス・バドショップ サポートアッシュ	0u2jt0rvva	2t	qg
+テニス・バドショップ プロシード	0v8cx0tiaj	2t	mo
+テニス&バドミントンショップオレンジ	18lf717t8h	2t	1be
+テニス&バドミントンスクール・ノア南町田校	0x8w015qo8	2s	v6
+テニス&バドミントンスクール ノア阿波座 大阪阿波座校	0vgmw0x6q3	2s	et
+テニス・バドミントンときわ町田店	0xb6y15ofn	2t	v6
+ベースボールときわ/テニスバドミントンときわ 立川店	0xnbl15ltf	2t	vb
+テニス・バレー併用コート	0vhx90vxrf	2s	30
+テニスバーグランドスラム	0vi7t0x82r	1k	ee
+ピッツァ&テニスバー フラット	0xn3i16czm	y	u6
+テニスパラダイス	0xn8q16gcv	2t	ub
+サントピア テニスパーク	0xrff161kz	2n	vc
+刈谷テニスパーク	0w54v10gsz	2s	r1
+箱根湖畔テニスパーク	0wobm14pp1	2s	119
+HAYASHIテニスパークさむかわ	0wy6y15jdk	2s	104
+テニスパークフェロウズ	0xeyz15r62	2s	v6
+テニスパーク宮原	0y5nb1618c	2s	bg
+Ken'sテニスパーク海浜幕張	0xjn316ytb	2s	99
+テニスパーク湘南	0wzjo15j9c	2s	104
+Jacテニスパーク炭山	0vzfc0xxsw	3g	1j
+rocheテニスパーク(玉野市民総合運動公園庭球場)クレーコート	0v0pb0ttdt	2s	n4
+テニスヒル仁川	0vnxu0wxih	2s	3j
+テニスピット	0w07r0xsng	2t	13
+ラケットショップ テニスピット	0w07p0xsng	2t	13
+大井テニスファミリー	0xzs915tfi	2s	bq
+Tennis Physio ー テニスフィジオ	0vd1m0xeu4	2s	dy
+羽田テニス&フィットネス	0xcbc16b81	2p	ue
+SAGAサンライズパーク	0sgeq0m23m	3g	1w	テニスフィールド
+庭球場	0sgk30m1z6	2s	1w	テニスフィールド
+テニスフェデレーション	0w4qr0zk2j	2s	6
+テニス&フットサル	0wsss14ikn	2s	1co
+堺市立人権ふれあいセンター テニス・フットサルコート	0v7tl0x5lq	2s	e6
+長良川テニスプラザ	0x3e80zxb5	2s	lx
+テニスプラザYAO	0vdc00xek6	2s	f9
+テニスプラザ尼崎	0vl6p0x2j0	2s	2v
+テニスプラザ戸塚	0x1lr15sil	2s	10o
+Let’s テニスプラザ西浜	0ugsu0whgj	2s	au
+T'sテニスプランニング	0xmub15col	2s	u3
+テニスプレイスピア	0vfsp0w7ys	2t	3c
+テニスプロショップ	0xkk316l4l	2t	uz
+テニスプロショップ Nawa	0wyn50zw6e	2t	lx
+テニスプロショップグランチャ	0yfji0yoq9	2t	11r
+テニスプロショップデュース	0zfpg0znyr	2t	zu
+テニスベア	0xktm168e3	2s	v2
+テニスボーイ	0w32b0xs9e	2t	15
+テニスポイント	0vf6o0wf2r	2t	3e
+テニス・ポイント	0vra00xdek	2t	fo
+テニスポート	0v3400xbj6	2t	ez
+テニスポート波崎	0xudv18jl3	2s	183
+藤波テニスミュージアム	112fn10pyw	51	zq
+テニスユニバース	0xjlr15vzw	2s	vh
+テニスラウンジ	0wb3510qjk	2s	sq
+テニスラウンジ	0widm106tq	2s	r7
+テニスラウンジ	0wl8u107gt	2s	rk
+テニスラウンジ T&i	0xfj816b35	2t	u8
+テニスラウンジ ウェルネススクエア新栄	0whvo109p3	50	r5
+テニスラウンジ グンゼスポーツつかしん	0vn1g0x1nw	2s	2v
+テニスラウンジ テニスラウンジ名西	0wklm105zp	2s	s8
+テニスラウンジ久居	0vgyp0za5a	2s	l
+テニスラウンジ亀山	0vw0k0zb8g	2s	1
+テニスラウンジ八尾	0varq0xhbn	2s	dy
+テニスラウンジ刈谷インドア	0w46510g02	2s	r1
+テニスラウンジ 名北	0wlpb109mp	2r	r8
+テニス・ラウンジ四日市	0w0tw0zl9b	2s	6
+テニスラウンジ大津	0w45j0y21v	2s	xh
+テニスラウンジ大津	1aqlx18f02	2s	4h
+テニスラウンジ宝塚	0vqr50ww1a	2s	2t
+テニスラウンジ小牧	0ws0k10aic	2s	rp
+テニスラウンジ岡崎駅前	0vzng10s57	2s	rr
+テニスラウンジ川西	0vx4z0x14n	2s	2w
+テニスラウンジ幸田	0vul710ten	2s	ru
+テニスラウンジ幸田	0vx1510s5y	2s	ru
+テニスラウンジ 新瀬戸駅前	0wmsy10lli	2s	s9
+テニスラウンジ東浦	0w1jn10dfz	2s	s2
+テニスラウンジ東海	0w3gl108z0	2s	s3
+テニスラウンジ東郷	0wbpk10jfb	2s	s4
+テニスラウンジ松原	0v9x40xaxq	2s	fa
+テニスラウンジ松阪	0v66q0zeq3	2s	j
+テニスラウンジ松阪インドア	0v74z0ze06	3u	j
+テニスラウンジ桑名	0w9400zrce	2r	k
+テニスラウンジ江南	0wu2v10569	2s	s6
+テニスラウンジ津	0vm8c0zetu	2s	l
+テニスラウンジ津南	0vh4k0zeat	4h	l
+テニスラウンジ港	0wdzg104jr	2s	rg
+テニスラウンジ糸満	0d5yj0gf4c	2s	xa
+テニスラウンジ菰野	0w5zz0zf95	2s	q
+テニスラウンジ西岐阜	0x0v50zt8c	2s	lx
+テニスラウンジ西春	0wp45105er	2s	r2
+テニスラウンジ豊明	0w9sa10f8s	2s	sn
+テニスラウンジ鈴鹿インドア	0vufl0zf57	2s	r
+テニスラウンジ鳴海	0wbdd10bjp	2s	rj
+テニスランド上尾	0y7qu162lq	2s	bt
+テニスランド上尾スクール 受付	0y7rn162mh	2s	bt
+テニスロッジ光	0x2dy14if3	23	l0
+共立テニスロッヂ	0x1d014ipg	21	l0
+カフェ&テニスロブ	0wi1u0x1xx	1a	y
+テニスワン	0xmr916dkr	2t	u6
+テニスワールド平野	0vb6o0xc2v	4h	ei
+テニスヴィラ馬込	0xek116893	37	ue
+京急テニスヴィレッジ	0x0d215x8r	2s	10q
+待望社テニス事業部	0xrba169ml	2s	uv
+古川テニス企画	0vqtf0wwgt	2s	2t
+アサヒ緑健久山テニス倶楽部	0t94y0mhsy	2s	123
+アーバン六甲テニス倶楽部	0vnni0wkub	2s	38
+ユニバー神戸テニス倶楽部	0vhfs0w9nm	2s	3c
+北軽井沢テニス倶楽部	0zaax13u57	2s	175
+山王テニス倶楽部	169641725q	2s	164
+布佐平和台テニス倶楽部	0xzo81743o	3g	9q
+松戸テニス倶楽部	0xvrw16rrp	2s	9v
+田園テニス倶楽部	0xf90165l9	2s	ue
+石神井テニス倶楽部	0xpn8160mt	2s	vc
+秋田山王テニス倶楽部	1695e1726t	2p	164
+立川テニス倶楽部	0xp1y15nse	2s	vb
+諸の木テニス倶楽部	0wbjr10g84	2s	sn
+かわべテニス公園	0ts740wlv5	2s	ay
+グリーンヒル テニス公園	0ws2s161o6	2s	11e
+大原テニス公園	0y23g164c8	2s	bl
+天沼テニス公園	0y3mf163vk	3g	bo
+有田川町立金屋テニス公園	0u3uy0womk	2s	b2
+金屋テニス公園	0u3sy0womp	3g	b2
+テニス兼バレーコート	0vyl20xog6	2s	1s
+桂川テニス兼フットサル場	0xgwh14za6	2s	kp
+テニス利用者専用駐車場	0vh7m11wzw	5k	1cv
+佐賀県 テニス協会	0sgg30m1zz	2s	1w
+佐賀県テニス協会	0si6t0m2kq	2s	1w
+呉市テニス協会	0ujmm0qxfg	2r	p0
+宮崎県テニス協会	0pi2u0oh0o	3g	i7
+札幌テニス協会	1ddqt19rrd	2s	6a
+東京都テニス協会	0xnuv1644i	3o	ur
+テニス受付	0xeon15csr	4b	116
+テニス名人	0xmek16hkv	2s	v0
+さいたま市大原テニス場	0y22q164bp	2s	bl
+なるちゃんコート(テニス場)	0uel90vbhj	2s	qd
+テニス場	0sybj0sy3j	2s	1eo
+テニス場	0t1p20m73p	2s	139
+テニス場	0uzg00scxk	2s	p6
+テニス場	0w8w610evo	2s	sn
+テニス場	0wdju0u72g	2s	n1
+テニス場	0wizx0u3x1	2s	n1
+テニス場	0x6n90xg86	2s	11i
+テニス場	0x7v40udx9	2r	1f8
+テニス場	0xd6c15k9i	2s	114
+テニス場	0xzht16ou8	2r	9z
+テニス場	129qj186g9	3u	144
+一宮市テニス場	0wulk0zz1j	2s	r0
+三木総合防災公園屋内テニス場	0vp1a0w9em	3g	2e
+中野市営テニス場	0zwy913egm	2s	197
+八尾市立小阪合テニス場	0vcfa0xgqa	2s	dy
+八尾市立志紀テニス場	0vaw30xgda	2n	dy
+内灘中学校テニス場	0zodw0zock	4b	zf
+千代テニス場	0x83l0ugo8	2s	1f8
+南栗橋近隣公園テニス場	0yj29168h8	2s	bv
+可児市役所今渡市民テニス場	0x2aw10iho	4c	ll
+可児市民テニス場	0x1as10irc	2s	ll
+向州テニス場	0vev00u3h2	2s	mx
+和歌山工業高等専門学校テニス場	0tncq0wj1p	2s	ay
+善通寺市営テニス場	0uhvk0tibh	2s	1di
+国立競技場東テニス場	0xlas169hj	2s	v3
+國學院大學テニス場	0xdpp15xbd	2s	10y
+城北テニス場	0w4tf13e38	2s	1db
+大高山総合公園テニス場	18igl17auq	2s	1c7
+奥町公園 テニス場	0wuxg0zy3v	2s	r0
+富士市施設利用振興公社富士総合運動公園 テニス場	0wkic141un	2s	1cj
+山田町民総合運動公園テニス場	15tcz1b2oe	2s	ns
+市営テニス場	0wt780wefw	2s	1n
+市営希望が丘テニス場	11dgv14bd6	2s	tr
+御宿町役場御宿台テニス場	0wk9a17lot	2s	9o
+志免町テニス場	0t4ei0miq4	2s	13v
+成田高等学校弓道場・テニス場	0xu7c17kc9	3u	9p
+新富町新田テニス場	0pvar0oizz	2s	i7
+東風平運動公園テニス場	0d6qs0gj9a	2s	wk
+横根テニス場	0xk9213vr0	2s	l7
+津田総合公園テニス場	0umzb0uiap	2s	1dd
+獨協テニス場	0zaxl16hiz	2s	vr
+甘泉園公園テニス場	0xoc716995	2s	um
+直弥公園テニス場	0xlvt17ek7	2r	91
+県営テニス場	0yef60yor7	2r	11r
+砂川市営テニス場	1ebf41ayib	2s	7o
+福井運動公園 テニス場	0yefc0yopf	2s	11r
+福部町テニス場	0xbiz0um4j	2s	1f8
+笹川テニス場	0w0i70zij6	31	6
+羽生市中央公園 テニス場	0yo4p15wqz	3g	d3
+荒神山公園テニス場	0wo1f0yq6b	2s	xj
+藤枝市民グラウンド テニス場	0vuyv132um	2s	1d5
+豊海テニス場	0xjs816dm3	2s	u0
+越前市テニス場	0y2pj0ymos	2s	11u
+金沢公園テニス場	0x7wg0uajx	2s	1f8
+長尾総合公園テニス場	0ujks0ueer	2s	1dd
+長岡市営希望が丘テニス場	11di014bdt	2s	tr
+長岡市東山テニス場	11brr14hns	2s	tr
+鳥取市千代テニス場	0x83h0ugo7	2s	1f8
+鳴門市桑島テニス場	0uelc0vbhj	2s	qd
+鶴ヶ島市市民テニス場	0y4ml15jps	2s	de
+鹿沼公園テニス場	0xd6e15k9j	2s	114
+テニス場(上り)	0hzjl0kb32	31	1fs
+テニス場(下り)	0hzjq0kb3a	31	1fs
+テニス場公園	0rurs0rqih	3g	1e0
+テニス場前	0ri760lj7n	31	18y
+テニス場北駐車場P6	0uccp0oijt	5k	jf
+テニス場南駐車場P5	0uc870oioh	5k	jf
+テニス壁打ち	0xdzi16bb4	2s	ue
+テニス壁打ちコート	0vgmt0ttpp	2s	mv
+テニス壁打ち場	0xlyv15uf9	2s	vh
+テニス壁打ち場/新見沼大橋スポーツ広場	0y1jt167zo	3g	bm
+テニス壁打ち練習エリア	0w0wr10rt8	2s	rr
+テニス壁打ち練習場	0xsml162wz	2s	vc
+テニス専門店テニストピア	0v4lr0x3p7	2t	fw
+テニス工房すずや	0xc1d15yp6	2t	10w
+あさかテニス工房ラナルータ	0xvjl160b1	2t	cl
+テニス工房ラヴ・フォーティー	0xd9q15we5	2t	10y
+テニス工房山下	0scf80oy2z	2t	dk
+神奈中テニス平塚	0wus415hdt	2p	10e
+中島テニス広場	0w06913fo4	2s	1dc
+横砂テニス広場	0w8e213nna	2s	1da
+長与町役場町営テニス広場	0rjfo0l5p5	4c	18z
+筑波大学硬式テニス愛好会フォレスト	0yjnr172xt	3t	17b
+東テニス整骨院	0xasm162mx	4f	10p
+テニス有田	0t20a0m5dk	2s	13a
+みのわテニス村	0zvvu11cp2	2s	j0
+みのわテニス村 グリーンハウス レストラン魚清	0zupo11dfb	1o	j0
+テニス民宿高原荘	0xpvc14aoq	1x	l6
+Aoi テニス泉ゆめが丘	1arzg18h6r	2r	4h
+テニス無料壁打ちコート	0t13u0m4dp	2s	13a
+テニス用倉庫	0x11i16ooj	4b	9s
+テニス用品専門店セルフィッシュ	0vjhr0wxll	2s	3j
+横浜山手テニス発祥記念館	0x2yr1642o	51	10i
+吉田記念テニス研修センター	0y2nw16t5s	2n	9w
+博多の森 テニス競技場	0t4mb0mf3d	2r	138
+テニス練習コート	0wb7f0ufro	2s	n9
+水郷テニス練習所	0xtr716kyf	2s	vf
+フットサ&テニス蹴ル打ツ那須	10mai16w43	2s	w7
+トウテック テニス部	0xqqk167tn	4a	uv
+亜細亜大学テニス部	0xq0015asf	3t	tw
+埼玉県立浦和高校テニス部	0y1sm166em	2s	bm
+東京学芸大学硬式テニス部	0xnjv15siv	3t	ui
+立教大学体育会テニス部	0xpjk168k9	3t	vi
+京都大学硬式テニス部box	0w71n0xt2o	2s	18
+硬式テニス部 テニスコート	0z1nd15ww8	2s	vp
+日本大学テニス部合宿所	0xpr115mkk	3u	vb
+テニス部部室	0tf290wzj1	4b	b7
+テニス部部室	0tsbo0whmh	3u	ay
+野球部・テニス部 部室棟	15fh8181er	4b	15z
+出水市総合運動公園サッカー、テニス、野球場	0pwlz0m6em	3g	1fg
+せせらぎの並木 テニテオ	0x2dw0zx4p	3g	lx
+てにてリハビリデイサービス城南店	0vsse0xhgd	3c	fv
+テ ニナス	0x4gm163be	1b	10i
+テニメントハウスB棟	13uw118ybf	4b	hf
+テニメントハウスN棟	13uwq18yaq	4b	hf
+テニメントハウスT棟	13uwq18ybl	4b	hf
+テニメントハウス久保	0wuxk16nvt	37	9e
+恵比寿宮崎料理 てにゃわん	0xjcz168np	7	v2
+天仁屋崎	0e2sv0hgwm	4q	x2	てにやざき
+九州焼肉 てにをは 赤坂店	0xl8n16atc	o	v3
+テニンガー(モーガー)	0dq1s0glcj	46	xc
+テニー	0vc470xc5c	3k	ei
+テニー	0we1j0yqhb	2u	xm
+テヌキフード	0yx6515j8q	17	16l
+てぬきや	0xk1716c7k	w	v3
+てぬき庵	0vb3b0xlbf	1o	gh
+てぬぐいCHILL	0v9c40xhh3	2w	fc
+てぬぐい ふじ屋	0xof316fk8	4a	u7
+てぬぐい屋	0vjgx121c3	55	1cv
+てぬぐい工房 らっぷ	0x2pq0tmm8	28	1es
+てぬぐい茶屋大多喜城店	0wrhd17dg0	1b	9h
+てぬぐい風呂敷 唐草	0zuh71676d	4a	vw
+テヌート	0wqga151k7	1a	105
+テネ	0vb0r0x6yx	2t	ec
+テネシー	0ua1w0t9hz	1o	1ds
+テネシー	0wvvz16lod	1b	9e
+喫茶 テネシー	0wqu01662r	1b	110
+音楽村テネシーヴィレッジ	0wmkn16ogc	3i	9j
+カフェ テネメント	0xiwq16a1r	1a	v3
+テネメントマルフク	0yf6m15u86	37	dd
+テネリージ向ヶ丘	0v6h30x6a6	37	e9
+TENERITA テネリータ	0t4nr0mbzu	55	138
+テネリータ 松坂屋	0wi5o108mp	4a	r5
+テネレの木	0y6bf16tk1	1a	17q
+ベルデ テネロ	0unb00vlk4	1d	2o
+寺ノ浦石器時代住居跡	0z28y13ett	3m	1a8	てのうらせっきじだいじゅうきょあと
+てのう歯科医院	0x1nl160av	4n	10k
+ナポリピッツア テノコッタ	0xib215vbm	5j	108
+手ノ子郵便局	12m1016sqr	5d	kl	てのこ ゆうびんきょく
+てのごい家	0sz630mks3	28	12m
+てのごい屋	0xh3915xpf	1k	108
+てのし	0w5sl0xrku	4a	11
+てのしま	0xl6l16a0a	7	v3
+てのじ	1696z1742y	7	164
+天上山公園	0x89l148ug	3g	ky	てのじょうさんこうえん
+てのたの tenotano	0ubst0po0a	1o	jh
+テノックス 東京機材センター	0xtwy1710m	47	a6
+テノナル工藝百職	0w6u00xt7a	28	18
+テノヒシ崎	0hfd70k1d8	4q	1g4	てのひしざき
+テノヒシ崎	0hfd70k1d8	4q	1g4
+てのひら	0vkqi12395	1k	1cv
+てのひら	0vt1z0vg6u	50	2r
+てのひら	0vvna139az	w	1d0
+てのひら	1182813rrz	7	th
+イタリアンラーメン テノヒラ	0xd1f164a1	n	107
+てのひらキッチン	0qz4l0p0hb	3c	ia
+てのひらストア・otete(おてて)	0xnp915t6n	5i	ui
+てのひら保育園	0xvkj16db0	49	vj
+てのひら助産院	0dqb30glcp	3l	xc
+てのひら 季節と酒	1ddqm19w3s	1j	6h
+てのひら整骨院	0x66016yfi	4f	9m
+てのひら日本橋	0xm4o16dr1	50	u0
+てのひら鍼灸院	0wu9p15gkl	4f	10e
+てのひら鍼灸院・整骨院	1d9171a7pm	50	4n
+てのひら餃子らくゆ大山支店	0xr7c1686y	13	uv
+てのひら館	0y01e1367y	7	19s
+てのべたかだや	0v5f70xy7t	4a	gp
+てのべたかだや北浜茶寮	0vhna0x8hb	1c	eb
+手野町南	0yhlg17dpj	31	17k	てのまちみなみ
+テノミカ・ロイジーニ	0vi0z0x8os	55	ee
+てのや商店	0trta0mvcj	1v	13n
+手音(てのん)	0t2b10mcox	1a	137
+てのんでファーム	0oqsu0mhzs	3d	1gd
+ての字	0xmec16d2s	7	u6
+ての字	0xne615r5e	5i	u9
+肉そば てノ字	135hm18q8q	0	h7
+整体室 ての字や	0y33l178xy	4f	18g
+ての字 丸井国分寺店	0xnf415r34	7	u9
+ての字仙台店	135e218qez	7	h7
+ての字 北千住マルイ店	0xrcf16g5d	l	vj
+ての字寿司	1ao0a18dlr	3	4h
+ての字屋	0w4td16ki9	7	ai
+ての字屋	0zmnv13v0t	1s	172
+ての字 本丸	0xkll16c25	7	v3
+テノ森	0tiyh0mfya	2g	13e
+テノ森	0tl0u0mfjw	28	13e
+てはらクリニック	0w7bv0yabe	2h	xn
+酒のテ ハ ートヨシタ 荒牧店	0z74714ugk	5i	16g
+大沼テ ハ ート米沢店	12e49173vj	4w	ke
+名古屋金城ふ頭アリーナ	0w970103y2	2r	rg	テバオーシャンアリーナ
+武田テバオーシャンアリーナ	0w96i103xv	4b	rg
+テバカラ	0vhsy0xa67	7	ew
+てばから亭	0vgsj0wig7	o	37
+韓国料理 テバギ屋	0x08u0yd00	14	xy
+テバクチキン	0wha21090y	u	r5
+韓国焼肉・テバクチキン ウルトラソウル	0vi5c0x870	o	ee
+韓国焼肉・テバクチキン ウルトラソウル	0viid0x8cj	o	ee
+ダイニングバー テバクマ	1dhua19qt2	1o	6b
+テバク家	0xpp81697f	14	vi
+てばさき亭	0r2dc0meo9	1o	y0
+てばさき屋 藏	0t8a20myr3	1p	13w
+てばさき王子名古屋本店	0wgvt10guq	7	rb
+てばさき王子藤が丘店	0wjah10hbn	1k	rb
+テバサコン	0v5he0tg94	5j	mo
+出羽島簡易郵便局	0t87h0ux0a	5d	q4	てばじまかんいゆうびんきょく
+テバスタ	0t4u30mb0v	5e	138
+テバスタ 一宮店	0wsso100h0	1k	r0
+テバスタ熊本店	0rfrx0my5n	u	yp
+テバスタ錦店	0wik0108h8	u	r5
+テバス 奈良店	0vgxt0xx4q	1k	gb
+テバス 東生駒店	0vhlz0xo36	7	gt
+テバス 西大寺店	0vhtd0xtv0	7	gb
+テバス高の原店	0vk1t0xuce	1k	gb
+てばぞう	0vktc0zdzx	1k	l
+テバちゃん	0pebd0oc06	5i	i7
+てばてば橿原店	0v4tk0xuyh	7	gq
+てばてば 西大寺店	0vin20xtmp	u	gb
+てばとり	0uula0qpe7	u	p7
+立呑み てばびぃ	0xlcx16fg4	1j	v0
+てばや	0tpv10n2rf	7	127
+手羽先 てばや	0ziw70zomp	1k	zu
+テバーランド	1dafr19yha	1k	6g
+炭火やきとり てば介	0tadg0me3y	p	13b
+てば先太郎 中店	0w2u60zm6c	1k	6
+てば先太郎 中店	0w2w70zmgo	1k	6
+てば先太郎 中店	0w3pp0zmej	1k	6
+てば吉	0vg6k0x7u3	1o	eb
+てば咲 けいすけ	0t49z0mbr0	7	138
+てば壱上飯野店	0ztoh10yxg	1k	iv
+てば壱婦中店	0zq1w10tug	5j	iv
+てば壱高岡内免店	0zwzc10gdp	7	j4
+てば壱高岡戸出店	0zqig10dyf	u	j4
+テバ製薬	0ylg5111ar	3d	ml
+テパエ鶴ヶ島定期巡回サービス	0y4za15l74	2h	de
+テパエ 鶴ヶ島訪問介護事業所	0y55e15m62	3c	de
+テパス	0wji71074x	50	rk
+てひにか	0rxua0me2d	1b	12k
+琉球酒場 てびち屋本舗松山店	0dbt80ggju	1j	xe
+てびねり	0zoyg12zhs	7	1at
+テビラ薬局 本店	0ugxt0wjtv	54	au
+キビヤベーカリー てびろ工房	0wv2315tdb	m	11f
+てぴあん整体院	0xnqz15z5l	4f	uy
+テピカル美容室	11h7m16oyz	50	147
+テ ピッチン ティーアンドコーヒー	0t3v30ma7q	1b	136
+テピート	0xkn3165qx	1o	tz
+テフ	0vi1l0x71q	50	es
+テフ	0xkfv16cbv	28	v3
+テファニー	10h1e17pep	1o	14v
+テフコ青森	1875y17v3z	4b	1br
+てふちん亭	10pkh17b0v	7	155
+Kimono てふてふ	0yxbc16g48	28	vu
+てふてふ	0t3r50m8sw	5e	136
+てふてふ	0w5no0xt2f	1o	19
+てふてふ	0wmfe10696	1b	rk
+てふてふ	0xll5167ko	1p	v2
+てふてふ	0zkqc0zqht	1a	zu
+てふてふ	11aa21089b	28	zs
+オーベルジュ てふてふ	1ee2r1cegn	1v	82
+オーベルジュ てふてふ	1eem51ccij	1v	82
+カフェ てふてふ	0rm9u0n18v	1a	y7
+ビューティーサロン てふてふ	0x67z15xul	50	10j
+麺屋 てふてふ	0vq19132ci	n	1cl
+てふてふスナック	0rb3s0l69s	1l	190
+蝶々堂(てふてふどう)呉服の丸藤	0x2vj0zoz0	55	m2
+てふてふネイル	11jfo14juq	50	tq
+てふてふ美容室	0pjwl0oeqd	50	i7
+てふてふ金沢	0zhvx0zp8i	1a	zu
+てふてふ鉄板焼	0rel30m857	q	18p
+テフレ	135i818w6m	3d	h4
+テフレShanti	0utq30qm22	50	pe
+テフン’sキッチン	0rxsw0mdtk	1k	12k
+てぶくろ	1d3701a926	4a	5w
+テブレゴ国分寺マルイ校	0xne715r41	3i	u9
+テプコーユ	0xj2i16bdn	4a	v3
+テプコ豊洲ビル	0xjgp16f2o	2n	v0
+梓川テプコ館跡	0ykq411z81	47	1ab
+テプコ 鬼怒川ランド	102g31696t	57	vw
+てへどらんて	1647119bvq	4f	o0
+てべ沼	0yhp015iow	46	cv
+てぼ	0t40r0mass	7	136
+てぼっこ	157lo176me	5j	162
+手掘神社	0s9360m8ni	40	130	てぼりじんじゃ
+てぼ屋・広島風お好み焼	0tw6i0o57q	h	je
+てぼ屋西宇部店	0u09g0o1tl	7	je
+韓国酒場野毛テポチ	0x425162ky	1j	10i
+てまえの一歩	0xrbw16fzm	1k	vj
+TemaeMiso(テマエミソ)	0vitp0x907	7	ee
+てまえみそ	0vjxn12044	7	1cv
+てまえみそ	10k4x18rwy	1k	13y
+てまきや	0wdun10ewn	5i	rc
+てまくら	0vluk0vv7b	1k	2l
+TEMAJI	0vi4r11ua1	5j	1cv	てま～じ
+テマド ホテル 比田勝	0vevv0kali	1v	18n
+てまひま	1df5f19qrt	1k	6a
+ギャラリー てまひま	0vhkp0xpq8	4b	gb
+テマヒマ	0vty20xgoc	1a	fv
+てまひまうつわ	0vz030ygay	1a	xq
+てまひまうつわ	0w7gm0yg87	1a	xo
+てまひまの店 お天道様とお母さんの味	0xfyw10t4i	1p	m9
+てまひまや	0t4iv0ma5i	1o	136
+てまひまや	0uuh60qpdw	1k	p7
+てまひま不動産	0xnof160ct	3d	ur
+てまひま不動産西荻窪店	0xnof160cs	3d	ur
+てまひま ~美濃白川お母さんの味~	0xe1m10t8c	1o	m9
+てまひま酒場みよし	0xn6v16hxa	1j	v0
+てまへみそ	0uolx0u397	1o	1dt
+てまめや	0xk8q1773q	1a	9f
+てまり	0q6jx0n2e9	7	y2
+てまり	0sbd30optc	1f	ds
+てまり	0t2cm0szfa	1k	1eo
+てまり	0tngm0n0cc	1j	127
+てまり	0u2ij0wjkr	3z	b6
+てまり	0ua2j0whl0	7	b5
+てまり	0uqh50vxj3	7	32
+てまり	0vdud0wax3	7	39
+てまり	0vfgn0xdm1	1j	f9
+てまり	0vg4d14lru	7	1cb
+てまり	0vjaq0wmen	5e	3b
+てまり	0vjxv0xbev	1o	ej
+てまり	0vkh20x7zt	7	ep
+てまり	0vt100wnsz	5e	3j
+てまり	0vvg510o6o	1j	sj
+てまり	0w4uh10gfq	7	r1
+てまり	0wbxb14i54	5i	1cy
+てまり	0wf9x0yi72	7	xv
+てまり	0wp6l15297	1k	105
+てまり	0ws40107l3	1j	rp
+てまり	0x3v4162p9	5e	10i
+てまり	0x5rz17jvo	1k	a8
+てまり	0x7nw0ui3w	5e	1f8
+てまり	0x9fx1278g	1k	1b0
+てまり	0xbm3163rp	7	10p
+てまり	0xcny15t2j	1a	10y
+てまり	0xdq1164vd	7	107
+てまり	0xjwn1402u	7	l9
+てまり	0xsrf16jg8	7	vf
+てまり	0xt5t17jyx	1k	9k
+てまり	0xxis16py8	4a	9v
+てまり	0xxjm16py5	7	9v
+てまり	0y28a12hcv	7	19g
+てまり	0yet8166pq	3c	bv
+てまり	0yo5p15uvv	7	d3
+てまり	0zrzh10wbg	1k	iv
+てまり	11caw14dro	1k	tr
+てまり	11o39148d0	1o	tr
+てまり	11ok3148dx	5j	tr
+てまり	11oyd1489b	1o	tr
+てまり	13qcq1952u	50	hy
+てん・てまり	0rfzq0myj0	7	yp
+もんじゃ てまり	0xkoo16eh0	h	u0
+セルフうどん てまり	0v6e20tayh	1	mo
+民芸喫茶 てまり	0uvyi0satq	1b	p6
+てまりか菓子店	0xz4o155fm	1h	db
+てまりグループ研修センター	0zic00zlgt	2y	zu
+てまりのおうち	0xnsu15ykw	2c	uy
+てまりの湯	11ux214cgn	4s	tk
+てまりの華おむかいさん| ライズリング	1dizz1a59r	3o	6w
+てまりバス	0yo2812f1b	3b	1ab
+てまりファッション&美容室	0z5cx17zyi	50	17c
+てまりや	0xiw115c3b	7	u3
+てまりやうどん店	0xdrs166kk	1	ue
+てまり下牧薬局	0z6dr0z7ed	54	zi
+てまり下牧薬局	0z6k20z8hp	54	zi
+てまり保育園	0v3q90ssmj	49	po
+てまり保育園	0xqes16tm5	49	a6
+テマリ保育園	0xqqq15n1c	49	ut
+てまり公園	1de9z19vmp	3g	6h
+てまり南部薬局	0z1zj0z6im	54	zi
+てまり古府薬局	0zic10zlge	54	zu
+てまり和風味処	15mz61822o	18	165
+てまり堂	0rxv20me6d	5i	12k
+てまり家庭料理	0xkv116cfl	7	v3
+てまり寿司	0x4ab161hp	3	10v
+てまり屋	0xpo216dpz	38	ve
+てまり山代薬局	0yxgl0z2bk	54	zg
+てまり弁当	0yxga15zug	l	vp
+てまり新田薬局	0zfu10zipf	54	zn
+てまり本店	0vq3g1173t	1o	sm
+てまり涌波薬局	0zfqt0zrit	54	zu
+テマリ第二保育園	0xqp615kgo	49	ux
+てまり薬局	0z9hb0za3l	54	zr
+てまり辰口薬局	0z8ba0zfbs	54	zr
+てまり遊園	0voex0x7up	3g	e0
+てまり野々市薬局	0zfjj0zkx2	54	zt
+てまり食品	11lcm14iec	3	tq
+てまり食堂	0xr2815f5w	8	v9
+てまり食堂	1dpkv1903m	8	5i
+てまり鳴和薬局	0zjvt0zqm6	54	zu
+てまーじ	0vi4o11ua6	7	1cv
+てま里	0wy0h0smva	1s	1ev
+ちっちゃいごちそう てみあげ	0wfox10sjp	7	sq
+テミカフェ ふじみ野店	0xzjo15trh	1a	bq
+テミスビル	0xnqc15z9l	37	uy
+テミス像	0w6fn0xrll	3e	12
+テミス像	0xkz916c4x	3m	v3
+岡山テミス法律事務所	0vg590tuip	3d	mv
+手水舎	0w4ry0xrgk	3m	11	てみずや
+手水舎	0x5qn14a24	3m	kw	てみずや
+穂高神社 てみずや	0z0pn12byr	3o	19q
+テムコジャパン	0xm5l164rm	47	ur
+テムザック 中央研究所	0w7xy0xqy2	4h	10
+テムジン	0t3fz0m70e	3d	13a
+テムジン	0vinn0x7kg	12	ee
+ビューティーサロン テムジン	134tq18qvu	50	h7
+餃子のテムジン	0t3900makq	13	136
+餃子のテムジン	0t3g10m70f	13	13a
+餃子のテムジン	0t3tq0maby	5j	136
+餃子のテムジン	0t4or0mc09	13	138
+博多餃子テムジン Esola池袋店	0xpph168sw	13	vi
+テムジンJr博多シティ	0t4kk0mc0r	12	138
+テムジンの餃子大名店	0t4di0ma32	13	136
+テムジンの餃子親不孝通店	0t4pz0ma1p	13	136
+ジンギスカン テムジン 七重浜店	1arp818cnd	r	4o
+テムジン亭湯川店	1aomg18jqx	7	4h
+テムジン六本松	0t3on0m8r7	12	136
+テムジン 渡辺通店	0t40f0maxg	13	136
+テムジン 薬院店	0t3tw0mac1	13	136
+テムジン 親不孝通店	0t4q90ma4c	13	136
+テムスト	0wvg10zjkn	3t	lr
+てむすび-temusubi	0xo9916g71	1a	ub
+カフェバー テムズ	133dk18ro8	1a	h6
+テムズ	0vgk30xfwg	4a	f9
+テムズ	1dfon19qie	2t	6a
+テムズ・ガレージ	0xpcc164hc	59	u1
+テムズ・ガレージ	0y89v15lk2	59	c4
+テムズ中日	0w9gy10qpr	3d	sq
+テムセックエンジニアリング	0xsdp16bdz	2y	u5
+テムテック	0tnre0n2ax	2y	127
+テムデサック	0sigg0lust	1a	24
+テムファー	0yvl516lqc	4a	187
+テム・ホーム	0v9nx0xhj3	3d	fc
+テムポ化学	0xqel16mjf	28	uz
+テム・リアルター	0wfhg13zj7	3d	1cj
+テメェコーヒー	0xmrd16eip	1b	u0
+テモ	0qybf0p18h	55	ia
+加茂テモテ・ルーテル幼稚園	11u8k14uut	49	t1
+堺聖テモテ教会	0v6qf0x49x	4e	e9
+徳島聖テモテ教会	0u63z0v5bs	40	pz
+日本聖公会堺聖テモテ教会	0v6r60x49n	40	e9
+日本聖公会徳島聖テモテ教会	0u64b0v5bo	40	pz
+東京聖テモテ教会	0xowb16cm7	40	ul
+聖テモテ館	0vcrv0x99s	3t	ex
+テモナス黒丸サービスエリア	0wbe50ypfr	2m	xm
+てもみ	0wyes155z5	50	118
+てもみ コリトル	0via011wve	50	1cv
+てもみコンシェル 大垣店	0wy330zmb0	50	lr
+てもみサロン ペパームーン	0x8qt161hc	50	10p
+テモミジョーズ	0x79b0ui1y	50	1f8
+テモミジョーズわこう 福原店	0x39x0slgp	50	1f6
+テモミジョーズ 出雲店	0wxwu0rav8	4f	od
+テモミジョーズ 宇治・木幡店	0vzyx0xv57	50	1j
+テモミジョーズ 湖山店	0x9080ufia	50	1f8
+テモミジョーズ 米子本店	0x4550skyh	50	1f6
+テモミ・ジョーズ 米子西店	0x15f0sjt9	50	1f6
+テモミジョーズ 鳥取駅南店	0x7990ui20	50	1f8
+にこにこ てもみステーション	0xkh8171r0	50	9a
+てもみ フォレスト	0wf1e107ud	50	rh
+てもみや	0vqlg0wwio	50	2t
+てもみや	0vx3e0xvec	4f	1j
+てもみや	0x2wh0zvz5	50	lx
+てもみや	0xq9m16bv9	50	vi
+てもみや	0yfhr0yu2s	50	11r
+てもみや10	0yfu40yt8a	50	11r
+テモミヤアミュ表町店	0vfcb0tuus	50	mv
+てもみやてん Yプラザ新保店	0yh800ytsx	50	11r
+てもみやてん 上北野店	0yfhw0yu2k	50	11r
+テモミヤホンポwithマッハ脱毛 ハピータウン岡北店	0vgoa0tuqu	50	mv
+てもみや匠	0vmwv11zmr	50	1cv
+全身もみほぐし てもみや本舗 8号鯖江店	0y6pb0yphm	50	11x
+てもみや米松店	0yfs70yt86	50	11r
+てもみライフ	0w5p60xr1f	50	12
+福よし てもみらーめん ビバホームフードコート	0yv0615tg1	n	176
+てもみラーメン麺楽	14ecw1a97m	n	ht
+てもみリラクゼーション+Circle	0wkj20qsn9	50	of
+てもみん	0t4i20mbx3	50	138
+てもみん	0t4oe0macr	50	136
+てもみん	0trkg0nbn7	50	128
+てもみん	0vhig0x9f9	50	eb
+てもみん	0vldf0xf2t	50	ft
+てもみん	0w6460xswv	50	12
+てもみん	0x0vd15zyy	50	10q
+てもみん	0xbap15ogk	50	v6
+てもみん	0xc0o15yr5	50	10w
+てもみん	0xdnz164ug	50	107
+てもみん	0xh8a16aey	50	u8
+てもみん	0xj9x168v0	50	v2
+てもみん	0xjt815w0d	50	vh
+てもみん	0xk4o168cg	50	v2
+てもみん	0xkgu16829	50	v2
+てもみん	0xl2616d2h	50	u0
+てもみん	0xlzc16dcv	50	u6
+てもみん	0xmqa16dhf	50	u6
+てもみん	0xn8s15m0x	50	vb
+てもみん	0xn9h16chg	50	u6
+てもみん	0xno015yuz	50	uy
+てもみん	0xod916dw2	50	u7
+てもみん	0xpny16o2s	4f	9n
+てもみん	0xpsu1698g	50	vi
+てもみん	0xtgy169p0	50	u5
+てもみん	0y2dn16reo	50	9w
+てもみん	0y2gh16363	50	bi
+てもみん	0y8sb16cbt	50	ck
+てもみん	12efq14ubc	50	t7
+てもみん	139ur18rac	50	h5
+てもみん	169fj17551	4f	164
+てもみん	1ao7o18m5s	50	4h
+てもみん	1df0h19rm9	50	6a
+てもみん	1exjn1bx7u	50	65
+てもみん 098 久茂地店	0dbka0ggwu	50	xe
+てもみん098 那覇空港店	0davn0gebr	50	xe
+てもみんJR旭川駅店	1exka1bx6j	50	65
+てもみん JR札幌駅北口店	1dg0y19rf4	50	6b
+てもみん JR橋本駅店	0xfbx15gn7	50	116
+てもみん イオンモール福岡店	0t54m0mgp8	50	13k
+てもみんイクスピアリ店	0xici16mgk	50	a0
+てもみん オリナスモール錦糸町店	0xnh316gzr	50	ub
+てもみん オーロラモールジュンヌ店	0xgja17442	50	96
+てもみん グランデュオ蒲田	0xct6169au	50	ue
+てもみんサンリブシティ小倉店	0tnt20ndon	4f	129
+てもみんスイート	0xn7p15m2b	50	vb
+てもみんスイート 東武柏駅店	0xzwh16sxy	50	9w
+てもみんそごう千葉店	0xgla173y4	50	96
+てもみんネスト新宿	0xmjd1689h	4f	um
+てもみんプラーレ松戸店	0xtvr16nod	4f	9v
+てもみんららぽーと新三郷店	0xzry16ktr	50	bs
+てもみんルミネ荻窪店	0xns0161vb	4f	ur
+てもみん 三宮センタープラザ店	0vhmk0wk92	50	36
+てもみん 三鷹駅南口店	0xnfu15xbu	50	ty
+てもみん 京都四条烏丸店	0w5t30xs7f	50	12
+てもみん仙台ロフト店	134yj18r56	50	h7
+てもみん仙台定禅寺通店	135dw18qcu	50	h7
+てもみん 代々木駅前店	0xm4w1685z	50	v2
+てもみん保土ヶ谷駅店	0x3vl160bd	4f	10j
+てもみん 博多駅前店	0t4q90mbw9	50	138
+てもみん 吉祥寺駅前店	0xnp815yrv	4f	uy
+てもみん 名古屋エスカ店	0wik0106fh	4f	r7
+てもみん 四谷三丁目店	0xmip169n9	50	um
+てもみん 大丸札幌店	1dfww19rbz	50	6a
+てもみん大丸梅田店	0vien0x7pj	4f	ee
+てもみん 大塚駅南口店	0xpsc16a9f	4f	vi
+てもみん 大阪本店	0vged0x83p	50	eb
+てもみん 天文館電車通り店	0oudn0mmhh	50	1gd
+てもみん 宮古空港店	0a8ru0bcqq	50	wy
+てもみん川口駅店	0xvad169fc	4f	cb
+てもみん巣鴨駅前店	0xpxw16b2v	50	vi
+てもみん 広尾店	0xjlk169qr	50	v2
+てもみん 広島駅店	0uv0g0qqlu	50	p9
+てもみん心斎橋筋本町店	0vgta0x83h	4f	eb
+てもみん志木トスカ店	0xwyq15yid	50	cf
+てもみん 成増店	0xtg3162p7	50	uv
+てもみん 新宿パークタワー店	0xmap167cz	4f	um
+てもみん 新宿三丁目店	0xmoa168k1	4f	um
+てもみん 新富町駅店	0xl4216e38	50	u0
+てもみん 新橋駅前店	0xksl16cfz	50	v3
+てもみん 新百合ヶ丘駅北口店	0xg3z15t38	50	10d
+てもみん 日本橋室町店	0xmlj16dnh	50	u0
+てもみん 札幌Parco店	1df6k19rod	50	6a
+てもみん 札幌地下街ポールタウン店	1df2b19rm3	50	6a
+てもみん札幌大通公園店	1dfb319rgj	4f	6a
+てもみん 札幌本店	1dfrw19rju	50	6a
+てもみん 東急スクエア	0xdtf164xz	50	107
+てもみん 東急溝の口駅店	0xfoz1615e	50	10c
+てもみん松坂屋名古屋店	0wi5r108mi	50	r5
+てもみん武蔵小杉駅前店	0xdo9164ud	50	107
+てもみん 水道橋西口店	0xnfh16c58	50	u6
+てもみん 汐留シティセンター店	0xkpm16cr1	50	v3
+てもみん池袋東口店	0xpj016904	50	vi
+てもみん浅草雷門店	0xoa716f6y	4f	u7
+てもみん浦和コルソ店	0xzn0164nj	4f	bl
+てもみん 淡路町駅前店	0xn4516de5	50	u6
+てもみん 渋谷マークシティ店	0xk64167x6	50	v2
+てもみん 熊本駅店	0retn0mwun	50	yt
+てもみん田町駅前西口店	0xjbv16bna	4f	v3
+てもみん甲府エクラン店	0xkt613su1	50	l7
+てもみん盛岡駅ビルフェザン店	1689l19auv	50	o0
+てもみん 神戸元町店	0vhft0wk4l	50	36
+てもみん 神田神保町店	0xn9j16chf	50	u6
+てもみん神田駅前店	0xmq116dha	50	u6
+てもみん 立場駅前店	0x1dn15sti	50	10o
+てもみん 第4ビル店	0vi7b0x7m2	50	ee
+てもみん羽田空港第2旅客ターミナルビル店	0xc0l16et3	4f	ue
+てもみん自由が丘駅南口店	0xg90165q6	50	v7
+てもみん草加ヴァリエ店	0xx7o16g3h	50	d4
+てもみん蒲田駅東口店	0xcnv169c3	4f	ue
+てもみん表参道店	0xkqo1692h	50	v3
+てもみん 赤坂見附店	0xlmk16asd	50	v3
+てもみん 赤坂通店	0xlcg16az2	4f	v3
+てもみん 那覇国際通り店	0dbi50ggqy	50	xe
+てもみん 都営五反田駅店	0xhqu169x2	50	u8
+てもみん関内駅前店	0x3rn16324	4f	10i
+てもみん 飯田橋駅前店	0xnjd16bnf	50	u6
+てもみん鹿児島天文館本通店	0oudo0mmeq	4f	1gd
+てもみん 麹町大通り店	0xm6j16b6s	50	u6
+てもみん麻布十番店	0xk0g16asw	50	v3
+てもみーる	0wal00ycei	50	xw
+てもみー呉店	0uj7u0qxkn	50	p0
+てもみ処 安らぎの森	0z2no14uxi	4f	16g
+てもみ堂キャロル上峰店	0skxl0mbwi	2j	1u
+てもみ大垣店	0wx440zmzi	2h	lr
+てもみ家らくだ	0w5800y7qu	50	xt
+てもみ家自治医科大学店	0z53c16k4n	50	vo
+てもみ屋さん(旧さくら鍼灸整骨院)	0t4gj0meoc	4f	138
+てもみ庵	0x54n15hl6	50	100
+てもみ庵	0xloi16695	50	v2
+てもみ庵湘南	0wyuu15ouf	50	11d
+てもみ整体	0v4hp0xto5	4f	gq
+てもみ整体	0xtdi169rh	4f	u5
+てもみ整体 ふらわー	0xdk815jz5	4f	114
+てもみ 相模原店	0xblu15muu	50	115
+てもみ総本店	0vwo40xqop	50	u
+てもみ 舞鶴店	0x3rg0ww00	50	1r
+てもみ舞鶴店・マッハ脱毛舞鶴本店	0x3rj0wvzz	50	1r
+てもり整骨院	0t9j80mchj	4f	13b
+てゃん亭 ゙	0xjqg15xqx	7	vh
+てやてや	0t18j0t1c7	7	1eo
+八幡浜(てやてや・やわたはま)	0sv6u0qn24	4c	qj
+てやてや広場	0sugn0qmmo	2u	qj
+てやて屋	0sx8y0t1bz	1o	1eo
+焼肉テヤン	0wegp14isg	o	1ca
+焼肉テヤン	10k5518rz3	o	13y
+韓国料理 テヤン	0pzra0onu7	14	ir
+軽井沢観光人力車 てやんでぃ屋	0z28613xxi	3d	1ap
+てやんでいっ	131fq15q1s	7	tg
+てやん亭	0xjys1687m	1k	v2
+てやん亭 - Teyandei	0xjzy167jp	1o	v2
+テュセヘアーキョウト	0w5p40xrar	50	12
+テュット	0wzyw15phq	50	11d
+テュット	0x0cl15p8i	50	11d
+テュフオータマ 東京試験所	0xg8z15q3c	3d	v6
+テュフ ラインランド ジャパン テクノロジーセンター	0xckl15zay	2a	10w
+テュ・プランド・デュ・テ	1antq18f0d	1o	4h
+ワインファーマシー テュルソス	0xd91169tl	1k	ue
+ベッケライ テューリンガー ヴァルト	0xnnh16db0	1f	u6
+てゆりキャンプ場	0xeng102ok	25	mi
+テヨンドン 磐田店	0vj4q129dz	14	1d3
+Lounge テラ	0u5d50v6na	5e	pz
+てら	0w5rx0xr8e	1k	12
+らーめん てら	1dgrx19o7d	n	6i
+らーめんテラ	0z01r1692r	n	vx
+オーベルジュ テラ	0ydou136w6	1s	1am
+カフェダイニング テラ	0wx5t15wge	1a	10n
+テラ	0w1su0xnr9	5e	1f
+テラ	0w5v00xroo	50	12
+テラ	0wi9o105xu	50	r7
+テラ	0xl8a16ctf	1k	u0
+テラ	0xnt4160ca	3i	ur
+テラ	109rq18l6f	1a	13y
+テラ	17ye91a2gw	5j	1bh
+フードコート テラ	0vgo90x8i5	1o	eb
+ブーランジェリー テラ	0xght167oy	1f	v7
+メッツゲライ テラ	12f4j14xpp	2c	ta
+安里のテラ	0det00gp1e	3m	we
+汀良	0dbzb0gjv2	31	xe	てら
+珈琲屋テラ	0v89a0xf59	1b	fp
+陶房テラ	0xjee1683j	55	v2
+テラ1番館	0x3kz15ppb	37	102
+テラ2	12te418pch	37	hm
+テラ21	0yl3h15k4o	4b	cw
+テラ 46	0w6ao0zrs7	51	b
+川越電力館テラ46	0w6b50zrst	51	b
+てらCafe のらり	0usxv0wwu1	1a	fg
+テラあそハウス / Terra Aso HoÜSe	0riky0nsnh	23	y6
+てらい	0ur1g0tzx3	1a	1dt
+てらい	1anzc18f4w	5i	4h
+テライ	0ufm20u3b7	50	1dt
+ヘアーサロン テライ	0wqlv0ytdp	50	xj
+青果 てらい	0w6zl13mqv	5i	1da
+てらいけ座	13zdd19m64	1a	hv
+てらいけ座	13zdd19m6c	4b	hv
+寺井郵便局	0z8bt0zco2	5d	zr	てらい ゆうびんきょく
+てらい内科クリニック	0u4ck0nwyn	2h	jg
+てらい動物病院	0vgr60xqj6	3k	gb
+テライ接骨院	0wpmb10f7o	4f	s0
+てらい整骨院 寺井しんきゅう院	0we9u0ypm5	4f	xm
+てらい歯科	1di2i1a4ir	4n	6w
+てらい歯科クリニック	1di2f1a4j0	4n	6w
+てらい歯科矯正歯科	0up730u7eq	4n	1dt
+てらい眼科	0vi5t0x6hj	4x	es
+てらい鍼灸整骨院	0vf9a0xbgb	4f	er
+テライ電器本店	0w5so0y0ut	3y	xh
+テラウエスト中央	0xz1g16ksa	31	bs
+テラウエスト北	0xz4x16kpf	31	bs
+テラウエスト南	0xyz816ku4	31	bs
+てらうち	0xl4t166pn	7	v2
+てらうち	0xtij17jkg	1b	9p
+テラウチ	0yutv15fnq	55	16l
+寺内簡易郵便局	13z4c17qkv	5d	k0	てらうち かんいゆうびんきょく
+てらうち三千刈薬局	16bcm172o1	54	164
+てらうち内科小児科医院	0z2oo15kmc	2h	w3
+テラウチ印刷	0vefx0xbuc	3d	er
+てらうち整骨院	16axl172du	4f	164
+八尾 てらうち整骨院	0vc5j0xfmr	4f	dy
+てらうち歯科	0voy10xlhu	4n	dx
+テラウチ薬局上岩出店	0ulk20wu44	54	aw
+テラウチ調剤薬局北野店	0ukxi0wog1	54	au
+テラウチ電化	0xuoz15o3r	3y	ch
+ハイツ テラウラ	0voit0xa9x	37	e0
+テラウラNo1モータープール	0vld50xb4k	5k	em
+テラウレシス	0z3m217vo7	7	17y
+リラクゼーションサロン テラエ	0tlv90rgas	50	qs
+てらお	0xtru16yqo	5i	a1
+テラオ	0vftz0xf3u	4a	f9
+テラオ	0vvli136z9	35	1d0
+テラオ	0xoel16fil	27	u7
+フラワーショップ テラオ	0wle710fwy	28	rd
+居酒屋 てらお	1dew819rlk	1j	6a
+漢方のテラオ	0t24o0t14x	2y	1eo
+麺匠 てらお	0vo5l0xblq	7	f8
+TOYS テラオ2号店	0xodp16fju	27	u7
+寺尾入口	0x4mb15mpj	31	11a	てらおいりぐち
+テラオエフ	0vkd50x3ac	3d	2v
+てんぷら てらおか	0wv8z15vvp	a	11f
+テラオカ	0x3r115yvr	3d	10j
+テラオカ	0xc9l15jpr	4a	114
+ヘアサロン テラオカ	0utvx0qptj	50	p7
+理容テラオカ	0vz550xn7v	50	1s
+理容テラオカ	0vzra0xnuw	50	1s
+てらおかクリニック	0yv6613fkh	2h	199
+てらおかサイクル	0vdzg0xtn6	52	g6
+寺岡三丁目公園	13b7718mzf	3g	h5	てらおかさんちょうめこうえん
+寺岡児童センター	13b6618mz7	3h	h5	てらおかじどうせんたー
+てらおかストアー	0utfo0smbv	4a	po
+テラオカ 京都支店	0w1mn0xrh5	3d	13
+てらおか内科クリニック	0sz030qw3k	2h	qm
+てらおか内科消化器クリニック	0x01s15z8c	2h	10q
+テラオカ 本社	0xjf616bva	3d	v3
+てらおか歯科クリニック	0v70i0sg78	4n	po
+てらおか犬猫クリニック	0wcdy10lc8	3k	qz
+テラオカ関西 神戸営業所	0ve1p0wezl	3d	3e
+てらおか風舎三井アウトレットパーク北陸小矢部店	0zrp8106jp	1o	ix
+てらおか風舎富来本店	10qii0zuod	q	zk
+てらおか風舎金沢店	0zfzf0znwe	q	zu
+寺沖橋	0v0uy0rl34	31	pj	てらおきばし
+寺奥池	0vm9n0uczg	46	mp	てらおくいけ
+てらおクリニック	0vjp60wykt	3l	3j
+てらおクリニック	0vqi00vfes	2h	2r
+てらおクリニック	0vqqx0vf77	2h	2r
+寺尾島	0wf1m13ikk	31	1da	てらおじま
+生鮮市場てらお 白井店	0xtrj16yqs	2u	a1	てらおだい
+寺尾台郵便局	12br614o50	5d	td	てらおだい ゆうびんきょく
+寺尾西第二公園	0x4ac15mgb	3g	11a	てらおにしだいにこうえん
+寺尾本町一丁目	0x4is15mq1	31	11a	てらおほんちょういっちょうめ
+寺尾南	0x49t15mzj	31	11a	てらおみなみ
+寺尾山	0xd8s0shjn	45	oj	てらおやま
+テラオライテック	0y58n0ymp0	4a	11u
+てらお接骨院	0uwz70ra77	4f	pj
+てらお整体院	0x8wd16537	4f	10z
+てらお整骨院	0x4jp15me5	4f	11a
+テラオ歯科	0vfsb0tw50	4n	mu
+てらお歯科医院	0z1j013xul	4n	1ap
+てらお皮ふ科・アレルギー科クリニック	0t23x0m8l2	2h	139
+てらお眼科	0xmva170ft	4x	a5
+てらお総合歯科クリニック	0s5dh0lkdc	4n	23
+てらお美容室	0sxwj0ttae	50	1e9
+てらお耳鼻咽喉科	0vcbo0x7ev	2h	eu
+てらお耳鼻咽喉科	0xcrh169pv	2h	ue
+テラオ自動車	0wlmb10c05	59	rd
+テラオ自転車	0vev60u2p2	52	mx
+テラオ興業	0vt7r12yvw	59	1cl
+てらお薬局	12bg914o8p	54	td
+テラオ薬局	0x8vc1655o	54	10z
+てらかたクリニック	0vk100xd97	2h	f1
+テラカドショールーム	0vb4c0ykgp	4a	5
+てらかど保育園	0v0sz0x2z4	49	e1
+てらかど動物病院	0whoz10fwt	3k	rb
+てらかど歯科クリニック	0z4yc17qfu	4n	17y
+てらかど歯科医院	0ygvs175cg	4n	17b
+てらかど矯正歯科	0vfke0tum6	4n	mv
+テラカド薬局	0ygav179wt	54	17k
+てらかど診療所	0vb1t0x8pw	2h	ed
+テラカド電業社	0xq0q16kwo	3d	vf
+テラ カネサカ	0x2460sku3	1k	1f6
+Tera Cafe Shien ~Zojoji~	0xk5y16bvs	2c	v3	てらかふぇしえん ぞうじょうじ
+寺上	0vkd50w0f6	31	3c	てらかみ
+てらかわ	0xhm90vqz2	5i	3l
+テラカワ文具センター	0w43q0w36p	4g	3k
+てらかわ趣味の店	0uuhu0qhm4	28	p8
+寺ケ岡公園	0x3zx15gu2	3g	100	てらがおかこうえん
+てらがき農園	0th7f0wuiv	4h	b7
+寺ヶ谷	0w6a8136gk	31	1db	てらがや
+寺川	0vj1m0xiyh	31	ea	てらがわ
+寺川東	0viym0xjd9	31	ea	てらがわひがし
+テラキチ	0y2cm104ek	4a	mg
+てらキッズスクール	0vnaq119pa	3d	sp
+てらきん	0visy1204z	5e	1cv
+テラキ生花店	1df5919wic	28	6h
+てらき製菓	0v4bk0x9w1	1g	e3
+照来郵便局	0xa5g0v1pj	5d	2z	てらぎ ゆうびんきょく
+テラクオーレ	0xk8x168bz	55	v2
+てらくぼ耳鼻科医院	12ami14rb3	3l	td
+テラクリニック	0vkl20x7sk	2h	ep
+テラクリニック	1dg6419rm4	2h	6b
+寺具	0yor016xud	31	17b	てらぐ
+てらぐち	0yeug0z1wi	7	11p
+テラグチ電気商会	0xoxu16h6d	3y	ub
+てらぐね	11kuv17ng4	7	14s
+テラグレイス金久ビル	0xk6i15fqy	37	u3
+テラケン	0xn4y16dx4	1k	u6
+てらけん本家 小田原東口店	0wp6u1528w	1k	105
+てらけん本家尼崎南口店	0vkny0x2on	7	2v
+てらけん本家泉岳寺駅前店	0xis616b63	7	v3
+テラゲンファーム	0vo1q0wz0p	3x	2j
+テラゲンファームショップ	0vo1v0wz0u	5a	2j
+汀良公園	0dbwh0gjux	3g	xe	てらこうえん
+ヌードルキッチン テラコスタ	0vz7r13czp	7	1dc
+テラコッタ	0rhoj0n1j6	w	yq
+テラコッタ	0tl6k0mpkp	1f	12o
+テラコッタ	0ukh70wmcl	w	au
+テラコッタ	1bwq3192v9	7	5e
+テラコッタ	1dgsm1aaio	1p	6w
+レストラン テラコッタ	0xkoh16n68	w	a0
+INAX テラコッタパーク	0vwb21042m	3g	rt
+テラコッタ旭町	0xa2615n7w	37	115
+てらこや	0w6rl0xt9r	5j	18
+てらこや	0w7yt0xtr8	1k	18
+てらこや	1dj2o19oaw	3r	6b
+てらこや	1dj8g19sr8	1j	6f
+カフェ テラコヤ	0viyi0x8de	1a	ee
+万代テラコヤ	0wksk165kl	4h	110
+寺小舎	0vjrj0x1d2	5e	2v	てらこや
+てらこや Cafe	0uzj7103eo	1a	s
+テラコヤwill	0vpna0zh1l	3d	l
+Terakoya〜てらこや〜	1dig019qwy	3r	6b
+てらこやアンドシング	0vd3h0x9dx	3u	ex
+てらこやカフェ	0x54g0rzix	1a	oj
+テラコヤの隠れ家	0tg7p0wzqt	1o	b7
+テラコヤート	0x8p815lql	2g	10f
+テラコヤ 伊勢型紙	0vsc10zk0r	28	r
+てらこや学童 べるきっずはうす	0z12t17u1u	1a	17y
+てらこや新都心	0y28m163ip	3h	bi
+学童保育 てらこや明照	15dy818302	49	15z
+テラコヤ桜坂本校	0dbha0ghf4	10	xe
+テラコローレ	0ui3r0wi8h	4j	au
+テラコート27A	1dhyg19qzm	37	6b
+テラコーヒー	0x9pp162o3	1b	10p
+テラコーヒーロースターズ	0vqya0x89m	1b	fq
+てらさかRRRLab	0wb9i0u1p9	4f	n1
+てらさか内科・外科クリニック	0t6y80mchx	2h	13b
+てらさか整骨院	0wb9l0u1p4	4f	n1
+てらさか整骨院	1d4k01dt5b	4f	5q
+てらさか歯科医院	0t6fe0qr4l	4n	qm
+てらさき	0sbps0kzm0	2k	18j
+てらさき	0sj160mlnk	7	124
+てらさき	0wu1j0zl2u	1b	lr
+テラサキ	1089s16t8f	2a	w5
+てらさきクリニック	0q65w0maoy	2h	yl
+新大阪駅前テラサキビル	0vl1w0x7x0	3n	ep
+テラサキプレス	0v4yw0shao	55	po
+テラサキ 不動産	0vkuw0x7fi	3d	ep
+テラサキ不動産グループ	0vkuh0x7fl	3d	ep
+てらさき歯科	0sbeg0ksaj	4n	18j
+テラサキ第2ビル	0vkua0x7fl	3n	ep
+テラサキ第2ビル	0xmc016dui	4b	u0
+新大阪テラサキ第3ビル	0vkst0x7fp	3n	ep
+寺迫	0usu40qwfr	31	pl	てらさこ
+寺迫会館前	0uswo0qwim	31	pl	てらさこかいかんまえ
+寺迫公園前	0v1fq0qtzu	31	pa	てらさここうえんまえ
+寺迫橋	0v1470qtrv	31	pa	てらさこばし
+てらさわ	0vmbs0wyoe	5f	2v
+てらさわ	17od519kal	5i	1ba
+てらさわ	1dblq1aos4	5i	7f
+てらさわ	1dd4v1a14j	5i	6d
+デンキのテラサワ	17vyf19w68	3y	1bh
+写真テラサワ	0vl6w120tn	4a	1cv
+生そば てらさわ	0xe1815ydg	0	109
+テラサワ・ケーキ・パンショップ	0xoor16ftu	1h	u7
+テラサワビル	0zot812z3q	4b	1at
+てらさわ小児科	1372v18oaj	2h	h7
+てらさわ小進堂	13u2719jjk	7	hv
+てらさわ小進堂 かいてん焼き石巻店	13jgu19ma7	1p	hx
+テラサワ新狭山本店	0y0po15nfz	3y	cx
+てらさわ茶舗	0xnf416m6k	1e	uz
+てらさわ薬局	0ya6w12x08	54	1am
+てらさん	0xnow15yzs	5e	uy
+炭焼きとおでん てらさん	0vgnz0xchu	j	el
+汀良三丁目	0dbyt0gka5	31	xe	てらさんちょうめ
+てらざわ洋裁	0waqo0zw7v	55	rv

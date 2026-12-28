@@ -1,0 +1,2594 @@
+府営茨木玉櫛住宅14号棟	0vq5x0xdmh	37	fo
+府営茨木玉櫛住宅15号棟	0vq5h0xdp7	37	fo
+府営茨木玉櫛住宅1号棟	0vq3u0xdhy	37	fo
+府営茨木玉櫛住宅2号棟	0vq2v0xdhv	37	fo
+府営茨木玉櫛住宅3号棟	0vq2l0xdjb	37	fo
+府営茨木玉櫛住宅4号棟	0vq3u0xdja	37	fo
+府営茨木玉櫛住宅5号棟	0vq3y0xdla	37	fo
+府営茨木玉櫛住宅6号棟	0vq370xdlp	37	fo
+府営茨木玉櫛住宅7号棟	0vq2g0xdlo	37	fo
+府営茨木玉櫛住宅8号棟	0vq1f0xdmh	37	fo
+府営茨木玉櫛住宅9号棟	0vq0h0xdmh	37	fo
+府営西山本住宅1号棟	0vcro0xgxk	37	dy
+府営西山本住宅2号棟	0vcsh0xgxl	37	dy
+府営西山本住宅3号棟	0vcte0xgxm	37	dy
+府営豊中庄内西住宅1号棟	0vlox0x5hm	37	fq
+府営豊中庄内西住宅3号棟	0vlq00x5hc	37	fq
+府営豊中春日住宅 10棟	0vqvq0x5ky	37	fq
+府営豊中春日住宅 11棟	0vqwi0x5l7	37	fq
+府営豊中春日住宅 12棟	0vqw40x5me	37	fq
+府営豊中春日住宅 13棟	0vquq0x5lb	37	fq
+府営豊中春日住宅 14棟	0vqvv0x5p6	37	fq
+府営豊中春日住宅 15棟	0vqvx0x5q9	37	fq
+府営豊中春日住宅 16棟	0vquv0x5q4	37	fq
+府営豊中春日住宅 1棟	0vqwy0x5mr	37	fq
+府営豊中春日住宅 2棟	0vqx70x5lr	37	fq
+府営豊中春日住宅 3棟	0vqxw0x5mk	37	fq
+府営豊中春日住宅 4棟	0vqyt0x5p8	37	fq
+府営豊中春日住宅 5棟	0vqxq0x5p9	37	fq
+府営豊中春日住宅 6棟	0vqxl0x5o9	37	fq
+府営豊中春日住宅 7棟	0vqwv0x5pl	37	fq
+府営豊中春日住宅 8棟	0vqwn0x5od	37	fq
+府営豊中春日住宅 9棟	0vqut0x5k8	37	fq
+府営豊南住宅1号棟	0vlu70x6eu	37	fq
+府営豊南住宅2号棟	0vlu10x6g0	37	fq
+府営豊南住宅3号棟	0vlta0x6g0	37	fq
+府営豊南住宅4号棟	0vlt90x6er	37	fq
+府営豊南住宅5号棟	0vlsk0x6da	37	fq
+府営貝塚三ツ松第二住宅4棟	0uvs80wypt	4b	fs
+府営貝塚半田住宅2	0uxxp0wy6h	4b	fs
+府営貝塚半田住宅4	0uxxf0wy9j	4b	fs
+府営貝塚森住宅1	0uwc00wym7	4b	fs
+府営貝塚森住宅2	0uwat0wyln	4b	fs
+府営貝塚森住宅3	0uwcg0wyjl	4b	fs
+府営貝塚橋本第2住宅1号棟	0ux030wxok	4b	fs
+府営貝塚橋本第2住宅2号棟	0uwyq0wxpb	4b	fs
+府営貝塚橋本第2住宅3号棟	0uwxn0wxqn	4b	fs
+府営長居西住宅	0vbpb0x8o4	37	ed
+府営高石加茂住宅	0v4km0x31l	37	fw
+府営鶴ヶ丘住宅	0vbmd0x8uu	37	ed
+府営鶴ヶ丘住宅	0vbre0x8ti	37	ed
+府営鶴原北住宅	0uwj20ww5c	31	fg
+府国際観光港 フェリーさんふらわあ前	0sigr0onkf	31	di
+府坂	0rnnl0pfmm	31	dh
+府城	0xpqh16dfv	12	ve
+園池(府大池)	0v6gq0x8ct	46	e4
+府大研究所前	0v68v0x8v6	31	e3
+府大高専「はこライブラリー」	0vnp20xi0s	3p	f3
+府守神社	0ukxb0wnft	4e	au
+府屋	13opt15veq	2s	tg
+府屋	13pk015vp3	2s	tg
+府屋大橋	13oz015vcn	4m	tg
+府屋本町 門前小路念仏堂	13ope15ve5	40	tg
+ステーキハウス府川	0xjel168ql	q	v2
+府川	0y67g15rms	31	cd
+府川ビル	0x3a815jf5	4b	111
+府川保育所	0v8530sdgh	49	pg
+府川児童公園	0v83i0sd9v	3g	pg
+府川公民館	0wr87150r6	3h	105
+府川医院	0t1oh0me23	2h	137
+府川医院	0yaas15xhp	2h	cr
+府川医院 Fukawa Clinic General Internal Medicine	0t1oc0me27	2h	137
+府川 (布川) 城跡	0xzir1761g	57	17g
+府川生花店	0wu4p15i29	28	10e
+府川龍三	0wtl515evh	4a	103
+府川表具店	0wvjw15h57	4a	10e
+府川電機	0wy7h152uh	4b	118
+大阪府立堺工科高等学校	0v7np0x66l	5m	e6	府工
+府市場	0x6qz0vpuh	31	3l
+府市場公民館	0x6r80vpuq	3h	3l
+Material府庁前	0w6qq0xrkv	7	12
+デ・リード府庁前	0w6py0xrk2	37	12
+文化庁前・府庁前	0w6qq0xrne	31	12
+府庁前バス停	0w6r40xrr7	31	10
+府庁前ゆう薬局	0w6tu0xrsp	54	10
+京都中央信用金庫 府庁前支店	0w6rr0xroa	2n	12
+京都第二赤十字病院	0w6ts0xrr1	4v	10	府庁前日赤
+日本調剤 府庁前薬局	0w6v50xrot	54	10
+府庁山	0uv420xhdu	45	fe
+府所	0zifo16cgt	31	wa
+府本宿町簡易郵便局	0rt5r0mhx7	5d	z4
+府本幼稚園	0rsxp0mhzj	49	z4
+府本郵便局	0rsbx0mgqs	5d	z4
+府殿入口	0tlmp0nf5o	31	129
+みどりが丘 府民スポーツ広場	0vulb0xxii	3g	1k
+府民スポーツ広場(みどりが丘)第2グラウンド	0vunz0xxj1	2s	1k
+府民スポーツ広場多目的グラウンド	0vuml0xxjt	2s	1k
+府民センター前	0v30y0xfeb	3b	f2
+府民センター前	0vrbz0xcja	31	fo
+府民センター駐車場	0v30j0xfgy	5k	f2
+府民の森 くさか園地	0vhdt0xkty	3g	f9
+府民の森 くろんど園地	0vn2n0xog4	3g	gt
+府民の森 くろんど園地	0vndt0xns1	3g	dx
+府民の森 ちはや園地	0uvzt0xlpc	3g	dz
+府民の森 なるかわ園地	0vf4v0xkm5	3g	f9
+府民の森 なるかわ園地	0vffd0xkx3	3g	gt
+府民の森 ぬかた園地	0vglw0xldc	3g	f9
+京都府立 府民の森ひよし	0wg100xa9h	25	1d
+府民の森 ほしだ園地	0v3pl0xzc9	3g	gp
+府民の森 ほしだ園地	0vm5s0xm9z	3g	dx
+府民の森 ほしだ園地	0vma90xmi5	3d	dx
+府民の森 みずのみ園地	0vdjb0xkdw	3g	dy
+府民の森緑の文化園	0vkhw0xkyx	3g	e2
+府民の森 緑の文化園 むろいけ園地	0vkfa0xky9	3g	ea
+おおきにアリーナ舞洲	0vflg0x038	2s	en	府民共済SUPERアリーナ
+府湾飯店	0sgf00onvz	12	di
+府湾飯店	0sgki0onjy	12	di
+府相公園	0vrv510xxi	3g	sh
+府縣界標	0vwv50xlwb	3m	1i
+府県道小田原熱海線震災復舊記念碑	0wl6l150uo	57	105
+府社 下御霊神社	0w6pd0xsmb	3m	12
+府社 御香宮神社	0w08q0xsmj	3m	13
+府社恩智神社	0vb290xikb	3m	dy
+府社 杭全神社	0vcp10xc89	3m	ei
+府社 藤森神社	0w1n80xsyt	3m	13
+府社 難波神社	0vgm10x803	3m	eb
+府立三国丘高等学校	0v8gt0x71x	5m	e6
+大阪府立中之島図書館	0vhrq0x88h	3p	eb	府立中之島図書館
+大阪府立中央図書館	0vgsc0xfr8	3p	f9	府立中央図書館
+府立中河内救命救急センター	0vfl80xfid	4v	f9
+府立久御山高等学校	0vwac0xrqy	5m	u
+府立久米田高等学校	0uzv10x03n	5m	f5
+九曜会 府立九中/都立北園高等学校同窓会	0xra11699s	3o	uv
+府立亀岡高等学校	0w69j0xebq	5m	v
+府立井出やまぶき支援学校	0vqj20xvxm	3u	w
+府立交野高等学校	0voj60xmjn	5m	dx
+府立京都すばる高等学校	0vyok0xsf9	5m	1j
+府立京都八幡高等学校	0vukz0xniw	5m	1c
+府立 伏見港公園入り口	0vzny0xrzr	5k	13
+府立伯太高等学校	0v23h0x2tj	5m	e1
+府立住吉高等学校	0vcot0x8aq	5m	ex
+大相撲春場所:府立体育館	0vfdj0x7x5	2r	eo
+府立体育館前	0w78i0xpm0	31	14
+セレパーク 府立体育館東	0vfds0x7zu	5k	eo
+府立信太高等学校	0v3si0x2uh	5m	e1
+府立加悦谷高等学校	0x9vw0wcru	5m	t
+府立北嵯峨高等学校	0w7dn0xlx7	5m	16
+府立北桑田高等学校	0wkk20xi7j	5m	16
+府立北桑田高等学校美山分校	0wqhg0xeef	3u	1d
+府立北稜高等学校	0wat90xt1d	5m	18
+大阪府立北野高等学校	0vjgn0x6av	5m	ep	府立北野
+大阪府立北野高等学校	0vjgn0x6av	5m	ep	府立北野高校
+府立医大前ゆう薬局	0w77y0xsqw	54	10
+新福菜館 府立医大前店	0w7200xsuh	n	10
+府立医大病院前	0w75t0xsr4	31	10
+府立医大附属病院みずき寮	0w72r0xtnk	37	18
+府立南丹高等学校	0w9l10xcce	5m	v
+府立南八幡高等学校	0vtw80xoz2	5m	1c
+府立南山城養護学校	0vlev0xuhu	3u	1m
+府立南陽高等学校	0vkm70xu07	5m	1m
+東京都立 戸山高等学校	0xnxi168v6	5m	um	府立四中
+府立園部高等学校	0wdit0x5mk	5m	1d
+府立園部高附属中学校	0wdit0x5mk	3a	1d
+府立城東工業高等学校	0vi650xf81	5m	f9
+府立城東工科高等学校	0vi630xf81	5m	f9
+府立城陽高等学校	0vu0s0xuav	5m	1h
+府立堺上高等学校	0v4ot0x5lr	5m	e3
+大阪府立堺工科高等学校	0v7np0x66l	5m	e6	府立堺工科高等学校
+大阪府立堺東高等学校	0v2sq0xan4	5m	e5	府立堺東高等学校
+大阪府立堺聴覚支援学校	0v6ji0x753	3u	e4	府立堺聴覚支援学校
+府立堺西高等学校	0v2f60x6r9	5m	e5
+府立大冠高等学校	0vri40xhzm	5m	fv
+府立大塚高等学校	0v86e0xd2w	5m	fa
+府立大学グラウンド	0w8x90xsau	2s	14
+府立大学前	0v6nb0x8j6	31	e4
+府立大学前	0w8sg0xsp8	31	18
+府立大学前 バス停	0w8sp0xsp4	31	18
+府立大江高等学校	0wzss0whk3	5m	1n
+府立大阪女子大学 大山学舎跡	0v7r20x6pn	3m	e6
+府立宇治支援学校	0vvsv0xu1s	3u	1j
+府立宮津高等学校伊根分校	0xld80wqjy	3u	1b
+府立富田林高等学校 府立富田林中学校	0v2mz0xfnd	3a	f2
+府立富田林中学校・高等学校テニスコート	0v2l30xfob	2s	f2
+府立富田林中学校・高等学校ハンドボールコート	0v2mg0xfqd	2s	f2
+府立富田林支援学校	0uz8y0xffw	3u	f2
+府立山城高等学校	0w75i0xpfy	5m	14
+府立岬高等学校	0up6x0wike	5m	f4
+府立岸和田高等学校テニスコート	0uzr00wy20	2s	f5
+府立岸和田高等学校管理教室棟	0uzly0wy3o	4b	f5
+府立峰山高等学校弥栄分校	0xl9b0wcs7	3u	x
+府立嵯峨野高等学校	0w6y70xnpb	5m	16
+府立工業高校前	0wsh90wj4l	31	1n
+府立布施高等学校	0vfb70xeqi	5m	f9
+府立平野支援学校	0vag00xdxs	3w	dy
+府立平野高等学校	0v9nc0xdez	5m	fa
+府立懐風館高等学校	0v5wt0xhfl	5m	fm
+大阪府立成美高等学校	0uzxs0x70p	5m	e5	府立成美高校
+府立日根野高等学校	0uudv0wvj0	5m	fg
+府立木津高等学校	0vl900xxji	5m	1m
+府立東住吉総合高等学校	0vbkw0xbfm	5m	ei
+府立東住吉高等学校	0vbwf0xb8n	5m	ei
+府立東宇治高等学校	0vzmx0xvw4	5m	1j
+大阪府立東百舌鳥高等学校	0v5kk0x8yv	5m	e3	府立東百舌鳥高等学校
+府立東稜高等学校	0w1y20xwjv	5m	13
+府立東舞鶴高等学校	0x6q30x1fx	5m	1r
+府立東舞鶴高等学校浮島分校	0x69q0x072	3u	1r
+府立東高等学校	0vi7c0xa6q	5m	ew
+府立松原高等学校	0v9tj0xcrg	5m	fa
+府立枚方なぎさ高等学校	0vrv90xjed	5m	fb
+府立枚方津田高等学校	0vqx70xnpb	5m	fb
+府立桂高等学校	0w3880xnsa	5m	1a
+府立桃山高等学校	0w0ih0xsu0	5m	13
+府立槻の木高等学校	0vt9g0xhcf	5m	fv
+大阪府立泉北高等学校	0v22v0x836	5m	e5	府立泉北高等学校
+府立泉大津高等学校	0v2of0x1zz	5m	fi
+府立泉陽高等学校	0v8z60x6gu	5m	e6
+府立泉鳥取高等学校	0uqfq0wpe2	5m	fu
+府立洛東病院	0w52p0xtcg	4v	19
+府立洛水高等学校	0vzkr0xq0w	5m	13
+府立洛西高等学校	0w2io0xkwb	5m	1a
+府立海洋高等学校	0xbwg0wnm8	5m	1l
+府立清明高等学校	0w8ki0xroe	5m	14
+府立港南造形高等学校	0vbjn0x3j3	5m	ec
+大阪府立狭山高等学校	0v2g10xbvf	5m	ez	府立狭山高等学校
+府立生野高等学校 記念館	0v8f00xc5q	3u	fa
+府立田辺高等学校	0vrlr0xtdx	5m	z
+大阪府立登美丘高等学校	0v49h0xb3d	5m	e7	府立登美丘高等学校
+府立砂川高等学校	0urql0wr2t	5m	fh
+府立福泉高等学校	0v3770x6gb	5m	e5
+府立福知山高等学校三和分校	0wmf40wmsp	3u	1n
+東京都立竹早高等学校	0xoe916bh5	5m	ul	府立第二高女
+東京都立八潮高等学校	0xgmb16bnu	5m	u8	府立第八高女
+府立網野高等学校間人分校	0xpu30wcyg	3u	x
+府立綾部高等学校	0wslb0wnpw	5m	1q
+府立綾部高等学校東分校	0wsgj0wpnm	3u	1q
+府立総合医療センター	0vbva0x8bc	31	ed
+府立総合医療センター バス停	0vbw80x8b6	31	ed
+府立緑風冠高等学校	0vjmu0xi0u	5m	ea
+大阪府立美原高等学校	0v5ln0xd2z	5m	e8	府立美原高等学校
+府立羽曳野高等学校	0v5un0xhfw	5m	fm
+府立芥川高等学校	0vusb0xfr2	5m	fv
+府立藤井寺工業高等学校	0v8fg0xfsv	5m	fp
+府立藤井寺工科高等学校	0v8fh0xfso	5m	fp
+府立藤井寺高等学校	0v9990xegl	5m	fm
+府立西乙訓高等学校	0vyq90xls6	5m	1s
+府立西城陽高等学校	0vtad0xsif	5m	1h
+府立西浦高等学校	0v69b0xg4o	5m	fm
+府立西淀川高等学校	0vigt0x2w6	5m	ev
+府立豊中高等学校 能勢分校	0w3750x3y3	3u	fn
+府立貝塚高校校内食堂	0uy7h0wx1t	8	fs
+大阪府立農芸高等学校	0v5q10xbyo	5m	e8	府立農芸高等学校
+府立農芸高等学校	0w9q00x4hx	5m	1d
+府立野崎高等学校	0viz10xiv0	5m	ea
+府立金剛高等学校	0v33b0xdow	5m	f2
+大阪府立金岡高等学校	0v6yr0xa2o	5m	e4	府立金岡高等学校
+府立長吉高等学校	0vagp0xd2z	5m	ei
+府立長尾高等学校	0vsww0xnmj	5m	fb
+府立長野高等学校	0uzpu0xcw8	5m	fe
+府立阪南高等学校	0va6c0x998	5m	ed
+府立青少年 海洋センター	0xecs0wn86	4b	1l
+府立須知高等学校	0wirp0x1gz	5m	y
+大阪公立大学工業高等専門学校	0vnp70xhym	41	f3	府立高専
+府立高石高等学校	0v4c30x1zp	5m	fw
+府立鳥羽高等学校	0w3ps0xqv1	5m	15	府立鳥羽高校
+府立鳥羽高等学校	0w3ps0xqv1	5m	15
+府立鴨沂高等学校	0w7080xsnp	5m	10
+セルフ府道14号茨木SS	0vpfa0xe69	2e	fo
+府道横大路	0vzqo0xqec	31	13
+府金商店	16v9319il4	4a	nt
+府馬の大クス	0xvgf18652	57	aj
+府馬保育園	0xv1m185xb	49	aj
+府馬小学校	0xug4185yn	43	aj
+府馬小学校	0xv5u1861m	43	aj
+府馬局前	0xv9m185tt	31	aj
+府馬農協	0xuzh1863o	31	aj
+府馬郵便局	0xvdt185re	5d	aj
+府駒山	0xczk1458b	45	l9
+庠主 (学長) の墓所	0z0ih15p01	57	w3
+北緯35度0分線上の街 宇佐美	0w5u014wc4	57	1cc
+北緯35度37分石碑	0xhif169d8	57	u8
+31度C	0woc80ztt8	5i	sf
+びようしつ18度C	1d40p1dmvg	50	5n
+ショットバー5度C	0vr540xjr2	1k	fb
+ラ・シェール・アンジュ36度C本館	13j8m19kpo	5i	hx
+ラ・シェール・アンジュ36度c本館	13h1i19nio	1h	hx
+度々	0vfhb0tu80	1j	mv
+度々平	0vety0trl6	3	mv
+度々平	0zvvg10gyg	7	j4
+北緯40度カントリーパーク	16v9u17q3i	3g	15t
+人生は1度きり	0xs091665m	1o	uv
+長崎道 北緯33度サイン「東彼杵・チャールストン・バグダッド」	0rvtc0lbyq	57	18u
+北緯40度シンボル塔	16vq21b0ht	3e	nw
+北緯43度のお食事屋さん	1d9fl17z5d	7	5k
+東経136度の子午線が通る駅	0w7ho0yai3	3m	xn
+東経145度の標	1eh4e1hkp8	3e	45
+130度の癒し仙台榴岡店たまゆら	130hk18mw9	3d	hb
+130度の癒し仙台榴岡店たまゆら	130un18nsz	3d	hb
+北緯45度の碑	1hl6p1aqog	3m	5p
+1度はたちよってみたいメロンパン屋	0whqf108gb	1f	r5
+1度はたちよってみたいメロンパン屋	0ykck15776	1f	cu
+旧谷田部45度バンク	0ygbn171cm	2s	17b
+30度バンクメモリアルパーク	0wyi914l84	3g	1ck
+北緯45度みつばち村	1hj1v1brpj	1v	46
+北緯45度モニュメント	1hl6o1agxu	57	5p
+北緯40度交流広場	16vf917qbf	3g	15t
+宮リバー度会パーク	0uxjs0zn2i	3g	c
+宮リバー度会パーク	0uxp50znfq	3g	c
+度会中川郵便局	0uy0b0zhg0	5d	c
+ウエルシア度会五ヶ所店	0uqzy0zrqn	2y	4
+度会国御神社	0v1yr0zsqr	4e	2
+度会大国玉比売神社	0v1nu0zt7v	4e	2
+度会学園	0uy0y0zjs6	3c	c
+度会小川郷郵便局	0uvhl0zl97	5d	c
+度会府庁跡	0v1w20ztll	57	2
+度会橋	0v2100ztdg	4m	2
+度会橋	0v27s0zr8c	4m	2
+度会町在宅介護支援センター	0uy2f0zmj9	3c	c
+度会町地域福祉センター	0uy2f0zmj9	3c	c
+度会町役場	0uy5z0zmig	4c	c
+度会町役場度会中学校	0uxml0zmxt	3a	c
+度会町役場度会小学校	0uxu80zm7q	43	c
+度会町役場給食センター	0uxmw0zmw9	4c	c
+度会町獅子ケ岳	0v2ni0zli2	45	n
+度会町立一之瀬小学校	0urdr0zk11	43	c
+度会町立小川郷小学校	0uvjg0zl5x	43	c
+ウエルシア度会葛原店	0uynr0znw6	2y	c
+度会郡大台町領内小学校	0uqub0ywmz	43	j
+度会郡町村老人福祉施設組合 度会郡町村組合立特別養護老人ホームわたらい緑清苑	0uy2f0zmj9	3c	c
+度会郡町村老人福祉施設組合 度会郡町村組合立特別養護老人ホーム真砂寮	0ulir0zh7x	3c	4
+度会養護学校	0uxwb0zn2x	3u	c
+北緯40度公園	16v5219iro	3g	nt
+富士本90度公園	0xo7t15oep	3g	u9
+135度子午線 モニュメント	0v7av0w55g	57	33
+日本標準時統計135度子午線子午線塔	0vptt0w5et	57	2e
+東経135度子午線時計塔	0vpua0w5eo	3m	2e
+33度展望台	0rve70kgdd	57	18x
+東経138度展望台	0vlrp12kx4	57	1cp
+度山窯	0wxqx10q0o	4a	lq
+度島 まちづくり	0st9d0kfy3	3h	18r
+度島町へき地保育所	0sshm0ke86	49	18r
+度島簡易郵便局	0ssdu0ke4e	5d	18r
+北緯40度広場	16w0f18kwd	3g	169
+度忠公園	0vlo50vy29	3g	3h
+度感目黒店	0xie5169bi	7	u8
+度数拝禮碑	0w3ov0xtic	3m	19
+北緯36度 東松山・テヘラン・ラスベガス	0yb6i15jw5	57	co
+度津神社	12a3u13aer	40	sy
+度津神社一之鳥居	129zu13abg	4e	sy
+度津神社御由緒	12a2g13adz	3m	sy
+度津神社 神門	12a3h13aer	4e	sy
+36度線モニュメント	0yan516c3n	3e	ck
+北緯31度線モニュメント	0nkq60muxv	3m	1fk
+東経130度線モニュメント	0hxj80lfly	3m	1fn
+北緯33度線展望台	0rvek0kgd1	57	18x
+北緯31度線展望広場	0nkqd0muxz	3g	1fk
+茜浜緑地東経140度線通過標	0xjzz16uyf	3m	a5
+北緯36度線通過点	0yajp123h3	57	1a7
+糖度20度越え 甘くて美味しい富来ネギ	0t5ki0p3uw	3d	dj
+北緯45度通過点	1hl6b1ati6	57	5p
+北緯45度通過点	1hl6q1auhw	3m	5p
+北緯45度通過点 モニュメント	1hl6q1agxn	3m	5p
+座135	0xpne1691h	1j	vi
+座135 神田神保町	0xn3x16crg	18	u6
+岡谷スカラ座7	0yfbm12on1	4i	1a0
+Book座Cafe	0tnz80mrpa	1a	12s
+座Dining たわわ	0vis41201m	7	1cv
+座 Dining たわわ 津駅前店	0vkss0ze2i	1j	l
+座Diningたわわ 白子駅前店	0vsp60zk0t	1k	r
+座kitchen	0xlhg16dae	7	u0
+座 Standbar Base	0xknv16chk	1j	v3
+座YEBISU	0w7ri13mcy	7	1da
+座・YEBISU	0w3bs13e9w	1j	1db
+座○楽	0xjmk1665v	7	tz
+座々丸	0wsno15r9g	7	11d
+座々山	124dt17860	45	ke
+座々 本町店	0vh7i0x84v	1k	eb
+座・いっく	0ziqm0zp2f	7	zu
+座え門	0yxa116lgg	7	187
+いて座おこのみやき	0pj310oh4d	o	i7
+座オリオン	0u7q70ofcx	3i	jf
+きもの座かたおか	0vngt0yl9s	55	3
+笑ん座カフェ	0wwil15utz	1a	11f
+座・ガモール	0xq0116b07	2w	vi
+座・ガモール	0xq4t16aua	2c	vi
+座ガモール2号店京都館 すがものはなれ	0xq6v16aqa	4a	vi
+さんご座キッチン	0dbj90ghdg	1a	xe
+座ギャラリー喫茶	10dp414b5d	1b	t3
+天神森ハウス 座・くるり	0w1920xnsr	3n	1f
+座・グラン東京	0xkw416cgr	1o	v3
+居酒屋うら座ぐゎー	0drw20gru3	1j	wb
+居食屋・座・さかな座	09b0f08zki	1k	x7
+座・じゅう兵衛	0wwy210tua	7	ln
+座・スーパーマーケット	0xrw816ink	2a	vf
+座・なかむら麺匠	0uucs0qpos	1o	p7
+木の座の泉公園	0w9x00yboz	3g	xw
+座はやま	0v8hg0y7py	1a	gb
+座バーン	0t5ee0nz9y	1k	df
+座 ヒデキ!カンゲキ!	0wwmd15v8b	5e	11f
+鈴鹿10座ビジターセンター	0wbb50yyoh	2s	xm
+鈴鹿10座ビジターセンター	0wdiu0z39a	2s	xm
+おばんざい座ぶとん	1dego19ti9	3	6j
+オペラ座プリンセスハウス	0xzwj16syn	28	9w
+座 プロローグ	0xq5d16bsv	3i	vi
+岩崎博物館ゲーテ座ホール	0x3gx164kh	3i	10i
+岩崎博物館ゲーテ座ホール	0x3l4163jj	3i	10i
+グリル座ボス	0xnyx161nd	v	ur
+グリル座ボス 東中野本店	0xnw0166u6	v	u1
+ホテル 座 みかさ	0xp7u16fer	3z	u7
+プラ座ゆ	0zpvh10wj3	4s	iv
+座らんばぁ	0rb8f0l6a0	1k	190
+座らんばぁ	0sdlj0ovjy	1k	dk
+座リエゾン23	0w5n80y09x	w	xh
+ミモ座リゾート	0vx8u14y6y	3d	1cc
+座りや	0wqgb14r01	5j	119
+座り呑み きゃばあ	0w5x70xsu4	1k	12
+座り喰いそば・うどん一美	10c1818qdm	1	13y
+カッパの座り石	15mex1a5h2	3m	o7
+裸婦 座る	0wpvi15yja	3e	11c
+座る婦人像	0vhiy0x82o	3e	eb
+座れる晩杯屋 大森東口本店	0xeqv16aab	1k	ue
+座れる立飲み 魚匠屋	0xn2h16dge	1j	u6
+座れる角打ち PAL〜晴る〜	0t22j0mcl6	1k	137
+座一番	0slid0n1sd	7	11y
+買取ぷら座 一蔵	0vkjf0wweo	4a	3j
+座三和スタジオ	0vjwn0x0wu	3i	2v
+ホホホ座三条大橋店	0w6260xswp	1a	12
+座・上海	12dig14qui	12	t7
+座・中村	0uus60qpq0	7	p7
+ギフト座丸八	0w5zl10j1u	28	sd
+座主橋	149wv18oev	4m	hs
+焼肉 座 久米川店	0xr3u15qfk	5i	uu
+座亥	0vncs12sgl	7	1d4
+羽う座京都五条烏丸	0w51x0xrzq	1v	11
+鮨居酒屋 座倶	0vj651218f	3	1cv
+3びきのこぶた 座光寺	0xaua12aeu	7	1b0
+ソフトバンク座光寺	0xaiu12ait	3y	1b0
+菖蒲山 座光寺	0x6t50ufxp	40	1f8
+座光寺PA/スマートIC(上り)	0xb8p128kt	2b	1b0
+座光寺PA/スマートIC(下り)	0xbib128va	2b	1b0
+座光寺PA (上り)	0xbeg128qm	2m	1b0
+座光寺PA (下り)	0xbcq128ql	2m	1b0
+座光寺万十製造本舗 川本屋	0xamb12a77	1i	1b0
+座光寺公民館	0xail129lr	3h	1b0
+原宮崎公会堂(座光寺公民館分館)	0xb8i128tb	3h	1b0
+座光寺内科医院	0xpae12fj9	2h	1b2
+座光寺医院	0vbd9130f5	2h	1cn
+座光寺商工会館	0xamj129vy	4b	1b0
+座光寺小学校	0xau4129q0	43	1b0
+座光寺氏家中の道	0xdl512cde	57	1b4
+座光寺自治振興センター	0xajb129mp	3w	1b0
+座光寺郵便局	0xac6129x8	5d	1b0
+座光寺食堂	0xadf12a59	8	1b0
+レプス座八起	0wozs1529j	7	105
+いて座公園	0oxeh0mlvx	3g	1gd
+いて座公園	0r7zc0l492	3g	190
+うお座公園	0owsd0mknr	3g	1gd
+おうし座公園	0owzt0mknn	3g	1gd
+おうし座公園	0r88k0l4xw	3g	190
+おとめ座公園	0ox9m0mlar	3g	1gd
+おとめ座公園	0r8270l4lg	3g	190
+おひつじ座公園	0owq00mkqp	3g	1gd
+おひつじ座公園	0r8990l529	3g	190
+かに座公園	0ox7r0mkx1	3g	1gd
+かに座公園	0r8av0l4ml	3g	190
+さそり座公園	0oxem0mlrb	3g	1gd
+さそり座公園	0r7x80l4d2	3g	190
+しし座公園	0oxch0mkwj	3g	1gd
+しし座公園	0r86p0l4ma	3g	190
+てんびん座公園	0oxis0mlc9	3g	1gd
+てんびん座公園	0r7vq0l4hg	3g	190
+ふたご座公園	0ox100ml31	3g	1gd
+ふたご座公園	0r8br0l4vh	3g	190
+みずがめ座公園	0owtz0mkdj	3g	1gd
+みずがめ座公園	0r8gq0l4zo	3g	190
+やぎ座公園	0owra0mkbs	3g	1gd
+やぎ座公園	0r7s10l4ae	3g	190
+オリオン座公園	0r8190l45y	3g	190
+もんぜんぷら座公衆トイレ	0zoo912zah	2x	1at
+えん座北新地店	0vhyo0x7ta	1j	ee
+ちゃんぽん座十鉄ゆめタウン広島店	0ut9p0qpph	7	p9
+ひめ座協同組合	0tnys0rd8b	4a	qs
+座古海産	0ve6f0w4tx	5i	30
+座右	0vty60vebs	4a	2r
+座右の麺	0vjut0wyck	7	3j
+座右の麺	0vk1n0wy2z	7	3j
+座吟	0zj9v0zot9	1k	zu
+座呑み処 かすが	0vgy20x5eh	5e	en
+豚しゃぶしゃぶ 座和めき	0xk6316c8d	s	v3
+座・和民	0vips12046	5e	1cv
+粋の座(和特選)・和酒	0xmr4168ce	5i	um
+なかの座咲くらKAN	0sd4x0ovas	55	dk
+シャイン座喜味	0dq690glc3	4b	xc
+シーレイク座喜味	0dqog0gm5y	31	xc
+三等三角点 座喜味	0dqho0gldp	57	xc
+座喜味	0d6e90gk1s	31	wk
+座喜味	0dq170glil	31	xc
+シーレイク座喜味コミュニティハウス	0dqpg0gm4u	3h	xc
+座喜味そば	0dpsv0glgv	5j	xc
+座喜味世ぬ主の妻の御墓	0dq5e0glp4	3m	xc
+座喜味児童公園	0dq170gle7	3g	xc
+座喜味入口	0d66g0gk53	31	wk
+座喜味入口	0dq430gm4p	31	xc
+読谷村シーレイク座喜味公園	0dqss0glza	3g	xc
+座喜味公民館	0dq6h0glji	3h	xc
+座喜味城	0dqha0glcs	3m	xc
+座喜味城二の郭	0dqgs0gldf	57	xc
+世界遺産-座喜味城跡	0dpiy0glj4	51	xc
+史跡 座喜味城跡	0dqd60gldy	3m	xc
+座喜味城	0dqha0glcs	3m	xc	座喜味城跡
+座喜味城	0dqha0glcs	3m	xc	座喜味城跡公園
+座喜味城跡公園	0dqjw0glbr	3g	xc
+座喜味城跡公園	0dqpc0glba	3m	xc
+座喜味城跡 南側駐車場	0dqbf0glhf	5k	xc
+座喜味城跡駐車場	0dqc00gldd	5k	xc
+読谷村シーレイク座喜味大公園	0dqq50gm57	3g	xc
+座喜味家族壕跡之碑	0dq040gl85	3m	xc
+座喜味茶房	0dq8y0gmoi	7	xc
+座喫茶 -ザキッサ-	0z5bx1349g	1b	193
+座嘉武井(ざかんがー)公園	0d4ba0gkio	3g	wk
+隠の座 四谷荒木町	0xmj4169si	4a	um
+座坐の場/みん	0t2kx0m9vn	1a	136
+語らい座 大原本邸	0vaac0tikj	57	mo
+座安	0d7kg0gfsb	31	xd
+座安保育所	0d7t60gfxv	49	xd
+座安入口	0d7rf0gfot	31	xd
+座安小学校	0d7ow0gg17	31	xd
+豊見城市立 座安小学校	0d7re0gg26	43	xd
+座安幼稚園	0d7uc0gg3e	49	xd
+豊見城市立 座安幼稚園	0d7u10gg3e	49	xd
+座安駐在所	0d7ny0gfo6	58	xd
+座安鮮魚店	0hzqd0kf1p	5i	1fs
+麺や座家	0x7er1738n	n	9m
+麺や座家	0x9ui173sa	n	9m
+座・寿鈴	0p5oz0n2lg	7	1gc
+わらび座 小劇場	1616k187cm	3i	15q
+座屋	0xlb816dem	7	u0
+銀座 座屋	0w6lv13mnu	7	1da
+銀座 座屋	0xlb816del	7	u0
+座屋神戸	0vhou0wjua	7	36
+座川内公民館	0st5d0l562	3h	1y
+座市 The Ichi	0xmnm168ir	55	um
+座布団本舗	0vfff0x8a2	4a	eb
+999車掌さんの座席ベンチ	0trka0nbpl	57	128
+座府	13md818r2p	31	hh
+ながらの座・座	0w61c0xzgt	3t	xh
+中華そば座座	0xrby15zz7	n	vc
+座座	0vhhi0xb6o	3c	ef
+座座はなれ	0wirj106sw	1k	r7
+座座ふしみ	0wieg107pm	7	r5
+呑み座 心	137wm18njl	5e	h7
+座忘	0yylx155ws	7	16f
+座忘庵	1dew319p7n	7	6a
+座房	0viu01202r	1j	1cv
+座房 zavo / 世田谷	0xkb2163m6	55	tz
+座撒椒 ザ サンショウ 渋谷店	0xkks167ys	1o	v2
+座・散椒	0xkkq167z5	12	v2
+調体和塾い座整体の間	0vh8o0x840	4f	eb
+離れ座敷	0vogg0xawf	3m	e0
+座敷28酒場満点どり	0wiad108bs	1j	r5
+お座敷bar籠	0zhxi0zovg	1k	zu
+お座敷cafe 輝	0w56b0q4z4	1a	ok
+母子そば座敷 いまきた	0w70n0wmot	0	2f
+お座敷ケンちゃん	10xii14ne1	1j	tv
+お座敷こねこ	0vi0m0xapz	1j	ef
+お座敷スナック BLACK	0wyu616p2y	5e	9s
+お座敷そば処 ふじ竹	0xj5s170le	0	9a
+お座敷ダイニング ティカ	0xlx116dil	17	u0
+お座敷 とやま鮨	0zsk010w8q	3	iv
+和洋折衷お座敷バル 女神之なほりあひ	0vfiw0xae2	1o	er
+お座敷フレンチ ラ・カシェット	0w5ew0xs6d	x	11
+座敷わらし	0xded15kha	1k	114
+座敷わらし伝説の宿緑風荘	17k4e19ou0	1s	nk
+お座敷中華芳蘭亭	0wiod1088s	12	r5
+お座敷串天竹つぼ	0tx9u0ng4z	1k	j9
+お座敷・個室和食家 さかな亭	0vjj00xgwj	3	ea
+山形駅前お座敷個室居酒屋 しあわせや	1344617kn2	4h	k1
+お座敷倶楽部	0vjlo0zcvh	1k	l
+座敷僚華	0rfsr0my64	7	yp
+座敷 僚華 すいぜんじ店	0rf7p0n1fe	1o	ys
+お座敷処 さざなみ	0zdpz184jk	7	17v
+座敷割烹錦	0uql20u495	c	1dt
+お座敷 十々八	0zs4t10wa3	7	iv
+お座敷千本一	0wbss14f33	4	1cu
+お座敷天ぷら おかめ	0xkzb16dkm	a	u0
+そば座敷平吉	13uw617hqg	0	jv
+そば座敷平吉	14buq16etz	0	ki
+御座敷梅林(お座敷梅林)青輝園	0s5660mixz	3g	120
+座敷童子	0xbjl0scv3	3e	1ew
+座敷茶廊Coten	0vt2h0vhg4	1a	2r
+座敷蔵	16hl81708j	51	164
+ひとみ座文庫おもちゃ病院	0xczg163av	27	10c
+穏の座(日本文化Bar)	0xmju169t9	1k	um
+壱の座 有楽町串酒場	0xlco16ctl	1j	u6
+座・朋	0vgsx0x7df	1o	et
+座望庵駐車場	0yiwp11s07	5k	1ab
+なかの座 本館	0sd570ov9l	55	dk
+オリオン座村	0e4ct0h45u	1j	wr
+立川けやき座 東京大衆演劇協会	0xnbz15lvw	3i	vb
+座松本	0vb2e0xdfk	7	ei
+座架依橋	0x71415iyg	4m	100
+座架依橋東詰	0x6zv15k7l	4m	10f
+座・桜	0sji30mj6z	1k	124
+カフェ座楽	0w5e80xtej	1a	19
+カレー座 楽	0vgmg0xxdd	5j	gb
+座楽	0xn8416cgv	1o	u6
+座楽呑	12eai14uth	7	t7
+あじわい座楽喜久	0wxf10rce1	o	od
+あじわい座楽喜久	0wysx0r8u7	u	od
+座楽工房一級建築士事務所	0vjk012e7e	4h	1d6
+座楽 新宿西口店	0xmwp167z8	1j	um
+座標	1exq41bx8l	3e	65
+緑の座標	0ys5012vw6	3e	193
+錦町温泉センター(座標不明瞭)	0q5gk0n8ka	4s	z8
+入来温泉センター(座標誤差あり)	0p9vh0mg55	4s	1g7
+四季の郷温泉(座標誤差有り)	0t6rm0y4f6	4s	bd
+座江戸	0xob016f8z	4h	u7
+座波	0d6230ghb4	31	xa
+座波レンタカー	0d5y60gh7q	39	xa
+座波保育所	0d60h0gh4v	49	xa
+座波建設	0df840gj44	3d	x4
+座波菓子店	0dczq0gk9v	1i	xe
+ホホホ座 浄土寺本店	0w77i0xukq	4k	18
+うお座・海鮮食堂	0pjfu0oh8s	4	i7
+座・焼肉屋	0xqt716uhj	o	ae
+座牛	0t4uq0mbb3	40	138
+座猫	0xotm16g04	3e	u7
+座王	0pjc10oh9p	7	i7
+座王公園	0w1a210ryt	3g	rr
+座王神社	0w0yk12rql	40	1cl
+光葉町二丁目	0y83416jm9	31	ab	座生川
+座生橋	0y79u16jfq	4m	ab
+座生荘	0y7k916jis	4b	ab
+座生見晴らし公園	0y6rp16j1i	3g	ab
+座・白沢	0zpne14zat	48	16w
+大浦くじら座礁の地	0ogdh0lxn4	3m	1fi
+おかげ座 神話の館	0uzye0zubf	51	2
+福聚山大光寺事務所(座禅会)	11p8b16lkc	4b	14e
+微笑会 ~女性のための座禅会~ 人間禅(東京&横浜)	0xpfq16dl5	3g	u7
+西来庵大徹堂(座禅堂)	0wuwe15wwg	40	11f
+座禅堂山	13bzp18g94	45	h5
+座禅山	100o215j06	45	vw
+座禅川橋(平塚市)	0ww5o15ahq	4m	10e
+座禅川橋(平塚市)	0wwdj15a6j	4m	10e
+座禅洞診療所	0x3ux1001g	2h	lx
+座禅温泉	101b215fl2	50	16y
+座禅石	0ovma0mlh8	57	1gd
+座禅石	0xpzl16bl7	57	ul
+座禅石	1232c17uxe	57	15b
+座禅石公園	0ovm40mlh8	3g	1gd
+座禅石公園前	0ovo00mlg0	31	1gd
+座禅荘 Nagara(エンビロン正規取扱店)	0x3x41000n	50	lx
+かに座秋田町店	0u5d40v6n5	1k	pz
+座空	0xk4l168h6	1k	v2
+座空	0xn1e167v2	5e	um
+座空	0y1mt1634p	1j	bf
+つくし座第3幼児公園	0xlgs17901	3g	9f
+まんま座膳家	0vxoo109ip	1k	r3
+えん座苦楽園店	0vm2k0wur9	o	3j
+座蔵	0vsq514vpb	7	1cq
+座・蔵工房	0z7tz0z8gf	4a	zr
+座・蕎麦	0vhk60w4qo	3u	3c
+カメリー座薫	0vfk10x9ct	50	eh
+座裏のすずめ	0vfmn0x7y3	1j	eb
+たばこ座西新	0t43o0m78v	4a	13a
+ホホホ座 西田辺	0vc560x8nk	4k	ex
+座覇商店	0ecv10gxu7	4a	x1
+岩崎博物館(ゲーテ座記念)	0x3bj164gz	51	10i
+よいの座誠 すし誠別館	12pb115kjb	3	tp
+よいの座誠 横手店	15d1r181rp	7	15z
+アール座読書館	0xnq816430	1a	ur
+居酒屋 座談	0x9hi169f9	1j	10a
+座談山	0vlmt11fiy	45	sp
+やきとん座豚	0xoga168jh	7	um
+とし座賄処	185g917x4b	7	1br
+ゲーテ座跡	0x3bp164h2	57	10i
+赤羽オデヲン座跡地	0xtiz169j7	4i	u5
+こと座通り	0xdf115kmn	2o	114
+まいばすけっと 淵野辺こと座通り店	0xdd715kl7	2u	114
+四街道つくし座郵便局	0xl7b178t3	5d	9f
+座酒家 りぐる	0tgz20t253	7	1e4
+居酒屋 座酒菜 喜多見	0xiif15zgh	1j	tz
+ホホホ座金沢	0zluy0zleo	1a	zu
+座銀	0vhgi0x7ls	5j	et
+座銀 DIVeRSITY	0vii70x7g1	n	ee
+座銀 くずはモール	0vunn0xloa	7	fb
+座銀 池田店	0vrk80x2cy	7	fd
+ほぐし座長尾	0vkfn0xcdu	50	f1
+アジア座長町事務所	0zi8j0zog2	55	zu
+GLP座間	0x7x315mpc	2n	10f
+Landcube座間	0x83w15n10	4b	10f
+MEGAFACE1180座間	0x6dd15ndy	2j	10f
+au Style 座間	0x6d915l89	3y	10f
+auショップ座間	0x6d915l88	3y	10f
+はまずし座間	0x6rp15n5a	1o	10f
+アドミール座間	0x70q15mfi	4c	10f
+アンソレイユ座間	0x80j15msv	55	10f
+イオン 座間	0x7yk15mtd	2u	10f
+イオンシネマ座間	0x7zt15moc	4i	10f
+イオンモール座間	0x80t15mp9	2u	10f
+イオンモール座間	0x84z15mvj	2n	10f
+カルチャーセンター座間	0x8h415mjh	3h	10f
+カレスト座間	0x83w15mru	59	10f
+グリーンメモリアル座間	0x7by15m9m	3d	10f
+ココファン 座間	0x6rf15mrn	2y	10f
+コストコ座間	0wxuo1589b	2u	118
+サニープレイス座間	0x73d15lke	2n	10f
+シンドバット座間	0x7e915j5z	2s	100
+スカイアリーナ座間	0x7oq15l5i	2r	10f
+スズキ・カーズアイランド座間	0x6ih15maq	59	10f
+ソルテリア座間	0x6kh15kbl	57	10f
+タイムズハーモス座間	0x6ik15ls1	5k	10f
+タイヤガーデン座間	0x76w15n22	59	10f
+チャンスセンターイオンモール座間	0x80g15mt4	2j	10f
+ハーモニーホール座間	0x75z15lgz	3i	10f
+ミオカステーロ座間	0x6ii15ku1	37	10f
+レスト・ヴィラ座間	0x79415kea	3c	10f
+レッドバロン座間	0x64d15m1m	59	10f
+ロジクロス座間	0x6sg15mxa	2n	10f
+ワイルドビーチ座間	0x7y815mid	5b	10f
+三菱自動車 座間	0x6cx15nfr	59	10f
+佐川急便 座間	0x68r15nav	4b	10f
+小田急マルシェ座間	0x6h815kyh	3n	10f
+座間	0x7bo15ka5	31	10f
+プロロジスパーク座間1	0x7pu15mob	4b	10f
+座間1丁目	0x78w15k70	5k	10f
+プロロジスパーク座間2	0x7mk15mow	4b	10f
+小田急マルシェ座間2	0x6ha15kxj	2o	10f
+座間2りんかん	0x6c015msx	59	10f
+座間2丁目	0x6l815ka3	5k	10f
+座間bar 俺の店	0xarb15q98	1k	v6
+小田急マルシェ座間II	0x6h215kx4	3n	10f
+座間あおば整骨院はりきゅう院	0x8ik15lza	4f	10f
+座間ガーデンクリニック	0x6h215kv9	2h	10f
+座間キャンプ前	0x7cp15kmt	31	10f
+座間キリスト教会	0x8aj15myt	40	10f
+ムート 座間くりはら	0x6b515mnx	3c	10f
+サイボー座間グラウンド	0y0dv16a25	2s	cb
+座間ゴルフコース	0x7hf15mk7	2l	10f
+座間ゴルフスタジオ	0x7e715mis	2l	10f
+座間ゴルフ練習場	0x7e315mjn	4b	10f
+ファミリーマート 座間センター	0x85615n60	47	10f
+座間タイヤ	0x82715lmk	4a	10f
+座間タイヤ商会	0x82015lm9	59	10f
+ブックオフ座間ノジマ店	0x81715nbi	3y	10f
+座間ハイツ	0x4v215krd	37	111
+イオンシネマ座間バイク駐輪場	0x7yy15mnn	5l	10f
+座間バプテストキリスト教会	0x6m915l3y	40	10f
+座間ひばりが丘2丁目	0x6rk15ndj	5k	10f
+セブンイレブン 座間ひばりが丘4丁目店	0x6kb15nf8	2k	10f
+セブンイレブン 座間ひばりが丘5丁目店	0x76z15n1q	2k	10f
+ウエルシア座間ひばりが丘店	0x6jo15nee	2y	10f
+シャトレーゼ 座間ひばりが丘店	0x6ra15n7q	1h	10f
+ビッグヨーサン座間ひばりが丘店	0x6ib15nfo	5i	10f
+ファミリーマート 座間ひばりが丘店	0x6rg15ncn	2k	10f
+ローソン・スリーエフ 座間ひばりが丘店	0x6ve15nex	2k	10f
+丼丸 座間ひばりが丘店	0x78n15nhe	g	10f
+業務スーパー 座間ひばりが丘店	0x6tt15nbe	2u	10f
+チケパ 座間ひばりが丘第1	0x79u15n1g	5k	10f
+座間ひばりが丘郵便局	0x6u715ndz	5d	10f
+座間ピアゴチャンスセンター	0x6ns15kgn	2j	10f
+サン・ライフ 座間ホール	0x7fy15mzb	3d	10f
+座間メンタルクリニック	0x6gx15kwb	2h	10f
+座間リバーサイドメモリアル	0x6c115jax	3d	10f
+ファミリーマート 座間一丁目店	0x7cl15k7w	2k	10f
+座間三菱自動車販売	0x6d015nft	59	10f
+座間下宿	0x6t715k94	31	10f
+座間中学校前	0x7hl15ldl	31	10f
+座間中宿	0x76915k6r	31	10f
+座間中宿郵便局	0x75v15k7i	5d	10f
+ハイム座間中谷1号棟	0x6kd15mb1	37	10f
+ハイム座間中谷2号棟	0x6kw15mcd	37	10f
+ハイム座間中谷3号棟	0x6jw15mcu	37	10f
+ハイム座間中谷集会所	0x6kz15mb3	3h	10f
+NISSAN 座間事業所	0x77c15mtr	47	10f
+日産自動車 座間事業所	0x7ak15mvz	59	10f
+座間二丁目	0x6mc15kap	31	10f
+ロジクロス座間交差点付近	0x6sc15n26	2n	10f
+レックス座間住民専用駐車場	0x6lv15lwe	5k	10f
+座間保育園	0x69v15kz7	49	10f
+コストコ座間倉庫	0wzrg15ejc	2u	zy
+コストコ 座間倉庫店	0x6mq15mzs	2u	10f
+座間児童館	0x6av15l4e	3h	10f
+イオンモール座間入口	0x85415myd	31	10f
+座間入谷五丁目局	0x5yf15l75	3q	111
+ウエルシア 座間入谷店	0x5z515kv2	54	10f
+サンクス座間入谷店	0x6s815knm	4a	10f
+ローソン 座間入谷店	0x6nb15kj1	2k	10f
+新鮮市場 なかや 座間入谷店	0x6ly15kj5	2u	10f
+タイムズ座間入谷第2	0x6l615krr	5k	10f
+ファミリーマート 座間入谷西店	0x7av15kzt	2k	10f
+座間公園	0x7ay15kgu	3g	10f
+座間市立 座間公園プール	0x7ax15kho	34	10f
+イオンモール座間内郵便局	0x81r15mth	5d	10f
+座間動物病院	0x6cr15lrb	3k	10f
+ロジクロス座間北駐輪場	0x6xz15n19	2n	10f
+座間卓球センター	0x7j215lq3	2r	10f
+座間南公園	0x6kf15k9q	3g	10f
+ベルク 座間南栗原店	0x5sh15mjx	2u	10f
+座間厚生病院	0x79s15meg	4v	10f
+座間味	0dcfp0fndj	33	wz
+座間味	0xzm316sqz	7	9w
+ノア|座間味SUP|座間味カヤック|座間味シュノーケル|慶良間SUP	0dcjv0fnlb	4a	wz
+サンメール座間味アネックス St.Maire ZAMAMI Annex	0dcjf0fnkb	1s	wz
+座間味アミュレット	0dcgr0fnj0	v	wz
+座間味コミュニティセンター	0dci50fnhx	3h	wz
+座間味ストーンサークル	0db8b0gllw	3m	wq
+座間味タイヤ	0ebfu0h3kr	59	wg
+座間味ダム管理所	0dcv70fnm2	3w	wz
+座間味プロパン	0ebi00h3ie	3d	wg
+座間味ゆくる館	0dcja0fney	31	wz
+座間味村立 座間味中学校	0dcp90fnle	3a	wz
+座間味地震観測施設は	0dcwz0fnkk	3d	wz
+座間味売店	0dcjl0fnfd	2u	wz
+座間味小中学校	0dcof0fnn6	3a	wz
+座間味島	0dcsr0fnr3	57	wz
+座間味村ホエールウォッチング協会	0dch40fnj4	57	wz
+座間味村商工会	0dcib0fnhc	3o	wz
+座間味村役場	0dcmf0fnir	4c	wz
+座間味村役場座間味浄化センター	0dcms0fnib	4c	wz
+座間味村歴史文化・健康づくりセンター	0dcha0fn9e	3h	wz
+座間味村漁協直売店阿嘉島店	0d9m00flz4	7	wz
+座間味村立座間味幼稚園	0dcoj0fnlo	49	wz
+座間味村立 慶留間中学校	0d8kt0fmoo	3a	wz
+座間味村立慶留間小中学校	0d8lm0fmpm	3a	wz
+座間味村立慶留間幼稚園	0d8lc0fmo4	49	wz
+座間味村観光協会	0dcj40fnfe	5b	wz
+座間味村魚協	0dci40fnhm	4a	wz
+座間味 海の家	0xl1916dn0	1k	u0
+座間味港	0dcfi0fmt5	8	wz
+座間味港ターミナル売店	0dcg20fnfi	57	wz
+座間味港フェリーターミナル	0dcg40fnfa	33	wz
+座間味港緑地	0dcgm0fnfo	3g	wz
+座間味港緑地バスケットコート	0dcdl0fn7x	2s	wz
+座間味漁協	0dcip0fnho	4a	wz
+座間味荘	0dcl10fnew	3z	wz
+座間味郵便局	0dcp30fnf4	5d	wz
+座間味防災設備	0wwtk15ye6	59	10n
+座間味駐在所	0dcjx0fn91	58	wz
+佐川急便 座間営業所	0x68z15nas	3v	10f
+日宝工業 座間営業所	0x7o915nev	3d	10f
+Jaさがみ 座間営農センター	0x6qf15kfm	2a	10f
+座間四ツ谷	0x61k15k1x	31	10f
+デイリーヤマザキ 座間四ツ谷店	0x63c15k1d	2k	10f
+白井織部是房館 (座間城) 跡	0x6r215km2	57	10f
+座間基地	0x91d15kf5	57	115
+寿会 座間子どもの家保育園	0x5vh15mo1	49	10f
+座間子どもの家保育園	0x5vl15mo0	49	10f
+座間子どもの家保育園	0x5x415m7p	49	10f
+小多喜学園・座間孝道幼稚園	0x8hx15mpn	49	10f
+座間孝道幼稚園	0x8i815mpb	49	10f
+座間小児科	0x6gq15lsf	2h	10f
+座間市立 座間小学校	0x6k815jt2	43	10f
+セブンイレブン 座間小松原2丁目店	0x7nw15n7h	2k	10f
+ローソン 座間小松原一丁目店	0x7oc15n0j	2k	10f
+キャンプ座間局	0x8ir15kcq	3q	115
+たべてや座間巣	1d4c01dott	1k	5n
+エスケーユニフォーム 座間工場	0x8j915n03	47	10f
+ガリバー座間工場	0x7xf15n36	59	10f
+朝日新聞 座間工場	0x6av15nai	3d	10f
+座間市	0x74115li3	4c	10f
+座間市上下水道局	0x72215lhm	3w	10f
+座間市 休日急患センター	0x78815lg4	2h	10f
+座間市北地区文化センター	0x8p215mt7	3h	10f
+HELLO CYCLING 座間市役所	0x73s15lgw	4c	10f
+座間市役所	0x73w15lgv	2n	10f
+座間市役所 サン・ホープ児童ホーム	0x6g615myz	4c	10f
+座間市役所 ひばりが丘南児童ホーム	0x6h215nkp	4c	10f
+座間市役所 ひばりが丘・小松原児童ホーム	0x75315nem	4c	10f
+座間市役所入口	0x7az15lhm	31	10f
+ローソン 座間市役所前店	0x72715lhk	2k	10f
+座間市役所 北出張所	0x8oy15mo8	4c	10f
+座間市役所南出張所	0x61w15n1j	4c	10f
+座間市役所市民健康センター	0x78c15lg3	4c	10f
+座間市役所市民球場	0x86m15n79	2s	10f
+座間市役所東地区文化センター	0x6bs15mrc	3h	10f
+座間市役所相模野児童館	0x88p15mkl	4c	10f
+座間市役所福祉部生活援護課経理係	0x75m15ljd	4c	10f
+座間市役所青少年センター	0x6ua15loa	4c	10f
+座間市書道団 第四支部 第二区	0x8vs15mob	4r	10f
+座間市東地区センター	0x6bo15mqj	3w	10f
+座間市栗原コミュニティセンター	0x6ka15m8k	3h	10f
+座間市民体育館	0x7pp15l6o	2n	10f
+座間市民活動サポートセンター	0x75b15ljy	4c	10f
+座間市民球場	0x86715lbj	2r	10f
+座間市民球場	0x88815n8h	2s	10f
+座間市消防本部	0x7lq15l28	4r	10f
+座間市消防本部座間市消防署	0x7jb15l10	4r	10f
+座間市消防署 北分署	0x79515k77	4r	10f
+座間市消防署北分署	0x8d815mid	4r	10f
+座間市消防本部	0x7lq15l28	4r	10f	座間市消防署本所
+座間市消防署東分署	0x6g115n1y	4r	10f
+座間市消防署東分署	0x6gq15mca	4r	10f
+座間市消防署東分署	0x6he15mrm	4r	10f
+座間市特産品・推奨品 とん漬	0x64815l9o	l	10f
+座間市特産品・推奨品 とん漬	0xblm15qdl	l	v6
+座間市社会福祉協議会	0x72x15lji	3o	10f
+座間市社会福祉協議会在宅介護支援センター	0x72p15lji	3c	10f
+座間市立サン・ホープ	0x6ge15myy	3c	10f
+座間市立ちぐさ保育園	0x69815jyc	49	10f
+座間市立ひばりが丘保育園	0x6r515nkd	49	10f
+座間市立ひばりが丘小学校	0x6pn15na9	43	10f
+座間市立ひばりが丘老人憩いの家	0x76h15nly	3c	10f
+座間市立もくせい園	0x6oa15m8d	3c	10f
+座間市立リサイクルプラザ	0x6dj15n20	38	10f
+座間市立中原プール	0x60a15ls9	34	10f
+座間市立中原小学校	0x5vd15lk5	43	111
+座間市立 入谷プール	0x6cx15kiq	34	10f
+座間市立入谷小学校	0x6fy15kln	43	10f
+座間市立入谷老人憩いの家	0x6hu15l2q	3c	10f
+座間市立南中学校	0x64215mio	3a	10f
+座間市立南中学校	0x68y15n1x	3a	10f
+座間市立図書館	0x73t15lfa	3p	10f
+座間市立小松原保育園	0x7qm15n92	49	10f
+座間市立市民交流プラザ プラっとざま	0x94s15mko	3h	10f
+座間市立市民体育館	0x7ox15l5i	2s	10f
+座間市立 市民健康センター	0x78r15lgi	4v	10f
+座間市立市民文化会館 ハーモニーホール座間	0x76f15lh7	3h	10f
+座間市立 広野プール	0x88l15mgs	34	10f
+座間市立座間中学校	0x7eb15li0	3a	10f
+座間市立座間小学校	0x6wl15kb1	43	10f
+座間市立座間老人憩いの家	0x6ym15k1s	3c	10f
+座間市立旭小学校	0x70q15n5l	43	10f
+座間市立東中学校	0x6tu15n5g	3a	10f
+座間市立東原保育園	0x66515n1a	49	10f
+座間市立東原小学校	0x6iv15n09	43	10f
+座間市立東地区文化センター	0x5sh15n63	3h	111
+座間市立栗原中学校	0x6tn15m9i	3a	10f
+座間市立栗原保育園	0x6p715ma4	49	10f
+座間市立栗原小学校	0x6mz15mai	43	10f
+座間市立栗原老人憩いの家	0x6e915mdl	3c	10f
+座間市立相模が丘プール	0x8ko15m88	34	10f
+座間市立相模が丘小学校	0x8hk15mct	43	10f
+座間市立相模が丘東保育園	0x8wq15mse	49	10f
+座間市立相模が丘老人憩いの家	0x8mf15mez	3c	10f
+座間市立相模が丘西保育園	0x8mz15mek	49	10f
+座間市立相模中学校	0x8ag15n6j	3a	10f
+座間市立相模野小学校	0x89u15mel	43	10f
+座間市立相武台コミュニティセンター	0x80q15lza	4b	10f
+座間市立相武台保育園	0x81115m04	49	10f
+座間市立相武台東小学校	0x7y415m9c	43	10f
+座間市立相武台老人憩いの家	0x7sc15ltf	3c	10f
+座間市立立野台プール	0x6ub15llo	34	10f
+座間市立立野台小学校	0x6sx15lmu	43	10f
+座間市立立野台老人憩いの家	0x68h15lo2	3c	10f
+座間市立緑ケ丘保育園	0x7hd15l52	49	10f
+座間市立芹沢公園	0x84i15ma8	3g	10f
+座間市立西中学校	0x6t515jul	3a	10f
+座間市立青少年センター	0x6uj15lo7	4b	10f
+座間市観光協会	0x6gu15kxb	3d	10f
+座間幼稚園	0x7ik15k7i	49	10f
+座間広野台1丁目	0x8j515m5a	5k	10f
+バーミヤン 座間広野台店	0x89y15mjd	12	10f
+スーパービバホーム 座間店駐車場	0x6qs15n0q	5k	10f
+日産労組 座間支部	0x7lr15mvy	3d	10f
+座間整形外科	0x6gx15kw5	2h	10f
+座間木工	0x8sk15lhz	3d	115
+スーパー三和 座間東原店	0x6pa15n0q	2u	10f
+パリクロアッサン 座間東原店	0x6p815n0l	1f	10f
+マツモトキヨシ座間東原店	0x6ob15mxz	2y	10f
+ホリデイスポーツクラブ座間林間	0x7k715n6p	4b	10f
+ホリデースポーツクラブ座間林間店	0x7qx15ld6	2p	10f
+ざまくりめだか 座間栗原メダカファーム	0x6kv15m15	35	10f
+サンクス 座間栗原中央店	0x67915m3q	4a	10f
+ファミリーマート 座間栗原中央店	0x67615m3j	2k	10f
+ローソン 座間栗原北店	0x79c15lzq	2k	10f
+ローソン・スリーエフ 座間栗原店	0x6r115m59	2k	10f
+座間歯科医院	0x76115k5k	4n	10f
+座間洋らんセンター	0x7kh15mhy	4a	10f
+座間洋ランセンター	0x7tf15lva	28	10f
+バンテック座間流通センター	0x7m515n2v	3d	10f
+GLP座間物流センター	0x7uu15mp1	4b	10f
+座間皮フ科	0x6iw15ke9	2h	10f
+座間相模が丘4丁目	0x8dn15myk	5k	10f
+座間相模が丘4丁目第2	0x89215n15	5k	10f
+座間相模が丘6丁目	0x8ou15n4p	5k	10f
+座間相模が丘6丁目第2	0x8gx15mx0	5k	10f
+ファミリーマート 座間相模が丘二丁目店	0x8yq15mmf	2k	10f
+ローソン・スリーエフ 座間相模が丘店	0x8pw15n3t	2k	10f
+座間相模が丘店	0x8wy15mbs	1p	10f
+リンガーハット 座間相模ケ丘店	0x84q15n41	n	10f
+まいばすけっと 座間相武台1丁目店	0x83e15lmp	5i	10f
+ローソン・スリーエフ 座間相武台三丁目店	0x84n15m1x	2k	10f
+デジタルドック座間相武台店	0x8j815m5z	4a	10f
+ドスパラ座間相武台店	0x8j715m5p	3y	10f
+チケパ 座間相武台第1	0x87915lsd	5k	10f
+座間神社	0x7ed15k83	40	10f
+座間神社	0x7gc15kds	40	10f
+座間神社前	0x7dx15k50	31	10f
+座間神社 御神水	0x7fa15kdh	4e	10f
+座間神社 鐘楼	0x7g215kdf	40	10f
+イオンモール座間 立体駐車場	0x7zw15mtx	5k	10f
+スシロー 座間立野台店	0x6kh15lre	3	10f
+焼きたてのかるび 座間立野台店	0x6l415lqu	7	10f
+座間立野台郵便局	0x6j615lrq	5d	10f
+タイムズカー 座間第2駐車場	0x6k915kxd	5k	10f
+オダクル座間第3(ホシノタニ団地)	0x6k015kx5	2n	10f
+座間経営支援事務所	0w64y10csp	3d	rm
+座間総合病院	0x7j415kzl	31	10f
+ニューヤマザキデイリーストア座間総合病院店	0x7i115ky7	2k	10f
+座間総合病院 看護部	0x7j115kz8	4v	10f
+座間総合高校	0x74415m75	5m	10f
+神奈川県立座間総合高等学校	0x72t15m8k	5m	10f	座間総合高校
+座間総合高校前	0x77f15mbk	31	10f
+神奈川県立座間総合高等学校	0x72t15m8k	5m	10f	座間総合高等学校
+まいばすけっと 座間緑ヶ丘4丁目店	0x7ju15le1	5i	10f
+本家かまどや 座間緑ヶ丘店	0x7jr15le4	l	10f
+座間緑ヶ丘郵便局	0x7ar15ljw	5d	10f
+クロロフイル座間美顔教室	0x6ja15kv5	50	10f
+座間耳鼻咽喉科クリニック	0x6kf15kva	2h	10f
+座間自動制御所	0x8g115mgk	4b	10f
+座間自動車工業	0x63w15jyi	59	10f
+慈恵会 座間苑	0x6bb15jxn	3c	10f
+座間英明会計事務所	0xpvs16ik7	3d	vf
+座間表具店	0wtxx1625h	4a	110
+座間警察署	0x6kg15kfp	58	10f
+ブックオフ 座間警察署前店	0x6l315kdo	4k	10f
+座間警察署北	0x6o615kis	31	10f
+座間警察署裏	0x6ji15kgp	31	10f
+レストヴィラ座間谷戸山公園	0x6mh15l1r	3c	10f
+座間谷戸山公園	0x70q15l85	3g	10f
+座間谷遠山公園東入口駐車場	0x79915lbn	5k	10f
+座間豆腐店	0xymj16vqj	5i	9w
+名糖牛乳 座間販売所	0x6lu15k33	5i	10f
+座間跨線橋	0x6yr15jy9	4m	10f
+座間近代乗馬クラブ	0x7og15mie	2s	10f
+座間郵便局	0x8qy15m7a	5d	10f
+座間郵便局前	0x8qb15m5f	31	10f
+ファミリーマート 座間郵便局前店	0x8qa15m4i	2k	10f
+座間郵便局駐車場	0x8s215m7k	5k	10f
+レックス座間陽だまりの丘	0x6jx15lwh	37	10f
+日本基督教団 座間集会所	0x6kx15kua	40	10f
+座間電気	0xxo516tmk	3y	9w
+座間電気商会	0xxo316tmm	3y	9w
+座間電気商会沼南営業所	0xxi216v7k	3y	9w
+座間電話局前	0x6q315kbl	31	10f
+座間霊園 天空の郷	0x7pu15mfy	3s	10f
+座間養魚場	0xyzu16v2a	3k	9w
+座間駅	0x6fi15kyy	31	10f
+座間駅 バスターミナル	0x6gk15kyi	3b	10f
+座間駅入口	0x6ej15kus	31	10f
+座間駅前	0x6ft15kv8	5k	10f
+座間駅前クリニックビル	0x6gy15kwa	4b	10f
+座間駅前交番	0x6gg15kyi	58	10f
+ミネドラッグ 座間駅前店	0x6h115kyu	2y	10f
+ローソン 座間駅前店	0x6hd15ku4	2k	10f
+横浜銀行 座間駅前支店	0x6gg15l02	5g	10f
+チケパ 座間駅前第2	0x68315kup	5k	10f
+座間駅前郵便局	0x6cd15l3w	5d	10f
+買取専門店おたからや 座間駅西口店	0x6gd15kvn	38	10f
+座間駅西口第2	0x6kr15kv4	5k	10f
+神奈川県立座間高等学校	0x68v15knn	5m	10f	座間高校
+神奈川県立座間高等学校	0x68v15knn	5m	10f	座間高等学校
+ほまれ座防府	0u4d60oslw	7	jo
+座面パーキング 月極駐車場	0wyxn16q8x	5k	9s
+座面公園	0wywg16q9t	3g	9s
+座頭ころがし	0x4ap15gyt	3m	100
+座頭小路のいちょう	1694i174a4	57	164
+座頭市	0xgce165o9	1j	v7
+座頭市の碑	0z4h117fk5	57	185
+座頭市物語の碑	0xnmx18e0b	3m	9r
+座頭市物語発祥の地	0xnmg18e0c	57	9r
+座頭清水	15n1k181me	46	165
+座頭町	126at17re6	31	15b
+座頭石	180bh17tq0	31	1br
+座頭石つり堀	1808p17tom	2s	1br
+座頭谷	0vqua0wsjs	31	3j
+西郷村 座頭転ばし展望台	10pdr17ajx	57	155
+魚肉菜 座頭 道安	0sixc0mj0q	7	124
+座食BAR欒 なにがし	0wrl90zy5i	7	r0
+座食 Bar 欒 なにがし 知立	0w42o10j8x	1k	sd
+座食ダイニング 和の蔵	10w6o138ee	7	sw
+座・高円寺	0xnvk164ig	3i	ur
+杉並芸術会館 座・高円寺前	0xnuf164i8	31	ur
+座魚場 まるこ	0xju016cbn	7	v3
+座 麻婆唐府	0xogo1688p	1o	um
+座・麻婆唐府	0xpy1168rq	12	vi
+座・麻婆唐府 池袋店	0xmdj16f3s	12	u0
+庫-kho-	0xlcl16e15	28	u0
+庫仙	0vbjc0tifd	4a	mo
+庫元はりあんま治療院	1f0tk1f6xv	4f	4q
+センシュー庫内 コンサル	0v6oc0x40t	3d	e9
+庫内洋紙店	0vgzm0xf1y	28	f9
+庫吉	0xqeu188pa	1k	9r
+庫富	1cav81bjsj	31	5r
+庫富コミュニティセンター	1cacb1bhai	3h	5r
+庫富局前	1ca5o1bh6w	31	5r
+庫富橋	1c9zw1bhos	4m	5r
+庫富橋	1ca5x1bh7j	4m	5r
+庫富生活館	1ca6j1bha3	3h	5r
+庫富神社	1ca6d1bh0e	40	5r
+庫富簡易郵便局	1ca681bh6q	5d	5r
+庫富電話交換所	1ca401bhmx	3n	5r
+庫料理 やまざき	100bm1317x	1k	19b
+庫書房	0ve5b0xut3	4k	g6
+庫流・みわ着物着付教室	0w3kc13hku	3h	1dc
+丸興山 庫蔵寺	0uyoi102vn	40	s
+兵庫県指定文化財 庫裏	0vjo70x17s	3m	2v
+堀越癪観音 庫裏	0uqhq0x7zq	40	al
+妙法寺 庫裏	0xbhp13i7h	40	kx
+妙法院 庫裏	0w4o30xt82	40	19
+山渓禅寺 庫裏	0vn2n0ykoo	40	3
+庫裏	0se5f0m2d1	40	1w
+庫裏	0utsg0ql18	4b	pe
+庫裏	0uyaw0x0cz	40	f5
+庫裏	0v0er0up8x	4b	1dn
+庫裏	0vean0we11	4b	3e
+庫裏	0vjog0x17w	4b	2v
+庫裏	0vjtk0y1ra	40	1m
+庫裏	0vqdt0rjfe	3w	ox
+庫裏	0vvdb0xnht	40	1c
+庫裏	0vvnl11770	4b	sm
+庫裏	0vxjk0xm1c	40	1i
+庫裏	0w1270xtzv	40	13
+庫裏	0w1z40yd7a	4b	xn
+庫裏	0w6pd0xure	4b	18
+庫裏	0w7yx0xs83	4b	10
+庫裏	0wa2p0tzgx	4b	n1
+庫裏	0wbm50yz7z	40	xm
+庫裏	0wq7q0ui3m	4b	1f2
+庫裏	0wvpj0wt40	4b	1q
+庫裏	0xmye143jq	4b	l1
+庫裏	0xo9q144o1	4b	l6
+庫裏	0y48m15rrl	3m	cd
+庫裏	0zjv30zq08	40	zu
+庫裏	0zvcj10gkf	4b	j4
+庫裏	11t2w16ile	4b	14e
+庫裏	12ip513dn1	40	sy
+心念寺 庫裏	0vn170yklx	40	3
+本念寺 庫裏	107tz0zysn	4e	zp
+金剛寺 庫裏	0w65o0xtqj	4b	19
+長岳寺 庫裏	0v7j20xz3m	40	ga
+庫裏 くり	0xl7e16csi	1k	u0
+和酒場 庫裏 人形町店	0xmc616egm	1j	u0
+庫裏客殿	0uqj80xlip	4b	g3
+庫裏本坊	0wsuy15wu2	4b	11f
+庫裏銀座	0xjxs16dpg	1o	u0
+庫裏門	0vvdj0xnim	40	1c
+庫裏門	0xk8u0wapb	4b	x
+Dining 庫裡	0xnam15r2q	1k	u9
+ダイニングガーデン庫裡	0tky90moto	10	12o
+一徳寺 庫裡	0ws05155ni	40	105
+久成寺 庫裡	0wtkz1577y	40	105
+勝福寺 庫裡	0wr0e152sg	40	105
+善栄寺 庫裡	0wt2b151cd	40	105
+圓林寺仮本堂・庫裡	0unxw0s1os	40	p6
+大久寺 庫裡	0wodv151hl	40	105
+大光院 庫裡	0wt53154lq	40	105
+妙善寺 庫裡	0wpv8154fj	40	105
+妙経寺 庫裡	0woes1527k	40	105
+宗繁寺 庫裡	0wtjv150kb	40	105
+宝金剛寺 庫裡	0wrg31563z	40	105
+岩泉寺 庫裡	0wkxy150k2	40	105
+庫裡	0t52k0mbov	3w	138
+庫裡	0tg7u0wyns	4b	b7
+庫裡	0usdm0y0dd	4b	g5
+庫裡	0v4470xmxm	4b	gv
+庫裡	0vhx70y408	4b	gb
+庫裡	0vo6w0wzds	4b	2j
+庫裡	0vrlg0xrus	4b	z
+庫裡	0vw0e0xm1k	40	1c
+庫裡	0vwx60xw6t	4b	1j
+庫裡	0w0h70vfdo	4b	2r
+庫裡	0w2a30xwe6	4b	17
+庫裡	0w2ps10scp	4b	rr
+庫裡	0w3m00xt5r	4b	19
+庫裡	0w4o20xt81	3m	19
+庫裡	0w4tx0xm62	4b	1a
+庫裡	0w5gz0xtnu	4b	19
+庫裡	0w67y0xuf3	4b	18
+庫裡	0w6kj0xnxm	4b	16
+庫裡	0w6n30xleb	4b	16
+庫裡	0w6w10xtmh	4b	18
+庫裡	0w6xt0xkzz	4b	16
+庫裡	0w7920xlhf	4b	16
+庫裡	0w7hl0xuzg	4b	18
+庫裡	0w82i0xoun	4b	16
+庫裡	0w8g10xpoq	4b	14
+庫裡	0w8nn0xqzj	4b	14
+庫裡	0w9700xvd0	3m	18
+庫裡	0wa2f0xlrg	4b	16
+庫裡	0wa8e0xq9k	4b	14
+庫裡	0wbhp0xtpr	4b	18
+庫裡	0wtk915x6i	4b	11f
+庫裡	0wv8x15wkr	4b	11f
+庫裡	0x2fx0zwvp	3w	lx
+庫裡	0x2zy15x1z	4b	10l
+庫裡	0z0he15p27	57	w3
+庫裡	13cy118aro	40	h7
+昌満寺 庫裡	0wk4b1508u	40	105
+春光院 庫裡	0wreb153tn	40	105
+書院・庫裡	0xluz1447s	4b	l6
+本典寺 庫裡	0wpv8154ea	40	105
+東泉院 庫裡	0wqgr150io	40	105
+東際寺 庫裡	0wtiv157rr	40	105
+柳星山常念寺書院・庫裡	0wsvd100pc	40	r0
+正応寺 庫裡	0wr6z150ns	40	105
+浄蓮寺 庫裡	0wsha152f9	40	105
+無量寺 庫裡	0woff152bv	40	105
+玉泉寺 庫裡	0ws6c1552h	40	105
+盛泰寺 庫裡	0wt3x152ws	40	105
+福泉寺 庫裡	0wpds1520i	40	105
+竺土寺 庫裡	0wtp9153oe	40	105
+総世寺 庫裡	0wqxk14zdp	40	105
+転法輪寺 庫裡	0vfrv0watt	40	39
+金蔵院 庫裡	0ws801556i	40	105
+錦谷寺 庫裡	1eze71bx5j	40	65
+龍安寺 庫裡	0w82h0xoum	57	16
+庫裡(台所)通用門	0w3yk0xr1r	4b	15
+庫裡・寺務所	0ul0h0y180	4b	g9
+佛心寺 庫裡(小松陣屋移築会所建物)	0trxq0s3t4	57	qw
+庫裡橋	0x5sq15e1s	4m	100
+庫院	0wvz9162o8	4b	10x
+庫院	0yew50z24q	4b	11p
+みんなのお庭*八軒家浜	0vj6l0x8ee	4q	ee
+象の庭 Books and Goods	0ylih10zt7	4k	ml
+庭cafe	0yp2o16ssu	1a	17d
+庭CAFE443	0xgfx163uk	1a	tz
+お庭Cafeどんぐり	0x8v80zfl1	1a	m1
+庭 Cafe 木々香 Cocoka	0vmxv12cee	1a	1d6
+ハコ庭café	0w7i40yajb	2c	xn
+千の庭 HANARE	0x46v162v7	7	10i
+月の庭hanare	0vj0y0x9ue	50	ew
+庭KiBun	0th0y0n2d9	1a	135
+お庭shavedice miracolo	0vgio0xxuk	1a	gb
+音の庭Studio	0vg2y0x7kd	3d	et
+庭tekuteku	0y41l13j34	28	ks
+北の庭 The Kuretakeso	0vipb120b9	1v	1cv
+風景画家の庭 The painter's garden	1e7yl1byyq	51	42
+季の庭/Tokinoniwa/GARDENS	0t8y80mizx	4a	123
+Oh!庭ya	0wo7b10d0n	4a	s0
+Oh!庭ya!	0xxip16qgo	4a	9v
+oh庭ya oh花ya 本店	0wkoe10ed5	53	rd
+季の庭 YA-YELL	1ec571ay1o	1a	7o
+oh庭ya埼玉支店	0y12h163to	4a	bl
+完全個室完備季の庭 −TOKINONIWA− 広島本通店	0uujx0qpom	1k	p7
+時の庭〜The garden of time	0dh580go71	1a	wx
+遊び庭(あしびなぁ)	0vj1112012	7	1cv
+アトリエ 庭あそ	0vqjc11ua1	3d	1cx
+食の庭 いし川	177qh16wtg	1o	167
+庭いち	13ber18rst	2w	hk
+通り庭 いろは	0u5ef0v6mt	7	pz
+空の庭ウエディング	11q7817mpr	2a	143
+遊び庭&おきナニワんキッチン	0vi000x6zq	1o	es
+しゃくじいの庭オープンガーデン	0xpmi15zx4	2h	vc
+ゆずの庭 お初天神店	0vifb0x81i	7	ee
+風の庭 お蕎麦屋さん	0ytjx159c4	0	16f
+ハコ庭カフェ	0w7i40yajo	1a	xn
+一糸と庭カフェ	1d3w51duik	1a	5q
+嵐山お庭カフェ	0w6is0xlnn	1a	16
+庭カフェ	0roen0lbf9	3k	18m
+庭カフェ	0vbid0xqen	1a	gl
+庭カフェ	0wrnt0rprd	2c	ou
+森の庭カフェ	0v9rg0xnj7	1a	gs
+庭カフェ あかりや	0sjrb0mvbw	1a	124
+庭カフェ・さともり	0z23f15nrx	1a	w3
+庭カフェ御山	0unad0qeuw	1a	pi
+庭カフェ翔花	0tasj0x0wa	1a	b9
+葵の庭 (カリンの庭)	0w8f70xt09	3g	18
+お庭・ガーデニング・外構 フィーリングガーデン	0w0ga0wnn8	4h	2f
+HANA 庭が見えるcafe	0vcpl0trwh	1a	mw
+食事処鄙の庭 きん彩	0zxlo17mx9	8	17o
+たからの庭 ギャラリー	0wupw15wge	2g	11f
+通り庭ギャラリー京町	0w0sq0xsft	2g	13
+KUKKA 庭ぐらし	0x6s90ui9z	1b	1f8
+薔薇のお庭 グリーンマンズガーデン Roses, Green Man’s Garden	1867c17rua	4h	1br
+空の庭コンポステラ	1220j17ugo	4a	15b
+空の庭 セレクトショップ「地球市場」	11q6p17mpb	28	143
+うら庭 たぁ-bou	0xmtg16j59	4	v0
+山の庭 タンネ	0zwqi12rqb	1v	1at
+庭つ鶏	0xhr4169q2	1o	u8
+庭つ鶏葉山	0wq1k15y2a	7	11c
+宗像市の庭づくり専門店 シャイニーガーデン	0tlki0mm1f	21	12o
+庭テック	136tj18ts7	4a	h4
+お庭とお花 はなんぼ	11x0c151rz	28	sx
+お庭とお花 はなんぼ	120b6152xo	28	sx
+庭とカフェ あんず	0xuo4169fd	1a	cb
+庭とカフェ あんず	0y9s215kae	1a	co
+café 庭とブンガク	0va5i0thvq	1a	mo
+庭とり屋	0wurl15lf1	7	11b
+小さなお庭と猫の図書館	0vhd10x7u9	3p	et
+庭と珈琲 Camaieu	0wqmd0t9wz	1b	n5
+お庭と珈琲とお茶 近江綴園	0wbsq0y22d	3d	xh
+小さな庭と草花工房 さくらや	1dm4y1af6m	4a	5l
+和彩の庭 なかや	0yx0515iyv	7	16l
+庭のうぐいす酒造	0slln0moi0	5i	124
+ようようの庭のお葬式	0xl1h15qpf	4a	uj
+庭のことならニワナショナル	0y91x15z1y	3d	bt
+お庭のごちそう屋	0xknr15wdl	1a	vh
+庭のとまり	1757417p7z	21	15t
+お庭のはなれ	0vmzv11zhz	1o	1cv
+庭のパン屋さん	0uer40wjxw	1f	au
+庭のホテル東京	0xngu16cfn	1v	u6
+庭のみち	0xolx15z2q	1a	vc
+禅と庭のミュージアム	0uwvq0siym	2g	po
+禅と庭のミュージアム 神勝寺	0ux7h0siwo	51	po
+お庭の便利屋 smileガーデン千葉成田店	0xr8b17o56	3d	9p
+お庭の便利屋 smileガーデン東京八王子宮下店	0xnte15djn	3d	u3
+小さな庭の写真館 FotofiL	0uuc20vxad	2a	32
+庭の宿シリーズ 草の庭	0ylwz10zwh	23	ml
+秘密の庭の、小さな焼き菓子店 La Bonbonniere	13b5r18qfq	1h	h5
+樹 庭の展示場	0vk4n12cge	3d	1d3
+庭の山椒	0uusb0qpq3	7	p7
+庭の店あっぷる	0wyrs0r8se	3d	od
+庭の湯	0xqri16411	50	vc
+豊島園 庭の湯	0xqtb1641p	4s	vc
+拝領の庭の碑	0s7ba0ma63	3m	130
+庭の花	1dgk21a6fl	4a	6w
+庭の花束	0xi6n164n3	28	tz
+外構と庭の設計社	0x8l4172n8	3d	9m
+介護老人保健施設 庭の里	13ubz18y76	3c	hf
+庭の雑貨屋 Aruru	0uj370whhw	2w	au
+庭の食卓四季	0sd320ovlq	7	dk
+レンガ庭バンブウ	0zr1510vze	7	iv
+常陸太陽の庭フルーツトマト農場	0zi8317qak	5a	17t
+自然の庭 ふわり	0xi9j13w3a	5i	l9
+空の庭プチホテル	12l67187c1	1v	hw
+金沢彩の庭ホテル	0zizu0znqz	1v	zu
+曲水の庭 ホテル玉泉	0x1rz0rvvx	1v	oj
+池田のお庭マルシェ	0x36x0zj6n	2s	m4
+モネの庭 マルモッタン	0st1d0u2tz	3g	1e7
+北川村 モネの庭 マルモッタン	0st1d0u2ts	2g	1e7
+私の庭みんなの庭	0xq8616be9	3g	vi
+光の庭メンタルクリニック	0t4mg0mc9m	2h	138
+食卓の庭もぐもぐ	0y8u815zu3	7	bt
+季の庭 ラビスタ東京ベイ豊洲店	0xjb516eix	7	v0
+空の庭リゾート	11qck17mld	3z	143
+バラの庭ローズジャルダン	0xhz013n0j	3g	kt
+バラの庭ローズジャルダン	0xlrj13pu9	3g	l8
+お庭わん	0vyso10s9g	3k	rr
+庭萬	0x1j510lns	3d	ll
+郡山市農業協同組合旬の庭久留米店	118wz17mut	5i	15f
+庭之宿 新大阪	0vlbk0x8mc	1s	em
+紡の庭 五料橋クリニック	0ywq91525b	2h	16f
+庭井2号公園	0va2h0x9d6	3g	ed
+マンション庭井A棟	0w35x0xn2o	37	1f
+マンション庭井B棟	0w36l0xn2s	37	1f
+庭井の趾	0va8g0x983	57	ed
+庭井南	0vtn00xtms	31	1h
+庭井団地第1児童公園	0vtr50xtkl	3g	1h
+庭井町公園	0va6z0x9ew	3g	ed
+庭井第1幼児公園	0vtuj0xtbq	3g	1h
+庭井第2幼児公園	0vtxv0xta6	3g	1h
+庭井第3幼児公園	0vtun0xtgq	3g	1h
+庭井第4幼児公園	0vtu50xtmj	3g	1h
+庭亭亀戸店	0xnwq16hgg	7	v0
+庭亭八潮店	0xvnb16j9w	7	by
+庭亭八王子店	0xjnh15hhl	7	u3
+庭亭北与野店	0y2ce1622n	7	bf
+庭亭北戸田店	0xxfv1650c	7	cg
+庭亭 取手店	0y2l916zzo	7	17i
+庭亭大宮北店	0y54y161u7	7	bg
+庭亭戸塚店	0x1tp15vcp	7	10l
+庭亭板橋店	0xuhp166yp	7	uv
+庭亭西浦和店	0xymu162c3	1a	bk
+庭人&佐野庭	0w51h13p5t	4a	1da
+金茶猫と庭仕事	0zg8m17zj8	1a	17u
+庭仙	0vkuy11tgo	3d	1cv
+庭代うぐいす公園	0v0xv0x7zj	3g	e5
+庭代せきれい公園	0v0x50x8bl	3g	e5
+庭代公園	0v0vi0x7qz	3g	e5
+サンディ庭代台	0v0p10x7sw	2w	e5
+グレイシスコート庭代台A	0v1760x8au	37	e5
+グレイシスコート庭代台B	0v16t0x8ax	37	e5
+庭代台どうぶつ病院	0v0od0x7se	3k	e5
+庭代台やっこそう公園	0v14e0x80o	3g	e5
+堺市立庭代台中学校	0v0ed0x80f	3a	e5	庭代台中学校
+庭代台地域会館@泉北ニュータウン	0v0o10x7qc	3h	e5
+庭代台小学校	0v0ur0x7z1	43	e5
+庭代台東店	0v0sf0x8cu	1p	e5
+庭代第10公園	0v11e0x86o	3g	e5
+庭代第11公園	0v0x20x88m	3g	e5
+庭代第12公園	0v0s00x83x	3g	e5
+庭代第13公園	0v0jg0x84i	3g	e5
+庭代第14公園	0v0wm0x7mg	3g	e5
+庭代第15公園	0v0py0x8a8	3g	e5
+庭代第1公園	0v0v20x7ft	3g	e5
+庭代第2公園	0v0r90x7hv	3g	e5
+庭代第3公園	0v0o70x7lo	3g	e5
+庭代第5公園	0v0hr0x7u9	3g	e5
+庭代第6公園	0v0bm0x7tu	3g	e5
+庭代第7公園	0v11w0x7t0	3g	e5
+庭代第8公園	0v0yc0x7ts	3g	e5
+庭代第9公園	0v15a0x83c	3g	e5
+庭代集落記念碑	0v0d70x83a	3m	e5
+庭企画	0z489135h3	3d	193
+庭先cafeそら	0sq0c0qqqf	1a	qv
+共和芝生の庭公園	0xct015kxn	3g	114
+延命寺川いこいの庭公園	0trf60ndiq	3g	128
+庭兼信	0vgk711znj	3d	1cv
+庭前カフェ	0wyvp13hon	1a	lb
+お庭創りの専門店	0wz4110mna	4a	ll
+庭創子安の里店	0womp160jj	3d	110
+庭勇	0wv9u10nz5	3d	lq
+庭匠	1dc0z1a2o3	4a	4n
+庭匠 一心	0wedf0yec9	4a	xv
+造園 庭匠園	0vidx0xxv1	4a	gb
+庭匠造園	0x86n0wcoc	4a	t
+四季の庭千葉駅前店	0xgk21746y	4	96
+庭史	0weh60zzuh	3d	si
+庭司苑五番館	0x41715jld	37	111
+千の庭 和光市南口店	0xu7k1617u	7	c3
+四季の庭 品川店	0xhwf16bch	7	v3
+庭哲 高塚造園	0wdie10axy	3d	ra
+庭商店	0ya5t0zd4h	59	11m
+さくら庭園	0xohs17deb	3g	91
+しあわせの庭園	0w9hh0yjg8	3g	xr
+しょうざん庭園	0w9c80xpx3	3g	14
+ばら庭園	0v60t0x39s	3g	fw
+ふれあい庭園	0vxx80pwqu	3m	om
+みちのく庭園	180rx19z8d	28	1bh
+もりの庭園	134o118phc	3g	h7
+アイルランド庭園	0vjf40xdxq	4h	f1
+インドの庭園	0xhkm16mlz	3g	a0
+オホーツク庭園	1g7w91e1v2	3g	7v
+オランダ庭園	0vjc80xdoh	3g	f1
+オランダ庭園	0xqme17arc	3g	91
+オークラ庭園	0xkxe16bh0	3g	v3
+カフェ庭園	0xiq1169k9	1a	v3
+カントリーハウスの庭園	1d47x19u8j	57	6c
+コリア庭園	0x9q21656r	3g	10z
+サッポロビール庭園	1d0f41aatp	o	5w
+ハノーバー庭園	0uuz60qp02	3g	p7
+バラ庭園	0vga80xqq1	3g	gb
+マリア庭園	16cs6176u0	3g	164
+ミナミ庭園	0vpr50x3lw	4a	fd
+モデル庭園	0t32b0m9rd	57	136
+ユトリシア庭園	0xn1a170l2	3g	a5
+万葉四季の庭園	0vq6n122ev	3g	1cx
+仮想の庭園	0x0v71602g	3e	10q
+喫茶 庭園	0v8qv0tnos	2c	mo
+安国寺 庭園	0uu6u0sodk	40	po
+宮越家 庭園	18yw417s5k	3g	1bc
+山渓禅寺の庭園	0vn2f0ykoc	3g	3
+市民の庭園	0xyow15wcj	3g	c7
+庭園	0wu8a1626j	3g	10x
+庭園	0xobg144n7	3g	l6
+庭園	1543w16qtn	3g	15l
+庭園	1699p1753h	1o	164
+心念寺の庭園	0vn170ykm3	3g	3
+旧折井家 庭園	0vpz10t6t3	3g	nf
+旧有備館及び庭園	13zmy18pud	57	hf
+東の庭園	0vogb0xaxd	3g	e0
+東京都まちかど庭園	0vm6j15hc1	3g	ud
+松本院 庭園	0vmzb0ykmq	3g	3
+桐岳寺 庭園	0x6nn0rz1m	46	oj
+津和野町民センター 庭園	0v0950p8gy	3g	ol
+深山イギリス庭園	0v4b50tust	3g	n4
+牛頭(ごず)庭園	0vuzl0xt61	3g	1h
+獅子の児渡し庭園	0wa7t0xqa0	3g	14
+瞑想の庭園	0xhl016mlq	3g	a0
+福寿会館の庭園	0v26v0smyo	3g	po
+茶処あさひ庭園	11aq617n0y	1a	15f
+蔓巻公園のアナベル庭園	0z52x16i1b	3g	vo
+蔓巻公園アナベルの庭園	0z52y16i1d	3g	vo
+表参道まちかど庭園	0xky9168lq	3g	v2
+西の庭園	0vog70xawg	3g	e0
+豊田市美術館 庭園	0wbju10rex	2g	sq
+赤井家住宅 庭園	0vn4l0yki2	3g	3
+遊歩道(庭園)	0x2ax15gq3	3g	100
+鎌倉鶴岡八幡宮神苑ぼたん庭園	0wuia15wxz	3g	11f
+霧の庭園	0ww5z0srze	57	1er
+首里城 奥書院・庭園	0dbof0gjmo	57	xe
+庭園LaLa	0y8ht15x5l	1a	bt
+庭園カフェ	0x2ua0sedk	1a	oh
+庭園カフェいちしま	12gkz15fk6	1a	tf
+庭園&カフェ 立小路	0x01j15lif	1a	11d
+庭園センター	0yf8a169g0	4a	ce
+庭園そば処みさと	0yurg129bm	0	19q
+ミニ庭園ゾーン	0y2fs0ympj	3g	11u
+庭園とcaféれすとらん 蓬莱観	0t5ds0nyvw	1a	df
+庭園と料亭 半べえ - hanbe	0ut680qrkq	c	p9
+庭園の滝	0xi3e1695t	4u	v7
+庭園の見える喫茶室	0wq9e0ui36	1b	1f2
+道の駅 庭園の郷 保内	11tbj14rdb	5c	sv
+道の駅 庭園の郷 保内	11tmv14s3t	2m	sv
+庭園フレンチレストラン 筥崎宮迎賓館 ラセゾン	0t6i20mc6x	x	13b
+庭園 まさるやん	0vadf0tigb	1j	mo
+庭園レストラン Foody Foody	0xttd16tls	7	ae
+庭園レストラン・ヒーロ	0x13t0zz8r	5j	lx
+やきにく庭園 伏見桃山店 2階	0w08y0xsik	7	13
+みどり庭園公園	0zid90zjmn	3g	zu
+庭園公園	0upw90vu9y	3g	32
+庭園写真館ストロベリーフィールズ水戸	0z33h17y44	3d	17y
+庭園参拝受付	0w6mj0xlf3	4a	16
+庭園受付	0vuuf0xnqz	4b	1c
+庭園和食 吟景 ~GINKEI~ 大宮店	0y3ad162b3	7	bi
+リトルガーデン庭園喫茶	0t6si0teua	1b	1em
+庭園喫茶水琴亭	10kww16pa8	1b	w5
+庭園喫茶錦	12zc217jcy	1b	k1
+庭園大浴場 東間の湯	0ytfi12l9b	50	1ab
+市民の庭園(寺下)	0xyre15xmr	3g	c7
+昭和大典記念 庭園改修	0xnl316hel	3m	v0
+ハーブ庭園旅日記	0xlbh14497	3g	l6
+ハーブ庭園旅日記 大温室	0x7if1477o	3g	ky
+庭園植物園	0wvbm15uwn	3g	11f
+公園・庭園樹園	0yhm315inp	3g	cv
+からふる庭園 清洲	0wlrm1033v	2h	s8
+庭園管理棟	0xjnz1671w	4b	v7
+赤松ぼっくり庭園緑地	0xj1q164pb	3g	tz
+赤松ぼっくり庭園緑地	0xka21642v	3g	tz
+かごやまえん 香山園 庭園美術館	0xfim15nzg	51	v6
+イサム・ノグチ庭園美術館	0urmz0u9wb	51	1dt
+庭園美術館西交差点	0xif6169ig	51	u8
+からふる庭園芸濃	0vsyq0z5yf	3c	l
+庭園茶寮 みな美	0x5kq0rz9d	1c	oj
+庭園農園	137f918phq	4a	h7
+紅葉情報大阪府池田市 庭園露天風呂から紅葉が見れる温泉宿	0vu4c0x3pn	4s	fd
+北陸最大級の庭園露天風呂の宿清風荘	0yrt70ypa8	1s	11h
+庭園鶯 倉敷店	0vadk0tigw	w	mo
+第二好意の庭在宅介護支援センター	0v8c50xjge	3c	fc
+庭坂小学校	123do17ojh	43	15b
+庭坂跨線橋	123bl17oz1	4m	15b
+庭坂郵便局	123b617oue	5d	15b
+庭坂駅前クリニック	1238x17p9z	2h	15b
+庭坂駅前緑地	1238717pb7	3g	15b
+庭塚簡易郵便局	1229r17opp	5d	15b
+食の庭 外山	0wlgw13vrf	7	1ci
+とみひろ庭多泉	136mf17kjt	55	k1
+ガーデン庭夢	0vsja1322o	4a	1cl
+庭夢	0vzeh10mc8	4a	ro
+西建 庭夢師(にわほうし)	0z4jg14zvr	4a	16g
+庭夢 陶芸教室	0vze410mco	4a	ro
+星の庭 天王寺アポロビル店	0ve4j0x8we	1k	ex
+えん庭天王町	0x54h15zub	1k	10j
+天空の庭天馬夢	0zwza184yz	1v	18e
+コスモグリーン庭好	0vg8911zpg	3d	1cv
+コスモグリーン庭好 リサイクル研究事業部	0vhbd11t0q	47	1cv
+ダイニングキッチン庭宴	0oyy40mo0j	7	1gd
+エクステリア・お庭専門店 まろうど	0vk2j122v8	3n	1cv
+千の庭 小田原店	0wvin1513x	1j	101
+庭屋	0yanq168ea	28	cy
+庭屋sora*niwa	0v9u30smtq	1a	po
+庭屋ナラティブ	0vzle10t3c	2t	rr
+庭屋ナラティブ	0vzu810uyy	2t	rr
+庭屋中村	0xuyz15wfa	3d	ci
+庭屋六花インスタグラム	0wy2d0yyrn	1a	xx
+庭山	12g4s15jna	1v	tf
+庭山クリーニング店	117np13u7o	4b	th
+月の庭 -山の辺-	0zoib132mz	3e	1at
+庭山建築事務所	12fsd14vpy	3d	ta
+千の庭川崎東口店	0xafh167z6	7	10a
+夢の庭工房	0z13e13051	2g	193
+庭工房	0v4fu0x4pi	3d	fw
+庭工房	0wsoh102ch	3d	r0
+庭工房ジロベ	0wgfp0yjdh	3d	xv
+庭工房 絵草	0zxai10zie	3d	iv
+成城三丁目 こもれびの庭 市民緑地	0xikz1600w	3g	tz
+庭師と整体師の営むカフェ	0vq5012zp5	1a	1cl
+すみれの庭平井会館	0vdhy0tvrb	3s	mu
+庭建	0s74z0kyl4	3d	18j
+庭徳藤原造園	0wpbe1043c	3d	r2
+庭徳造園	0viep0u87j	4a	n3
+千の庭愛甲石田店	0x1pk15gnh	7	100
+芭蕉句碑「庭掃いて出でばや寺に散る柳」	0z1mv0yzho	57	zg
+庭掃きて 出ばや寺に 散柳	0wx3g0zls6	3m	lr
+庭政きらり	0vp6e1215k	4a	1cx
+庭文庫	0x6bn114dg	4k	m0
+花桜の庭新宿南口本店	0xml316899	1k	um
+そば庭旅人	0v1ko0y54a	0	gc
+庭明	0vjfi11xgj	3d	1cv
+庭明	0vjnl11vvn	3d	1cv
+天空の庭星のなる木	0xpd5169vz	7	ul
+パサニアガーデンうさぎの庭(春日部市のガーデニング・外構・エクステリア・ウッドデッキ)	0ya7o169oo	3d	ck
+庭月観音	14bys17ccz	40	kd
+庭月野	0oa890m5kp	31	1g2
+庭月野ブロイラー	0oqsl0mky8	5i	1gd
+庭月野ブロイラー脇田店	0oqsf0mkyb	5i	1gd
+庭木	0s5qc0ld22	31	26
+庭木ダム	0s4t80lci2	46	26
+庭木商店	0s7v00kuf6	4a	18j
+庭木園	0t3480m9ul	57	136
+庭木庭園センター	12bqk14w41	4a	tb
+福住造園 庭木流通センター	1dade1a2fj	4a	4n
+おんじき庭本	1ao8i18m5o	n	4h
+おんじき庭本	1ar4m18hpo	n	4h
+おんじき庭本 フレスポ戸倉店	1aol618l3b	n	4h
+おんじき庭本 函館駅前店	1ao3u18fc5	7	4h
+千の庭 本厚木店	0x3a515i7r	1j	100
+おんじき庭本新函館北斗駅前店	1ay4o1899y	7	4o
+おんじき庭本 石川店 (函館運転免許試験場内)	1asqz18gj7	n	4h
+おんじき庭本 運転免許試験場店	1asjn18gt8	7	4h
+熊の庭札幌	1deuo19rhm	7	6a
+すみれの庭 東山会館	0ve380tvud	4a	mu
+庭楽遊	0xg590vxq1	3d	x
+悠久の庭横喫煙所	0vo0h0x8vh	4a	e0
+庭樹園・グリーンテラス	0xrum161v3	28	vc
+帝樹園 庭正	11rsv14pk1	3d	sv
+庭正庭芸研究所	13dyn18pab	3d	hk
+庭正庭芸研究所	13g3r18ouu	3d	he
+雑木の庭 武蔵野	0s5c40mh3e	3d	120
+戦国の庭 歴史館	0vjlo0qpxe	51	oz
+庭殿	0v36v0xzw6	40	gp
+千の庭池袋東口店	0xq03168zm	7	vi
+庭沐(にわぼく)	1698v17355	21	164
+庭沢大橋	0xi48155sg	4m	116
+季の庭 浅草店	0xoki16fec	7	u7
+千の庭港南台店	0wyd015yo1	7	10q
+庭湖館	0w7ls0xlq2	4b	16
+エヴァホール庭瀬	0ve3g0tp59	4a	mv
+カーブス庭瀬	0ve9f0tpr5	2p	mv
+スズキサン庭瀬	0ve490tp8n	59	mv
+庭瀬	0vduk0toyz	5k	mv
+庭瀬ファミリークリニック	0ve300tpaz	2h	mv
+ニワナカインカ(庭瀬~中庄)(鉄道撮影地)	0vdjm0todc	3g	mv
+庭瀬口橋	0veua0tuat	4m	mv
+庭瀬陣屋	0vdvp0tom8	57	mv	庭瀬城
+庭瀬城跡	0vdu80tom3	57	mv
+庭瀬川島コンタクト	0ve5z0tosd	4y	mv
+庭瀬常夜灯	0ve150too5	57	mv
+庭瀬歯科医院	1diat19rbu	4n	6f
+庭瀬陣屋	0vdvp0tom8	57	mv
+コープ 庭瀬駅前	0vdx40toxd	2u	mv
+パークンパーク庭瀬駅前駐輪場	0vdvq0toz0	5l	mv
+庭瀬駅通り バス停	0ve490tozo	31	mv
+湯治の庭 熊野川湯	0tlta0xt3l	50	b7
+庭爺の森 天空	0spij0os6e	1a	dn
+庭珈琲	0y3rb16hnf	1b	d9
+あづま庭球場	11zeg17n9h	2r	15b
+うつぼ庭球場	0vh7p0x7n8	2s	et
+かきどまり庭球場	0rdqt0l1kh	2s	190
+フクダ電子ヒルスコート	0xdi4174xl	2s	96	庭球場
+三芳グラウンド 庭球場	0xxfc15tn1	3i	br
+上砂川町 庭球場	1ebpa1b47r	2s	6u
+上高田運動施設 庭球場	0xors166du	2s	um
+乃木浜総合公園 庭球場	0u3qe0nms0	2s	j9
+千葉県総合スポーツセンター 庭球場	0xjma174n9	2s	97
+千葉県総合スポーツセンター庭球場	0xpzj178of	2r	91
+和田堀調整池 庭球場	0xmkk163wk	2s	ur
+哲学堂運動施設 庭球場	0xp5n1660w	2s	u1
+宮崎県総合運動公園 庭球場	0pc4i0oj5g	2s	i7
+寒川町営さむかわ庭球場	0wy7j15jdo	2s	104
+山田総合グラウンド(庭球場)	0wvlq152ow	2s	101
+庭球場	0sgk30m1z6	2s	1w
+庭球場	0v24e0xuiw	2s	gq
+庭球場	0virr0xe4t	2s	ey
+庭球場	0vsta0zefs	2s	r
+庭球場	0vuj811c8d	2s	sm
+庭球場	0vvhh114bl	2s	sm
+庭球場	0w6dt16k9w	2s	ai
+庭球場	0wueu15u9f	2s	11f
+庭球場	0xtg015zlc	2s	vc
+庭球場	0xy7e16vej	2s	9w
+庭球場	0ymly15oya	2s	d7
+庭球場	11u6e14vzq	2s	t1
+庭球場	12g4v1521t	2s	t8
+我孫子市民体育館 庭球場	0y0z0172yn	2s	9q
+新宿区立西落合公園少年野球場・庭球場	0xoyz1668i	2s	um
+日新第2庭球場	0xl5s15ov7	2s	ua
+松江市総合運動公園 庭球場	0x37z0rzy9	2s	oj
+横浜国立大学 庭球場	0x5nl15zx8	2s	10j
+水走ルーフ庭球場	0vglf0xi7j	2s	f9
+江東区潮見野球場・庭球場	0xjyx16gj3	2s	v0
+瑞穂町営第2庭球場	0xsyg15fpj	2s	vd
+町営グランド庭球場	0xslw15gzm	2s	v5
+町営第2庭球場	0xsz315fq5	2s	vd
+目黒区民センター 庭球場	0xidw168ru	2s	v7
+石丸公園 庭球場	0s8ys0qvro	2s	qn
+紅葉丘第2庭球場	0xlyf15tym	2s	uj
+臨海第1庭球場	0xa8c170oi	2s	9m
+臨海第2庭球場	0x9yi170vh	2s	9m
+落合中央公園 庭球場	0xog0167k4	2s	um
+西野公園 庭球場	0vuo20z81r	2s	1
+足立区立総合スポーツセンター 庭球場	0xuj716gtz	2r	vj
+鈴鹿スポーツガーデン庭球場	0vvr20zgto	3g	r
+長崎市営 庭球場	0rdgj0l4xa	2s	190
+高田城址公園第3庭球場	10o0j134u4	2s	sw
+水走ルーフ庭球場(人工芝コート)	0vglk0xi7o	2s	f9
+長崎東公園 庭球場公衆トイレ	0rdew0ld4f	2x	190
+あおやま庭球塾	0whl2146ee	2s	1cj
+庭球工房	0xmlu168ds	2t	um
+庭球本舗	0wdgl0zdwy	2t	0
+庭球状管理事務所	122tv17tvf	4b	15b
+杉並区立 和田堀調整池壁打ち庭球練習場	0xmc3163tf	2s	ur
+やすいそ庭球部廿日市スクール	0usm30qe84	2s	pi
+庭田保育園	0wn6j0zjbx	49	m5
+庭田山頂公園	0wm0s0zhs6	3g	m5
+庭田昭美堂	1aot018jd9	4g	4h
+全席個室居酒屋竹取の庭田町駅前ピアタ店	0xj9t16bow	1j	v3
+庭田神社	0we5f0vb53	40	2s
+庭田神社前	0wn9h0zjrm	57	m5
+庭田竹堂歌碑	1aly918etv	3m	4h
+庭田製麺	0we7x0vb4x	4b	2s
+庭田観光	1dtp31aw73	1k	3v
+庭田貝塚	0wn850zk6p	57	m5
+千の庭 町田店	0xbeo15oh9	1j	v6
+庭石	0vhqn0xtmr	3m	gb
+方長老ゆかりの庭石	1689r19cbc	57	o0
+白山公園 庭石	12ecq14t2b	3g	t7
+庭石 ビマセナ	10d9616zcn	4a	w5
+何もない庭石碑	0vgk70x7lu	57	et
+庭研	0xx74168nr	4a	cb
+ゆずの庭秋葉原店	0xn9816dtf	1o	u6
+庭窪コミュニティセンター	0vmk40xe89	3h	f1
+庭窪レストセンター	0vmf50xdeb	3g	f1
+庭窪中学校体育館	0vmmk0xele	3u	f1
+庭窪跨道橋	0vmhm0xdtm	4m	f1
+庭竹	0xjl61617x	4a	tz
+くるみ庭縁	0vwoz0xvcj	4a	1j
+はなぶさ庭縁	0vll40xc1k	3d	em
+庭考房	0szlr0m49g	3d	13a
+遊び庭花	0vl8q0zdf2	7	l
+クラシキ庭苑	0va540tinb	1a	mo
+庭苑	0q64b0n2ip	1o	y2
+かやづ庭苑(實成寺内)	0wjub103lv	4c	qy
+庭茶 ホームエコ	0rmuu0n1ab	1e	y7
+庭草	0ufal0qqex	31	pk
+庭詠	0xj5o163xo	2y	tz
+平和の庭 (越後妻有アート D011)	10ppy13wat	2g	t2
+貝塚武男家借家 庭跡	0xopk17che	57	91
+森のわくわくの庭 輪之内店	0ws1i0zomj	5b	mf
+竹取の庭・遊庵 アウネ熊本店	0rfxd0mydx	1k	yp
+竹取の庭遊庵田町駅前ピアタ店	0xj9n16bou	7	v3
+庭遊館	0wzrq101vt	3d	lm
+庭道楽	0t06t0m4ox	3d	13a
+千の庭郡山駅前店	11adi17p1s	1k	15f
+庭野	0vwti11i1u	31	ry
+庭野クリニック	0z16114p3v	3l	178
+庭野グラスクラフト	0xsjk13a4a	28	ks
+庭野スポーツ	0xgzi1665v	2t	v7
+庭野スポーツ	10q2s146vl	2t	t2
+matchaと庭野の花	0va8l0tiqg	8	mo
+庭野公民館	0vwx311i55	3h	ry
+庭野医院	10ppe1472t	3l	t2
+庭野商会	0xg1v164b4	47	tz
+庭野建築設計事務所	0y5kl164r0	4a	bo
+庭野神社	0vwtq11i0q	40	ry
+よろこびの庭 野菜直売所	0v7s70tj6q	5i	mo
+季の庭 銀座店	0xl0n16cp8	7	u0
+季の庭長岡駅前店	11e5u14emp	1o	tr
+庭門	0ys7k14jgr	4b	170
+庭食 柊	0xnz816f23	7	u7
+森のわくわくの庭 養老店	0wuwh0zi1j	5b	mk
+さくらの庭高田馬場店	0xo9r168dj	7	um
+雪舟紅葉の庭 魚楽園	0t7ya0n5c0	1a	134
+庭鳥	0vj820wmnu	7	3b
+木更津東口の庭鶏	0wyuh16po7	7	9s
+庭鶏木更津東口店	0wyuw16pnw	u	9s
+かつ庵 124号神栖木崎店	0y28w189zd	7	183
+かつ庵 256号糸満店	0d5rq0gfyj	1o	xa
+かつ庵 58号北谷店	0dk5j0gmce	7	wn
+かつ庵 Abloうるま店	0dle80gtz3	7	wb
+かつ庵 Abloうるま店	0dm260gt4s	1o	wb
+日本文化体験 庵 an	0w54y0xs6l	1a	11
+庵an京都	0w54t0xs6o	1a	11
+たまゆら庵 DesignWorks	0x08l15qu6	28	11d
+みふく庵 Garden cafe	0sbif0m3ia	5i	1w
+庵-graph	0zgg710s0i	2g	iv
+庵GURA	0wgdy1088b	5e	rh
+庵GuRi	0xj6q16830	7	v7
+庵GuRi 5566	0xk8c167x7	1j	v2
+庵 Hair	0w1q40xsvq	50	13
+庵 hair lounge	1dd4z19tp5	50	6j
+庵 hair lounge	1ddie19v0t	50	6j
+庵 -iori-	0vfhi0tumq	1a	mv
+庵iori	0w9y80u0hf	5j	n1
+庵 - I O R I - cafe bar	0vad50xnep	1a	gs
+庵iori大進心斎橋南店	0vh0c0x6r4	4k	et
+庵IORI新宿店	0xmso168bl	1b	um
+あづき庵 JR二条駅店	0w68w0xqou	1h	12
+芦屋炭や庵 Jr芦屋南口店	0vkuy0wt2m	1k	3i
+庵JUJU	0vks20ze0h	7	l
+御曹司きよやす庵 /Onzoushi Kiyoyasuan	0z1zm13xsu	1o	1ap
+ゆず庵pr	0xl7k169vk	7	v3
+さくら庵/Sakura-an	0tfn00v46p	21	q7
+さくら庵 Sakura-an tokyo	0xobf16fck	50	u7
+かくれ庵 Sasaki	136o217job	1a	k1
+庵SPA 東京ステーションホテル	0xlyd16d55	50	u6
+庵 STEAK & SPICE	0xkic16bu6	q	v3
+かわい庵 TOC2号店	0xhef169j5	7	u8
+庵to天 高原店	0dk0r0gr2c	1k	x3
+イトオテルミーうたたね庵 Utatane-an	0t2rx0snlb	2h	1ec
+L庵V	0xn4y16cho	1o	u6
+和み庵 VIAあべのWALK店	0vdzg0x8v5	50	ex
+しのぶ庵 Vierra塚口	0vm4z0x29f	7	2v
+庵々	0vgbp0tx20	1k	mu
+庵々	0x5ou0vny1	7	3l
+和の庵 あいれ屋	0xojr16768	2g	um
+かむろ庵アクアウォーク大垣店	0wy1q0zm21	7	lr
+じねんじょ庵 あざみ野店	0xd8415wph	7	10y
+星のうどん 庵 アトレ川崎	0xafa167vr	1	10a
+とり庵 あびこ駅前店	0vahh0x8zt	7	ed
+しのぶ庵 あべのキューズモール店	0ve0r0x8vr	1o	ex
+しのぶ庵 アリオ鳳店	0v4q80x4te	7	e9
+たこ庵アルプラザ亀岡店	0w5iv0xfvz	1h	v
+庵 - あん	0uqi40u4kk	7	1dt
+庵 - あん	0uqkh0u4ex	7	1dt
+はっと庵 あんじん亭ラピア店	17zh31a37l	1o	1bh
+庵(あん)整体院	0v92h0xow2	4f	gr
+風の庵(いおり)	1f2km1by3p	3e	65
+おかげ庵 イオンスタイル豊田店	0wczd10pea	1a	sq
+たもん庵 イオンモール下妻店	0yp9q16ucu	7	17d
+ふるいち庵 イオンモール広島府中店	0uuq30qsfw	7	ph
+いなせ庵 イオンモール水戸内原店	0z3i617my3	4	17y
+どんどん庵 イオン上飯田店	0wkwq10aa3	7	r8
+もぐ庵いっぱ	0sj660omfc	1j	di
+セレモニーホール 庵 -いほり-	0ve260tvwf	4a	mu
+庵 いほりカフェ	0ve7i0tvti	1a	mu
+イタリ庵イル・フィオレ	0osbc0mkpr	w	1gd
+深山の庵いわい	1c9jb198k7	3z	7i
+ビ庵おおさこ	0u7gt0prb2	5i	jh
+もみじ庵おがさわら	0s39h0n0w7	7	yi
+庵 おく材木町町家	0w59l0xspe	1v	11
+和み庵 かぐらざか	0w37w13ej7	7	1db
+四季の庵 かど菊	0tfi60wztw	7	b7
+みすみ庵カフェ	0xkp915b58	1a	u3
+そば庵 かふく	135ib18qu0	0	h7
+がまごう庵 ガレットカフェ 蔵	0p8am0nmcg	1a	im
+アジ庵 ガンジー	0xrrv15ekv	5j	vd
+アジ庵ガンジー	0xrv515emt	17	vd
+アジ庵ガンジー 昭島店	0xnwo15h1k	17	uq
+アジ庵ガンジー 立川店	0xmkc15m4x	17	vb
+なごみ庵きたはま	0vk1s0xmwa	7	e2
+日本料理なごみ庵 きたはま 瓜破店	0vb1a0xcov	7	ei
+いろり庵 きらく	0xnl615w2f	7	uy
+いろり庵きらく	0wwow15v2n	7	11f
+いろり庵きらく	0wyd615yjj	7	10q
+いろり庵きらく	0xcu3169ca	7	ue
+いろり庵きらく	0xet516a6y	7	ue
+いろり庵きらく	0xh7k16a9q	7	u8
+いろり庵きらく	0xicf16f4o	7	v0
+いろり庵きらく	0xj9h16hv9	5j	v0
+いろり庵きらく	0xjg816yfs	7	99
+いろり庵きらく	0xmmf16825	7	um
+いろり庵きらく	0xmrb16wsb	7	a5
+いろり庵きらく	0xn6i16gxh	7	ub
+いろり庵きらく	0xnfl15q0h	7	u9
+いろり庵きらく	0xnl916c9o	7	u6
+いろり庵きらく	0xo0616dts	7	u7
+いろり庵きらく	0xodv16dyk	7	u7
+いろり庵きらく	0xofu168dd	5j	um
+いろり庵きらく	0xoja16qsu	7	a6
+いろり庵きらく	0xpzv16b3l	5j	vi
+いろり庵きらく	0xqp315fdh	7	v9
+いろり庵きらく	0xtfc17jg9	7	9p
+いろり庵きらく	0xv6716oeb	7	9v
+いろり庵きらく	0xwck168ee	7	cb
+いろり庵きらく	0xx4f16p1u	7	9v
+いろり庵きらく	0xzvx16swv	7	9w
+いろり庵 きらくそば	0y0zw16f1n	0	d9
+いろり庵きらくそば	0xn8o1641w	0	ur
+いろり庵きらくそば	0xnef16d1t	0	u6
+いろり庵きらくそば	0xrjt16ay2	0	u5
+いろり庵きらくそば	0xtcd169pq	0	u5
+いろり庵きらくそば 五反田	0xhq3169wd	0	u8
+いろり庵きらくそば人形町店	0xmdj16eg2	0	u0
+いろり庵きらくそば 大塚店	0xpvc16a9d	0	vi
+いろり庵きらくそば 川口	0xva1169fv	0	cb
+いろり庵きらくそば 川越	0y3dt15ram	0	cd
+いろり庵きらく 三鷹駅	0xnmg15xbl	7	ty
+いろり庵きらく 上尾店	0y8ic15zgo	7	bt
+いろり庵きらく 両国店	0xn3216fcn	7	ub
+いろり庵きらく 中山	0x94b15vnu	7	10u
+いろり庵きらく 亀戸	0xn8916hsc	7	v0
+いろり庵きらく信濃町	0xlw5169lu	7	um
+いろり庵きらく 八王子店	0xk0515gb3	1o	u3
+いろり庵きらく 八王子店	0xk0715g84	5j	u3
+いろり庵きらく 北浦和店	0y0ow163vr	7	bl
+いろり庵きらく 十日市場	0xa0r15twa	7	10u
+いろり庵きらく 千葉みなと店	0xg8t17344	1o	96
+いろり庵きらく 南浦和	0xysy165pj	7	bh
+いろり庵きらく 南船橋店	0xm1516uut	7	a6
+いろり庵 きらく 取手店	0y2ij1703q	1o	17i
+いろり庵きらく 四ツ谷店	0xmcm16aef	7	um
+いろり庵きらく 大宮	0y3cc1629u	7	bi
+いろり庵きらく 大月	0xgpr14lmh	7	kv
+いろり庵きらく大森店	0xetd16a96	7	ue
+いろり庵きらく 宇都宮	0zho716nbr	7	vt
+いろり庵きらく 守谷店	0y6qu16umj	7	17q
+いろり庵きらく 小作店	0xtbc15dcp	5j	vd
+いろり庵きらく 小岩店	0xpyx16m2w	1o	uz
+いろり庵きらく 川崎店	0xaeq167t4	7	10a
+いろり庵 きらく 市川店	0xpnv16o3n	7	9n
+いろり庵きらく 平塚店	0wuq715h2f	1o	10e
+いろり庵きらく 府中本町店	0xkv815qut	7	uj
+いろり庵きらく 戸塚店	0x0b115vat	7	10l
+いろり庵きらく戸塚店	0x6b5162k0	7	10t
+いろり庵きらく 新木場店	0xj7616i0w	7	v0
+いろり庵きらく 新浦安	0xjjq16oho	7	a0
+いろり庵きらく 本八幡店	0xp1g16pl4	7	9n
+いろり庵きらく 東京京葉店	0xlw416d9g	7	u6
+いろり庵きらく 東戸塚	0x2md15wzg	7	10l
+いろり庵きらく 東松戸店	0xsv616qvl	1o	9v
+いろり庵きらく 横浜北口店	0x5b11623w	7	10v
+いろり庵きらく池袋店〜放浪記〜	0xpp9168vw	1p	vi
+いろり庵 きらく 浦和店	0xzpx164qu	7	bl
+いろり庵きらく 渋谷店	0xk8t1684i	n	v2
+いろり庵きらく熊谷店	0ylch15k3u	7	cw
+いろり庵きらく 田町店	0xj9r16brw	7	v3
+いろり庵きらく 田端	0xqd116cr2	7	u5
+いろり庵きらく 甲府店	0xkw113ssx	7	l7
+いろり庵きらく 目黒店	0xicn16991	7	u8
+いろり庵きらく 神田南口店	0xmry16diz	7	u6
+いろり庵きらく 稲毛店	0xikv172ci	7	97
+いろり庵きらく 蕨	0xxam167bt	7	d6
+いろり庵きらく 蘇我	0xe93175at	7	96
+いろり庵きらく 西日暮里	0xpvs16d86	7	ve
+いろり庵きらく 豊田店	0xkab15jhw	n	up
+いろり庵きらく 鎌倉店	0wu0z15wjd	7	11f
+いろり庵きらく 駒込店	0xq8v16boy	7	vi
+いろり庵きらく 高田馬場店	0xodo168dh	1o	um
+庵・くう懐	0t4r10mb4f	7	138
+鯛しゃぶ庵 くぎ	0wim6108bx	7	r5
+庵ぐら	0xnw71641i	1j	ur
+庵ぐら	121y417uwx	7	15b
+庵ぐら 桑野店	11az917mp2	7	15f
+庵ぐら郡山店	11adu17ou9	7	15f
+いろり庵けんけん Irori an KengKeng	0w8cg0rbiv	21	ov
+なすび庵ケータリング事業部	0w63t13moh	7	1da
+季寄せ庵 こいど	0z5wi134lc	7	193
+庵ころもち	0rk4j0nlag	1b	y6
+へっつい庵 ごんばち	0wzgg15m9n	7	11d
+ゆず庵 さいたま中央店	0y16j1632y	7	bf
+おちらと庵 さえき	0wyf60slac	7	1f6
+白金こむすび庵 さんかく	0xjb216ai0	7	v3
+和み庵 さんと、すー	0x01015pyd	7	11d
+ねぎ庵 サンモール店	0uuo50qp5e	7	p7
+プティ庵じゅ	0ye1k0yon7	50	11r
+すし庵 じゅん彩	135d418q8u	3	h7
+ゆず庵 (すし・しゃぶしゃぶ)	0xc2x15t13	5j	10y
+すし庵 すずめ	0sbh70mn0u	3	125
+すし庵 すずめ	0sbqa0mmuj	3	125
+カラダほぐし庵スッキリ 鷺沼店	0xe0i15y9d	50	109
+庵スパ	0xhq916die	50	v3
+庵スパ	0z0rx13tfp	50	1ap
+鶴の庵そば処	1dbt71g6ob	0	8k
+いろり庵たきた	10twe18w9c	1k	13y
+みそ庵 たくま	0pavr0m6wn	3d	1g7
+四季の庵 たくみ	0xl0416c45	7	v3
+木もれび庵 たゆたゆ	0s0dn0nvkk	45	y4
+ビストロ庵タンドール	0x57g0rzr0	11	oj
+あじ庵ちひろ	0vsrv0v65b	1j	2d
+手もみ庵 つかしん店	0vn0c0x1tt	50	2v
+ゆず庵 つくば店	0yg321724z	1p	17b
+いおり庵つくば本店	0yfwc170du	7	17b
+なごみ庵 デイサービス	0vt530x1no	2h	2w
+庵デイサービス	0vjbb0x5yu	3c	ep
+ふくふく庵デイサービスセンター	0vaku0x73d	4c	ed
+陶土う庵(とうとうあん)	0wx2810u91	4a	ln
+庵とよなか庄本	0vliu0x4wj	3c	2v
+癒し庵とるとる	0wdda172ot	4f	ak
+庵とん	0zez20znt5	7	zu
+庵どう	14kpg19au9	7	nh
+庵ど 福島駅前店	121ve17v0x	1o	15b
+手打ち庵 なかじま	0yuui12iez	0	1ab
+手打ち庵 なかじま	0yvbu12iq8	0	1ab
+いろり庵 なごみ	0xgdd0vx37	21	x
+北の庵 なごみ	1cx3u1aecq	1j	4r
+庵なす・ほっこりご馳走	0wt070wdz5	1k	1n
+あずき庵 なんば店	0vfer0x88c	1i	eo
+いちびり庵なんば店	0vgli0x7hl	4a	et
+いちびり庵なんば店	0vj500x8ls	4a	ee
+たまに庵のーぼ	17yk01a282	1e	1bh
+庵の家 別館 玉の湯	1c7kh19bfl	4b	7i
+庵の山	0sudm0mcv0	45	13t
+酒房 庵の梅	0vfut0x7y6	1k	eb
+庵の池(いおのいけ)	0ukj40x8vs	46	al
+庵の浦	0s4ib0kst2	4q	18j
+庵ノ浦産六方石	0wvwy164oz	3m	10x
+十津川温泉 庵の湯	0tvpo0xsoq	4s	g4
+十津川温泉 庵の湯 足湯	0tvpq0xsom	4s	g4
+庵の跡	0u5410wjeo	3m	b3
+庵の郷オートキャンプ場	0uf8g0xv73	25	g9
+ふぁみり庵・はいから亭与次郎店駐車場	0osmg0mn9m	5k	1gd
+ふぁみり庵 はいから亭与次郎本店	0osmm0mn8f	7	1gd
+ふぁみり庵はいから亭出水店	0pvlj0m6gl	7	1fg
+ふぁみり庵はいから亭 吉野店	0oxqv0mnog	7	1gd
+ふぁみり庵はいから亭国分店	0p5o50n2lf	7	1gc
+ふぁみり庵 はいから亭 坂元玉里	0owpq0mm86	o	1gd
+ふぁみり庵はいから亭坂元玉里店	0ouso0mmlc	7	1gd
+ふぁみり庵はいから亭姶良店	0p5c60msw2	7	1ft
+ふぁみり庵はいから亭 宮崎住吉店	0pi2u0oh0y	1o	i7
+ふぁみり庵はいから亭 宮崎住吉店	0pnnt0oiur	1o	i7
+ふぁみり庵はいから亭 宮崎住吉店	0psqd0okxm	1o	i7
+ふぁみり庵はいから亭宮崎大塚店	0pk460oexc	1o	i7
+ふぁみり庵はいから亭・寿しまどか 大口店	0pugi0mq6x	3	1ff
+ふぁみり庵はいから亭・寿しまどか 大口店	0pun60mqo2	3	1ff
+ふぁみり庵はいから亭小林店	0pom70nkb9	7	i8
+ふぁみり庵はいから亭指宿店	0o3zs0mspm	7	1fy
+ふぁみり庵はいから亭札元店	0of4m0nazf	7	1ge
+ふぁみり庵はいから亭 枕崎店	0o6jv0m245	1o	1g2
+ふぁみり庵 はいから亭 甲斐元店	0p3xi0npga	1o	im
+ふぁみり庵はいから亭益城インター店	0reto0n3wb	3	ys
+ふぁみり庵はいから亭谷山店	0oozz0mjr0	7	1gd
+ふぁみり庵・はいから亭谷山店駐車場	0op010mjr1	5k	1gd
+ふぁみり庵はいから亭都城店	0p6d10nqro	o	im
+ふぁみり庵はいから亭鹿屋店	0odwt0n9kk	7	1ge
+庵ハイツ	0viw60xaeu	37	ew
+はっと庵 はっと庵八日町店	17ylh1a2bq	7	1bh
+庵はづき	11ic816q26	55	147
+そば庵 はなの蔵	0sn960lz8x	0	1w
+そばの庵はや田	0yw9912b37	0	19q
+まんじゅう庵はる	0szvv0qxtp	1g	qm
+のしろ庵バイパス店	179ix16z3v	7	167
+乃しろ庵 バイパス店	179io16z3n	5j	167
+やきとり庵バー えびす顔	0xx3616p38	p	9v
+花の庵ヒポポタマス	133ot17kdr	53	k1
+コミュニティレストラン 庵ひろ	0wizy107c4	1o	rk
+ぶっかけ庵 ふるいち	0va8v0tig3	7	mo
+しのぶ庵 プレンティ神戸店	0vjsx0w6uk	7	3c
+あけび庵ベーカリー	0zfni16phm	m	vt
+和み庵 ほのか	0x1tf0zr7b	1o	lk
+和み庵 ホワイティうめだ店	0vinl0x7wr	7	ee
+ほぐし庵まごころ	0xsu5163o4	50	vc
+いってつ庵まつ田ラーメン村店	1ez0d1c1hf	n	65
+かくれ庵 まるいち	0vh1d0x8li	7	eb
+いろり庵 みつば	0vhxd0xac5	7	ew
+くらげ庵みやかわ	0w5ma14wf4	21	1cc
+そば庵みやなが	0pht40niey	0	iq
+横浜くりこ庵 モアーズ店	0wodt169lz	2o	110
+ずんだもち庵 もづっこ	0vibx11saf	7	1cv
+ずんだもち庵 もづっこ	0vjb1122jg	1i	1cv
+ずんだもち庵 もづっこ	0vno811vfw	7	1cv
+和いたり庵 やまと	12x3815nf8	7	tg
+隠れ庵 やまと	0xy4a15y9z	7	c7
+まぐろ庵・ゆう	0w8m413mqe	7	1da
+どんどん庵 ユーストア平針店	0weyo10gct	7	rz
+庵 よすが	0vanz0x921	1k	ed
+庵ラーメン	0w3xe0xx2r	n	17
+庵 れすと	0xhbg15opp	1o	uc
+いろり庵ろばた焼	0uop20tp4j	1j	1dk
+庵んちゅ	0voia0x1q4	5e	2j
+庵ーhairー	0w08k0xsq3	50	13
+甲州地どり庵一兀	0xm3913nu4	7	l8
+むりん庵一級建築士事務所	17fxn1826q	3d	15w
+しろう庵 七日町店	11e4r14b78	5j	tr
+しろう庵七日町店	11dx414bj1	1b	tr
+ゆず庵三ツ境店	0x5t815shm	7	10r
+和み庵 三宮店	0vhmh0wk9v	50	36
+いずみ庵三方原店	0vnel11yvv	7	1cv
+地どり庵 三蔵	0rza70muc0	7	yi
+ゆず庵 三鷹井口店	0xmut15w68	7	ty
+庵上池	0unfy0x2v8	46	ba
+どんどん庵上田楽店	0wqyg10cd8	7	s0
+とれび庵上野	0xo2j16dlo	1o	u7
+おかげ庵上飯田店	0wkwq10aa5	7	r8
+どんどん庵 中川丸米店	0wftz105pk	n	r6
+どんどん庵 中川助光店	0wfrx102k5	7	r6
+どんどん庵 中川長良橋店	0wgvk105z8	7	r6
+どんどん庵丸の内店	0witt107us	7	r5
+どんどん庵 丹後通店	0wbbz109t1	n	ra
+庵 久	0s9wc0l892	4h	25
+隠れ庵 久利舟	0xyj616tjl	1o	9w
+寿司しゃぶしゃぶゆず庵久留米上津店	0sheg0mkfu	3	124
+庵之上集会所	0wnyz0s5sn	3h	oh
+庵之下歯科医院	0w3tj13gi2	4n	1dc
+穂高荘山の庵予約センター	0ylm610z83	1v	ml
+手もみ庵五葉	0u3yp0oubc	4f	jo
+和み庵 京かのこ	159z516pfg	5j	15l
+横浜くりこ庵 京急蒲田店	0xcob169wv	1h	ue
+炭火焼肉じゅじゅ庵 京橋店	0via40xamn	o	ew
+しゃぶ庵京都祇園店	0w5uq0xte4	1o	19
+庵亭	0wp4b101ih	1k	sf
+日本料理田中ひっつみ庵仙台エスパル	134yw18r9y	7	h7
+ゆず庵仙台八乙女店	138xi18rb1	7	h5
+ゆず庵仙台富沢店	131bo18pjz	7	h3
+つばき庵 仲見世	0wd5q14f3i	4b	1cu
+つばき庵 仲見世(カフェつばき)	0wd5t14f3z	3h	1cu
+ゆず庵会津若松店	11gwe16qbb	7	147
+しのぶ庵 住道店	0viqw0xhdz	7	ea
+かこみ庵佐賀愛敬店	0seua0m2qr	1k	1w
+庵侍燈	0t43o0mafp	7	136
+ゆず庵 倉敷沖店	0v9m90thck	7	mo
+隠れ庵個室のたわわ 白子駅前店	0vsos0zk13	1k	r
+霜ふり庵・元気	0uv3t0wtd1	o	fg
+ゆず庵 八乙女店	13drp18q2w	1o	hk
+ゆず庵 八乙女店	13dzz18psc	1o	hk
+かつ庵八千代大和田店	0xp68172ak	7	92
+ゆず庵 八幡西店	0to9i0mzz8	7	127
+かつ庵 八王子楢原店	0xluv15dmy	7	u3
+ゆるり庵八重の里	0p4w10mftr	7	1gd
+池の庵公園	0vs130x654	3g	fl
+ゆず庵六丁の目店	1347r18w4c	7	h6
+しのぶ庵六甲アイランド店	0vhkh0wpz2	7	3a
+そば庵六良	1f0x31byym	0	65
+庵凡亭	0vpn40wzne	7	2j
+かつ庵 出雲姫原店	0wy9f0rc0t	7	od
+ゆず庵函館美原店	1ards18h4e	7	4h
+かつ庵 函館若松店	1ao6r18foh	7	4h
+デイサービスおかげ庵刈谷	0w7ez10htb	3c	r1
+くつろぎ庵 別館	0vkvv0x7lb	7	ep
+やきとりひびき庵別館	0y3j715rde	p	cd
+ひびき庵 別館 さいたまスーパーアリーナ店	0y2ca162qc	7	bf
+やきとりひびき庵別館埼玉県庁前店	0xzil164au	p	bl
+ひびき庵別館 本川越駅前店	0y40j15r9v	1k	cd
+ゆず庵前橋大友店	0z4lk14tka	7	16g
+ゆず庵 加古川店	0vlyi0vunn	7	2l
+いってつ庵 勝山店	0tocp0rdru	1o	qs
+ゆとり庵北越谷 地域密着複合施設	0y4jw16chk	3c	d9
+つるつる庵十兵衛	0ve2x0xvi1	7	g6
+木こり庵(十割そば)	16fgf17cd6	0	164
+居酒屋かくれ庵千年の宴	0u5en0v6se	5e	pz
+はかた庵千葉駅前店	0xggq174b5	7	96
+やきとりひびき庵 南大塚駅南口店	0y20p15p65	p	cd
+かつ庵南延岡店	0qx5z0p0u8	7	ia
+おんどり庵 南方店	0vklz0x7rd	18	ep
+ゆず庵南浦和店	0xz4m166wb	7	bh
+ゆず庵南福島店	11zux17v8s	7	15b
+ゆず庵 南郷通店	1de4u19v8m	7	6h
+いろり庵博多	0t05c0r3c5	7	qk
+ゆず庵 厚木店	0x4qx15hqy	5j	100
+かつ庵 厚木長谷店	0x2hr15g22	7	100
+庵原こども園	0w9m313le3	49	1da
+庵原モータープール有料駐車場	0vilr120u0	5k	1cv
+庵原中学校前	0w9az13lxl	31	1da
+庵原地区消防組合消防本部	0wdz313swy	4r	1da
+庵原小学校前	0w9fc13lo1	31	1da
+庵原橋	0w8f813n69	31	1da
+庵原歯科医院	0wd6p14f08	4n	1cu
+庵原歯科医院	0whzi1426o	4n	1cj
+庵原歯科医院	148jx19ahk	4n	hs
+庵原消防署	0wdz313swy	4r	1da
+庵原消防署富士川分署	0wj2613wc6	4r	1cj
+庵原町中歯科医院	0wfh914aaj	4n	1cu
+庵原薬局	0w8w013m71	54	1da
+庵原郵便局	0w9bg13lty	5d	1da
+庵原高架橋	0w8rn13lvu	4m	1da
+庵古堂	0zanw14n82	7	16j
+くりこ庵吉祥寺店	0xnp815yrn	7	uy
+ゆず庵 名取店	12y6x18rvb	7	hb
+かつ庵 名古屋今池4丁目	0wii610awb	5j	r9
+ゆず庵 名古屋山王店	0wh70107gy	7	r5
+たばね庵名古屋師勝店	0wosf106th	1f	r2
+ゆず庵名古屋平針店	0weup10g5i	7	rc
+どんどん庵名駅西店	0wiqh106a5	7	r7
+のしろ庵向能代店	17cs516x3w	7	167
+かつ庵 呉広店	0uhvt0r2ii	7	p0
+Curry庵味蕾	0xvun169jk	m	cb
+こけし庵味覚茶屋	13bio19062	1c	h8
+どんどん庵 味鋺店	0wmk4109sl	7	r8
+みのり庵 和み	0xc1715ojg	7	v6
+ゆず庵和歌山店	0uho20wk3b	7	au
+とろろ庵四季	0x9lo108r9	7	mi
+どんどん庵四日市堀木店	0w37m0zlxt	7	6
+かつ庵 四日市大矢知店	0w6ba0zmyk	7	6
+ゆず庵四日市店	0w4mu0zny8	7	6
+いたり庵国分寺台店	0x8hw174b4	w	9m
+じねんじょ庵 国立店	0xn8j15oje	7	ua
+おんどり庵園田おざしき館	0vmdu0x3yp	1k	2v
+ダイアンホーム 庵地	0ot090mhug	3d	1gd
+庵地つけあげ店	0pe9q0l9cw	7	1g7
+庵地焼旗野窯	123ug158qo	28	tu
+かつ庵 坂井春江店	0ykr20yrm9	7	11l
+とり庵坂井町店	0twc60shc9	1o	qp
+地どり庵 城の平	0pps70o77c	18	i6
+もみ庵 堺店	0v91o0x5iw	50	e6
+ゆず庵堺泉北店	0v2b40x7kv	7	e5
+庵 堺筋本町店	0vgz60x8g5	7	eb
+おんどり庵 塚口店	0vmgn0x1ep	7	2v
+ちゃんぽん庵 壱壱七	0tnvg0nced	n	129
+ほぐれ庵 夙川店	0vl470wup5	50	3j
+もみ庵 多の津店	0t7j30mdld	50	13b
+ゆず庵 多摩境店	0xfxv15id0	1o	v6
+どんどん庵大垣北店	0wz7j0zm68	n	lr
+ゆず庵 大宮本郷店	0y5rr162sp	7	bg
+ゆず庵大宰府大佐野店	0sy0k0mi3v	7	12m
+軽井沢 庵 大嶋	0z00t13w22	7	1ap
+どんどん庵大府北山店	0w80n10d4o	7	rm
+どんどん庵大府宮内町店	0w5tu10a7n	7	rm
+みとう庵大手町店	0xmiq16d52	7	u6
+やまんば庵 大正浪漫古民家&総合芸術空間	0thlo0mirh	1a	13e
+たいせい庵 大盛庵	0y73u168vc	7	bj
+どんどん庵大磯通店	0wdcc10a6z	7	ra
+横浜くりこ庵大船ルミネウイング店	0wwmj15v1t	1i	11f
+つるつる庵 大阪駅前第1ビル店	0vi5z0x7q1	n	ee
+ぼんぼり庵・天	0vmhv0x7gx	1v	e0
+かつ庵天保山マーケットプレース店	0vese0x2hw	7	eq
+やまと庵 太源そば	0vc660xtqf	5j	g6
+せんしょう庵太白喫茶	1326w18r4v	1b	h3
+ゆず庵奈良三条大路店	0vgvk0xv2n	7	gb
+からつ庵奈良屋店	0t58a0maw3	7	138
+かつ庵 姫路広畑店	0vpmi0vc7k	7	2r
+ゆず庵宇都宮	0zhps16n9g	7	vt
+ゆず庵 宇都宮店	0zhw516kxr	7	vt
+ゆず庵 宇都宮陽東店	0zhkg16pvw	7	vt
+ゆず庵安城横山店	0w25u10lei	7	ro
+ゆず庵宮崎柳丸店	0pk5a0oid9	3	i7
+かこみ庵宮崎橘通西店	0pjab0ohbt	7	i7
+四季の庵 宮本	0vmbc12eop	7	1d6
+ふく庵家庭料理	0zgzo0zpsx	1o	zu
+かつ庵富士吉田店	0x6hn14au9	7	kw
+ゆず庵富士青島店	0whi9140y6	7	1cj
+ゆず庵富山今泉店	0zqc610vzn	7	iv
+どんどん庵富木島店	0w6qk108mv	7	s3
+和菓子工房あん庵 富田林喜志店	0v4o90xged	1g	f2
+庵寺山	0vvra0xua8	45	1j
+庵寺山古墳	0vvr90xuae	3m	1j
+しのぶ庵寺西家阿倍野長屋店 SHINOBU AN	0vd3o0x98f	1o	ex
+庵寿	0v5ni0tggf	1k	mo
+庵寿	0vlxk0wwqk	7	3j
+庵寿	0w1x40xsys	5j	13
+庵寿	0zhjo16np3	1k	vt
+神田ふるさと庵 専用駐車場	0vhfv11z7q	5k	1cv
+かこみ庵小倉魚町店	0trc30nbiw	3	128
+しろう庵小千谷店	1143b14a7g	1b	t5
+庵小料理	0db2h0ghhm	7	xe
+ゆとり庵小柳	0vpmt0xe2i	3c	fo
+ゆるり庵小樽健康応援社	1di2g19tdp	1o	6f
+かつ庵 小田原堀之内店	0ws6b151jd	7	105
+ゆず庵小田原店	0wqzn153qv	7	105
+庵屋	0vhim0x79f	7	et
+庵屋	0xhcf15ibu	7	u3
+庵屋	163xq1av47	45	nr
+庵山の観音像	0vt1912fd5	4e	1cs
+庵山児童遊園	0vt3212fdo	3c	1cs
+庵山頭火	0w6r50xppi	7	12
+ゆず庵岐阜六条店	0wzmc0zvk3	7	lx
+どんどん庵岐阜加納店	0x0gr0zw9v	7	lx
+どんどん庵岐阜加納店	0x1k60zxr0	n	lx
+どんどん庵 岐阜長良店	0x4mm0zyei	7	lx
+ゆず庵岡山大元店	0ve2b0tsrd	1o	mv
+かつ庵岡山平島店	0vizz0u455	7	mx
+どんどん庵 岡崎大門店	0w42o10rmp	7	rr
+ゆず庵 岩出店	0uki30wubz	7	aw
+焼肉のかるび庵 岩崎店	0x5jr0zykb	5j	lx
+つつみ庵 岩沼店	12t0l18q1n	7	hm
+庵川児童遊園	0qr8y0p11e	3c	io
+かつ庵 川崎早野店	0xddp15tmo	7	10d
+かつ庵 川崎藤崎店	0x9vs169u5	7	10a
+庵川西街区公園	0qr960p0kn	3g	io
+庵川西近隣公園	0qrep0p0ct	3g	io
+庵川観音堂	0qr5m0p0lm	40	io
+庵工務店	0vuw70xw5r	4b	1j
+じねんじょ庵 市が尾店	0xbw415vpz	7	10y
+かつ庵 市原国分寺台店	0x86n173oa	7	9m
+とり庵帝国通り店	0vidf0x9dd	1k	ee
+かつ庵 帯広柏林台店	1d58g1dnnl	7	5n
+ふるさと庵幟	0w0qo0vmd8	1o	2r
+庵幸	0tq5q0mye5	3	127
+庵幸玄海酒膳	0tpuk0n2zk	7	127
+みやじま庵廣島	0uooe0qdly	1v	pi
+かつ庵 広島五日市店	0usop0qhf4	7	p8
+おかげ庵 広島本通店	0uuks0qpd0	1a	p7
+ゆず庵広島長束店	0uxba0qpe6	7	pb
+庵庵	0we8a0yps0	n	xm
+庵庵	16005182mm	5e	15q
+こんごう庵御徒町店	0xnw216dvr	7	u7
+隠れ庵 忍家	0wvcn15oka	7	11d
+隠れ庵 忍家	0x2iw15x2i	7	10l
+隠れ庵 忍家	0xbff15yds	7	10w
+隠れ庵 忍家	0xy1d16nrl	7	9z
+隠れ庵 忍家	0y31i16e6d	7	d9
+隠れ庵 忍家	0yx1115jbr	7	16l
+隠れ庵 忍家	0yzwd152mw	1j	16f
+隠れ庵 忍家	0z31j17vtz	7	17y
+隠れ庵 忍家	107q716tyd	7	w5
+隠れ庵 忍家	10e0716yg7	1k	w5
+隠れ庵忍家	0zhuf16m66	7	vt
+隠れ庵忍家 上尾駅東口店	0y8i315znl	7	bt
+隠れ庵 忍屋	0xuwe16sj9	1o	9v
+隠れ庵忍者	0y6tk15ls6	5j	c4
+なごみ庵恵	0x87915qmh	7	v6
+庵悟	0xygh165ja	7	bh
+だし庵悠遊	0v7sn0x58f	1p	e6
+ひろべ庵・懐石料理	1apx218h0h	c	4h
+横浜くりこ庵 成増	0xr4a1690w	7	uv
+庵我バス運行協議会	0wu5o0wery	3b	1n
+庵我児童園前	0wtbg0wfe7	31	1n
+庵我公園	0wta70wfcn	3g	1n
+庵我小学校	0wu7f0wep7	43	1n
+庵我小学校前	0wu6n0wenc	31	1n
+庵我幼稚園	0wu4r0weqa	49	1n
+庵我神社	0wu580weq1	40	1n
+庵我神社前	0wu2b0werh	31	1n
+かつ庵戸塚平戸店	0x1yo15xkn	7	10l
+さぬき庵 手づくりうどん	0w22l0xwmj	1	13
+せと庵手造りうどん店	0va900tj3y	1	mo
+ごっつ庵。 拓勇店	1cl5p1agec	7	88
+やきとりひびき庵指扇駅前店	0y45u15xpt	p	bn
+ゆうとぴ庵 摂津・千里丘	0vpd70xc2c	3c	f8
+庵整骨院	0vs5q0xk24	4f	fb
+ゆず庵新下関店	0u0vm0ngjg	7	j9
+やきとりひびき庵 新宿野村ビル	0xmvo167p9	p	um
+ゆず庵新座野火止店	0xuyr15xp2	7	ci
+かつ庵 新座馬場店	0xtoy15y81	7	ci
+めとろ庵新木場店	0xj7616i0v	7	v0
+さつま庵 新横浜本店	0x8mf161is	1j	10p
+ひびき庵 新河岸駅前店	0y24415sew	7	cd
+ゆず庵新潟弁天橋店	12czv14val	7	t7
+手もみ庵新長田店	0vepc0wgoz	50	3d
+おかげ庵 新開町店	0wexe109bg	1a	ri
+庵旅館	1d4ok1dp9y	1s	5n
+ごっつ庵 日新店	1ciea1aao0	7	88
+まち庵 日立シーマークスクエア店	0zm5x18biy	7	17v
+まち庵日立駅店	0zjyg18a61	7	17v
+庵昇堂	0w9ec13lnx	7	1da
+ゆず庵 春日井	0wobh10dpz	1o	s0
+ゆず庵 春日井	0wpwk10ipd	1o	s0
+ゆず庵 春日井	0wt1c10drm	1o	rp
+ゆず庵春日井店	0wp3a10e6p	7	s0
+どんどん庵春日井瑞穂店	0wo7910d1u	7	s0
+どんどん庵春日井白山店	0wqd810i3h	7	s0
+ゆず庵春日部店	0y7fs16akv	3	ck
+庵月	0vg300x87q	7	eb
+庵月山	0xins0v9ym	45	3o
+いろどり庵 有楽町店	0xlb016cpe	7	u6
+おかげ庵 本店	0wg1r10bwn	1a	re
+庵本店	0w7g80xo91	4a	16
+庵本店	0w7g90xo8t	7	16
+いずみ庵本店ご予約用	0w03w10jmz	n	ro
+庵朱	0xl4k16apo	1k	v3
+庵来留	0xo9d16e4c	1j	u7
+じゅじゅ庵 東三国店	0vlf90x7m5	o	ep
+どんどん庵東中島店	0wf4v104z4	7	r6
+ゆず庵東千葉店	0xhm017532	7	96
+ゆず庵 東姫路店	0vrl50vijr	7	2r
+かつ庵 東広島御薗宇店	0uwil0rbtf	7	pj
+ひびき庵 東武練馬店	0xsoi1652q	u	vc
+備長うなぎ庵 東越谷店	0y30f16fui	9	d9
+竹の庵 東銀座店	0xl0216dg4	7	u0
+横浜くりこ庵 東陽町店	0xl3416h2f	1p	v0
+ゆず庵松山中央店	0toxn0rby0	7	qs
+ゆず庵松山久米店	0tm2e0rf8y	7	qs
+ゆず庵松戸秋山店	0xsez16pyg	7	9v
+かつ庵 松本なぎさ店	0yskk12hfo	7	1ab
+ゆず庵松本村井店	0yout12i3a	7	1ab
+たばね庵 松阪中央店	0v8ud0zgen	5i	j
+たばね庵松阪川井町店	0v8tt0zeg9	1f	j
+かつ庵 松阪店	0v82p0zfyb	1o	j
+甘味喫茶おかげ庵 松阪店	0v8zm0zeho	1c	j
+たばね庵松阪駅前店	0v8ny0zfqg	1o	j
+ゆうなぎ庵栞	0vfc70x4hl	9	eq
+どんどん庵 桑名星見ヶ丘店	0wbd60zndo	5j	k
+どんどん庵 桜通大津店	0witq108e3	n	r5
+かつ庵 桶川朝日店	0y9ub15xnp	7	cr
+庵梵丹	0vj9v0wns5	7	3b
+百ねん庵・楠	0wmk310a89	3c	r8
+ゆず庵横浜本郷台店	0wxcc15wpj	7	10n
+くりこ庵横浜西口店	0x59w161wd	7	10v
+ゆず庵横浜青葉台店	0xc2h15t1n	7	10y
+かつ庵 横須賀三春町店	0wq0c1670u	7	110
+Cafe庵樹	0x76t1085o	1a	mi
+レストラン 庵樹	0vtwr0xsen	x	1h
+レストラン庵樹	0vrnx0xv94	5j	1h
+庵樹	0vibb0x81b	7	ee
+庵樹	0xiym167wl	7	v7
+庵樹 はなれ 梅田店	0viia0x85d	7	ee
+どんどん庵正徳町店	0weq2104lx	7	r6
+おんどり庵 武庫之荘北店	0vmbg0wzn9	1k	2v
+おんどり庵武庫之荘店	0vlxq0wzqk	7	2v
+じねんじょ庵武蔵小杉店	0xdon164tj	7	107
+あゆみ庵・民家園	0yg8j17o2y	1k	179
+蕎麦処まち庵水戸エクセル店	0z37517vwy	0	17y
+わたらせ庵(水沼駅温泉センター内)	0zd4k15bgn	7	16u
+いおり庵水海道本店	0ybfo16udi	1i	17s
+かっぽう庵 江上	0vhxv0x7sm	7	ee
+ゆず庵 江戸川船堀店	0xmfo16khb	7	uz
+あやめ庵 池袋店	0xpy6168so	7	vi
+ほむら庵 池袋店	0xpkf1693t	o	vi
+八かく庵 池袋店	0xpnq168s2	7	vi
+絹の庵河田屋	0voaf0rkj2	55	ox
+手打うどん庵治	0xr6s16iu2	1	vf
+庵治こども園	0uu000uae2	49	1dt
+庵治保健センター前	0uu6f0ua7j	31	1dt
+庵治太鼓の鼻オートキャンプ場	0ut1i0uclx	25	1dt
+庵治学校前	0uu1v0ua71	31	1dt
+オールストーン 庵治工場	0urt30u9oj	3d	1dt
+庵治支所	0utvv0ua1x	31	1dt
+庵治整形外科・内科医院	0utn10ua3s	2h	1dt
+庵治春日社の太神宮灯篭	0v93t0xux5	57	ga
+庵治池	0v91b0xuf6	46	ga
+庵治深間テニスコート	0uqf20u7sa	2s	1dt
+庵治温泉	0uuro0ua4o	50	1dt
+庵治温泉口	0uujz0ua1y	31	1dt
+庵治漁協前	0uufd0ua3g	31	1dt
+日露戦役紀念碑(庵治町)	0v92l0xuqy	57	ga
+春日大明神(庵治町)	0v92r0xuwy	40	ga
+称念寺(庵治町)	0v9ge0xuoy	40	ga
+庵治町コミュニティセンター	0uqk20u8q0	3h	1dt
+庵治町立庵治保育所	0uu7h0uac8	49	1dt
+庵治町 竜王山公園	0ur940u43s	3g	1dt
+あかとき庵 治療院	0w4y10xtcc	2h	19
+庵治皇子神社	0uugn0u9vg	4e	1dt
+庵治石専門店 三好石材	0uqsi0u9tx	4a	1dt
+庵治石専門店・ 石材商太元屋/Daigenya Ltd.	0urpf0u9n1	3d	1dt
+庵治石開発協同組合	0usa30u9kx	3k	1dt
+庵治観光ホテル海のやどり	0uuq80ua4h	1v	1dt
+庵治農協前	0uuad0ua5z	31	1dt
+庵治邑	0y4ah15jbl	1o	cj
+庵治郵便局	0uudt0ua6j	5d	1dt
+中里の庵沾	0vspu0wbac	7	2e
+悠々の庵泉	0wgfa14uq1	3c	1d1
+かつ庵泉南岡田店	0utep0wqun	7	fh
+かつ庵 津山小田中店	0wabw0tzs7	7	n1
+すずめ庵 津店	0vkjm0ze20	7	l
+ゆず庵 流山西平井店	0xvuc16oro	1o	9v
+ゆず庵流山西平井店	0xyt616o52	1o	9z
+とり庵 浅川店	0tqyi0mxou	u	127
+くりこ庵浅草新仲見世店	0xocr16fj9	1b	u7
+どんどん庵浅間町店	0wjno1072o	7	rk
+和み庵 浜口	0rd7o0l58g	7	190
+ゆず庵浜松上島店	0vljl120r2	7	1cv
+ゆず庵浜松入野店	0vi1x11wcp	7	1cv
+かつ庵浜松天王店	0vl16122mx	7	1cv
+めん庵浜松町店	0xkb816cfy	7	v3
+庵浮雨	0xznc164jh	12	bl
+庵浮雨	0xzts164gz	7	bl
+やきとりひびき庵深川住吉駅店	0xmk916h09	p	v0
+てもみ庵湘南	0wyuu15ouf	50	11d
+庵滝	0zzcb15kjz	4u	vw
+隠れ庵無玄	0u59q0v6k1	o	pz
+いろり庵然	0xkud16ca1	7	v3
+あじ庵・焼肉ダイニング	10yzj17low	o	15h
+ゆず庵熊本帯山店	0rfqp0n17c	7	yp
+庵牡丹	0xl4w16fe4	1a	v0
+庵狐三宿店	0xjf5166ja	7	tz
+庵狐 代官山店	0xjk2168er	1o	v2
+庵狐・円山店	0xk1b167l5	7	v2
+庵狐恵比寿店	0xj6q168yv	1j	v2
+どんどん庵 猪子石店	0wjux10fy7	5j	rb
+からだ庵 猫桜	0x27m1602h	50	10k
+隠れ庵 玉響	0vf6w0tuh7	7	mv
+京味菜彩 庵珠	0w6rf0xlme	7	16
+むさしの庵甚五郎	0xzag15sec	7	bq
+ゆう庵甚五郎	0y05z15ku4	7	cx
+どんどん 庵甚目寺店	0wlpv1018h	7	qy
+庵甫	0xobr16h10	1j	ub
+庵田新聞店 あざみ野店	0xcqh15wiy	4a	10y
+庵田自動車商会	0ujo60whwf	59	au
+庵田自動車商会 アンダモータース	0uivn0wizi	59	au
+庵田自動車商会和歌山工場	0ujq10whvr	2a	au
+庵田自動車商会 新宮営業所	0terf0y9pc	59	az
+ゆず庵甲府国母店	0xivu13r6s	7	l7
+ときわ庵 町屋レジデンスイン	0w5140xryk	1v	11
+もず庵(百舌鳥古墳群お土産ショップ)	0v7dh0x70y	4a	e4
+南部いろり庵盛岡駅店	1686u19awb	7	o0
+癒し庵 睡眠工房 市駅前店 IYASHI-AN	0tnn70rct6	50	qs
+珈琲茶館 庵知来	0uy6n0qpy4	1b	pb
+じゅじゅ庵 石橋店	0vqsf0x3ph	1o	fd
+どんどん庵 砂田橋店	0wjzx10c61	7	rf
+庵磨	0vjdo12adb	7	1d3
+どんどん庵神の倉店	0wd2i10gow	8	rj
+ゆず庵神戸小束山店	0vg000w9cz	3	39
+たもん庵神戸空港店	0vddt0wn1t	n	36
+やまこ庵 神栖波崎店	0xrt818l8w	7	183
+ラーメン庵福一本陣	0ukzr0uab6	n	1df
+かつ庵 福山高西店	0uyh20sdax	7	po
+ゆず庵福岡千代店	0t5uh0mb7z	7	138
+ゆず庵 福岡志免店	0t4uh0mggo	7	12v
+ゆず庵 福島泉店	1234w17t1k	7	15b
+かつ庵 福知山店	0ws6w0we97	5j	1n
+横浜くりこ庵 秋葉原店	0xn9216dkm	5j	u6
+かつ庵秦野平沢店	0wyc2155de	7	118
+どんどん庵稲沢福島店	0wmdy0zyqn	7	sf
+庵穏楽	16a0g176lz	5e	164
+和み庵 空と海	0xrgh0whfm	1v	x
+かつ庵 竜ケ崎馴柴店	0y3qb178vy	7	18g
+さぬき庵 竜王	0wck50yhp2	7	xr
+さぬき庵 竜王	0wcpn0yi1v	7	xr
+庵章税理士事務所	0vhh80wkpc	3d	36
+庵筋屋町町家	0w5g30xsf6	1v	11
+ホテル庵築地	0xkxd16dov	1v	u0
+おかげ庵 篠原橋店	0wfii102i4	1b	r6
+和み庵篤屋	0vser0vhgs	7	2r
+庵簡易郵便局	10ins10j7t	5d	zd
+そば庵米十	0yto312kxf	0	1ab
+かつ庵 米子米原店	0x3vb0skax	7	1f6
+灯り庵絆典礼	0xtvr15q8j	3s	ch
+庵総本店	0vfwf0x9pf	7	eh
+おかげ庵 緑区滝ノ水店	0wbu910djt	1a	rj
+ゆず庵練馬光が丘店	0xrqv1636h	7	vc
+みなと庵縁	0vf2j0wm6p	1o	36
+アジ庵美味	0xas0167gk	16	10b
+庵美堂	0vjvc0x6p9	5j	ep
+庵美濃屋町町家	0w5cs0xspi	1v	11
+イタリ庵 老松通り エクウス	0vi0g0x8bi	w	ee
+かつ庵 船橋若松店	0xmff16us2	7	a6
+囲い庵花もじく	0wgqx16iat	7	ad
+ゆず庵花小金井店	0xq4g15tle	3	ug
+なごみ庵 花茶花茶	124xf14icb	1a	te
+せんしょう庵若林喫茶	1334718tra	1b	h6
+庵茂	0t4ho0mbfk	7	138
+ここりこ庵 茅場町	0xknw16epx	7	u0
+ここりこ庵 茅場町	0xlpf16e3q	7	u0
+香り庵。茶の家 だしの家	0xkys16mx4	1e	a0
+甘味喫茶おかげ庵 茶屋ヶ坂店	0wjdy10cu4	1c	r9
+庵茶屋の和	0u2sk0wj1w	7	b6
+庵茶紅	0wisi107wv	1b	r5
+Re庵 荒田	0osyq0mm8m	37	1gd
+本むら庵荻窪本店	0xnrg1619e	7	ur
+そば庵菊富士	18kzv18gxq	0	1c5
+庵菊水	0yrwx1561x	1o	cm
+庵菜	0vh4r0x7vn	7	eb
+四季の庵華園	0vlo40vu00	7	2l
+おかげ庵 葵店	0wiqr10agc	1a	r9
+どんどん庵 葵町店	0wim6109pi	7	rf
+おかげ庵 蒲田東口店	0xcuk169dn	1a	ue
+食楽快酒の庵蓮	0qyng0mckc	1k	y0
+庵蔵	0t4n70mavh	1k	136
+庵蔵	0vgvw0xws9	7	gb
+庵蔵	0x0pb15zzk	1k	10q
+庵蔵	12qy118lzz	1k	hr
+イタリ庵蕎麦石はら	0xix0163zq	0	tz
+いろり庵藤六	11ch810mhg	7	zs
+庵蛇浜	0xkh80vmgx	4q	3l
+むじな庵製麺所	0ynz515woh	5i	d3
+おんどり庵西宮北口店	0vlx70wwti	7	3j
+手もみ庵 西宮店	0vl7x0ww9t	50	3j
+いずみ庵 西尾店	0vwff10ke6	7	sj
+ゆず庵西東京泉町店	0xqmd15x1m	7	vg
+庵西橋	0w8ht13lxv	4m	1da
+ゆず庵西熊本店	0rcte0mwdo	7	yr
+手もみ庵西神中央店	0vjq20w6uh	50	3c
+どんどん庵西福田店	0we7c100r4	7	rg
+メトロ庵 西船橋	0xnzi16s1b	1p	a6
+かこみ庵 西鉄久留米駅前店	0sj7e0mjn1	7	124
+銀座あかにく庵西麻布店	0xkbp169r9	7	v3
+庵談亭	0xi9m176sb	1k	9b
+庵谷 IC	0zdzu10xcc	2b	iv
+庵谷内科循環器科	0v6ju0sluk	2h	po
+庵谷医院	0v5ug0tm1r	2h	mo
+庵谷橋	0xfed164po	4m	ue
+とろろ庵 豆腐工房	0wf571126f	7	sq
+手もみ庵 豊中店	0voyk0x50f	50	fq
+じゅじゅ庵豊中駅前店	0vp2c0x53b	7	fq
+ゆず庵 豊橋新栄店	0vng61185f	7	sp
+もみじ庵豊洲IHI店	0xkav16fab	7	v0
+もみじ庵 豊洲本店	0xkah16faj	7	v0
+sakurazaka 庵 豊田本町店	0w8uw10l2p	2c	sq
+ゆず庵豊田豊栄店	0w8q910rmx	7	sq
+どんどん庵 豊田高岡本町店	0w7y710lyh	n	sq
+ゆず庵足立島根店	0xtrw16fpf	7	vj
+かつ庵足立江北店	0xsrz16dhp	7	vj
+花の庵趾	0v0vg0xk0i	57	ff
+うけら庵跡	0xu0p160yl	57	c3
+吉田兼好の庵跡	0x86f11ps5	3m	li
+方丈の庵跡	0w0aa0xwz7	3m	1j
+庵遊食彩	0vhrt11nl3	1k	1cz
+庵道	0wsm0119to	1b	m0
+茶すり庵 道の駅但馬のまほろば	0wtf20vvd4	7	31
+庵道珈琲天神店	0t4qd0ma8r	1b	136
+庵道珈琲店	0t3zf0m73k	1b	13a
+庵道珈琲店	0t4qg0ma8s	3n	136
+庵道珈琲店 延岡焙煎所	0qzd50p0hm	2c	ia
+庵道珈琲西新店	0t4160m77y	1b	13a
+いちびり庵 道頓堀店	0vfuf0x888	1o	eb
+なにわ名物いちびり庵道頓堀店	0vftx0x86b	57	eb
+松の庵 還元陶板浴	0vt0y138hz	1o	1d0
+ひさご庵那珂川店	0syso0mchu	7	13t
+いたり庵酒肴 ばるば	0wsm20zwwn	1j	r0
+いたり庵酒肴 ばるば	0wsue0zvyb	1j	r0
+いたり庵酒肴 ばるば	0wsyj0zz7o	1j	r0
+いたり庵酒肴 ばるば	0wtcx0zwlg	1j	r0
+いたり庵酒肴 ばるば	0wwew0zxr0	1j	r0
+庵里緒和ダイニング	0u2ie0oqei	1k	jo
+横浜くりこ庵 金沢文庫店	0wvv2161zv	1h	10x
+ゆず庵金沢有松店	0zg960znu1	7	zu
+ゆず庵金沢桜田店	0zj2z0zmfa	7	zu
+とろろ庵・釜めし処伊賀路	0vovr0yk30	g	3
+たん庵鈴	0u5h90v6l1	7	pz
+庵鈴亭	0sll40n26c	7	11y
+とう庵錦糸町店	0xn4316grr	1o	ub
+めとろ庵錦糸町店	0xn4f16gw1	1o	ub
+えいらく庵鍼灸整骨院	0vf4x0x5um	4f	eg
+かこみ庵長崎銅座観光通り店	0rb910l67d	1o	190
+せんしょう庵 長町本店	132nu18rjm	1h	h3
+ゆず庵長野南高田店	0zo2x131oy	7	1at
+ゆず庵長野川中島店	0zkgp12wzk	7	1at
+民芸そばしのぶ庵阪急三番街店	0vip50x7ur	0	ee
+おんどり庵阪神尼崎店	0vjsc0x1o2	7	2v
+そば庵陣	0vu3q0vib8	0	2r
+美ほう庵陶染工房	0n0ut0nkpb	3u	1g8
+桜の庵(障害者就労支援事業所)	0rkee0l19r	3o	18t
+こりとり庵 難波店	0vfsn0x80j	50	eb
+ひびき庵霞ヶ関駅前店	0y4sj15o5b	7	cd
+ゆず庵 静岡インター通店	0w2al13e4l	7	1dc
+かつ庵 静岡池田店	0w47v13hb1	7	1dc
+星の庵風の色	1dpk5190am	1k	5i
+いずも庵 食の歳時記	0wyuv0rnwg	4a	oj
+あじ庵食堂	11b6a17mji	8	15f
+あじ庵食堂	11v1b16l50	5j	14e
+こむぎ庵 飯坂店	127g917tnd	7	15b
+竹の庵駐車場	133v218tly	5k	h6
+おかげ庵 駒沢公園前店	0xhsa165uc	1a	v7
+おかげ庵 駒沢公園前店	0xi9u1647c	1a	tz
+かつ庵 高山店	0ylj910yhg	1k	ml
+ゆず庵高崎緑町店	0z1re14qgr	7	178
+ゆず庵高松木太町店	0uqfg0u6it	7	1dt
+いろり庵鱗	0wvhl15rku	7	11d
+鵜の庵 鵜	0x3g90zygj	1o	lx
+かつ庵 鶴見中央店	0x8pw166jz	7	10z
+かこみ庵鹿児島天文館店	0ou3p0mmc1	1k	1gd
+ゆず庵 鹿児島宇宿店	0oqbg0ml1t	5j	1gd
+ゆず庵鹿児島宇宿店	0oqeb0ml2n	7	1gd
+かつ庵 鹿屋店	0oemv0nb24	1o	1ge
+中日新聞岐阜支社報道・庶務	0x1q90zx74	3d	lx
+信州大学繊維学部 庶務係	0z4v413542	3t	193
+小高区役所 地域振興課(庶務係)	11ncs18zsd	4c	14a
+仙台簡易裁判所 庶務課	134q818q5c	56	h7
+創価大学通信教育部教務課・庶務課	0xmlp15fea	3t	u3
+川村学園女子大学 庶務課	0y10x16zbw	3t	9q
+広島法務局 庶務課	0uv2t0qpkn	4c	p7
+茨城工業高等専門学校 庶務課	0z5gi181pn	3t	17c
+庶子	0wwje14zqh	31	10h
+庶子分	0wwk315ab6	31	10e
+庶子陸橋	0wwi614ztl	4m	10h

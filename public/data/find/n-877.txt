@@ -1,0 +1,2600 @@
+西川口六丁目バス停	0xvna1688b	31	cb
+西川口駅入口バス停	0xwms168qo	31	cb
+西川口駅東口バス停	0xwck168ja	31	cb
+西市民病院前バス停	0vfrt0whi0	31	3d
+西平沼橋バス停	0x4l3161lw	31	10v
+西教寺 バス停	0wbl40y0fb	31	xh
+西新井バス停	0y2cp16cal	31	d9
+西新井三丁目バス停	0xu2m16eho	31	vj
+西新井大師前バス停	0xtg816e9s	31	vj
+西新井小学校前バス停	0xt3516ed6	31	vj
+西新宿四丁目バス停	0xma8166yg	31	um
+西曲里町バス停	0tp7f0n2ct	1k	127
+西有松バス停	0wamr10d40	31	rj
+西本宿 バス停	0yarm15kbb	31	co
+西本町バス停	0tpze0n4yd	1k	126
+西村バス停	0xqaf15yv0	31	vc
+西条小学校前バス停	0uwqg0rayi	31	pj
+西条駅バス停	0uxhq0rbam	31	pj
+西林寺入口バス停	0x28y15uf7	31	10o
+西武庫公園 バス停	0vmn80wymw	31	2v
+西武百貨店バス停	0xkee167zo	31	v2
+西武百貨店前バス停	0xpmt16901	31	vi
+西武秩父駅入口バス停	0y9os14wlu	31	d1
+西池袋通り バス停	0xplp167yu	31	vi
+西泉バス停	0zh0z0znex	31	zu
+西田バス停	0xvla16hrf	31	by
+西白井駅 バス停	0xtzr16xng	31	a1
+西神中央駅東口バス停	0vjqg0w6zn	31	3c
+西神奈川二丁目バス停	0x6t8162i0	31	10t
+西福岡中学校東口バス停	0t2rk0m5h7	31	13a
+西簾舞 バス停	1d7mm19k3o	31	6c
+西舞鶴駅前バス停	0x3ip0wutl	31	1r
+西荻窪駅 バス停	0xnpu160e6	31	ur
+西落合一丁目 バス停	0xp7r166g6	31	um
+西警察署前バス停	0t3h50m0lg	31	13c
+西貝塚北バス停	0vjot12b88	31	1d3
+西賀茂車庫前バス停	0wadh0xqwe	31	14
+西遊馬バス停	0y3zx15xkl	31	bn
+西那須野駅東口バス停	106sq16u8j	31	w5
+西部団地 バス停	0vm2q118a6	31	sp
+西里町五丁目 バス停	0wh9l10fq9	1k	rb
+西野山階町 バス停	0w3yt0xvxk	31	17
+西鉄二日市バス停	0sxu00mjkc	31	13h
+西鉄平尾駅バス停	0t3eq0matl	31	136
+西鉄後藤寺営業所バス停	0t7qd0n4eo	31	134
+西鉄高宮駅前バス停	0t2uy0mbj4	31	137
+西鉄鳥栖バス停	0snyn0miol	31	2b
+西門前バス停	0xdwx15j4t	31	114
+西陵高校前バス停	0t2lq0m2k0	31	13c
+西高前バス停	0y1y4164f2	31	bl
+西鳥飼バス停	0vnzq0xe5f	31	f8
+西麻布二丁目バス停	0xkh6169s5	1k	v3
+見晴台 バス停	0wu1814ri9	31	zz
+見晴橋バス停	0x35g164yr	31	10i
+見沼代親水公園駅バス停	0xw7m16di5	31	vj
+覚東バス停	0xjc915ynq	31	v4
+覚王山バス停	0wi9h10c5l	31	r9
+親子滝バス停	0ylxg11wwy	31	1ab
+親王塚バス停	0vl4k0wti9	31	3i
+観光港入口バス停	0sinc0ondy	31	di
+観音一丁目バス停	0xa9s16a3r	31	10a
+角倉町 バス停	0w6hs0xm09	31	16
+角筈二丁目バス停	0xmj6167x7	31	um
+記念館入口 バス停	1dep81a2jj	31	6w
+試験場前 バス停	0rp8x0lb6s	31	18m
+試験場正門バス停	0xmi415tsz	31	uj
+調布銀座バス停	0xjv915vwg	31	vh
+諏訪山団地バス停	0x38r104hz	31	lx
+諏訪神社 バス停	0xoxw16tcp	31	a6
+諏訪神社前 バス停	0rc180l6oe	31	190
+諸白小路バス停	0woh1151vw	31	105
+識名園前バス停	0datd0gjab	31	xe
+警固町バス停	0t4710m9pe	31	136
+警察学校前 バス停	0ur3i0u1lu	31	1dt
+警察学校前バス停	0zjhk16kbs	31	vt
+警察署前バス停	0swqm0mjs4	31	13h
+警弥郷バス停	0t05u0mcwg	31	137
+谷中小学校バス停	0xops16d5y	31	ul
+谷保天神バス停	0xlwo15odo	31	ua
+谷保駅バス停	0xm2y15ohx	31	ua
+谷原二丁目バス停	0xr7k161s4	1k	vc
+谷地頭温泉 バス停	1amg418eb7	31	4h
+谷塚斎場前バス停	0xvwt16g7b	31	d4
+谷山電停北 バス停	0optk0mjwy	31	1gd
+谷戸小学校前 バス停	0xql515vza	31	vg
+谷津坂バス停	0wx6m162m7	31	10x
+谷津小学校 バス停	0xmb516w4r	31	a5
+谷津干潟 バス停	0xlra16w2y	31	a5
+谷郷町バス停	0s8rv0ktsa	31	18j
+豊ヶ丘四丁目バス停	0xgsi15nsu	31	uc
+豊ヶ丘小学校 バス停	0xhq015nlw	31	uc
+豊中高校前バス停	0vplq0x5sz	31	fq
+豊二丁目バス停	0t5g90md6l	31	138
+豊前バス停	0wiyy10ahv	31	rf
+豊南町西三丁目バス停	0vmen0x6p5	31	fq
+豊岡駅前バス停	0xbdy0vr5b	31	3l
+豊島七丁目南 バス停	0xsdg16bhz	31	u5
+豊島六丁目バス停	0xsbo16bug	31	u5
+豊島園バス停	0xqoq1644x	31	vc
+豊川駅前バス停	0vrr511abf	31	sm
+豊平峡温泉バス停	1d6rq19cdr	1v	6c
+豊橋市役所前バス停	0vnhu119sx	31	sp
+豊洲駅前バス停	0xjvn16fjl	31	v0
+豊海水産埠頭バス停	0xju316dev	31	u0
+豊玉中バス停	0xpp4164q5	31	vc
+豊玉中三丁目バス停	0xpwv164k3	31	vc
+豊玉中二丁目バス停	0xpu7164uw	31	vc
+豊玉北バス停	0xq8y165bb	31	vc
+豊田中学校前 バス停	0wyw315vrz	31	10l
+豊田本郷駅バス停	0wwyp15f96	31	10e
+豊田町西市バス停	0ufq60nqkq	31	j9
+豊里バス停	0vlfd0xbmp	31	em
+貝まぐりバス停	0vgmu120t8	31	1cv
+貝塚 バス停	0xgx7175td	31	96
+貝塚バス停	0x9zq168dw	31	10a
+貝津団地入口バス停	0riiu0lgl1	31	18y
+貯水池下バス停	0xrrk15ltv	31	ut
+貴船 バス停	0weko0xs7i	31	18
+貴船口バス停	0wdkv0xsbz	31	18
+貴船町バス停	0tqde0nay6	31	128
+賀来入口バス停	0sbim0ot05	31	dk
+資料館入口バス停	0zkqv16hev	31	vt
+赤不動バス停	0xsck16f7u	31	vj
+赤土小学校バス停	0xv9v16de2	31	vj
+赤坂バス停	0tris0ndk6	31	128
+赤坂三丁目バス停	0t42f0m984	31	136
+赤坂門バス停	0t4ie0m9r2	31	136
+赤堤バス停	0xk38163n1	31	tz
+赤塚バス停	0wjkg109ts	31	rf
+赤塚八丁目バス停	0xtlv1641s	31	uv
+赤塚四丁目バス停	0xu3n1639l	31	uv
+赤塚橋 バス停	0vl160wp3h	31	3a
+赤山三丁目バス停	0y1d416e3b	31	d9
+赤岩バス停	0zzau13cx5	31	197
+赤川三丁目バス停	0vk820xae7	31	ej
+赤川入口 バス停	1arzr18hsr	31	4h
+赤池 バス停	0w1a20xqwi	31	13
+赤羽北三丁目バス停	0xtla168bw	31	uv
+赤羽根バス停	0yd3212uir	31	1an
+赤羽橋駅前バス停	0xjwu16bg1	31	v3
+赤羽車庫バス停	0xske168mr	31	uv
+赤迫バス停	0rf7r0l4je	31	190
+赤道十字路バス停	0dmcl0gs97	31	wb
+赤間神宮前 バス停	0tx3n0nguq	31	j9
+赤鳥居浅間神社入口 バス停	0w44h13dxy	31	1db
+走水小学校バス停	0wpo6169up	31	110
+走水小学校バス停	0wpsl16a8i	31	110
+越戸橋 バス停	0x1e11605w	31	10q
+越畑バス停	0wbxf0xgjl	31	v
+越路バス停	0xbuz164wg	31	10b
+足利市駅南口バス停	0yzz015oml	31	w3
+足柄古道入口 バス停	0wu8y14tkt	31	zz
+足柄高校前バス停	0wupm14yc9	31	zz
+足湯入口 バス停	1c83h19ba3	31	7i
+足立梅田町バス停	0xssq16ffv	31	vj
+足立第五中学校前バス停	0xtdk16e0a	31	vj
+身延駅バス停	0wxa113jtb	31	lb
+車庫前バス停	0ugeg0winv	31	au
+車折神社バス停	0w6ij0xmkg	31	16
+軽井沢バス停	0wekd14rcc	31	1cf
+軽井沢駅前バス停	0z11f13xzq	31	1ap
+辛島町バス停	0rfia0my1s	31	yp
+辰巳一丁目バス停	0xjlp16gls	31	v0
+辰沼団地 バス停	0xtzs16ikz	31	vj
+農協前 バス停	0uzsy0u01p	31	1dq
+農大前バス停	0x2a215la3	31	111
+農大成人学校前バス停	0xixa162o4	31	tz
+農業試験場前 バス停	0xn9a15kdu	31	vb
+農業試験場前バス停	0ucb10onah	31	jf
+農芸高校バス停	0xp0h160rm	31	ur
+辻五反田 バス停	0xyal165a8	31	bh
+辻堂東海岸バス停	0wugs15p2c	31	11d
+辻堂西海岸 バス停	0wuc415o75	31	11d
+辻子バス停	0vsuz0xi20	31	fv
+辻島田バス停	0xxw4164up	31	bh
+迎町 バス停	0rf1m0mxuj	31	yp
+近江八幡駅南口バス停	0weud0yiki	31	xv
+近畿大学前バス停	0t8xg0myrd	31	13w
+近衛通バス停	0w72a0xth6	31	18
+近鉄奈良駅バス停	0vh210xxax	31	gb
+近鉄新田辺バス停	0vrl90xszf	31	z
+迫田橋バス停	0ucmc0pxyf	31	jh
+迫田橋バス停	0udo10pyvu	31	jh
+追分バス停	0yu7d12j1s	31	1ab
+追分三叉路 バス停	16gj116zgu	31	164
+送迎 バス停	0w43q0xjom	31	1a
+途中 バス停	0wial0xzt3	31	xh
+通信住宅バス停	0xqla15tnw	31	us
+通信隊前 バス停	0x04915sxk	31	10o
+通町筋バス停	0rfw40mygn	31	yp
+速玉大社前バス停	0teww0y7xe	31	az
+速玉大社前バス停	0tfj10y9eg	31	az
+逢阪バス停	0vl4i0xlda	31	e2
+連光寺坂バス停	0xiwr15pzw	31	uc
+連尺バス停	0vitk11zvh	31	1cv
+運動公園 バス停	0z3ua152g2	31	16g
+運動公園前 バス停	0xuxe16pcv	31	9v
+運天原バス停	0easm0h5hs	31	wr
+道中坂下バス停	0xcic160xj	31	10w
+道坂隧道バス停	0x8wm14nk6	31	lc
+道庁正門前 バス停	1dfmh19rdl	31	6a
+道祖土入口バス停	0y0sa1660u	31	bm
+道祖神前 バス停	0x0yf15unl	31	10l
+道立近代美術館 バス停	1df8y19pw5	31	6a
+道頓堀橋バス停	0vfzw0x80u	31	eb
+遠州浜温泉 バス停	0vexe123uv	31	1cv
+遠州病院前バス停	0vj79120d7	31	1cv
+遠望橋 バス停	0wz8f15w7s	31	10l
+遠藤町バス停	0xbai167lx	31	10b
+遠見塚東バス停	133f418u56	31	h6
+那古野町バス停	0wiwr106wh	31	rk
+那智山バス停	0taq90y2ae	31	bd
+那覇国際高校前バス停	0dcry0ghoj	31	xe
+那覇市首里鳥堀バス停	0dbsl0gk0f	31	xe
+那覇高校前バス停	0db890ggxd	31	xe
+那須湯本温泉 バス停	10n8216v9d	31	w7
+郡山女子大学 バス停	11ald17mg1	31	15f
+郷 バス停	0uj0c0r008	31	p0
+郷ヶ丘北通り バス停	10hzi18sto	31	13y
+郷島宮前バス停	0wcvl13dq9	31	1db
+都城駅 バス停	0p5gc0nqe3	31	im
+都橋住宅前バス停	0xj2b16fnj	31	v0
+都民農園バス停	0xt2p15z0z	31	ci
+都田交番 バス停	0vras120o5	31	1cx
+都町 バス停	0xgzy1761h	31	96
+都立一商バス停	0xjm316804	31	v2
+都立新宿山吹高校前バス停	0xnzp16a91	31	um
+都立新宿高校前バス停	0xmn0168ed	31	um
+都立総合工科高校前バス停	0xjdq160bb	31	tz
+都通二丁目バス停	0wiu410azv	31	r9
+酉島車庫前バス停	0vh250x39o	31	en
+酒匂中学バス停	0wpwk154e9	31	105
+醍醐和泉町 バス停	0w1ce0xwg6	31	13
+醍醐天皇陵 バス停	0w23p0xwp0	31	13
+醍醐駅 バス停	0w1lt0xvyi	31	13
+里塚中央 バス停	1d9mf19zim	31	6g
+重須バス停	0w6sz14h9n	31	1cu
+野々上 バス停	0v7aq0xf4a	31	fm
+野々市本町三丁目バス停	0zfm00zm3q	31	zt
+野依口 バス停	0vj1f119j9	31	sp
+野反峠バス停	0zs0o13zgb	31	172
+野口台公園 バス停	0xv2016ype	31	a1
+野多目小学校前バス停	0t0vv0mcjf	31	137
+野川台 バス停	0xe1f160o6	31	109
+野川坂上 バス停	0xdtd160q3	31	109
+野庭中央公園バス停	0wzjr15y8g	31	10q
+野方バス停	0oo6e0ngwu	31	1fx
+野方二丁目バス停	0xodl164hp	31	u1
+野村バス停	0vqma0xn1z	31	fb
+野比通りバス停	0wlz6166s9	31	110
+野毛桜堤バス停	0xg0h1637a	31	tz
+野毛町バス停	0x3vi162hn	31	10i
+野沢三丁目 バス停	0xi0b16646	31	tz
+野沢銀座バス停	0xi86165ne	31	tz
+野津田車庫 バス停	0xeps15o7k	31	v6
+野球場裏バス停	0xwms168zj	31	cb
+野田東バス停	0veug0tswy	31	mv
+野町バス停	0zh950zoff	31	zu
+野菊野団地バス停	0xti816oh9	31	9v
+野見小学校前バス停	0wb7210ti5	31	sq
+野跡駅バス停	0wb94104dg	31	rg
+野郷原 バス停	0w2ye0y430	31	xh
+野間四丁目バス停	0t2d70mbhj	31	137
+野間四丁目バス停	0t2n70mbp7	31	137
+金堂バス停	0whdj0yoa7	31	xm
+金堂前 バス停	0ugdc0xebl	31	be
+金堂前 バス停	0ugmq0xe4g	31	be
+金子橋バス停	0xvy715emv	31	bx
+金宝町バス停	0x1e30zx7f	31	lx
+金屋口 バス停	0u58m0wolj	31	b2
+金山バス停	0wgis1085m	31	r5
+金武高速バス停	0dtsy0gxak	31	xf
+金沢区総合庁舎前バス停	0wvev1628l	31	10x
+金物団地前バス停	0ve1y0xf6w	31	f9
+金生町バス停	0ouim0mmly	31	1gd
+金田二丁目バス停	0tqws0nabb	31	128
+金田団地 バス停	0zeoo184hj	31	17v
+金田神社前バス停	0x5ei15igs	31	100
+金田陸橋西バス停	0tqrp0n9u0	31	128
+金目駅バス停	0wx4s15cac	31	10e
+金谷駅前 バス停	0vrgf12uih	31	1cl
+金閣寺前 バス停	0w8f80xpvk	31	14
+金隈バス停	0t2lt0mfpd	31	138
+釜台住宅第2バス停	0x5us15z6j	1a	10j
+針摺東バス停	0swdu0ml53	31	13h
+釣橋 バス停	1dd0119z7z	31	6d
+釧路北病院 バス停	1ddbk1g7d9	31	8k
+鈎取バス停	131yt18nsg	31	h3
+鈴ヶ森バス停	0xf4w16arz	31	u8
+鉄砲洲バス停	0xl9r16e8k	31	u0
+鉄輪温泉東口バス停	0sjly0olq0	31	di
+鉢ヶ峯 バス停	0v04z0x9bq	31	e5
+銀座四丁目 バス停	0xl1s16d8t	31	u0
+銀杏坂バス停	0z3ie17vpm	31	17y
+銀閣寺前 バス停	0w7ip0xun9	31	18
+銭取 バス停	0vl2t11zko	31	1cv
+銭座町バス停	0rckg0l5a8	31	190
+銭座町バス停	0w4jd13ff4	31	1db
+錦城高校前バス停	0xqh915som	31	ug
+錦町バス停	0toeq0nb23	31	129
+鍋桟橋バス停	0ugka0qvz8	31	p0
+鎌倉女子大前 バス停	0wx7b15wa6	31	11f
+鎌倉山 バス停	0wud215tny	31	11f
+鎌倉霊園正門前大刀洗 バス停	0wule15z1e	31	11f
+鎌先温泉 バス停	12mu4183p6	31	hw
+鎌田バス停	0zxz6157hl	31	16y
+鎧バス停	0xy55163k0	31	bh
+鐙摺バス停	0wre015y1l	31	11c
+長丘二丁目バス停	0t2ea0maqa	31	137
+長丘五丁目バス停	0t1tw0m9jn	31	137
+長久保 バス停	0wz8515up7	31	10l
+長久保バス停	0wv9i15q3x	31	11d
+長久保バス停	0xt2m15zz7	31	vc
+長井バス停	0wlaq162df	31	110
+長住一丁目バス停	0t1ub0marz	31	137
+長住三丁目バス停	0t1ou0ma6u	31	137
+長住二丁目バス停	0t1q70mafp	31	137
+長吉小学校前バス停	0vb1r0xd6a	31	ei
+長命寺 バス停	0whmp0yfef	31	xv
+長坂橋バス停	0vklj11ysv	31	1cv
+長大東門前 バス停	0rege0l58d	31	190
+長尾駅バス停	0vrzn0xoe9	31	fb
+長居公園南口バス停	0vb960x9p5	31	ed
+長岡 バス停	0xtbm15g3l	31	v5
+長岡駅バス停	0w8h814lyx	31	1cd
+長崎振興局前バス停	0reh90l4zm	31	190
+長崎霊園下バス停	0ra0y0l607	31	190
+長崎駅前バス停	0rbx60l5te	31	190
+長崎駅前南口 バス停	0rbxo0l5s8	31	190
+長崎鼻バス停	0nx7a0moz8	31	1fy
+長後駅西口バス停	0x18h15px3	31	11d
+長柄交差点バス停	0wr8715ytv	31	11c
+長柄西バス停	0vjfr0x907	31	ee
+長津田駅バス停	0xaeu15sbn	31	10u
+長浜 バス停	0x8kd1442b	31	ky
+長浜一丁目バス停	0t4wc0ma25	31	136
+長田小学校前バス停	0vg5n0wgej	31	3d
+長町四丁目長町営業所前 バス停	132k418ral	1k	h3
+長福寺道 バス停	0w5oo0xnkv	31	16
+長者久保入口バス停	0wwx715sqk	31	11d
+長者原バス停	0t6lm0mgly	31	13k
+長良北町バス停	0x3v50zyat	31	lx
+長谷別れ バス停	0wb2m0xudt	31	18
+長野一丁目バス停	0ylwf15qky	31	d7
+長野道四賀 バス停	0z1d712i0z	31	1ab
+長野道広丘野村バス停	0ylrg12ieg	31	19k
+長門市駅バス停	0ut9e0nz2o	31	jn
+門前仲町バス停	0xlc316fe0	31	v0
+門司港駅前バス停	0tvzd0nhto	31	12c
+門真団地 バス停	0vkaa0xgd5	31	ft
+開南バス停	0dba10gh7d	31	xe
+開成小学校バス停	0wv8q14zcv	31	11g
+開進第一中学校入口バス停	0xrhs16527	31	vc
+間坂バス停	0x0r4161xt	31	10s
+間谷住宅4バス停	0vtxc0x9ax	31	fl
+間野台小学校 バス停	0xpdo179is	31	91
+関バス停	0xz3i1634q	31	bh
+関内駅北口バス停	0x3pa1631m	31	10i
+関前三丁目バス停	0xoke15wtc	31	uy
+関原三丁目バス停	0xt1o16ell	31	vj
+関原二丁目バス停	0xsiy16epw	31	vj
+関町北一丁目バス停	0xp9q15ynx	31	vc
+関町北四丁目バス停	0xprk15ylw	31	vc
+関町南二丁目バス停	0xoqs15z0u	31	vc
+関辺バス停	10mve17esg	31	155
+関鉄本社入口バス停	0yhg717alw	31	17k
+阪和堺市駅前バス停	0v8s00x7u6	31	e6
+阪大口バス停	0vrxa0x9al	31	e0
+阪大本部前バス停	0vrh70x9ud	31	e0
+阪急中山観音 バス停	0vrg00wxw3	31	2t
+阪急夙川バス停	0vliu0wuqg	31	3j
+阪急富田駅バス停	0vspj0xfae	31	fv
+阪急山本バス停	0vrot0wzda	31	2t
+阪急川西能勢口バス停	0vs2q0x19b	31	2w
+阪急御影北口バス停	0vk6f0wowm	31	3a
+阪急武庫之荘駅バス停	0vm730wzn4	31	2v
+阪急石橋バス停	0vqhn0x3lq	31	fd
+阪急茨木市駅バス停	0vr9k0xdsg	31	fo
+阪急西京極 バス停	0w4re0xoy7	31	16
+阪急西山天王山バス停	0vyoo0xmjw	31	1s
+阪急逆瀬川 バス停	0vpsi0wwf2	31	2t
+阪急長岡天神南バス停	0vzii0xmva	31	1s
+阪急高槻市駅北口バス停	0vtrz0xhfy	31	fv
+阪東橋バス停	0x38z162be	31	10i
+阪神出屋敷バス停	0vjoo0x0ny	31	2v
+阪神御影駅北バス停	0vjlw0wp55	31	3a
+阪神打出バス停	0vksj0wtuh	31	3i
+阪神深江バス停	0vk2p0wrq2	31	3a
+阪神甲子園駅前バス停	0vk1l0wxf6	31	3j
+阪神芦屋バス停	0vkis0wst9	31	3i
+阪神西宮駅 バス停	0vl6g0wvgg	31	3j
+防塁前バス停	0t40y0m6xd	31	13a
+防衛省前バス停	0xmsl16adm	31	um
+阿久和バス停	0x3yf15sy9	31	10r
+阿佐ヶ谷駅南口バス停	0xnrt1635h	31	ur
+阿倍野筋五丁目バス停	0vdh00x8st	31	ex
+阿倍野筋四丁目バス停	0vdj90x8yk	31	ex
+阿弥陀バス停	0vl0s120rj	31	1cv
+阿弥陀崎バス停	0rrhj0lv7w	31	22
+阿弥陀橋バス停	0xt8p16dt9	31	vj
+阿由知通二丁目バス停	0whcn10aqa	31	re
+阿知須駅前バス停	0u1160ocfj	31	jf
+阿蘇山西バス停	0rltc0nqgg	31	za
+阿蘇駅前バス停	0rq8v0nqx9	31	za
+阿賀駅前バス停	0uiiv0r09g	31	p0
+附属小学校前 バス停	0rewb0l5hq	31	190
+陣屋バス停	0xuhh15xj2	31	ci
+陣山バス停	0tq2v0n3ru	31	127
+陣馬高原下バス停	0xklu154nj	31	u3
+陸上競技場入口 バス停	0xhtw15pio	31	uc
+陽光台バス停	0sxgn0m5i6	31	13a
+陽光台六丁目バス停	0xbmg15jdl	31	114
+陽西中西バス停	0zipp16k7d	31	vt
+階段下 バス停	0xj8i170i0	1k	99
+障子岳バス停	0t2lr0ml9r	31	12n
+隨心院 バス停	0w2c30xwer	31	17
+雄琴温泉 バス停	0wcda0y2kx	1v	xh
+難波バス停	0vk1e0x0xq	31	2v
+雪ヶ坂バス停	0xgnt15y1a	31	108
+雲雀丘花屋敷駅前バス停	0vs0f0x0ny	31	2w
+雷神前バス停	0z3uh17ujm	31	17y
+雷門一丁目バス停	0xo4r16f9u	31	u7
+電通大学生寮前バス停	0xk9g15vrs	31	vh
+電鉄大社前駅 バス停	0wzru0r6xo	31	od
+霊園正門バス停	0xkcw15at0	31	u3
+霞ヶ丘バス停	0wjb510cxf	31	r9
+霧ヶ谷バス停	0x97z15snp	31	10u
+霧島神宮バス停	0pems0napb	31	1gc
+青堀駅バス停	0wux616ka4	31	9j
+青山バス停	12cwm14qi0	31	td
+青山三丁目バス停	169y1199fx	31	o0
+青山二丁目バス停	0vrfl0x8e0	31	e0
+青戸車庫前バス停	0xqsu16j4r	31	vf
+青木中央小学校入口バス停	0xw1m169yp	31	cb
+青木中央通りバス停	0xwpr169cm	31	cb
+青木会館入口バス停	0xvzq169nc	31	cb
+青木公民館バス停	0xwc5169g3	31	cb
+青果市場前バス停	0t2rj0mdpr	31	138
+青柳南バス停	0y2761718g	31	17i
+青柳町バス停	0whww10b0p	31	r9
+青柳町バス停	1amnm18ejv	31	4h
+青砥団地バス停	0x9tw15w5g	31	10u
+青砥駅入口バス停	0xqwg16jz5	31	vf
+青葉児童館前バス停	0xc1m15jxb	31	114
+青葉台四丁目バス停	0xjxy167gh	31	v7
+青葉台駅バス停	0xbcd15tx8	31	10y
+青葉町中央 バス停	1dd421a13t	31	6d
+静原小学校前 バス停	0we040xu9a	31	18
+静岡大学バス停	0vk8b11z9b	31	1cv
+韮尾根バス停	0xcj815acy	31	116
+音羽町 バス停	0vo3p0xhkx	31	f3
+頂吉越バス停	0tgbq0n9he	31	13x
+順天堂病院前バス停	0xj7n16o0g	31	a0
+須玖バス停	0t0pw0mdws	31	12x
+須磨海浜公園 バス停	0vdyt0wf92	31	3e
+須磨駅前バス停	0vdw70we60	31	3e
+須賀港バス停	0wu2t15ial	31	10e
+領家バス停	0xuiu16b1l	31	cb
+領家西バス停	0vhzn121ky	31	1cv
+額田支所前バス停	0vz5m112da	31	rr
+願バス停	139oz13lbn	31	sy
+風祭バス停	0wobs1500q	31	105
+飛行機正門バス停	0x4t115ngo	31	11a
+飛鳥井町 バス停	0w7wv0xtm8	31	18
+飯倉一丁目バス停	0t2wo0m727	31	13a
+飯塚三丁目バス停	0xuzq168sz	31	cb
+飯山駅バス停	103u013clp	31	1ay
+飯村小学校北 バス停	0vlnv11chs	31	sp
+飯田橋一丁目バス停	0xnd916bur	31	u6
+飯盛山下バス停	11imh16rhl	31	147
+飯美 バス停	0yy540sl0m	31	ot
+飯野川バス停	13oit19oqv	31	hx
+養福寺バス停	0xejo161hm	31	10c
+館ヶ丘団地バス停	0xhhf15ccy	31	u3
+館坂橋バス停	169ab19a3g	31	o0
+首里城前バス停	0dbtl0gjcm	31	xe
+香取神宮 バス停	0y1lr17zna	31	aj
+香春口バス停	0tqmt0nbjv	31	128
+香林坊バス停	0zi1z0zp01	31	zu
+香椎浜三丁目バス停	0t9fe0mccp	31	13b
+馬出三丁目バス停	0t6co0mbg4	31	13b
+馬場バス停	17y2z19zpv	31	1bh
+馬場児童公園バス停	0zj2o0zptw	31	zu
+馬場八幡 バス停	0zh6n17zhv	31	17u
+馬場十字路バス停	0xev015jzc	31	v6
+馬場谷 バス停	0x8hs1648a	31	10z
+馬屋谷バス停	0t3jh0m9c2	31	136
+馬橋駅入口バス停	0xw3o16p3n	31	9v
+馬洗 バス停	0xm0b178yy	31	9f
+馬生バス停	0vl3n11yx5	31	1cv
+馬籠バス停	0x9wi11nbn	31	li
+馬絹神社前バス停	0xea41607x	31	109
+馬車道 バス停	0x3vj16305	31	10i
+馬込坂下バス停	0xevb168o7	31	ue
+馬込沢駅 バス停	0xqnq16uks	31	a6
+馬郡 バス停	0vgzs11s5r	31	1cv
+駅前一丁目バス停	0t4ry0mbrk	31	138
+駅前三丁目バス停	0t4mf0mbih	31	138
+駅前町バス停	0vfr10tu1k	31	mv
+駅前通りバス停	0vrab0xd29	31	fo
+駅南二丁目バス停	0t40j0mcbg	31	138
+駅南大通りバス停	0vigk120i4	31	1cv
+駅東三丁目バス停	0t49c0mcfm	31	138
+駅西合同庁舎前バス停	0zjze0znhz	31	zu
+駒ヶ根駅前 バス停	0xq8i12fyv	31	1b2
+駒場運動公園入口バス停	0y0jc165gc	31	bm
+駒寄バス停	0wxzu15o88	31	11d
+駒岡十字路バス停	0xae9164em	31	10z
+駒岡車庫バス停	0x9xt16489	31	10z
+駒形橋バス停	0vj8w12172	31	1cv
+駒橋バス停	0xgq714mcb	31	kv
+駒沢公園東口バス停	0xhs8165bh	31	v7
+駒沢公園西口バス停	0xhvd164pz	31	tz
+駒沢学園バス停	0xhrm15s20	31	va
+駒生町バス停	0zj6916jcr	31	vt
+駒込千駄木町バス停	0xpbk16ch3	31	ul
+駒返橋バス停	0wy0o15i5f	31	10e
+駿河台下バス停	0xn1c16cse	31	u6
+騎射場バス停	0oso40mm6b	31	1gd
+高丘町農協 バス停	0vmwh11xxx	31	1cv
+高倉町三丁目バス停	0vjnx0xadb	31	ew
+高円寺駅北口バス停	0xnve1647h	31	ur
+高原バス停	0si7h0lvla	31	24
+高原小校入口バス停	0djxt0grxz	31	x3
+高品坂下 バス停	0xhcp175m0	31	9b
+高坂郵便局前 バス停	0yavm15l1g	31	co
+高城高速バス停	0p9o10nwg0	31	im
+高富大竜寺前 バス停	0x78h0zz7b	31	lx
+高専前 バス停	10icb18ryt	31	13y
+高尾南三丁目バス停	0zelu0zn38	31	zu
+高尾警察署前バス停	0xjf615ct5	31	u3
+高屋バス停	0vg770tx8x	31	mu
+高岡駅前バス停	0zvtl10gxi	31	j4
+高岳バス停	0wiwd1093l	31	rf
+高島町 バス停	0x4sp16277	31	10v
+高島第一中学校バス停	0xugp1656f	31	uv
+高島第二中学校バス停	0xu0v164zr	31	uv
+高嶺入口 バス停	0d5an0gh2u	31	xa
+高州四丁目バス停	0xtzi16m7v	31	bs
+高村団地バス停	0wv3i15dth	31	10e
+高来住宅前(バス停)	0pee00m247	31	1g7
+高松バス停	0ug8y0win1	31	au
+高松郵便局バス停	0xq791686q	31	vi
+高根小学校前バス停	0xpet16vxt	31	a6
+高根町 バス停	0wx0010n6s	31	lq
+高江町 バス停	0rcll0mwri	31	yr
+高津高校前 バス停	0xfdv161iv	31	10c
+高洲八丁目バス停	0xi8i16ooq	31	a0
+高洲橋バス停	0xinf16opy	31	a0
+高浜橋バス停	0xj2016bri	31	v3
+高浜郵便局 バス停	0xhh6170cc	31	99
+高田バス停	0voh90xkda	31	fb
+高田橋入口バス停	0xbc315fqn	31	114
+高田車庫入口バス停	0y1aq16qvv	31	9w
+高田馬場三丁目バス停	0xodr1681c	31	um
+高田馬場二丁目バス停	0xobn168tx	31	um
+高田馬場四丁目バス停	0xobm167sq	31	um
+高田馬場駅前バス停	0xog4168ee	31	um
+高田駅バス停	0xbu8161wg	31	10p
+高畑町 バス停	0vgb10xy7o	31	gb
+高相合同庁舎前バス停	0xa9v15n8s	31	115
+高知駅前 バス停	0t2ry0t14i	31	1eo
+高砂二丁目バス停	0t3my0mbau	31	136
+高等裁判所前 バス停	134rg18q5t	31	h7
+高花平 バス停	0w1xt0zh4x	31	6
+高蔵寺駅北口バス停	0wpv510j3n	31	s0
+高見馬場バス停	0ou840mm6l	31	1gd
+高輪警察署前バス停	0xifb16alw	31	v3
+高辻バス停	0wg8a109g2	31	re
+高速バス(停)	1356g18r2f	31	h7
+高速バス停	0wwv40ufhu	30	1f8
+高速三木バス停	0una30uacq	31	1dt
+高速丸亀バス停	0uky20tmkw	31	1dh
+高速各務原 バス停	0x27t103pv	31	lm
+高速善通寺バス停	0uiwq0tjnp	31	1di
+高速基山バス停	0st4g0mknd	31	13h
+高速大内 バス停	0uimg0uomo	31	1do
+高速大村木場バス停	0rnni0le0j	31	18m
+高速小郡大板井バス停	0spts0mmtz	31	12r
+高速山里バス停	0djjr0gp2k	31	x3
+高速帖佐バス停	0p5js0ms31	31	1ft
+高速東条バス停	0vya70wa4s	2n	2m
+高速津田バス停	0ulkp0uko1	31	1dd
+高速甘木バス停	0sq8z0mtto	31	12y
+高速砂川吉野 バス停	1ec6f1azrb	31	7o
+高速筑紫野バス停	0sx0f0mj4i	31	13h
+高速美濃 バス停	0xa9r1089d	31	md
+高速舞子バス停	0vd4m0w84l	31	39
+高速茶志内 バス停	1e3x61ax21	31	7z
+高速都城北入口バス停	0p98q0nswl	31	im
+高野泉町 バス停	0w95d0xu0n	31	18
+高野道 バス停	0vtkf0xngs	31	fb
+高雄一丁目バス停	0sxac0mkw1	31	12m
+高須公営住宅前バス停	0trq50mwv7	31	12b
+高鼻町 バス停	0w86y0xn2n	31	16
+鬼子母神前バス停	0xotc1698b	31	vi
+鬼岩バス停	0uovb0s6bt	31	p6
+鬼怒川温泉駅 バス停	1023p169cl	31	vw
+魚崎車庫前バス停	0vivp0wqzq	31	3a
+魚町バス停	0trbe0nbjs	31	128
+鯰バス停	0rbed0n0np	31	y9
+鳥取分岐 バス停	1dc0o1g5ru	31	8k
+鳥取砂丘バス停	0xbc20uijj	31	1f8
+鳥堀バス停	0dbrb0gk0z	31	xe
+鳥見町バス停	0wl1v1072x	31	rk
+鳥飼本町一丁目バス停	0vot30xel2	31	f8
+鳩ヶ谷駅西口バス停	0xxia16ato	31	cb
+鳴尾浜一丁目バス停	0vijk0wxqn	31	3j
+鳴門公園バス停	0uida0vdmg	31	qd
+鳴門駅前バス停	0ue2w0vb8c	31	qd
+鳶尾団地バス停	0x7bn15fb6	31	100
+鴨川駅前バス停	0wdpl17397	31	ak
+鴨池バス停	0os7f0mm02	31	1gd
+鴨池新町 バス停	0ork20mmhf	31	1gd
+鴨沢バス停	0xtky14oug	31	kr
+鴨田小学校東バス停	0t1iu0sy9g	31	1eo
+鵜住居バス停	15f6g1awqu	31	oa
+鵜坂農協前バス停	0zqbz10t7s	31	iv
+鵜戸神宮 バス停	0oyr10okfc	31	id
+鵜飼屋バス停	0x3fx0zy9h	31	lx
+鵠沼小学校前バス停	0wv9z15qju	31	11d
+鶴巻 バス停	0x2lx160om	31	10k
+鶴巻町バス停	0xo6m16a4o	31	um
+鶴沢町 バス停	0xglj175ha	31	96
+鶴田団地バス停	0vqux0wzgg	31	2j
+鶴町一丁目バス停	0vdb10x4ti	31	eg
+鶴舞公園 バス停	0whi11099o	31	r5
+鶴見西口バス停	0vifx0xcrq	31	ey
+鷲林寺南町 バス停	0vnnq0wtsj	31	3j
+鷹峯源光庵前 バス停	0w9li0xpx0	31	14
+鷹番バス停	0xhp7167a1	31	v7
+鷺宮四丁目バス停	0xpfb163b5	31	u1
+鷺洲バス停	0vi4t0x6g4	31	es
+鹿児島中央駅東口バス停	0otvo0mljq	31	1gd
+鹿児島空港南バス停	0paj50myl2	31	1gc
+鹿児島駅前 バス停	0ov4f0mmzf	31	1gd
+鹿子前大芝生広場前バス停	0s7k10kr3h	31	18j
+鹿尾橋 バス停	0r7s30l3zf	31	190
+鹿島田駅前バス停	0xbxb16666	31	10b
+鹿浜三丁目バス停	0xthr16cb3	31	vj
+鹿浜四丁目北バス停	0xtuz16cf8	31	vj
+鹿浜橋バス停	0xtha16bvu	31	vj
+鹿見堂バス停	0wxsn15hyd	31	10e
+鹿骨四丁目バス停	0xojp16mkg	31	uz
+麦野四丁目バス停	0t1mq0mewf	31	138
+麹町四丁目バス停	0xm5916b0a	31	u6
+麻機ヶ丘バス停	0w8b813fss	31	1db
+麻溝台 バス停	0xa2u15ley	31	115
+麻生不動入口バス停	0xe8d15tba	31	10d
+麻生新町バス停	0xdpo15tfk	31	10d
+黄瀬川橋バス停	0wdp914hay	31	1cu
+黒原二丁目バス停	0tpih0ncw5	31	128
+黒崎駅前バス停	0tpwt0n2ui	31	127
+黒川温泉 バス停	0s0zm0nvt2	1v	y4
+黒指 バス停	0xzjv155yr	31	db
+黒橋 バス停	0w6n30xome	31	16
+黒瀬中学校前バス停	0upt10r4j5	31	pj
+黒磯南高校 バス停	10cj616x6g	31	w5
+黒部バス停	106uz11h7p	31	j6
+龍徳寺前 バス停	1donw1912h	31	5i
+龍田陳内 バス停	0rhk30n1f8	31	yq
+龍谷大学前 バス停	0w2lw0xsp9	31	13
+中野駅北口バス停10番のりば	0xnxa165cc	3b	u1
+千里中央 バス停 10番のりば	0vqnz0x7pu	3b	fq
+聖蹟桜ヶ丘駅 バス停 11番のりば	0xjkz15one	3b	uc
+堺東駅前 バス停 12番のりば	0v8r60x6s2	3b	e6
+仲町台駅 バス停 1番乗り場	0xape15zh8	3b	10w
+尾上町 バス停 1番乗り場	0x3r31637d	3b	10i
+港区役所バス停 1番乗り場	0wdtt106s1	3b	rg
+荻窪駅北口バス停 2番のりば	0xnyl161nl	3b	ur
+呉駅前 バス停 3番のりば	0uj490qwzs	3b	p0
+堺東駅前 バス停 3番乗り場	0v8nz0x6r8	3b	e6
+田町中央通りバス停 4のりば	0virk1206b	3b	1cv
+矢場町バス停 4番のりば	0whzo108qy	3b	r5
+永山駅バス停(5~6番乗り場)	0xi0n15onb	3b	uc
+赤羽駅東口 バス停 6番のりば	0xtji169ri	3b	u5
+三条京阪前 バス停 Fのりば	0w6250xt04	3b	19
+関西大倉バス停 JR茨木	0vriq0xcp5	31	fo
+関西大学 バス停 JR高槻駅北行きのりば	0vw3i0xdv6	3b	fv
+犀星文学碑前 バス停 (L12)	0zhe30zp2k	1a	zu
+バス停 アカシヤ団地入口	1f26y1f75u	3b	4q
+バス停うどん	0tmnb0n1mo	1	127
+茶屋町バス停(うめぐるバス 4)	0viwx0x7to	3b	ee
+東名厚木バス停サービスエリア	0x26l15grb	2m	100
+津高 バス停(シモデン高速バス)	0vilm0tsle	3b	mv
+バス停ながほり横「宇納間の炭家(うなまのすみか)」仮名称	0qsln0olbr	3h	ii
+瀬戸市立図書館 (バス停は休止中)	0wmyn10m23	31	s9
+湯元温泉バス停(バスターミナル)	100t915moh	3b	vw
+片町バス停(パシオン前)	0zhpq0zoub	3b	zu
+バス停ひらふスキー場前	1d02o18d4c	31	4e
+バス停 ピアBandai	12er514v1k	48	t7
+安波茶バス停ふたば	0ddyo0gk0z	1k	x4
+人里バス停(へんぼり)	0xoe714wz6	3b	uw
+バス停ラーメン	0to1s0n255	n	127
+バス停三里塚駅	0xr3m17o4e	3b	9p
+香良洲公園バス停(三重交通)	0vdvk0zgqa	3g	l
+上之屋バス停(上り)	0dcqz0gh1r	2n	xe
+中央道八王子バス停(上り)	0xkrr15cxq	3b	u3
+中央道富士見バス停(上り)	0y4k2133x7	3b	19s
+東名三好バス停(上り)	0we0510n6b	31	qz
+東名愛鷹バス停(上り)	0wggf14djd	3b	1cu
+皆賀上バス停(上り)	0utch0qiab	3b	p8
+諏訪神社バス停(上り)	0xlq215wxt	3b	vh
+辻バス停(上り)	0x7bh15vko	3b	10m
+鳴門西バス停 (上り)	0ucrf0v286	3b	qd
+中央道バス停下	0xlfy15ln2	31	up
+中央道八王子バス停下	0xkp315czv	31	u3
+中央道府中バス停下	0xkad15s8o	31	uj
+中央道深大寺バス停下	0xklj15wpx	31	vh
+双葉東バス停(下り)	0xlxr13oaa	3b	l8
+平川バス停 下り	0ojih0mjaq	3b	1gd
+羽屋入口バス停(下り)	0sbk80oupu	3b	dk
+道玄坂上 バス停(下り)	0xjx8167ml	3b	v2
+バス停下道上が丘	12ba414n6v	3b	td
+バス停 与次郎一丁目	0osmb0mn4j	3b	1gd
+大塚駅バス停(中国道方面バス乗り場)	0uyd30ql4o	3b	pb
+明野バス停 中央道	0xrkm13iw9	3b	ks
+バス停中町多目的広場北	0xvt01679u	3b	cg
+新山 バス停(井笠バスカンパニー)	0v85v0szx8	3b	n7
+上町三丁目バス停(京急バス)	0wq7m165uc	3b	110
+釜利谷高校前バス停 京急バス	0wwm21614i	3b	10x
+氷取沢バス停(京急・横浜市営・江ノ電)	0wxeu160x9	3b	10s
+京都駅前 バス停京都バス C3のりば	0w4eo0xryz	3b	11
+河原町三条 バス停京都バス北東角のりば	0w66h0xsr3	3b	12
+馬町 バス停(京阪バス)	0w4sp0xtcs	3b	19
+前原バス停付近	0y5lh162b0	2n	bg
+本太小学校入口バス停付近	0y00j164uu	2n	bl
+本村神明社前バス停付近	0x5mn15vqy	2n	10m
+根岸バス停付近	0xvig160vo	2n	cl
+小豆島池田港バス停付近(国道沿い)	0v1bi0uhlo	2n	1dn
+金井バス停付近歩道	0wyxm15yd7	2n	10q
+愛宕神社前 バス停(仙台市営バス/宮城交通)	133sg18r1c	3b	h3
+石手寺バス停(伊予鉄バス)	0tofn0rfe9	3b	qs
+バス停伊佐沼冒険の森	0y4as15tnm	3b	cd
+バス停伊敷仮屋	0owjv0mk92	3b	1gd
+バス停佐野市文化会館前	0yyc915zom	3b	vp
+内原高速バス停入口	0z1mw17nkz	31	17y
+高速頸城バス停入口	10tky137w9	31	sw
+根城 博物館前 バス停(八戸市交通部・南部バス)	17ye81a0cg	51	1bh
+鹿塩バス停公衆トイレ	0xetz12oij	2x	19o
+バス停内久宝寺町	0vgfd0x956	3b	eb
+ザ・ヒロサワ・シティ(バス停前)	0yx6316wh4	2n	186
+上中里町バス停前	0wy5316194	2n	10s
+上白根町バス停前	0x7i115v96	2n	10m
+下川手バス停前	0wzwf0zxla	31	lx
+中河内バス停前	0x1j815k9x	2n	111
+中浦和駅北入口バス停前	0xzbl1635r	2n	bk
+大塚本町バス停前	0x5h415mk1	2n	11a
+小蓋山バス停前	0wxhf15uli	3b	10n
+東仲町バス停前	0xzud164um	2n	bl
+東新井団地バス停前	0y35p165bc	2n	bo
+梅田バス停前	0x8ip15tzv	2n	10u
+泉谷公園バス停前	0xc1y178ro	2n	98
+浅田三丁目バス停前	0x8mr167zj	2n	10a
+片柳小学校バス停前	0y3m0165oq	2n	bo
+神林高速バス停前	0ypi712g2z	31	1ab
+赤坂橋バス停前	0x07w15rh3	2n	10o
+都立大学駅北口バス停前	0xh521667g	2n	v7
+長沼バス停前	0wyoo15vjz	2n	10n
+長良本町バス停前	0wh0d105nf	2n	r6
+長遠寺バス停前	0xf08168vf	2n	ue
+高速北条バス停前	0w0dp0vssp	31	2n
+四国村バス停前ポート	0uqrp0u8ni	2n	1dt
+夫婦岩東口バス停前(伊勢シーパラダイス前)	0v3dm0zzm6	2n	2
+百人町 バス停前(南)	0wj5i10ak0	2n	rf
+大阪王将西野バス停前店	0vp570wyt1	12	2j
+若松バス停前駐輪場	0zhb60zrua	2n	zu
+明石駅 バス停北1	0ved60w4u6	3b	30
+関西大倉バス停 北千里	0vrkz0x8rh	31	e0
+浜松聖星高校バス停 (北東側)	0vjh511y9k	3b	1cv
+富塚中学校バス停北 遠鉄バス利用者駐輪場	0vk7311xyg	5l	1cv
+湯川 バス停(千葉交通)	0xuvy17hrq	3b	9p
+関西大倉バス停 千里中央	0vqvk0x7i4	31	fq
+バス停 南林寺	0otts0mn03	3b	1gd
+堀越町 バス停 (名古屋市交通局)	0wkq8106nc	3b	rk
+光音寺町 バス停(名古屋市営バス)	0wld9108gq	3b	r8
+平安通 バス停(名古屋市営バス)	0wkjh10ab0	3b	r8
+築地口 バス停(名古屋市営バス)	0wdv6108pb	3b	ra
+黒川本通四丁目 バス停(名古屋市営バス)	0wkw9108xb	3b	r8
+東名大和バス停 (名古屋方面)	0x6dy15p42	31	102
+明大寺町 バス停(名鉄バス)	0w1p210se5	3b	rr
+福岡町 バス停 (名鉄バス)	0vy8g10rax	3b	rr
+福岡町 バス停 (名鉄バス)	0vyci10r5k	3b	rr
+バス停向陽台	0zntv0znnb	3b	zf
+バス停和倉温泉東口	10m6o10a4y	3b	zd
+バス停品川台工業団地	101eh172vn	3g	vs
+中切町バス停・回転場	0wm1k108qf	3b	r8
+入船十字街 バス停 (国道5号線)	1dp4a190gq	3b	5i
+心が叫びたがってるんだ。バス停型道標	0yahv14xsx	57	cs
+琵琶湖大橋口 バス停(堅田駅方面のりば)	0wezn0y4cw	3b	xh
+バス停 堤羽根沢	0wxpi15njc	3b	11b
+道了尊バス停売店	0wsxx14w33	28	zz
+バス停大久保川崎入口	0yyza15sn4	3b	w3
+清久工業団地バス停(大和観光バス)	0yg0x162we	3b	bv
+バス停大学入口	0xaz914i2r	3b	ld
+バス停大洗駅入口	0yyym18326	3b	17p
+バス停大通西1	1df7519s2z	3b	6a
+バス停大野小学校上	0sbcy0kueb	3b	18j
+バス停安治川大橋	0vg170x4zv	3b	eq
+バス停富士通テン入口	0yuq816e00	3b	vu
+バス停寺井東口	0yupe0yxss	3b	11h
+バス停寺津入口	0x65y0rv9r	3b	oj
+バス停寿町	0vemd0xcxr	3b	f9
+バス停小俣公民館前	0z3ls15izm	3b	w3
+親子滝バス停小屋	0yly911wwv	4b	1ab
+バス停小立野下馬	0zh9c0zqlx	3b	zu
+京都橘大学 バス停山科急行のりば	0w30w0xx60	3b	17
+バス停岐南町三宅	0wnb20zb33	1k	lr
+岐阜農林高校北 バス停(岐阜バス)	0x3ae0zs79	3b	lx
+新那加駅北口 バス停(岐阜バス)	0x0ax1030o	3b	lm
+福野 バス停(岐阜バス・関シティバス)	0x6y110840	3b	mi
+厚生町商工会議所前バス停(岡電バス)	0vew70ttln	3b	mv
+バス停 川和町(東急、神奈中、横浜市営)	0xamn15w6y	3b	10w
+野毛山動物園前 バス停(市バス)	0x3v51626a	3b	10i
+四条大宮 バス停 市バス6のりば	0w5p90xr6g	3b	12
+バス停市役所前	0uu340qozg	3b	p7
+バス停市民会館	1f0811f7n0	3b	4q
+東根バス停帷子川沿い	0x7iq15t46	2n	10m
+外宮前バス停広場	0v1w00zt4b	3g	2
+男女倉バス停待合室	0ym9b12yfp	4b	1as
+バス停待合所	0ssxb0sca0	4b	1eg
+バス停 志学館前	0ortu0mlc5	3b	1gd
+竹田城跡バス停(旧第二駐車場)	0wshj0vrvz	5k	31
+妻沼仲町 バス停(朝日バス)	0yrws15j75	3b	cw
+香取神社前 バス停(朝日バス)	0yiuy16eyr	3b	17n
+バス停 東五軒町	0xo2316b4g	3b	um
+東名大和バス停 (東京方面)	0x6f915p2i	31	102
+名神京都深草バス停東京方面のりば	0w20s0xsh3	3b	13
+中谷戸バス停 (東急)	0xazv15v99	3b	10y
+バス停東那須野中学校入口	10b1r16vy3	3b	w5
+函館駅前 バス停(棒二森屋向かい・旧Wako前)	1ao1t18fh7	1k	4h
+バス停 植田山	0wgon10ede	3b	rc
+清水町バス停横	0wcq914viz	w	1d1
+東大前バス停歩道1	0y2uq16qd1	2n	9w
+東大前バス停歩道2	0y2vc16qei	2n	9w
+バス停母恋駅前	1btsr18zqh	3b	5e
+バス停「毛原」待合室	0x3jo0whpa	30	1n
+バス停 水族館前 桜島桟橋	0ourn0mn19	3b	1gd
+バス停 水沢典厩寺	0zjm412zj1	3b	1at
+水窪町バス停 (水窪車庫)	0wiga12ax5	3b	1cw
+バス停清陵高校入口	0zg8316te0	3b	vt
+多賀町役場前 バス停(湖国バス)	0wmko0yx71	3b	xg
+萩原駅前 バス停(濃飛バス・げろバス)	0y0x510w6x	3b	lh
+のぞき バス停留所	0zq3n13ojl	31	19y
+のぞき バス停留所	0zq9413ow6	31	19y
+セントラルスクゥエア バス停留所	0zovc12zc2	31	1at
+バス停留所	0x8is0wcm0	31	t
+三橋一丁目バス停留所	0y3e2160n8	31	bi
+三高前バス停留所	16a9s19bcs	31	o0
+上古川バス停留所	0x0690tk1z	31	1es
+上大荒沢バス停留所	15ugi18n2h	31	oc
+上横尾バス停留所	0rgw30l2nu	30	190
+上越市役所入口 バス停留所	10r7u133c5	31	sw
+上越自動車学校前 バス停留所	10pyu132hj	31	sw
+上黒瀬 バス停留所	128do1537q	31	tu
+下坂井 バス停留所	12b1o14ngp	31	td
+下山田 バス停留所	12bkf14r2u	31	td
+下木戸 バス停留所	12f1l14xbi	31	ta
+下田バス停留所	0d69b0gphx	31	wo
+下貝沢バス停留所	15wcq18o8w	31	oc
+中央埠頭 バス停留所	12fbe14v70	31	t7
+中条中学校 バス停留所	10s1v148h0	31	t2
+中河原バス停留所	0x0y60tkt7	31	1es
+中里中学校前 バス停留所	10jg4142by	31	t2
+中里支所前 バス停留所	10jwi142u0	31	t2
+丸山バス停留所	0x26u0tlfk	31	1es
+丹波島橋南バス停留所	0zm7412yvm	31	1at
+亀田駅前 バス停留所	12bev14y5o	31	tb
+二瀬川 バス停留所	0x4l80wgw0	31	1n
+二見元村 バス停留所	12ivs134ro	31	sy
+五十嵐中島 バス停留所	129a014k20	31	td
+五智国分寺裏門 バス停留所	10ssb132b4	31	sw
+亥子谷バス停留所	0vp6q0xa3y	31	e0
+伊木バス停留所	0x3pu0tomi	31	1es
+伊達上口 バス停留所	10nk9145oz	31	t2
+保育園前バス停留所	0x17k0tl0j	31	1es
+信大自然教育園 バス停留所	0zthk13n2s	31	19y
+信濃川大橋西詰 バス停留所	129lr14rdk	31	td
+倉吉市役所前バス停留所	0x2np0tmro	31	1es
+八幡神社前バス停留所	0x1y30tlq2	31	1es
+公共バス停留所	0w6p210gbz	31	r1
+内野営業所 バス停留所	128je14j61	31	td
+出来島 バス停留所	12d8d14s6b	31	t7
+刈谷総合運動公園 バス停留所	0w6vn10ga4	31	r1
+別所沼公園バス停留所	0xzhn16403	31	bl
+勝沼高速バス停留所	0xjox1456u	31	l6
+北葉町 バス停留所	12g7614vwh	31	ta
+北谷内 バス停留所	12cjf14vf4	31	t7
+千石入口 バス停留所	0zod212zai	31	1at
+南本町一丁目 バス停留所	10myt1348k	31	sw
+南紫竹一丁目 バス停留所	12d6j14vy3	31	ta
+吉野中千本公園 バス停留所	0us2b0y033	31	g5
+善光寺北 バス停留所	0zppu12zdl	31	1at
+坂井東小学校入口 バス停留所	12azw14nwh	31	td
+坊村 バス停留所	0wofk0y0bu	31	xh
+城山公園前 バス停留所	0zpnk12zj1	31	1at
+塩沢郵便局前 バス停留所	10ivv14eop	31	t3
+増穂商業高校正門バス停留所	0xcf213k76	31	kx
+増穂小学校バス停留所	0xct113k7z	31	kx
+大島小学校前 バス停留所	11e9a14cbj	31	tr
+大島本町 バス停留所	11dyy14c83	31	tr
+大志田バス停留所	15v3y18ni6	31	oc
+大渕 バス停留所	12cs21519g	31	tb
+大荒沢バス停留所	15u0o18n76	31	oc
+大野郷屋 バス停留所	12aha14m02	31	td
+大阪大学 学内連絡バス停留所	0vqe90x4j8	30	fq
+天保山バス停留所	0ot590mmsn	31	1gd
+天寿園前 バス停留所	12bmg14u9b	31	t7
+女池愛宕 バス停留所	12c8314s4a	31	t7
+宇木 バス停留所	0zqaj130w7	31	1at
+宇都宮城址公園入口 バス停留所	0zhjv16md2	31	vt
+安倍館バス停留所	169l619a32	31	o0
+宮内駅前 バス停留所	11c9r14dqn	31	tr
+富士通長野 バス停留所	0zp5k133rz	31	1at
+寺尾公園前 バス停留所	12bnh14nxd	31	td
+小倉駅前高速バス停留所	0tr7i0nc6c	31	128
+小倉駅前高速バス停留所	0trfo0nbog	31	128
+小松川区民館前 バス停留所	0xnms16jfh	31	uz
+小田原一丁目 バス停留所	135cf18rni	31	h4
+山先 バス停留所	124zy1506t	31	tc
+岩谷口 バス停留所	1350k13ilw	31	sy
+岩首 バス停留所	12ght13noe	31	sy
+川中島古戦場 バス停留所	0zk9f12z78	31	1at
+川原町 バス停留所	10tf91346v	31	sw
+川岸町三丁目 バス停留所	12dup14rzg	31	t7
+川端町四丁目 バス停留所	12egd14tl5	31	t7
+市場バス停留所	0x0ph0tkl6	31	1es
+市役所前 バス停留所	12edf14sv1	31	t7
+広瀬町バス停留所	0x2q00tlvg	31	1es
+悠久山 バス停留所	11d7q14gkn	31	tr
+戸隠営業所 バス停留所	0zvem12rbs	31	1at
+新光町 バス停留所	12dik14sah	31	t7
+新大正橋西バス停留所	0wid3102ni	31	rn
+新山バス停留所	15sci18m4h	31	15u
+新津本町二丁目 バス停留所	1259w14znk	31	tc
+新潟中央高校前 バス停留所	12ehj14sjr	31	t7
+新潟大学病院 バス停留所	12eky14su5	31	t7
+新潟駅前 バス停留所	12e6w14uqk	31	t7
+新田 バス停留所	109mf13j71	31	1ar
+新発田高校前 バス停留所	12gap15g22	31	tf
+新見バス停留所	0wp7i0ug02	31	1f2
+日赤 バス停留所	0zmz412zma	31	1at
+日赤病院前 バス停留所	11fa814cvm	31	tr
+旧水戸道中小山バス停留所	0xtaj16n8x	31	9v
+春江町五丁目バス停留所	0xlrj16lb9	31	uz
+曙町 バス停留所	12a6o14zoy	31	tb
+曽川 バス停留所	129ub14rxk	31	td
+月岡新湯前 バス停留所	12bo715duj	31	tf
+月潟 バス停留所	1203i14pw6	31	t9
+有明大橋西詰 バス停留所	12d8r14qk5	31	td
+末広橋 バス停留所	12g4b14vlj	31	ta
+本天沼一丁目バス停留所	0xobn162gr	31	ur
+本町 バス停留所	12eu214tpj	31	t7
+本町通十四番町 バス停留所	12fll14tqc	31	t7
+東中通 バス停留所	12ep714t3e	31	t7
+東五味貝戸バス停留所	0y3qz15z9j	31	bn
+東京学館前 バス停留所	12bcd14tk2	31	t7
+東名沼津 バス停留所	0wge214flf	31	1cu
+東坂之上 バス停留所	11e6p14egh	31	tr
+東堀通七番町 バス停留所	12ewf14tly	31	t7
+東堀通六番町 バス停留所	12erc14tkw	31	t7
+東日詰 バス停留所	0znoe131h7	31	1at
+松之山温泉 バス停留所	10kt913vb9	31	t2
+松之山温泉 バス停留所	10kth13yq2	31	t2
+染谷入口バス停留所	0y3dk16639	31	bo
+柳原 バス停留所	0zq4l135bc	31	1at
+栄町入口 バス停留所	10pi01342a	31	sw
+栗原市役所前高速バス停留所	1454z1921y	31	hs
+榎列高速バス停留所	0uowi0vnn1	31	2o
+橋場 バス停留所	1212d15aqj	31	tu
+氷川神社前バス停留所	0y25w161pr	31	bf
+江南区役所 バス停留所	12ap714xch	31	tb
+江陽団地 バス停留所	11ggn14d92	31	tr
+池島住宅 バス停留所	0veoa0x3tu	31	eq
+河北バス停留所	0vku70xhre	2n	f3
+河原町バス停留所	0x2ln0tlm6	31	1es
+沼垂白山 バス停留所	12egh14vke	31	t7
+浄水場前 バス停留所	0xj1c15obe	31	uc
+浅貝 バス停留所	0zzbj14a1a	31	tj
+浜浦町二丁目 バス停留所	12dxg14qsh	31	t7
+浜谷町 バス停留所	12gjr14wtw	31	ta
+清津峡入口 バス停留所	10eno146c0	31	t2
+渋和合橋 バス停留所	0zvdz13hc3	31	19y
+港町一丁目 バス停留所	10tmf13493	31	sw
+湯田中駅 バス停留所	0zvm913g5g	31	19y
+物見山 バス停留所	12gpb14xfg	31	ta
+物集女 バス停留所	0w2nk0xn3a	31	1f
+瓢湖前 バス停留所	1288z158a3	31	tu
+生田バス停留所	0x1v90tlas	31	1es
+生田東口バス停留所	0x1xf0tlfh	31	1es
+生田車庫バス停留所	0x1q60tl9c	31	1es
+生竹バス停留所	0wyjn0tiut	31	1es
+田沢本村 バス停留所	10k721437a	31	t2
+甲西道路入口バス停留所	0xciw13l4y	31	kx
+病院前 バス停留所	10jw0142n3	31	t2
+白山公園前 バス停留所	12edx14t2r	31	t7
+白山浦一丁目 バス停留所	12eb514sno	31	t7
+白根桜町 バス停留所	122ag14rc6	31	t9
+盛南大橋南バス停留所	1678f19auc	31	o0
+監督署前 バス停留所	12qnp13j0y	31	sy
+石塚入口バス停留所	0wzz10tjuu	31	1es
+硯川 バス停留所	0zre713na8	31	19y
+福山バス停留所	0wzlt0tjgt	31	1es
+竹尾 バス停留所	12e0a14wwk	31	ta
+笹口 バス停留所	12dyh14v8i	31	t7
+篭田バス停留所	1338a17jt9	31	k1
+米山 バス停留所	12dsg14unl	31	t7
+紫雲寺地区公民館前 バス停留所	12lxo15ett	31	tf
+耳バス停留所	0wycq0tioc	31	1es
+臨港町 バス停留所	12gmw14vr8	31	ta
+舟江診療所前 バス停留所	12ful14uea	31	t7
+若土バス停留所	0wz7g0tj9t	31	1es
+若畑バス停留所	15ti218n30	31	15u
+茅ヶ崎貝塚橋 バス停留所	0xb7i15z4n	31	10w
+蒲原町 バス停留所	12ejn14vae	31	t7
+蔵内入口バス停留所	0x0dq0tk9l	31	1es
+西倉吉バス停留所	0x2h50tl8s	31	1es
+西倉吉町バス停留所	0x2db0tl9y	31	1es
+西区役所前 バス停留所	12b8914nyp	31	td
+西城町十字路 バス停留所	10oj513492	31	sw
+西新町 バス停留所	1292v14jmt	31	td
+西長岡 バス停留所	11e9q14bx4	31	tr
+診療所バス停留所	0wzs40tjn2	31	1es
+貝沢バス停留所	15wwk18oit	31	oc
+赤瓦白壁土蔵郡バス停留所	0x2o40tmly	31	1es
+赤羽根西バス停留所	0y3xp15xyx	31	bn
+金山神社バス停留所	0y30415yoh	31	bn
+鍛冶町一丁目バス停留所	0x2lb0tm1j	31	1es
+長岡中央総合病院 バス停留所	11ehh14god	31	tr
+長谷寺西口バス停留所	0x2dp0tlzs	31	1es
+関川村役場前 バス停留所	12rtz15xmy	31	ts
+関金入口バス停留所	0wxuz0ti2p	31	1es
+関金温泉バス停留所	0wxnm0thpq	31	1es
+阪急大山崎 バス停留所	0vx3b0xm19	31	1i
+青山稲荷前 バス停留所	12crd14q3x	31	td
+飯田 バス停留所	0x90m127ju	31	1b0
+鳥原新田 バス停留所	1299p14qex	31	td
+鳥屋野中学入口 バス停留所	12da714svh	31	t7
+鳥屋野十字路 バス停留所	12dgn14tui	31	t7
+龍谷大学行直通バス停留所	0w48b0y4tb	30	xh
+八丁堀バス停留所 3番	0uulx0qpqb	3b	p7
+好間一小高速バス停留所(上り)	10ksb18oxa	31	13y
+好間一小高速バス停留所(下り)	10kt218owo	31	13y
+市川大門駅バス停留所(乗車専用)	0xcon13muu	31	l2
+本地住宅バス停留所・回転場	0wkpe10hp8	3b	rq
+梅森荘バス停留所・回転場	0wgfk10h8l	3b	rz
+白土バス停留所・回転場	0wdcn10h6a	3b	rj
+要町バス停留所・回転場	0wb0r10980	3b	ra
+要町バス停留所・回転場	0wb2k109lo	3b	ra
+京福バス停留所本丸岡	0ym3r0yv8p	3b	11l
+西武高速バス停留所 町役場病院前上り	0z1cl13v1m	3b	1ap
+有松町口無池バス停留所・転回場	0w8lz10d7z	3b	rm
+市川大門駅バス停留所(降車専用)	0xcoe13mtw	31	l2
+バス停白新町	12ec7156lz	3b	t8
+バス停石岡車庫	0yqnb17hmz	3b	182
+関西大倉バス停 石橋阪大前	0vqsg0x467	31	fl
+バス停 祇園之州公園前	0ovh80mnj5	3g	1gd
+吹上バス停(神奈中)付近	0xaw315r8z	2n	v6
+山崎団地入口バス停(神奈中)付近	0xd8n15n8l	2n	v6
+西鉄バス停 福岡徳洲会病院	0t11n0me5b	4v	12x
+一之江駅バス停 空港行きのりば	0xmc016m4y	3b	uz
+風致地区バス停第三自転車駐車場	0xswh15zbu	2n	vc
+バス停緑水公園入口	0zue516l50	3b	vt
+バス停美しが丘公園前	0yuzv16dt4	3b	vu
+バス停美園駅前	1ddh419u51	3b	6j
+本荘駅前角バス停(羽後交通)	15jvk16zha	3b	162
+バス停羽根沢	0wxis15o0b	3b	11d
+大泉郵便局バス停自転車駐車場	0xsjt15zcz	2n	vc
+木曽住宅バス停自転車駐車場	0xcvm15n05	2n	v6
+バス停草の尾入口	0siwf0ks8i	3b	18j
+バス停 荒田八幡	0ot1f0mma2	3b	1gd
+バス停葛和田団地前	0ypxt15mr0	3b	cw
+東大宮駅バス停 (西口)	0y6ly163eh	3b	bo
+梅郷駅バス停(西口)	0y58j16mtd	3b	ab
+バス停西川田駅東口	0ze9a16k1d	3b	vt
+倉戸口 バス停(西東京バス)	0xtvy14thk	3b	uf
+広小路栄 バス停 西行き・4~6番のりば	0wifq108dy	3b	r5
+バス停護国神社前	0zrri10veo	3b	iv
+バス停谷塚氷川神社	0xvu416fdw	4e	d4
+赤間駅前バス停(赤間駅北口)	0tlhl0mnkz	3b	12o
+バス停 走上り	0vvit0xnnq	3b	1c
+土肥温泉バス停足湯	0vyj9149x7	50	1ce
+旧バス停跡	0tbpu0n4se	4b	13d
+高師浜臨時バス停跡	0v5000x2is	3m	fw
+バス停(車庫前)	0ugi50wipk	31	au
+二子山公園 バス停/転回場	0wmtn10arc	3b	s0
+山里バス停(那覇向け)	0djf80gpe3	3b	x3
+会津バス停郵便局前	11i9g16pqw	31	147
+バス停都島中通	0vih30xait	3b	ew
+バス停都立大学駅北口	0xh3q16662	3b	v7
+バス停 金隈病院入口	0t23j0mgey	4v	138
+バス停 銀泉台	1eqe81d7qp	31	3z
+開運橋バス停(開運橋通)	168aq19b9i	3b	o0
+獨協医大病院前 バス停(関東バス)	0zaxq16hqc	4v	vr
+土浦協同病院 バス停(関鉄観光バス/関鉄グリーンバス)	0ygzo17f5s	3b	17k
+バス停阪大外国語学部前	0vu0a0x98s	3b	fl
+関西大倉バス停 阪急茨木市	0vr9i0xdtb	31	fo
+なんばバス停 (阪神高速高架下)	0vfmq0x7wr	3b	eb
+永平寺バス停(降り場)	0yexu0z1pw	3b	11p
+広島駅バス停(降車用)	0uusm0qqhm	3b	p9
+バス停食堂	0sylb0l3jy	8	28
+バス停食堂	0xg9o165qh	8	v7
+中尾高原口バス停駐車場	0yuy011n4h	5k	ml
+曾地高速バス停駐車場	11awn13xgh	5k	th
+高速引田バス停駐車場	0uhps0uu1t	2n	1do
+高速志度バス停駐車場	0uo8e0udyl	5k	1dd
+鳴門西バス停駐車場	0ucod0v2hg	5k	qd
+なんばバス停 (高島屋前)	0vfkz0x813	3b	eb
+深大寺バス停高架下	0xkll15wq2	2n	vh
+山田バス停(高速バス)	0xtjb18499	3b	aj
+森 バス停(高速バス)	1bd5i1831a	3b	6q
+熊野市駅前バス停(高速バス)	0trov0yia0	3b	m
+京都駅八条口バス停高速バスG2のりば	0w4610xry4	3b	11
+バス停 高針台中学校	0whtc10h8w	3a	rb
+南港バス停(鶴ケ崎橋郡元方面)	0oqx60mlfb	3b	1gd
+バス停 鶴町四丁目	0vdw50x4fl	3b	eq
+バス停 麗澤大学前	0xxl816rtb	3b	9w
+バス停黒磯中学校前	10d7w16z36	3b	w5
+箱根登山バス 元箱根案内所	0wl2214sht	3b	119
+北紋バス・元紋別簡易郵便局	1g4q21e3tg	5d	7v
+国際興業バス 元郷・エルザタワー循環	0xuzv16agu	3b	cb
+JRバス 光ヶ丘入口	0zg5v16vkk	3b	vt
+九州産交バス 光の森営業所	0rkbw0n4zz	3b	z6
+九州産交バス光の森営業所	0rklm0n4lb	47	z6
+九州産交バス光の森営業所(光の森産交)	0rkk30n4j2	3b	z6
+京阪バス 光善寺駅前	0vptv0xi1l	3b	fb
+南海バス 光明池駅	0v0um0x64q	3b	e5
+長崎バス光風台車庫	0rhfe0l13a	3b	190
+小湊鉄道バス 光風台駅 バス停	0x3et1740u	31	9m
+園内無料バス(児童総合センター)	0wiya10m69	31	sr
+台東区めぐりんバス 入谷駅入口バス停	0xp2o16ekk	31	u7
+江戸バス 八丁堀駅 (北循環3)	0xldk16dzc	3b	u0
+東洋バス八千代台案内所	0xnjm17241	4a	92
+富山地鉄バス 八尾高校前	0zjr110psn	3b	iv
+京都京阪バス 八幡営業所	0vva30xq9v	3b	1c
+岩手県北バス八幡平営業所	16nab197is	3b	nm
+岩手県北バス八幡平営業所	16nfl197fo	3b	nm
+西鉄バス 八幡東消防署前	0tptb0n5pm	3b	126
+伊予鉄南予バス 八幡浜本社営業所	0sug60qngx	30	qj
+市バス 八幡町	0xe71165j2	31	107
+西鉄バス 八幡駅	0tq3p0n4zr	3b	126
+都営バス 八広三丁目	0xoto16i0w	3b	ub
+南部バス 八戸営業所	17wmn1a1ch	30	1bh
+南部バス・八戸市営バス 十六日町バス停	17yep1a25b	31	1bh
+近江鉄道バス 八日市営業所	0wdnj0yqm0	3b	xm
+宇野バス 八日市車庫	0vj940u7pp	47	n3
+ことでんバス 八本松停留所	0uqb20u3ny	31	1dt
+京王電鉄バス 八王子営業所	0xje215hwb	3b	u3
+西東京観光バス 八王子営業所	0xmib15fyn	3b	u3
+京王電鉄バス八王子営業所 寺田車庫	0xhqq15dzk	3b	u3
+京王バス 八王子車庫停留所	0xjet15huk	31	u3
+西東京バス 八王子駅北口案内所	0xk2915gab	3b	u3
+市バス 八雲町	0wh6r10cup	3b	re
+全但バス 八鹿営業所	0x1df0voj2	3b	3n
+八鹿駅(全但バス八鹿営業所)	0x1dd0voi5	30	3n
+浜松市観光バス公共駐車場	0viv4120p6	5k	1cv
+バス公園	167my175fg	3g	164
+バス公園(仮称)	0x5qe15s9d	3g	10r
+京阪バス 公園前停留所	0vuni0xmv4	31	fb
+園内無料バス(公園西口)	0winh10mg4	31	sr
+市バス 六反公園	0whpi1070h	3b	r7
+京福バス 六日町	0yr380ys8c	31	11h
+えこたんバス六栗公民館	0vubn10s3m	31	ru
+えこたんバス六栗前無(雇用促進住宅前)	0vu3f10s6r	31	ru
+えこたんバス六栗竹ノ下	0vubi10s8w	31	ru
+阪神バス 六軒 バス停	0vmhv0wvi2	31	3j
+神姫バス 兵庫陶芸美術館 バス停	0w44y0wfhj	31	2i
+那覇バス 具志営業所	0d8n30gehc	30	xe
+京福バス 兼定島	0yj2m0ywi6	31	11p
+東急バス 円融寺前バス停	0xh8t167ik	31	v7
+西鉄バス 冠ケ丘団地	0sxba0mby0	31	13t
+京阪バス 出屋敷	0vs2n0xmbb	3b	fb
+バス出発ラウンジ	0t5e30me05	3b	138
+バス出発ラウンジ	0xbki16eo4	4z	ue
+全但バス 出石出張所	0x4y90vviu	3b	3l
+全但バス出石営業所	0x4yb0vvio	3d	3l
+(全但バス)出石総合スポーツセンター	0x56y0vumm	2s	3l
+函館バス函館営業所運行管理係	1anxr18ghe	3b	4h
+北海道中央バス 函館宿泊所	1aodk18it8	3b	4h
+阪急バス 切畑口	0vzfx0x7jd	3b	fr
+明光バス切符売り場	0tb750wz9q	4a	b9
+南海バス 初芝・新金岡駅 方面 乗り場	0v5sl0xcop	30	e8
+西鉄バス 別当町	0todr0n2dj	3b	127
+宗谷バス 利尻営業所	1hz7t19b1b	47	4l
+高速バス利用客専用駐車場	0wxj914xyn	5k	106
+バス利用者専用駐車場	0seqb0owpn	5k	dk
+高速バス利用者専用駐車場	0xyi617u6u	5k	9p
+高速バス利用者専用駐車場	0xz4o1866t	5k	aj
+高速バス利用者様専用駐車場	0ysc412gii	5k	1ab
+中央高速バス 利用者駐車場	0y4lw133ti	5k	19s
+東名バス利用者駐車場	0x28c15gna	5k	100
+高速バス利用者駐車場	0unt70u5th	5k	1dt
+高速バス利用者駐車場	0wwqw0uff0	5k	1f8
+高速バス利用者駐車場	0z9t4130gy	5k	19j
+高速バス到着ホーム	0t4qu0mc07	30	138
+案内所・バス券売場	1cq1s1dr5n	3b	5n
+空港連絡バス 券売機	0tnuw0nn6l	3b	13o
+南バス前	0f3tg0i1kd	31	1fc
+芸陽バス前	0ux510ratl	31	pj
+神姫バス 前之庄出張所	0w3c80vh5w	30	2r
+日本中央バス 前橋バスセンター	0z15z14xo1	3b	16g
+永井バス前橋営業所	0z22514wpx	3n	16g
+高速バス 前橋駅南口	0z44414vmo	3b	16g
+国際興業バス 前野町	0xsbl1676q	3b	uv
+京福バス 剣大谷	0yk5x0ynjh	31	11r
+神姫バス加古川南出張所	0vkop0vrug	3b	2l
+神姫バス 加古川駅前案内所	0vnfl0vt1i	3b	2l
+阪急バス 加島出張所	0vkj50x4dp	3b	ep
+関東バス労働組合会館	0xodo160e4	3n	ur
+新潟交通観光バス 勝木営業所	13mcr15uvj	3b	tg
+三重交通 南紀特急バス 勝浦バスセンター	0t7ji0y69l	30	bd
+西鉄バス 勝田	0t1x70mkg9	3b	12n
+東洋バス 勝田台案内所	0xomd174v0	3b	92
+東急バス 勝田折返所	0xbl515znx	3b	10w
+西武バス 勢揃橋	0xter15qa7	3b	ch
+宗谷バス 北のカナリアパーク前	1i6fp193k5	3g	7p
+岐阜バス 北一色	0x1kt0zzob	3b	lx
+西鉄バス北九州中谷営業所	0tli40n9ru	3b	129
+西鉄バス北九州 八幡自動車営業所	0tpob0n11l	3b	127
+西鉄バス北九州小倉営業所	0tr7i0nc6v	3b	128
+西鉄バス北九州 弥生が丘自動車営業所	0tlmb0nfm1	3b	129
+西鉄バス北九州 志井車庫	0tlgt0nb79	30	129
+西鉄バス北九州 総務部	0tr5w0nc4r	3b	128
+西鉄バス北九州 行橋営業所	0tf9h0nj0r	3b	13p
+西鉄バス北九州門司自動車営業所	0twrk0njuu	3b	12c
+西鉄バス北九州 香月自動車営業所	0tl060mzow	3b	127
+都営バス 北区神谷町	0xsge16azw	3b	u5
+阪急バス 北千里 バス停	0vrik0x8rv	31	e0
+都営バス北営業所	0xt7g16ana	3b	u5
+京福バス 北四ツ居	0yftl0yt9q	31	11r
+ふれあいバス北回り北公民館北	0v3r60x1zf	31	fi
+徳島バス 北島整備工場	0u99y0v5p4	3b	pw
+徳島バス北島車庫	0u9am0v5pn	3b	pw
+ジェイ・アール北海道バス 北広島営業所	1dbcp1a7yi	3n	4n
+北海道バス 北広島営業所	1da021a6jj	47	4n
+北海道中央バス北広島車庫	1d98j1a7p9	3b	4n
+近鉄バス 北摂つばさ高校前バス停(33番/南茨木駅前・84番)	0vpys0xeiw	1k	fo
+関東バス 北新宿バス停	0xnk21679d	31	um
+岐阜バス 北方一本松	0x2x50zs03	3b	lk
+北日本バス 北日本トランスポート	1d3nc1a6wj	3b	5w
+奈良交通バス 北条	0visr0xn6p	3b	gt
+伊予鉄バス 北条バスターミナル	0tyoa0rdus	30	qs
+函館バス 北桧山出張所	1c1en16lm9	3b	3r
+国際興業バス 北浦和駅東口	0y0qe163xs	3b	bl
+関東バス 北給田バス停	0xl7n15zbn	31	tz
+国際興業バス 北美町	0xy1k15z7q	3b	cf
+都バス 北自動車営業所練馬支所	0xqdc165c0	3b	vc
+都営バス北葛西2丁目	0xl8u16k48	3b	uz
+ふれあいバス北豊中1丁目	0v2qb0x23j	31	fi
+京福バス 北野上町	0yi0t0yvwp	31	11r
+小田急バス 北野水無	0xlve15zgq	3b	tz
+京福バス 北長屋	0yoou0yt3x	31	11l
+東急バス 区立総合運動場	0xhv5160ua	3b	tz
+西鉄バス 医師会館srp前バス停 上り	0t4tm0m743	3b	13a
+神姫バス 十二所神社前停留所	0vsbe0vh7x	31	2r
+千葉内陸バス千代田営業所	0xmtm179ri	2v	9f
+都営バス千住営業所	0xsgt16fzk	47	vj
+都営バス 千住桜木バス停	0xroq16eym	31	vj
+都バス 千住自動車営業所	0xsh416fzb	3b	vj
+大阪市営バス 千島公園前	0veep0x658	3b	eg
+国際興業バス 千川駅	0xqfx1676f	3b	vi
+金剛バス 千早ロープウェイ前バス停	0uviz0xkqd	31	dz
+西鉄バス 千本杉	0sj1c0mljg	3b	124
+北海道中央バス千歳営業所	1cx1b1afey	2a	4r
+京成バス千葉イースト 四街道営業所	0xmuj179rq	3b	9f
+京成バス千葉ウエスト鎌ヶ谷営業所	0xrw416wbd	5k	ae
+京成バス千葉セントラル印西営業所 船尾車庫	0xujp175hc	5k	9d
+京成バス千葉セントラル新都心営業所	0xk3s16wzi	5k	a5
+京成バス千葉セントラル高浜営業所	0xh3h170gl	5k	99
+京成バス 千葉営業所	0xiwi17ax5	3b	9f
+東都観光バス千葉営業所	0xttu16svn	3b	ae
+阪急バス 千里営業所	0vqf00x8gw	47	e0
+阪急バス 千里自動車営業所	0vqhi0x8f6	1k	e0
+東急バス 千鳥二丁目	0xdgz167t5	3b	ue
+北海道バス協会	1df8m19ply	4c	6a
+南九州高速バス「南九号」鹿児島中央駅前バス停	0ottw0mlo5	31	1gd
+東北観光バス 南仙台営業所	12z9318p89	3d	hb
+都営バス南千住営業所	0xpoh16fpy	3b	ve
+都営バス 南千住自動車営業所 青戸支所	0xqux16j53	3b	vf
+阪急バス 南千里	0vpew0x8nx	3b	e0
+京王バス南南大沢営業所	0xge015iny	3b	u3
+鹿児島市営バス/南国交通 緑ヶ丘団地/緑ヶ丘団地北	0ozjv0mluo	3b	1gd
+京王バス南 多摩営業所	0xgjd15o6b	3b	uc
+西武バス 南大通り(朝霞警察署) 停留所	0xu5915zqq	31	cl
+北海道拓殖バス 南新得営業所	1dg4a1cy8p	4b	62
+近鉄バス 南日下	0vhl90xj4n	3b	f9
+大阪市営バス 南港南6丁目バス停	0vbno0x0kh	31	ec
+都営バス 南砂町駅前	0xkwk16i8x	3b	v0
+阪急バス南芦屋浜出張所	0vjdu0wu86	47	3i
+朝日バス 南越谷駅北口	0y10s16f0r	3b	d9
+京阪バス 南辻子停留所	0vsla0xi2z	31	fv
+徳島バス・南部バス 牟岐営業所	0tawr0uwl6	3b	q4
+徳島バス南部 川口本社	0tky90v0eu	30	qa
+徳島バス南部 牟岐営業所	0taui0uwn8	3d	q4
+北鉄バス 南部車庫	0zcoi0zk2p	3b	zn
+八風バス 南金井(大安車庫)	0wbl60zhdb	3b	0
+西鉄バス 南金武 バス停	0szh40m3za	31	13a
+産交バス 南関ターミナル	0rzqv0mlbp	3b	y5
+ちぃバス 南青山三丁目交差点バス停	0xl181699c	31	v3
+西鉄バス 博多営業所	0t4wk0mbzz	3b	138
+宇和島バス 卯之町営業所	0smy30qtrm	3b	qv
+市バス 印場	0wllt10gta	3b	rq
+名鉄バス 印田バス停	0wsid101kf	31	r0
+神姫バス 厄神駅前 バス停	0vpma0vyay	31	2l
+くしろバス厚岸営業所	1df031h8pl	3b	4v
+かわせみバス 原ノ田	0swvf0m9z4	31	13t
+船橋新京成バス 古和釜休憩所	0xr4516zpi	4b	a6
+大分空港バス 古市	0sl210omvy	3b	di
+近鉄バス 古市駅前 バス停	0v6wv0xgc9	31	fm
+県内高速バス古町停留所	12ev914tfz	31	t7
+岐阜バス 各務原営業所	0x1qq107on	3b	lm
+岐阜バス 合渡小学校前	0x1lp0zt2a	43	lx
+西鉄バス 吉井営業所	0slfl0n2cb	3b	11y
+京急バス 吉倉	0wrkv1643e	3b	110
+東武バス 吉川団地	0y26s16jen	3b	c1
+小田急バス吉祥寺営業所	0xngc15z6m	3b	uy
+西武バス 吉祥寺駅7番のりば	0xnoo15ytj	3b	uy
+名鉄バス 名古屋中央営業所	0wfys1062p	3n	r6
+名鉄バス名古屋中央営業所	0whzh1078d	3b	r7
+名阪近鉄バス 名古屋営業所	0wemb105sr	3b	rg
+名鉄観光バス 名古屋整備工場	0wgtt1062n	3b	r6
+大阪バス 名古屋駅バス停	0wiml106fe	31	r7
+道北バス名寄営業所	1g7ji1c50j	3b	4z
+道北バス 名寄駅前案内所	1g6s61c5co	3b	4z
+名阪近鉄バス 名神高速線・ご	0wely105rp	3b	rg
+神姫バス 向井バス停	0vi120w436	31	3c
+小田急バス向原折返場	0xh5p15snc	5k	10d
+広島電鉄バス 向洋新町車庫	0us3m0qsrk	47	p9
+広島バス 向洋車庫	0usin0qsxn	3b	p9
+市バス 吹上	0whqf10a3y	3b	r9
+阪急バス 吹田営業所	0vmjd0x90m	47	e0
+都営バス 呉服橋	0xm6716ddp	3b	u6
+昭和バス呼子発着所	0t0js0l7f2	3b	1y
+北鉄能登バス 和倉温泉センター(和倉温泉バスターミナル)	10mjm1098j	3b	zd
+都営バス 品川埠頭	0xi3d16ci9	3b	v3
+都バス品川自動車営業所	0xhhq16b7r	3b	u8
+都バス品川自動車営業所	0xi3d16c05	3b	v3
+西鉄バス 唐木 上り	0t28e0m6sr	3b	139
+西鉄バス 唐木 下り	0t24b0m6r2	3b	13a
+昭和バス 唐津バスセンター	0stre0ld8q	3b	1y
+昭和バス 唐津営業所・伊万里支所	0sg7k0l5o3	3b	1v
+中央バス商事	1dg2x19o53	3d	6i
+函館バス商会 自動車整備工場	1anzq18gj0	59	4h
+えこたんバス商工会館西	0vvha10t8j	31	ru
+京福バス 啓蒙小学校口	0yghe0ysx4	31	11r
+会津バス 喜多方営業所	11tkl16l16	3b	14e
+東武バス 喜多院前バス停	0y48715rx8	31	cd
+バス営業所	0dks40elgd	31	wf
+バス営業所	0sxfc0meid	3d	12l
+バス営業所	0xqr812chf	4b	1b2
+久米島町営バス 営業所	0dksd0elha	3d	wf
+信楽高原バス営業所	0vvx40yf8y	47	xq
+小笠原村役場村営バス営業所	0f7ff1bkcw	3b	uh
+真賀観光バス営業所	0wfqi0tdhj	3b	n5
+神姫バス営業所	0vyfw0wlhy	4b	2f
+西鉄バス 営業所	0t05n0m4z3	47	13a
+西鉄バス 営業所	0t4m60m8ha	47	136
+遠鉄バス営業所	0vkwf12biv	47	1d3
+仙台バス営業所入口	12uhq18u1p	31	hm
+国鉄バス営業所跡	1dnea1dtra	57	54
+北九州市役所交通局市営バス営業推進課・若松営業所	0ttzl0n55x	3b	12b
+明星観光バス営業部	0w8hz0xueq	3b	18
+西鉄観光バス 営業部	0t5rg0maw7	2v	138
+中区栄市バス噴水南のりば	0wie0108od	4c	r5
+都営バス 四ツ木橋	0xq4316ibu	3b	vf
+大阪市バス四ツ橋	0vgf00x7ro	3b	et
+西鉄バス 四箇田折り返し場	0t06t0m4zx	3b	13a
+国際興業バス 四葉町	0xtmr164cm	3b	uv
+京阪バス 四辻バス停	0vqvg0xmbe	31	fb
+秋田中央交通 バス回転地	16enn170ak	47	164
+バス回転場	0xpqb16ch5	47	ul
+バス回転場	0yfk11781g	5k	17b
+バス回転場	131xm18lm3	47	hb
+朝日自動車バス回転場	0yjd016bkp	30	17e
+東武バス回転場	0y5t415wtm	30	bt
+葛生駅南バス回転場	0z57m1610m	31	vp
+都営バス回転場	0xvg416fj3	47	vj
+関東鉄道バス回転場	0y9w0173rv	3n	17b
+バス回転場(駐車禁止)	0ywdq11o32	5k	ml
+稲荷バス回転広場	0xy2w16hnb	2n	d4
+函館バス団地	1aqy318j8z	3b	4h
+東武バス 団地センター前	0y00t16rtb	3b	9w
+小田急バス団地坂上	0xfp315ucv	3b	10d
+京成バス国分操車場	0xrk916oxw	47	9n
+国東観光バス 国東営業所	0t2dj0p5nd	3b	dj
+産交バス国町駐車場	0r8w90mvh9	47	yr
+京王バス 国立府中インター入口停留所	0xlqm15oov	31	ua
+十勝バス 国道西22条バス停	1d50u1dkof	31	5n
+阪急バス 国道豊川停留所	0vsrb0xa67	31	fo
+西武バス・国際興業バス ユーエイキャスター前(大河原工業団地東)バス停	0xyu815cnt	31	db
+JRバス土浦支店前	0yg2f17alz	31	17k
+東海バス土肥温泉駅案内所	0vyj8149vw	3b	1ce
+あびバス土谷津入口	0y22x16wc9	31	9q
+市バス 地下鉄植田駅 1番乗り場	0wfd010erc	3b	rc
+園内無料バス(地球市民交流センター)	0wj0810mkk	31	sr
+西鉄バス 地行 下り	0t4ge0m7v5	3b	136
+かわせみバス 坂ノ上	0sx6o0m9qz	31	13t
+会津バス 坂下営業所	11nib16gpy	3b	145
+京福バス坂井営業所	0ys490yqh8	3b	11h
+えこたんバス坂崎保育園東	0vxac10tg8	31	ru
+えこたんバス坂崎山添	0vxq210szd	31	ru
+えこたんバス坂崎浄水場前	0vxrn10skg	31	ru
+えこたんバス坂崎西ヶ崎	0vxe910tj6	31	ru
+西武観光バス 坂本バス停	0yev214f79	31	171
+熊本バス城南営業所	0r8bf0mzsy	3b	yr
+岐阜バス 城南通り	0x0c00zwzu	3b	lx
+富山地鉄バス 城址公園前バス停	0zs0810w4n	31	iv
+大分バス 城崎 バス停	0sdjq0ow9h	31	dk
+岐阜バス 城田寺団地	0x5j20zw2u	3b	lx
+高速バス城端Sa停留所	0zd96105wj	31	iu
+宇和島バス 城辺営業所	0rryw0qyxj	3b	qo
+富士観光バス 埼玉営業所	0ypp7166t6	3d	bz
+富士観光バス 埼玉営業所	0yq4i165sl	3b	bz
+東海バス堂ヶ島案内所	0vono14850	3b	1d8
+京福バス 堂島町	0yht30yupg	31	11r
+ふれあいバス 堤上町 路線1・2	0w9fu10m1z	31	sq
+コーちゃんバス堤下	0vi4a11i35	31	1cz
+コーちゃんバス堤下団地	0vifb11i3z	31	1cz
+ふれあいバス 堤本町 路線1・2	0w9by10lue	31	sq
+南海バス 堺営業所	0v9co0x5pf	3b	e6
+南海バス堺東車庫	0v8so0x6uc	3b	e6
+南海バス 堺東駅前案内所	0v8ky0x6sn	3b	e6
+阪神バス 塚口営業所	0vlni0x26n	47	2v
+岐阜バス 塩後	0xgo00zr3h	3b	lv
+川崎市バス塩浜営業所	0x9xi16b8a	47	10a
+川崎鶴見臨港バス 塩浜営業所	0x9hv16b12	3b	10a
+臨港バス塩浜営業所	0x9gf16aye	3b	10a
+いわさきバス 塩湯温泉	0phq40n7lk	3b	1gc
+小湊鐵道バス 塩田営業所	0xmiw17367	3b	9a
+コーちゃんバス境宿公会堂	0vhsy11i2f	31	1cz
+関東バス 境橋	0xoae15vf6	3b	vg
+朝日バス 境町	0yilz16f42	3b	17n
+岐阜バス 墨俣	0wxdl0zrad	3b	lr
+京都市バス 壬生操車場	0w5u50xqyb	47	12
+夕鉄バス夕張営業所	1dcwb1b32z	3n	56
+奈良交通バス 外山	0v3ou0xzng	31	gp
+西鉄バス 外環室見橋	0t1sm0m4rw	3b	13a
+東急バス 多摩川駅バス停	0xep2165p5	2n	ue
+北港バス 夢洲コンテナターミナル前バス停	0veig0x03u	31	en
+京都バス 大原案内所	0wenh0xxdb	3b	18
+京福バス 大名町	0yfhy0yrd9	31	11r
+福鉄バス 大名町	0yfi10yrd9	31	11r
+小田急バス 大和橋	0xjqd163aw	3b	tz
+小田急バス 大和橋	0xjws1639f	3b	tz
+西鉄バス 大土居	0sz1c0memx	3b	12x
+バス・大型車駐車場	1f6kr1fs1x	5k	58
+京成バス 大場川水門 バスターミナル	0xuqi16jf7	3b	vf
+高速バス 大塚バス停	0z4db17oz5	31	17y
+小湊バス大多喜車庫	0wr3p17e6g	3b	9h
+高速バス 大学会館バス停	0yins17303	31	17b
+西武観光バス大宮営業所	0y3hp1609h	3b	bi
+西武バス 大宮駅西口案内所	0y3bv1621e	3b	bi
+かわせみバス 大山	0swfv0m9u9	31	13t
+西鉄バス 大岳バス転回場	0t9g70m5nm	30	13b
+西鉄バス 大川農協前	0t77b0mg4v	3b	13k
+広島バス 大州営業所	0uu950qrl7	3b	p9
+広島バス大州車庫前	0uu960qrmt	31	p9
+神奈中バス 大庭隧道	0ww4915on0	3b	11d
+東武バス 大手町バス停	0y4n115rgu	31	cd
+関東バス 大新横丁	0xo5x164nc	3b	u1
+北海道中央バス 大曲営業所	1d7pw1a1ej	3d	4n
+県営バス大村ターミナル	0ro6q0lcjd	3b	18m
+北鉄金沢バス 大桑本町バス起終点	0zft40zqul	3b	zu
+京浜急行バス 大森営業所	0xebb16b80	3b	ue
+市バス大森営業所	0wl3s10ga1	3b	rd
+東急バス大森操車所	0xf7p16ada	5k	u8
+京浜急行バス 大森車庫	0xea716b73	47	ue
+十勝バス 大樹案内所	1c7bo1dvs6	3b	57
+長崎バス大橋営業所	0rdyg0l4o7	30	190
+市営バス 大橋通りバス停	0tspw0n5sd	31	12b
+名鉄バス 大毛バス停	0wvue100sc	31	r0
+市バス 大江渡鹿	0rg2e0mzj3	3b	yp
+西武バス 大沢橋停留所	0xuo715nwm	31	ch
+小田急バス 大沢橋・羽沢小学校前	0xl8u15vmc	3b	ty
+西武バス 大泉学園駅北口 案内所	0xr8z15zc6	3b	vc
+七城観光バス 大津営業所	0rlte0nc9k	3b	yb
+京阪バス大津営業所	0w2as0y2c9	47	xh
+伊予鉄南予バス 大洲営業所	0sy020que2	30	qm
+西鉄バス大牟田 本社	0rwwl0mdnb	3b	12k
+函館バス 大留(おおどめ)バス停	1aqf8174sq	31	3w
+一畑バス 大社連絡所	0x09m0r6mx	3b	od
+えこたんバス大草大正	0vwep10t13	31	ru
+えこたんバス大草山添	0vvi210t32	31	ru
+えこたんバス大草広野	0vw5u10t4j	31	ru
+えこたんバス大草松山(医療団地内)	0vvoy10t5o	31	ru
+えこたんバス大草神社	0vvwo10ubn	31	ru
+えこたんバス大草老人憩の家	0vvyg10tol	31	ru
+小田急バス大蔵サービスステーション	0xiev161ht	59	tz
+伊予鉄バス 大街道バスターミナル	0to0m0rdet	30	qs
+伊予鉄バス 大街道バス停	0to060rdao	31	qs
+園内無料バス(大観覧車)	0wivz10lyp	31	sr
+小田急バス大谷	0xefz15t7c	3b	10d
+西武バス 大輪バス停	0y5pk14m6n	31	d1
+北鉄バス 大道割口バス停	0zfck0zrrf	31	zu
+千葉中央バス大野台営業所	0x90t17d8f	3b	98
+千葉中央バス大野台営業所	0x9n217crz	3b	98
+友愛観光バス 大阪営業所	0vdov0xiak	47	dy
+奈良観光バス大阪営業所	0vkc30x7en	3b	ep
+御坊南海バス 大阪営業所	0v1oj0wyoj	3b	f5
+美杉観光バス 大阪営業所	0vrj20xi66	4b	fv
+阪急バス 大阪営業所	0vk4i0x6hs	3n	ep
+中日臨海バス 大阪堺支店	0v7g80x46n	47	e9
+京阪バス 大阪工大停留所	0vtay0xnqz	31	fb
+両備バス 大阪支社	0vkuz0xeq7	2v	ft
+阪急高速バス大阪梅田ターミナル	0vip10x7vg	3b	ee
+高速バス大阪梅田(プラザモータープール)	0viz00x7v3	31	ee
+京都駅八条口空港バス 大阪空港行のりば	0w46f0xrzz	3b	15
+秋北バス大館駅チケットカウンター	17hf31824w	4a	15w
+関東鉄道バス 天久保三丁目	0yish173cp	3b	17b
+関東鉄道バス 天久保池 バス停	0yiat173d2	31	17b
+伊予鉄バス 天山変電所西	0tmfy0rdsv	3b	qs
+関東バス 天沼小学校	0xoal1624o	43	ur
+鴨川日東バス天津車庫	0wf2o1775e	3b	ak
+えこたんバス天王前スカイライン入口	0vslc10to4	31	ru
+大阪バス 天王寺駅バス停	0vebk0x915	31	eh
+西鉄バス 天神山	0syzk0me9n	31	12x
+阪神バス天神橋筋六丁目	0vj5r0x8sx	3b	ee
+神姫バス 天神車庫	0vyc10waeo	47	2m
+山交バス 天童運行管理所	13c6y17oqv	3b	jx
+産交バス 天草営業所	0qq130lv9w	30	yc
+日本中央バス 太田駅南口	0yx6n15jev	3b	16l
+三交バス 夫婦岩東口	0v3d00zznb	3b	2
+王寺駅北口(JRバス・奈良交通)	0vaeb0xnom	30	gs
+東武バス 奈良町南	0y68y160vf	3b	bg
+南海りんかんバス 奥の院前バス停	0ugxl0xg06	31	be
+JRバス奥入瀬渓流館	183j918yrf	31	1bk
+京成バス奥戸営業所	0xq9d16jz0	3b	vf
+名古屋市営バス如意営業所	0wnjj108zf	47	r8
+阪急バス 妙見口駅	0vyk80x3qa	3b	fr
+川中島バス妙高営業所	105xh1314u	3b	t4
+小湊バス 姉崎車庫	0x6l016yix	3b	9m
+さんバス姫島	0xf8g17pra	31	9l
+遠鉄バス 姫街道車庫	0vo8811y6t	3b	1cv
+神姫バス 姫路営業所	0vsqi0vhb2	3b	2r
+神姫バス 姫路営業所本町車庫	0vsvj0vhok	3b	2r
+神姫バス 姫路東出張所	0vrgk0vim4	3b	2r
+神姫バス 姫路東出張所	0vs090vj5d	3n	2r
+神姫バス 姫路港停留所	0vos70vfe5	31	2r
+カフェ・ギャラリー ばす子	0w5ni0xsvy	1a	11
+JRバス子ノ口駅	17w5q18vse	31	1bk
+奈良交通バス 学研奈良登美ヶ丘駅(南)	0vk9g0xrf9	3b	gb
+岐阜バス 宇佐	0x02j0zval	3b	lx
+宇和島バス 宇和島営業所	0sbu20qxmp	3b	qn
+京福バス 宇田	0yn9j0yuha	31	11l
+関東バス 宇都宮駅東口(3番乗り場)	0zhr416nfl	3b	vt
+京阪バス 守口市駅案内所	0vl050xd22	3b	f1
+大阪市バス守口車庫	0vkwf0xche	3b	f1
+京福バス 安光	0ypco0yskq	31	11l
+西武バス 安松	0xugb15sio	3b	ch
+東海バス 安竹 バス停	0w1tj14l49	31	1ce
+西鉄バス宗像	0tlio0mp72	3n	12o
+岐阜バス定期バス営業所	0x3u50zuw5	47	lx
+東松山バス定期券うりば	0yd9715l2o	4a	co
+西鉄電車・バス定期券うりば	0sxtb0mjjj	4a	13h
+京成バス 定期券発売所	0xk5k174bv	3b	97
+京成バス定期券発売所	0xni81727k	4a	92
+京成バス定期券発売所	0xpzb16m3z	3d	uz
+京王バス定期券発売所	0xjml15oj1	3b	uc
+市営バス定期券発売所	0x0ai161qb	4a	10s
+葛西駅前都バス定期券発売所	0xklp16le1	3b	uz
+都営バス定期券発売所	0xrkr16axb	4a	u5
+阪急バス 定期券 発売所	0w1ui0xnrn	4a	1f
+都営バス定期券販売所 錦糸町駅前	0xn4416gw4	4a	ub
+北海道中央バス 定期観光	1dg1m19rdg	3d	6b
+那覇バス定期観光	0db3s0ggbs	3b	xe
+阪急バス 宝塚営業所	0vqhh0wy1d	47	2t
+市営バス実沢営業所前 バス停	139u618mcs	31	h5
+北海道中央バス室蘭ターミナル	1bu9s18y42	3b	5e
+西東京バス 宮下バス停	0xnu715dno	31	u3
+市営バス 宮丸	0ts0c0n4dk	3b	12b
+東急バス 宮前区役所前	0xewf15yq1	3b	109
+岩手県北バス宮古営業所	163hs1b0q2	30	nr
+岩手県北バス宮古駅前案内所	163hq1b1fy	3b	nr
+箱根登山バス 宮城野営業所	0woy414tz5	3b	119
+南海バス 宮山台4丁	0v3lp0x7t0	3b	e5
+宮崎交通 バス宮崎中央営業所	0plb00ocdq	3b	i7
+宮崎交通 バス宮崎中央営業所	0plu10ocyy	3b	i7
+阪急バス 宮川小学校前バス停	0vkmb0wtvj	31	3i
+朝日バス宿前停	0ysmb150kd	3b	bu
+秩父鉄道観光バス 寄居営業所	0yjmv1553f	3d	c6
+富士急静岡バス 富士宮口五合目バス停	0wvdm145ic	31	1ci
+富士急静岡バス富士宮営業所	0wnn813wpw	3b	1ci
+神奈中バス 富士見町	0x2ph15iff	3b	100
+富山地鉄バス富山営業所	0w9ft10fmh	3b	sn
+富山地鉄バス 富山駅前 5番乗り場	0zsoa10w20	3b	iv
+市営バス富田案内所	0vsvl0xf5h	4a	fv
+北海道中央バス 富良野車庫	1e1d81byo8	2v	5f
+山交バス寒河江営業所	13dm217huy	3b	jy
+京阪バス 寝屋川営業所	0vndo0xgj0	47	f3
+京阪バス 寝屋川市駅案内所	0vn7c0xhbc	3b	f3
+京阪バス 寝屋川支所	0vne10xgk1	3b	f3
+関東鉄道バス寺原車庫営業所	0y3s816zeh	3b	17i
+近鉄バス 寺川	0vj0r0xizb	3b	ea
+バス専用	0way90zpkg	5k	k
+バス専用	0xanz0ue4n	5k	1f8
+バス専用	0xblr0scjj	5k	1ew
+バス専用	0xk3h16xbs	5k	99
+バス専用	1dqw119081	5k	5i
+円覚寺駐車場(バス専用)	0wvdq15w48	5k	11f
+北斎館駐車場 バス専用	0zs5b139bp	5k	19u
+弘南バス専用	18lot17tq9	5k	1be
+東駐車場(バス専用)	0ec7k0gvzv	5k	x1
+藤棚観光駐車場(バス専用)	0wom11522l	5k	105
+関東バス専用	10dhb16zsi	5k	w5
+団体バス専用のりば	1ao9o18m0z	3b	4h
+西武バス専用折返場	0xnii15sjc	5k	ui
+大型バス専用有料駐車場	0w3ij14x90	5k	1cc
+岩波駅前バス専用発着所	0wm4j14jpt	30	1d7
+バス専用駐車場	0pkvg0ohhs	5k	i7
+バス専用駐車場	0sdpd0lyre	5k	1w
+バス専用駐車場	0uly30x3eu	5k	ba
+バス専用駐車場	0viee11rbf	5k	1cv
+バス専用駐車場	0viqb0x79t	5k	ee
+バス専用駐車場	0vx1w0xr39	5k	u
+バス専用駐車場	0w89l0xszw	5k	18
+バス専用駐車場	0wfw9108tg	5k	rh
+バス専用駐車場	0ww500srrn	5k	1er
+バス専用駐車場	0x59x0ts0i	5k	1f4
+バス専用駐車場	0xdsn15ol2	5k	v6
+バス専用駐車場	0y2af1639v	5k	bi
+バス専用駐車場	0yo9v159e0	5k	cu
+バス専用駐車場	0z03l14mok	5k	178
+バス専用駐車場	0zhp616nfo	5k	vt
+バス専用駐車場	116ap18baq	5k	154
+バス専用駐車場	16gy9170kj	5k	164
+バス専用駐車場	1euro1d7b8	5k	3z
+丸池様 バス専用駐車場	14vi116mtp	5k	kh
+京都バス専用駐車場	0wcdd0xsdy	5k	18
+仲町バス専用駐車場	0yubq14hr1	5k	16o
+会津バス専用駐車場	11iw116q56	5k	147
+倉敷市バス専用駐車場	0va7v0tiev	5k	mo
+北一硝子 バス専用駐車場	1dpo5190w0	5k	5i
+博多駅貸切バス専用駐車場	0t4mo0mc6f	5k	138
+参拝団体バス専用駐車場	0scqj0qxmg	5k	qn
+大型バス専用駐車場	0vhzl11qnb	5k	1cv
+小倉駅北口バス専用駐車場	0trm80nbpk	5k	128
+旭山動物園 バス専用駐車場	1exz81c6tx	5k	65
+旭山動物園 バス専用駐車場	1ey1p1c6ag	5k	65
+旭山動物園正門バス専用駐車場	1ey1c1c6ak	5k	65
+昆陽池バス専用駐車場	0vp0d0x0gd	5k	2j
+浩養園バス専用駐車場	0wi4c109z6	5k	r5
+船橋大神宮大型バス専用駐車場	0xn4o16uml	5k	a6
+西新井大師大型バス専用駐車場	0xtha16e5i	5k	vj
+観光バス専用駐車場	0upni0ny4a	5k	jn
+観光バス専用駐車場	0uwm80npnz	5k	jn
+観光バス専用駐車場	0yt5h15wwt	5k	176
+観光バス専用駐車場	15cqw181en	5k	15z
+高速バス専用駐車場	0unwu0u5vk	5k	1dt
+京阪バス 尊延寺バス停	0vqam0xpqu	31	fb
+江戸バス 小伝馬町停留所	0xmqq16e5q	31	u0
+西鉄バス 小倉高校下	0trk10nach	3b	128
+高速バス 小出	10wfn14nwv	3b	tv
+高速バス 小千谷	113kc1495w	3b	t5
+京急バス 小原台入口	0wopd16aid	3b	110
+江府町営バス小原駅	0wsnj0t009	30	1f3
+都営バス 小台	0xr9p16cuo	3b	ve
+昭和バス小城発着所	0shqq0luud	3b	24
+九州産交バス小島車庫	0re720msj7	47	yt
+西武バス小平営業所	0xpsf15nzr	47	ug
+徳島バス 小松島チケットセンター	0u0o80v8dr	3b	py
+京福バス 小松空港線丸岡Ic バス停	0ylqe0ywa9	31	11l
+小松バス 小松駅前営業所	0z5hk0z9la	4a	zi
+北海道中央バス 小樽ターミナル	1dpy518zy6	3b	5i
+北海道中央バス 小樽整備工場	1doj1190yk	47	5i
+広島バス 小河原営業所	0uzw10qx4k	3b	pa
+弘南バス 小泊案内所	19a9717j2n	3b	1bc
+島鉄バス小浜ターミナル	0ra750lvln	30	191
+都営バス 小滝橋営業所	0xo7v167kc	47	um
+都バス 小滝橋自動車営業所	0xo81167ke	3b	um
+東京都交通局都営バス小滝橋自動車営業所杉並支所	0xn8k164ap	3b	ur
+伊豆箱根バス小田原営業所	0wq46151cb	3b	105
+箱根登山バス 小田原営業所	0wpmm153l7	3b	105
+箱根登山バス 小田原東郵便局前	0wr7j154nc	3b	105
+箱根登山バス 小田原駅前案内所	0wp6e1524u	3b	105
+北鉄金沢バス 小立野一丁目バス停	0zglo0zr7l	31	zu
+名古屋市営バス 小西	0we5e102fy	3b	rg
+高速バス 小諸高原バス停留所	0z06b13jdn	31	19w
+水上バス小豆沢発着場	0xtpc167xh	3b	uv
+松戸新京成バス 小金原バス案内所	0xwod16r10	3b	9v
+近鉄バス 小阪駅前	0vfhy0xeaf	3b	f9
+阪神バス尼崎営業所	0vkap0wzw0	47	2v
+西鉄バス 尾倉町	0tpvx0n575	3b	126
+山交バス 尾花沢待合所	13vbk17q6k	3b	k0
+中国バス 尾道営業所	0uz840sa09	3b	p6
+名鉄バス 尾関バス停	0wvuj102g1	31	r0
+絃バス屋	0xvx915oy7	4l	ch
+バス屋のバス焼き	0wf6w0y4ae	1p	xh
+水陸両用バス 山中湖のカバ	0x0t614gh3	3b	l0
+阪急バス 山口センター前バス停	0vs5q0wo0b	31	3j
+阪急バス 山口営業所	0vsbx0wnmp	3b	3j
+神姫バス 山崎バスターミナル	0w5pj0v64p	3b	2s
+神姫バス 山崎出張所	0w5gy0v6ej	47	2s
+神姫バス 山崎案内所	0w5p80v651	4b	2s
+山交バス山形営業所	134f917jly	3b	k1
+西鉄バス 山田	0swj70mbpo	31	13t
+西鉄バス 山田西	0swsn0mbrp	31	13t
+京阪バス 山科営業所	0w35v0xwti	47	17
+国際興業バス 山脈公園	0y0qf15d14	3b	cj
+高速バス 山里バス停	0djgq0gp11	31	x3
+市営バス 山鹿バス停	0tscp0mv59	31	13n
+岐阜バス 岐阜保健大学	0vqnv0wljk	3b	38
+岐阜バス 岐阜城北高校前	0x6eu0zzd7	3b	lx
+岐阜バス 岐阜西営業所	0wxli0zt99	3b	lx
+岡電バス岡南営業所	0vdyo0tuiu	47	mv
+高速バス 岡山インター停留所	0vif70tsj2	31	mv
+両備バス岡山営業所	0vfl10tvzl	47	mu
+宇野バス岡山駅前ステーション	0vfll0tu6h	3b	mv
+名鉄バス 岡崎(営)	0w1pp10t39	3d	rr
+名鉄バス 岡崎営業所	0w1po10t3j	3b	rr
+名鉄観光バス岡崎営業所	0w13m10tsj	30	rr
+東急バス 岡本一丁目	0xhv21623j	3b	tz
+琴参バス 岡田西のりば	0ui5p0tooe	31	1dh
+北海道中央バス 岩内ターミナル	1d9fn17z25	3b	5k
+えこたんバス岩堀公民館	0vvdd10sm4	31	ru
+ことでんバス岩崎車庫	0uhjj0u30q	3b	1dt
+京阪バス 岩田南 バス停	0vtxx0xqwy	31	1c
+北海道中央バス 岩見沢営業所	1dnuc1anf9	3b	5l
+丹海バス峰山案内所	0xhte0waw9	3b	x
+島鉄バス 島原車庫	0reh60m8hf	47	18p
+西肥バス島地駐車場	0s7ya0ktyw	5k	18j
+名鉄バス 島村バス停	0wvpb101ck	31	r0
+京福バス 崎浦	0ytyf0ylqk	31	11l
+水尾自治会バス 嵯峨水尾 バス停	0w8pi0xhqq	31	v
+東急バス 嶮山折返所	0xdme15v8v	5k	10y
+伊予鉄バス 川内バスターミナル	0tkot0robc	30	qq
+市営バス川内営業所前	135i618o3t	31	h7
+高速バス 川口バスストップ	1270814z1l	3b	tc
+徳島バス 川口営業所	0tky70v0f2	3b	qa
+京福バス 川崎	0ypnk0ymnc	31	11l
+市バス川崎乗車券発売所	0xagc167wy	3b	10a
+阿寒バス川湯営業所	1enrb1gdkt	3b	5t
+西武バス 川越営業所	0y1rf15oaa	47	cd
+西武バス 川越駅西口案内所	0y38w15r8z	3b	cd
+西東京バス 左入	0xm9n15gt9	3b	u3
+えこたんバス市場公民館東	0vt6110sv4	31	ru
+福祉バス 市役所	0sxcz0mjdd	31	13h
+国際興業バス 市民会館・博物館	0xzji15dzf	51	db
+岐阜バス 市民病院前	0x1cr0zvcv	3b	lx
+西鉄バス 市立児童文化科学館前	0tpo50n3wf	3b	127
+あびバス布施入口	0y1wt16w82	31	9q
+近鉄バス布施営業所	0vfva0xdfv	3b	f9
+大阪バス 布施駅南口	0vfgl0xcw3	3b	f9
+都営バス 平井七丁目北公園前	0xopj16ip4	3b	uz
+道南バス 平取営業所	1ce5w1bek4	3b	5r
+横浜市営バス 平和台折返場	0x2jx15yby	3b	10l
+東武バス 平和台駅前	0xz2616nql	3b	9z
+北海道中央バス 平岡営業所	1db4n19ysf	3b	6g
+八千代バス平良バスターミナル	0aay50bbn8	3b	wy
+市バス 平針住宅	0wdse10g1g	3b	rc
+中伊豆東海バス年川車庫	0w3ah14npd	3b	1ce
+えこたんバス幸田保育園東(彌榮神社前)	0vuqi10sw7	31	ru
+えこたんバス幸田小学校	0vw3910szt	31	ru
+えこたんバス幸田文化公演(さくら会館入口)	0vu7w10sqv	31	ru
+えこたんバス幸田高校	0vw9t10smr	31	ru
+十勝バス 広尾案内所	1bsa71dyj2	3b	5s
+防長観光バス 広島営業所	0usev0qops	3b	p7
+伊丹市営バス広畑車庫	0vp2h0x0f1	5k	2j
+えこたんバス廣福寺	0vvui10tzy	31	ru
+市バス 庄内橋	0wlw4107aj	3b	rk
+中国バス 府中営業所	0v87r0sc3s	30	pg
+京王バス府中営業所	0xltr15qix	3b	uj
+弘南バス 弘前営業所	182eq17x3z	3d	1br
+弘南バス 弘前営業所和徳車庫	185pj17wfj	3b	1br
+東急バス 弦巻営業所	0xinw163pg	2n	tz
+えこたんバス彦左公園口	0vy4y10t4a	31	ru
+湖国バス 彦根営業所	0wmc50yt0d	3b	xj
+えこたんバス役場	0vuxl10siw	31	ru
+浜坂駅前バス待ちカフェ Tomoshibi	0xhce0uz5v	1a	2z
+バス待合室	0y9vr173rv	4b	17b
+バス待合室	16gy619ar5	4b	ny
+京成高速バス待合室	0xo2b16s08	3b	a6
+新静岡駅〜バス待合室	0w38b13ejy	3b	1db
+田村車庫高速バス待合室	0wyf715hpw	3b	10e
+真駒内駅南バス待合室	1d9yd19s0p	3b	6c
+高速バス待合室	0xo2616s0l	4b	a6
+バス待合所	0t2vh0t12g	4b	1eo
+バス待合所	0ut1s0x3zc	4b	f5
+バス待合所	0vekv14f45	4b	1cg
+バス待合所	0wbc211xl6	4b	s1
+バス待合所	1g39v1cil8	4b	41
+並河バス待合所	0w7jf0xcaf	31	v
+亀の井バス待合所	0sjgb0olhb	30	di
+国道王子バス待合所	0w51t0xh36	31	v
+大分交通バス待合所	0snvc0oq30	4b	dn
+宍道高速バス待合所	0x00i0roci	3b	oj
+広尾バス待合所	1bsdq1dyl6	3b	5s
+更別バス待合所	1cjmy1dp63	30	44
+松城バス待合所	19xdz173pg	4c	6m
+竹原駅芸陽バス待合所	0uqg30ro3q	3b	pp
+西興部バス待合所	1g5b91d6h9	3b	8a
+計根別バス待合所	1ecbc1h68z	30	4j
+館林駅東口バス待合所・トイレ	0ytk515uup	2x	176
+高速バス待合所 人吉IC	0q7cq0n2s1	4b	y2
+関東自動車バス待合所(那須温泉旅館協同組合)	10n8316v8v	3b	w7
+バス待機場	0uj600qx09	5k	p0
+バス待機場	0urot0xfwk	5k	b4
+バス待機場	0vctz0w9gq	5k	39
+バス待機場	0vgp10wcmh	5k	3e
+バス待機場	0vh9v0w8l4	5k	3c
+バス待機場	0vi7p0w7t7	5k	3c
+バス待機場	0viad0wezd	5k	3d
+バス待機場	0vpdm0x7p6	5k	e0
+バス待機場	0vzhi0xnfg	5k	1s
+バス待機場	0wf3t14j8o	5k	1ca
+バス待機場	0x7m50uhi4	5k	1f8
+バス待機場	0xe7615ipv	5k	114
+バス待機場	0yfa60yru7	47	11r
+中部国際空港 バス待機場	0vubv101l2	5k	rt
+市営バス待機場	0wofk10hms	47	rd
+観光バス待機場	1den619ry6	5k	6a
+高速バス待機場さくら観光他	0xllr16d67	3b	u6
+列見バス待機所	0wzgv0yuzx	5k	xx
+川越観光バス待機所	0ycu515mhj	47	co
+路線バス待機所	0vnzx11x1g	5k	1cv
+関鉄バス待機所	0yb8a1731q	3n	17b
+日田バス 御幸橋	0skh70nfup	31	do
+広島バス 御幸橋バス停	0ut7d0qpdq	31	p9
+京阪バス 御幸谷バス停	0vudj0xog3	31	1c
+岐阜バス 御望野	0x64w0zsy6	3b	lx
+富士急行バス 御殿場営業所	0wrte14lgz	3b	1co
+小田急箱根高速バス 御殿場営業所	0ws3614ltj	3b	1co
+京福バス 御油田	0yo0x0ytr5	31	11l
+京成バス 御滝不動回転場	0xqhv16wsu	5k	a6
+京福バス 御簾尾	0ypx70yuo4	31	11h
+阪急バス 循環器病センター前 バス停	0vs500x8bl	31	e0
+国際興業バス 徳丸町 バス停	0xt7n165at	31	uv
+琴平バス 徳島営業所	0ue6n0v987	3b	qd
+本四海峡バス 徳島営業所・車庫	0u50u0vai9	2v	pz
+徳島バス 徳島工場	0u69v0v6el	59	pz
+近鉄バス 徳庵駅前	0vhlf0xe9i	3b	f9
+岐阜バス 徹明通6丁目	0x1mc0zwg5	3b	lx
+阪急バス 忍頂寺待合所	0vxl20xayn	3b	fo
+三交バス 志摩スペイン村	0us4n103ve	3b	e
+国際興業バス 志村営業所	0xtid166xr	5k	uv
+国際興業バス志村営業所	0xu3k166y3	3b	uv
+Brtバス 志津川駅	1413519z34	3b	ha
+Brtバス 志津川駅	141ua19yeg	3b	ha
+岐阜バス 忠節橋	0x2qx0zwfq	3b	lx
+西鉄バス 恒見営業所	0tptw0niga	3b	12c
+西東京バス恩方ターミナル	0xlx415d0t	3b	u3
+西東京バス恩方営業所	0xlqc159vv	47	u3
+一畑バス 恵曇連絡所	0xa1g0rthl	3b	oj
+園内無料バス(愛・地球博記念館)	0wiyk10me9	31	sr
+京成高速バス成田	0xtey17os4	3b	9p
+京王バス 成願寺前	0xmyq166pc	3b	u1
+西鉄バス 戸畑営業所	0tsor0n73s	3b	12a
+西武バス所沢営業所	0xxh815pxz	31	ch
+西武バス 所沢駅東口 2番のりば	0xu3515qna	3b	ch
+えこたんバス折ヶ谷コミュニティホーム	0vtt110sn8	31	ru
+バス折り返し場	0x4hf15cnu	30	100
+バス折り返し場	0x5y815za8	30	10j
+バス折り返し場	0x65k15e6u	30	100
+バス折り返し場	0x87m15yci	5k	10t
+京成バス折り返し場	0xlr516w2m	5k	a5
+京成バス折り返し場	0xnj616ya1	5k	a6
+京成バス折り返し場	0xou2171nu	5k	92
+京成バス折り返し場	0xox316ugf	5k	a6
+京成バス折り返し場	0xpa716uti	5k	a6
+京成バス折り返し場	0xr5g16tcz	5k	a6
+京成バス折り返し場	0xt8j16t3b	5k	9n
+京成バス折り返し場	0xv9v16yll	5k	a1
+安行出羽バス折り返し場	0xz4m16cx1	2n	cb
+峯八幡宮バス折り返し場	0xxws16dax	2n	cb
+西武バス折り返し場	0xt5t15zzo	5k	vc
+西武バス折り返し場	0xtdg15xbr	47	ci
+西武バス折り返し場	0xuvn15v50	30	v1
+西武バス折り返し場	0y0hy15kjj	30	cx
+関東バス折り返し場	0xp6c15xxu	5k	vc
+朝日バス折り返し場所	0yb8u1642k	5k	d5
+バス折り返し用回転場	0x3bq15fdd	30	100
+バス折返場	0xd7k15mb8	5k	v6
+バス折返場	0xg3015mhv	5k	v6
+京王バス折返場	0xhe215d9m	5k	u3
+城山手バス折返場	0xk2x15c04	5k	u3
+多磨町バス折返場	0xmeo15u3f	30	uj
+大戸バス折返場	0xgg415byk	30	v6
+宇津木台バス折返場	0xml815h90	5k	u3
+小田急バス折返場	0xcxe15qhr	5k	10y
+山崎団地バス折返場	0xdkx15nfs	5k	v6
+川口小学校バス折返場	0xmqp15bui	5k	u3
+川越観光バス折返場	0y8ga15ick	47	c4
+川越観光バス折返場	0y97g15i5b	47	dc
+庄戸バス折返場	0wwiq15z41	30	10n
+成瀬台バス折返場	0xcke15qyg	30	v6
+旭が丘団地バス折返場	0xuxd15w39	30	ci
+東玉川学園四丁目バス折返場	0xcln15q6d	30	v6
+真光寺公園バス折返場	0xg7x15pz8	5k	v6
+石橋バス折返場	0x9m015x2e	3b	10w
+美立橋 相鉄バス折返場	0x4a415wx9	30	10j
+西原住宅 相鉄バス折返場	0x5t815xm6	30	10j
+西武バス折返場	0xnjh15r18	5k	u9
+西武北野台バス折返場	0xhk815hd7	5k	u3
+車返団地バス折返場	0xkbr15tha	5k	uj
+鶴川団地バス折返場	0xfhk15pn7	5k	v6
+東急バス折返所 跡	0xlfc1663k	5k	v2
+立川バス 拝島操車場	0xogc15fyk	30	uq
+阿寒バス 摩周営業所	1ec7r1gf5w	3b	5t
+西鉄バス 放送所前	0t08z0me29	3b	12x
+近畿バス 整備センター	0vnnb0xct1	47	f8
+近鉄バス 整備センター	0vno00xcsf	3b	f8
+関東バス整備センター	0xpa7165pb	59	u1
+北海道北見バス整備工場	1fl761ef9o	59	8j
+東洋バス 整備工場	0xqor174nd	3b	92
+東陽バス 整備工場	0dace0gn40	3b	wc
+西武バス 整備工場	0xxgd15pw7	3b	ch
+長崎バス 整備工場	0ra6f0l2gm	47	190
+都営バス 新三河島駅前	0xqb216dxj	3b	ve
+神姫バス新三田駅前定期券・乗車券発売所	0vyfu0wli2	3b	2f
+西肥バス新上五島営業所	0rtps0jfku	3b	18s
+関東バス 新井交差点南 バス停	0xo3a165cw	31	u1
+京福バス 新保口	0yq6k0ylsy	31	11l
+道南バス 新千歳空港センター	1cudx1agwm	3b	4r
+北海道中央バス 新千歳空港案内所	1cua31agyj	3b	4r
+熊本電鉄バス 新地団地	0rk110n1d1	3b	z6
+豊鉄バス 新城営業所	0vyss11jje	3b	ry
+三交バス 新大仲新田	0wbsd0zlko	3b	k
+京浜急行バス新子安営業所	0x6so164f6	3b	10t
+西鉄バス新宮自動車営業所	0tem10menv	30	12d
+はとバス 新宿駅東口のりば	0xmtz16846	3b	um
+都バス新宿駅西口案内所	0xms61680t	3b	um
+富士急静岡バス 新富士駅前案内所	0wfsq140bg	3b	1cj
+国際興業バス 新寺バス停	0y0iu15a95	31	db
+小田急バス 新小金井車庫	0xmz615uj9	3b	ui
+せとうちバス新居浜営業所	0twp30sf9g	3b	qp
+防長観光バス 新山口営業所	0u7o80ofxd	3d	jf
+東洋バス 新山車庫	0xqoa174oa	3b	92
+中央バス新川営業所	1dk9x19mlo	3b	6b
+北海道中央バス 新川営業所	1dkcc19mki	3d	6b
+那覇バス 新川営業所	0dapi0gk59	3b	wq
+山交バス 新庄営業所	147hy17isa	30	k6
+西武バス新座営業所	0xtug15wvq	3b	ci
+神奈中バス 新戸河原	0x7pv15jt4	3b	115
+箱根登山バス新松田駅前案内所	0wvz0150sp	3b	10h
+相鉄バス 新桜ヶ丘団地 折返場	0x4fa15xu9	30	10j
+習志野新京成バス 新津田沼休憩所	0xmiq16x9f	4b	a5
+京福バス 新用	0yqos0yru2	31	11h
+京福バス 新用第2	0yqp40yro7	31	11h
+京福バス 新用第2/坂野歯科前	0yqow0yrob	31	11h
+高速バス新田中内バス停	0zdo618449	31	17v
+京福バス 新田塚町	0yhf20yqqc	31	11r
+えこたんバス新田老人憩の家	0vwh910r9o	31	rr
+青森市営バス 新町一丁目停留所	18mnh18g61	31	1c5
+新潟交通観光バス 新発田営業所	12g9d15fux	30	tf
+小田急バス新百合ヶ丘案内所	0xfza15t8o	3b	10d
+立川バス 新立川航空 停留所	0xo2x15mly	31	vb
+東急バス 新羽営業所	0xad41616r	2n	10p
+京成バス 新習志野高速営業所 茜浜車庫	0xk1g16utm	3b	a5
+京成バス 新都心営業所習志野出張所	0xo2317009	3b	a6
+国際興業バス 新高島平駅	0xue6164g6	3b	uv
+神姫バス方向転換用地	0vjpu0vwxm	47	30
+えひめバス旅行	0smgi0quuf	3b	qv
+名鉄知多バス旅行	0vx7410a2l	4a	r3
+阿寒バス旅行サービス	1dbf01gb5f	3d	8l
+新日本バス旅行センター	13khk19j56	4a	hx
+関東バス旅行社 石橋旅行センター	0z88716kvg	4b	vo
+バス旋回エリア	0v8i80sucu	5k	mn
+函館バス旋回場	1c5d116jwq	30	3r
+いわくにバス日の出町車庫	0udbn0q84w	31	jh
+東武バス日光営業所	0zwhd161zu	31	vw
+東武バス日光 日光営業所	0zwhr16228	3b	vw
+阪急バス 日出橋停留所	0vmai0wtbe	31	3i
+函館バス日吉営業所	1aqfx18klo	47	4h
+東急バス 日吉駅折返所	0xc9e1641h	2n	10p
+園内無料バス(日本庭園)	0wim710mpm	31	sr
+関東バス 日産自動車前	0xobg160pa	3b	ur
+高速バス日田インター口	0skwz0nfq8	3b	do
+武蔵観光バス 日赤病院	0yopa15csn	3b	cu
+神姫バス 日赤病院前停留所	0vtfl0ve6w	31	2r
+岐阜バス日野坂	0x2st1021l	3b	lx
+岐阜バス 日野西	0x362100ey	3b	lx
+岐阜バス 旦の島	0x36t0zub6	3b	lx
+長崎県営バス 旧網場車庫	0rc4k0lbjp	5k	190
+伊豆箱根バス 早雲山駅入口 バス停	0wogb14spl	31	119
+西武バス 旭が丘団地	0xuxc15w37	3b	ci
+八戸市営バス旭ヶ丘営業所	17xzq1a5xl	3b	1bh
+相鉄バス 旭営業所	0x6lt15tm5	3b	10m
+中央バス 旭川車庫	1ey0m1btts	3b	65
+中央バス 旭川車庫	1ey641bv06	3b	65
+道北バス 旭川駅前営業所	1exk41bxaq	3b	65
+道北バス旭川駅前営業所	1exow1bx5s	3b	65
+群馬バス 旭町待機場	0yzo214qut	3b	178
+沖縄バス 旭町整備工場	0db5f0gga4	3b	xe
+伊丹市バス 昆陽池公園前バス停	0vp0v0x04c	31	2j
+市バス 明王	0xhbu15wkg	3b	108
+神姫バス明石営業所	0vfux0w6sf	47	3c
+水上バス 明石町・聖路加ガーデン前発着場	0xkr716e4f	4t	u0
+神姫バス明石駅ターミナル	0vea30w4rk	3b	30
+神姫バス 明石駅前案内所	0vead0w4st	3b	30
+神鉄バス 星和台営業所	0vjl30weu0	3b	38
+三交バス 星見ヶ丘三丁目	0wb850znbj	3b	k
+名鉄バス 春日井営業所	0ws4q10j4w	3b	s0
+ふれあいバス春日 川合バス停	0x5ge0za0p	31	m1
+春バス 春日部市場バス停	0yaaa16chr	31	ck
+京福バス 春江病院	0yken0yrjk	31	11l
+京福バス 昭和公園口	0yq6e0ytby	31	11h
+函館バス 昭和営業所	1arn518gbj	30	4h
+立川バス 昭和記念公園砂川口	0xp0r15kv7	3g	vb
+長崎バス 時津営業所	0rjor0l230	30	18t
+西武バス 智光山公園	0y11v15k3u	3g	cx
+弘前観光バス暫定駐車場	0zi5j0zp3v	5k	zu
+立川バス 曙バスターミナル	0xngf15lo6	3b	vb
+立川バス曙営業所	0xngy15lly	5k	vb
+えこたんバス曲松コミュニティホーム	0vtf810szj	31	ru
+神姫バス 書写郵便局前停留所	0vvp70vfnp	31	2r
+高速バス 曽地バスストップ	11auz13xcm	3b	th
+遠鉄バス 月バス停	0vz4h126i4	31	1cw
+おかげバス 月夜見宮前	0v27p0zt26	31	2
+北海道中央バス 月寒営業所	1dblp19wtf	3b	6j
+阪急バス 有馬案内所	0vprc0woi0	3b	38
+阪急バス有馬温泉ターミナル	0vpro0wohy	3b	38
+京急バス 朝比奈峠バス停	0wute15zhv	31	11f
+北海道中央バス 朝里車庫・市内線	1dobv194m1	3b	5i
+西武バス 朝霞警察署前バス停	0xucc15zgl	31	cl
+小湊バス木更津車庫	0xicx170ca	3b	99
+京福バス 木村病院前	0yrbt0yrdm	31	11h
+国際興業バス 木綿沢	0y0td15des	3b	cj
+大分バス末広町バス停	0s9au0ov6d	31	dk
+国際興業バス 本太小学校入口	0y004164u8	3b	bl
+熊本都市バス本山営業所	0rewp0mx7b	47	yp
+岐阜バス 本巣消防署前	0x3c80zr6v	3b	lk
+武蔵観光バス 本庄早稲田駅北口	0yri0153zu	3b	cm
+名阪近鉄バス 本揖斐	0x6oy0zjet	3b	m1
+市バス 本星崎町	0wc5b10ako	3b	ra
+遠鉄高速バス 本田技研のりば	0vmah11zam	31	1cv
+ふれあいバス 本田町 路線1	0w97s10l68	31	sq
+岐阜バス 本町1丁目	0x2qs0zxuu	3b	lx
+くしろバス本社	1dc3v1g9ep	3b	8k
+一畑バス本社	0x5os0s0m1	30	oj
+上州観光バス 本社	0z40d14vxk	3b	16g
+京都京阪バス 本社	0vvav0xq99	3n	1c
+伊予鉄バス 本社	0tn4r0rd19	3d	qs
+伊那バス 本社	0xxmz12gym	3b	198
+全但バス本社	0x1b60vog8	47	3n
+共和観光バス 本社	0zreu134b6	3d	1at
+十勝バス 本社	1d5ek1dkmj	3b	5n
+名古屋バス 本社	0wnve108qw	4b	r8
+夢湖観光バス 本社	0ygfm163ap	2y	bv
+日本中央バス 本社	0z16g14xoi	3d	16g
+東京バス 本社	0xr9a16a4j	4b	u5
+東神観光バス 本社	0vkt011ew0	3d	sp
+沖縄バス本社	0dbd70ggeu	3b	xe
+熊本バス 本社	0rbzy0mzx5	3d	y9
+知多バス本社	0vy7210adx	31	r3
+神姫観光バス 本社	0vuk10vjbv	3d	2r
+福岡伊都バス 本社	0t1j20lwa9	3d	13l
+群馬中央バス 本社	0z2631504h	3n	16g
+阿寒バス本社	1dchw1gaga	3b	8k
+沿岸バス 本社ターミナル	1g80e1aila	30	83
+夕鉄バス本社バスターミナル	1dcwi1b33a	30	56
+東陽バス 本社事務所	0d8bj0gnx5	3b	wo
+名阪近鉄バス本社事務所観光バス営業部	0wisf106t9	3b	r7
+大分バス 本社代表	0sd3o0ovwr	3b	dk
+伊予鉄南予バス 本社/八幡浜営業所	0sugb0qngy	3b	qj
+しまバス本社前	0htpy0k960	3b	1fs
+しまバス本社前	0hyic0kcsr	3b	1fs
+加越能バス本社前	0zx3s10hv5	30	j4
+島バス本社前	0hyjr0kcnq	3b	1fs
+広島バス本社前	0uscg0qo92	31	p7
+富士急山梨バス 本社営業所	0x6wo146gz	3b	ky
+播磨乃国観光バス 本社営業所	0vuhm0v6r2	3b	2d
+新潟交通観光バス 本社営業所	12ezc14yj8	4b	ta
+日本中央バス本社営業所	0z16c14xob	3n	16g
+道北バス 本社営業所	1eza51bux8	3b	65
+美杉観光バス 本社営業部	0xynt15da7	3d	db
+中国バス 本社平成車庫	0v6mf0slt9	3b	po
+中国バス 本社・福山営業所	0v07q0snsu	3b	po
+神姫バス 本社総務部研修センター	0vrul0vkj4	3b	2r
+富士急湘南バス本社車庫	0wvqn1510h	3b	10h
+西東京バス 本社運輸部	0xjxm15gry	3b	u3
+えこたんバス本隆寺	0vt6110t3f	31	ru
+中央バス札幌ターミナル	1dfio19ryn	3b	6a
+北海道中央バス 札幌ターミナル	1dfhi19ryd	31	6a
+北海道中央バス 札幌北営業所	1djus19qxs	3b	6f
+沿岸バス 札幌営業所	1d7vp1a1f2	3b	4n
+北海道中央バス 札幌整備工場	1ds9419qld	3b	7n
+中央バス札幌整備工場前	1ds6519qnn	31	7n
+北海道中央バス 札幌東営業所	1dh3019vh2	3d	6f
+道南バス札幌駅前案内所	1dfxn19rkx	3b	6a
+西鉄バス 朽網行きシャトルバス停	0tnu80nn6f	31	13o
+阪急バス杉生バス停	0w3w80wuoq	31	34
+京浜急行バス 杉田営業所	0wyyz162fd	3b	10x
+横浜京急バス 杉田営業所	0wyyj162fg	3b	10x
+金沢ふらっとバス(材木ルート) 北國銀行本店前	0zipg0zp5i	3b	zu
+新潟交通観光バス 村上営業所	131v715q73	4b	tg
+立川バス 村山ハイツ 停留所	0xqft15j4e	31	ux
+全但バス 村岡営業所	0x5pq0vaet	3b	3o
+墨田区内循環バス 東あずま駅	0xny916i61	3b	ub
+名鉄バス 東一宮バス停	0wso8100jh	31	r0
+国際興業バス 東一番街	0y70d165mw	3b	bo
+JRバス 東中の島	0zgre16vbm	3b	vt
+国際興業バス 東中学校入口	0xrru1647a	3b	vc
+東交バス ・東交トラベル	0us5w0u5a3	3d	1dt
+はとバス東京営業所	0xlst16d4v	57	u6
+夢湖観光バス 東京営業所	0xtkq16itf	2y	vj
+日本中央バス 東京営業所	0xuqq166s3	3b	uv
+昌栄バス東京営業所	0xuch16k65	3b	vf
+東北急行バス東京営業所	0xix716fue	3b	v0
+羽田京急バス東京営業所	0xbyb16bl8	3d	ue
+高速バス東京・新宿線乗り場	0w54o16kl0	31	ai
+都営バス 東京海洋大学本部前	0xhxx16bt1	3b	v3
+都営バス 東京税関大井出張所前	0xfai16d4j	3b	u8
+東都観光バス東京首都営業所	0xun4165yx	3b	uv
+京成バス 東京駅 1番のりば・マイタウンライナー 東京八重洲	0xlvr16dfv	3b	u0
+はとバス 東京駅丸の内南口のりば	0xlro16d32	3b	u6
+大阪バス 東京駅八重洲口 のりば	0xlx816dez	3b	u0
+東北急行バス 東京駅八重洲通り停留所	0xlud16djc	31	u0
+市営バス東仙台営業所前	136px18uk4	31	h4
+JRバス東北	1684g19485	4b	ny
+JRバス東北	16aqd174av	3b	164
+JRバス東北 仙台支店	134va18srk	3b	h4
+Jrバス 東北 仙台駅東口バス案内所	134yp18rdj	3b	h4
+Jrバス東北大湊営業所	19mdo19dvt	3b	1b8
+Jrバス東北 大釜車庫	1684h19484	3b	ny
+JRバス東北子ノ口駅	17w5q18vsk	3b	1bk
+Jrバス東北 盛岡支店	168gc19any	3b	o0
+JRバス東北 盛岡支社	168fg19ao3	3d	o0
+JRバス東北福島支店	121nt17umr	3b	15b
+JRバス東北 青森支店	18mvf18frq	3b	1c5
+阪急バス東和苑バス停	0vzhc0xo02	31	1s
+京福バス 東善寺	0yr140yrbx	31	11h
+中央バス東営業所	1dh3n19vjg	3b	6f
+都営バス 東大島駅(小松川口)	0xmlo16jk4	3b	uz
+京福バス 東尋坊	0ysr10ykkj	31	11l
+都営バス 東小松川一丁目バス停	0xn9b16l0m	31	uz
+南海バス東山営業所	0v4hx0x8oq	47	e3
+東急バス 東山田営業所	0xcp6160rq	30	10w
+名鉄バス 東岡崎出札所	0w1q310smz	3b	rr
+都営バス・東急バス折り返し場	0xkl316517	5k	tz
+日光市営バス 東武日光駅	0zw8t161vg	3b	vw
+京王バス東永福町営業所	0xlmc163lx	3b	ur
+観光バス 東洋交通	13g8i18s28	3d	hk
+近江鉄道バス 東洋電機製造前(滋賀竜王工業団地)	0w8pw0yjid	3b	xo
+広島バス 東浄車庫	0uxkq0qs9t	3b	pd
+都営バス 東浅草一丁目	0xp3b16fqm	3b	u7
+道南バス東町ターミナル	1bw3m192o9	30	5e
+京王バス東 調布営業所	0xj8s15wpw	3b	vh
+西肥バス 東部営業所	0s3kl0l1lh	3b	18j
+青森市営バス 東部営業所	18oiw18mdt	3b	1c5
+名鉄バス東部 蒲郡営業所	0vrdy10vhs	3b	sh
+長崎バス 東長崎営業所	0re9y0lbhh	3b	190
+都営バス東陽操車所	0xl2x16gx8	3d	v0
+神姫バス 東雲町停留所	0vsjb0vgj1	31	2r
+京成バス東雲車庫	0xj2w16fuj	3b	v0
+京王バス 東電学園	0xjof15nbt	3b	up
+岐阜バス 東鶉	0wzck0zvs9	3b	lx
+日田バス 杷木営業区	0sn9v0n69z	3b	12y
+函館バス松前出張所	19xa0171bj	31	6m
+近鉄バス 松原営業所	0v8lk0xcnv	47	fa
+西鉄バス 松尾	0swzh0mbt6	31	13t
+伊予鉄バス 松山室町営業所	0tn5z0rczo	3b	qs
+伊予鉄バス 松山斎院営業所	0tn300rake	47	qs
+塩釜観光バス 松島営業所	13g851932z	3d	hi
+産交バス松島観光案内所	0qtt00mcnv	3b	y0
+東海バス 松崎営業所	0vmpa148zp	3d	1cr
+伊那バス 松川営業所	0xfz812d38	3b	1aa
+松戸新京成バス 松戸営業所	0xt8516qxt	3b	9v
+京成バス松戸営業所バス停	0xuda16nei	31	9v
+九州産交バス 松橋営業所	0r48s0mvvf	47	ye
+岡電バス 松浜町	0vbhh0tvkd	3b	mw
+名阪近鉄バス松阪営業所	0v9vu0zem9	3b	j
+読売観光バス板橋営業所	0xu3b166z0	3b	uv
+国際興業バス 板橋有徳高校入口 バス停	0xsvl164xt	31	uv
+近鉄バス枚岡営業所	0vgng0xiy3	47	f9
+京阪バス 枚方ハイツ	0vttl0xnj2	3b	fb
+京阪バス 枚方市駅南口バス乗り場	0vr6h0xjii	3b	fb
+京阪バス 枚方市駅案内所	0vr9t0xjhl	3b	fb
+宗谷バス 枝幸営業所	1hgeq1cdmw	3b	6n
+阪急バス柱本営業所	0vpnd0xg24	2a	fv
+余呉バス柳ヶ瀬バス停	0xef10yp55	31	xx
+都営バス 柳島	0xnz516hba	3b	v0
+関東バス 柳沢駅	0xpmh15wpe	3b	vg
+立川バス 柴崎町六丁目停留所	0xmj915lld	31	vb
+岐阜バス 柿ヶ瀬営業所(南柿ヶ瀬バス停)	0x3uo0zuvb	3b	lx
+コーちゃんバス栄宿西	0vhvm11ht8	31	1cz
+琴参バス - 株坂出営業所	0up2d0tpph	3b	1dk
+さんバス根蔵	0xffw17plk	31	9l
+町有バス格納庫1	1b38217634	47	6x
+町有バス格納庫2	1b38k1763t	47	6x
+阪急バス桃山台案内所	0vpec0x7q1	4b	e0
+箱根登山バス 桃源台案内所	0wnxu14pme	3b	119
+山口宇部空港バス案内	0tv2r0o609	3d	je
+山交バス案内センター	133xv17ksn	3b	k1
+バス案内・待合所	1ao1e18fd6	3b	4h
+バス案内所	0u7iq0ofb6	30	jf
+バス案内所	0vnnd12m0c	4b	1cp
+バス案内所	0w2nt0xo6z	4a	15
+バス案内所	0xe8215iqd	4b	114
+バス案内所	11aip17p5d	4a	15f
+バス案内所	1cq6k1avew	4b	4x
+十和田観光電鉄バス案内所	186ju19gw1	3b	1bk
+南海バス案内所	0v8lb0x6so	4a	e6
+奈良交通定期観光バス案内所	0vh2a0xx9x	3d	gb
+小田急高速バス案内所	0xmsb167y6	3b	um
+市営バス案内所	0vtws0xh2p	4a	fv
+秋田駅東口バス案内所	169d3175al	3b	164
+空港バス案内所	0vp8f0x3jl	3b	fq
+葛西駅前都営バス案内所	0xkln16ldo	4a	uz
+西武バス案内所	0xu4w15qo1	4a	ch
+阪急バス案内所	0vqpo0x7n8	3b	fq
+防長バス案内所	0u7iv0of9o	3b	jf
+バス案内所 乗車券発売所	0ui4x0wk5i	3b	au
+バス案内 関鉄・茨交	0z39417vvt	4a	17y
+岐阜バス 桐ヶ丘	0x4zt105j3	3b	lx
+えこたんバス桐山老人憩の家	0vtbo10rcu	31	ru
+おりひめバス 桐生駅北口バス停	0z6db15fqt	31	16u
+大分バス 桑原上 バス停	0sbfp0osau	31	dk
+京福バス 桜ヶ丘	0yrsi0ymmg	31	11l
+武蔵観光バス 桜ヶ丘小学校前	0yowi15bjd	43	cu
+南砺市営バス 桜ヶ池クアガーデンバス停	0zd5j105u7	31	iu
+長崎バス桜の里ターミナル	0rhmr0kxa2	3b	190
+阪急バス 桜停留所	0vrwq0x59d	31	fl
+京急バス 桜新道	0xf1r16alm	3b	u8
+阪急バス 梅田バス停	0vim90x7rm	31	ee
+近鉄バス 梅田バス停 / 三重交通 大阪駅前(東梅田駅)バス停	0viek0x7ys	31	ee
+琴参バス 森俊のりば	0uhuz0tone	31	1dh
+伊予鉄バス 森松営業所	0tk2o0rest	30	qs
+京福バス 森田栄町	0yiwv0yrw4	31	11r
+京福バス 森田駅	0yizs0yrsm	31	11r
+西東京バス 楢原営業所	0xm1415djx	47	u3
+阪急バス 業平橋バス停	0vkn20wsra	31	3i
+京福バス 楽円	0yq3s0ynde	31	11l
+群馬バス 榛名営業所	0z49114gto	3b	178
+群馬バス榛名営業所	0z46c14hc7	3b	178
+阿寒バス 標津営業所	1epte1hv2p	30	6s
+京都市営バス横大路営業所	0vzny0xqsw	4b	13
+京都市バス横大路車庫	0vzoa0xqtn	47	13
+相鉄バス 横浜営業所	0x6io1605a	3b	10j
+臨港バス・横浜市営バス 鶴見区総合庁舎入口停留所	0x8mz166vm	31	10z
+京浜急行バス 横浜駅東口案内所	0x5as1629c	3b	10v
+えこたんバス横落児童館	0vv1q10t6z	31	ru
+えこたんバス横落郷前	0vuw010t0y	31	ru
+諏訪バス 横谷峡入口	0ydc6135to	3b	1am
+徳島バス橘営業所	0tqs20ve9x	47	qb
+市バス 檀渓通三丁目	0wgin10bj9	3b	re
+阪神バス武庫営業所	0vn5k0wyiy	47	2v
+高速バス武蔵ヶ丘バス停	0rjht0n2ph	31	yq
+小田急バス武蔵境ビル1	0xngk15w0m	2n	uy
+小田急バス武蔵境ビル2	0xngy15w0c	2n	uy
+小田急バス 武蔵境営業所	0xn2215vuy	3b	ty
+関東バス 武蔵野八幡宮	0xnzo15yo3	3b	uy
+関東バス武蔵野営業所	0xogg15xji	47	uy
+関東バス 武蔵野大学	0xop415wep	3b	vg
+昭和バス武雄駐車地	0s9tl0lgi0	47	26
+大阪市営バス 毛馬町二丁目	0vjvi0x9w7	3b	ew
+岐阜バス 気象台前	0x09y0zxoh	3b	lx
+園内無料バス(水のエリア)	0wirq10lzw	31	sr
+京福バス 水仙ランド入口停留所	0y9c90y7h7	31	11r
+産交バス 水俣営業所(水俣産交)	0q5840m95a	3b	yl
+滋賀バス 水口営業所	0w3g80ynwa	47	xq
+関鉄観光バス水戸営業センター	0z06o17v27	3b	17y
+名鉄バス 水法バス停	0wsb1102uh	31	r0
+東急バス 水神前停留所	0x9ah15ymj	31	10w
+国際興業バス 氷川前	0xygv15zp7	3b	cf
+西東京バス氷川車庫	0xvtt14xhd	5k	uf
+加越能バス 氷見中央 バス停	104uo10eoa	31	iz
+加越能バス氷見営業所	104rn10due	3b	iz
+加越能バス 氷見市民病院バス停	104kk10dan	31	iz
+道北バス 永山出張所	1f2a21c4rc	3b	65
+大阪市営バス 永楽橋筋	0vezm0x5zp	3b	eg
+高速バス永楽町	0w7co13lf1	31	1da
+阪急バス 永楽荘四丁目バス停	0vrde0x5w4	31	fq
+近江鉄道バス 永源寺車庫	0wbi40yz7p	3b	xm
+京王バス 永福町営業所世田谷車庫	0xl8m161v9	3b	tz
+えこたんバス永野南部コミュニティホーム	0vwdd10qt8	31	sj
+えこたんバス永野老人憩の家	0vwqs10qu6	31	rr
+市バス 汁谷東転回場	0wjnl10dqg	3b	r9
+立川バス 江の島住宅停留所	0xoi215mrr	31	vb
+京急バス・江ノ電バス 下馬四ツ角	0wts215wh7	3b	11f
+北海道中央バス 江別営業所	1disd1a5hr	3d	6w
+名鉄バス 江南団地	0wwoc104la	3b	s6
+全但バス江原	0x5m60vo5z	3d	3l
+阪急バス 江坂駅前バス停	0vmv80x7pz	31	e0
+函館バス江差営業所	1ata41751g	3b	6x
+京成バス 江戸川営業所	0xnch16opg	3b	uz
+東京都交通局都営バス江戸川自動車営業所	0xky816kyo	3b	uz
+都バス 江戸川自動車営業所・臨海支所	0xjc916kdl	3b	uz
+都営バス 江戸川高校前	0xo7916knq	3b	uz
+東京都交通局都営バス江東自動車営業所	0xn4816h4c	3b	ub
+西鉄バス 池の下	0syzj0mdxf	31	12x
+東急バス 池上営業所	0xdwx1697h	2n	ue
+高速バス 池武当バス停	0dlz80gq3z	31	x3
+湖国バス 池洲町	0wq9v0ytrx	3b	xj
+国際興業バス池袋営業所	0xpu0167vt	5k	vi
+東京バス 沖縄営業所	0d7pb0gflx	3d	xd
+南海バス河内長野	0uyqo0xcj9	3b	fe
+高速バス 河原インターバス停	0wzsu0ug3x	31	1f8
+ふれあいバス河原町	0v2xu0wzjd	31	fi
+市バス河原町丸太町	0w6sf0xsrc	3b	10
+東海バス河津駅前案内所	0vm0414pqz	3b	1ct
+西東京バス 河辺駅北口バス乗り場	0xty915c29	3b	vl
+京福バス 河間	0yql70yot6	31	11h
+朝日バス 沼 バス停	0ye4u16avq	31	ce
+岩手県北バス 沼宮内営業所	16tyy19hzp	3b	nt
+沼津登山東海バス 沼津事業所	0wb2g14iz8	3b	1cu
+東海バス 沼津駅8番バス停	0wda914f8w	31	1cu
+伊豆箱根バス 泉入口 停留所	0wgdh14wrs	31	113
+南海バス 泉北営業所	0v20s0x7n3	47	e5
+京福バス 泉田	0yhun0yvlk	31	11r
+武蔵観光バス 法務局前	0yoru15bst	3b	cu
+東陽バス 泡瀬営業所	0dl1w0gt4l	3b	wb
+東急バス 洗足駅	0xghr167mz	3b	v7
+京阪バス 洛南営業所	0w2u90xrsp	3b	13
+道南バス 洞爺営業所	1ccyv18mg8	47	71
+名鉄バス 津島営業所	0whqq0zz41	3n	s7
+名鉄バス 津島営業所 (大坪停留所)	0whqq0zz0f	3b	s7
+ふれあいバス津島駅	0wj400zuxz	31	s7
+名鉄バス津島駅1	0wj3c0zuy2	31	s7
+名鉄バス津島駅2	0wj3y0zuxz	31	s7
+新潟交通観光バス 津川営業所	11vfx15q4l	30	tt
+習志野新京成バス 津田沼グリーンハイツ休憩所	0xnjf16ya2	4b	a6
+岡電バス津高営業所	0vhq30tsn0	3b	mv
+京成バス 流山市役所	0xzg016nxh	4c	9z
+市営バス 浅間町営業所	0x4v91610i	3b	10v
+かこバス浜の宮駅バス停	0vle00vsku	31	2l
+くしろバス 浜中出張所	1dgms1hve0	3b	73
+京福バス 浜地	0ytno0ymzr	31	11l
+川崎鶴見臨港バス 浜川崎営業所	0x8vo1696z	3b	10a
+京浜急行バス 浜川崎車庫	0x8v716988	47	10a
+東神観光バス浜松営業所	0vi7h11je7	3b	1cz
+鹿児島市営バス 浜町営業所	0ovfs0mncu	3b	1gd
+江戸バス 浜町敬老館 (北循環19)	0xm9x16f4e	51	u0
+江戸バス 浜町駅(明治座前) (北循環17)	0xmgj16erg	3b	u0
+都営バス浜離宮前	0xkq016cxz	3b	v3
+水上バス 浜離宮発着場	0xkc516d91	4t	u0
+小千谷観光バス 浦佐営業所	10spl14k6m	3b	t3
+国際興業バス 浦和パークハイツ	0y0oh165sl	3b	bm
+国際興業バス 浦和美園駅西口	0y2cv16a5a	3b	bm
+おさんぽバス 浦安駅	0xko816mx1	3b	a0
+道南バス浦河営業所	1bhx21cufp	3b	76
+高速バス海老名 バス停	0x42b15k8n	31	111
+えこたんバス海谷公民館	0vs2k10u6r	31	sh
+えこたんバス海谷西長田(三輪橋北)	0vsb110twm	31	ru
+えこたんバス消防署	0vvgv10s9a	31	ru
+名阪近鉄バス 消防赤坂分署	0wz720ziup	3b	lr
+阪急バス 涼風町バス停	0viwb0wtob	31	3i
+東急バス 淡島営業所	0xjuh165xe	2n	tz
+小田急バス 深大寺入口	0xkz915w1l	3b	vh
+都営バス 深川一丁目	0xlhp16fjq	3b	v0
+都営バス 深川車庫	0xj7r16fto	3b	v0
+都営バス 深川車庫	0xkum16h38	3b	v0
+東急バス深沢1丁目	0xh6m16550	3b	tz
+東急バス 深沢不動前	0xhcp164gx	3b	tz
+東急バス 深沢坂上バス停	0xh4t164dk	31	tz
+えこたんバス深溝小学校南(秋葉神社前)	0vsil10t7h	31	ru
+えこたんバス深溝西池田	0vsyo10t35	31	ru
+阪急バス清和台営業所	0vw7s0wyyq	47	2w
+えこたんバス清幸園	0vrka10u8w	31	sh
+西武バス 清瀬駅折返場	0xswx15u9k	3b	v1
+阪急バス 清荒神清澄寺 バス停	0vrhp0wwk8	31	2t
+都営バス 渋谷自動車営業所新宿支所	0xm8b1671p	3b	um
+京福バス 渡新田	0yirm0yw3q	31	11r
+神姫バス 渡瀬車庫	0vw7l0wcvv	47	2e
+京福バス 温泉街入口	0ys8f0ypj2	31	11h
+市営バス港北営業所	0x94316260	3b	10p
+都営バス 港南大橋下	0xi8g16cck	3b	v3
+神奈中バス 湘南高校前	0wvz615qh1	3b	11d
+東海バス 湯ヶ野停留所	0vo4v14mgs	31	1ct
+中鉄美作バス 湯原営業所	0wkuu0tfln	30	n5
+箱根登山観光バス 湯本営業所	0wndq14y1t	2v	119
+全但バス 湯村温泉営業所	0xcau0v223	30	2z
+広電バス湯来車庫	0v0sw0q8e3	47	p8
+南越後観光バス 湯沢車庫	10b0f14brt	2a	tj
+箱根登山バス 湯河原営業所	0wgng14xwp	3b	113
+箱根登山バス 湯河原営業所	0wgrc14yad	3b	113
+伊豆箱根バス湯河原駅前案内所	0wgnb14xw7	2v	113
+長電バス 湯田中営業所	0zvtq13gvj	3b	19y
+市バス溝口乗車券販売所	0xfmm1619x	4a	10c
+帝産観光バス滋賀	0w5pu0y9vk	3b	xt
+北紋バス 滝上営業所	1fuzm1dfiw	3b	7c
+西武バス 滝山営業所	0xr8a15skw	3b	us
+北海道中央バス 滝川営業所	1eh5w1ayup	3b	7d
+横浜市営バス滝頭営業所	0x1sn162b6	3b	10s
+関東鉄道バス 潮来営業所	0y78n185lq	3b	180
+宗谷バス 潮見5丁目バス待合所	1ifi51aiyd	3b	7t
+宗谷バス潮見待合所	1ifi91aiyr	4b	7t
+名鉄観光バス 瀬戸支店	0wlbg10k1j	3b	s9
+東急バス瀬田営業所	0xh2k1634m	47	tz
+京浜急行バス 焼木坂バス停留所	0wn3b166nz	31	110
+熊本バス 熊本中央営業所	0rbzn0mzyg	3b	y9
+九州産交バス熊本営業所(西部車庫)	0rdx20mv51	47	yt
+広島電鉄バス 熊野営業所	0uptl0qxhm	47	pm
+広島電鉄バス 熊野萩原車庫	0uqk70qz78	47	pm
+西鉄バス 片江営業所	0t15e0m8ni	3b	139
+ちゅうバス 片町文化センター	0xl5215qig	3b	uj
+よしいバス 牛伏車庫	0yskq14oxn	3b	178
+広電バス 牛田東二丁目	0uvy80qr12	3b	pd
+小田急バス 狛江営業所	0xj0m15xsx	3b	v4
+西武バス狭山営業所	0y0yv15kdo	47	cx
+西武観光バス狭山営業所	0xzy515nhr	3n	cx
+阪急バス 猪名川営業所	0vy150wxvz	47	34
+名古屋市営バス猪高営業所	0wj7010eia	3n	rb
+神姫バス 猫尾教習所	0vvmq0vpso	3b	2r
+市バス 猫洞通	0widt10dwv	3b	r9
+九州産交バス玉名営業所	0rqls0mip1	3b	yu
+産交バス玉名営業所	0rqlz0mior	3d	yu
+一畑バス 玉造案内所	0x1d60rvuo	30	oj
+両備バス 玉野営業所	0v2o30twjp	3b	n4
+京成バス 王子マテリア裏門	0xn5716obv	3b	uz
+日田バス玖珠営業区	0si4z0nx0e	3b	dr
+ジェイ・アール北海道バス 琴似営業所	1dfxa19ocr	3b	6i
+九州産交バス琴平車庫	0rewf0mya9	47	yp
+伊丹市バス 瑞ヶ池	0vpsw0x0ii	3b	2j
+京福バス 瓜生	0yovw0yvou	31	11h
+西鉄バス甘木自動車営業所	0srja0musy	3b	12y
+三重交通バス 生桑車庫	0w3p00zkug	3d	6
+めぐりんバス 生涯学習センター北バス停	0xovt16ey8	31	u7
+バス用	0uynd0um8e	5k	1dn
+バス用	0w6fu0xtpt	5k	18
+バス用	0w6l60xuo5	5k	18
+バス用	10j5r16yt1	5k	w7
+東急バス 用賀一丁目	0xhld163bd	3b	tz
+秋篠寺観光バス用駐車場	0vid80xtgd	5k	gb
+京阪バス 田ノ口 バス停	0vrwb0xlkk	31	fb
+帝産バス田上車庫	0w1oi0y6zm	47	xh
+京都市バス 田中大久保町	0w8bv0xtqz	3b	18
+東神観光バス 田原営業所	0vfpe10uwg	3b	sb
+東急バス 田園調布駅	0xfna165kn	3b	tz
+市バス 田尻町	0xcpe165vd	3b	107
+国際興業バス 田島	0xywb162s3	3b	bk
+会津バス田島営業所	10ubz16cks	4b	149
+神奈中バス田村車庫	0wvpx15du8	3b	10e
+国際興業バス 田柄中学校	0xs1o163k3	3a	vc
+西武バス 田無駅案内所	0xpjo15vq8	3b	vg
+ちいバス田町駅東口	0xj4o16btf	3b	v3
+熊本バス甲佐営業所	0r4af0n612	47	yy
+中国バス 甲奴車庫	0vij70s1cl	3b	ox
+中国バス甲山営業所	0v9f60rzj4	3b	oy
+京阪バス 男山営業所	0vvj90xn61	3b	1c
+えこたんバス町民会館北	0vvqi10tmg	31	ru
+えこたんバス町民会館南	0vvgd10tew	31	ru
+えこたんバス町民会館・図書館	0vvjh10tmi	31	ru
+箱根登山バス 町田	0wprn152t0	3b	105
+小田急バス町田ビル	0xbfe15odd	4b	v6
+小田急バス町田営業所	0xenk15o0h	3b	v6
+西東京バス 留浦バス停	0xtfu14paz	31	uf
+路線バス留置場	0w1pm0yme5	5k	xq
+沿岸バス 留萌営業所	1fbhb1adwk	3b	7h
+沿岸バス留萌駅前バスターミナル	1fbcy1aelx	30	7h
+長崎バス 畝刈	0rhpj0kyz7	3b	190
+京王バス発売所	0xnub165fw	4a	u1
+中町大型バス発着場	0x3jf15iga	5k	100
+二十四軒バス発着場	1dg4w19omg	3b	6i
+北側バス発着場	0zhsi16nhk	3b	vt
+水上バス発着場	0xkc816d8q	4b	u0
+花見山臨時バス発着場	122v117x7v	31	15b
+壱岐交通新道バス発着所	0tgtm0ks1t	3b	18l
+西九州大学送迎バス 発着所	0sjhn0m8gw	31	2a
+京阪バス発祥の地	0w08m0xsfu	3m	13
+地獄めぐり遊覧バス発祥の地	0sgg90onv4	57	di
+省営バス発祥の地	0wmtp10ni3	57	s9
+関東 省営バス発祥の地	0w55616kks	57	ai
+京阪バス発祥之地	0w08m0xsfm	57	13
+道南バス登別温泉ターミナル	1c7fz19bf1	3b	7i
+小田急バス 登戸営業所	0xhs515xk5	3b	108
+小湊鉄道バス 白子車庫	0x3rx17pzg	3b	a2
+仙台市営バス 白沢出張所	1364s18eb9	30	h7
+市営バス 白沢車庫前	1365118eco	31	h7
+市営バス白沢車庫前 バス停	1364l18ecx	31	h7
+明光バス白浜営業所	0tbfz0wxza	3b	b9
+明光バス 白浜駅前案内所	0tb7e0wz9x	3b	b9
+北海道中央バス 白石営業所	1dg2b19yau	3b	6h
+コーちゃんバス白須賀小学校前	0vh0511iwf	31	1cz
+コーちゃんバス白須賀幼稚園前	0vh9y11ij0	31	1cz
+コーちゃんバス白須賀東町	0vh9d11ip3	31	1cz
+神姫バス 白鷺橋停留所	0vsmb0vh7w	31	2r
+両備バス 益野停留所	0vf1o0u0jd	31	mx
+岩手県北バス盛岡南営業所	164sa19blz	3b	o0
+岩手県北バス 盛岡営業所	16bej19aay	5k	o0
+JRバス盛岡営業所久慈出張所	179uy1amjz	3d	ni
+東急バス目黒営業所	0xhv0167mj	47	v7
+東急バス目黒営業所	0xhvr167ok	47	v7
+東急バス目黒営業所 車庫裏	0xhv6167pt	2n	v7
+京阪バス 直Q京都京阪交野市駅バス停	0vozi0xlhs	31	dx
+東都観光バス相模営業所	0x7zs15n6a	3b	10f
+静鉄バス相良営業所	0vgwv12zyh	3b	1d2
+相鉄バス 相鉄お客様センター	0x5dz161hx	3b	10v
+国際興業バス 県庁前	0xzi516468	3b	bl
+京福バス 県民せいきょう	0yhdv0yti3	31	11r
+えこたんバス県道坂崎	0vxia10su3	31	ru
+えこたんバス県道坂崎南	0vxbj10sr7	31	ru
+えこたんバス県道岩堀	0vv9w10snq	31	ru
+北海道中央バス 真栄営業所	1doi8190xe	3b	5i
+県営バス 矢上営業所	0rd430lbk7	3b	190
+京福バス 矢地	0yq1k0yu3h	31	11h
+北振バス矢掛バスセンター(旧井笠鉄道矢掛駅)	0vcan0t40h	30	n6
+名鉄バス知立営業所	0w5uk10i4z	3b	sd
+JRバス石ヶ戸	180xt18yqf	31	1bk
+京福バス 石丸神社前	0ype90ynfc	31	11l
+滋賀中央観光バス 石山事務所	0w3sx0y2u7	3d	xh
+那覇バス石嶺営業所	0dcj20gkim	4b	xe
+北鉄バス 石引町バス停	0zhlu0zq2y	31	zu
+阪急バス 石橋営業所	0vquq0x3p4	3b	fd
+青森市営バス 石江停留所	18mxw18cwe	31	1c5
+御坊南海バス石油事業部	0ui530wi0d	2e	au
+北海道中央バス 石狩営業所	1dnm619q5z	3b	7n
+えこたんバス石荒団地	0vusn10rnt	31	ru
+朝日バス 砂原	0y3yv16cxi	3b	d9
+京福バス 砂子坂	0ylpr0ym4m	31	11r
+北海道中央バス砂川ターミナル	1ecsz1aybh	3b	7o
+東急バス 砧本村バス停	0xh5f1611c	2n	tz
+加越能バス 砺波営業所	0zojo10cn9	3b	j1
+東交観光バス 碑文谷四丁目車庫	0xhex166vm	5k	v7
+宗谷バス 礼文営業所	1i7xv193ty	3d	7p
+神姫バス 社出張所	0vyxm0w2mi	47	2m
+神姫バス社営業所	0vz0d0w2je	3b	2m
+堀川バス 祇園堂	0sdh30mtct	3b	125
+東急バス 祖師ヶ谷大蔵駅 1番乗り場	0xj021612u	3b	tz
+長崎バス神ノ島営業所	0r9s20l2i6	3b	190
+中央バス 神威岬	1dzz117mtc	3b	7u
+濃飛バス 神岡営業所	0z0k9112iu	3b	mj
+阪神バス 神戸三宮高速バスのりば・空港リムジンバスおりば	0vhrq0wkib	3b	36
+日本交通観光バス神戸営業所	0vfec0wmpx	3d	36
+神姫バス 神戸営業所	0vgqs0wmg3	3b	36
+阪神バス 神戸営業所	0vh950wkq2	47	36
+川崎鶴見臨港バス神明町営業所	0xaz916734	3b	10b
+名鉄バス 神領駅北口	0wp9b10ggp	3b	s0
+京福バス 福井トヨペット前(二の宮郵便局前)	0yhba0ys24	31	11r
+京福バス 福井新聞社前	0yi110ytxp	3b	11r
+京福バス 福井駅(降車専用)	0yfg70yrte	31	11r
+横浜市営バス福寿荘前バス停	0x6jk15ws5	31	10m
+中国バス 福山駅前	0v5my0t7at	3b	n2
+鹿児島空港連絡バス・福岡・宮崎・熊本方面	0otrt0mlm8	31	1gd
+西鉄観光バス 福岡支社	0t5g00m9is	3b	136
+高速バス福岡空港行荒尾駅前	0runy0md33	31	z4
+阪神バス 福島駅前(ホテル阪神) 空港リムジンバス乗り場	0vi0p0x70z	3b	es
+大阪市営バス 福崎二丁目	0veol0x4k5	3b	eq
+神姫バス 福有橋 バス停	0vpyi0w3xo	31	2e
+東都観光バス 福生営業所	0xqx515g1j	3b	v9
+立川バス福生営業所	0xqdl15fmo	3b	v9
+立川バス 福生駅東口バスターミナル	0xqpa15fi0	3b	v9
+西東京バス 福生駅西口停留所	0xqnr15fc1	31	v9
+長崎バス福田車庫	0rb910l17j	3b	190
+京阪バス 福禄谷バス停	0vu4y0xnko	31	1c
+第一観光バス 秋田営業所	167q9173oh	3d	164
+名鉄バス 秋竹	0win3100ls	3b	qy
+飛島バス 稲永駅	0wchm1057o	31	rg
+東武バス 稲荷三丁目	0xxe216hql	3b	d4
+山猫電鉄バス 稲荷前	0xohl16dyy	57	u7
+阪神バス 稲葉荘一丁目	0vkmo0wz7l	3b	2v
+市バス 稲西営業所	0wi441033v	3b	r7
+京福バス 稲越	0ypud0ysg5	31	11h
+伊丹市バス 稲野町8丁目	0vnas0x110	3b	2j
+かわせみバス 穂富	0swjj0m9yj	31	13t
+神奈中バス 穴口橋	0x4wz15gup	3b	100
+市民バス 空海号 与北小学校前	0uiae0tlet	31	1di
+市民バス 空海号 鴨居神社前	0ui560tmai	31	1di
+那覇バス 空港事務所	0davk0gec2	3b	xe
+京阪バス 立命館大学(岩倉公園前)停留所	0vqrn0xcwk	31	fo
+称名滝バス 立山駅前(称名滝ゆき)バス停	0zjjz11e33	31	j2
+立川バス 立川中央病院停留所	0xn6i15ll4	31	vb
+西武バス立川営業所	0xo0515mmw	31	vb
+立川バス 立川警察署 停留所	0xnqu15lfl	31	vb
+立川バス 立川駅北口13番のりば	0xnb415lxn	3b	vb
+立川バス 立飛東門 停留所	0xon815mcy	31	vb
+東武バス 龍光寺前バス停	0xwyv16s3u	31	9w
+岐阜バス 竜田町	0x1lk0zxru	3b	lx
+神姫バス 龍野バス停	0vv7s0v6lv	30	2d
+神姫バス 龍野出張所案内所定期券売場	0vv7y0v6m7	3b	2d
+神姫観光バス 龍野営業所	0vvrb0v6ep	3d	2d
+西鉄バス 竹下自動車営業所	0t2qt0md8e	3b	138
+芸陽バス竹原営業所	0uqfw0ro5w	3b	pp
+大野竹田バス 竹田営業所	0rrzo0oe90	3b	dt
+コーちゃんバス笠子北	0vjf511i0n	31	1cz
+東急バス 第一三共前	0xgzm16at7	3b	u8
+広島バス 第一病院前 バス停	0ux140qs00	31	pd
+京王バス 第二小学校バス停	0xlgy15rju	31	uj
+高速バス第四無料駐車場	10kpk18ote	5k	13y
+西鉄バス 笹原駅入口	0t1n60mdt5	3b	137
+京福バス 笹和田	0ylxz0yu8c	31	11l
+東急バス 等々力操車所(等々力駅付近)	0xggz163sq	2n	tz
+関鉄バス 筑波大学病院入口	0yhr017380	3b	17b
+関東鉄道バス 筑波山神社入口	0yqxd172nj	3b	17b
+西鉄バス筑豊	0t8tn0mwe2	3b	13w
+西鉄バス筑豊 大隈支社	0t14i0n16m	3b	12f
+西鉄バス筑豊直方支社	0th1a0n0lj	3b	135
+伊那バス 箕輪営業所	0y3gm12jrj	3b	1al
+群馬バス 箕郷営業所	0z52914n34	31	178
+群馬バス 箕郷車庫	0z3aj14mv5	47	178
+阪急バス 箕面森町出張所	0vx5n0x4ky	3b	fl
+阪急バス 箕面森町営業所 箕面森町出張所・阪急田園バス箕面森町出張所	0vx6f0x4kq	47	fl
+町営バス管理事務所	0wbap11xjo	4b	s1
+徳島市バス管理庁舎	0u4yd0v81p	3d	pz
+昭和バス管理本部経理	0stpo0ldog	3b	1y
+伊豆箱根バス 箱根園 バスターミナル	0wltj14qty	3b	119
+京福バス 米ヶ脇	0yrvw0ykzo	31	11l
+秋北バス 米内沢営業所	174ej17o8g	3b	15t
+山交バス 米沢営業所	12dwd174rm	30	ke
+山交バス米沢営業所修理工場	12dyf174qp	3b	ke
+名鉄バス(米野木駅ゆき)	0wh8h10mz2	31	rz
+那覇バス 糸満営業所	0d44l0gfq0	30	xa
+えこたんバス給食センター南	0vvmx10sf6	31	ru
+長崎バス 継石バス停	0rhaz0l3ws	31	18t
+東京バス綜合センター	0xza4162is	4a	bk
+京都京阪バス 維中前バス停	0vu7m0y07z	31	1k
+相鉄バス綾瀬営業所	0x41r15m1g	3b	11a
+旭川電気軌道 バス総合	1exju1bxb1	3b	65
+旭川電気軌道 バス総合	1expe1bx9i	3b	65
+高速バス 総合センターらぽーる	0zd1317tht	3b	18b
+群馬バス 総合バスセンター	0z52d14n1w	5k	178
+名鉄バス 総合大雄会病院前バス停	0wsxr100s5	31	r0

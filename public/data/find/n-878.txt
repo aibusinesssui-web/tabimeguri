@@ -1,0 +1,2599 @@
+旭川電気軌道 バス総合案内所	1exjs1bxb1	3b	65
+大分バス総合案内所路線バス案内係	0sdcc0ovp4	3b	dk
+西武バス 総合荻窪病院前	0xop31610v	3b	ur
+東急バス 緑ヶ丘駅	0xg7w166fe	3b	v7
+神姫バス 緑ヶ丘駅 バス停	0vnaj0w7f4	31	2e
+東武バス 緑町五丁目バス停	0xx0n16hpi	31	by
+国際興業バス 練馬営業所	0xsf2165de	5k	vc
+東京福祉バス 練馬営業所	0xr7q15yha	2v	vc
+西武バス練馬営業所	0xpw0161ty	3b	vc
+西武観光バス 練馬営業所	0xqs4161t0	3d	vc
+都営バス練馬支所	0xqcz165bo	47	vc
+阿寒バス 羅臼営業所	1fhov1hzgb	30	7y
+東急バス美しが丘西折返場	0xf3n15uts	5k	109
+高速バス美作インターバス停	0w78s0ucr8	31	n9
+北海道中央バス美唄ターミナル	1e04c1autx	3b	7z
+神姫バス 美奈木台車庫	0vv0t0wdqw	47	2e
+国際興業バス 美女木東	0xxfx1644u	3b	cg
+南丹市営バス 美山事務所	0wqfl0xbya	3b	1d
+北海道北見バス美幌営業所	1f2qo1fp3z	4b	80
+岐阜乗合自動車 岐阜バス美濃営業所	0xacw107v5	30	md
+豊島バス 美術館前 乗り場	0v20l0u79p	3b	1dj
+沿岸バス 羽幌ターミナル	1g7ny1aiul	30	83
+沿岸バス 羽幌営業所・羽幌ターミナル	1g7ol1airn	3b	83
+近鉄バス羽曳が丘5丁目のりば	0v6310xf8o	3b	fm
+堀川バス 羽犬塚待合所	0sbb00mi2d	3b	13g
+京浜急行バス 羽田営業所	0xbyr16bi8	3b	ue
+高速バス 羽黒平バスストップ	18f3w186r6	3b	1c5
+えこたんバス老人福祉センター	0vt8g10tgj	31	ru
+茨急バス 老人福祉センターくすのき荘	0y51616fi1	3b	d9
+秋北バス 能代営業所	17bx116wjk	3d	167
+京浜急行バス 能見台営業所	0wwx9161dc	4h	10x
+都営バス 臨海町三丁目	0xji516kiv	3b	uz
+都営バス 臨海町五丁目	0xj3u16l1m	3b	uz
+中央バス自動車学校	1dki119o1m	3r	6b
+熊本バス自動車学校	0r9ee0n5gd	41	yj
+中央バス自動車学校前	1dkdn19o4p	31	6b
+伊豆箱根バス 自動車工場	0wcqa14l5c	59	1ca
+斜里バス自動車整備工場	1f8nv1gvsv	59	5y
+習志野新京成バス 自衛隊前休憩所	0xocf16zee	4b	a6
+下電バス興除営業所	0v8120to2i	47	mo
+大阪市営バス 舞洲スポーツアイランド バス停	0vfki0wzkr	31	en
+京福バス 舟橋新	0yi4k0yqw8	31	11r
+ふれあいバス 航空宇宙科学博物館	0wzcw105a5	51	lm
+コーちゃんバス船ヵ谷集会場	0vi3y11ie6	31	1cz
+船橋新京成バス 船橋グリーンハイツ休憩所	0xpjf16w8g	4b	a6
+北海道中央バス 色内営業所	1dpvz190j6	3b	5i
+船橋新京成バス 芝山休憩所	0xom716wt5	4b	a6
+高槻市営バス 芝生営業所	0vroa0xgf1	3b	fv
+岐阜バス 芥見南山	0x4ka104e5	3b	lx
+北海道中央バス 芦別車庫	1efia1bjw4	3b	85
+阪急バス 芦屋市総合公園前バス停	0vj6j0wtax	31	3i
+阪急バス 芦屋浜営業所	0vk3n0wtv5	47	3i
+京王バス 芦花高校入口	0xkd1160x1	3b	tz
+えこたんバス芦谷公民館西	0vugc10sup	31	ru
+えこたんバス芦谷狭間(狭間池前)	0vubv10tcn	31	ru
+近鉄バス 花園東和苑	0vtlc0xdxt	3b	fo
+秋北バス 花輪営業所	179ix18jun	3b	169
+道南バス 若山営業所	1bzm0196ab	3b	7i
+北九州市営バス 若松渡場	0tsp50n6er	3b	12b
+小田急バス 若林営業所	0xjl516549	3b	tz
+東急バス若林折返し所	0xjkn1657f	3b	tz
+東急バス 若林折返所バス停	0xjkj16581	2n	tz
+名阪近鉄バス 若森営業所	0wwor0zlco	3b	lr
+道南バス苫小牧営業所	1ckrt1adks	3b	88
+道南バス 苫小牧駅前乗車券発売所	1civi1aahq	3b	88
+小湊鉄道バス 茂原車庫	0x23o17ik0	3b	a8
+函館バス 茂辺地バス停	1an9r185vq	31	4o
+神奈中バス 茅ヶ崎5番乗場	0wuyc15ler	3b	11b
+岐阜バス 茜部小学校前	0wyw00zwsa	43	lx
+阪急バス茨木営業所	0vsus0xc5c	47	fo
+近鉄バス 茨木車庫	0vr620xdma	47	fo
+大阪市営バス 茨田大宮バス停	0vjba0xfdr	31	ft
+滋賀バス 草津駅 バス停	0w73o0y7o8	31	xt
+東急バス 荏原営業所	0xfvh16942	47	u8
+都バス荒川土手操車所	0xsq616cxm	3b	vj
+都バス荒川土手操車所	0xtui16fs0	3b	vj
+伊丹市営バス 荒牧	0vqno0wyv1	3b	2j
+関東バス 荻窪高前	0xnkk161xj	3b	ur
+東急バス 菅刈小学校バス停	0xjh3167f7	31	v7
+市バス 菊園町一丁目	0wg3i10awb	3b	re
+市バス 菊園町四丁目	0wg3w10b6o	3b	re
+阪急バス 菊谷町	0vm6j0wuge	3b	3j
+朝日バス 菖蒲営業所	0ygck1603v	3b	bv
+えこたんバス菱池保育園	0vvh210scq	31	ru
+えこたんバス菱池欠間	0vvrp10ssr	31	ru
+えこたんバス菱池池端	0vuwf10s80	31	ru
+えこたんバス菱池源田	0vw2z10ssq	31	ru
+えこたんバス菱池矢尻	0vvqr10t0r	31	ru
+かわせみバス 萩ノ原	0sxoz0m9gg	31	13t
+防長バス萩バスターミナル	0uvx90ofu9	30	jm
+えこたんバス萩西中	0vuma10tkd	31	ru
+えこたんバス萩農村センター	0vurn10tm4	31	ru
+阪急バス 萱野小学校前 バス停	0vs8a0x75h	31	fl
+神戸市役所交通局市バス落合営業所	0vgpc0wdgz	3b	3e
+京急バス 葉山マリーナ	0wr7j15xzl	3b	11c
+東武バス葛西営業所	0xtk916jrq	3b	vf
+都営バス 葛西水再生センター前	0xjv816jrp	3b	uz
+東武バス 葛飾清掃工場前バス停	0xtl516k35	31	vf
+長電バス 蓮池出張所	0zsfi13mrj	3b	19y
+関東バス 蓮華寺下	0xpa4165xd	3b	u1
+徳島市営バス 蔵本中央病院•大学病院前バス停	0u68i0v4du	31	pz
+神奈中バス 藤が岡中学校前	0wwex15sob	3b	11d
+日本中央バス 藤岡インター	0yvmp14vqs	3b	173
+西武バス 藤沢中学校 バス停	0xx1l15l0q	31	bx
+高速バス 蘇我駅バス停	0xeav175js	31	96
+東急バス 虹が丘営業所	0xec815udx	2n	10d
+江戸バス 蛎殻町二丁目	0xm1q16eq5	3b	u0
+えこたんバス蛎沢池	0vtm210stg	31	ru
+京浜急行バス 衣笠営業所	0wpck164vi	3b	110
+京急バス 衣笠山公園	0wosi165e3	3b	110
+京浜急行バス 衣笠案内所	0wpau1652e	4a	110
+宇野バス表町バスセンター	0vfaj0tuuw	30	mv
+京福バス 裁判所前	0yfr60yrd7	31	11r
+東武バス 裏参道	0y42a16289	3b	bi
+三菱ふそうバス製造	0zok110rx6	47	iv
+三菱ふそうバス製造 業務管理部業務グループ	0zohz10rwk	59	iv
+西鉄バス 製鉄記念八幡病院東口	0tpyr0n5wd	3b	126
+十勝バス 西5条34丁目	1d2cg1dq6z	3b	5n
+富山地鉄バス 西上袋バス停	0zpku10vw2	31	iv
+名鉄バス 西中野バス停	0wqxw0ztgw	31	r0
+京都市営バス 西京極バス停	0w52d0xoew	31	16
+京福バス 西今市	0yqq90ynpl	31	11l
+西鉄バス西公園折返し場	0t4mq0m8hi	3b	136
+昭和バス西唐津駅前	0suoo0lcba	31	1y
+京阪バス 西塔(釈迦堂) バス停	0waya0xxq1	31	xh
+両備バス西大寺バスセンター	0vewb0u2le	30	mx
+両備バス 西大寺バスターミナル	0vewg0u2li	3b	mx
+西鉄バス西大岳バス停	0t9ob0m597	31	13b
+阪急バス 西宮営業所	0vley0wx4c	47	3j
+阪急バス 西宮営業所	0vlim0wx2d	3b	3j
+阪神バス 西宮浜営業所	0vjpr0wv2t	47	3j
+阪神バス西宮浜営業所	0vktu0wv3o	3b	3j
+都営バス 西尾久一丁目バス停	0xqv916cyl	31	ve
+高速バス 西山停留所	11dzn13zi5	31	th
+北海道中央バス 西岡営業所	1d9vn19t77	3b	6c
+芸陽バス 西条営業所	0ux5p0rau6	3b	pj
+せとうちバス 西条登道	0tth10s97e	3b	qw
+西武バス 西武グリーンヒル バス停	0xwqy15kor	31	bx
+東海バス 西浦小学校	0w6yy14f1q	43	1cu
+えこたんバス西深溝(防火水槽前・ナス団地)	0vsvd10smv	31	ru
+富士急バス 西湖いやしの里根場	0x8au13zxw	3b	ky
+かわせみバス 西畑	0swq60ma7q	31	13t
+かわせみバス 西畑運動公園前	0swaq0ma3p	31	13t
+神姫観光バス西神営業所	0vj3u0w6sz	47	3c
+岐阜バス 西秋沢	0x7zf0zrxb	3b	m2
+神姫バス 西脇営業所	0w43r0w3xk	47	3k
+神姫バス 西脇営業所 神姫グリーンバス西脇営業所	0w43t0w3w7	3b	3k
+神姫バス 西脇案内所	0w47q0w2yt	30	3k
+青森市営バス 西部営業所	18mo918a9h	3b	1c5
+阪神バス 西野バス停	0vp620wyss	31	2j
+伊丹市バス 西野団地	0vp490wycy	3b	2j
+市営バス・西鉄バス 向田営業所	0trft0mwib	3b	12b
+市営バス・西鉄バス 熊手四ツ角	0tpn20n2o8	3b	127
+西鉄バス 西鉄春日原	0t0lp0mg36	3b	12x
+岐阜バス 西鏡島	0x0wm0zt6o	3b	lx
+西鉄バス 西隈・市役所入口	0sxia0mc0j	31	13t
+函館バス見日停留所	1axcw192ro	31	4h
+京福バス 覚善	0yrqf0ymxj	31	11l
+京福バス 覚善西	0yrn60ymnj	31	11l
+西東京バス 親川	0xu7p14n37	3b	kr
+沖縄バス 親慶原出張所	0d6xw0goca	3b	wo
+富士バス観光	0x1bv1605d	3d	10q
+横バス観光	0wnqu167kj	3b	110
+徳バス観光サービス	0u5wx0v6t9	4a	pz
+両備バス観光センター	0vevy0u2ks	4a	mx
+両備バス観光センター 倉敷観光センター	0vaqp0tigf	4a	mo
+岐阜バス観光 名古屋工場	0wp4t103tp	3b	r2
+長崎県営バス観光 売店	0rc1n0l5q6	4a	190
+長崎バス観光 新滑石寮	0rgb10l2l3	37	190
+長崎バス観光旅行センター	0rcre0l55t	3d	190
+岩手県北バス観光船事業部	1646c1b3w5	2s	nr
+空知中央バス 観光貸切	1eh6l1ayvc	3b	7d
+東武バス 観音前	0y350163im	3b	bi
+京王バス調布車庫	0xj7e15wou	47	vh
+中央高速バス諏訪インター前	0ybae12uvk	3b	1an
+かりんちゃんバス 諏訪ステーションパーク バス停	0yatq12v80	31	1an
+長崎県営バス 諫早営業所	0rizl0lgma	3b	18y
+県営バス諫早駅前ターミナル	0rjnw0liwq	3b	18y
+関東鉄道バス 谷田部車庫	0ydm2172oj	3b	17b
+京福バス 谷畠	0yqwq0yqwu	31	11h
+阪急バス豊中営業所	0vloj0x659	3b	fq
+阪急バス豊中本社	0vlni0x64q	3b	fq
+沿岸バス 豊富出張所	1hswj1aoc3	3b	8c
+全但バス豊岡駅前出張所	0xbf30vr4l	3b	3l
+国際興業バス 豊島清掃事務所	0xqc2169b9	3b	vi
+芸陽バス豊栄営業所	0v8el0rhpg	3b	pj
+豊鉄バス 豊橋営業所	0vjgl1180n	3b	sp
+都営バス 豊洲一丁目	0xkdm16fa0	3b	v0
+関東バス 豊玉南住宅	0xpkz164ic	3b	vc
+名鉄バス 豊田営業所	0wbny10rkt	3b	sq
+名鉄バス豊田営業所	0wbk910rmh	47	sq
+磐田市バス 豊田町駅 バス停	0vj65126zy	31	1d3
+阪急バス 豊能営業所	0vyil0x8wb	47	fr
+沖縄バス 豊見城営業所	0d6vg0geus	31	xd
+琉球バス豊見城営業所	0d6wx0gfpf	30	xd
+中越バス販売	0zux110u0n	59	iv
+伸栄バス販売	0xphn15mfd	59	vb
+富士バス販売	0wg7y140nj	59	1cj
+富士バス販売	0wgis1412z	4b	1cj
+富士バス販売ボデー	0wggh140r2	59	1cj
+京成バス 貸切センター	0xmjt16v56	3b	a6
+北海道北見バス 貸切バス	1f0b01f875	3b	4q
+群馬バス 貸切バス部	0z3br14mwc	3d	178
+千曲バス 貸切バス配車センター	0yz5m13j80	3b	19w
+昭和バス 貸切事業部	0t6jc0mbiq	3d	13b
+一畑バス 貸切受注センター	0x5pm0s0ke	4b	oj
+濃飛バス 貸切営業所	0ylaq10z26	3b	ml
+京福バス 貸切観光バス 貸切営業所	0yg2w0ysn4	3b	11r
+神戸市バス貿易センター前バス停	0vhe20wkrp	31	36
+都営バス 赤坂アークヒルズ	0xkz816b5b	3b	v3
+北海道中央バス赤平ターミナル	1ehni1b9ec	3b	8g
+国際興業バス赤羽営業所	0xskn168lw	3n	uv
+国際興業バス 赤羽自然観察公園	0xt2g168pi	3b	u5
+西鉄バス赤間バスセンター	0tlhp0mp8e	3b	12o
+西鉄バス 赤間営業所	0tlhb0mp6f	3b	12o
+京福バス 越前松島水族館	0yu1c0ylux	31	11l
+朝日バス 越谷営業所	0y3m716ek4	3b	d9
+山陽バス 路線バスお忘れ物センター	0veid0w8f6	3b	39
+阪急バス 車作バス停	0vwse0xcak	31	fo
+北海道中央バス車内	1dlr919mhh	3b	7n
+バス車庫	0wdcx10ra4	4b	sq
+バス車庫	0woc40w5e8	47	2h
+八丈町営バス車庫	0s3k916f36	47	u2
+八街観光バス車庫	0xk2217jor	3b	93
+園内バス車庫	0wic010mxo	4b	sr
+広島電鉄バス 車庫	0unor0qwwv	47	p0
+新富観光バス車庫	0zo5510w77	3b	iv
+朝日バス車庫	0yfzj16872	31	bv
+東日本観光バス 車庫	12tyg18o8e	47	hm
+津別町営バス車庫	1estv1fi86	3b	72
+町営バス車庫	1essr1fi8a	31	72
+肱南バス車庫	0szun0qxu8	31	qm
+豊根村営バス車庫	0wgml11zb2	4b	so
+阪急バス車庫	0w1vg0xnr4	47	1f
+阪神バス車庫	0vl670wvhz	47	3j
+阪神バス車庫	0vn3u0wyiy	5k	2v
+島鉄バス車庫入口	0raha0lzpo	31	191
+高槻市営バス 車庫前バス停	0vrrc0xgir	31	fv
+バス 車椅子用駐車場	12ur317tnk	5k	k1
+斜里バス 車輌整備工場	1f8o41gvsb	59	5y
+東バス車輌・整備工場	09bjj08yww	59	x7
+西東京バス 軍道バス停	0xq0b15470	31	tw
+小瀬戸バス転回地	0w3yo1376y	5k	1db
+バス転回場	16vex1686c	5k	163
+名鉄バス転回場	0wklt10gkt	47	rq
+路線バス転回場	0xeaa0wkii	5k	1l
+砂田橋バス転回場(名古屋市交通局)	0wjzo10cag	3b	rf
+バス転回広場	0xexi15oab	5k	v6
+バス転回所	0uzyy0qtpx	47	pa
+バス転回所	0ve0m0x9fr	5k	ex
+鹿児島交通バス転回所	0o57i0muod	5k	1fy
+伊予鉄バス転車台	0toq30reg1	31	qs
+道後温泉駅前伊予鉄バス転車台	0toq20reg1	3b	qs
+都市バス 辛島町(新市街)	0rfig0my20	3b	yp
+神奈中バス 農業高校	0wv3o15fe8	5m	10e
+伊丹市バス 近畿中央病院前	0vn2j0x0bl	3b	2j
+三重交通バス 近鉄四日市ターミナル西のりば	0w2uj0zm8v	3b	6
+奈良交通バス 近鉄高田市駅	0v3ey0xqny	3b	g7
+京浜急行バス 追浜営業所	0wtsk163ms	3b	110
+えこたんバス逆川農村センター	0vsgn10rh9	31	sj
+京浜急行バス 逗子営業所	0wsdg15yvs	3b	11e
+京急バス逗子営業所 第二車庫	0wrzp15ysf	3b	11e
+喫茶バス通り	0wzb215yhm	1b	10q
+喫茶バス通り	0x56g15r3v	1b	10r
+羽田バス通りクリニック	0xbpr16bnc	2h	ue
+バス通りのパン屋さん Nagomi	0xjlg13psg	1f	l8
+宮崎薬局バス通り店	0rdsa0l57y	54	190
+菖蒲町バス通り整体整骨院	0yfly160eh	4f	bv
+鳩待峠行バス連絡所	103ae1597f	3b	16y
+京福バス 運動公園前	0ys5q0ylv6	31	11l
+京福バス 運動公園前二丁目	0ysbg0ym5r	31	11l
+三宮貸切バス運営協議会	0vhhj0wkkv	3b	36
+三岳バス運行協議会	0wxpm0w99u	31	1n
+庵我バス運行協議会	0wu5o0wery	3b	1n
+えこたんバス道の駅(筆柿の里・幸田)	0vtpg10qek	31	ru
+宇和島バス道後営業所	0toit0rehl	3b	qs
+沿岸バス 遠別営業所	1gzd21apf4	3b	8i
+北海道北見バス 遠軽営業所(遠軽ターミナル)	1fkfk1ef32	3b	8j
+西鉄バス 那の津口折り返し場	0t53o0ma7s	3b	136
+西鉄バス 那の津口駐車場	0t53o0ma7s	5k	136
+那覇バス 那覇営業所	0db9l0ggda	3b	xe
+和歌山バス那賀 本社	0ul8c0x2fk	30	ba
+和歌山バス那賀 紀伊駅前案内所	0ulfv0woj6	3b	au
+和歌山バス那賀那賀営業所	0ul6r0x2fo	3b	ba
+九十九里鉄道 バス部	0xcwq17nkk	3b	9u
+名鉄東部交通バス部	0vt2z10k8k	3b	sj
+日本中央交通バス部	0zacs14pr7	3b	16x
+小湊鉄道バス部木更津営業所	0wya416o8p	3b	9s
+えこたんバス郷土資料館南・本光寺	0vswl10tmf	31	ru
+東急バス 重代バス停	0xcvd15z6v	31	10w
+西鉄バス 重留 バス停	0szx60m5rw	31	13a
+市バス 野並営業所	0wdbk10d50	3b	rc
+京福バス 野中	0ypqg0ynff	31	11l
+えこたんバス野場三田堂	0vva310qq4	31	ru
+えこたんバス野場城(赤川橋付近)	0vvnl10qzt	31	ru
+ふれあいバス 野州大塚駅バス停	0z64d16dpy	31	vx
+関東バス 野方三丁目	0xow4164mp	3b	u1
+西鉄バス 野方天満宮前	0t2860m3q3	3b	13c
+神姫バス 野村バス停	0w3920w36a	31	3k
+京都バス 野村別れ	0we5i0xx4z	3b	18
+東急バス 野毛二丁目	0xfvp163fi	3b	tz
+会津バス野沢営業所	11p9c163uc	3n	15d
+丹海バス野田川	0xaqj0webn	3b	t
+阪急バス野畑小学校前	0vqu90x5z8	43	fq
+市バス 野立小学校	0wfxu1075m	43	rh
+阪急バス 野里バス停	0vqtg0wzu4	31	2t
+国際興業バス 金井窪	0xqx1168pr	3b	uv
+南海バス 金剛山ロープウェイ前 バス停	0uvkg0xkjn	31	dz
+船橋新京成バス 金杉台休憩所	0xqd016w3z	4b	a6
+西鉄バス金武営業所	0sz290m3r8	3b	13a
+大分バス金池ターミナル	0sd790ovws	3b	dk
+大分バス金池ビル	0sd3n0ovwv	4b	dk
+北鉄金沢バス 金沢大学附属病院/金沢ふらっとバス菊川ルート 15大学病院 バス停	0zhjk0zqhe	31	zu
+京福バス 金津小学校前	0yraf0ys29	31	11h
+京福バス 金津水口	0yr8h0yscn	31	11h
+京福バス 金津高校入口	0yqni0ysd8	31	11h
+京福バス 金津高校/木村病院前	0yqop0ys4d	31	11h
+京成バス 金町営業所	0xs5216ky8	47	vf
+伊丹市バス 鈴原町四丁目	0vo5o0x0yv	3b	2j
+はながさバス 銀山温泉	13t1818003	1v	k0
+はながさバス 銀山温泉	13tbh17yxw	1v	k0
+JRバス銚子大滝	17wtr18wj8	31	1bk
+伊豆東海バス 錦ヶ浦	0wbzz14w3t	3b	1d1
+道南バス 錦西営業所	1cg221a0r8	30	88
+船橋新京成バス鎌ヶ谷営業所	0xrwk16w9x	3b	ae
+京浜急行バス鎌倉営業所第2車庫	0wtcg15w6r	5k	11f
+京急バス鎌倉営業所第二車庫	0wtcn15w71	5k	11f
+昭和バス 鏡山下	0ssp10lg9t	3b	1y
+岐阜バス 鏡島精華2丁目	0x16r0zukx	3b	lx
+バス長ラーメン	11p6m14k4h	n	sv
+バス長ラーメン	11r6114m49	n	sv
+長崎県営バス 長与営業所	0rg160l5nc	3b	190
+名鉄バス 長久手古戦場駅	0wint10jix	3b	sr
+名鉄バス 長久手車庫	0wiq510k0e	3b	sr
+小湊バス長南営業所	0wz9m17dho	3b	af
+京福バス 長屋	0yo4a0ytmj	31	11l
+高速バス 長岡インター	11e3d14a5v	3b	tr
+小田急バス長峰折返場	0xhx015qtf	5k	va
+九州急行バス 長崎支社	0rc8l0l50w	3b	190
+えこたんバス長嶺北郷中	0vxgq10u5e	31	ru
+京成バス 長沼営業所	0xk3c174e1	3b	97
+伊予鉄南予バス 長浜営業所	0t6mo0qr18	30	qm
+湖国バス 長浜営業所	0wzj80yv90	3b	xx
+湖国バス長浜営業所	0wxk40yvx2	3b	xx
+Jrバス長町駅東口首都圏方面行きバス乗場	132fz18rma	3b	h3
+岐阜バス 長良天神	0x47p0zycs	3b	lx
+コーちゃんバス長谷北	0vh5x11i5q	31	1cz
+コーちゃんバス長谷西	0vh2q11hv4	31	1cz
+千歳相互観光バス長都営業所	1cypl1ac7r	3b	4r
+長電高速バス長野案内所	0zo9g12zal	3b	1at
+高速バス 長野道更埴インター乗り場	0zgsy12uvu	3b	19d
+京阪バス 門真支所	0vkck0xglq	47	ft
+京阪バス門真支所	0vl6z0xhgh	3b	f3
+本四バス開発 車庫	0up8c0s6lr	4b	p6
+薬師バス開通記念碑	0x30s15bfp	3m	zy
+加越能バス 閑乗寺口	0zhw610dkq	3b	iu
+観光バス・関係者専用駐車場	0uhn00o8gu	5k	jl
+岐阜バス関営業所	0x73a10b4g	30	mi
+箱根登山バス 関本バス停	0wu1b14y0b	31	zz
+JRバス関東	0yndz16hlp	4b	17j
+JRバス関東	0yxbz160hp	4b	vp
+Jrバス関東 さくらの山(成田方面、航空博物館方面)	0xtii17nza	3b	9p
+JRバス関東佐野営業所	0yxaw160hn	3n	vp
+JRバス関東土浦支店	0yg0t17aj6	3n	17k
+JRバス関東 塩原温泉駅	10dln16h8n	30	w5
+JRバス関東 小諸支店長久保営業所	0yvst1359w	3b	1as
+JRバス関東 新城支店	0vz5011l17	3d	ry
+Jrバス関東 新宿行 佐久インター東バス停	0ywac13lzi	31	199
+JRバス関東 東京支店	0xkjw16h5s	3b	v0
+JRバス関東水戸支店	0z3e117wui	3n	17y
+関東バス 関町2丁目	0xp7s15yza	3b	vc
+阪急観光バス 阪急バス定期券代売所	0viku0x7t0	3b	ee
+伊丹市バス 阪急伊丹 5番のりば	0vofn0x1bd	3b	2j
+阪神バス 阪急塚口	0vmbe0x1ht	3b	2v
+阪急バス 阪急川西能勢口 5番乗り場	0vs380x17e	3b	2w
+阪神バス 阪神杭瀬バス停	0vjob0x388	31	2v
+関東バス 阿佐ケ谷駅案内所	0xnsw1634n	3b	ur
+関東バス阿佐谷営業所	0xojq162xg	3b	ur
+阿寒バス 阿寒湖営業所	1e7yg1fngn	3b	8k
+大分駅前バス降り場	0sd630ovm0	3b	dk
+近江八幡駅バス降り場	0wexd0yiht	31	xv
+高速バス降り場	0vhmr0wkhl	31	36
+バス降り場A	0db9k0ggdf	31	xe
+バス降り場B	0db9y0ggd4	31	xe
+バス降り場C	0dbaa0ggcv	31	xe
+バス降り場D	0dbam0ggcm	31	xe
+バス降り場E	0dba80ggck	31	xe
+バス降り場F	0db9t0ggcw	31	xe
+バス降り場G	0db9e0ggd7	31	xe
+バス降車場	0x0wc1601z	3b	10q
+仙台駅前高速バス降車場	1356p18r39	3b	h7
+平塚駅南口バス降車場	0wump15h5j	3b	10e
+朝霧駅前バス降車場	0vdyu0w6q9	3b	30
+東戸塚駅バス降車場	0x2dh15x7n	3b	10l
+柏駅東口バス降車場	0xzz016t31	3b	9w
+沼津駅バス降車場	0wd9214fag	3b	1cu
+津田沼駅 バス降車場	0xmtv16wvr	3b	a6
+町田駅 バス降車場	0xbi015ofg	3b	v6
+路線バス降車場	0u5yu0v6q5	3b	pz
+雷門観光バス降車場	0xo9y16fan	5k	u7
+定期バス降車専用	0ya2t12wmm	31	1am
+三交バス 陽だまりの丘	0wc180zo0g	3b	k
+三交バス 陽だまりの丘(郵政研修所前)	0wcnf0zndc	3b	k
+京成バス 隅田公園	0xow716gjo	3g	ub
+水上バス隅田川ライン	0xjmv16cr2	57	v3
+京福バス 雄島小学校	0ysu20ylex	31	11l
+西鉄バス 雑餉隈営業所	0t13l0mfjr	3b	138
+JRバス雲井の流れ	17ygq18xej	31	1bk
+JRバス雲井の滝	17zeq18y83	31	1bk
+島鉄バス 雲仙営業所	0rb510lzr2	4b	191
+東急バス 電々アパート前 バス停	0xh8m163ut	31	tz
+京阪バス 電通大四條畷キャンパスバス停	0vlgu0xk8u	31	e2
+阪急バス 霊園前バス停	0vm1g0wsz7	31	3i
+京王バス 霞ヶ関橋	0xkkm15ozg	3b	uj
+両備バス霞橋営業所	0v7e00tdh0	47	mo
+両備バス 霞橋車庫	0v7es0tdgw	3b	mo
+仙台市営バス霞目車庫	133gr18ubk	30	h6
+都営バス青戸支所	0xquv16j55	3d	vf
+西東京バス 青梅営業所	0xth215e1k	31	vl
+関東バス 青梅街道営業所	0xp0z15zll	3b	vc
+弘南バス 青森営業所	18n4o18lwh	3d	1c5
+弘南バス青森総合案内所	18n3x18fya	3b	1c5
+京福バス 青空第3公園前	0ys7k0ym8y	31	11l
+東急バス 青葉台営業所	0xaej15u2p	2n	10y
+西鉄バス青葉車庫	0trjf0nahv	3b	128
+道南バス 静内営業所	1bvs41bym3	47	5z
+しずてつバス 静岡厚生病院 バス停	0w3ut13djq	31	1db
+宗谷バス音威子府ターミナル	1gzyy1bpm9	3b	8r
+高速バス 須坂BS	0zp7f136l4	3b	1ax
+えこたんバス須美公民館	0vuay10puw	31	ru
+富士急バス 須走浅間神社前	0wxch14fmq	3b	1ck
+上尾市内循環バス 領家北	0y8fc15w29	3b	bt
+東武バス 領家派出所	0y1cn164et	3b	bl
+濃飛バス 飛騨の里 バス停	0yks910xvs	31	ml
+やさいバス食堂	0vnpd12m0u	8	1cp
+福ちゃん(バス食堂)	0ulwd0s5c4	5j	p6
+長電バス 飯山営業所	104bh13e36	3b	1ay
+長電バス 飯綱営業所	0zwqy133nr	3b	1b1
+西武バス 飯能営業所	0xypn15ddc	3d	db
+国際興業バス 飯能営業所名栗車庫 / 名栗車庫バス停	0y259153qa	31	db
+東武バス 香取台	0y17j16so2	3b	9w
+ことでんバス 香川大学創造工学部前バス停	0umv20u55p	31	1dt
+西鉄バス 香椎台四丁目	0t9hh0mf69	3b	13b
+西鉄バス 香椎花園南口	0taff0md7h	1k	13b
+京阪バス 香里丘高校	0vpsr0ximn	5m	fb
+京阪バス香里園駅案内所	0vot20xi83	3b	f3
+京急バス 馬堀三丁目	0wpg71690c	3b	110
+のらんけバス馬場町郵便局前	11a53108he	31	zs
+東陽バス 馬天営業所	0d8no0gnci	3b	wo
+JRバス馬門岩	180bt18yrm	31	1bk
+徳島市営バス駅前停留所	0u5xt0v6rk	31	pz
+ふらのバス 駅前案内所	1e1fe1bznw	3b	5f
+拓殖バス 駅前案内所	1d4d21dqd3	3b	5n
+武蔵観光バス 駅南交番前	0ysin154ef	3b	cm
+バス駐車	0uj6g0qqof	57	pk
+グリーントラベル バス駐車場	0wfk9107g2	5k	rh
+バス 駐車場	0vaqg0xcob	5k	ei
+バス駐車場	0ocoh0md00	5k	1fj
+バス駐車場	0odza0mdxe	57	1fj
+バス駐車場	0sz020ml4p	5k	12m
+バス駐車場	0t5dm0lvu8	5k	13l
+バス駐車場	0ui3e0vdds	5k	qd
+バス駐車場	0w69c0xqkn	5k	12
+バス駐車場	0weio0xxdf	5k	18
+バス駐車場	0y2ab163a2	5k	bi
+バス駐車場	0y9lz15iy8	5k	co
+バス駐車場	169ox174wj	5k	164
+二条駅観光バス駐車場	0w68w0xqk8	5k	12
+今戸バス駐車場	0xp5316gcr	5k	u7
+修善寺観光バス駐車場	0w31z14k4v	5k	1ce
+元町観光バス駐車場	1anjs18dzq	5k	4h
+名古屋市交通局 バス駐車場	0wdou10g1j	5k	rc
+和歌山城公園北口バス駐車場	0uhy30wik7	5k	au
+善峯寺バス駐車場	0w0lc0xjaf	5k	1s
+団体バス駐車場	0xbrh16ezd	5k	ue
+団体・バス駐車場	0x3mo13vgm	5k	ky
+国会参観バス駐車場	0xlqe16bm3	5k	u6
+大分市要町観光バス駐車場	0sd210ovos	5k	dk
+大型バス駐車場	0vios0wee8	5k	3e
+大型バス駐車場	0vj880we7z	5k	38
+大型バス駐車場	0wnoq14k7p	5k	1co
+大型バス駐車場	0wo8l14rjq	5k	119
+大型バス駐車場	0wyr416274	5k	10x
+大柳川渓流公園バス駐車場	0x8gv13fll	5k	lb
+大阪城公園バス駐車場	0vgw80xa48	5k	eb
+大阪城公園城南バス駐車場	0vgw80xa61	5k	eb
+大阪城公園城南第二バス駐車場	0vgwq0xa1q	5k	eb
+天王寺公園南側バス駐車場	0ve8t0x8ux	30	ex
+天王寺公園東バス駐車場	0veak0x8xw	30	eh
+宮島口バス駐車場	0uo6g0qdcr	57	pi
+富士急静岡バス駐車場	0wh4c13zly	5k	1cj
+富山駅北口観光バス駐車場	0zssa10w77	5k	iv
+岡崎公園バス駐車場	0w6ks0xtnj	5k	18
+岡崎城公園バス駐車場	0w20w10s1p	5k	rr
+帯広市観光バス駐車場	1d4ic1dq0j	5k	5n
+平安神宮観光バス駐車場	0w6kp0xtmo	5k	18
+広島空港バス駐車場	0uy750roz8	5k	ow
+新世界バス駐車場	0veew0x8iw	5k	eo
+新宿駅西口都庁大型バス駐車場	0xmmx167k1	5k	um
+東山観光バス駐車場	0ziso0zpvo	5k	zu
+東長堀バス駐車場	0vgc80x8p9	5k	eb
+梅小路バス駐車場	0w4gy0xqqf	5k	11
+梅小路公園大型バス駐車場	0w4h90xqqo	5k	11
+橋場臨時観光バス駐車場	0xp5316gcr	5k	u7
+海老名駅送迎バス駐車場	0x4lf15kaq	5k	111
+清川バス駐車場	0xpka16g4x	5k	u7
+石川県兼六バス駐車場	0zi5w0zps0	5k	zu
+神戸北野バス駐車場	0vhwq0wjtk	5k	36
+第1バス駐車場	0oq1e0mmga	5k	1gd
+第2バス駐車場	0oq320mmax	5k	1gd
+第3バス駐車場	0oq530mm7d	5k	1gd
+第4バス駐車場	0oqa30mm6i	5k	1gd
+芦屋学園バス駐車場	0vmkr0wta0	5k	3j
+藤棚臨時バス駐車場	0wolp1522m	5k	105
+観光バス駐車場	0wbva14eyl	5k	1cu
+観光バス駐車場	0wt1414nok	5k	1co
+観光バス駐車場	1dppt190wi	5k	5i
+近江町観光バス駐車場	0zikr0zpas	5k	zu
+那覇空港バス駐車場	0dawn0geej	5k	xe
+長堀バス駐車場	0vgc60x7qd	5k	et
+長野道神林高速バス駐車場	0ypk812g33	5k	1ab
+阪急バス駐車場	0vn810wx46	5k	3j
+静岡市駿府城跡観光バス駐車場	0w3lp13eku	5k	1db
+香嵐渓バス駐車場	0wfba11313	5k	sq
+高槻市営バス駐車場	0vu4b0xhfr	47	fv
+高速バス 駐車場	0zfwv12vnw	5k	19d
+高速バス駐車場	0tkyw0re7y	5k	qs
+高速バス駐車場	10l0i18o84	5k	13y
+観光バス駐車場(旧陸援隊)	0xxsd17aig	5k	9d
+高速バス駐車場長野道みどり湖	0yi7412km0	5k	19k
+東急バス 駒沢三丁目	0xicu164kt	3b	tz
+関東バス高井戸ハイツ	0xmom162dv	37	ur
+南海バス 高倉台センター	0v2fh0x9vz	3b	e5
+えこたんバス高力熊谷	0vwp510srr	31	ru
+えこたんバス高力神山	0vwds10sv9	31	ru
+えこたんバス高力神山住宅	0vw7m10st7	31	ru
+岐阜バス高富営業所	0x8m10zzih	3b	lv
+岐阜バス高富営業所	0x8wd0zzis	3b	lv
+濃飛バス 高山陣屋前 バス停	0yla710y2b	31	ml
+西武バス 高峰	0xu2r15mzm	3b	ch
+日本中央バス 高崎バスセンター	0yzef14rex	3b	178
+群馬バス 高崎駅前案内所	0yzfa14qwq	3b	178
+日本中央バス 高崎駅東口	0yzfn14r57	3b	178
+西鉄バス 高志館高校前	0sjgx0m10b	3b	1w
+市バス 高杉町	0wf3m103kb	3b	r6
+京福バス 高柳町	0yhqa0yswg	31	11r
+中央道高速バス 高森バス停	0xch3129xq	31	1b4
+高速バス高森バス停	0xchv129zm	31	1b4
+京阪バス 高槻支所	0vrle0xhzj	3b	fv
+習志野新京成バス 高津団地休憩所	0xouc171oc	4b	92
+名鉄バス 高蔵寺インフォメーションセンター	0wpv510j32	3b	s0
+九州産交バス 高速バス予約センター	0rfpx0mxtm	3b	yp
+JRバス 高遠駅	0xy1h12p3t	3b	198
+京都バス 高野営業所	0w8ow0xtkt	3b	18
+南海りんかんバス高野山営業所	0ugng0xeqh	3b	be
+京都バス 高野車庫	0w8se0xtkf	5k	18
+美登観光バス高鍋営業所	0q2ea0ooif	3b	ir
+えこたんバス高齢者ふれあいプラザ東	0vtmx10sbb	31	ru
+えこたんバス高齢者生きがいセンター	0vv9k10swu	31	ru
+国鉄バス 鬼死骸停留所	14hob199p9	3m	nh
+弘南バス鰺ヶ沢営業所	18iud17cbl	3d	1c7
+名古屋市営バス鳴尾営業所	0wb2010a6w	47	ra
+市バス 鳴海町笹塚 バス停	0wc9g10gcw	31	rj
+徳島バス 鳴門営業所	0ud880vaty	3b	qd
+徳島バス 鳴門営業所	0uev80vbb5	3b	qd
+市バス 鴨付町	0wi3g103f8	3b	r7
+箱根登山バス 鴨宮駅バスターミナル	0wqmp153zc	3b	105
+徳島バス 鴨島営業所	0u5l70uq3e	3b	px
+近鉄バス 鴻池 バス停	0vhzr0xfsj	31	f9
+神奈中バス 鶴が台名店街入口	0wwcc15lim	3b	11b
+ちゅうバス 鶴巻公園	0xkal15rwd	3b	uj
+川崎鶴見臨港バス 鶴見営業所	0x9wb1647a	5k	10z
+川崎鶴見臨港バス 鶴見営業所(第三車庫)	0x9zt1645z	3b	10z
+市営バス鶴見営業所 鶴見駅東口定期券発売所	0x8on166dp	3b	10z
+臨港バス鶴見定期券発売所	0x8n616672	3b	10z
+川崎鶴見臨港バス 鶴見駅前車庫	0x8bo1664b	3b	10z
+神奈中バス 鶴間駅	0x77u15ot8	3b	102
+朝日バス 鷲宮神社入口	0yia416539	3b	bv
+下電バス 鷲羽山第二展望台	0uxvg0tm2b	51	mo
+富士急静岡バス 鷹岡車庫	0wk2f13zm1	3b	1cj
+九州産交バス鹿南車庫	0rn8m0mvnu	47	yq
+京王バス 鹿島	0xier15n0l	3b	u3
+祐徳バス 鹿島バスセンター	0s3w20ln38	3b	2c
+北海道拓殖バス 鹿追営業所	1diw81da71	3b	8v
+拓殖バス 鹿追営業所	1diwj1da5s	3b	8v
+函館バス鹿部出張所	1b82l18mgp	30	8w
+北海道中央バス麻生バスターミナル	1diye19ql6	3b	6b
+川崎市バス 黄金塚バス停	0xf7v163m7	31	107
+堀川バス黒木営業所	0sbfu0muvs	3b	125
+弘南バス黒石営業所	18ar1185g1	3d	1c9
+弘南バス黒石駅前案内所	1899q184ue	3b	1c9
+バズ	0w70s0xpqv	50	12
+バズ	0wir3105f3	50	r7
+バズ	0xpdo160l8	50	ur
+バズ	1dlce19mj2	50	7n
+ビストロ バズ	0xl3k16bbm	5j	v3
+創作うまいもんや ばず	0vq6y0w3hw	1k	2e
+美容室バズ	0sub30lcfl	50	1y
+髪切族バズ	0wqrk1543a	50	105
+バズカリー札幌本店花車	1dfe019qpg	m	6a
+バズグリル ハンバーグ&ビア	0xknx16krs	5j	uz
+バズコックス	0w6y50y7n7	1j	xt
+バズコロ	1d4gl1dn7e	1o	5n
+バズコーポレーション	169b9172j2	3d	164
+バズジェニ 大衆南国酒場	0trej0nbio	1j	128
+バズジャックカフェ	0vn9c0xh72	1a	f3
+ヘアースタイル バズスタイル	155pc16nki	50	15l
+バズタイム	0zkdp189hz	7	17v
+バズチカ	0xo4h16dlk	2g	u7
+バズハウス	0vwzi14xoh	v	1cc
+インテリアショップ バズバズ	0zwfs10i9w	4a	j4
+バズバズ	0zswb109kz	4a	j4
+バズバズキッチン	0xg9q165l6	1j	v7
+バズ・ヘア	0xx3b16od2	50	9v
+美容室バズヘアーみずほ台西口店	0xxug15wcl	50	c7
+バズ ヘアーメイク	0vk3y0wqvc	50	3a
+バズ・ライトイヤー	0xhrq16ll1	3e	a0
+バズ・ライトイヤーのアストロブラスター	0xi8916lv0	5b	a0
+アイプリ バズリウムパーク	0xppd1697p	2j	vi
+バズる	0vfop0x9da	5j	eb
+トレカショップ バズーカ	0wik51071u	28	r7
+バズーカ	0vly70zerw	5e	l
+焼肉バズーカF	0xn28167ut	o	um
+焼肉バズーカF	0xnvu166vb	o	u1
+カンティネッタ バズ 丸の内店	0xlyl16czj	1o	u6
+バセオステーブル川平	138cr18nhc	37	h7
+バセットカフェ	0uuzq0qn2z	1a	pe
+バセル	0xeqh16aai	4a	ue
+バセロン	0u5f10p80v	59	jb
+バセロンデンタルオフィス	135fp18qap	4n	h7
+一番町バセロン歯科	135bk18qda	4n	h7
+バソキア	0wi90108c9	1o	r5
+バソキヤ	0szhw0md9x	5j	12x
+焼きそば ばそき家	0zgut16jl0	h	vt
+焼きそば ばそき家岡本店	0zkky16puk	h	vt
+ばそき家鹿沼店	0zi1j16eee	7	wa
+ばそき屋	149yy16dbi	n	ko
+バソキ屋	0t3j30mbhn	n	136
+バソキ屋	0t4qd0mbz5	n	138
+バソキ屋	0whdo10alp	1o	re
+バソキ屋	0xv0115zsa	7	cl
+バソキ屋 博多駅東店	0t4ea0mcgc	n	138
+バソキ屋 天神うまか横丁店	0t4do0maiw	n	136
+バソキ屋春日店	0szhy0md9u	7	12x
+バソキ屋 西月隈店	0t3ep0meha	n	138
+バソップチャイ	0yyap16fsq	7	vu
+バソデオロ	0tnxp0rdgy	1o	qs
+ばそ家 高松本店	0uqo00u3qp	7	1dt
+ばそ屋 観音寺店	0ua5d0ta4a	7	1ds
+炭火焼肉 ばた	135si18qg2	o	h7
+バタキチ	0z5eu14t0g	5j	16g
+バタコさんの手づくりハウス	0vglv0wjon	28	36
+バタコさんの手づくりハウス	0x561162k4	4g	10v
+バタコさんの手づくりハウス	1359u18roz	28	h4
+バタチキ	0yt7z15y00	7	176
+バタチキ	0yuoc150jq	17	bu
+バタチキ	0z0sq1581y	7	16f
+バタチキ イオンモール太田店	0yx6515l3g	17	16l
+バタチキハウス	1029k11b5k	7	j5
+バタチキホーム さくらもーる大間々店	0z6hc15brk	1o	16a
+バタチキラバー	0t46e0m9sc	17	136
+バタチキラバー	0t46k0ma49	17	136
+バタチキ 伊勢崎波志江店	0z0zg154en	17	16f
+バタチキ 前橋店	0z5en14t0n	17	16g
+バタチキ 高崎オーパ店	0yzgn14qxg	17	178
+バタチャン	0xgwn176zn	17	9b
+一畑電車	0x2t70rhkj	3d	od	バタデン
+炉バタトサケ	0vma50x5zc	4	fq
+くるくるバタバタ 上尾店	0y7p915yf5	l	bt
+秋月バタバタ市場	0suvl0mw7m	48	12y
+朝日町役場 バタバタ茶伝承館	108ef11pj3	4c	it
+くるくるバタバタ 霞ヶ関店	0y4rt15nzj	u	cd
+カラオケ バタフライ	0denn0gl86	5e	x4
+バタフライ	0uc4a0wm3n	50	b5
+バタフライ	0xn9m163i5	4b	ur
+バタフライ	13elj18qk6	50	he
+ホテル バタフライ	0sg8x0oo0b	3z	di
+蝶〜バタフライ	0w38q10jhg	50	ro
+バタフライアリーナ(柳井市体育館)	0txyy0py3k	2r	jj
+バタフライ エフェクト	0vdjz0w963	1h	39
+バタフライ エフェクト	0vex80w8r6	1h	39
+バタフライエフェクト	0vez90w8r0	4a	39
+バタフライカフェ	0xl58166nw	1a	v2
+バタフライガーデン	0e6ok0h2w6	4b	wr
+山王花清水公園バタフライガーデン	0xequ169oy	3g	ue
+糠地郷バタフライガーデン	0z2dv13fwm	3g	19w
+興徳寺バタフライガーデン	0wp6613rey	40	1ci
+バタフライシステム	0tcuw0mh2s	4a	12d
+バタフライガーデン	0e6ok0h2w6	4b	wr	バタフライゾーン
+バタフライ デコ	0xm1716fx5	28	v0
+バタフライデコ	0xlsb16g5u	28	v0
+バタフライデコ	0xmk916fsz	28	ub
+バタフライ ノット ベーカリー	0voh00v808	5i	2d
+バタフライノットベーカリー	0vnur0v712	m	2d
+バタフライパビリオン	10veq149mr	2g	t2
+バタフライピー専門店 ちゅららぐ〜ん	0dbhh0ggp2	5i	xe
+バタフライライフ	0xmmx16wz6	2s	a5
+バタフライワックス	0x6zb11j69	50	li
+初代 バタヤ	0vijd0x88i	12	ee
+ばたやん	0zq1310w0m	7	iv
+バタやん	0umpt0x73z	7	al
+よしづかバタる	0t5pk0mcqz	1f	138
+バタンガ セブン	0xic5168wd	1k	v7
+バタンバルー なんばパークス店	0vf8a0x867	4a	eo
+ほっとバター	0rs2r0qyay	1f	qo
+りんごとバター	0t4mc0mc6e	1h	138
+りんごとバター	0t4pz0mafc	1h	136
+りんごとバター	0vihb0x7l2	1h	ee
+りんごとバター	0xct31699d	1h	ue
+りんごとバター	0xl6315r2y	1h	uj
+りんごとバター	0xnai15lz8	1h	vb
+りんごとバター	0xnnx15yoq	1h	uy
+りんごとバター	0xo6s16gll	1h	ub
+りんごとバター	0xog516e06	1h	u7
+りんごとバター	0xras16g62	1h	vj
+ブレッド&バター	0vm6u0wty2	5i	3j
+ブレッド&バター	0vm7b0wty7	1f	3j
+ブレッド&バター	0xtye167hf	1f	u5
+六甲バター	0viwl0wls0	5i	3b
+六甲バター	0vyb40vw7p	47	2n
+壺芋とバター	0wbqm14f3b	1h	1cu
+大阪バター	0vkiu0x7zd	4a	ep
+森のバター	1evba1bzv8	7	65
+森のバター	1evps1bz8x	1a	65
+焼きいもあんバター	0xl8l16iiy	1a	v0
+虎のバター	0vexx0wgs3	7	3d
+果実とバター canarina	0xmmg16840	1h	um
+ほしのバター GINZA SIX店	0xl3f16d01	4h	u0
+薫るバター Sabrina	0xlzr16d90	1h	u6
+薫るバター Sabrina 京王百貨店新宿店	0xmnq167zz	1h	um
+薫るバター sabrina 阪神百貨店	0vico0x7uc	1h	ee
+あんバター∞えんバター	0sfi20m2oe	1f	1w
+バターアンドミルク	0xnhh15yop	1a	uy
+バターカレーインド料理	0xm8s16e6a	m	u0
+バターカレー 南行徳店	0xl8m16nqj	m	9n
+バターカレー 東向島店	0xpix16hc0	m	ub
+バタークレープ工房Plaine	0wafb0zr32	x	k
+りんごとバター。 グランエミオ所沢店	0xu3s15qjm	1i	ch
+のもとバターケーキ	0w1gg10rhe	1h	rr
+バターケーキうさぎや	0ui4l0r0ye	5i	p0
+バターケーキと焼菓子の専門店 Happiness from Bayern	0uury0qp7k	5i	p7
+バターケーキの長崎堂	0uudg0qpfj	1h	p7
+バターケーキ 合歓	0ui1t0r24x	1h	p0
+最強のバターコーヒー	0xm3f1686e	1b	v2
+最強のバターコーヒー 池袋店	0xpsp1697o	1b	vi
+最強のバターコーヒー神谷町店	0xkmh16bk7	1b	v3
+川越バターサンド	0y4qp15r6n	1a	cd
+箱根バターサンド SUN SAN D	0wl2k14sgm	5i	119
+バターサンドラボ軽井沢	0z1he13ugu	1h	1ap
+バターサンド専門店小町	0v4t10xulr	1f	gq
+ばたーしゅがー	0vllt0xfuy	1o	ft
+Butterscotch (バタースコッチ)	0vgbe0x86i	1k	eb
+バターステイツ	0xpoz168zb	1i	vi
+バターステイツ by銀のぶどう	0wil0106no	1h	r7
+大丸福岡天神店 バターステイツby銀のぶどう	0t4i90mak6	1h	136
+バターステイツ&シュガーバターの木 ルミネ立川店	0xnas15lz5	1h	vb
+G バターズ ルクア イーレ	0vihk0x7m7	1h	ee
+Gバターズ 東武池袋	0xpqd168ut	1h	vi
+バターチキン	0yzud152or	17	16f
+本格印度料理バターチキン	0ua650v1a7	1o	q9
+バターチキン インド料理	0voic0xi7h	5j	f3
+究極のバターチキンカレー GANDEN	0xnmu16axl	m	um
+バタートップ 波志江店	0z11l154fg	1f	16f
+バタートップ石原店	0yxrv15lew	1f	16l
+サマンサグローバルアイランド(バターのいとこ)	0xc2k16etd	1h	ue
+バターのいとこ	0w4bx0xryu	1h	11
+バターのいとこ	0xhv116b1m	1h	v3
+バターのいとこ	0xlx916d7d	4a	u6
+バターのいとこ	10hio16xgq	1f	w7
+バターのいとこ ルミネエスト新宿店	0xmrw1686o	5i	um
+バターのサンド	10hon16xi5	1i	w7
+バターのといき	0xlzn16gnm	47	v0
+日光バターの杜	0zwb1161mb	1h	vw
+バターの森	0whvq108j7	1f	r5
+バターの森 イオンタウン千種店	0whvs109uw	1h	r9
+あんバターは名古屋のもの	0whld109e0	1f	r5
+あんバターは名古屋のもの	0whmc109dq	5i	r5
+あんバターは名古屋のもの	0wjia107k9	1f	rk
+バターバトラー	0y3bw1625a	1h	bi
+バタービール・カート	0vfre0x2p1	1p	en
+バタービール バー	0xqzo163tu	5j	vc
+地球屋バターファクトリー	0z9y914mk3	4a	16j
+バターフィールド	0x3f016483	55	10i
+バターフィールド	12ibi15464	7	t8
+バターフィールド青山店	12cqo14qbr	1o	td
+バターフィールド青山店	12cxf14qga	1o	td
+バターフレーク	0vnzz0x5xq	1f	fq
+しょうゆバターポップコーンスタンド	0xi6v16lui	1p	a0
+バターマスター Living room	0xlgx164v6	1h	ur
+バター&ミルク	0xjim15wki	1a	vh
+バター&ミルク	0xk0t15wmr	2c	vh
+バターミルクチャネル 横浜	0x5ei162ed	1b	10t
+元祖バターラーメン本舗華平	1desn19rhe	n	6a
+バタール ピーシーエー	0xjdc166p8	1o	tz
+バタールーアン	0vg9h0x825	1o	eb
+バターレバー バインミー	0zl630zqjj	16	zu
+バターロール	0ynqn15vtx	1f	d3
+りんごとバター。 丸井戸塚モディ店	0x0do15vat	1h	10l
+六甲バター北	0vlzf0vygz	31	3h
+六甲バター 大阪支店	0vl8u0x7wx	5i	ep
+あんバター家	1dgq519ls7	1b	6i
+発酵バター専門店 HANERU	0xo6k16gjl	1h	ub
+発酵バター専門店 HANERU	0xr6i16g64	1i	vj
+発酵バター専門店 Haneru	0x4tm15zwv	5j	10j
+バター拉麺専門店 朝道	0t4tp0mg8a	n	12v
+りんごとバター。 新橋本店	0xkj416c8n	1h	v3
+六甲バター 東北営業所	134ee18txi	3d	h6
+六甲バター稲美工場	0vlug0vyjo	1o	3h
+りんごとバター。 苺のワルツ	0w4cy0xrze	1i	11
+りんごとバター。 苺のワルツ	0xag8167vp	1h	10a
+りんごとバター。苺のワルツ	1366o18qj0	1h	h7
+焦がしバター香る店Acari	0wel614j5d	4a	1ca
+岡田謹製あんバタ屋 イイトルミネ新宿店	0xmpp1682r	5i	um
+炉バタ酒場 スタコラサッサ	0os0w0mm49	1j	1gd
+バダギニ	10dd516xf0	5j	w5
+バダス	138kw18nqc	50	h5
+バダピリラ	0s7kj0opn8	7	dk
+バダピリラ	0t3r70mavm	17	136
+バダンバルー イムズ14F	0t4m10mag6	50	136
+バダンバルー 八重洲地下街店	0xlwj16dfc	50	u0
+バダンバルー 松坂屋新南館店	0wi3q108m8	50	r5
+バダンバル 新宿メトロ店	0xmre16809	o	um
+高バチ	0holh0jok6	45	1fu
+バチBAR	0xk5b168fm	5e	v2
+バチェラハウス	0wesk10esc	1k	rc
+バチェラー	0x2tf0zs04	1b	lk
+ルームレストラン バチェラー	0wi7h1089w	1k	r5
+バチカ	0xlag168t3	50	v2
+バチカチバ	0xgdv174tl	28	96
+バチカン市国館	0vqtq0xa3s	3m	e0
+ばちこい	0rs7x0qx0l	7	qo
+居酒屋 ばちこい	0rseq0qwee	1j	qo
+ばちこり食堂	0x5m415pp9	8	102
+ばちばち	0xpod15xnm	1k	vg
+あ~ば~ちゃんの オルゴール館	0ytgd0z3bx	4a	zg
+ばちや 今出川店	0w7nx0xrxd	1k	10
+バチや 天王寺店	0ve970x91i	1o	eh
+ばちや 木屋町店	0w5y40xsty	7	12
+ばちや 焼肉御園橋店	0w9qv0xr7o	o	14
+ばちや 石橋店	0vqix0x3la	1o	fd
+ばちや 長瀬	0veii0xekw	1j	f9
+ばちや 関大前店	0vnwu0x8h5	1k	e0
+バチュラインセリ	0xlia16f94	4b	v0
+バチュラハイツ	135y818rlf	37	h7
+バチョフズ キッチン	0wuv110oe5	7	lq
+バチラー夫妻記念堂	1c90m18jq1	40	71
+バチラー夫妻記念教会堂	1c90o18jq2	4e	71
+ばち塚	0ttoc0wiv1	3m	ay
+バチ山	13eqp16beu	45	tg
+ばち英	0xmb416eji	4l	u0
+ばち金	12e6x14uio	12	t7
+ばち魂	0xk9n15yfm	7	vh
+ばち魂	0xndi165se	7	u1
+サッカ バッカ	0xcls168za	1k	ue
+バッカ	1exq01bxfq	w	65
+Bar おバッカス	0ve460x8bo	3i	eu
+ばっかす	0utn20qt0p	1k	ph
+ばっかす	0wa6110ebx	1j	sn
+ばっかす	0wig2106zg	7	r7
+ばっかす	0wxda13jsq	1k	lb
+ばっかす	0yom116h8w	5i	17j
+イタリアンバル バッカス	0xgag174kk	w	96
+バッカス	0ou8t0mmes	1k	1gd
+バッカス	0rphn0mmxh	1k	yu
+バッカス	0rxyb0mdu2	1k	12k
+バッカス	0tsnt0wi07	1k	ay
+バッカス	0twlu0nfdk	1k	j9
+バッカス	0uqok0u49b	1k	1dt
+バッカス	0v35e0x8dl	5e	e5
+バッカス	0vi1y0x7x5	1m	ee
+バッカス	0vigw0xfkb	1a	ea
+バッカス	0vj6s0x5gn	1k	ev
+バッカス	0vtnu0xh6q	1k	fv
+バッカス	0wgua10ay8	w	re
+バッカス	0wxhr0zm4l	1k	lr
+バッカス	0x3sa162l9	1k	10i
+バッカス	0xcwo16957	1k	ue
+バッカス	0xfj316b3h	1k	u8
+バッカス	0xg9716709	1k	ue
+バッカス	0xj3m164ne	1k	tz
+バッカス	0xjeu168qb	7	v2
+バッカス	0xl0616454	1k	tz
+バッカス	0xpox1691y	1k	vi
+バッカス	0xznm164zs	x	bl
+バッカス	0y5qf181ld	5e	180
+バッカス	125kd18ugu	5e	156
+バッカス	1358o18qdd	1k	h7
+バッカス	1bwos191jx	1j	5e
+バッカス	1d4k31dqht	1k	5n
+バッカス	1f0u61f7co	1k	4q
+ビストロ バッカス	0wior10ash	11	r9
+ワインバー バッカス	0xpx316cjr	1k	ul
+欧州食堂バッカス	139s618qxn	8	h5
+表参道バッカス	0xkq9168uf	1o	v3
+酒のバッカス	0twkk0nfa1	5i	j9
+酒のバッカス	0w99k0u08w	5i	n1
+酒バッカス	0yze017t3a	5i	17y
+馬酒神_バッカス_	0rfno0my1r	5i	yp
+バッカス Bacchus 中野南口店	0xnt3165cn	1o	u1
+バッカス Uozu	0vitx0x8wq	1k	ee
+バッカスアプト店	0x86e0tbjh	2w	1f5
+バッカスイーストランド店	0wa1y0u2il	5i	n1
+バッカスウエストランド店	0wa310tx39	2y	n1
+バッカス・エスコンディテ	137ef18n6v	5j	h7
+ばっかすか	0xoav16c7r	5e	ul
+フレアーバー バッカスセカンド / Bacchus.2nd	1687819blt	1k	o0
+バッカス トヨタ	0wbyn10rps	w	sq
+バッカス ノースランド店	0wbnj0u0k6	2y	n1
+バッカスの胃袋	0dbkz0gh1d	1k	xe
+バッカスの胃袋Bistro	0dco00ghew	11	xe
+バッカスヒルズ	12tjm18p0d	37	hm
+バッカスビル	0vi070wk54	4b	36
+バッカスビル	1dewb19rlc	3n	6a
+バッカス勝山店	0wbpg0tc8w	5i	n5
+バッカス 宮長店	0x60y0uhkq	5f	1f8
+バッカス志布志店	0ol0w0nrjd	5i	1fx
+バッカス 湖山店	0x9ap0uee8	5i	1f8
+バッカス 相模原	0xebt15i1w	w	114
+バッカス第3ビル	0xk3h16cbe	4b	v3
+肉のたなべバッカス館 上越店	10qsh132bs	5i	sw
+バッカス館糸魚川店	10iee1297a	5i	tn
+バッカナリア	0xlb915raj	1o	uj
+バッカナール	0vjtv0wnht	1k	3b
+エノテカ バッカナーレ	0yf0m15imc	1k	cv
+バッカナーレ	0zj210zp14	w	zu
+BACCANALE バッカナーレ なんば心斎橋店	0vg3u0x86h	1o	eb
+バッカニア	0zhpk0zoy3	3i	zu
+飛空艇酒場 バッカニア	0xpsn168rz	5	vi
+バッカムニカ	0xg3416ber	w	u8
+ばっかり茶家	142cc19wav	7	ha
+スーペル バッカーナ	0xlfe16d88	1o	u0
+つまみや バッカーノ	10k6o18s71	1k	13y
+クラブ バッカーノ	0viny0x79d	2p	ee
+バッカーノ	0wivv1099g	50	rf
+バー バッカーノ!	0sdhs0ovgn	5e	dk
+ホテル バッキンガム	0vi9g0x898	1v	ee
+バッキンガムフォーマル	0y75c164yq	3d	bo
+バッキンガム宮殿	100t416910	3e	vw
+バッキンガム宮殿 suzunari	0xkiq165rl	1k	tz
+バッキンガム宮殿スズナリ	0xk1k165ja	1o	tz
+バッキー	0xk5t16802	1k	v2
+食堂バッキー&Bar Kiyo	0w5tr0xshb	8	12
+S指定席バック	139hz18rap	2r	h5
+シューズ&バック	0vful110hg	4b	sb
+オートコレクション バックアップ	0suk60p4aq	59	dj
+バックアップ	0t4wb0maqi	2t	138
+高知信用金庫バックアップセンター	0sy0v0swqd	4b	1eo
+津地方法務局バックアップセンター室	0vj6o0zdu7	3w	l
+金沢地方法務局バックアップセンター室	0zk100zni8	3w	zu
+バックアリー	0vi3y0wkav	2s	36
+バック・アレー	0x81511ir4	1k	li
+バックインタイム	0xq2n16m9r	1o	uz
+髪工房 バックウィスタリア	138bo18m4t	50	h7
+バック・ウォーター	1f3ct1faav	2t	4q
+丸太小屋食堂 バックウッド	0xkmf168u0	8	v3
+kaya バックエイジングサロン	1anfd18eiw	50	4h
+シューズ&バック カメイ	0xyyf11xf0	55	1a6
+バックカントリー	0ywfe12ehg	2t	19q
+バックカントリーガイドゆきのこ	1dkdb1clqd	2s	4s
+妙高バックカントリースキースクール	1071l12zeo	2s	t4
+バック カントリー バーガーズ	0y1ux138n8	z	ks
+バックカントリー穂高	0z0s312btf	2t	19q
+バックカントリー穂高	0z2ks127zg	2t	19q
+バックゲートダイナー	0sdjc0m2z9	v	1w
+バックコレクション モリタイ	13jgb19lh4	2w	hx
+シューズ&バックサクライ	0yoi616rzk	5h	17d
+バック・ザ・フェイス	0vgtf0xx9z	1k	gb
+バックシャン	0wuxe16nct	1k	9e
+Backstube(バックシュトゥーベ)	15d1b19aaf	1f	nn
+バックシュトゥーベ	0y3vl13gdw	w	ks
+バックシュトゥーベ	15nuk191et	v	o3
+バックシュトゥーベ ツオップ	0xx0p16r6l	5i	9v
+バックショアランチ	0dj6x0el4f	5j	wf
+バックショップ・タケモト	0s89d0ku3r	55	18j
+バックショップラ・ポーム	1273e17ygn	55	144
+デザインスタジオ・写真撮影バックス	0xlmd16gko	3y	v0
+バックス	0vjtl0x1ko	1k	2v
+バックス	0w7f10xq67	50	10
+バックス	0xkh6165nn	7	tz
+バックス	0xmb716g5o	3d	v0
+昭和バックス	0u4s50os06	47	jo
+髪バックス	0vlxx11z8f	50	1cv
+バックス おんもし店 エアボード&スノーシュー体験	11x9f170zo	2s	148
+バックスクリーンクラブ	0xnv416c0p	2r	ul
+バックスグループ パブリックサービス統括本部 大阪コンタクトセンター	0viti0x7pe	4y	ee
+バック スタイル	0xory165ym	1k	u1
+バックスタンド	0osab0mmtd	2r	1gd
+バックスタンド	0rimw0lip4	2r	18y
+バックスタンド	0salb0ozj4	2r	dk
+バックスタンド	0t4ac0mf75	2r	138
+バックスタンド	0vbpe0x9b8	2r	ek
+バックスタンド	0vewz0wihy	2r	37
+バックスタンド	0w46t13m13	2r	1da
+バックスタンド	0wbxx10sz4	2r	sq
+バックスタンド	0wujb15i5e	4b	10e
+バックスタンド	0wvwu15gg3	2r	10e
+バックスタンド	0x8t1160w6	2r	10p
+バックスタンド	0xa2715jur	2r	115
+バックスタンド	0xend164fu	2r	107
+バックスタンド	0xf5v15nyn	2r	v6
+バックスタンド	0xiz315v7l	4b	vh
+バックスタンド	0xkp215uqf	2r	vh
+バックスタンド	0xlov1698p	2r	um
+バックスタンド	0xsrl168ps	2r	u5
+バックスタンド	0xyuy16t8k	2r	9w
+バックスタンド	0y4d5162zk	2s	bi
+バックスタンド	0y9y2188oc	2r	18f
+バックスタンド	0z16z17r2f	4b	17y
+バックスタンド	0zj0b0zlaq	2s	zu
+バックスタンド	0zjbq12y1d	2r	1at
+バックスタンド	139ij18raw	2r	h5
+バックスタンド入場口(チケット確認)	0vbnl0x9aw	2a	ek
+バックスタンド入場口(再入場口)	0vbq90x9cc	2a	ek
+バックスタンド再入場口	0vbq70x9ch	2a	ek
+バックスタンド南側 クラブラウンジ	0y31s169hw	2r	bm
+バックスタンド自由席	0x4r30uhem	2r	1f8
+ナナ&バックステージ	0xook16hbn	2s	ub
+バックステージ	0rhay0mxp9	28	yt
+バックステージ	0xi9f15vdh	50	108
+バックステージ	12aiy14mbd	50	td
+バックステージ	134ss18req	3d	h4
+バックステージ	145wa16i85	4a	ko
+バック・ステージ	0xm9e16f44	4a	u0
+マジックバー バックステージ	0tnu00rde8	1k	qs
+逆瀬川バックステージ	0vpvx0wwbm	3i	2t
+バックステージハウス新宿	0xn4q168kh	21	um
+バックステージ 仙台タピオ店	13bc918nqc	4a	h5
+バックステージ 大分	0sjd10oms8	3i	di
+バックステージ大坂バー	0vfps0x90g	3z	eb
+バック・ステージ 富谷店	13d1m18qqq	4a	hk
+バックステージ (本社・倉庫)	0rjhg0n168	3i	yq
+バックステール	135q318k5z	35	h7
+バックストゥーベ・ヴァイツェン	0orj70mlpo	5i	1gd
+バックストリート	0twln0o3im	7	je
+バックストリート	0twy40o3fa	1k	je
+バックストリート	0xbmi15oij	55	v6
+バックストリートコーヒー	0vib40xatn	1b	ew
+バックストレート	0zfiz17dfj	2s	w2
+ばっくすばに	0uuju0qptg	1k	p7
+とりバックス函南店	0wc4e14lqj	o	1cf
+バックス墨染	0w17s0xt0k	37	13
+BUCKS【バックス】天王寺店	0ve5y0x8yy	50	ex
+バックス画材	0w8i10xuiq	4g	18
+バックトゥザアーケード	0xv0g16smi	2j	9v
+バックトゥーザフタバ	11eqs190xg	3e	14b
+バックドラフト	0vhvi0wk86	1k	36
+ばっくどろっぷ	0z6bb14v5a	1o	16g
+ばっくどろっぷ	0zoxt14ugn	1f	16w
+バックドロップ	0xcwk169dk	n	ue
+バックドロップ	0zooi12zj1	7	1at
+ホルモン バックドロップ	0vf0m0xaiy	t	er
+バックドロップ沖縄	0dx8v0gv7z	2t	x0
+ゴルフバー バックナイン	0x3w21639k	2l	10i
+鷲羽山ハイランド	0uyn80tkmk	5b	mo	バックナンジャー
+レコードバー バックナンバー	0xn3s16cub	1k	u6
+バックネット	0vum30xdx3	3u	fv
+ナゴヤドーム バックネット裏	0wiaq10av3	2r	r9
+バックネット裏	0uuip0qras	2r	p9
+バックネット裏	0vfx70x65w	2r	et
+バックネット裏	0vjxr0wxb4	2r	3j
+バックネット裏	0x3ke163ge	2r	10i
+バックネット裏	0xntt16c2x	2r	ul
+バックネット裏	0xsp915mht	2r	ch
+バックネット裏2階	0xlem169cg	2r	um
+バックネット裏シート	0xs0p16tjt	2r	ae
+靴とバックのフミヤ	14jp316izd	5h	ki
+靴とバックの修理店ヒトツキ	0xc5c16acy	59	ue
+back haus IRIE 園田本店	0vmpw0x41q	5i	2v	ばっくはうすいりえ
+バックハウスイリエ	0vmpt0x41o	1f	2v
+バックハウス ナツキ	0udat0vbnt	1f	qd
+バックハウス ナツキ	0ues00vard	1f	qd
+十和田湖バックパカーズアネックス	17s3118st4	1v	1bk
+バックパッカー	0wrsq1008t	59	r0
+かっぱバックパッカーズ	0sd3t0rjl8	1v	1e1
+タビコレ バックパッカーズ	0t4040mcdu	3z	138
+バックパッカーズ	1exx11bx96	7	65
+十和田湖バックパッカーズ	17s2618smn	1y	1bk
+大山バックパッカーズ	0wypf0sveg	1v	1er
+安曇野バックパッカーズ	0z6xh127np	1v	1a9
+東京バックパッカーズ	0xpjo16fp1	1y	u7
+遊民バックパッカーズ	1ey8b1bxk6	3z	65
+バックパッカーズ イノーズプレイス	1degm19ujg	1y	6h
+バックパッカーズバー キャメル	0uueq0qpvp	5e	p7
+バックパッカーズフジ	0xtqi17jmx	1v	9p
+バックパッカーズフジ	0xtqy17kdu	1v	9p
+おたるないバックパッカーズホステル 杜の樹	1dpgf190n2	1y	5i
+五島バックパッカーズ ぽれ	0rtjy0ji95	1y	18s
+谷9バックパッカーズ大阪	0vfpk0x91i	1y	eb
+バックパッカーズ宮島	0uo730qdfs	1y	pi
+民泊バック・パッカーズ山肴	0s0uc0ns68	1x	y4
+バックパッカーズ 松本の宿	0yt2912ia4	1y	1ab
+バックパッカーズ風流	0w38f13b08	1y	1db
+バックパッカー&ペンションきらく	1czsn18dex	22	4e
+バック パッカー 水戸店	0z3cr17vt9	1a	17y
+バックビーツ	0t2fa0t0vq	3i	1eo
+バックビート	0vi1a0wkwe	5e	36
+バックビート	0xm08162h9	1k	ur
+バックファイヤ	0xqtc15nfi	2t	ut
+バックファット	0xq7i164ca	7	vc
+バックベイ	0vgsf0x89z	55	eb
+バック・ペイジ・レコード	0sgdx0onqp	2t	di
+バックボード	1ezrq1bv30	4a	65
+バックボーン	0uir00wipk	3d	au
+バックボーン	0y20s17y4y	50	aj
+バックボーン	12cbw14s71	59	t7
+バックボーンハウス	0xkei16997	4b	v3
+バックマンプレイス	0whla108a5	55	r5
+GROUND バックヤード	0xa4415ulx	59	10u
+ばっくやーど	0wmby142j2	1h	1cj
+バックヤード	0vcd710mxy	59	sb
+バックヤード	0xc2615rvc	59	10y
+バックヤード	0xhzt1674b	1a	v7
+バックヤード	0xziz16h2r	59	d4
+バックヤード	1d4ev19u2c	4b	6c
+バックヤードガレージ	0w0kj10fej	59	su
+バックヤードガーデン	0up3a0u5gc	1o	1dt
+BYG(バックヤードグリル)	1ctnh1aleh	v	88
+バックヤード ファミリー	0xuy015tq6	4a	ch
+バックヤード立山店	0zor2113xd	59	j2
+ダイナミックス/バックラッシュ	0x25p0zuxs	4a	lx
+バックラッシュ	0srb80mud4	55	12y
+バックリ山	0utoe0t0cz	45	n7
+バックルバニーレザーズ	0u3tv0pdtg	4a	jb
+バックロット・アクセサリー	0vfhe0x2on	28	en
+バックロット・アクセサリー	0vfpr0x2zv	28	en
+バックロットカフェ	0xqzz163uw	5j	vc
+くっく・ばっく垂水駅店	0vct80w9jk	50	39
+福田バック工房	0z3xb15clj	4a	16a
+シューズ&バック野口	0s2lg0leim	55	23
+掛川郵便局バック駐車練習場	0vnoj12lp7	5k	1cp
+ABCバッグ	1022q11bpv	55	j5
+やしまバッグ	0uq0x0u876	59	1dt
+サクライシューズ&バッグ	0yoi216s0k	4a	17d
+スガワラシューズ&バッグ	145lr191u7	4a	hs
+バッグ	14jpv19bjh	2o	nh
+大崎バッグ	0xp3f16cyj	55	ul
+空知バッグ	1ehu81b828	4a	8g
+シューズ&バッグAoki	0tnlf0rdbk	55	qs
+縁バッグ mien	0xlpa15w87	55	vh
+革のバッグmoe	0vtoy0vj81	55	2r
+バッグ アパレルグッズ ベル	0yyev1833v	4a	17p
+シューズ&バッグいしきりアルプ店	112sv10qzw	55	zq
+バッグエイジ	0wox51527d	55	105
+シューズ&バッグオカムラ	0vetf0u2p6	55	mx
+バッグクリーニング・エラン	0w3zp10940	59	s3
+シューズ&バッグ コア	0ris90liaa	55	18y
+バッグ コレクション モリタ	145vx16i8b	4a	ko
+バッグコレクション モリタ	15kf0199h3	2w	o3
+バッグコレクション モリタ	17gwm182gq	2w	15w
+バッグコレクションモリタ	169ce174zl	4a	164
+バッグサークル	0xnes15r3r	4a	u9
+バッグショップ・ナイトウ	0wjra106jz	28	rk
+バッグショップ山下	0ui360tj8t	55	1di
+シューズ&バッグスガワラ	145ly191ug	5h	hs
+バッグセレクト By OIOI	0t4ex0mbtl	55	138
+バッグセレクト By OIOI	0t4iy0mbzb	55	138
+バッグセレクト By Oioi	0xo9g16dwj	55	u7
+シューズ&バッグ タミヤ	16qqk171o0	5h	15s
+バッグと財布の専門店 目々澤鞄	0xrea16g4g	55	vj
+靴&バッグ ナポリ	0q6l80n21r	55	y2
+バッグのABURAYA エルパ店	0yhxd0ytuk	55	11r
+バッグのABURAYA ベル店	0yd6a0yqye	55	11r
+バッグのあつた	0pjeg0ojl8	55	i7
+バッグのあつたポート	0pje90ojli	2n	i7
+バッグのエガミ屋	0rw760mwuq	55	yi
+アジアンなバッグのお店 マグー	0y8kn16slm	4a	17q
+帆布バッグのお店 浦賀の三浦屋	0wog316a0u	4a	110
+バッグのカワノ	0sj9q0mj9a	55	124
+靴とバッグのクリーニング・修理・お手入れ専門店	0xnxa161wu	5h	ur
+バッグのフジハシ	0wwkp15v3f	4a	11f
+バッグのムラタ	1dfv619rhn	55	6a
+バッグのムラタ	1dpwm19032	55	5i
+靴とバッグの修理店 doek	0xpau161ft	50	ur
+バッグの小松屋	0stnr0ld8d	4a	1y
+バッグの岡田	0xkgj17jk4	55	93
+バッグハウス カネナオ	17g1t182ak	2w	15w
+バッグハウスキムラヤ	0riy70ljur	55	18y
+バッグファクトリー	0v5ih0x4bn	2w	e9
+バッグファクトリー	0xh3c16dvf	4a	v0
+小関バッグファクトリー	0xsc716in7	55	vj
+バッグマンささき	0vgdh0xdnj	4a	f9
+バッグミュージアム Hayni.	0vjiz0xahm	4a	ew
+バッグランドきもと	0yf9u0yrm2	55	11r
+シューズ&バッグリペアコーナー 銀座三越店	0xl7k16d3x	50	u0
+バッグワークス	0x9af0vrix	3d	3l
+バッグンナウン 二子玉川店	0xgtz162fj	4a	tz
+バッグンナウン新宿店	0xmr21685c	55	um
+バッグンナウン・西宮ガーデンズ店	0vln60wx6j	4a	3j
+バッグ修理Reterra(リテラ)	0tpqs0r99n	4h	qs
+靴・バッグ修理カウンター	0xl9n16d6m	50	u0
+靴バッグ修理・合鍵のメンディング	0xusm17joa	50	9p
+なるしまバッグ専門店	0y3mq179bh	55	18g
+丸光バッグ専門店	18my818g60	55	1c5
+バッグ工房nim(ニム) ATEIER SHOP	0wuw415nv1	55	11b
+バッグ工房 ヴィドゥルス	0xr0116eg4	59	ve
+Rootバッグ店舗<まてーれ 金沢ひがし茶屋街>	0zisf0zq3g	55	zu
+革色良工店~バッグ 靴修理メンテナンス	1dfc319rtd	50	6a
+バッケン	0oua40mmmn	w	1gd
+バッケンZiZi	0wfj510f9e	1f	rc
+バッケンウントヴラーテン	0xfv115tdg	5i	10d
+バッケン シューベルト 槙島店	0vyxz0xuua	1h	1j
+バッケンディヒター	0vqg70vd8j	1f	2r
+バッケン・ディヒター	0vqgo0vd8b	5i	2r
+バッケンバルト	0y51g16v51	1f	17q
+バッケンモーツァルト ナタリー店	0up1w0qe83	1h	pi
+バッケンモーツァルト ナタリー店	0upnj0qdtt	1h	pi
+バッケンモーツァルト ゆめタウン廿日市店	0uqz90qfs6	1h	pi
+バッケンモーツァルト福屋広島駅店	0uute0qqf8	1h	p9
+バッケンモーツァルト 西広島店	0uuxi0qmxw	1i	pe
+バッケンモーツアルト	0up2s0qe8o	4a	pi
+バッケンモーツアルト	0ur520qh6u	1o	pi
+バッケンモーツアルト	0uuwt0qmyt	5i	pe
+バッケンモーツアルト	0uvu60qopl	5i	pe
+バッケンモーツアルト ekie店	0uuyg0qqov	1i	p9
+バッケンモーツアルトカフェ	0uuib0qor2	1a	p7
+バッケンモーツアルトカフェ・モーツアルト	0uy5h0qpwu	1a	pb
+バッケンモーツアルトコンチェルトハウス	0uuu20qq52	1i	p7
+バッケンモーツアルトコンディトライモーツアルト段原	0utvg0qqs1	1h	p9
+バッケンモーツアルトそごう店	0uust0qp7a	1i	p7
+バッケンモーツアルトやきたてママン工房安古市店	0v0v60qnvk	1f	pb
+バッケンモーツアルト 中央通り本店	0uuju0qpo5	1i	p7
+バッケンモーツアルト 中島店	0uuaa0qoo1	1o	p7
+バッケンモーツアルト 向洋店	0utdw0qsvw	1f	ph
+バッケンモーツアルト 本社工場	0ur5e0qh69	47	pi
+バッケンモーツアルト 本通り店	0uul60qp8o	1a	p7
+バッケンモーツアルト 楽々園店	0us800qh55	1f	p8
+バッケン・モーツワルト	0ur3c0qdt8	5j	pi
+ばっけ屋	13l06159q9	28	tm
+粟島直売所 ばっけ屋	13l06159q7	4a	tm
+伊酒屋バッコ	0ykba156pi	1k	cu
+バッコス	0wvbj15okf	1k	11d
+らーめん ばっこ志	0vjuk0x6nx	5j	ep
+カキズキッチン バッサ	0zrjn10vzx	w	iv
+和牛焼肉 ばっされ	0syeg0mjtz	o	12m
+焼肉 ばっされ 太宰府店	0syex0mjsw	4k	12m
+ばっしゃ〜ん	0w03x0wa88	34	2m
+新宿バッシュ!!	0xn331682h	3i	um
+美容室バッシュ	125l914yxl	50	tc
+バッシュオート	0t4jb0m478	59	13c
+バッシュワーバリー	0zqmj103jy	1a	ix
+ばっしらいん	0a9tw0bczp	1o	wy
+ばっしらいん	0vmj50x0lo	8	2v
+バッシング・ポイント池原	0u3iy0y79i	2s	g1
+バッシングロード	0u2e30y88u	59	g1
+ばっしー	0wgbb104f2	7	r6
+バッジオ	0w3rk10srt	1k	rr
+ピッツェリア バッジョ	0xnee172ai	y	92
+炭火串焼 バッジョ	0xla915qu9	5j	uj
+銀座バッスル	0xl2b16cua	3i	u0
+バッソカフェ	0vfh60x83l	1k	eb
+バッソ・ダ・ミーア	0yi350ytwl	1p	11r
+寄席バッソ(静岡の落語会)	0w04o13duv	1b	1dc
+バッタが原	0w78r0xsgu	3g	10
+バッタチャン ネパール・インド レストラン	0xsq6163ro	1o	vc
+バッタもん	0xr7y168lw	1j	uv
+いきあたり ばったり	0rukb0rpwn	7	1e0
+吉甚 バッタリ カフェ	0ud8j0vrje	1a	2o
+バッタリ小屋	10nof15uam	4b	149
+バッターボックス城陽	0vsqq0xuhg	2s	1h
+手稲山口バッタ塚	1dmyn19hmw	3m	6e
+ばった屋	0sj7n0mjbf	1k	124
+静岡バッチ	0w1zk13fy2	4a	1dc
+バッチオ	0wrk910aap	w	rp
+ばっちこい	0xh3h1689y	1k	u8
+ばっちこい	0xkax167vz	7	v2
+新川ベースボールパーク バッチコイ!	105t311e76	2s	j6
+活力酒場 ばっちこい	135gc18qaz	1j	h7
+バッチコイ酒場 まるちゅう	0ylf015kbj	1j	cw
+ばっちばち	0xkup16laz	1o	uz
+馬着山	0xd6u0sj0m	45	oj	ばっちゃくさん
+ばっちゃの台所	0yfw2165nb	1k	bv
+カッチャル バッチャル	0xpit16abz	17	vi
+ばっちゃん亭	16hpf19th1	7	o0
+バッチャーレ ドリンクス&ダイニング	0x3h816uu9	1o	a9
+ばっちょ	0uybw0wwtw	5j	fs
+カルデラ バッチョ	0rg9g0nmv7	w	y6
+ばっちょう	1687619bnr	7	o0
+BACIONE (バッチョーネ)	0xj9r167ws	w	v7
+髪散山崎(ばっちりやまざき)	0ylmw0yvg7	50	11l
+バッチ屋	1221017uz2	7	15b
+バッチ屋	1223f17vtm	7	15b
+Bhatti(バッティ)	0vicx0xch5	7	ef
+バッティステーション	0win1105ew	8	r7
+バッティ ネパール居酒屋	0xpr816a8q	1j	vi
+バッティンクセンターSuper Dome	0vd0m0xs6n	1a	g6
+アミューズメント バッティング	0wag5108wf	2s	s3
+ナイス262ゴルフ&バッティング	0u9s00opgh	2s	jf
+ワセダオートテニス&バッティング	0xob1169p8	2r	um
+北陸バッティング	0ycct0yr96	2s	11r
+宮バッティング	0zdnn16l0a	2s	vt
+野球少年バッティング	0sbw70mm1o	2s	125
+観音寺バッティング・オートテニスセンター	0uah30tbwg	2s	1ds
+赤い風船バッティングクラブ	0x0st1601i	2s	10q
+バッティング・サポートクラブ・ルーキー	0z0xj14skc	2r	178
+バッティング・サポートクラブ・ルーキー	0z1m814svm	2s	178
+Novaバッティングスタジアム	0wzsq15xur	2s	10q
+Yonagoバッティングスタジアム	0x4es0sje9	2s	1f6
+まにわバッティングスタジアム	0w8kh0thb6	2s	n5
+バッティング スタジアム	111qo17nox	2s	15i
+三蟠バッティングスタジアム	0vbav0txuk	2s	mu
+大慶園 バッティング・スタジアム	0xsa116suu	2s	9n
+安中バッティングスタジアム	0z0bt14iqz	2s	16n
+島田バッティングスタジアム	0vs4t12ykx	2s	1cl
+札幌清田バッティングスタジアム	1dasx19y58	2s	6g
+沼津バッティングスタジアム	0wern14gkq	2s	1cu
+浅草バッティングスタジアム	0xoe316fbc	2s	u7
+紀州バッティングスタジアム	0ugqt0whig	2s	au
+臼井バッティングスタジアム	0xpi6179eq	2s	91
+苫小牧バッティングスタジアム	1cj031aab7	2s	88
+西神戸バッティングスタジアム	0veff0w86g	2s	39
+諫早バッティングスタジアム	0riao0lkkc	2s	18y
+野庭バッティングスタジアム	0wz6h15xol	2s	10q
+長瀞バッティングスタジアム	0yjnk14ycr	2s	da
+門真バッティングスタジアム	0vkzj0xeat	2s	ft
+阿南バッティングスタジアム	0tull0vdcz	2s	qb
+静清バッティングスタジアム	0w46n13h8a	2s	1dc
+駒沢バッティングスタジアム	0xhfv164p3	2s	tz
+高尾バッティングスタジアム	0xid915cad	2s	u3
+西神戸バッティングスタジアムウッタリーナ	0vefc0w86m	2s	39
+バッティングスタジアムサージ宝塚店	0vqcx0wyba	2s	2t
+バッティングスタジアム ルート16	0xrro173nw	2s	92
+水巻バッティングセンタ	0tpz90mx0m	2s	132
+BASIC バッティングセンター	0sn9q0mjvw	2s	2b
+JOY SPORTS バッティングセンター	0u6rm0uv1e	2s	q5
+Kscバッティングセンター	0xqor16gjt	2s	vj
+NBC長岡京バッティングセンター	0vz6l0xnsy	2s	1s
+OBCバッティングセンター	0wtd30zm6c	2s	lr
+PUGバッティングセンター	0vhwc0x396	2s	ev
+Wagoバッティングセンター	0dli70gs8f	2s	wb
+いちのせバッティングセンター	0tebd0x51d	2s	ao
+しまなみバッティングセンター	0u4lq0rtff	3n	qg
+たいらバッティングセンター	0aaef0bcd8	2s	wy
+みたけバッティングセンター	16b4f199yc	2s	o0
+アクティブ Akiba バッティングセンター	0xnbk16dtd	2s	u6
+アピナ バッティングセンター	0zq331357g	2s	1at
+アミスポプラザ三津バッティングセンター	0tp4p0ral5	2s	qs
+イーグル バッティングセンター	0xqrp16iwv	2s	vf
+オークラランド バッティングセンター	0xivz163db	2s	tz
+グランド田川バッティングセンター	0t6tk0n81r	2s	134
+スポーツショップしまかわバッティングセンター	0i0050kb7e	55	1fs
+バッティングセンター	0sb4r0m95s	2s	12i
+バッティングセンター	0uq010vvm9	4b	32
+バッティングセンター	0v3wj0x3d7	2s	fw
+バッティングセンター	0wru70t81a	2s	n5
+バッティングセンター	0x4fa0sjdx	2s	1f6
+バッティングセンター	0xpp116uqr	2s	a6
+バッティングセンター	0xudu1611b	2s	c3
+バッティングセンター	0y9uw12xwq	3n	1am
+バッティングセンター	0zr1310ub4	2r	iv
+バッティングセンター	13cnl17oel	2s	jx
+バッティングセンター	169dy17680	2s	164
+バッティングセンター	18li017s5n	2s	1b7
+バンダイ松阪三雲店 バッティングセンター	0vaja0zep5	2s	j
+ピッチャーガエシ 札幌市のバッティングセンター	1d73h19r9e	2s	6c
+ベースボールジム 839 (バッティングセンター)	0vd7w0xibz	2s	dy
+ワイド バッティングセンター	0wafq108xb	2s	s3
+七生バッティングセンター	0xj8t15kyt	2s	up
+七隈バッティングセンター	0t1mf0m7rb	2s	139
+三冠王 バッティングセンター	0s9tf0kots	2s	18j
+三園バッティングセンター	0wnys13wev	2s	1ci
+三室バッティングセンター	0y1et16629	2s	bm
+三次バッティングセンター	0vqms0rils	2s	ox
+三萩野バッティングセンター	0tqai0nbsu	2s	128
+三軒茶屋バッティングセンター	0xj0g165o8	2s	tz
+中央バッティングセンター	0uohc0tr13	2s	1dk
+中山バッティングセンター	0x8z015vx2	2p	10u
+中山バッティングセンター	137uc18mvr	2s	h5
+中島バッティングセンター	0v9gw0tgc7	2s	mo
+中島バッティングセンター	0xpzy12git	2s	1b2
+中日バッティングセンター	0wz1y0zvx0	2s	lx
+丸一バッティングセンター	0xtow163tu	2s	uv
+丸光バッティングセンター	0z5za134sm	2s	193
+丸子橋バッティングセンター	0xee3165gu	2s	107
+五十嵐バッティングセンター	10p8t14ilu	2s	t3
+五所川原バッティングセンター	18lis17s3t	2s	1b7
+井原バッティングセンター	0v9s50sv2h	2s	mn
+井原バッティングセンター	0va4h0suyk	2p	mn
+伊勢バッティングセンター	0v3f70zoif	2s	2
+元町バッティングセンター	1dig819t43	2s	6f
+八尾バッティングセンター	0vdyc0xfe6	2s	dy
+八日市バッティングセンター	0wcwi0yrsh	2s	xm
+八王子バッティングセンター	0xj0w15ete	2s	u3
+八甲田バッティングセンター	18if618g6y	3g	1c5
+八甲田バッティングセンター	18ku018j6s	3g	1c5
+公園南バッティングセンター	0vacp0x9vs	2s	ed
+前橋バッティングセンター	0z31514y24	2s	16g
+前橋バッティングセンター	0z3x314xe9	2s	16g
+前沢バッティングセンター	14vu019ao4	2s	nq
+前沢バッティングセンター	1516x19b3z	2s	nq
+加西バッティングセンター	0vzpz0vtck	2s	2n
+加須バッティングセンター	0yky215wrz	2s	bz
+北勢バッティングセンター	0wd930zevc	2s	0
+北山バッティングセンター	0vkt111aeu	2s	sp
+北柏バッティングセンター	0y1sa16v8p	2s	9w
+北鈴バッティングセンター	0vl4l0whpl	2s	38
+北陸バッティングセンター	0ycd80yr9o	2s	11r
+十條バッティングセンター	0tqq50nbce	2s	128
+千葉レジャーランド バッティングセンター	0xev817pbw	3n	9l
+千葉北バッティングセンター	0xlaa1756n	2s	97
+南光台バッティングセンター	1385t18t9j	57	h5
+友井バッティングセンター	0ve0j0xeyu	2s	f9
+古河第一バッティングセンター	0yprd16bvy	2s	17j
+吾妻バッティングセンター	0zj4t14f60	2s	16e
+和光バッティングセンター	0xue21610v	2s	c3
+和光市 バッティングセンター	0xuyr15zzf	2s	cl
+国分バッティングセンター	0si6v0mkpx	2s	124
+城東バッティングセンター	185is17xk1	2s	1br
+塩田バッティングセンター	0z29a1303g	2s	193
+夏見台バッティングセンター	0xpp216ur6	2s	a6
+大和バッティングセンター	0v9r70xouk	2s	gr
+大塚バッティングセンター	0xpsd16aeb	2s	vi
+大川バッティングセンター	0sb4n0m962	2s	12i
+大曲バッティングセンター	15qik17ux4	2s	15u
+大河原バッティングセンター	12ouu18gtv	2p	hg
+大町バッティングセンター	0zc8i12aga	2s	19n
+大野バッティングセンター	0xb7215nde	2s	115
+大野台バッティングセンター	0xc7v15lv5	2s	115
+大館バッティングセンター	17h4y182oq	2s	15w
+大黒ゴルフ バッティングセンター	0rbu20l5s7	2l	190
+天和バッティングセンター	0vm0c0ur7b	2s	3m
+太田バッティングセンター	0yueu15j76	2s	16l
+太陽バッティングセンター	12y6d18s1l	2s	hb
+奈良バッティングセンター	0vfx30xvhn	2s	gb
+妻木バッティングセンター	0yi0c173jr	2s	17b
+宗像バッティングセンター	0tjnj0mlss	2s	12o
+宜野座バッティングセンター	0dwbg0h34s	2s	ww
+宜野湾バッティングセンター	0dful0gnlt	2s	wx
+宝永バッティングセンター	0t2d40t1va	2s	1eo
+宮古バッティングセンター	163fn1b0m7	2s	nr
+宮子バッティングセンター	0yzvs1533f	2s	16f
+富士バッティングセンター	0vlzt0vsp2	2s	2l
+富士バッティングセンター	0xdpv169qp	2s	ue
+寺尾バッティングセンター	12bub14or8	2s	td
+小松バッティングセンター	0z4mh0z9br	2s	zi
+小浜バッティングセンター	0x9so0xre4	2s	11n
+山の手バッティングセンター	1dfgc19no2	2s	6i
+山田バッティングセンター	0yxea16qha	2s	186
+岐大バッティングセンター	0wzo80ztjg	2s	lx
+岡崎中日バッティングセンター	0w3zs10rxm	2s	rr
+川下公園バッティングセンター	1dfef19yex	2s	6h
+平野バッティングセンター	0vda60xbzk	2s	ei
+広野バッティングセンター	183g117xhg	2s	1br
+彦根バッティングセンター	0woxe0yv76	2s	xj
+後楽園バッティングセンター	0pm4t0nld8	2s	i8
+御殿山バッティングセンター	0vsj60xk04	2p	fb
+戸坂バッティングセンター	0uxyz0qre5	2s	pd
+打田バッティングセンター	0ukkr0wy3r	2s	ba
+扶桑中日バッティングセンター	0wxi0107vy	2s	rx
+掛川バッティングセンター	0vod112nrx	2s	1cp
+新大宮バッティング センター	0y4j115zue	2s	bn
+新宿バッティングセンター	0xn5t168ei	2t	um
+新富谷バッティングセンター	13csy18rzt	2s	hk
+新森バッティングセンター	0vjm60xd9p	2s	f1
+新横浜バッティングセンター	0x9x6163lg	2s	10p
+新橋バッティングセンター	0x2tl15srx	2s	10o
+新琴似バッティングセンター	1dl5d19mw7	4b	7n
+新瑞バッティングセンター	0wegl10an4	2s	ri
+早稲田バッティングセンター	0xob3169p0	2s	um
+旭バッティングセンター	0xoxh1890x	2s	9r
+星久喜バッティングセンター	0xfo9176p1	2s	96
+春日町バッティングセンター	0xrpr1640q	2s	vc
+春日部東バッティングセンター	0y98q16cpw	2s	ck
+月寒共進バッティングセンター	1dd2e19wf7	2s	6j
+木更津バッティングセンター	0wy8616r1b	2s	9s
+本厚木駅前バッティングセンター	0x3a115hyy	2s	100
+本庄バッティングセンター	0ytn4154ru	2s	cm
+杉田バッティングセンター	0wyhg1613g	2s	10s
+村井バッティングセンター	0yoid12ias	2s	1ab
+東京バッティングセンター	0xgbh15wo4	2s	108
+東名豊川バッティングセンター	0vsho11ax7	2s	sm
+東広島バッティングセンター	0uu4x0ra66	2s	pj
+東広島バッティングセンター	0uvq30rbr1	2s	pj
+東部バッティングセンター	0z5rt14wba	2s	16g
+東金バッティングセンター	0xbww17pad	2s	9u
+松江バッティングセンター	0xnl516l5d	2s	uz
+柱本 バッティングセンター	0vpr90xg3w	2s	fv
+柳井バッティングセンター	0txkv0pxv6	2s	jj
+柳町バッティングセンター	1d8ow1dr55	2s	8s
+柴崎バッティングセンター	0xjv815xgb	2s	vh
+栄バッティングセンター	0xw3516n56	2s	9v
+桂バッティングセンター	1db811ganh	2s	8l
+桶川バッティングセンター	0yb8g15xjz	2s	cr
+梅田バッティングセンター	0xsm116fq7	2s	vj
+森本バッティングセンター	0vezz0xu6v	2s	g6
+楠根バッティングセンター	0vh3m0xem2	2s	f9
+横手バッティングセンター	15f3i1821z	2s	15z
+水島バッティングセンター	0v5p60tfok	2s	mo
+氷川台バッティングセンター	0xrk01653t	2s	vc
+江別バッティングセンター	1dibp1a5ht	2s	6w
+池田バッティングセンター	0vrgs0x2tz	2s	fd
+池袋バッティングセンター	0xptm169bk	2s	vi
+汲沢バッティングセンター	0wzm615tef	2s	10l
+河内長野バッティングセンター	0uzoq0xdbc	2s	fe
+河南町バッティングセンター	0v3xf0xhrz	2s	ff
+河口湖バッティングセンター	0x8l5147nj	2s	ky
+津山バッティングセンター	0w9s50tyu8	2s	n1
+洲本バッティングセンター	0uq0p0vvlr	2s	32
+流山バッティングセンター	0xy0f16odt	2s	9z
+浜田バッティングセンター	0t7d60mdmg	2s	13b
+海老名バッティングセンター	0x46m15k5z	2s	111
+湖北台バッティングセンター	0y07q170q8	2s	9q
+湯沢バッティングセンター	1541j17xjo	2s	160
+滑川バッティングセンター	0ydoh15h8y	2s	cv
+滝尾橋バッティングセンター	0sd240ox5k	2s	dk
+熊谷バッティングセンター	0ymei15hvz	2s	cw
+田原本バッティングセンター	0v6mh0xuyq	2s	gu
+甲子園バッティングセンター	0tyf20o0tm	2s	je
+甲子園バッティングセンター	0vj6g0wymo	2s	3j
+百年バッティングセンター	0x6ck1051y	2s	mi
+皆生バッティングセンター	0x4qr0smah	2s	1f6
+相模原バッティングセンター	0xdme15h1l	2s	114
+眞星バッティングセンター	0zrl516tkx	2s	vm
+石鎚バッティングセンター	0ts6a0s7sv	2s	qw
+神山バッティングセンター	0xsoh15w4s	2s	us
+福山バッティングセンター	0v3820sqb2	2s	po
+福島バッティングセンター	123u817v0p	2s	15b
+空港バッティングセンター	0wpaf108kl	2s	sl
+粕川バッティングセンター	0z6px156y1	2s	16g
+綱島バッティングセンター	0xb25163mf	2s	10p
+緑井バッティングセンター	0v0at0qq1p	2s	pb
+羽黒バッティングセンター	0z1vo177r0	4b	17x
+芝バッティングセンター	0xxvw167ph	2s	cb
+花園バッティングセンター	0uq5e0u4o4	2s	1dt
+芽室バッティングセンター	1d4091dfrr	2s	86
+若江バッティングセンター	0vej40xg7u	2s	f9
+茅野バッティングセンター	0ya1212xtj	2s	1am
+草加バッティングセンター	0xxts16ebo	4h	d4
+菱江バッティングセンター	0vgjw0xgzy	2s	f9
+薮塚バッティングセンター	0z2b115avj	2s	16l
+西仙台バッティングセンター	135md18lpz	2s	h7
+西帯バッティングセンター	1d4ca1dmzc	2s	5n
+西脇バッティングセンター	0w3ej0w2oj	2s	3k
+西麻植バッティングセンター	0u5ps0uq90	2s	px
+諏訪バッティングセンター	0yfnd12rd0	2s	195
+豊栄バッティングセンター	12gei155r2	4b	t8
+豊里バッティングセンター	0vl9g0xahv	2s	em
+赤穂バッティングセンター	0vm0j0ur7r	2s	3m
+越谷バッティングセンター	0y1l316ei1	2s	d9
+越谷バッティングセンター	0y1m216dsd	2s	d9
+越谷バッティングセンター	0y23l16f9u	2s	d9
+那珂バッティングセンター	0z9xo17xxe	2s	18b
+都南バッティングセンター	165jc19c7c	2s	o0
+都留バッティングセンター	0xb9g14ihj	2s	ld
+野里バッティング・センター	0vqmt0wzze	2s	2t
+鏡坂バッティングセンター	0sivb0neyw	2s	do
+関堀バッティングセンター	0zlaz16ndv	2s	vt
+阪南バッティングセンター	0urm60wnzi	2s	fu
+阪神青木バッティングセンター	0vjhv0wqze	2s	3a
+阿見バッティングセンター	0yckp17avk	2s	18d
+霧島バッティングセンター	0p5eb0npsk	2s	im
+青木バッティングセンター	0vjhq0wqz5	2s	3a
+青森バッティングセンター	18nda18d9d	2s	1c5
+須磨バッティングセンター	0vfr70wdcy	2s	3e
+須磨山麓バッティングセンター	0vgr60wf2r	2s	3d
+飛騨バッティングセンター	0ylzu110vg	2s	ml
+香芝バッティングセンター	0v7g30xnds	2s	gx
+馬立バッティングセンター	0yfhq16onz	2s	17l
+駅南バッティングセンター	0z2q917vpk	2s	17y
+高山バッティングセンター	0vlil11d2w	2s	sp
+高森バッティングセンター	0xb6412b17	2s	1b4
+高砂バッティングセンター	1d16d18h74	2s	4e
+高陽バッティングセンター	0v0tj0qwjn	2s	pa
+鳴海バッティングセンター	0wb4t10c6i	2s	rj
+鴻巣バッティングセンター	0yg6g15sh9	2s	dd
+鶴ヶ峰バッティングセンター	0x66n15vzh	2s	10m
+鶴岡ゴルフガーデン	1441m16jiq	2s	ko	バッティングセンター
+バッティングセンターA-1	0pgeg0ogmp	2s	i7
+バッティングセンター Full Swing	0pl6z0ofnv	2s	i7
+雫石バッティングセンター Home-Run King	167mr18x8i	2s	oc
+バッティングセンターJoy	0vsqk0xuh4	2s	1h
+東京バッティングセンター No.3	0xhkj15x0j	2s	108
+東京バッティングセンターNo.3 テニスコート	0xhku15wz4	2s	108
+バッティングセンターアイシマ	0yeiy169jn	2s	cn
+バッティングセンター アスカ	0xtjh15v3d	2s	v1
+七生バッティングセンター・オートテニスセンター	0xj7z15kz6	2s	up
+バッティングセンター シャローム	0vlqq0x2rw	2s	2v
+バッティングセンター シャローム 伊丹店	0vpej0x07j	2s	2j
+バッティングセンター スタジアム31	0xlab13nh8	2s	l8
+バッティングセンター トミタ	0rmzw0mlt8	2s	yu
+バッティングセンターナイン	0pleb0oj8f	2s	i7
+東京バッティングセンター ナンバー3	0xhkb15x01	2s	108
+バッティングセンターニュー富田林	0v45o0xgdh	2s	f2
+バッティングセンター ニュー泉大津	0v2ff0x14a	57	fi
+バッティングセンター パル	0xj1m13x8w	2s	l9
+東京バッティングセンター パート3生田店	0xgbk15wod	2s	108
+東京バッティングセンター パート3生田店1	0xgb915wnz	2n	108
+東京バッティングセンター パート3生田店2	0xgah15wo0	2n	108
+バッティングセンター ヒロタ	0x0vm15po3	2p	11d
+バッティングセンター ピッチャーガエシ	1dicg19klt	4b	6e
+バッティングセンター フルスウィング	1f3vs1g2sq	2s	7w
+バッティングセンター ベースボールキングダム	0z2bl16997	2s	vx
+バッティングセンター ホームランドーム 岡山店	0vgyb0tznl	2s	mu
+寺尾バッティングセンターリバプール	1amxv18epc	2s	4h
+バッティングセンターワイワイ	0w4sv0stj5	2s	mz
+バッティングセンター上社店	0wilo10g9x	2s	rb
+バッティングセンター下倉田	0wynk15w1l	2s	10l
+バッティングセンター 名張	0vcd50yipw	2s	5
+バッティングセンター 四条	0v2z30xu78	2s	gq
+バッティングセンター大宮スタジアム(茨城県常陸大宮市)	0zg8217qum	2s	17t
+KSCバッティングセンター 小山店	0yydn16h1b	2s	vu
+バッティングセンター山口	0y3a615qir	2s	cd
+バッティングセンター後楽園	0u5jk0oria	2s	jo
+バッティングセンター木津川	0vl470xwv2	2s	1m
+バッティングセンター木津川BCK	0vl4o0xwuk	2s	1m
+バッティングセンター木津川駐車場	0vl4u0xwtr	5k	1m
+バッティングセンター東光	1ewcp1bztd	2s	65
+北陸バッティングセンター武生	0y4uy0yn1b	2s	11u
+バッティングセンター永山	1ezt71c17c	2s	65
+バッティングセンター 海ぼうず	0sl5i0on3p	2s	di
+侍バッティングセンター深谷	0yo0215d8z	2s	cu
+バッティングセンター滝の宮/滝の宮オートテニスセンター	0tvzh0sgtr	2r	qp
+バッティングセンター瀬戸	0ur1w0u28g	2s	1dt
+バッティングセンター瀬戸内	0u0jm0t2ns	2s	ql
+バッティングセンター王様	17aa61anp8	2s	ni
+城東バッティングセンター 環状線店	187n717w8f	2s	1br
+バッティングセンター甲子園	0wk2j0zydi	2s	s7
+バッティングセンター眞星	0zrl016tkr	57	vm
+バッティングセンター 福山ドーム	0v2ee0sqtf	2s	po
+バッティングセンター緑地	0vnnf0x7ny	2s	e0
+バッティングセンター西山	0w0qd0xlue	2s	1s
+バッティングセンター遊Big	0t6860mdi4	2s	13b
+バッティングセンター金太郎	0wqqg152qa	2s	105
+バッティングセンター 鏡坂	0siva0neyk	2s	do
+バッティングセンター高光	0seh90qxzi	2s	qn
+バッティングゾーン・秋ヶ瀬	0xzzp1609v	2s	bk
+スポガ バッティングドーム	0sjbp0mkho	2s	124
+バッティングドーム	0vvs9109pp	2r	r3
+バッティングドーム	0xlnx169ev	2s	um
+ミナミ草津 バッティングドーム	0w5pi0y78n	2s	xt
+八戸バッティングドーム	17yfq1a3q1	2s	1bh
+大村バッティングドーム	0rop10lbpi	2s	18m
+天王バッティングドーム	16j9z16wga	2s	161
+小田原バッティングドーム	0wpz71530v	2s	105
+打撃屋 バッティングドーム	0x9h9176u7	2s	9m
+梅田バッティングドーム	0vin50x86p	2s	ee
+港バッティングドーム	16cgv1708q	2s	164
+神宮バッティングドーム	0xlnv169f1	2s	um
+芝バッティングドーム	0xxw1167pl	2s	cb
+長浜バッティングドーム	0wy450ywwv	2s	xx
+バッティングドーム23	0t02c0svph	2s	1eo
+バッティングドームコロナ	0vvq7109pl	2s	r3
+バッティング・パレス	0wxxq15hxj	2s	10e
+バッティングパレス 湘南平塚	0wxwg15hzl	2s	10e
+バッティングパレス相石スタジアムひらつか	0wvxg15gk7	2r	10e
+バッティングパレス秦野	0wygt152y4	2s	118
+バッティングパレス 秦野店	0wygu152xu	2s	118
+蒔田バッティングパーク	0x2s9161do	2s	10k
+西宮の沢バッティングパークピッチャーガエシ	1dice19klw	2s	6e
+バッティングパーク・ブンブン	0x8yn1625l	2s	10p
+新横浜バッティングパーク ブンブン	0x8yy1625w	2s	10p
+バッティングパーク蒔田	0x2si161de	2s	10k
+バッティングプラザ大泉	0xscq15yxj	2s	vc
+バッティングマシン	0pvun0ondt	2s	ib
+バッティングマシン販売/レンタル	0w2ar10ruh	2s	rr
+バッティングららら三郷店	0wlxp10jhq	2s	rq
+バッティングららら千音寺店	0whls1020b	2s	r6
+バッティングららら小牧店	0ws5w1099r	2s	rp
+バッティングららら 尾西店	0wtdy0zwjh	2s	r0
+バッティングららら 港店	0wcqe1046u	2s	rg
+バッティングららら牛野店	0wrjw101ri	2s	r0
+バッティングららら篠木店	0wp0e10eo2	2r	s0
+バッティングららら緑店	0wcvb10by9	2s	rc
+桐生バッティングワールド	0z4lp15fy9	2s	16u
+バッティング専科高崎店	0yyd714sv3	2s	178
+清水公園バッティング練習場	0y7an16kap	2s	ab
+バッティング練習施設 ビクトリー	0wp7x10psq	2r	s9
+中里バッテイングセンター	108rd14eco	2r	tj
+ばってら さか伊	0wik1107yz	3	r5
+バッテラロック	0vghs0x7nb	3	et
+ソバサンカク×バッテラロック 福島店	0vhz00x6wk	7	es
+バッテラ道産酒平三	1ddc819stf	1k	6j
+戸口バッテリー	0y02i15fsz	59	db
+村上バッテリー	0xlgm16o5e	3b	9n
+近江バッテリー	155aa17rck	47	166
+関東古河バッテリー	0z0wz151ik	4a	16g
+鷹取バッテリー	0w5sc10kas	59	sd
+バッテリー Battery hair&make 御幣島店	0vj550x4ha	50	ev
+バッテリーカー	0vsxv0vhy5	57	2r
+バッテリーカー	0w8na10jht	5l	r1
+バッテリーカー	0x9m6102qh	3g	mi
+バッテリーカー	0yz4t15idy	2s	16l
+バッテリーカー	0ze1v16kaw	4b	vt
+バッテリーカー & おもしろ自転車	0zmag16t3p	2s	w9
+バッテリーカーコーナー	0za4y16g7b	2s	vr
+こどもひろば(バッテリーカーのりば)	0z9o216g9j	3g	vr
+バッテリーカー乗り場	0y61215zmj	3g	bt
+バッテリーゴルフスクール	0va6e0xnxt	2s	gs
+バッテリースーパー堺店	0v5g30x4cy	59	e9
+Bws バッテリーズ ウェッブ ストア	0vgkd0x5tl	59	et
+バッテリーのことならバッテリーヤ関谷	0pijj0ohdp	59	i7
+バッテリーのトラブル24	0u22t0pefa	59	j8
+バッテリーのトラブル24	0u5gj0p85j	59	jb
+バッテリーのトラブル24	0ulea0wsdt	59	aw
+バッテリーのトラブル24	0vc330tsn7	59	mw
+バッテリーのトラブル24	0vm5m0u1fo	59	nc
+バッテリーのトラブル24	0vq820ynqk	59	3
+バッテリーのトラブル24	0vv431396d	59	1d0
+バッテリーのトラブル24	0w7z20xr7f	59	10
+バッテリーのトラブル24	0w80o0y8d7	59	xn
+バッテリーのトラブル24	0wbqp0u0oy	59	n1
+バッテリーのトラブル24	0wjvx164cb	59	zv
+バッテリーのトラブル24	0wq4t15zia	59	11c
+バッテリーのトラブル24	0wvqm0vt6p	59	31
+バッテリーのトラブル24	0wz6r15xtg	59	10q
+バッテリーのトラブル24	0x23315kim	59	111
+バッテリーのトラブル24	0x5k815t3i	59	10m
+バッテリーのトラブル24	0x6d115yxc	59	10t
+バッテリーのトラブル24	0xlzu140nf	59	l1
+バッテリーのトラブル24	0xn97160xo	59	ur
+バッテリーのトラブル24	0xqve169ny	59	u5
+バッテリーのトラブル24	0y7xy175ms	59	181
+バッテリーのトラブル24	0y8bh15kn7	59	c4
+バッテリーのトラブル24	0yarc15x47	59	cr
+自動車バッテリーバスケスコーポレーション	0xu6o16jwk	59	vf
+バッテリー上がりクルマお助け24座間店	0x5rm15jxg	59	10f
+バッテリー上がりクルマお助け24福生店	0xp7t15g7d	59	v9
+バッテリー上がり緊急隊・世田谷区	0xihn164i2	59	tz
+バッテリー上がり緊急隊・八王子市	0xj3c15bxo	59	u3
+バッテリー上がり緊急隊・品川区	0xg541681r	59	u8
+バッテリー上がり緊急隊・文京区	0xo7n16baf	59	ul
+バッテリー上がり緊急隊・新宿区	0xmnw1696m	59	um
+バッテリー上がり緊急隊・杉並区	0xnlf160bk	59	ur
+バッテリー上がり緊急隊・板橋区	0xr8j169gz	59	uv
+バッテリー上がり緊急隊・江戸川区	0xkik16lby	59	uz
+バッテリー上がり緊急隊・江東区	0xkta16h49	59	v0
+バッテリー上がり緊急隊・渋谷区	0xjwr169p8	59	v2
+バッテリー上がり緊急隊・目黒区	0xikk168hu	59	v7
+バッテリー上がり緊急隊・荒川区	0xqpr16e8q	59	ve
+バッテリー上がり緊急隊・足立区	0xs7p16i03	59	vj
+電動自動車バッテリー充電ロッカー	0v9sc0xbar	3f	fa
+電動自転車バッテリー再生・修理専門店	0xni916jka	52	uz
+古河バッテリー前	0zujt169ti	31	vw
+中部バッテリー商会	0dl770gr5f	4a	x3
+仙南バッテリー商会	12l8718697	59	hw
+岡本バッテリー商会	0w5yu0usbi	59	2k
+木崎バッテリー商会	0yega14xv4	59	d1
+棚沢バッテリー商会	0xu2815bkk	59	vl
+角館バッテリー商会	15zvg183q9	4a	15q
+鈴木バッテリー商会	0vh2k130ez	59	1d2
+高木バッテリー商会	0umxs0tkct	59	1dh
+井上バッテリー工業所	0wxej15mle	2a	11b
+吉田バッテリー工業所	0y5pk15rfz	4a	cd
+小沢バッテリー工業所	0wv8w15qb1	59	11d
+鈴木バッテリー工業所	0w38h13dc6	59	1db
+美容室バッテリー 御幣島店	0vj550x4hp	50	ev
+平田バッテリー機器	0sz620md6t	59	13t
+小山内バッテリー社 弘前店	187c217ws1	59	1br
+バッテリー買取ドットコム奈良	0v2kk0xocl	38	gv
+バッテリー買取ドットコム米原	0wt9g0ywx9	38	xs
+E‐バッテリー - 電動アシスト自転車部門	0xtba16kbv	52	vf
+恵那バッテリー電装	0x4ow11dzx	59	li
+ばってん	0t3rw0masz	o	136
+ばってん	0uuep0qpqd	7	p7
+ばってん	0vpiu0xl9h	5e	dx
+ばってん	0w834107u3	n	s3
+ばってん	0x5vp15grw	7	100
+ばってん	0xgbc165pk	7	v7
+焼肉処バッテン	0xm9m16dxd	o	u0
+大曲バッテングセンター	15qin17uxd	2s	15u
+三条バッテングセンター後楽園	11six14ojs	2s	sv
+ばってんずし	0vl1t0wvbq	3	3j
+ばってんの湯	0rdqv0n0kl	50	ys
+ばってんの湯	0s29a0kzy1	50	18j
+天然温泉 ばってんの湯	0s29g0kzy4	4s	18j
+ばってんや長衛	0vn790x8n5	5i	e0
+ばってんや長衛	0vn790x8n6	7	e0
+ばってんよかとぉ	0vfih0x88d	1j	eb
+バッテンよかとぉ	0vi3n0x7xi	7	ee
+バッテンよかとぉ	12dwq14ur2	1j	t7
+博多串焼きバッテンよかとぉ	0vg540x85p	7	eb
+博多串焼き バッテンよかとぉ JR大阪駅バルチカ03店	0vie80x7fo	7	ee
+博多串焼きバッテンよかとぉとほ三十歩	0viq70x8wg	1j	ee
+博多串焼き バッテンよかとぉ新今宮えびす横丁店	0vef90x87p	1o	eo
+博多串焼き バッテンよかとぉ 鶴橋店	0vfmg0xad3	1o	eh
+バッテンよかとお	0viri0x8w3	7	ee
+ばってんラーメン	0s8960kuf7	n	18j
+三代目釜匠 ばってんラーメン	0wyse10bhx	n	sa
+九州釜焚きとんこつ ばってんラーメン	0x4vj15x6s	n	10m
+ばってんラーメン 城西店	0ouu60ml01	n	1gd
+ばってんラーメン 町田店	0xd0a15mvj	n	v6
+九州釜焚きとんこつ ばってんラーメン 鴨宮店	0wqzw153ur	n	105
+ばってん中津川本店	0xdjp11eq5	1b	li
+ばってん 八丁堀店	0uuph0qpmz	1k	p7
+ばってん博多	0vf240tui4	7	mv
+ばってん博多	1ftgf1bzup	1k	53
+ばってん堂	0rpcv0mxdi	1e	yq
+ばってん 富山	0zsug10wcp	1o	iv
+ばってん山内	0xpnr169kp	7	vi
+ばってん栄店	0wi8t108bx	o	r5
+九州炭火酒場 ばってん 神田西口店	0xmqt16dgq	1j	u6
+ばってん草	0t13c0maat	1k	137
+ばってん軒	0xq4g16mkp	12	uz
+ばってん酒蔵	0sena0m2s0	1m	1w
+ばってん酒蔵 唐人本店	0sf420m2ni	1m	1w
+ばってん酒蔵唐人本店	0sgee0m33w	1m	1w
+ステーキハウス ばってん長崎	0wppt103d6	q	r0
+MRバット	0v2620xwr8	2t	gq
+大衆酒場福山バット	0v1xr0sn64	1j	po
+黄金バット	0vinr0x8uu	50	ee
+バットカンパニー	0xxm715w24	28	br
+ナッシング バット けん玉	0vo110x0fq	1a	2j
+バットトレーディング	0zuwz138iu	59	1at
+バットのパワークリスタルハント	0vtkj0zgbw	4b	r
+バットバー	0x8qh1666r	1k	10z
+バットボーイ	0xwig15zgb	50	cl
+バットマン	0x98n127j4	5j	1b0
+バットマン	13sl318xvo	57	hf
+南砺バットミュージアム	0zhq410617	51	iu
+バットモーターサイクルインターナショナル	0y06u16aza	59	cb
+ビートルズライブハウス バットルズ	1detp19rr7	3i	6a
+北岳バットレス	14k8i16k6b	1b	ki
+越沢バットレス	0xvj2150fs	2s	uf
+越沢バットレスキャンプ場(閉所済)	0xvgs150di	25	uf
+バット博士記念ホーム	0xfbh15ln3	3d	v6
+バット屋本舗	1citw1abn6	4a	88
+木製バット工房匠	0v2tv0xs0s	3d	gq
+福光の野球バット発祥の地	0zhmy105to	57	iu
+河合バット製作所	0zi1i104it	4a	iu
+神岡バット製作所	0xjwm16zv1	2s	9a
+バッドアスコーヒー	0yh5d171oa	1b	17b
+バッドアスコーヒー ルララこうほく店	0xbqg15yn6	1b	10w
+バッドアスコーヒー 館山店	0w5sc16l3u	1b	ai
+バッドカンパニー	0xxm915w1y	27	br
+バッドガールズ	0dbr30gfrp	50	xe
+バッドデザインカンパニー	0xk73167rr	3d	v2
+理髪堂バッドナイス高円寺店	0xnvf16425	50	ur
+サイクルショップ バッドフロッグ 東京	0xfau16av5	2t	u8
+バッドボーイ美容室	0xwij15zg6	50	cl
+バッドムーンレーシング	0y0jy16ksf	2e	bs
+グレイシー バッハ	0vhec0wkig	2s	36
+ドルチェ バッハ	0xgrz16a8g	4a	u8
+居酒屋 バッハ	0xk45167v4	1j	v2
+バッハアカデミー	0y4l316375	41	bi
+バッハアルプ湖	0yjsr11ta7	46	1ab
+バッハ オルゲル ハウス Bach Orgel Haus	1ey8r1bt07	4h	65
+南小岩バッハザール	0xpoj16m2d	3i	uz
+バッハッハ	0wkk1108t4	1k	r8
+バッハトキオ	0xipx16bhh	5i	v3
+バッハとピカソ	0ougn0mmxt	1h	1gd
+バッハとピカソ	0ougp0mmy3	5i	1gd
+一音会 バッハ・ハウス	0xpjm167en	41	vi
+静岡バッハハウス	0w1le13fc3	3i	1dc
+静岡バッハハウス	0w2xt13dmq	3i	1db
+静岡バッハハウス	0w44a13efw	3i	1db
+バッハホール	13soz18pwj	31	h9
+中新田バッハホール	13sr118q12	3i	h9
+バッハホール入口	13t0218puw	31	h9
+中新田バッハホール (加美町中新田文化会館)	13sqx18q1e	3h	h9
+バッハマン南口八重咲店	0wujc15h1s	1f	10e
+バッハレジデンス武庫之荘	0vlwt0wzbe	37	2v
+バッハレジデンス深井	0v57z0x7ii	37	e3
+居酒屋 バッハ 六本木店	0xkuz16b11	1j	v3
+ばっぱ屋	0yilk17a4q	7	17k
+カジュアルバル バッビーノ	0vqm91252x	5e	1cx
+バッビーノ	0vfl30tuh6	w	mv
+洋食屋 バッビーノ	0xk8g15qzm	v	uj
+バッファロウ	0w8xx108zw	2j	s3
+バッファロー	0p4fu0npm6	5j	im
+バッファロー	0rruc0phy9	o	dh
+バッファロー	0vi0v0x95d	5j	ee
+バッファロー	0x3fp15i4f	q	100
+バッファロー	0xgxc151sw	3e	116
+バッファロー	0xp6x15ymp	z	vc
+焼肉バッファロー	10k2n137j7	o	sw
+肉処バッファロー	10sgu14m57	o	t3
+肉処バッファロー	10sgx14lpj	o	t3
+Buffalo29 バッファロー29	0ve2f0x912	q	ex
+バッファロー30分車検	13kq4197gn	59	hf
+京都烏丸バッファローEDクリニック	0w5lf0xryr	2h	11
+神戸三宮バッファローEDクリニック	0vhsr0wkbf	2h	36
+麻布 バッファローウイングス	0xkgw169sx	u	v3
+バッファローカレー	0vff00x8ae	m	eb
+バッファローカレー	0vgxc0x8bn	m	eb
+バッファローキング鶴ケ峰店	0x66t15w0l	q	10m
+有鹿バッファローズ	0x4cg15j73	43	111
+鹿児島バッファローズ球場	0p4q20mm6m	2s	1gd
+ステーキハウス バッファローハンター	0vixa0wo1k	q	3b
+バッファローハンター伏見桃山店	0w07l0xsep	q	13
+バッファローハンター六甲道店	0vj730wntt	z	3b
+バッファローハンター 青木店	0vjtc0wr27	5j	3a
+バッファローボブズ	0xmuo168jv	55	um
+バッファローボブズ神戸	0vhmh0wkd1	55	36
+バッファローマン	0vkn10x86f	q	em
+バッファロー 名古屋本社	0whr5108gi	3d	r5
+寝技格闘技 バッファロー柔術	0pjbi0ohix	4h	i7
+バッファー	0xuwa166h3	3g	uv
+バッフィ	0y3wo15iak	1a	cj
+バッフィ・バルバ	0vfeo0x8ad	1k	eo
+イル バッフォ	0vgbc0xacb	w	eh
+トラットリア バッフォ	0xkvi16cj4	w	v3
+バッフォーネ	0t1io0sx9u	w	1eo
+金田バッフル	0vlr911va5	47	1cv
+Jazz café バップ	1ao6318fxa	3i	4h
+バップ	0xmj916axb	3i	u6
+中央バップ	0vudh10hev	4a	sj
+バップ・ジャズ・スクール	0z3hq14wm9	41	16g
+バップラウンジ 川崎店	0xa3v167yt	1k	10a
+バップ	0xmj916axb	3i	u6	バップ・レコード
+クチーナ バッボ	0wica1085x	w	r5
+バッボ	0y6rv163kr	5e	bo
+らーめん ばっ玉	0xo2t16qot	n	a6
+バツ	1dlro19lxd	w	7n
+バツイチ	0v2r80syta	1b	n7
+バツカス	0xqga1659l	1a	vc
+三和バツグ	0xscj16fpk	4a	vj
+ばつぐん	0timv0n1ew	1k	135
+ばつぐん	0vig40xbp4	1o	ef
+ばつぐん	0xkzg13kqg	7	kt
+ばつぐんや	0wiqa107du	7	r7
+バツタカハシ	0yda50yr24	55	11r
+バツ・タニオカ	0uulc0qpkp	55	p7
+柴崎バツテイングセンター	0xjv415xgf	2s	vh
+東神バツテリー商会	0xh9j161d5	4a	tz
+ばつてん亭	0xqj415oqc	12	ut
+バツト博士記念ホーム	0xfbk15lmt	3c	v6
+居酒屋バツマル	0z8l616uwo	1j	vz
+渋谷焼肉 バツマル東京	0xkj0167yq	o	v2
+マルかバツ堀江店	0vg950x7pm	4a	et
+バティオス	0xn5e16839	2a	um
+バティスリー エトネ	0vkkh0wt09	5i	3i
+バティスリーまぁと	0u77i0rtqp	4a	qg
+バティスリー モルソー ドゥ ニューアージュ	0xusq1624j	1h	c3
+バティーズ	0vjmu0wtpj	3k	3i
+バテスト	0whwn10948	3k	r5
+バテパポ	0yyl416ht8	1o	vu
+場照山	0rhg30perr	45	dh	ばてるやま
+馬天入口	0d94v0gnvk	31	wo	ばてんいりぐち
+Buddy (バディ)	1die619lg2	50	6i
+バディ	0sj7p0mmd3	59	124
+バディ	0xc9q16a8f	4a	ue
+犬猫病院バディ	0wyld15t0u	3k	10l
+バディアーニ神戸元町店	0vhe00wk0d	1d	36
+バディカ16号野田支店	0ya1416jl8	59	ab
+バディ カイロプラクティック	0v4kk0xg40	50	f2
+BUDDICA(バディカ)つくば牛久支社	0ybk5175g4	59	17b
+BUDDICA(バディカ)ひたちなか支社	0z6xt180vz	59	17c
+バディカフェ	0w74210tgo	1a	rr
+バディカフェ	0wens14jv8	1a	1ca
+バディカフェダイバーズ	0wfmd14fq2	2s	1cu
+BUDDICA(バディカ) 姫路店	0vt500vfe4	59	2r
+Buddica バディカ本店	0uo750u07q	59	1dt
+Buddica バディカ本店	0uqrx0u1ex	59	1dt
+バディカ 高松東店	0urss0u9pm	59	1dt
+バディスポーツクラブ	0wran165y0	2s	110
+バディスポーツ幼児園	0xjs4161i3	3d	tz
+バディスポーツ幼児園 はるひ野	0xh4t15ptm	49	10d
+バディスポーツ幼児園・バディスポーツクラブ	0xjjc161q7	3u	tz
+バディスポーツ幼児園みどり	0x9ma15sq7	2r	10u
+バディスポーツ幼児園 みどり校	0x9no15sp4	49	10u
+バディスポーツ幼児園八王子東校	0xkv315io1	49	u3
+バディスポーツ幼児園有明	0xikf16ecw	49	v0
+バディスポーツ幼児園浜田山園舎	0xkkv161k2	49	tz
+バディスポーツ幼児園浜田山園舎	0xksd1611s	49	tz
+バディスポーツ幼児園豊洲	0xk2h16f8j	49	v0
+バディスポーツ幼育園博多南校	0syoy0mcjo	49	13t
+バディズ	0vf7q0ts7k	3d	mv
+バディどうぶつ病院	0x9tf162c1	3k	10p
+トラベルダイニング バディバディ	0u6ep0v7ei	1k	pz
+バディバディ	0xo4516up9	2t	a6
+バディプランニング	1dhpz19oyg	59	6i
+バディヘアスパ	0wc9f10dut	50	rj
+バディヘア フレス	0whrp10ifb	50	sr
+バディホーム	0x2lz160zn	3d	10k
+バディスポーツ幼児園 みどり校	0x9no15sp4	49	10u	バディみどり
+ジェラリア バディー	139qw186vq	2c	h3
+バディー	0vuxb0xtbv	50	1h
+バディー	0xzzv16iek	59	d4
+気まぐれバディー	0di3p0gmtl	3d	wn
+バディーガーデン	0v5mh0x7su	37	e3
+バディー・クー	0wq6l0ytqd	28	xj
+バディーサッカーフィールド	0x33q15wbc	2s	10l
+バディーサッカーフィールド	0x3gj15wx7	2s	10j
+バディー・スポーツクラブ つきみ野体育館	0x88015p7r	2s	102
+バディーズクラブ	16a9j1994y	2s	o0
+バディーズモーターサイクル	0t5z70lyz5	59	13c
+芦屋バディーズ東京	0xm4u165xj	3k	u1
+バディーヘアー	0xd3e15hwg	50	114
+バディーワークス	0w1tf13ie9	4a	1dc
+バディ企画研究所	0xklj161jo	3d	tz
+バディ八王子東	0xkty15ips	49	u3
+バディ動物病院	0vlwj0x9wo	3k	em
+バディ整骨院	0w1520xs36	4f	13
+滋賀バディ法律事務所	0w73d0y801	2y	xt
+基山バディ認定こども園	0sro90mk8l	49	1z
+バトゥルデエル	0yvs115ius	50	16l
+ラ バトゥール	12ev514u4h	50	t7
+バトゥールTOKYO	0xn8x168jq	2a	um
+ばとぅーるこども園	12euq14u3f	49	t7
+ばとぅーるこども園	12ibi15464	49	t8
+ばとう	0xopn16eg5	n	u7
+レストラン ばとう	0zw8z176s5	1o	w4
+馬頭観世音	0xs3416nc4	3m	9v	ばとうかんぜおん
+馬頭高校前	0zv4r178rn	31	w4	ばとうこうこうまえ
+馬頭山	0roni0j5td	45	18h	ばとうざん
+ばとうばし幼稚園	0xkqr16kvw	49	uz
+ばとうホースランド	0zyan176da	2s	w4
+バトウ・ラヴォワール	0sf280m2np	1k	1w
+バトヘアー 渋谷本店	0xk3y168d0	50	v2
+バトミントン工房オレンヂONE	0x74b0ui6c	2t	1f8
+羽勝 バトミントン用品専門店	0xnou16dw9	2t	u7
+バトラコス	0tsph0wicj	2t	ay
+バトラー	12a9a14qtm	59	td
+洋酒倶楽部バトラー	0wha913z1b	1o	1cj
+日本バトラー&コンシェルジュ	0xlit16d6u	2a	u0
+雪合戦奥伊吹バトル	0x8u50z2ki	2s	xs
+賤ヶ岳バトルアスレチック	0xbv70ys39	2s	xx
+バトルシップ グレイ	0xmaj165it	w	u1
+バトルスポット	0xcb8174ua	2s	96
+バトルゾーン	0vigt0y0i4	2s	gb
+Bee本舗バトルタワー店	0vfem0x8cr	3n	eb
+バトル チーズ	0xa8h1686a	y	10a
+バトルファクトリー	0vu7t0zgou	59	r
+BattleFitness大森(バトルフィットネス)	0xezb16aeb	2s	u8
+極真バトル フィットネス大森	0xeza16aee	3h	u8
+バトルフィールド黒豹	0zkrc10vea	2s	iv
+バトルフリー	0ylvs16dgh	2s	17j
+バトルボックス	0rg2u0myhh	3i	yp
+バトルライン	0vj6l1201v	55	1cv
+バトルランド	0unpz0xhkf	2s	b4
+バトルロイヤル	0xnj916c80	2t	u6
+バトルロワイヤル	0xn1m15m1q	1k	vb
+SBSバトルロード	0vmx00x9ba	59	e0
+日バトレーディング	0w1h813g2l	59	1dc
+バトロコ	0zhua16mcd	4a	vt
+バトロコ	1df2v19rl2	27	6a
+バトロコ Satellite 渋谷駅前	0xkb41684s	27	v2
+バトロコ TC横浜伊勢佐木町	0x3kj162nr	27	10i
+バトロコ トーナメントセンター水戸駅前店	0z3b317vv8	4a	17y
+バトロコ仙台駅東口	1350n18rgm	28	h4
+バトロコ 吉祥寺店	0xntu15yq9	28	uy
+バトロコ 小山駅前店	0yyoc16g73	27	vu
+バトロコ川崎駅前	0xact16827	28	10a
+トーナメントセンター バトロコ 川越駅前	0y3gy15rfc	28	cd
+バトロコ 本厚木駅前店	0x38b15i00	27	100
+バトロコ 渋谷センター街	0xkft167w9	27	v2
+TC バトロコ 藤沢駅北口	0wvmp15rd2	27	11d
+トーナメントセンター バトロコ金沢駅前店	0zj2t0zoth	4a	zu
+バトロコ高崎駅前店	0yzia14qwg	2t	178
+バトロコ高田馬場	0xogh1688c	2j	um
+Rバトロス	0y8pj15z55	1k	bt
+BATON バトン	0xomt165u2	1k	u1
+さけとさかな ばとん	0xl9y165n3	1o	v2
+コインランドリー バトン	0v3hg0xhwz	2i	ff
+バトン	0xkno1789n	1a	9f
+バトン	135qm18qed	1k	h7
+杉浦紀子バトンスタジオ	0wy4s15ymq	2s	10q
+鶴見バトンスタジオ	0x8ch166a3	3u	10z
+バトンストア 中野ブロードウェイ店	0xo4g165el	27	u1
+制服バトンタッチストア リクル	0z9i10zhfq	55	zr
+制服バトンタッチストア リクル	0zify0zm2k	38	zu
+バトンドール - グリコ	0w5ny0xsq8	5i	11
+バトンドール 大阪国際空港店	0vpbj0x3e4	1i	fq
+バトンドール 髙島屋京都店	0w5p40xsq2	1i	11
+バトー	0ufug0wha7	50	au
+バトー	0xqa116389	1h	vc
+バトー・アロマティーク	0w5tw0y1eo	50	xh
+バトー・イーブル	0vi180x7zy	1k	ee
+バトーセレモニー	0vpjg0x443	3d	fq
+託麻西バド	0rhb20n2ps	1k	ys
+budscene(バドシーン)-防音・防音室施工	0xokx16ewj	3y	u7
+バドステーション桂川	0w2ae0xomy	2t	15
+バド&テニスステーション Akita	16a95173mw	2s	164
+バド&テニスステーション上田	0z5mj133mu	2s	193
+バド&テニスステーション下関Gooppy	0tzgm0nf9z	2t	j9
+バド&テニスステーション金沢	0zi6m0zoen	2t	zu
+バド ハウス	0vhfy0x9eb	1o	eb
+バドハウス	0aasy0bb8n	1k	wy
+KIZUNABadminton(バドミントン)	0yzas16ff2	2t	vu
+バドミントンアリーナ桂川	0w2cg0xonb	2s	15
+ネットイン バドミントン・ガット張りの店	0vnqj0xlkz	2s	dx
+Axis jrバドミントンクラブ	0r7a40l1ar	2s	190
+Flypeak バドミントン・シャトル専門店 BRI フライピーク事業部	0y5w716173	2t	bg
+アゲイン バドミントンショップ	0vnfm0xhgk	2t	f3
+バドミントンショップIbs	0pj0p0ogqv	2t	i7
+バドミントンショップNanaha	0zi0a16oh6	2t	vt
+バドミントンショップ・ウエンブレー	0xnwx16s50	2t	a6
+バドミントンショップウエンブレー学芸大学本店	0xhwj166yq	2t	v7
+バドミントンショップオフコート	0xklx16kla	2t	uz
+テニス&バドミントンショップオレンジ	18lf717t8h	2t	1be
+テニス&バドミントンスクール・ノア南町田校	0x8w015qo8	2s	v6
+テニス&バドミントンスクール ノア阿波座 大阪阿波座校	0vgmw0x6q3	2s	et
+バドミントンスポーツFlypeak	0y5w416174	2t	bg
+バドミントン・テニス ステーション Akita	16a91173n5	2t	164
+バドミントンハウスはりーあっぷ	0w62o10c1p	2t	rm
+バドミントンプロショップチャンプ	0vhyk0wkma	2t	36
+バドミントンプロショップチャンプ天王寺店	0veki0x91l	2t	eh
+バドミントンプロショップ山田研究所	0w6by0zngq	2t	6
+薫風バドミントンラケット	0xnf416qwo	2t	9n
+薫風バドミントンラケット	0xno616qmb	2t	a6
+バドミントンワークスグッドウェーブ	0or8l0mjo7	2s	1gd
+バドミントン上達塾	0v4eh0xr10	2s	g7
+バドミントン伝来之地	0rbao0l5tj	3m	190
+筑北村バドミントン体育館	0z8be12qhk	2s	1b5
+島原市バドミントン協会	0rf0t0m7n5	2s	18p
+体育堂 バドミントン専科WaiWai	0rg310mzjm	2t	yp
+ピジョンテニス&バドミントン専門店	0vfjt0xe8i	2t	f9
+バドミントン専門店RACKET HOUSE GRIP	0y358161kg	2t	bi
+スポーツショップ ばどや	0v5j60xop4	2t	gx
+バドロータスモーターサイクル	0u7a70psub	59	jh
+Badonna~バドンナ~	0ocqa0n723	1o	1ge
+バド吉	0v6sz0snss	1k	po
+VanaH	0x4xt149r9	4b	kw	バナH
+ばなゝや	0ydfg15l05	7	co
+バナイル	0vego0x8g8	1p	eo
+アジアごはん バナココ	0veym0xdut	18	f9
+富士バナジウム鉱泉郷 やすらぎの別邸 四季亭	0x6e314bro	1v	kw
+ふなうさぎバナタ	0af3m0b3je	57	wy
+バナチョ	0w1qv10lpv	4a	ro
+いちごとバナナ	0yy2z15xu4	1h	vp
+おおみやバナナ	0xzvl16t2a	1p	9w
+おおみやバナナ	0y3iw162ha	1p	bi
+おおみやバナナ	137ru195p4	1a	h0
+そんなバナナ	0wiqr108g3	1k	r5
+ななバなな	0tsq30nfrs	1o	12c
+めっちゃバナナ	0xjhw168dr	1p	v2
+めっちゃバナナ	0xub115q1i	1p	ch
+めっちゃバナナ	0y20816emc	1p	d9
+キャプテン バナナ	0vm0o0wzqt	1p	2v
+コインランドリー バナナ	0vo2m134us	2i	1ch
+セカンド バナナ	0vhp80x973	1b	ee
+タナカ バナナ	0vfam0x7zv	4a	eo
+バナナ	0vlix0wwy5	1p	3j
+バナナ	0xxth15kjf	5e	bx
+仲藤バナナ	0tt820nalw	5i	128
+台高バナナ	18lnh17to8	5i	1be
+名もなきバナナ	0x46p1619a	1p	10v
+島バナナ	0dbhp0ghar	1h	xe
+川崎バナナ	0xepc164p9	5i	107
+梅田のバナナ	0z49p14t7a	1h	16g
+浜名湖バナナ	0vo7e11nni	2s	1cx
+田中節三のバナナ	0vfn60ttzb	1o	mv
+静岡バナナ	0vvnw1338v	3d	1d5
+めっちゃバナナ Fc古河店	0ypyv169xa	1o	17j
+めっちゃバナナfc宇都宮店	0zhps16n9g	1p	vt
+めっちゃバナナfc宇都宮店	0zhx616mhx	1p	vt
+めっちゃバナナ FC幸手店	0yfb816970	1p	ce
+めっちゃバナナ FC愛知刈谷店	0w55k10g4a	1p	r1
+めっちゃバナナ FC新宿荒木町店	0xmk2169qy	1p	um
+めっちゃバナナ Fc新潟東中通店	12erc14t58	1p	t7
+めっちゃバナナ Fc旭川店	1exoc1bxcb	1p	65
+めっちゃバナナ Fc館林店	0ytg815v6b	1p	176
+エネオス ばななS.S.	0p1rn0mmyt	2e	1gd
+梅田のバナナアイス工房	0z49v14t5u	2t	16g
+バナナかぞくBanana Kazoku	0xtmf16nm9	3h	9v
+バナナカフェ	0wxch0zwr6	1a	lx
+バナナカフェ	0wxlf0zwj0	1a	lx
+バナナカフェ	0y3k7164sk	1a	bo
+バナナキッチン	0ui0f0wknh	1a	au
+ばななくらぶ	0xi5116397	1b	tz
+バナナクラブ	0vrq21264i	50	1cx
+第一興商	0veb00tsdt	3d	mv	バナナクラブ
+美容室バナナクラブ	0t2ye0t17i	50	1eo
+カラオケ バナナクラブ&ビッグエコー三木店	0ukkm0uani	2d	1df
+バナナクラブ 久米店	0tm8l0rfu2	4b	qs
+バナナクラブ 今里店	0up710u4lq	2d	1dt
+バナナクラブ 介良店	0t2ok0t6bk	3i	1eo
+バナナクラブ 卸団地店	0t2qo0t2q7	3i	1eo
+バナナクラブ 小坂店	0tmrq0re9a	3i	qs
+バナナクラブ 屋島店	0uqsx0u7av	3i	1dt
+バナナクラブ河ノ瀬店	0t1lz0szfp	3i	1eo
+カラオケ バナナクラブ 瓦町店	0uqfy0u49n	2d	1dt
+バナナクラブ藍住店	0ua970v1lx	3i	q9
+横浜バナナクリニック	0x39r162e4	50	10i
+絶版漫画バナナクレープ	0vfxk0x8w9	4k	eb
+バナナグロッソ	0z4us17yzo	50	17c
+バナナケーキのモンテドール	0aayc0bbcu	1h	wy
+ばなな公園	0xrow162zn	3g	vc	ばななこうえん
+バナナシェイク	0xiyy165nk	1k	tz
+バナナジャングル	0yojq15d3m	1p	cu
+バナナジャングル	0yzf4153s9	1p	16f
+Ootori バナナジュース	0xmtp1687n	1p	um
+てるちゃんのバナナジュース	0tvxz0ni25	1p	12c
+横濱バナナジュース	0x6av162qm	1p	10t
+バナナジュース コリドール	0xl8916cs2	1p	u0
+バナナジューストーキョー	0xmwu16bhb	1p	u6
+Bjt -バナナジューストーキョー-九段下店	0xmtb16bq4	4a	u6
+濃厚バナナジュースと県産フルーツジュースのお店/首里Cafe Roots	0dbwr0gjpq	1a	xe
+美味しいバナナジュースのお店banajyu	0vdhs0x4sf	1k	eg
+台湾バナナジュースの紅煙楼	0t4em0m9zy	1p	136
+アメリカンポップコーン&バナナジュース専門店	0viaq0xbnu	1a	ef
+濃厚バナナジュース専門店 Monkey Banana	0whov108fs	1a	r5
+濃厚バナナジュース専門店 Monkey Banana 天三店	0viec0x8t8	1p	ee
+濃厚バナナジュース専門店Monkey Banana天六店	0vj3y0x8wi	1p	ee
+バナナジュース専門店 NaNaNa	0w3s60y2vw	1a	xh
+バナナジュース専門店 おおみやバナナ松戸店	0xtz816nf8	1a	9v
+大宮のバナナジュース専門店「カラダにバナナ」	0y3jz16291	1p	bi
+バナナジュース専門店バナナ×バナナ西早稲田本店	0xo6s16932	1p	um
+バナナジュース専門店。恋するBANANA	0y6ic163fq	1p	bo
+横濱バナナジュース 川崎店	0xa3c167z0	1p	10a
+バナナスタジオ	0ou7z0mmw6	3i	1gd
+ポゴ バナナ スタンダード	1ar2418gtd	1p	4h
+ばななスタンド	0xl6315r2y	1p	uj
+バナナスタンド イーサイト高崎	0yze014r48	1p	178
+ばななスタンド 京王八王子SC店	0xk6015gis	1p	u3
+バナナセンター	0vzow0xmup	2j	1s
+バナナダンス	0u9g40v62d	1h	pw
+バナナチカ	0txqx0ng6b	1p	j9
+バナナチップス	0zhu90zow2	1k	zu
+パブ バナナとドーナツ	17yhs1a2g2	1k	1bh
+バナナネイル	0ouhk0mmgv	50	1gd
+バナナネシア	0dbez0gfvb	2g	xe
+染織工房バナナネシア	0ebuq0h288	28	wg
+ばななのおんがえし	1029z11b2h	1k	j5
+バナナのきもち	0reyj0l4yl	1k	190
+バナナノキモチ	0vg870xagd	1p	eh
+バナナの叩き売り発祥の地	0tw150nhu5	3m	12c
+バナナの小さなテーマパーク banana王国	0wj0b105mo	1a	r7
+バナナの恩返し	100fb11bju	1k	j5
+ねことバナナの木	0w0a90xs7i	1a	13
+バナナの松幸	1859917vrw	5i	1br
+バナナの神様	0xbnm16cg9	1p	ue
+バナナの神様	0xgao165jz	1p	v7
+バナナの神様	0xl5x168ig	1p	v2
+バナナの神様	0xnuw161wo	1a	ur
+バナナの神様 イオンモール八千代緑が丘店	0xpls170w8	2y	92
+バナナの神様中目黒駅前店	0xj3d167x8	1k	v7
+バナナの神様 越谷レイクタウン店	0y14p16hok	1a	d9
+バナナハウス	0d9dh0gh5t	1o	xd
+バナナハウス	136k118v2f	37	h4
+バナナハウス	136yj18pjj	37	h7
+バナナハンズ	0vdsq0u243	59	mx
+バナナバックス	0vho70wkob	4a	36
+バナナバー	0xkzd1648s	1k	tz
+バナナパラダイス	0dbm70gh6w	1h	xe
+バナナパーク	0xh6j169pp	5k	u8
+バナナパーティガチャ長浜	0t4tm0m9d6	2j	136
+バナナパーティーガチャ 長浜店	0t4u70m9ci	2j	136
+バナナパーティー久留米	0sjco0mkm3	2j	124
+バナナパーティー遠賀	0totd0mv95	1a	13s
+バナナファクトリー	0xod316gh8	1b	ub
+バナナファーム壱岐	0tik60kv1y	48	18l
+バナナフィエスタ	18bwz19snm	5j	1bb
+バナナフィッシュ	0w43l13f64	w	1db
+バナナプラネット 仙台小田原店	135b118ruf	1p	h4
+バナナベー	0u6gx0ot4j	1f	jo
+バナナホテル	0utq10qon2	1v	p7
+バナナホール	0vihl0x8cl	3i	ee
+バナナボンゴ	0xpog1699y	1k	vi
+三日月バナナボート	0tfdr0niod	1k	13p
+大竹海岸バナナボート	0y2uo179bw	2s	18g
+三日月バナナボート食堂	0tf9l0nijv	8	13p
+おおみやバナナ マルイ大宮店	0y3dq16212	1p	bi
+バナナマン	0tw3z0nhzy	57	12c
+バナナマン・ブラック	0tw3c0nhzf	3e	12c
+美容室バナナムーン	1699c17500	50	164
+バナナモータース	0taax0y8hk	59	az
+8778-ばななや-	0xnrk16d90	l	ul
+ばななや	0xnrj16d92	5i	ul
+バナナライフ	0xmuq163cj	1p	ur
+バナナライフ	0xosc15b9v	1p	tw
+バナナライフ PAT綾瀬店	0x4ns15mt4	1p	11a
+バナナライフ 代官山 cafe	0xjsd168g4	1a	v2
+バナナライフ 大和鶴間店	0x75z15otc	1p	102
+バナナライフ市川店	0xpe816p28	1p	9n
+バナナライフ 有明ガーデン店	0xin016f80	1p	v0
+バナナライフ 板橋店	0xqtu169tt	1a	u5
+バナナライフ柏店	0xzue16s73	1p	9w
+バナナライフ 横浜長者町店	0x3hc162qg	1o	10i
+バナナライフ 横浜長者町店	0x3xn163g0	1o	10i
+バナナライフ横浜鶴見店	0x904164uy	1p	10z
+バナナライフ 湘南平塚店	0wuqx15geg	1p	10e
+バナナライフ 犬山城下町店	0wyuo10b0r	1p	sa
+バナナライフ稲毛マリン店	0xifh1710j	1a	99
+バナナライフ 鶴ヶ峰店	0x63015w6v	1p	10m
+バナナ リパブリック	0wibi108l0	55	r5
+バナナリパブリック	0xle516d3l	55	u0
+バナナリパブリック	0z0xj13xnx	55	1ap
+バナナリパブリック	1365518zlm	55	h4
+バナナリパブリック	1dfdr19rrn	55	6a
+バナナ・リパブリック	136n618zjz	55	h4
+バナナ・リパブリック ファクトリーストア	0y14m16hmc	55	d9
+バナナ・リパブリックファクトリーストア三井アウトレットパーク札幌北広島店	1d8jo1a0mp	29	4n
+バナナ・リパブリック 大丸札幌	1dfwm19rbw	55	6a
+バナナ・リパブリック新丸ビル	0xm2t16d0y	55	u6
+バナナリパブリック池袋東武店	0xpre168vm	55	vi
+バナナリーフ	0vpas0xjvp	w	fb
+バナナリーフ	0ycpy178dw	17	17k
+バナナリーフ	0ydwi178ex	17	17k
+バナナリーフ44kaz	11b1d17mb2	50	15f
+バナナリーフ南インドレストラン	0y0fz16qlg	17	9w
+バナナレコード	0whqk108ap	4a	r5
+バナナレコード 京都店	0w5pm0xsj2	4k	11
+バナナレコード 大阪梅田店	0vio90x7qa	4k	ee
+バナナレコード 大須店	0whqj108ap	38	r5
+バナナレコード 岐阜店	0x14k0zx8k	38	lx
+バナナレコード岡崎店	0w29n10sau	4k	rr
+バナナレコード 栄本店	0wifv108dw	38	r5
+バナナレコード 神戸元町店	0vhe00wk12	4a	36
+バナナレコード 金山店	0wgj41083w	4a	r5
+バナナ・レパブリック	0uvnk0wsa2	55	fg
+熱川バナナワニ園	0vr8p14van	3j	1cq
+熱川バナナワニ園 パーラー	0vra614v2t	1b	1cq
+熱川バナナワニ園 分園・果樹園	0vraq14v1j	3j	1cq
+ドクターリフォーム バナナワークスラボ	0zlnm16nh5	3d	vt
+バナナ亭	0xsph16562	w	vc
+長与 バナナ体育館	0rfom0l5kr	2p	190
+ばなな保育園	0zi5116kv8	49	vt
+バナナ倉庫	0xnpj16umm	4b	a6
+バナナ 入間市灼熱パラダイス	0y8x116d32	3d	ck
+ばなな公園	0xrow162zn	3g	vc
+バナナ公園	0x8d515sdp	3g	10m
+バナナ公園	0z2ze14tg2	3g	16g
+上野芝町バナナ公園	0v6gb0x61p	3g	e9
+大船バナナ公園	0wwcb15vn0	3g	11f
+御影バナナ公園	0vjjc0wp14	3g	3a
+木下区バナナ公園	0y2yx12jx1	3g	1al
+京都バナナ加工	0w4830xq59	3d	11
+名古屋バナナ加工	0wpfm104cp	48	r2
+大阪府中央バナナ加工	0vpf30xeh2	4a	fo
+おおみやバナナ 南流山店	0xy7u16nxr	1o	9z
+バナナ商店	0vr3c0xdr7	38	fo
+バナナ問屋 佐藤商店	0w4tv16kyl	5i	ai
+矢戸田自然塾農園・バナナ園	0tqwe0wssz	5a	b0
+バナナ堂	0xhf4169v8	1p	u8
+めっちゃバナナ大田原店	105op16wn4	1o	vs
+めっちゃバナナ小山店	0yyt216g1x	1p	vu
+バナナ屋	0z3h116ahr	5i	vx
+佐藤バナナ屋北原店	0w5mf16l9r	5i	ai
+市川バナナ店	0tojj0rems	5i	qs
+鈴木バナナ店	0vrpz10wxp	2u	sh
+めっちゃバナナ 新潟山の下店	12g7d14vp8	1p	ta
+バナナ日和	0xo7816gkn	1a	ub
+自由市場バナナ村	0toee0mi0l	5i	12o
+おおみやバナナ 東松戸店	0xsxv16qqf	1p	9v
+おおみやバナナ柏マルイ店	0xzwy16szn	1p	9w
+バナナ歯科	0pnf70oir5	4n	i7
+めっちゃバナナ浦和店	0xzm9164kl	1p	bl
+バナナ焼きのパピリカ	0wgzj10bxr	1h	re
+バナナ焼 たい焼 だるまや	1exza1bxyw	1h	65
+恒川商店バナナ熟成センター	0xj1b15g0r	5i	u3
+八百信バナナ熟成加工所	0yys715z82	5i	vp
+ばなな王国	0z6ci15fvc	1p	16u
+ばなな王国カインズ伊勢崎店	0z0e8152f6	3d	16f
+ばなな王国 ガーデン前橋店	0z2061502p	1p	16g
+ばなな王国 新前橋店	0z3q814tro	1p	16g
+バナナ珈琲 名古屋みなと店	0wd0g106rw	1b	rg
+大田市場青果冷蔵庫バナナ発酵室利用組合	0xe2w16cwl	2u	ue
+国産バナナ研究所	0xpja16d2h	1p	u7
+おおみやバナナ蒲田店	0xbxc1690p	1p	ue
+ばなな薬局	0d9ux0gg8r	54	xe
+バナナ薬局	0xgg0167le	54	v7
+めっちゃバナナ 足利店	0yzjh15oqf	1a	w3
+バナナ食堂	0xn2y15m33	8	vb
+バナナ館	1eyz31bsbr	3g	65
+中の棚バナナ館ビル	0uumh0qpib	3n	p7
+バナナ館 伊予店	0tfy90r7oa	5i	qh
+めっちゃバナナ 高崎店	0yzle14qus	1o	178
+バナニエ	0t3qb0t0sg	1b	1eo
+バナノア	0xgbc14ngc	1a	kv
+バナハイムM-U	169ro173y3	37	164
+バナバサ	0wtw415wh1	1k	11f
+バナバント	0vf070tupu	7	mv
+バナ ビリヤード	0xexk16a9g	2s	ue
+バナフィショップ	162c017a9c	4a	164
+ばなふりら	0web014c4b	1a	1cu
+バナー	0v7fo0xdai	59	fm
+ダイソー 本庄バナーズ店	0yswm154rt	2w	cm
+バナーチョ	0w1qs10lq5	x	ro
+カフェ バナーノ 新越谷店	0y0pa16emj	1a	d9
+バナーる	0xjyd167ln	1p	v2
+ばーる ばなーれ	0v5mh0x3eq	1k	fw
+バニアンツリー	0x0e415v71	1a	10l
+バニアンツリー 国領	0xjiu15x9x	w	vh
+バニアンテラス	0wuy415lud	4a	11b
+東京バニアンホテル	0xg1y16alq	3z	u8
+バニオン	0xl2o16cnb	1k	u0
+長野といえば、バニクマン	0zoci12zcl	5e	1at
+バニクラ カフェ 銀座店	0xl9d16dg9	1a	u0
+バニスティ	146ik16hvc	2p	ko
+馬肉料理 ばにっくん	0vqok0x3ug	7	fd
+バニティスタジオ	0x4gi163bj	4a	10i
+バニトイベーグル若葉店	0y75p15lg7	1a	c4
+バニナチュラルズ	0w60g16mgh	1o	ai
+バニナチュラルズ夜	0w4ws16keh	1j	ai
+ばにはつ	1f1051c29k	7	65
+らーめん ばにはつ分家	1es7f1b2p8	n	5c
+バニファランドのとじま	10qc810iv3	3k	zd
+バニフィー	0vga10x7n3	50	et
+パティスリー バニャバニャ	0xkmt16eik	1h	u0
+パティスリー バニャバニャ	0xko116eik	5i	u0
+ばにゃばにゃえな	0vjjq120ac	1f	1cv
+喫茶バニャバニャテレマカシ	0zh5e16o72	1b	vt
+ばにやん	0xait167qg	4a	10b
+バニヤン	0v8iy0x5p5	18	e6
+バニヤンツリーカフェ	0xkqh15uqm	1a	vh
+バニヤンツリー コーヒーハウス	0wub015wtr	1b	11f
+バニヤンツリートリミング&スパ	0xl9j16dzw	3k	u0
+バニヤンツリーベーカリー	0x5hm15yoy	m	10j
+バニヤンの木	0xqg515cub	4a	tw
+バニヤンブランチ	0x4qn15zxg	1f	10j
+東海道 馬入の渡し跡	0wv8f15i70	3m	10e	ばにゅうのわたしあと
+バニュルス 上野駅店	0xodu16dw9	1o	u7
+アトリエさとうとバニラ	10huh16xo3	1i	w7
+ケーキハウス バニラ	12lcu13acy	5i	sy
+ケーキハウス バニラ	12m6e13d7g	1h	sy
+スナック バニラ	0vooz0w662	5e	2e
+バニラ	0w3kp16rp9	1b	9c
+バニラ	0xj71169as	59	v2
+バニラ	0xs7515ryf	50	uu
+バニラ	10oi5133mb	1k	sw
+バニラ	14klp16ith	3y	ki
+バニラ	17bf416x9x	1k	167
+プライベートサロン バニラ	0qsi80mpwg	50	y3
+プライベートサロン バニラ	0qsu20mqek	50	y3
+プライベートサロン バニラ	0qu1a0mq5x	50	y3
+横浜バニラ	0x5cc161xi	1h	10v
+湯あがりバニラ	0xhp90vqmi	1d	3l
+美容室 バニラ	0vh5311tz9	50	1cv
+美容室バニラ	0tkjr0riel	50	qs
+美容室バニラ	18lal18h35	50	1c5
+バニラdeクルメ	0sflh0mljg	5i	124
+バニラエア チェックインカウンター	0t48j0me48	4z	138
+バニラカフェ	0tfkd0wypy	1a	b7
+バニラキス	0v7mt0xfvg	1o	fp
+バニラシュガー	1dop21916p	1h	5i
+バニラスカイ	0pqh30olpk	1d	i7
+東中野バニラスタジオ	0xnmm166xu	2s	u1
+バニラ・デリ	09axl08wqc	z	x7
+アトリエさとうとバニラと	11a8817dzi	1h	15f
+アトリエさとうとバニラと	11aiz17p5d	1b	15f
+バニラの実	0sz1e0mgk6	1h	12l
+バニラの実	0szpx0mgrb	1f	12l
+バニラハウス	0yzbp0z49u	1a	zg
+ばにら・びーんず	13e4l18pua	5i	hk
+ばにら・びーんず	13e4q18pul	1f	hk
+バニラビーンズ	0t3v70m72p	1f	13a
+バニラビーンズ	0t3xj0m6oi	1i	13a
+バニラビーンズ	0w22j14stg	1o	1ce
+バニラビーンズ	0wbfn0u1t9	1h	n1
+バニラビーンズ	0xgv7162ai	1k	tz
+ヘアルーム バニラ・ビーンズ	13wok15z25	50	ko
+洋菓子工房バニラビーンズ	0wpb50ysr9	5i	xj
+バニラビーンズ ザ ロースタリー	0x4mf163ke	1b	10i
+バニラビーンズ ザ ロースタリー トーキョー	0xm0516d5z	1i	u6
+バニラビーンズ ベイサイド	0wyon163ym	1a	10x
+バニラビーンズ 川崎アゼリア店	0xabj167uz	1i	10a
+バニラビーンズ 横浜店	0x59s161yo	1h	10v
+バニラファッジ	0xbs015mf9	55	115
+バニラファミリー歯科	0xe1u169vo	4n	ue
+バニラムード	0xkho16a69	1k	v3
+バニラリゾート	0xt5t15qt1	1v	uu
+ホテル バニラリゾート	0yrlf152p1	1v	cm
+バニラ 岐阜 Vanilla	0x1s90zwyz	1o	lx
+コンタクトレンズ・カラコンショップ バニラ所沢店	0xty815qpo	4y	ch
+美容室バニラ 束本店	0tnk20reos	50	qs
+京成津田沼バニラ歯科	0xm2816wzx	4n	a5
+ばにら薬局	121z917ux2	54	15b
+バニラ薬局	0wi7r10axs	54	r9
+バニラ薬局 南栄店	0vl20119at	54	sp
+バニラ薬局 大府店	0w86u10bgl	54	rm
+バニラ薬局 尾張旭店	0wm6u10j5j	54	rq
+バニラ薬局 新城店	0vync11in3	54	ry
+ばにら薬局新浜町	122cb17vfg	54	15b
+バニラ薬局 札木店	0vxnr11ii2	54	ry
+バニラ薬局 高師店	0vjha11a5a	54	sp
+バニングイン帯広ジュン・エンタープライズ	1d4bv1dlfa	59	5n
+もふもふバニー	0xnku16dhq	2c	u6
+イースター バニー	0wlh81099b	1f	r8
+バニー	0v0530vrba	1a	33
+バニー	0vk2x0ws01	5e	3a
+バニー	0wsxb15wnu	1b	11f
+バニー	0wxdo0zmb7	1o	lr
+バニー	0xoaz16fhw	28	u7
+レストラン バニー	0yem317a0a	7	17k
+京都バニー	0vv1g0xsqa	4a	1h
+舶来居酒屋バニー	0vc9j0x96u	1j	ex
+鎌倉バニー	0wvo315rn5	l	11d
+サキュ×バニーTOKYO	0xmzm1685w	1k	um
+焼肉とバニーガール	0tr8k0nbon	o	128
+焼肉とバニーガール	0wioz10884	o	r5
+焼肉とバニーガール 五反田店	0xhrt169z4	o	u8
+バニーガール 帯広店	1d49i1dq4g	1k	5n
+焼肉とバニーガール 梅田東通り店	0viho0x87g	o	ee
+焼肉とバニーガール 池袋西口店 YAKINIKU&BANNY	0xptn168k8	o	vi
+バニーキック	0xgak16asx	1k	u8
+バニーキャットん	0t0q90mehc	3k	12x
+バニーグラス	0xrsb16lm8	3k	vf
+バニーこども診療所	0wy0n1608t	42	10s
+バニーコレクション	0t4pj0mb6w	50	138
+バニーコレクション	0xgn7174fz	50	96
+バニーズ	0xp9l16fdh	3d	u7
+小城バニーズチャンスセンター	0shaf0lvmd	2j	24
+バニーズ ひばりが丘店	0xrh615w5v	3i	vg
+バニーズ ファーム	0vkxo0xw08	5a	1m
+バニーズラッシュ	0xpsp16fpl	1k	ve
+バニーズ動物病院	0x01p15dv9	3k	zy
+バニーズ 青果部	0sh8s0lvmx	5i	24
+いたずらバニーちゃん	0t4mu0mb5m	1k	138
+ドMなバニーちゃん 名古屋中村店	0wid61051r	2s	r7
+ドmなバニーちゃん徳島店	0y9mi176kd	3g	181
+バニーファミリー	0vq9x0xcdp	35	fo
+バニーファミリー横浜店	0x78q161zh	3k	10t
+バニーブレッド イイトルミネ新宿店	0xmp81682i	5i	um
+バニーヘア 相模大野	0xah715nla	50	115
+バニー・ベース	0w3b313eiq	5e	1db
+バニー・ホップ・ギフト	0s1lr0kz8j	28	18j
+バニーボム	0wiir108aa	5e	r5
+バニーユ	17z151a44x	5i	1bh
+バニーユ	17z1a1a44x	12	1bh
+USAGI バニーラバー	0xp9c16fep	50	u7
+バニー美容室	0u6d70ur77	50	px
+ばねっこハウス	0way710kju	49	qz
+バネッサ	0vkb10wfqj	50	38
+ばねとくらす	0vfy90xe0n	3d	f9
+ばねとくらす	0vgeu0xe8u	3d	f9
+雲のバネの乗り物	0y0d816bt0	3g	cb
+バネバグース 仙台店	1351b18qro	2s	h7
+バネバグース 吉祥寺店	0xnrz15ypl	2s	uy
+バネバグース 赤坂店	0xlbe16ayr	2j	v3
+バネバネの里	0vvw311ygn	1b	1cx
+石バネ三叉路	0x7ij0roe4	31	oj
+国産バネ工業	0vk9k0x5ht	3n	ep
+宮川バネ工業	0wdm90yw9n	3d	xm
+東海バネ工業	0x97e0vv6z	47	3l
+紡織機器バネ工業	0vf2l0xbc6	4b	er
+東光バネ工業社第二工場	0vh670w59m	3d	3c
+山脇バネ製作所	0w4as0y68r	3d	xt
+山陽バネ製作所	0vfd20tu3q	47	mv
+山陽バネ製作所	0vguf0tn2q	3d	mv
+都築バネ製作所本社工場	0xrgb16j98	3d	vf
+BANON バノン	0xqhz16eec	1o	ve
+バハギア ベーカリー	0xnm716jgw	m	uz
+バハティー	0y5u716e3d	50	ck
+バハティー板花	0xssx16hp2	1o	vj
+シーフードレストラン バハマ by すしグルメ	15c2d198ei	5j	nn
+トミー バハマ (Tommy Bahama) 銀座店	0xl0v16cz1	55	u0
+バハ・マール	0xbfk166lf	7	10b
+バハマール 六本木店	0xkh616asg	1o	v3
+バハムートディスコ	0s1rl0kzea	5b	18j
+Bahari バハリ	0xn6e16eh2	55	u7
+おにぎり ばはり	10ccx18shy	l	13y
+バハール	0xksu16c27	4a	v3
+バハール	0xo061600k	4a	ur
+ジジ&ババ	0xm0b16dnc	7	u0
+ババ	0xlrj16xgr	1o	a5
+リカーズ ばば	1dosw18kz6	5i	4d
+馬場	0v8cg0qzvm	31	p5	ばば
+馬場	0vlif119qm	2s	sp	ばば
+ばばfoodセンター	0unb40txi3	4a	1dt
+ババァズ・バー	0xtzg16new	1k	9v
+趣味焼肉 ばばあ	0vg740x88a	o	eb
+ばばあエスバー	0t4cb0mbva	1k	138
+ババアハラスメント	0xkn8167x9	1a	v2
+ババウチ石油	0xsvu15zcf	2e	vc
+ババウチ石油カーメニティ鶴ケ島Ss	0y5o915k6x	2e	de
+ババウチ石油川越インターサービスステーション	0y2ao15oz4	3y	cd
+ババカラオケ喫茶	0vb9o0tpxl	2d	mw
+馬場川原中公園	0vzrx0xnpe	3g	1s	ばばかわらなかこうえん
+馬場簡易郵便局	135kd189a8	5d	h3	ばば かんいゆうびんきょく
+ババ ガンプ シュリンプ	0xk0c16f4h	4	v0
+ババガンプ ラクーア	0xnx016c7h	1k	ul
+ババガンプ ラクーア	0xr6o168q4	1k	uv
+ばばクリニック	0t6if0meip	2h	13k
+ばばクリニック	11r2o17us8	2h	143
+ばばクリニック船場西	0vrut0x71n	2h	fl
+整形外科 ばばぐちクリニック	0py050m5wx	2h	1fg
+Babaghuri (ババグーリ)	0xls816fj7	55	v0
+ヨーガンレール + ババグーリ	1352718qk2	55	h7
+ヨーガンレール + ババグーリ 仙台店	1352518qk8	55	h7
+ババグーリ清澄本店	0xlsb16fj7	3x	v0
+ヨーガンレール+ババグーリ 青山	0xkqe1698h	55	v3
+ババケ	0rbcj0l5ym	7	190
+ババケバブ・BABA KEBAB	0yun215lgt	1o	16k
+ババケン	0vfok0x8do	7	eb
+ばばこ	0ugms0tefx	1j	1dg
+ばばこどもクリニック	0sgty0lzy9	2h	1w
+馬場崎	0v3c50ud2r	31	1dj	ばばさき
+馬場崎公園	0xvgx15du5	3g	vl	ばばさきこうえん
+馬場先濠	0xlww16crv	46	u6	ばばさきぼり
+じっさ、ばばさ石	0yv2712k1c	57	1ab
+馬場下	0wd3n16xxk	31	ak	ばばした
+馬場車庫	0v88c0qzqd	31	p5	ばばしやこ
+かれえや ばばじ	0uuvs0qore	7	p7
+ババタレ坂	0unsy0xcfk	57	b4
+ばばた整骨院 リラクゼーション エスキーロ	0ujdx0wh8e	4f	au
+馬場台	0uwhh0r7j7	31	pj	ばばだい
+馬場第3号公園	0vzvj0xnfw	3g	1s	ばばだいさんごうこうえん
+ばばちゃん家だいにんぐ	0xb5i15ob3	7	115
+馬場町	0zhuz16mfi	31	vt	ばばちょう
+ババデンキ	0oug00mmfo	3y	1gd
+ばばトータルケアクリニック	0sxzw0mf3t	2h	12x
+ババ・ド・マリー	0xeq7162kz	5i	107
+ババナーサリー	0x3ef1621f	3d	10i
+ばばぬき	0wieo108zr	1o	r5
+馬場橋	0uwf70rwfr	31	ow	ばばばし
+馬場橋	0vzq40xnol	4m	1s	ばばばし
+ババピザ	0xfu917xuv	y	9l
+ばばブレストクリニック	0voff0x1bb	3l	2j
+ババヘラアイス	15pt117w69	1p	15u
+ババヘラ・アイスの進藤冷菓	16m7e16jmw	1d	163
+ババヘラスポット 大館軽井沢	17c1r188x3	1d	15w
+ババヘラ·ソフト	16c4616zya	1d	164
+ババ ベーカリー	0uwoj0zmp6	m	c
+ばばほいくしつ星川	0x4lz1604e	49	10j
+ばば みみ・はな・のど クリニック	0wiis10d0v	2h	r9
+馬場目簡易郵便局	16ojg177n0	5d	15o	ばばめ かんいゆうびんきょく
+ばばやクリニック	0vcky0x79b	2h	eu
+馬場屋敷	0x7m815qe3	31	10r	ばばやしき
+馬場山出口	0tknn0n0yk	2b	127	ばばやまでぐち

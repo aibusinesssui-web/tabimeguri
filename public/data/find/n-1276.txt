@@ -1,0 +1,2597 @@
+佐川急便ビックベイ	0xilw16g0m	3d	v0
+佐川急便 一宮センター	0wpzo0zxk0	3d	r0
+佐川急便 一宮営業所	0wpxw0zxkg	47	r0
+佐川急便 三多摩営業所	0xnih15gv0	3d	uq
+佐川急便 三多摩店	0xnk015grp	4b	uq
+佐川急便三次店	0vowf0rloh	3n	ox
+佐川急便 三鷹営業所	0xlyh15wop	3b	ty
+佐川急便 上田営業所	0z2fx139yl	5d	1a8
+佐川急便中国 四国支社丸亀店	0uml00tiof	1o	1dh
+佐川急便中国 四国支社福山店	0uztq0sq7s	1o	po
+佐川急便 中国四国支社 須崎店	0sq5f0sh38	3d	1ek
+佐川急便 中標津営業所	1ein71hlum	3d	45
+佐川急便中津店お問合せ専用	0t5vp0o3n6	1o	df
+佐川急便中部支社	0wrnj1072p	3v	rp
+佐川急便 丸亀営業所	0umlt0tipr	5d	1dh
+佐川急便 久喜営業所	0yd2j163rg	3d	cy
+佐川急便 仙台営業所	134wg18x5x	4b	h4
+佐川急便 仙台営業所KDXビルサービスセンター	1358u18qy7	5d	h7
+佐川急便 仙台営業所仙台駅東口SC	134tn18rhf	3d	h4
+佐川急便 仙台営業所花京院SC	135gv18qyo	5d	h7
+佐川急便 仙台店	134yf18x48	3b	h4
+佐川急便 仙台榴岡3丁目サービスセンター	134z318rte	5d	h4
+佐川急便 仙台泉営業所	13byr18pwz	3d	h5
+佐川急便 伊那営業所	0y04112gd1	5d	198
+佐川急便 会津田島営業所	10u9u16ckg	47	149
+佐川急便 佐世保営業所	0s69a0kyvm	5d	18j
+佐川急便佐賀店集荷受付専用	0simd0lz04	4h	1w
+佐川急便体育館	0we110y65v	2r	xi
+佐川急便 児玉営業所	0yric1528p	47	cm
+佐川急便 八幡営業所	0vvni0xp7c	3d	1c
+佐川急便 八幡西	0tqx30n0y3	3d	127
+佐川急便 八戸営業所	181b11a2n5	3n	1bh
+佐川急便 八王子営業所	0xhkp15fr0	3b	u3
+佐川急便 内神田2丁目SC	0xmov16ddj	3d	u6
+佐川急便前橋店	0z2hw151kg	3d	16g
+佐川急便加西店問合せ	0vu4v0vw69	1o	2n
+佐川急便 北海道支社	1dddm19y83	3d	6h
+佐川急便 北見営業所	1f0oz1f396	3d	4q
+佐川急便千住取扱所	0xpti16g5k	4b	ve
+佐川急便 千葉中央店	0xge9172ps	4h	96
+佐川急便 千葉北店	0xlm017486	2a	9a
+佐川急便 千葉南営業所	0xdl217cjk	3d	98
+佐川急便 千葉支店	0xlb916sw6	47	a6
+佐川急便 千里営業所	0vse00xa5z	47	fo
+佐川急便千里店問合せ	0vsdw0xa51	1o	fo
+佐川急便 南さつま営業所	0ogfw0m7kh	5d	1fj
+佐川急便 南大阪営業所	0v0of0x5jh	4b	e1
+佐川急便 台東営業所上野6丁目SC	0xo4116dxt	3d	u7
+佐川急便名古屋南営業所	0w91f10b2h	59	rm
+佐川急便 名古屋南営業所問合専用	0w92f10b1s	3d	rm
+佐川急便名古屋店	0wds51064m	3d	rg
+佐川急便名東店	0wiso10h7r	3d	sr
+佐川急便和光営業所	0xv9m161pr	3v	c3
+佐川急便和歌山店問合せ	0uj730wtk1	1o	aw
+佐川急便 品川営業所	0xcm216bqt	3d	ue
+佐川急便四国中央営業所	0u3jl0t5pw	5i	ql
+佐川急便 四日市店	0w66s0zmkg	47	6
+佐川急便 城西営業所西新宿5丁目SC	0xmto1671l	5d	um
+佐川急便 堺店	0v4lr0x032	47	fi
+佐川急便 外神田1丁目サービスセンター	0xnc216dhg	3v	u6
+佐川急便 外神田5丁目サービスセンター	0xnrd16dmm	3d	u6
+佐川急便多治見店問合専用	0wvkl10qkw	1o	lq
+佐川急便 大島営業所	0hy910khpe	3d	1gf
+佐川急便 大阪店	0vg9j0x3as	47	en
+佐川急便 大阪鶴見営業所	0vjuq0xeii	3d	f1
+佐川急便大阪鶴見店問合せ	0vju90xejm	1o	ft
+佐川急便太田店	0yut015hxv	3d	16l
+佐川急便宅配センター	0t4l30mc6f	4a	138
+佐川急便安城店	0w2rr10jmv	47	ro
+佐川急便 宝塚営業所	0vr7l0wyho	3d	2t
+佐川急便 宮前営業所	0xf7i15vea	4a	109
+佐川急便 富士店	0wgt9145tj	3d	1cj
+佐川急便 富田林営業所	0v3qa0xgo6	4a	f2
+佐川急便小山店	0yxau1624j	3b	vx
+佐川急便小浜営業所	0x6xl0xtjr	3d	11n
+佐川急便 小田原営業所	0wtm5152o0	3b	105
+佐川急便 尼崎神田サービスセンター	0vjsl0x14z	3d	2v
+佐川急便 尾鷲営業所	0u5na0yqa0	5d	a
+佐川急便山口店	0ub7j0ooyv	3v	jf
+佐川急便 山形営業所	139oe17o06	4b	jx
+佐川急便山梨店	0xi0r13ogh	4h	l8
+佐川急便 岐阜営業所	0wz3f101yo	4a	lm
+佐川急便 岡山営業所	0v8uz0twkg	47	n4
+佐川急便 岡山店	0v8tz0twkh	3v	n4
+佐川急便 岡山店 本町サービスセンター	0vfh60tu4k	5d	mv
+佐川急便 岡山空港営業所	0vn210tp8p	3d	mv
+佐川急便 岩見沢営業所	1ds4a1ap1r	4b	5l
+佐川急便 川口営業所	0xzd916i59	3b	by
+佐川急便 川崎新羽営業所	0xamx160r8	3d	10p
+佐川急便 平塚営業所	0wwxc15fzo	3b	10e
+佐川急便 平戸営業所	0slsy0ksr8	47	18v
+佐川急便府中営業所	0xli515n2s	3d	ua
+佐川急便 座間	0x68r15nav	4b	10f
+佐川急便 座間営業所	0x68z15nas	3v	10f
+佐川急便我孫子営業所	0xztc171vc	3d	9q
+佐川急便戸塚営業所	0x1em15uop	3v	10l
+佐川急便 所沢営業所	0xugl15q0o	3d	ch
+佐川急便 文京営業所 音羽1丁目SC	0xon016abn	5d	ul
+佐川急便 新宮店	0tepj0yb2d	4b	az
+佐川急便新潟営業所	12b4i14r59	4b	td
+佐川急便日向店お問合せ専用	0qoth0oy97	1o	ie
+佐川急便 日立店	0zltb18av7	5d	17v
+佐川急便旭川店集荷受付専用	1eyqn1c5kc	3d	65
+佐川急便 明石店問合せ	0vgus0w3z3	3d	3c
+佐川急便 木更津店	0wxog16oiy	3d	9s
+佐川急便本別店	1dlvg1elqt	3d	69
+佐川急便 札幌北営業所	1did519nzd	3v	6i
+佐川急便 札幌東営業所赤レンガSC	1dfcb19qt8	3d	6a
+佐川急便 札幌東店	1dh9419wcy	3d	6f
+佐川急便 杉並営業所	0xlmm161f6	3d	ur
+佐川急便 杉並営業所	0xnmy16429	5d	ur
+佐川急便 東上野4丁目サービスセンター	0xoek16eab	3d	u7
+佐川急便 東上野一丁目サービスセンター	0xo2c16e7u	3d	u7
+佐川急便 東京営業所	0xkx716htp	3b	v0
+佐川急便 東仙台営業所	134z918wmr	3d	h6
+佐川急便 東北支社	134yj18x4d	3d	h4
+佐川急便 東大阪営業所	0vg4f0xh27	3d	f9
+佐川急便東大阪店	0vgk20xgpa	3d	f9
+佐川急便 東新橋2丁目SC	0xkj316cig	5d	v3
+佐川急便 東松山ロジスティクスセンター	0ybwi15ixe	47	co
+佐川急便 東神戸営業所	0vi2e0wyi9	3b	2v
+佐川急便 東福岡営業所	0t7j90mddj	4b	13b
+佐川急便松山店	0tk1n0rdya	3n	qu
+佐川急便 松戸営業所	0xtmh16si3	3d	9v
+佐川急便 松江営業所	0x2cl0rz4e	3d	oj
+佐川急便 柏営業所	0y3er16qwt	4b	9w
+佐川急便柳田営業所	116ro10nig	3d	zq
+佐川急便 横浜北営業所	0x6jx15zht	5d	10t
+佐川急便横浜営業所	0wz07163pa	3b	10x
+佐川急便横浜東店	0x6p7164ka	3b	10t
+佐川急便 横浜緑営業所	0x7sh15qid	5d	10r
+佐川急便 横須賀店	0wnyb1680b	3v	110
+佐川急便 気仙沼営業所	14euf1a97o	3d	ht
+佐川急便 江東橋2丁目サービスセンター	0xmxb16gqk	5d	ub
+佐川急便 浜松流通センター	0vn1w11x1x	47	1cv
+佐川急便 浦添西営業所	0del80gh4p	3n	x4
+佐川急便 淀川営業所松ヶ枝SC	0vi6c0x96n	3d	ee
+佐川急便深江店問合せ	0vgff0xcjw	1o	el
+佐川急便 深江店 新今里サービスセンター	0vfeu0xbpo	3d	er
+佐川急便湯島3丁目サービスセンター	0xnwe16dd6	4a	ul
+佐川急便 熊本営業所	0rhv70n5y2	4b	ys
+佐川急便白山店荷物問合せ専用	0zgtz0zgq2	1o	zn
+佐川急便 白石営業所	12nnb1889k	3d	hw
+佐川急便 目黒店下目黒二丁目サービスセンター	0xi4x168r9	4a	v7
+佐川急便 目黒町遊水地1号	0x7kr15q9p	46	102
+佐川急便 相模原緑営業所	0xdj015hg0	5d	114
+佐川急便 相馬営業所	120th18wux	3d	156
+佐川急便 知多営業所	0vrra108fk	4b	s5
+佐川急便 石巻営業所	13h1319jt1	3d	hx
+佐川急便研修センター	0x1tk15mof	3d	11a
+佐川急便研修センター自動車教習所	0x1qz15mqn	3r	11a
+佐川急便 福井店	0yc8g0yqwd	4b	11r
+佐川急便福井店問合全般	0yc6z0yqyr	1o	11r
+佐川急便福岡店	0t8dn0mbix	4a	13b
+佐川急便 福生営業所	0xqpc15g2n	4b	v9
+佐川急便福生営業所	0xqin15fsq	3d	v9
+佐川急便福知山店問合せ	0wuif0wd37	1o	1n
+佐川急便 秋田営業所	16dph16ztb	3d	164
+佐川急便 稲城営業所	0xim915s1x	5d	va
+佐川急便竜王店	0wb8e0yidf	1o	xr
+佐川急便 筑紫野営業所	0t1vy0mfgt	3d	138
+佐川急便 群馬店	0z0uz14voy	3n	16g
+佐川急便 羽島店	0wt8j0zs9k	3d	me
+佐川急便羽生店	0yl7415wzw	3b	d3
+佐川急便 習志野営業所 千葉市美浜区打瀬2丁目サービスセンター	0xirn16ylm	3d	99
+佐川急便 芝4丁目サービスセンター	0xjgs16c1b	3d	v3
+佐川急便 苅田営業所	0tk6r0njmu	4b	13o
+佐川急便 若柳営業所	149nr1984i	3d	hs
+佐川急便 苫小牧営業所	1cknf1ain0	5d	88
+佐川急便苫小牧店	1cknb1aimz	2a	88
+佐川急便 茂原営業所	0x3n017hu4	5d	a8
+佐川急便 荒川営業所荒川区・葛飾区担当	0xovf16ihv	3b	ub
+佐川急便 菊川営業所	0vm6b12rki	3d	1d4
+佐川急便 藤井寺営業所	0v9f40xex9	47	fp
+佐川急便 西中島サービスセンター	0vkg50x7rj	3d	ep
+"佐川急便 西埼玉営業所 "04 2954 0620""	0y0ko15kjr	3d	cx
+佐川急便西大阪店問合せ	0vers0x56o	1o	eg
+佐川急便西新宿3丁目SC	0xmbx167in	4a	um
+佐川急便 西神戸営業所	0ved80whpa	47	37
+佐川急便 諫早営業所	0ri170lgq6	4b	18y
+佐川急便 豊川営業所	0vss211b96	47	sm
+佐川急便 豊川店	0vst711b9s	3d	sm
+佐川急便長岡店	11dpe14a8u	4b	tr
+佐川急便 関西中継センター	0vhnx0xgra	3b	f9
+佐川急便青木町サービスセンター	0x5py162iu	3v	10t
+佐川急便 静内営業所	1bvzs1bwob	5d	5z
+佐川急便 静岡営業所両替町1丁目サービスセンター	0w3f813e98	5d	1db
+佐川急便 静岡店問合専用	0w6n013ilj	3d	1da
+佐川急便 鳥取営業所	0x5xv0uhib	4a	1f8
+佐川急便 鴨川営業所	0wex016w97	3d	ak
+佐川急便 鹿児島営業所	0oqev0mljd	5d	1gd
+佐川急便鹿児島店問い合わせ	0oqf80mlim	3v	1gd
+佐川整体療術院	11ahe17kr6	4f	15f
+佐川文庫	0z1sq17pgq	3p	17y
+佐川文庫庫舎	0sxkj0shb5	57	1dx
+佐川昭リウマチクリニック	1dfef19r1p	2h	6a
+佐川末廣堂	0x2bu0sear	7	oh
+佐川東京ロジスティクスセンター	0xkw916hvb	4b	v0
+佐川歯科クリニック	0vg7m0xy5c	4n	gb
+佐川歯科クリニック	1057k173rd	4n	vs
+佐川歯科医院	0u1920oisp	4n	jf
+佐川歯科医院	0udp70vbuf	4n	qd
+佐川池	0un2y0wy98	46	ba
+佐川治療院	0xo2y16dd4	4a	ul
+佐川田喜六昌俊 墓所	0vri00xs0h	57	z
+Konomi佐川町	0sxp60siae	1a	1dx
+佐川町健康福祉センターかわせみ	0sy4g0sh9s	2h	1dx
+佐川町児童福祉協会斗賀野中央保育園	0sw0r0sh46	49	1dx
+佐川町児童遊園	0swu80sink	3c	1dx
+佐川町商工会青年部	0sxrn0sh7c	4c	1dx
+佐川町在宅介護支援センターコスモス	0sxyi0sh2k	3c	1dx
+佐川町在宅介護支援センターさかわ	0sy400sh9r	3c	1dx
+佐川町在宅介護支援センター青雲	0sy5v0sgp4	3c	1dx
+佐川町役場	0sxqa0sh7p	4c	1dx
+佐川町役場代表	0sxrr0sh7a	4c	1dx
+佐川町斗賀野	0sv2j0sh2o	43	1dx
+佐川町斗賀野	0svxa0sgzq	43	1dx
+ローソン 佐川町東	0sxq70sisl	2k	1dx
+佐川町民プール	0sxle0si5b	2s	1dx
+佐川町町民プール	0sxm00si5m	34	1dx
+佐川町社会福祉協議会	0sy3b0sh96	3o	1dx
+佐川町立佐川小学校	0sy4o0sgw0	43	1dx
+佐川町立図書館	0sybr0sh0g	3p	1dx
+佐川町立図書館さくと	0sybv0sh0a	3p	1dx
+佐川町立尾川小学校	0sx7c0seg3	43	1dx
+佐川町立桜座	0sxnw0sih3	3i	1dx
+佐川町立永野保育所	0swvx0sils	49	1dx
+佐川町立永野老人憩の家	0sx0s0sij0	3c	1dx
+佐川町立青山文庫	0sxhu0shd6	51	1dx
+佐川町立高北国民健康保険病院	0sxyf0sh89	4v	1dx
+佐川町立黒岩中央保育所	0t16m0sgpz	49	1ej
+佐川町立黒岩小学校	0t16h0sglr	43	1ej
+佐川町総合文化センター	0sxj90sidz	3h	1dx
+ローソン 佐川町西	0syit0sgc2	2k	1dx
+佐川皮膚科	0u5ay0v6yk	2h	pz
+佐川美術館	0wdtj0y6em	51	xi
+佐川耳鼻咽喉科	0xbpb15te1	2h	10y
+佐川耳鼻咽喉科医院	0xbp615te1	2h	10y
+佐川自動車販売	1dqkg1anw2	59	5l
+佐川製菓	0x06215dos	1g	zy
+佐川製菓	0x8680tcvu	1g	1f5
+佐川記念神道博物館	0v1lp0zuku	51	2
+佐川警察署	0syhy0sgj2	58	1dx
+佐川警察署仁淀駐在所	0t0hm0s549	58	1dw
+佐川警察署名野川駐在所	0t25s0s5au	58	1dw
+佐川警察署大崎駐在所	0t3f60s8az	58	1dw
+佐川警察署斗賀野駐在所	0svxr0sh04	58	1dx
+佐川警察署池川駐在所	0t5rn0s7r3	58	1dw
+佐川警察署越知駐在所	0t00w0se7b	58	1ej
+佐川造船	0ugev0s0d1	47	qg
+佐川郵便局	0sxn00shd0	5d	1dx
+佐川醤油蔵	0txxf0pyb4	4b	jj
+佐川醤油蔵の駐車場	0txx50pyb9	5k	jj
+佐川野八幡宮	0ysgd16dnn	40	w8
+野木町立 佐川野小学校	0yshx16ddz	43	w8
+佐川鍼灸院	1azrk1898b	4f	3u
+佐川鎌倉自動車	0syp60sh3x	59	1dx
+仁淀川林産協同組合 佐川集材センター	0syj70sfv0	47	1dx
+佐川電力センター	0syki0sg4y	4b	1dx
+佐川電機	0u3xh0v6x0	3y	pz
+佐川電気	0xebc166l6	59	ue
+佐川青果 マリンピア営業所	0u4pd0va78	5i	pz
+佐川食堂	0u3cp0u2x2	8	q8
+佐川食堂	122ni17uiz	8	15b
+佐川高等学校	0sy8j0sgt8	5m	1dx
+佐川魚店	10dov16zw4	5i	w5
+佐川鮮魚店	0tr2g0nbgo	5i	128
+佐州お〜やり館(相川観光交流センター)	12nfx133hl	1v	sy
+佐州屋	0sg5f0l63a	7	1v
+佐州館	12ngb133hh	1v	sy
+佐左エ門集会所	0ydyi16cde	3h	ce
+秋保おはぎ 佐市	132a018f9h	5i	h3
+麺や佐市	0xn8916h01	5j	ub
+佐市丸	0vk6k1469l	4h	1cr
+佐市商店食品スーパー	132fr18ewe	5i	h3
+安永養鶏 佐布里っこたまご直売	0w2zb107oi	4a	sc
+佐布里児童遊園地	0w3p0106dt	3c	sc
+佐布里大橋	0w2oh1078t	46	sc
+佐布里小学校	0w3f2106gy	43	sc
+佐布里池	0w2ib1076q	46	sc
+佐布里池	0w2w6107a1	3g	sc
+佐布里緑と花のふれあい公園	0w2s910791	3g	sc
+佐布里緑と花のふれあい公園	0w2v91074q	4b	sc
+佐布里緑と花のふれあい公園	0wehk107dv	3g	rh
+谷八酒場 佐帆	0vfwa0x9d1	1j	eb
+佐幌ダム	1dnuc1cy7r	46	62
+佐幌ダム展望所	1dnvk1cyck	57	62
+佐幌山荘	1do321ctp2	3z	62
+佐幌岳	1do2d1ctss	45	62
+佐幌岳神社	1e3tf1d5km	2s	62
+佐幌川	1d9921d6qe	46	79
+佐平	0rgm00mz5a	7	yp
+佐平	0xhll172ye	7	97
+佐平	0y60n16fua	7	d9
+佐平パーキング	121zr17uu5	5k	15b
+佐平寿司	0y2zi16flt	3	d9
+佐平建設	0d9u10gg8h	3d	xe
+佐平次	0yzhu14qth	7	178
+佐平次	11lr114274	7	sz
+佐平治の蔵	0xj9j0vd7y	1k	3o
+佐平治商店	0wg7916imd	5i	ad
+佐平治焼肉ハウス	1av13174tg	o	6x
+佐平治食堂	13gig17cuo	8	jy
+佐平畳店	1485319a3o	3d	hs
+佐平畳材	13sf618wt7	3d	hf
+エルステ佐幸	136fb18pli	37	h7
+佐幸	12omx178ah	7	jt
+メゾン・ド・佐幸1	137pe18qm6	37	h7
+メゾン・ド・佐幸2	137oz18qlu	37	h7
+佐幸医院	1420s19fq0	2h	hv
+佐幸医院	1426j19g1l	3l	hv
+佐幸医院	142dg19fwe	2h	hv
+佐幸商店	0xmfl16mbu	3d	uz
+佐幸商店	13mzl19lz5	5i	hx
+佐幸時計店	135pg18ozr	55	h7
+佐幸精肉食堂	12yg6188vz	8	hn
+佐幸贅肉食堂	12yg4188w0	5j	hn
+コーポ佐康	168yx17436	37	164
+佐廼春	0ysty12iue	7	1ab
+佐弘モーター	151cl19bgn	59	nq
+佐弘商事	0xlxv16esr	5i	u0
+サンパティオ佐彦	13998192g8	37	hc
+佐彦	135jt18wg1	3d	h4
+佐徳	146ob16j01	5i	ko
+佐心院	0wcf60xtm6	40	18
+佐志IC	0pjze0mh81	2b	1fa
+佐志保育園	0svnn0laro	49	1y
+佐志保育所	0pjpr0mhgk	49	1fa
+佐志八幡神社	0svmr0lapt	40	1y
+佐志公民館	0sw0e0lasz	3h	1y
+佐志小学校	0sw650laow	43	1y
+佐志小学校	0swr90lany	43	1y
+佐志山窯直売店	0su0s0ldwa	4a	1y
+佐志岳	0scjx0k64b	45	18r
+佐志接骨院	0svsg0lalp	4f	1y
+佐志武神社	0wuv60r5jk	57	od
+佐志浜人工海浜浴場	0svvk0lb0a	4q	1y
+佐志生保育所	0s8oz0pclx	49	du
+佐志生 浜公園	0s8kx0pcqv	3g	du
+臼杵津久見警察署 佐志生警察官駐在所	0s8qv0pckr	58	du
+佐志生連絡事務所	0s8ra0pcn7	3w	du
+佐志生郵便局	0s8qs0pcpa	5d	du
+佐志田倉庫	0xmuo16h5c	3n	v0
+佐志田倉庫	0xv7i16d0c	3v	vj
+佐志神社	0svnw0lapt	40	1y
+佐志能神社	0z42r17fuy	40	185
+佐志賀港	0us9d0jxrk	33	18n
+佐志郵便局	0svsn0lalx	5d	1y
+コーポ佐忠	134gx18tnf	37	h4
+佐忠人形店	0wcv314ezm	2t	1cu
+佐忠呉服店 泉ヶ丘店	13cgi18q18	55	hk
+佐忠商店	155ed17qiq	4a	166
+佐忠商店	16m4l1adgx	4a	nu
+佐念モーヤ	0hpog0jsl6	57	1fu
+佐恒輪業	13vm318shg	52	hf
+佐恒輪業商会	13vlr18shr	59	hf
+佐恵神祠	0xcfl163yo	4e	10p
+佐惣アパート	13a51191de	37	hc
+佐惣珈琲豆	14kzh19azo	4a	nh
+佐慶電気工事	12ob918efw	3d	hg
+佐成屋	0xof31681b	55	um
+佐戸	0xkwu158cd	31	u3
+佐戸谷鍼灸接骨院	0ut0m0qqsl	4f	p9
+佐手	0ejnk0hmaj	31	wt
+佐手久ため池	0hwe00lg1a	46	1fn
+佐手小学校	0ejni0hmbs	43	wt
+佐手橋	0ejr10hmfd	4m	wt
+佐摩公会堂	0x3p50sxgb	3h	1ex
+佐支多神社	0wznp0rjgp	4e	od
+佐支神社	0xgay0y3pm	40	11s
+海鮮丼「佐政」	0wbvh14f3k	4	1cu
+佐政水産	0wbxr14f1n	5i	1cu
+佐政水産アントレ沼津店	0wdbx14f8v	4a	1cu
+佐故医院	0vlff1326t	3l	1d2
+佐故歯科医院	0vlar131si	4n	1d2
+佐敦	12dnm14yhd	12	ta
+佐敦	12e7c14uyt	12	t7
+佐敷	0d7wg0gp8n	31	wo
+佐敷ノロ殿内	0d7sp0gou0	40	wo
+佐敷の慰霊塔	0d7ri0gouw	3m	wo
+佐敷上グスク	0d7rv0gov6	3m	wo
+佐敷中学校	0d8680goqr	3a	wo
+南城市立 佐敷中学校	0d86r0gooi	3a	wo
+佐敷公民館	0d7x20gp3a	3h	wo
+南城市役所 佐敷出張所	0d7wf0gout	4c	wo
+明成建設 佐敷営業所	0d84s0gpx2	3d	wo
+佐敷城跡	0qd880miep	3m	z2
+佐敷小学校	0d7x10gosv	31	wo
+佐敷岳	0r4qe0l45a	45	190
+佐敷川	0qblj0mldt	46	z2
+佐敷川内集落センター	0ripp0l5vv	3h	18z
+佐敷川橋梁	0qdnu0mi3w	4m	z2
+佐敷干潟	0d7940gp1t	4q	wo
+佐敷幼稚園	0qdo10mi9p	49	z2
+佐敷新開グランド	0d8ft0go6p	3g	wo
+ローソン 佐敷津波古店	0d8mk0gnui	2k	wo
+佐敷諏訪神社	0qdhu0miag	40	z2
+佐敷郵便局	0d7x40goyl	5d	wo
+佐文	14cz518zf6	1i	hs
+佐文工業所	12ai514yeq	47	tb
+佐斐神町	0x80z0sdz5	57	1ew
+佐料	0upuy0tzwi	31	1dt
+佐新ビル	135lt18qoj	4b	h7
+うを佐 新栄店	0oqzt0mlit	7	1gd
+アネックス佐方	0us4v0qga1	37	pi
+ハーモニー佐方	0usdx0qgeh	37	pi
+佐方	0u4pp0rlpk	31	qg
+佐方	0usjd0qfjg	31	pi
+佐方	0vqab0uz8q	31	35
+宅老所よってきんさい佐方	0usdh0qfur	3c	pi
+佐方SA	0ushu0qfiv	2m	pi
+佐方SA IC	0usan0qfft	2b	pi
+佐方SA IC	0usog0qflx	2b	pi
+佐方SA (上り)	0usi00qfh6	2m	pi
+佐方SA (下り)	0ushb0qfj0	2m	pi
+佐方サービスエリア	0ushs0qfjn	2m	pi
+ローソン 佐方サービスエリア上り店	0usj70qfh7	2k	pi
+ローソン 佐方サービスエリア下り店	0ushg0qfjn	2k	pi
+佐方の橋の下	0usep0qfkj	4m	pi
+新佐方大橋	0us8c0qg3a	4m	pi	佐方ぽんぽこ大橋
+佐方ランプ	0usjs0qfi7	2b	pi
+佐方ランプ	0usta0qfqd	2b	pi
+佐方一丁目	0vq9g0uz14	31	35
+佐方上	0usm60qfqm	31	pi
+佐方下	0usbq0qfrm	31	pi
+佐方中	0usev0qfoy	31	pi
+和洋旬菜 佐方 仕出し弁当貴舟	0v89x0x68t	5j	e6
+廿日市市 佐方会館	0us2t0qgcx	3h	pi
+佐方保育園	0us9j0qfuq	49	pi
+佐方保育園前	0us9p0qfx2	31	pi
+佐方八幡神社	0vqed0uz5u	40	35
+佐方四丁目	0usfo0qgbp	31	pi
+佐方四丁目公園	0usjc0qger	3g	pi
+佐方四丁目東	0usi90qghm	31	pi
+佐方四丁目集会所	0usis0qge5	4b	pi
+佐方山崎	0vqgs0uz16	31	35
+佐方川公園	0us670qg6f	3g	pi
+佐方川橋	0ustf0qewa	4m	pi
+佐方市民センター	0usdj0qg5e	3h	pi
+佐方本町公園	0urw70qgk5	3g	pi
+佐方本町第2公園	0us1q0qged	3g	pi
+佐方本町集会所	0urxq0qgir	4b	pi
+佐方龍王山	0v3f10t6nd	45	n2
+佐方荘	0usm40qgkf	37	pi
+ウォンツ佐方薬局(保険調剤窓口)	0usjl0qghi	54	pi
+佐方西集会所	0us4r0qfwt	3h	pi
+佐方郵便局	0usea0qg8l	5d	pi
+佐方高架橋	0ut3f0qf5a	4m	pi
+佐星醤油	0setr0m2pj	47	1w
+佐春コーポ	1305n18she	37	h3
+佐昭コーポ	134np18sn7	37	h4
+佐晴自動車	12i2v15eoa	59	tf
+佐曽利園芸組合	0w0kl0wtsn	3o	2t
+佐曽羅east	0w5qi0xsw6	o	12
+佐木山医院	0vfd70x4ny	3l	eq
+佐木港鷺桟橋	0uruc0s47p	33	p6
+佐本歯科クリニック	0vjw90wowi	4n	3a
+佐本診療所	0t47e0xh6l	2h	am
+佐本郵便局	0t4jn0xhkp	5d	am
+佐村ピアノ教室	0y5b2164kq	4c	bo
+佐村松山町薬局	0tve40o4pc	54	je
+佐村眼科	0xn9m15op8	4x	ua
+佐村薬局	0two10o3ii	54	je
+佐束SS / 水野石油店	0vjn112p1t	2e	1cp
+掛川市役所 佐束地区センター	0vjh012p7k	4c	1cp
+佐束小学校	0vjj412p0w	43	1cp
+佐束山	0vklm12naq	45	1cp
+佐束幼稚園	0vjg112ozv	49	1cp
+佐東ひかり保育園	0v1370qs6i	49	pb
+佐東京染店	14a4l1a3sz	55	ht
+佐東出張所口	0v0jb0qr7m	31	pb
+いわしや佐東器械店	15f40182ue	4a	15z
+佐東旅館	152vv17x1y	1s	160
+佐東歯科医院	0v4iy0qt2h	4n	pa
+佐松	0u4za0rtwe	7	qg
+佐松	134qk18qsc	4l	h7
+佐松マンション	1340s18rye	37	h6
+甘党喫茶 佐林	0uyxa0wwxj	2c	fs
+佐枝将監種武碑	0wpva10jkn	3m	s0
+佐柳医院	0ta1g0n8pa	2h	13x
+佐柳島村	0uqde0t7pn	4c	1dl
+佐柳簡易郵便局	0uqdu0t7pz	5d	1dl
+佐柿ランプ	0xgj70y7ck	2b	11s
+佐柿国吉城	0xgk00y7rc	57	11s
+佐栄崎	0hlxf0junc	4q	1fu
+佐栄畳商工	142fs19g1w	3d	hv
+佐栄自動車整備工場	130ly18rzq	59	h3
+佐栗谷菊川南陵高等学校入口	0vgbk12t4k	31	1d4
+佐桑鮮魚店	0wb7x0uexq	l	n9
+佐梨大橋	10xb114o52	4m	tv
+佐梨川	11dnh14fs7	46	tr
+佐梨集落開発センター	10x2l14nll	3h	tv
+佐楽【SaRa】さらCafe&Bar	0s9em0lgo8	1a	26
+佐橋動物病院	0vxdh0wydx	3k	34
+佐橋甚五郎翁之碑	0vicj11x6u	3m	1cv
+佐橋鍼灸治療院	0wxvk0zx74	4f	mb
+佐次本製茶	0vs0c12hor	5i	1cp
+佐次田菓子店	0drsf0grs2	1h	wb
+ハンコの佐正	12nqj18pim	4g	h2
+仏壇の佐正	135j118q9a	3x	h7
+佐正アパート	1328f18s8m	37	h3
+佐正ビル	135h518q7f	4b	h7
+佐正第2ビル	135h118q98	3n	h7
+佐武	101il11amd	3	j5
+佐武	14i771a7sk	5j	ht
+佐武 CLEANING	15gop17s49	2i	15z
+佐武と市捕物控	13i6g19o6l	3e	hx
+佐武と市捕物控〜市〜	13i6m19o77	3e	hx
+佐武商店	0veyy0x7x4	5i	eo
+佐武塗装	0vp0q0xbuo	4a	f8
+横浜家系らーめん 佐武家	0tohp0rdg3	n	qs
+佐武建設	13av118jvk	3d	h5
+佐武東京支店	0xiy016ghu	5i	v0
+佐武歯科医院	0udgo0wk6i	4n	au
+佐武流山	0zy5p140mp	45	tj
+佐武精肉店	0xm4x164rr	5i	ur
+佐比内サイクルパーク「金輪の丘」	15rw119imm	2s	o3
+佐比内小学校	15sli19iwm	43	o3
+佐比内小学校	15sz019j61	43	o3
+佐比内簡易郵便局	15seq19jne	5d	o3
+三瓶山	0wfsq0r26u	45	of	佐比売山
+クラン佐比江	0vg9i0wj0s	4b	37
+ジャパンヴィレッジ佐比江	0vg9n0wj1i	4b	37
+佐比江公園	0vg9n0wizx	3g	37
+佐比野山	11702102jf	45	zs
+佐毘売山神社	0wd350qn7b	40	of
+佐毘売山神社	0wdni0qnri	57	of
+佐毘売山神社	0we400qo3b	57	of
+佐毘賣山神社	0wd210qn8f	40	of
+佐氏歯科	0xc9915t8d	4n	10y
+佐氏歯科医院	0xc9415t89	4n	10y
+佐氏泉公園	12e0k174xb	3g	ke
+佐氏泉弁財天	12e19174wx	40	ke
+佐水稲荷神社	0x4880s2er	40	oj
+佐江	0vtwe0v4n4	48	2d
+佐江戸	0x9fm15x8p	31	10w
+佐江戸おちあい公園	0x93015wqg	3g	10w
+佐江戸せせらぎ水辺	0x94815xhc	3g	10w
+佐江戸中央	0x93z15xeg	31	10w
+佐江戸公園	0x8vf15x4b	3g	10w
+佐江戸内科循環器科	0x99115x5d	2h	10w
+パナソニック 佐江戸南地区	0x8xv15xfd	47	10w
+佐江戸地蔵尊	0x92815x1d	40	10w
+佐江戸大峰公園	0x99e15x24	3g	10w
+グリーンハウス 佐江戸寮営業所	0x95k15x9h	3c	10w
+佐江戸山王前公園	0x9kf15x86	3g	10w
+佐江戸杉山神社	0x9ef15x35	40	10w
+佐江戸杉崎公園	0x96l15x7o	3g	10w
+佐江戸町内会館	0x9eh15x4e	3h	10w
+フィットケアデポ 佐江戸町店	0x99e15x42	54	10w
+アディーレ佐澤	0ou360mmjy	37	1gd
+オートサービス 佐沢	16mp816jry	59	163
+シティホーム佐澤1	132hs18r6g	37	h3
+アットホーム佐澤2	132i718r5z	37	h3
+佐沢公民館	12gpo178ux	3h	ke
+佐沢幸子 税理士事務所	12cqs14vuw	3d	t7
+佐澤旅館	13sz718pby	3z	h9
+佐澤歯科	13stz18pd8	4n	h9
+佐沢薬師堂	0w5mc12r1r	57	1cm
+佐治	0xgfr165at	3	v7
+佐治クリニック	1397a18ug7	4h	h5
+佐治コーポ	0sgiw0onqo	3n	di
+佐治タイル	0wtm50yc07	3d	xy
+鳥取市役所 佐治人権福祉センター	0wvrc0uchf	3h	1f8
+佐治内科医院	0wagg0xtdy	2h	18
+佐治内科医院	0z69q14xnm	2h	16g
+佐治動物病院	0xfey165il	3k	ue
+佐治医院	0xd8l1612x	2h	10c
+佐治商事ビル	0xkr616kao	4b	uz
+佐治商店	10d8816z4i	2w	w5
+佐治地区公民館	0wutf0u8xy	3h	1f8
+佐治城碑	0w2h90xvtd	3m	17
+佐治外科医院	1397i18ug9	2h	h5
+佐治外科循環器科医院	1397a18ug7	2h	h5
+さじアストロパーク 佐治天文台	0wvsg0u9ih	51	1f8
+佐治川ダム	0wutc0u3lu	46	1f8
+佐治川橋	0vzqr0ysq3	4m	xq
+佐治整体施術院	0uajy0t9uq	4f	1ds
+佐治整形外科クリニック	1d7t11dqou	2h	8s
+佐治町総合支所	0wuth0u922	4c	1f8	佐治村役場
+旧鳥取市立ひまわり保育園	0wvry0ucgp	3h	1f8	佐治村立ひまわり保育園
+旧鳥取市立ふたば保育園	0wuua0u7xw	3h	1f8	佐治村立ふたば保育園
+旧鳥取市立佐治中学校	0wvmw0uc9e	3h	1f8	佐治村立佐治中学校
+鳥取市立佐治小学校	0wuxc0u8u5	43	1f8	佐治村立佐治小学校
+佐治来楽館	0wod60w5g8	51	2h
+佐治歯科医院	0vjp30wpkg	4n	3a
+佐治町国民健康保険診療所	0wv3r0u9zn	3l	1f8
+佐治町文書館	0wut80u8yh	3p	1f8
+佐治町総合支所	0wuth0u922	4c	1f8
+佐治町総合福祉センター	0wuwa0u9dy	3h	1f8
+佐治社会保険労務士事務所	0wtwn10ohm	3d	lq
+佐治神社	0vzvt102uu	4e	rt
+佐治神社	0w0dh0yraw	4e	xq
+佐治郵便局	0wv1a0u9gz	5d	1f8
+GiGO 佐沼	1425t19eyv	2j	hv
+auショップ 佐沼	1427z19es7	3y	hv
+ぐら 佐沼	1424d19ezl	7	hv
+アーバンメモリアルホール佐沼	141dd19f2j	4a	hv
+イオンタウン佐沼	141kx19eja	2o	hv
+クルール佐沼	141of19g9e	3d	hv
+スポーツアカデミー佐沼	141yl19f3k	2p	hv
+タイヤガーデン 佐沼	1422v19g6e	59	hv
+ホテルサンシャイン佐沼	1424t19eil	1v	hv
+日本教材図書 佐沼	142a519g9h	3d	hv
+エネオス 佐沼SS	1423119f7c	2e	hv
+ENEOS 佐沼SS / 岩渕石油	141wx19evk	3n	hv
+佐沼インターチェンジ	142d719h2z	2b	hv
+佐沼エイト	141he19en8	1k	hv
+佐沼エイト	1422n19eye	1k	hv
+佐沼ゴルフクラブ	142mr19dho	2l	hv
+イオンタウン佐沼チャンスセンター	141k419ek5	2u	hv
+ニチイ・キッズ佐沼 なかえ保育園	1427k19ecc	49	hv
+佐沼ファッション専門学校	141wv19ffa	3u	hv
+佐沼ペットセンター	1425p19ewn	35	hv
+佐沼ホルモンセンター	141t219fu1	t	hv
+佐沼モータース	142gq19gef	59	hv
+佐沼中央部品	1428819g8z	4a	hv
+ファミリーマート 佐沼中江五丁目店	1425k19ee8	2k	hv
+ミニストップ 佐沼中江店	1420419epo	2k	hv
+東北電気保安協会 佐沼事業所	1421d19eg0	3d	hv
+佐沼交通	141wx19emo	3d	hv
+佐沼保育園	141ib19f32	49	hv
+ローソン 佐沼光ヶ丘店	141yl19g3c	2k	hv
+佐沼公園	141rz19fyp	3g	hv
+ミヤコーバス佐沼営業所	1424m19f1l	30	hv
+ユアテック 佐沼営業所	1426319eja	3d	hv
+ヨコハマタイヤジャパン 佐沼営業所	1422k19g7m	59	hv
+五十嵐商会 佐沼営業所	141zh19enx	4a	hv
+北海道東北名鉄運輸 佐沼営業所	141n519ahs	3d	hv
+大正興業 佐沼営業所	141x919fx6	3d	hv
+日本生命保険 佐沼営業部	141zf19g4i	3d	hv
+佐沼城跡	1424d19fuy	51	hv
+佐沼城跡	142hs19fhj	57	hv
+佐沼墓園	142k419ex5	3s	hv
+佐沼大橋	141re19fs2	4m	hv
+佐沼屋写真館ピーターハウス	0y2sn17af7	3d	18g
+佐沼屋呉服店〔振袖〕	0y32617ag4	3d	18g
+宮交自動車整備 佐沼工場	1425c19f3x	59	hv
+佐沼幼稚園	141wr19f3m	49	hv
+コメリパワー佐沼店資材館	141r219ejc	36	hv
+日本新生基督教会 佐沼支部	1421a19ffi	40	hv
+JMTC佐沼教室	142cv19f0m	4b	hv
+寺子屋 佐沼教室	1428219g1j	3u	hv
+明光義塾 佐沼教室	1423019f1w	3u	hv
+職業訓練施設 Jmtc佐沼教室	142cn19f05	3t	hv
+高橋珠算学院 佐沼教室	141x319fyi	3u	hv
+佐沼整骨院	142nn19ge8	4f	hv
+佐沼明星こども園	1424919fi1	49	hv
+ドコモショップ佐沼梅ノ木店	142g319frm	3y	hv
+ローソン 佐沼梅ノ木店	142eq19fst	2k	hv
+佐沼歯科クリニック	142dh19eyo	4n	hv
+ファミリーマート 佐沼江合店	141jf19epc	2k	hv
+佐沼河川公園	141yc19fxg	3g	hv
+佐沼生コン	1413a19f78	3d	hv
+仙台国税局 佐沼税務署	142ek19eye	3w	hv
+佐沼税務署	144al19fgk	4c	hv
+佐沼経理学校	1423s19fwl	3u	hv
+佐沼自動車学校	141ct19g1z	3r	hv
+佐沼自動車工業	1424h19g1a	59	hv
+佐沼葬儀社	142dr19ezn	3d	hv
+日本調剤 佐沼薬局	141wf19far	54	hv
+佐沼調剤薬局	141ue19f7i	54	hv
+佐沼警察 北方駐在所	1432119ct0	58	hv
+佐沼警察署	1427g19eej	58	hv
+佐沼警察署 中津山駐在所	13x2c19d58	58	hv
+佐沼警察署 中田交番	143ru19ipy	58	hv
+佐沼警察署 石越駅前駐在所	1486619cl9	58	hv
+佐沼警察署 長根駐在所	1478d19ej7	58	hv
+佐沼警察署高石駐在所	1429y19eug	58	hv
+大将軍 佐沼遊優館	142kd19gjs	2j	hv
+佐沼郵便局	1420v19f6w	5d	hv
+佐沼青葉調剤薬局	141v719fgc	54	hv
+宮城県佐沼高等学校	1427h19g5k	5m	hv	佐沼高等学校
+スナック佐波	0wwjx15v54	1l	11f
+佐波	0xdeo0s0n5	31	oj
+佐波	0zior0zphs	2h	zu
+佐波かばやき店	0zivy109bg	4a	iu
+佐波中学校	0u5cm0osp4	3a	jo
+佐波丸	0vo9v1487r	1y	1d8
+JA佐波伊勢崎	0yx54153ri	3n	16f
+Ja佐波伊勢崎ja住まいる伊勢崎店	0yzxr152hp	4a	16f
+Ja佐波伊勢崎Ja住まいる玉村	0yy2m14z0k	5g	16z
+Ja佐波伊勢崎あかぼり	0z3pt157l1	5g	16f
+JA佐波伊勢崎 あかぼり営農センター	0z41b157kt	3n	16f
+JA佐波伊勢崎 からか〜ぜ たまむら店	0yy1314z0z	48	16z
+JA佐波伊勢崎 からかーぜまゆの郷	0ywah159og	3n	16f
+JA佐波伊勢崎たまむら	0yy1214yzz	5g	16z
+Ja佐波伊勢崎たまむら営農センター	0yybi14zto	1f	16z
+JA佐波伊勢崎 なんぶ給油所	0yx47153r5	2e	16f
+JA佐波伊勢崎ファーマーズマーケットからかーぜ	0yz0k15254	3n	16f
+JA佐波伊勢崎 みやごう支店	0yzxr152hj	5g	16f
+JA佐波伊勢崎 中央支店	0yxhh156ge	3n	16f
+JA佐波伊勢崎北	0z0881559m	5g	16f
+JA佐波伊勢崎 本店	0yyno153rm	3d	16f
+JA佐波伊勢崎直売所 百菜館	0yx4s155hy	3n	16f
+佐波伊勢崎農業協同組合(JA佐波伊勢崎) あかぼり支店	0z3ev15835	5g	16f
+佐波伊勢崎農業協同組合(JA佐波伊勢崎) あずま支店	0z15c1599u	5g	16f
+佐波伊勢崎農業協同組合(JA佐波伊勢崎) さかい支店	0yw2a15ab7	5g	16f
+佐波伊勢崎農業協同組合(JA佐波伊勢崎) たまむら支店	0yy2m14z0q	5g	16z
+佐波伊勢崎農業協同組合(JA佐波伊勢崎) みやごう支店	0yzy3152hc	5g	16f
+佐波伊勢崎農業協同組合(JA佐波伊勢崎) 中央支店	0yxhf156gf	5g	16f
+佐波伊勢崎農業協同組合(JA佐波伊勢崎) 北支店	0z165154bh	5g	16f
+佐波伊勢崎農業協同組合(JA佐波伊勢崎) 南支店	0ywka1558a	5g	16f
+佐波伊勢崎農業協同組合(JA佐波伊勢崎) 本店	0yyon153td	5g	16f
+JA佐波伊勢崎 農機センター さかい店	0yw2j1589r	3d	16f
+JA佐波伊勢崎農産物直売所「からか~ぜ」	0yyey1540j	5i	16f
+JA佐波伊勢崎農畜産物直売所あかぼり店	0z2qm1578e	2u	16f
+Ja佐波伊勢崎農畜産物直売所あかぼり店	0z2qz1577i	1o	16f
+JA佐波伊勢崎 農畜産物直売所 あずま店	0z0vx158kb	5i	16f
+佐波保育園	0wxkc0zuef	49	lx
+佐波児童公園	0u4gt0ose1	3g	jo
+佐波公園	0u4kw0osfh	3g	jo
+佐波公園	0v1cp0sl7t	3g	po
+佐波加刀神社	0x95j0ytv2	40	xx
+佐波動物病院	0x7t6163x7	3k	10t
+佐波城山公園	0v1e00slng	3g	po
+佐波神社 / 佐波大明神	0wyfz15p5l	40	11d
+佐波小学校	0u4s80osfq	43	jo
+佐波屋敷	0wyhs0zu8q	31	lx
+佐波山	0u7lk0opx1	45	jf
+防府市 佐波川	0u65b0orzo	46	jo
+佐波川SA	0u4dn0oo5r	2m	jo
+佐波川サービスエリア	0u4bo0oo2q	2m	jo	佐波川SA
+佐波川SA(上り) IC	0u4gu0onva	2b	jo
+エネクスフリート 佐波川SA上り線給油所	0u4lp0oolo	2e	jo
+佐波川SA(下り) IC	0u4810oobh	2b	jo
+佐波川サービスエリア	0u4bo0oo2q	2m	jo
+吉野家 佐波川サービスエリア上り店	0u4cy0oo6f	1p	jo
+山陽自動車道 佐波川サービスエリア上り線	0u4fb0oo71	4a	jo
+佐波川ダム	0ulmb0ozbp	46	jf
+佐波川大橋	0u3ls0oow8	4m	jo
+佐波川大橋	0u3up0ooph	4m	jo
+佐波川橋梁	0u3q10ook2	4m	jo
+佐波川橋梁	0u5y80ot8k	4m	jo
+佐波川河川敷緑地	0u5lc0osih	3g	jo
+佐波川関水	0ul3d0ozk2	3m	jf
+佐波幼稚園	0u4r10os9e	49	jo
+佐波新田清掃	0yz4b158ux	3d	16f
+ENEOS 佐波東店(ENEOSモビリニア)	0z0ub158ia	4a	16f
+セブンイレブン・佐波東運動公園前店	0z1g6159hy	2k	16f
+佐波橋	0v1la0skul	31	po
+佐波橋	0v1lu0skoe	4m	po
+佐波橋	0ynon163pk	4m	bz
+佐波歯科	0u5n00p8ds	4n	jb
+佐波江公民館	0wgl10ycb0	3h	xw
+佐波江水泳場	0wgqn0yccw	4q	xw
+佐波江町老人憩の家	0wgkl0yca3	3c	xw
+佐波波地祇神社	102ty18kch	3o	17h
+佐波海岸	0xdve0s0aj	4q	oj
+佐波港	0xe380s07z	4t	oj
+カーブス 佐波玉村	0yx0g14z8a	2p	16z
+佐波理	0yhug17eq6	n	17k
+佐波神社	0u4yx0otpw	40	jo
+佐波神社	0ukjr0x9ph	40	al
+佐波神社	0vo82148ch	40	1d8
+佐波神社	0wygo15p71	40	11d
+佐波簡易郵便局	0wxim0zu0e	5d	lx
+佐波良神社・形部神社	0wjhp0thq0	57	n5
+佐波薬局	0u4kj0osdx	54	jo
+岐阜羽島警察署 佐波警察官駐在所	0wxk70zu8m	58	lx
+佐波貴金属店	0xfxg169o1	28	u8
+佐波郵便局前	0wy510ztnl	31	lx
+佐波里	0xmp2168kc	n	um
+佐波里	13iqq18sv6	5j	he
+佐波集会所	0xdk20s0ga	3h	oj
+佐波集会所	10obj10elk	4b	zd
+佐洋	0voep0x642	3d	fq
+佐津IC	0xhm60vh2y	2b	3o
+佐津ビーチ	0xjvx0vhvk	4q	3o
+佐津地区公民館	0xjvl0vhoc	3h	3o
+佐津季	0xnwk16428	8	ur
+佐津岐	0wvpt1624x	1j	10x
+佐津川園製茶	0w6xk13m2r	5i	1da
+佐津海岸	0xjyk0vhri	4q	3o
+佐津海水浴場	0xi6q0vcsn	4q	3o
+佐津温泉	0v8id0xez8	1v	fp
+佐津温泉	0v8k60xfjs	1v	fp
+佐津温泉	0xjux0vhs1	1v	3o
+佐津満鮨	0vhwl0wk8d	3	36
+佐津診療所	0xjrf0vh39	2h	3o
+佐津郵便局	0xjtv0vh7w	5d	3o
+ロイヤルコーポ佐津間	0xutg16vai	37	ae
+佐津間	0xv5716vbi	31	ae
+佐津間児童遊園	0xv2q16vs9	3g	ae
+佐津間 北方前の湧水	0xug116vu2	46	ae
+佐津間城跡	0xuxz16vgm	57	ae
+佐津間 大宮神社	0xuvd16vcl	40	ae
+佐津間自治会館	0xusb16vdx	3h	ae
+佐浜	0vliw11tji	31	1cv
+佐浜会館	0vljt11tgy	3h	1cv
+佐浜墓所	0vlhk11t3c	3s	1cv
+正福寺 佐浜墓所 駐車場	0vlid11t3v	5k	1cv
+佐浜東	0vlq111tsx	31	1cv
+佐浜町中央児童遊園地	0vlhc11th6	3g	1cv
+佐浜西	0vlcy11t46	31	1cv
+浦霞製造元 佐浦	139ba191ud	3d	hc
+佐浦山伏見稲荷大明神	138wz191sd	40	hc
+佐浦山伏見稲荷神社	138x4191si	40	hc
+佐浦町公園	138rb191hs	3g	hc
+佐浦矢本蔵	13ijf19doi	1m	hp
+佐浩商会	11zmy17uco	3d	15b
+佐浩建設	13gcm18v2e	3d	he
+ダイニングステージ 佐海屋	0vf8p0x87w	1o	eo
+佐海屋旭	0vfi50x7wt	1k	eo
+佐清分店 碁石海岸インターSS	14sfm1ajbb	2e	np
+佐清呉服店	144r316hxw	55	ko
+佐清商会 築館ガス・灯油センター	145cw1938y	3d	hs
+Kaffa 佐渡	126pa136j2	1a	sy
+auショップ 佐渡	12l5913a4p	3y	sy
+あいぽーと佐渡	12od713546	2a	sy
+あいぽーと佐渡	12rcw13ijn	3h	sy
+きらりうむ佐渡	12n79133gv	31	sy
+たびのホテル佐渡	12mft13czo	3z	sy
+アミューズメント佐渡	12lif139en	3i	sy
+カイロプラクティック佐渡	12kfd13as5	50	sy
+クアテルメ佐渡	12a2i13abd	4s	sy
+クローバー佐渡	12k2213ft7	1k	sy
+クローバー佐渡	12kan13flb	1k	sy
+コーポ佐渡	0xo8v160z3	37	ur
+シータウン佐渡	12r6413ims	2o	sy
+メゾン佐渡	0wffr10ara	37	ri
+佐渡	0w1b213cg0	31	1dc
+佐渡	0xzht15k2l	7	cx
+佐渡	0yj6016568	7	bz
+佐渡	0yk5k16112	1k	bz
+佐渡U Iターンインフォメーションセンター	12m7z13crl	3d	sy
+佐渡アウトドアベース	12rbg13ihs	1a	sy
+West 佐渡アウトドアベースサテライトショップ	12rbe13ihs	2t	sy
+佐渡あてびキャンプ場	12qst13bx9	25	sy
+佐渡うどん 蒼囲	12mti13cxi	1	sy
+佐渡が鮨	18lpq18gfv	3	1c5
+佐渡グランドホテル	12ra913hs2	1v	sy
+佐渡グリーンホテルきらく	12q8u13ivh	1v	sy
+佐渡ヶ嶽部屋	0xtdn16s96	3r	9v
+佐渡ヶ島へ渡れ	0xo5u16dp8	5e	u7
+佐渡ヶ島 妙宣寺	12ipy13dpc	40	sy
+佐渡ヶ島・小木町 日和山	126os136di	1b	sy
+佐渡ヶ島素浜海岸	12ate136sr	4q	sy
+佐渡ゴルフ練習場	12ldt1390z	2l	sy
+日本通信機 佐渡システムセンター	12kvy13a8r	4a	sy
+佐渡シーサイドホテル	12qdk13jpz	1v	sy
+佐渡シーサイドヴィラ	128xh135j5	23	sy
+サンテラ佐渡スーパーアリーナ	12lmt138xi	2s	sy
+佐渡セントラルタウン	12lbm1395n	2o	sy
+佐渡ダイビングセンター	12gou139re	2t	sy
+あいぽーと佐渡 トイレ	12rdj13ij1	2x	sy
+佐渡トキ保護センター	12nu613hh2	4c	sy
+佐渡トキ保護センター野生復帰ステーション	12mcu13js2	3k	sy
+ハッピー佐渡トラベル	12r5n13ij0	39	sy
+荒海や 佐渡によこたふ 天河	0wxgt0zlx2	3m	lr
+芭蕉句碑「荒海や 佐渡に横たふ 天の川」	115ul13lk6	57	th
+佐渡のすし 弁慶	12cvk14qg4	3	td
+相川温泉「佐渡の宝・ワイドブルー」	12n5h133bp	4s	sy
+佐渡の旬と地酒 いかの墨	0xmeh1680c	1j	v2
+新潟・佐渡の旬と地酒 のど黒のあくび御徒町店	0xnxt16dvv	1o	u7
+佐渡の深海	12ezy14s7b	4o	t7
+佐渡の秋	12raj13iik	4m	sy
+佐渡の自然派食材 ingre	12qy113gzl	1k	sy
+佐渡の酒と肴 だっちゃ	0xogw16f65	7	u7
+佐渡の魚と村上牛 長岡釜蔵総本店	11e5k14eq2	4h	tr
+佐渡パートナーズ	12m0313hdz	3d	sy
+佐渡ビーチスポーツゾーン	12mbf13h0f	2r	sy
+佐渡ふれあい福祉会	12mk113d0r	3o	sy
+佐渡ベルメールユースホステル	12r5d133hn	1y	sy
+佐渡ホテル Hotel NestTime 旧リトリート	12og213d8n	1v	sy
+佐渡ホンダ販売 サービスフロント	12lah13ako	59	sy
+佐渡モータース	10caz11m98	2t	iy
+佐渡や	0z4qk132k7	1k	193
+佐渡リゾート ホテル吾妻	12lw1132c1	1v	sy
+佐渡一ノ宮 度津神社	12a2d13ae5	3m	sy
+佐渡一国義民殿	12kj213hp2	40	sy
+佐渡一福	12m6e13d7g	1v	sy
+佐渡七浦海岸	12kmc13320	4q	sy
+みなとオアシス佐渡両津	12req13ihz	3g	sy
+タイムズカーシェア 佐渡両津	12r9013ifq	5k	sy
+Ja佐渡両津両津セルフスタンド	12qdl13j17	1f	sy
+ウエルシア佐渡両津店	12r4013h80	2y	sy
+タイムズカーレンタル佐渡両津店	12r5l13ij1	39	sy
+ニコニコレンタカー 佐渡両津店	12r3q13ikx	39	sy
+ニコニコレンタカー 佐渡両津港北埠頭店	12rez13ifo	39	sy
+ニコニコレンタカー 佐渡両津港店	12r3w13ikp	39	sy
+佐渡中央会館	12krd139sf	3h	sy
+佐渡市公民館 佐渡中央会館	12ksk139r3	4c	sy
+新潟県立佐渡中等教育学校	12sgb13hz2	3u	sy	佐渡中等教育学校
+佐渡中等教育学校前	12sd513i18	31	sy
+佐渡乳業	12m7k13cy4	4b	sy
+佐渡二見港防波堤灯台	12j3g135ep	3q	sy
+ミスタードーナツ佐渡佐和田ショップ	12lm613b65	5i	sy
+おたちゅう 佐渡佐和田店	12l6913aj4	28	sy
+はなまるうどん 佐渡佐和田店	12lml13b71	1	sy
+イエローハット佐渡佐和田店	12l9t13amw	4a	sy
+ウエルシア佐渡佐和田店	12lps13bd6	2y	sy
+オフハウス佐渡佐和田店	12lht13b0u	38	sy
+カメラのキタムラ 佐渡・佐和田店	12llb13b6o	3y	sy
+ゲオ佐渡佐和田店	12lb0139cs	38	sy
+タリーズコーヒー佐渡佐和田店	12lis13b55	1b	sy
+メガネスーパー佐渡佐和田店	12lbs139do	4y	sy
+ワークマン佐渡佐和田店	12l5l13a5w	55	sy
+蔦屋書店 佐渡佐和田店	12liu13b55	4k	sy
+JA佐渡 佐渡乳業	12m7b13cy1	5a	sy
+Ja佐渡佐渡乳業ミルク工房イルクオーレ	12oei13j5i	5i	sy
+佐渡保健所	12n9n133g7	4c	sy
+佐渡保存	0xlxt16fy2	3	v0
+ホンダカーズ佐渡保険	12l9t13aj7	59	sy
+八雲広場 (佐渡公園)	0yiep0s13x	3g	on
+佐渡公園(八雲広場)	0yif30s13r	3g	on
+佐渡前握り 鮨寿	12bzi1502b	3	tb
+佐渡 加茂湖	12oe813j5q	46	sy
+佐渡 加茂湖	12onp13j69	46	sy
+佐渡加茂湖温泉 お宿花月	12rgv13i4k	1v	sy
+ゴールデン佐渡北沢売店	12nq4133ge	51	sy
+佐渡 北豊山 長谷寺(ちょうこくじ)	12j2913h4q	40	sy
+佐渡医院	16t6u19hcq	2h	nt
+佐渡博物館	12jsu13bif	51	sy
+佐渡博物館前	12jql13bmi	31	sy
+セーブオン 佐渡原黒店	12qii13j2w	4a	sy
+麺や 佐渡友	0td9h0mbzo	n	13b
+佐渡古民家ステイ さどまり	12jxa13hw5	21	sy
+佐渡 吉田屋	12rem13i5l	1v	sy
+ニッポンレンタカー 佐渡営業所	12rap13if1	39	sy
+JA佐渡 営農情報	12qef13j2i	2t	sy
+佐渡国分寺	12ic413dbk	40	sy
+佐渡国分寺瑠璃堂	12idd13dcb	40	sy
+佐渡国分寺跡	12ibo13d6u	3m	sy
+佐渡国小木民俗博物館	1262f133t3	51	sy
+佐渡国際トライアスロン	12kwf139g4	2r	sy
+佐渡國魚市 かわしま屋	126tn1367x	4a	sy
+佐渡地域振興局	12n8w133gg	4c	sy
+新潟県 佐渡地域振興局 地域整備部 港湾空港庁舎	12r3s13ify	4c	sy
+日蓮正宗 佐渡塚原跡碑	12ks613eww	57	sy
+海・佐渡・夕日の展望台	115tu13lkg	57	th
+佐渡大崎灯台	12s4q1342k	3q	sy
+佐渡大膳神社	12j0y13cw9	57	sy
+佐渡大膳神社能舞台	12iuh13d94	3i	sy
+佐渡太鼓体験交流館	12767132ti	57	sy
+佐渡奉行所	12nnh133e1	57	sy
+佐渡奉行所跡	12nnf133dz	57	sy
+佐渡奉行所跡 御役所	12nn8133dz	4b	sy
+佐渡宮公園	0sjlv0mc2p	3g	1u
+JA佐渡小木支店	126mx136eo	5g	sy
+佐渡屋	0xk5c13sqc	7	l7
+居酒屋 佐渡屋	0xu0u160hz	1j	cl
+佐渡屋旅館	0zm6p12jey	3z	19t
+佐渡屋旅館	1g7yr1aigc	1s	83
+佐渡屋旅館	1g80w1aifv	3z	83
+佐渡山	0w1jl13cct	45	1dc
+佐渡山	101ce12ro0	45	1at
+佐渡山古墳群の碑	0w1ey13cfh	3m	1dc
+佐渡島	12alr14pyg	3d	td
+吹上農園 佐渡島のおいしい柿とルレクチェと	128im139im	5i	sy
+ようこそ!! 佐渡島へ	0vgaq0x8ld	3d	eb
+佐渡島へ渡れ	0xzvn16t2j	1j	9w
+佐渡島へ渡れ 上野店	0xo6316dpa	7	u7
+佐渡島へ渡れ 名駅店	0wigs107aw	1k	r7
+佐渡島へ渡れ 恵比寿店	0xjc3168pj	7	v2
+新潟 佐渡島 両津港直送 土風炉 京橋店	0xlku16dja	3	u0
+新潟・佐渡島 両津港直送 土風炉 御徒町店	0xnwo16ds9	1o	u7
+佐渡島東日本センター	0xiav16mzm	4a	a0
+佐渡島金属	0v9li0x5ht	47	e6
+佐渡島開発総合センター	12r4413ifl	4c	sy
+佐渡島 高松営業所	0up050u3n4	47	1dt
+佐渡市スポーツ施設両津総合体育館	12s2k13i6x	2s	sy
+佐渡市スポーツ施設小木B&G海洋センター	126y3136ex	2s	sy
+佐渡市スポーツ施設相川体育館	12nnu13369	2s	sy
+佐渡市 トキのむら元気館	12m4o13hqm	3h	sy
+佐渡市トキ交流会館	12nm713jc3	3h	sy
+オートパークさわた 佐渡市のオートキャンプ場	12nec1388u	25	sy
+佐渡市の美容エステ・ダイエット専門サロン Refaire(ルフェール)佐渡	12kno13ahe	50	sy
+佐渡市両津支所	12r3913ihr	31	sy
+佐渡市両津支所	12rmd13i7l	4c	sy
+佐渡市両津病院3階病棟	12rf513h99	4v	sy
+佐渡市両津病院3階病棟	12rqx13i3j	4v	sy
+佐渡市中央図書館	12mfl13d8a	3p	sy
+佐渡市会館・公民館 トキのむら元気館	12m5813hql	3h	sy
+佐渡市佐和田学校給食センター	12lix1392q	4b	sy
+佐渡市佐和田行政サービスセンター	12krc139q2	4c	sy
+佐渡市保育園新穂トキっ子保育園	12m5a13hol	49	sy
+佐渡市保育園梅津保育園	12s5n13i41	49	sy
+佐渡市勤労青少年ホーム	12pe413kkt	4c	sy
+佐渡市小学校行谷小学校	12mz113idz	43	sy
+佐渡市小木診療所	126pe1364n	2h	sy
+佐渡市幼稚園小木幼稚園	126na135va	49	sy
+佐渡市役所	12maq13daw	4c	sy
+佐渡市役所相川支所	12neq133cw	4c	sy
+佐渡市役所第2庁舎	12mbx13dc4	4c	sy
+佐渡市役所 羽茂支所	1297t139d8	4c	sy
+佐渡市教育委員会社会教育課両津地区公民館	12s7f13i38	4c	sy
+大野川 (佐渡市新穂)	12jsy13ix6	46	sy
+佐渡市新穂体育館	12m7r13hty	2s	sy
+佐渡市新穂行政サービスセンター	12m4p13hui	4c	sy
+佐渡市消防	12k4s13blc	4r	sy
+佐渡市消防両津消防署海府分遣所	139jn13ojh	4r	sy
+佐渡市消防本部 南佐渡消防署 前浜分遣所	12eij13md4	4r	sy
+佐渡市消防本部相川消防署	12mum133dx	4r	sy
+佐渡市畑野行政サービスセンター	12k5213fg2	4c	sy
+佐渡市相川支所	12nhh133d4	4c	sy
+佐渡市真野行政サービスセンター	12iap13bo8	4c	sy
+佐渡市福祉施設西三川デイサービスセンター	12dxs137q3	2h	sy
+佐渡市立さわた図書館	12kqu139rx	3p	sy
+佐渡市立たかち保育園	1304w13ape	49	sy
+佐渡市立七浦小学校	12j071333x	43	sy
+佐渡市立両尾小学校	12qbx13od0	43	sy
+佐渡市立両津中学校	12rz313hw9	3a	sy
+佐渡市立両津吉井小学校	12pxl13gfv	43	sy
+佐渡市立両津図書館	12r3913igi	3p	sy
+佐渡市立両津小学校	12r1p13ifo	43	sy
+佐渡市立中央図書館	12mfl13d85	3p	sy
+佐渡市立二宮小学校	12lqj139qu	43	sy
+佐渡市立佐和田中学校	12ljn138zx	3a	sy
+佐渡市立佐渡植物園	12a2s13acl	3g	sy
+佐渡市立八幡小学校	12k6d13ayy	43	sy
+佐渡市立内海府小・中学校	139ko13oh1	3a	sy
+佐渡市立前浜小・中学校	12qw113sui	3a	sy
+佐渡市立加茂小学校	12s5413i19	43	sy
+佐渡市立南佐渡中学校	128gy13985	3a	sy
+佐渡市立南佐渡中学校	128pr138ws	3a	sy
+佐渡市立多田保育園	12eal13lt9	49	sy
+佐渡市立夷保育園	12ro713i6m	49	sy
+佐渡市立小木図書館	126l6136e0	3p	sy
+佐渡市立小木小学校	126pt135y4	43	sy
+佐渡市立新穂トキっ子保育園	12m5b13hov	49	sy
+佐渡市立新穂中学校	12m7v13i4z	3a	sy
+佐渡市立新穂小学校	12m2d13h4i	43	sy
+佐渡市立松ヶ崎小学校	12e9r13lqr	43	sy
+佐渡市立沢根保育園	12lfx136jb	49	sy
+佐渡市立河原田小学校	12kw2139ir	43	sy
+佐渡市立河崎小学校	12psz13l9d	43	sy
+佐渡市立畑野小・中学校	12k1i13fnl	3a	sy
+佐渡市立畑野小学校	12k3b13fmt	43	sy
+佐渡市立相川中学校	12mpc133pa	3a	sy
+佐渡市立相川小学校	12mze133hw	43	sy
+佐渡市立真野中学校	12ilz13bvt	3a	sy
+佐渡市立真野図書館	12ihu13bpo	3p	sy
+佐渡市立真野小学校	12ikf13bsi	43	sy
+佐渡市立羽茂小学校	12950139gs	43	sy
+佐渡市立行谷小学校	12n0m13ic5	43	sy
+佐渡市立赤泊中学校	12aer13gir	3a	sy
+佐渡市立赤泊小学校	12axx13gmr	43	sy
+佐渡市立金井中学校	12mpy13ddk	3a	sy
+佐渡市立金井小学校	12mwe13d4y	43	sy
+佐渡市立金井新保保育園	12nb313dhw	49	sy
+佐渡市立金泉小学校	12rak1342p	43	sy
+佐渡市立高千小・中学校	12z2y139o8	3a	sy
+佐渡市米郷 - 民宿つかさ	12ijn133u7	1x	sy
+佐渡市赤泊行政サービスセンター	12aj713gkg	3w	sy
+佐渡市陸上競技場	12iow13bvv	2s	sy
+佐渡市鳥越文庫	12gv413giu	3p	sy
+佐渡建設	0xr681693f	4a	uv
+佐渡廻転寿司弁慶ピア万代店	12eym14ur7	3	t7
+佐渡廻転寿司 弁慶 万代シティ店	11zni14cba	3	t6
+佐渡廻転寿司弁慶浦和パルコ店	0xznd164w6	3	bl
+佐渡弁慶	0xmmm16x2a	3	a5
+立喰寿司 佐渡弁慶	0xog316e06	3	u7
+回転寿司 佐渡弁慶 万代シテイ店	12efl14ue6	3	t7
+佐渡 手しごとの里 ふすべ村	12ayo137ur	1y	sy
+佐渡教会	12khy13a1g	4e	sy
+ウエルシア佐渡新穂店	12lsf13gyz	2y	sy
+佐渡村衣裳店	0vog40pkey	28	om
+佐渡東警察署	12r6t13iix	58	sy
+佐渡東警察署河崎駐在所	12pug13l7k	58	sy
+佐渡植物園	12lhf13e12	3g	sy
+佐渡橋	11uky14lzj	57	tk
+佐渡歯科医院	0zsy9113el	4n	j3
+佐渡歴史伝説館	12hcs13bjs	31	sy
+佐渡民芸館	12ics13bls	51	sy
+佐渡水産会館	12rkm13ies	3d	sy
+佐渡水産技術センター多田駐在所	12e1t13m1j	58	sy
+佐渡汽船	11t5t14809	3b	tr
+佐渡汽船	12fga14uua	31	t7
+佐渡汽船	12r6m13ip2	57	sy
+佐渡汽船カーシェア 両津夷ステーション	12re213if1	5k	sy
+佐渡汽船 ジェットフォイルドック	12fte14umb	4b	t7
+佐渡汽船ターミナル	11t88147vc	33	tr
+佐渡汽船ターミナル	12fh414uuh	3b	t7
+佐渡汽船ターミナル売店	12r6313inj	4a	sy
+佐渡汽船フェリーターミナル	12fgy14uuj	33	t7
+佐渡汽船商事	12fh414uun	4a	t7
+佐渡汽船小木港ターミナル	126pg136mw	3d	sy
+佐渡汽船 新潟港ターミナル 売店	12fhf14uv4	4a	t7
+佐渡汽船直江津港	10tu0134al	3d	sw
+佐渡汽船直江津港のりば売店	10tt91348r	4a	sw
+佐渡汽船観光総務	12fhe14uvm	3b	t7
+佐渡汽船運輸新潟支店	12acm14ox0	4b	td
+佐渡汽船運輸 本社	12pil13jci	3d	sy
+佐渡法務総合庁舎	12l7w139gl	4c	sy
+佐渡流罪	0wcuc0xyv8	3e	xh
+佐渡漁協小木支所	126nd1367n	4b	sy
+佐渡漁協 本所	12rkm13ieq	5g	sy
+佐渡漁業協同組合高千支所	1305q13b1h	1o	sy
+佐渡潜水	12rct13hn4	2s	sy
+佐渡版画村	12nmd133gw	31	sy
+佐渡版画村美術館	12nls133hh	51	sy
+佐渡特選市場	12l5k13gox	48	sy
+佐渡犬猫動物病院	12lv913bs0	3k	sy
+佐渡町5丁目	0wfh710ay4	5k	ri
+佐渡病院	12mcw13d5q	31	sy
+佐渡発酵	1349x13h7v	1m	sy
+ファミリーオ佐渡相川	12pm91332r	1v	sy
+ファミリーオ佐渡相川	12psj133cq	31	sy
+佐渡相川合同庁舎	12n6g133f7	4c	sy
+ウエルシア佐渡相川店	12nea133gn	2y	sy
+NIPPONIA 佐渡相川金山町 清水家	12n7k133j6	3z	sy
+マツモトキヨシ 佐渡真野店	12ihw13brb	2y	sy
+佐渡石材	10bng11mfe	4a	iy
+佐渡石材工業所	10ccp11mhz	4b	iy
+佐渡神社	0sjll0mc37	40	1u
+佐渡空港	12plp13gu8	4z	sy
+佐渡空港	12ppn13geo	4z	sy
+佐渡空港ターミナル	12pp513gf0	3b	sy
+ツルハドラッグ 佐渡窪田店	12led138fl	2y	sy
+佐渡箱ちらし ときなり	12r2l13h27	1o	sy
+新潟 佐渡 - 紅葉山公園	12f0j13jtl	57	sy
+佐渡総合病院	12mf213d58	4v	sy
+新潟県立佐渡総合高等学校	12kzv13gj3	5m	sy	佐渡総合高校
+佐渡総合高校前	12l0h13ggs	31	sy
+新潟県立佐渡総合高等学校	12kzv13gj3	5m	sy	佐渡総合高等学校
+ウエルシア佐渡羽茂店	128t113943	2y	sy
+佐渡自動車学校	12os913fh8	3r	sy
+佐渡自然食レストラン 貴支	12erz14tf1	7	t7
+佐渡自然食レストラン 貴支	12eyk14tqk	1o	t7
+佐渡航路利用料金適用認証機	12r6p13ios	5k	sy
+佐渡 花の木	126al1348v	1v	sy
+佐渡花屋	12dvr174vt	53	ke
+佐渡草苅神社能舞台	129j7139lw	3i	sy
+佐渡菓子店	19fy617say	1o	1bm
+佐渡菓子店	19fyg17sap	5i	1bm
+佐渡蔵柏店	0xzxu16ta4	7	9w
+佐渡薬品 事務所	12m1813gx6	2y	sy
+佐渡蛭子神社	12rjr13i3v	4e	sy
+佐渡製作所	0xp9d15g4b	3d	v9
+佐渡西三川ゴールドパーク	12d10137r5	5b	sy
+佐渡西警察署	12neb133g8	58	sy
+佐渡西警察署佐和田幹部交番	12laa139ix	58	sy
+佐渡西警察署小木駐在所	126pk136o0	58	sy
+佐渡西警察署松ケ崎駐在所	12e4113m1p	58	sy
+佐渡見亭酒食処浜人	10zaj13ch3	1k	sw
+佐渡見公園	12c2t14o51	3g	td
+佐渡見平コスモス畑	115jv13kmx	3g	th
+佐渡観光交流機構	12r6j13ioy	3d	sy
+佐渡諏訪神社能舞台	12pcm13hh2	3i	sy
+佐渡警察署	12ixv13cmq	58	sy
+佐渡警察署前	12ivx13cnk	31	sy
+佐渡護国神社	12mox13cy0	40	sy
+佐渡農業協同組合(JA佐渡) 両津支店	12qeb13j2o	5g	sy
+佐渡農業協同組合(JA佐渡) 佐和田支店	12l8613ado	5g	sy
+佐渡農業協同組合(JA佐渡) 新穂支店	12lz413gz5	5g	sy
+佐渡農業協同組合(JA佐渡) 畑野支店	12jua13fdn	5g	sy
+佐渡農業協同組合(JA佐渡) 真野支店	12i3713bih	5g	sy
+佐渡農業協同組合(JA佐渡) 羽茂支店	12916139cu	5g	sy
+佐渡農業協同組合(JA佐渡) 金井支店	12mhp13cyt	5g	sy
+佐渡酒造	0xj8n0ygcu	3e	11o
+宇宙戦艦ヤマト「佐渡酒造先生」	0xj8t0ygcl	57	11o
+佐渡金井キリスト教会	12rml13i5w	4e	sy
+マツモトキヨシ 佐渡金井店	12lvy13c07	2y	sy
+セーブオン佐渡金井町店	12mou13d1z	4a	sy
+史跡 佐渡金山	12o1l134uh	57	sy
+史跡 佐渡金山	12o3w134ne	57	sy
+佐渡金山前	12o44134o3	31	sy
+史跡 佐渡金山 展示資料館	12o2w134lg	51	sy
+佐渡金山遺構群 大間港	12nw91332m	57	sy
+佐渡金山鉱石	12e3f14usn	57	t7
+佐渡金銀山遺跡 吹上海岸石切場跡	12r6k13it3	4q	sy
+佐渡鉱山 機械工場	12nzb134ly	4b	sy
+佐渡鉱山遺跡群	12nqu133hn	1v	sy
+佐渡風塩釜	12klx1332o	5i	sy
+佐渡食産	126vq136vs	5i	sy
+エーコープ佐渡高千店	1306h13b54	2u	sy
+新潟県立佐渡高等学校	12ldv139so	5m	sy	佐渡高校
+新潟県立佐渡高等学校	12ldv139so	5m	sy	佐渡高等学校
+佐渡高等職業訓練校	12k7t13ayc	3h	sy
+佐渡魚市場	12rru13ifx	5i	sy
+佐渡鮨	0zgwc12t6v	3	1at
+佐満商店	122ii17up5	5k	15b
+佐源太商店	0zl9l16hzz	5i	vt
+佐溝屋	0wpql0zoie	1h	m5
+佐溝屋	0wpqo0zoif	3n	m5
+佐滝本店	17obm19k5s	4a	1ba
+佐潟	126oc14ge0	46	td
+佐潟(上潟)	1265q14fdy	46	te
+佐潟(下潟)	126oe14gav	46	td
+佐潟公園 芝生広場	126q614gp5	3g	td
+佐潟公園 駐車場	126yb14gtj	5k	td
+佐潟橋	126v914gue	4m	td
+佐潟水鳥・湿地センター	126xl14gs3	3w	td
+佐潟湿地公園	126xb14gsi	3g	td
+佐潟湿地公園	126yb14hou	3g	td
+佐潟荘	1270114gis	4v	td
+佐潟荘デイケア棟	1272614gj8	4b	td
+北丹後福祉会 佐濃デイサービスセンター	0xf9y0w2fk	3c	x
+佐濃保育園	0xe8r0w2gf	49	x
+理容室 佐瀬	0y24a17xhr	50	aj
+佐瀬クリニック	0xnt216t8t	2h	a6
+佐瀬コンタクトレンズ	1342318rl1	4y	h6
+佐瀬の棚田	0rkxq0l7nk	57	18y
+佐瀬メガネ店	0xizn165tc	4y	tz
+佐瀬内科クリニック	0zh951882p	2h	17v
+佐瀬医院	0xnt316t8r	3l	a6
+下武射田(佐瀬商事前)	0xdvh17s3u	31	9u
+佐瀬商店	0xgcc17zea	4b	9l
+下武射田(佐瀬接骨院前)	0xdzd17s33	31	9u
+佐瀬歯科クリニック	0xggr174rf	4n	96
+佐瀬歯科医院	0xh0f166cf	4n	v7
+佐瀬歯科医院	1341t18rm0	4n	h6
+佐瀬理容室	0xjvi15vtb	50	vh
+佐瀬病院	0xz1r15fef	4v	db
+佐瀬病院 検査・リハビリ棟	0xz0m15fe5	2h	db
+佐瀬皮膚科医院	11iz516pzz	2h	147
+佐瀬眼科	1341z18rl6	4x	h6
+佐瀬石油 瀬戸SS	0xt8u17cnu	2e	9d
+佐瀬自動車	0xdw417opv	59	9u
+佐瀬自動車商会	11j6016ois	59	147
+佐瀬輪業	0xfxd17r44	59	9l
+佐瀬農園	0xk3n181ej	5i	95
+佐瀬農園 直売所	0xflt17qf9	5a	9l
+佐焼き	0ukzv0wvbk	1p	ba
+佐熊アパート	132y918rmh	37	h3
+佐熊ビル	132xr18rnm	37	h3
+佐熊商店	12imt18jqv	2u	i1
+佐熊歯科医院	1120317c5t	4n	15i
+佐爲神社	0x02h0roha	4e	oj
+佐牙神社	0vpeh0xtuw	40	z
+佐玉神社	0wt790rpq8	40	ou
+佐理	0vjw90t8r9	1b	n8
+富川駅	1c9es1b759	4b	64	佐瑠太駅
+佐瑠女神社	0v0950zu5x	40	2
+佐璞丘公園	0vnjh0x2ad	3g	2v
+佐璞丘公園 (攝津国 猪名寺廃寺址)	0vnll0x2ad	57	2v
+佐甚商店	14q4119qxh	4a	nh
+佐生	0wr6716k2v	3d	9j
+佐生	0wrx316lap	4b	9j
+佐生マッサージ・はり・灸治療院	0y6c115kyw	50	de
+佐用	0vr720x522	n	fl
+佐用IC	0w70n0ut3i	2b	2k
+佐用IC	0w73v0ush2	2b	2k
+佐用JCT	0w6zv0utxm	2b	2k
+佐用JCT	0w77c0uumq	2b	2k
+佐用JCT	0w7c70uu9k	2b	2k
+佐用インター	0w78x0usrs	31	2k
+SOLATO 佐用インターSS	0w7by0usvh	2e	2k
+佐用IC	0w73v0ush2	2b	2k	佐用インターチェンジ
+佐用カトリック教会	0w5u00urr6	4e	2k
+佐用コンドミニアム	0w4wg0ur2t	1v	2k
+佐用JCT	0w7c70uu9k	2b	2k	佐用ジャンクション
+佐用スターリゾート	0w6yz0uszv	1v	2k
+佐用スターリゾートゴルフ倶楽部	0w6hr0uv7k	2l	2k
+佐用チャペル	0w7ea0usux	40	2k
+佐用の大イチョウ	0w5tw0us7b	57	2k
+佐用の朝霧	0w73w0uqbw	57	2k
+佐用フュージョン倶楽部	0w69a0uuqi	21	2k
+佐用ホルモン焼きうどん 日の松新町店	0vgh40x7ly	1	et
+佐用ホンダ	0w7hl0usuj	59	2k
+佐用マリア幼稚園	0w5tz0urr4	49	2k
+佐用中央病院	0w61c0usgh	4v	2k
+佐用中央病院患者用駐車場	0w62k0usic	5k	2k
+佐用中央病院職員用駐車場	0w63e0usja	5k	2k
+佐用保育園	0w6av0us9x	49	2k
+佐用共立病院	0w5qn0urf4	4v	2k
+ローソン 佐用円応寺店	0w68w0val1	2k	2r
+佐用姫像	0sj3g0ll3r	3m	1y
+佐用姫岩	0sste0leoz	57	1y
+佐用小学校登校坂下	0w5eo0uskc	43	2k
+佐用岡簡易郵便局	0vte10v9md	5d	2q
+第1佐用川橋りょう	0w6850uskn	4m	2k
+安田工業 佐用工場	0w6wd0ut1n	47	2k
+佐用平福	0w9wy0usfl	31	2k
+佐用平福BS	0w9490usvm	3b	2k
+佐用平福IC	0wa8i0us8l	2b	2k
+佐用文化情報センター	0w5v60urmd	57	2k
+佐用料金所	0w78k0usts	3n	2k
+グッと佐用町!	0w5qa0urpu	4c	2k
+佐用町の花屋さん	0w5eo0uskc	4a	2k
+佐用町 健康福祉課子育て支援室・さよう子育て支援センター	0w69h0us9j	4c	2k
+佐用町南光ひまわり畑	0vkdj0x8vm	3g	em
+佐用町商工会	0w5w70us2e	3o	2k
+佐用町役場	0w5q60urnw	4c	2k
+佐用町役場三日月支所	0w4b30uxy7	4c	2k
+佐用町教育委員会	0w5pw0urpe	4c	2k
+佐用町昆虫館	0wczq0ux89	51	2s
+佐用町江川文化センター	0vdxq0w5g3	3h	30
+佐用町消防本部	0w6oz0uspo	4r	2k
+佐用町立スターシャワーの森音楽堂・スピカホール	0w6xk0uqkt	2a	2k
+佐用町立ふれあい町民プール・あめんぼ	0w64j0us08	34	2k
+佐用町立三日月中学校	0w4gb0uxli	3a	2k
+佐用町立三日月小学校	0w4gp0uxkv	43	2k
+佐用町立三河小学校	0waou0uwxc	43	2s
+佐用町立上月小学校	0w4fr0uovm	43	2k
+佐用町立上津中学校	0w4t90utsi	3a	2k
+佐用町立中学校上月中学校	0w4hi0uou3	3a	2k
+佐用町立中安保育園	0w4bv0utc4	49	2k
+佐用町立久崎小学校	0w2eq0uqoa	43	2k
+佐用町立佐用中学校	0w79o0us4n	3a	2k
+佐用町立利神小学校	0w8am0ussd	43	2k
+佐用町立図書館	0w5rw0urox	3p	2k
+佐用町立土づくりセンター	0wbis0uoy9	4a	n9
+佐用町立小学校佐用小学校	0w6350ury7	43	2k
+佐用町立平福郷土館	0w93y0usti	51	2k
+佐用町立徳久小学校	0w5f00uva5	43	2k
+佐用龍山神社	0w5x10us9u	57	2k
+佐用訪問介護ステーション	0w61o0usgq	3c	2k
+佐用調剤薬局	0w62t0usht	54	2k
+兵庫県警察 佐用警察センター	0w5uo0us7r	58	2k
+佐用警察署	0w5uv0us72	58	2k
+佐用警察署三日月東駐在所	0w3rc0uyi7	58	2k
+たつの警察署三日月西駐在所	0w4dv0uxwj	58	2k	佐用警察署三日月西駐在所
+たつの警察署上月駐在所	0w48i0uozo	58	2k	佐用警察署上月駐在所
+佐用警察署上石井駐在所	0wd8d0us9x	58	n9
+佐用警察署下徳久駐在所	0w55d0uuve	58	2k
+佐用警察署中三河駐在所	0wa760uwyd	58	2s
+たつの警察署中島駐在所	0w4520ustf	58	2k	佐用警察署中島駐在所
+たつの警察署久崎駐在所	0w2fd0uqsn	58	2k	佐用警察署久崎駐在所
+佐用警察署佐用交番	0w5ui0us7r	58	2k
+佐用警察署平福駐在所	0w8sh0usts	58	2k
+たつの警察署末広駐在所	0w3yy0uwx4	58	2k	佐用警察署末広駐在所
+佐用警察署横坂駐在所	0w7n70uskv	58	2k
+佐用警察署福吉駐在所	0w6eq0uo2z	58	2k
+チェリー佐用販売	0w6nu0ussj	59	2k
+佐用郵便局	0w5sm0urv8	5d	2k
+佐用都比売神社	0w6py0usgk	40	2k
+佐用都比売神社	0w71x0urvx	3o	2k
+佐用食糧	0w5tm0urtu	5i	2k
+佐用高等学校	0w66o0uryc	5m	2k	佐用高校
+佐用高等学校	0w66o0uryc	5m	2k
+オーダースーツ佐田	0t56o0mbbn	55	138
+佐田	0u0fs0y81b	31	g1
+佐田1号公園	0v1qz0zobe	3g	2
+佐田クリーンセンター	0wn2k0r806	4b	od
+佐田そば店	0x21213lws	0	lb
+佐田つまみ画研究所	0xo2w15z0i	51	uy
+佐田の郷	0sta00ofv1	3o	dm
+佐田ランプ	0xi2y0yais	2b	11o
+佐田 三本木工場	13q2q18vrk	3d	hf
+佐田京石	0suc50of1j	57	dm
+佐田仙台ショールーム	1395218tcy	55	h5
+佐田保育園	0stof0oezr	49	dm
+佐田 公民館	0u0ma0y81r	3w	g1
+佐田公民館前	0u0m30y819	31	g1
+朝倉市立高木コミュニティセンター佐田分館	0st0h0n49b	4c	12y
+焼鳥 佐田十郎	0xjzu16aog	p	v3
+焼鳥 佐田十郎 Arata 中目黒	0xj731684b	p	v7
+焼鳥 佐田十郎 広尾	0xjmd169rb	p	v2
+佐田古墳	0x2n40w59i	3m	3l
+佐田商店	0vky70xr7x	4a	gt
+佐田商店	0vl5d0xikv	36	e2
+佐田商店	16bvt170na	47	164
+佐田商店(きりたんぽ)	16bvx170nb	3n	164
+佐田國建築板金店	0u7ov0p9xd	4a	jb
+佐田地区 共同墓地	0u0fm0y7y8	3s	g1
+佐田城	0stry0ofxb	3m	dm
+佐田塾	0wphf0r7xd	3r	od
+佐田大橋	0woxs0r9aw	4m	od
+森林組合 佐田宿舎	0u0be0y83z	37	g1
+佐田山稲荷	0v1wf0znxu	40	n
+佐田岬	0slie0pr2a	4q	qi
+佐田岬	0slqv0prjw	57	qi
+佐田岬	0srhw0q4z8	1v	qi
+佐田岬	0sros0q5gb	1v	qi
+佐田岬	0suzn0qbki	1v	qi
+佐田岬 しらすパーク	0sryb0q708	3g	qi
+佐田岬デジタル博物館(仮)	0sws70qh92	51	qj
+佐田岬の鬼	0tmyx0r8op	5i	qs
+みなとオアシス 佐田岬はなはな	0sp9c0pyz2	57	qi
+佐田岬半島	0ssit0q6n7	57	qi
+佐田岬半島ミュージアム	0stmg0q9tk	51	qi
+佐田岬半島 農業公園	0tje40tcyu	3g	1e6
+佐田岬小学校	0snur0pu1b	43	qi
+佐田岬小学校跡地	0snv10pu27	57	qi
+佐田岬 清海	0sp8x0pz3e	4	qi
+佐田岬灯台	0slk40pr2u	3q	qi
+佐田岬灯台キャンプ場	0slqh0prc2	2f	qi
+佐田岬灯台キャンプ場	0slry0prks	25	qi
+佐田岬砲台	0sp620pz9d	57	qi
+佐田岬観光レンタサイクルステーション	0sug40qm7k	2n	qj
+佐田川大橋	0sr1m0mwxg	4m	12y
+佐田川橋	0sqts0mw9i	4m	12y
+佐田建美	0w6lq0tfd8	4a	n5
+佐田建設工業	16d6h16zzo	47	164
+佐田建設工業 秋田事務所	16eej16z96	3d	164
+佐田建設本社	0z4a414thj	3n	16g
+佐田建設 東京支店	0xq03168yf	4a	vi
+佐田建設 茨城支店	0yomd16sqj	3d	17d
+佐田彦神社	0xa1b0vsaq	40	3l
+出雲市役所 佐田支所	0wozj0r9ck	4c	od
+佐田整形外科医院	0t3010lyea	3l	13c
+佐田整形外科病院	0t1ri0m8jz	4v	139
+フラワーハイツ立花	0vl7f0x0lx	37	2v	佐田文化
+佐田歯科	0uug00qpic	4n	p7
+佐田歯科	0v5af0zpsp	4n	2
+佐田歯科医院	0vqqj124ox	4n	1cx
+佐田歯科医院	0xqcj15xyv	4n	vc
+佐田池	0w0x610w44	46	rr
+佐田沈下橋	0rw9z0rmab	57	1e0
+佐田浜	0xhrt0y8v2	4q	11s
+佐田浜東公園	0v1tp103qr	3g	s
+佐田浜第一駐車場	0v1wh103qo	5k	s
+佐田浜西公園	0v1wp103k8	3g	s
+佐田海苔店	0r8160mq43	5i	yd
+佐田海苔 熊本支店(田崎市場内)	0reg90mvto	5i	yt
+佐田温泉	0stvn0of1q	1v	dm
+佐田町在宅介護支援センター	0wnf30r5qt	3c	od
+佐田町社会福祉協議会特別養護老人ホームやまゆり苑	0wnf30r5qt	3c	od
+佐田町老人福祉センター潮の井荘	0wnlq0raol	3c	od
+佐田病院	0t4100mapa	4v	136
+佐田石材	0xnd21435v	4a	l1
+佐田石材店	0xnd11435p	4a	l1
+佐田石材店	1dzez1isgt	4a	6p
+佐田石油 益田西SS	0vch60pb0t	2e	oo
+佐田神社時計台	0to9o0vjca	4e	qb
+佐田神社板碑・京石	0sthr0of2x	57	dm
+佐田簡易郵便局	0t4vh0xn8n	5d	at
+佐田美容室	0selt0m24s	50	1w
+佐田自動車	0v27w0x6ct	59	e5
+佐田自動車	0vlry0xirm	59	e2
+佐田西出天王さんのお社塔	0v7o50zmfu	40	f
+佐田軽窓	0ws6o14jgj	4a	1co
+佐田郵便局	0stmg0oeyp	5d	dm
+佐田郵便局	0wp160r954	5d	od
+Panasonic shop 佐田電器	0vn5r0ykow	3y	3
+佐田電器	0vn5y0ykom	3y	3
+佐留丹	0xr4f16g2q	7	vj
+佐留太生活館	1c8r91b89e	3h	64
+佐留志	0sc5o0lsre	31	27
+佐留志村道路元標	0sc6y0lsqh	3m	27
+佐留志高架橋	0sc6q0lsx6	4m	27
+佐登	0xoz216653	5j	um
+佐登志	177kw17kl0	1j	15t
+佐登美屋	0ynen15eg8	7	cw
+佐登美屋	0yusw14y7b	n	178
+佐白ふれあいセンター	0wncj0rubx	3h	og
+佐白大橋	0z40m17e9h	4m	185
+佐白山のとうふ屋	0z3ty17fdz	5i	185
+佐白山観光道路完成之碑	0z47o17fsu	3m	185
+佐白山麓公園の桜	0z47m17f99	57	185
+佐白温泉 長者の湯	0wnck0ru0k	4s	og
+佐目トンネル	0wliu0z18z	57	xg
+佐直ビル	134yo18q23	3n	h7
+佐相建物	0wxfu15v90	4b	10n
+佐真下公園	0dfbn0glu9	3g	wx
+佐真下産川 (メーヌカー)	0dfcx0glsw	46	wx
+佐真下酒場	0dfak0glws	1j	wx
+佐知	0dbrv0ggqu	7	xe
+佐知'S pocket	0w60s0xzd9	1f	xh
+佐知克	0hc3x0juz2	31	1g4
+ビューティサロン佐知子	0w5c810k11	50	sd
+佐知子	0vg2y0x882	1k	eb
+ブーランジェリー佐知屋	0wr92101jn	1f	r0
+佐知川	0y2tt15z70	31	bn
+佐知川ケアセンターそよ風	0y2sm15zay	3c	bn
+佐知川上自治会館	0y30j15yng	3h	bn
+佐知川住宅	0y37r15zj0	31	bn
+佐知川公園	0y2ur15zen	3g	bn
+佐知川原	0y34d15zeo	31	bn
+佐知川原公園	0y3aq15zi7	3g	bn
+佐知川原第3公園	0y3al15zcx	3g	bn
+ウエルシアさいたま佐知川店(保険調剤窓口)	0y2tu15zfm	2y	bn
+佐知川放課後児童クラブ	0y34s15zdv	3h	bn
+佐知川東	0y2t515zcx	31	bn
+佐知川橋	0y2rn15yve	4m	bn
+佐知美容室	0vejj0w2q3	50	30
+佐砂原公園	0w58n13oju	3g	1da
+佐礼谷	0tbo30rau4	31	qh
+佐礼谷保育所	0tbqm0r9if	49	qh
+佐礼谷小学校	0tbs10r9fv	43	qh
+佐礼谷局前	0tbms0r902	31	qh
+佐礼谷生活改善センター	0tfwc0r6al	3h	qh
+佐礼谷郵便局	0tbme0r8yu	5d	qh
+佐祥衣料店	144d816hs8	55	ko
+佐福商店	16ly5170nv	2u	161
+佐竜	0xjn6163wf	1k	tz
+佐竜製作所	14d3q190df	3d	hs
+佐竣	13x8h19guw	n	hv
+すし佐竹	0xktr16d1u	5j	u0
+シャイニングプラザ佐竹	132cz18qld	37	h3
+シーサイド佐竹	0xmj50w79u	1y	x
+フローリスト佐竹	0vss80xf7y	28	fv
+フローリスト佐竹	0vtu00xh0k	28	fv
+ラポール佐竹	137m618sbj	37	h5
+ラーメン佐竹	0t2030luhd	n	13l
+綜合金物センター佐竹	0ytmp15v7k	36	176
+佐竹アパート	132lr18r44	37	h3
+佐竹アパート	132tm18rnq	37	h3
+佐竹アパート	136zk18yer	37	hd
+佐竹ガラス	0v31e0x382	28	e1
+佐竹クリニック	0vn4d0xa0r	2h	e0
+佐竹クリニック	0w7710y7bq	2h	xt
+佐竹クリニック	0xmpt16j3b	2h	v0
+茨城県立太田西山高等学校(佐竹グラウンド)	0zfce17zgg	3u	17u
+佐竹コーポ	1335e18rum	37	h3
+佐竹ゴム工業所 サービスセンター	12mu5187o2	59	hw
+佐竹しろあり	0sc3m0lsf3	59	27
+佐竹パーマ	0u3vw0pb45	50	jb
+佐竹ビル	0w5h80xtfj	2n	19
+佐竹ビル	0w6qm0xs9u	4b	12
+佐竹ビル	132cv18reo	4b	h3
+第1佐竹ビル	0xtcj15dfa	3n	vd
+第3佐竹ビル	0xubf15b3m	4b	vl
+佐竹ふれあいセンター前	0zf1517z19	31	17u
+佐竹ボクシングジム	0vi1v0vy49	2s	30
+佐竹マンション	0xpm516a0u	37	vi
+佐竹モータース	137ej191yb	59	hd
+佐竹会館	0xntc16ea4	3h	u7
+佐竹公園	0vp5r0x916	3g	e0
+佐竹公民館	0zf2v17z0a	3h	17u
+佐竹医院	0vpv20roz3	3l	ox
+佐竹医院	0vzxb0vskn	2h	2n
+佐竹医院	0xnkn15xgw	3l	ty
+佐竹医院	138ef18sdc	2h	h5
+佐竹医院駐車場	138et18sdd	5k	h5
+佐竹南台入口	0zfb717yp9	31	17u
+佐竹南台東	0zeqt17ytl	31	17u
+佐竹南台菜のはなクリニック	0zeyv17ygf	2h	17u
+佐竹南台菜のはなクリニック前	0zezj17yhe	31	17u
+佐竹南台集会所	0zeu117yo9	3h	17u
+佐竹南台集会所前	0zetd17yn6	31	17u
+佐竹南家屋敷跡	152p917xeo	57	160
+佐竹台三丁目	0vp9v0x8w7	31	e0
+佐竹台五丁目	0vpa00x9m4	31	e0
+佐竹台五丁目バス停	0vpaj0x9l4	31	e0
+佐竹台六丁目	0vp7t0x9zl	31	e0
+佐竹台四丁目	0vp5q0x9aa	31	e0
+佐竹台小学校	0vp160x961	43	e0
+佐竹台市民ホール	0vpax0x94p	3h	e0
+佐竹台幼稚園	0vp630x9im	49	e0
+佐竹台幼稚園前	0vp530x9iv	31	e0
+佐竹台米穀店	0vpaj0x941	5i	e0
+佐竹台診療所前	0vpeh0x93y	31	e0
+佐竹台近隣センター	0vpa10x942	5k	e0
+佐竹台・高野台 地域包括支援センター	0vpcj0x94o	4c	e0
+佐竹史料館	169mg174tq	51	164
+佐竹商店	0vxf60xtti	4a	1j
+佐竹商店	0w6qi0xs9s	4a	12
+佐竹商店	0x06015rd0	4a	10o
+佐竹商店	0xnyk166ph	5i	u1
+佐竹商店	11eot10le2	2e	zs
+佐竹商店	132ec18f1s	2w	h3
+佐竹商店	14cpr18za0	2w	hs
+佐竹商店街お休み処・事務所	0xnsb16ebr	3d	u7
+佐竹商店街振興組合	0xnvf16ebv	2o	u7
+佐竹善広石材	0un3l0tkfz	4a	1dh
+佐竹園	0xr8b1686b	28	uv
+佐竹塗装工業所	12pax18iob	3d	hr
+佐竹大和本陣跡	17fvs1839u	57	15w
+佐竹孝行事務所	1427m19f64	3w	hv
+佐竹家	0uzbb0qqgt	n	pb
+佐竹寺 (北向観音)	0zf5l17y5e	40	17u
+佐竹屋	0xnvs16ebn	2u	u7
+佐竹屋	0zin416lde	4a	vt
+佐竹屋敷と渡辺町	0xpvl16d3l	57	ve
+佐竹屋敷跡	0wtpd15x26	3m	11f
+佐竹屋菓子店	0zin416lda	1f	vt
+土地家屋調査士 佐竹幸三事務所	135o218q70	3d	h7
+佐竹技研	0uqdc0u479	3d	1dt
+佐竹接骨院	0uhop0tifx	4f	1di
+佐竹接骨院	1344a17hbw	4f	k1
+佐竹整形外科	0wz0d0zrxz	2h	m7
+佐竹整骨院	0vcja0xgyh	4f	dy
+佐竹旅館	14cr418z9i	3z	hs
+佐竹旅館	1ckt41ai81	1s	88
+佐竹日和	0xn0216djr	3d	u6
+佐竹時計店	0wgef0yksa	55	xv
+佐竹本店	0u4tj0ot11	55	jo
+佐竹機械製作所	132aq18ryj	4a	h3
+土地家屋調査士 佐竹正克事務所	12kv2187ju	3d	hw
+佐竹歯科	0w00s0zma0	4n	6
+佐竹歯科クリニック	0xo6v165p6	4n	u1
+佐竹歯科医院	0w00u0zm9w	4n	6
+佐竹歯科医院	0wlol0w83h	4n	2h
+佐竹歯科医院	0wsj2159xo	4n	zx
+佐竹歴史文化博物館	1609n182g6	51	15q
+佐竹洋品店	14itz1a81e	55	ht
+佐竹牧場 分場	1bzdy1c1wk	3d	5z
+佐竹特殊鋼	0xqsk15jjz	4a	ux
+佐竹理容	0vrr80vddb	50	2r
+佐竹産業	0x70b108if	3d	mi
+佐竹畳店	0w6qo0xs9x	4a	12
+佐竹百舌郎商店	0uxhk0rbe7	1k	pj
+佐竹眼科クリニック	0t7rt0n4pc	4x	134
+佐竹石材店	0whtu0vp1t	2a	31
+SOLATO 佐竹石油 セルフ樽味SS	0tnqu0ren1	2e	qs
+佐竹石油 松山支店	0tnqz0remz	2e	qs
+佐竹秋葉神社	0xnw416eam	4e	u7
+佐竹稲荷神社	0xmql16df1	40	u6
+佐竹美容室	1350617h7w	50	k1
+佐竹義堯公銅像	169ri174rd	3m	164
+佐竹義堯銅像再建委員会碑	169ra174rj	3m	164
+大坂冬の陣 佐竹義宣本陣跡	0vi3o0xbfr	57	ef
+佐竹義重公廟所	16a1h175u0	57	164
+佐竹義重霊屋	0ugu80xfib	57	be
+佐竹耳鼻咽喉科	0xrb616ud9	2h	a6
+佐竹耳鼻咽喉科医院	1dan41g942	2h	8k
+佐竹自動車修理工場	0wp3w0yv9z	59	xj
+佐竹藩御薬園跡	169081737v	57	164
+佐竹表具店	0wn06166ar	4a	110
+佐竹製麺	0t0td0sz1m	5i	1eo
+佐竹設備板金	0up670u3gp	4a	1dt
+佐竹豆腐店	0vi940wl3i	5i	36
+池田薬局 佐竹通り店	152nf17x7f	54	160
+佐竹運輸	0w4sh0xnuu	3d	1a
+総合打撃道 佐竹道場	0w5mh0xsgj	2p	11
+佐竹郵便局	0zex718026	5d	17u
+佐竹酒房	0xnxg16ebn	1k	u7
+佐竹鉄工	12duo175sc	47	ke
+佐竹鍵店	0yofv16yzk	4a	17b
+佐竹食品 久宝寺駅前店	0vc4b0xefb	5i	dy
+佐竹食品 朝日町本店	0vn0r0x9xh	5i	e0
+茨城県立佐竹高等学校	0zfbo17zih	5m	17u	佐竹高校
+総合福祉会館西	0zffp17zju	31	17u	佐竹高校入口
+茨城県立佐竹高等学校	0zfbo17zih	5m	17u	佐竹高等学校
+めがや佐竹鮮魚店	0vscz0vhuq	5i	2r
+佐精	1396y192c3	5i	hc
+佐精ビル	1396u192c7	4b	hc
+うどん佐糖	0xjib15wl7	1	vh
+佐糠公民館	1097o18lgs	4b	13y
+佐糠橋	1096h18l7l	4m	13y
+佐紀中町	0vi1b0xut1	31	gb
+佐紀幼稚園	0vhw70xujq	49	gb
+佐紀池	0vhut0xuj0	46	gb
+佐紀瓢箪山古墳	0via00xug9	57	gb
+佐紀町	0vhte0xuo6	31	gb
+佐紀町バス停	0vhtv0xuta	31	gb
+佐紀盾列古墳群	0vhpj0xv34	57	gb
+佐紀県営住宅	0vi840xusp	31	gb
+佐紀石塚山古墳	0vi9i0xu63	3m	gb
+佐紀神社	0vhx20xujw	40	gb
+佐紀自動車	166cx1726z	59	164
+宮内庁書陵部 畝傍監区 佐紀部事務所	0vi6m0xu8m	4c	gb
+佐紀陵山古墳	0vi850xua9	3m	gb
+佐紀陵山古墳	0wj1f0y1rb	57	xh
+佐紀陵山古墳 日葉酢媛命 狭木之寺間陵	0vi5j0xuam	57	gb
+佐紀駐在所	0vhv70xust	31	gb
+セントレー佐織	0wm9f0zur9	37	sf
+佐織インテリア	0wjxj0zu9o	4a	rw
+中川農機 佐織サービスセンター	0wk1j0zu5n	4a	rw
+佐織中学校	0wk7z0zvsj	3a	rw
+佐織体育館	0wk9p0zvuu	2s	rw
+佐織保育園	0wkch0zvhp	49	rw
+佐織勝幡郵便局	0wkfd0zwla	5d	rw
+佐織屋	0wik710823	55	r5
+佐織歴史民俗資料室	0wk950zvk9	51	rw
+佐織総合運動場	0wl3z0zt6k	2s	rw
+佐織美容室	0w3pc13f5x	50	1db
+佐織老人福祉センター	0wkab0zvx1	3h	rw
+佐織西中学校	0wlay0zu21	3a	rw
+ファミリーマート 佐織諏訪店	0wk0u0zvo2	2k	rw
+佐織養護学校	0wm7j0zuaw	3u	rw
+佐羅早松神社	0yztn0zobt	40	zn
+佐美簡易郵便局	0z3oe0z4vx	5d	zi
+佐美簡易郵便局	0z3w00z5eb	5d	zi
+佐美長神社	0ut72100km	40	e
+佐羽内	1cj471a8z1	3g	88
+佐羽淡斉詩碑	0wshz15qof	3m	11d
+佐肆布都神社	0tnt10ktx7	40	18l
+佐脇児童館	0vqmf114zx	3h	sm
+佐脇城跡	0vqk1114tg	57	sm
+佐脇屋前田店	0vmxa11aid	7	sp
+佐脇工作所	0zujz10x39	4a	iv
+佐脇神社	0vrih115j7	40	sm
+佐脇米穀店	0vmwj0zdkq	5i	l
+佐至板金	1517419b41	4a	nq
+佐舗ホルモン店	0s84v0kuce	5i	18j
+佐良スタジオ	1417s19yyo	4a	ha
+佐良スタジオ	141vd19ydq	3d	ha
+佐良土	0zzi4174l8	31	vs
+ENEOS 佐良土SS	0zza3174pv	2e	vs
+佐良土の温泉神社	0zzuv174nu	57	vs
+佐良土多目的交流センター	0zzib174mx	3h	vs
+佐良土小学校	0zzqo174ef	43	vs
+旧・佐良土小学校	0zzq8174fc	43	vs
+仲宿コミュニティセンター入口	0zzom174do	31	vs	佐良土小学校前
+佐良土朝教先生頌徳碑	16zp0176qs	3m	15m
+佐良土郵便局	0zzrd174nd	5d	vs
+佐良土郵便局前	0zzrg174mf	31	vs
+大田原警察署 佐良土駐在所	0zzya174pq	58	vs
+佐良山公民館	0w9710ty1p	3h	n1
+佐良山幼稚園	0w8sf0txur	49	n1
+佐良志奈公園	0zc7g12vu9	3g	19d
+佐良志奈神社	0zc6612vu2	40	19d
+佐良気神社	0vgti0xyq6	4e	gb
+佐良浜	0adbi0b6bj	33	wy
+佐良浜ダイニング いちわ	0adhz0b66i	4q	wy
+佐良浜小学校	0adf40b5oz	43	wy
+佐良浜幼稚園	0adec0b5qb	49	wy
+佐良浜港	0adb20b6a9	4q	wy
+佐良浜郵便局	0adht0b5hw	5d	wy
+佐良浜郵便局	0adka0b5yk	5d	wy
+佐良浜駐在所	0adj80b5j1	58	wy
+佐良神社	0w9c30tyat	40	n1
+佐良苑	0w95o0txz9	1v	n1
+うを佐花ぐるま	0ve2z0x937	7	ex
+佐花会大井中央病院	0xft416anc	4v	u8
+佐草十字路	0x2r20s0sl	31	oj
+佐草南口集落センター	0x2gg0s0vn	3h	oj
+佐草屋文之助	0x54f0rzg6	4b	oj
+佐草西児童館	0x2m10s0i5	4b	oj
+佐草西公民館	0x2mj0s0gc	3h	oj
+佐草靴履物雨具店	0wxxc15jsq	55	104
+佐蔵	0xp9h17d0s	7	91
+佐蔵	0zlr510v9b	7	iv
+佐蔵の像	13aa5186sp	57	h3
+佐蔵矢橋	0u6ex0v4sc	4m	pz
+佐蔵質店	0wssq14lhj	38	1co
+Fishing佐藤	0oqc40mkvg	4a	1gd
+coffee 佐藤	0uzrq0zud9	1b	2
+coffee佐藤	0uzrv0zud7	3n	2
+いけすろばた佐藤	0rd9b0m8b5	1j	18p
+かんてきや 佐藤	0u3zj0uin5	5e	px
+ぎおん 佐藤	0w5jm0xt5a	3	19
+とんかつ 佐藤	0vii61201p	b	1cv
+めしや 佐藤	11byy17mwc	7	15f
+アパート佐藤	134c318s4m	37	h6
+アルミ佐藤	134l818zki	4a	h4
+イチマル佐藤	13h1919qfi	5i	hx
+エアーブラシアート佐藤	0ycbm16i7m	59	ab
+エステートピア佐藤	0xep415gp5	37	116
+エルディム佐藤	136xv18ukx	37	h4
+オステリア佐藤	0z4n314vrq	w	16g
+オステリア佐藤	0zrzf10wb9	w	iv
+オートガレージ佐藤	13hpm19kb8	59	hx
+オート・ボディー佐藤	1arqa18f8k	59	4h
+ガレージ佐藤	0x0501554u	59	118
+ガレージ佐藤	0xhyn13stg	59	l7
+ガレージ佐藤	14izk19c79	59	nh
+キングドライ佐藤	1dcop19tol	2i	6j
+クリーニング佐藤	12wyk17gmr	2i	jr
+グリーンテラス佐藤	0ovh50mm6x	37	1gd
+グリーンハイツ佐藤	1370w18sic	37	h7
+コム・クリニック佐藤	0v2rz0sr9t	2h	po
+コーポ 佐藤	0xmgr162jb	37	ur
+コーポ 佐藤	1dhub19l92	37	6i
+コーポ佐藤	132f218oxk	37	h3
+コーポ佐藤	133cn18slr	37	h6
+コーポ佐藤	133dn18pl5	37	h3
+コーポ佐藤	135ut18tdo	37	h4
+コーポ佐藤	136kp18r0b	37	h7
+コーポ佐藤	136xs18uj8	37	h4
+コーポ佐藤	137hx18swm	37	h5
+コーポ佐藤	137jy192tk	37	hd
+コーポ佐藤	137qa18qmj	37	h7
+コーポ佐藤	137xd191ch	37	hd
+コーポ佐藤	138r818njn	37	h5
+コーポ佐藤	168zm19dpd	37	o0
+サイクルショップ佐藤	14knd19axo	52	nh
+サンフラット佐藤	0xpj1169n9	37	vi
+シェアハウス佐藤	0z5tj14sy6	57	16g
+ジンギスカン佐藤	0xo2b16s60	r	a6
+テーラー 佐藤	0xhm3168la	59	u8
+デリカ佐藤	0vbcl0twb4	l	mw
+デンキの佐藤	14jal16jrp	3y	ki
+トロフィー佐藤	0xnye16ft2	28	ub
+ドッグサロン佐藤	0zc5t16z54	3k	vz
+ネジの佐藤	0wer0106wb	3d	rh
+パナハイツ佐藤	0xfxq15dzh	37	v6
+パナホーム佐藤	137on18xk5	37	hd
+パークサイド佐藤	0xb8l15u6t	37	10y
+ビューティサロン佐藤	0uhzj0tjrw	50	1di
+ビューティーサロン佐藤	0szzs0mbbk	50	137
+ファッションモード佐藤	1482u199rz	55	hs
+ファミーユ佐藤	137s81935h	37	hd
+ブッチャー佐藤	0vkc00wfr9	5i	38
+ヘアーサロン 佐藤	134n718yhm	50	h4
+ヘアーサロン佐藤	0xv2s16uwk	50	9v
+ヘアーサロン佐藤	136u418qaf	50	h7
+ヘアーサロン佐藤	14pas19tif	50	nh
+ペンション佐藤	109co13j24	22	1ar
+ボーキ佐藤	135ci18vuc	4b	h4
+ボーキ佐藤	135jn18vqi	4b	h4
+マルマン佐藤	13mxw17q1f	4a	k9
+ミート佐藤	0xhny169vk	7	u8
+メゾンド佐藤	0xoxl15g8d	2n	uq
+メゾン・ド・佐藤	0y3rm1617z	37	bi
+ユキフラン佐藤	0w5u80xt8w	7	19
+レストラン佐藤	0vr271183o	x	sm
+ロイヤル佐藤	0xonc16759	4b	um
+ロングエース佐藤	135ai18spn	4b	h4
+ワイン佐藤	0x1b90zx29	1j	lx
+中華そば 佐藤	0wz0z15qe9	n	11d
+串焼き 佐藤	0xfip15ge0	7	116
+代官山寿し佐藤	0xjme168c8	3	v2
+佐藤	0t2wv0me2s	4a	138
+佐藤	0tr5m0nbt6	7	128
+佐藤	0xn7b15m5a	1k	vb
+佐藤	0xoi916f4d	7	u7
+佐藤	0xuej159s9	4a	vl
+割烹 佐藤	0v3aq0xsgz	c	gq
+和彩割烹 佐藤	0x7q50ui39	c	1f8
+天ぷら 佐藤	0xdyy15wvg	a	10y
+料亭 佐藤	0xl9a16b53	c	v3
+日本料理 佐藤	1d35z18h6x	7	4e
+水炊き 佐藤	0t4qc0mb06	u	138
+洋酒の佐藤	0x5yf0wzty	5i	1r
+洋酒の佐藤	0x61n0wz6u	5i	1r
+炉端の佐藤	0xizg167tf	1j	v7
+炭火焼肉 佐藤	1ch6n1a3xd	o	88
+焼肉 佐藤	0u36p0wj7h	o	b6
+甘い佐藤	1df1v19p3p	1a	6a
+粥や 佐藤	0xops16fjk	7	u7
+肉の佐藤	0x4gb160hw	5e	10j
+肉の佐藤	0xmlm1656x	5i	ur
+自家製麺 佐藤	15ovd17w9e	n	15u
+酒の佐藤	0vman124g4	5i	1cv
+野菜餃子の佐藤	0z0f513gzd	13	19w
+金目鯛の佐藤	0xtjl169op	4	u5
+鉄板焼き 佐藤	1dex419rpx	q	6a
+銘柄牛肉の佐藤	0xn0516hsp	5i	v0
+食事処 佐藤	161wc186v1	5j	15q
+鮨 佐藤	0xe4w15x85	3	10y
+麺人 佐藤	0orpv0mjzi	n	1gd
+シティハイツ佐藤2	13adg18rx0	37	h5
+タウニー佐藤2	0s4860paos	37	du
+フレグランス佐藤2	0vr760xfa0	37	fo
+シティハイツ佐藤3	13adv18rwl	37	h5
+メイプル佐藤A	135os18nmu	37	h7
+メイプル佐藤B	135og18nmy	37	h7
+メイプル佐藤C	135o118nnb	37	h7
+佐藤CC子供将棋教室	0wxwi1554h	3h	118
+代官山寿し佐藤/ Daikanyama Sushi Sato	0xkn4167wo	3	v2
+佐藤【satoh】新橋・虎ノ門(百乃字)	0xl1v16bzt	u	v3
+佐藤あつしクリニック	0wgpl104xd	2h	r6
+佐藤アパート	0sdf30oytk	37	dk
+佐藤アパート	0xfb615egc	37	116
+佐藤アパート	1312318ro5	37	h3
+佐藤アパート	1321218oel	37	h3
+佐藤アパート	133jf18uae	37	h6
+佐藤アパート	1341j18wbf	37	h6
+佐藤アパート	1355l18ogz	37	h7
+佐藤アパート	1359b18xix	37	h4
+佐藤アパート	135cz18ov9	37	h7
+佐藤アパート	135e718smk	37	h4
+佐藤アパート	135p318tph	37	h4
+佐藤アパート	135p418s3g	37	h4
+佐藤アパート	1367k18sgg	37	h4
+佐藤アパート	137l018ooh	37	h7
+佐藤アパート	137mq192vo	37	hd
+佐藤アパート	137sa192tt	37	hd
+佐藤アパート	138ad18p4r	37	h7
+佐藤アパート	169ja175nh	37	164
+佐藤アパート	169ty175ap	37	164
+佐藤アパート	1863b17uku	4b	1br
+第2佐藤アパート	135oy18tpv	37	h4
+NTT佐藤アパートA	1321p18p76	37	h3
+佐藤アパートA	1367b18pxs	37	h7
+佐藤アパートA棟	134a818vw2	37	h6
+NTT佐藤アパートB	1321q18p6n	37	h3
+佐藤アパートB	1359218xj3	37	h4
+佐藤アパートB	1367f18py5	37	h7
+佐藤アパートB棟	1342118wbd	37	h6
+NTT佐藤アパートC	1321c18p6n	37	h3
+佐藤アルミ	0x62v15o18	47	102
+佐藤エステートビル	0xk4q168cd	3d	v2
+佐藤エネルギー今金営業所	1c2ig16vuy	2e	4a
+佐藤えみこクリニック	0t4hm0m9qs	2h	136
+佐藤オステオパシー治療院	0zgvy18830	2h	17v
+佐藤オート	0x39k15naa	59	11a
+佐藤オート	1d8ax1gb65	59	8k
+佐藤オート JU適正販売店	0wdcc14k35	59	1ca
+佐藤オートサービス	0w58n13hoj	59	1dc
+佐藤オートサービス	14hlq19f93	59	nh
+佐藤オート商会	12e4i174q4	59	ke
+佐藤オート 海老名店 ジムニー専門店	0x3ur15k6t	59	111
+佐藤お好み焼き店	0v2h70sna8	h	po
+佐藤カイロプラクティックオフィス	0y29d16dt6	50	d9
+佐藤カイロプラクティック整骨院	0xcff15he5	4f	114
+佐藤カイロプラクティック研究所	0xt2s16j11	4f	vj
+佐藤かきや	13a3r193r7	5i	hc
+佐藤かけはぎ店	0xo3u16cjb	4a	ul
+佐藤 カズオ	0w14310ild	59	ro
+佐藤カーサービス	135hu18lr2	59	h7
+佐藤ガス圧接工業	0ylcc15sel	4a	d7
+佐藤ガラス	1285f14pl9	4b	td
+佐藤ガラス	1286q14loc	4a	td
+佐藤ガラスサッシ販売	0twee0o862	4a	je
+佐藤ガラス店	0wbjs0u0ei	3d	n1
+佐藤ガラス店	11s3n18wbh	4a	14a
+佐藤きんつば店	11ei616ilx	1o	146
+佐藤ギター工房	118pw17mzl	2a	15f
+佐藤くだもの店	1f0wx1c2k6	5i	65
+佐藤くみ歯科クリニック	0yovl16aco	4n	17j
+ただし佐藤クリニック	0xm1h16fz1	2h	v0
+佐藤クリニック	0pyj70og7c	2h	ik
+佐藤クリニック	0sd4i0ovuv	2h	dk
+佐藤クリニック	0t3cr0map3	3l	136
+佐藤クリニック	0twij0o3yy	3l	je
+佐藤クリニック	0ul5i0x270	2h	ba
+佐藤クリニック	0unps0u1fc	2h	1dt
+佐藤クリニック	0vufo0xhop	2h	fv
+佐藤クリニック	0w2nh0znhv	2h	6
+佐藤クリニック	0wkop10czj	2h	rd
+佐藤クリニック	0wvry15nts	2h	11b
+佐藤クリニック	0wy7c0yvbz	2h	xx
+佐藤クリニック	0wyfq16pm3	2h	9s
+佐藤クリニック	0wyk815qrc	2h	11d
+佐藤クリニック	0x5tk0ryg9	2h	oj
+佐藤クリニック	0x9k0167gd	2h	10a
+佐藤クリニック	0xj6w169ax	2h	v2
+佐藤クリニック	0xna31814u	3l	95
+佐藤クリニック	0xp58167bf	2h	um
+佐藤クリニック	0xq8d164f4	3l	vc
+佐藤クリニック	0y0ow1645j	2h	bl
+佐藤クリニック	0y0yf16r0l	2h	9w
+佐藤クリニック	0yz4u17skn	2h	17y
+佐藤クリニック	0zr4516s0v	2h	vm
+佐藤クリニック	10jqh18s6b	2h	13y
+佐藤クリニック	151ha19b82	2h	nq
+洞口・佐藤クリニック	12xt318rks	2h	hb
+産科婦人科 佐藤クリニック	0wy7f0yvbs	4b	xx
+佐藤クリニックくずは	0vunl0xljr	2h	fb
+佐藤クリニックまきの	0vtap0xkjq	2h	fb
+佐藤クリニック(耳鼻咽喉科)	0uw1g0qqli	4v	pd
+佐藤クリーニング	135g018ovl	2i	h7
+佐藤クリーニング	13tgj18x6c	2i	hf
+佐藤クリーニング	141bn16jez	2i	ko
+佐藤クリーニング	1454p16ihp	2i	ko
+佐藤クリーニング工場	1111313f9r	4b	sw
+佐藤グラス工房	0vfnj0xc0m	4a	er
+佐藤ケミカル	0vg6i11zik	4a	1cv
+佐藤けんじ連合後援会	1ap4x18gjs	4a	4h
+佐藤こけしや	1468618ele	27	hf
+伝統秋保こけし 佐藤こけし屋	131vd18eul	27	h3
+佐藤こけし屋	131vd18euc	28	h3
+佐藤こどもクリニック	0tour0nbxu	2h	129
+佐藤こどもクリニック	0tpdf0nbsm	42	129
+佐藤コモディティ	0wxss15ni6	2o	11b
+佐藤コンクリート工業	0xvsk15efq	3d	vl
+佐藤コンクリート工業	0xvwr15ew1	4a	bx
+佐藤コンクリート工業	0ywf51721f	4a	17x
+佐藤コンタクトレンズ	0rex70l5kk	4y	190
+佐藤コンビニ	1508b17gfi	2k	162
+佐藤こんぶ店	155sm181cc	5i	15z
+佐藤コーポ	0t0gp0md9y	37	137
+佐藤コーポ	0v0ln0sjl3	37	po
+佐藤コーポ	130bf18t1i	37	h3
+佐藤コーポ	1328118q3v	37	h3
+佐藤コーポ	1342g18tmt	37	h6
+佐藤コーポ	136bs18s93	37	h4
+佐藤コーポ	136uq18xem	37	h4
+佐藤コーポ	137iz18ot8	37	h7
+佐藤コーポ	138et18r2w	37	h5
+第3佐藤コーポ	133z518sjc	37	h6
+佐藤ござや畳店	122pj14h91	3x	te
+佐藤ゴム商店札幌出張所	1d8ty1a0w8	38	4n
+佐藤サイクル	0vjm60xadb	52	ew
+佐藤サイクル	0wvcg15dsz	2t	10e
+佐藤サイクル	0yujs151e2	2t	bu
+佐藤サイクル	13jfk18qwe	59	he
+佐藤サイクル	16br4171cy	59	164
+佐藤サイクル	1ci5w1a947	2i	88
+佐藤サイクルモータース	0vlry0xfc2	59	f1
+佐藤サイクル商会	0xjex166mq	2t	tz
+佐藤サッシ	0y1a216qrk	4a	9w
+佐藤サッシ工業	145l416f0e	4a	ko
+佐藤サワー	1ey331bxd2	1j	65
+佐藤さんちのぎょうざ	1eifc1hlaw	13	45
+佐藤サービス	11lbu144g0	47	sz
+佐藤シート	0x2q2161vy	59	10k
+佐藤シート店	11gbe14ftn	4a	tr
+佐藤じゅんじ整骨院	0vr290xdna	4f	fo
+佐藤ジロー	0wq2u152bi	7	105
+佐藤スタジオフォトイーグル	0xevg16a7r	3y	ue
+佐藤ストアー	0x1of15ns5	4a	11a
+佐藤スポーツ	0xug515ax8	2t	vl
+佐藤スポーツマッサージ療院	0x6dh11hk6	50	li
+サトスポ佐藤スポーツ店	1bixs1csi3	2t	76
+佐藤スポーツ店	1bixv1csi2	2t	76
+佐藤セツ美容院	1550217t6l	50	160
+佐藤セレモニー若松中央ホール	0xxxm18g06	3d	183
+佐藤せんべい店	18mzn18j32	5i	1c5
+佐藤タイヤ商会	0wv4g0vusm	59	31
+佐藤タイヤ商会	141xn19wry	59	ha
+佐藤タイヤ商会	145mh16gka	59	ko
+佐藤タイヤ商会	1fh4g1fo3v	59	7w
+佐藤タイヤ商会	1fu371bzka	4a	53
+佐藤タイル	167uh173g4	3d	164
+佐藤タイル工業	0y6bf16tph	4a	17q
+佐藤タイル工業	1dhe719n1y	4a	6i
+佐藤タイル工業所	0xjci15wuw	4a	vh
+佐藤タイル店	0xsn4163yk	4a	vc
+佐藤タクシー	0yo9z172cm	3d	17b
+佐藤たこ焼き 大阪道場	0vdjo0x9to	i	ex
+佐藤たたみ工房	0siix0olh1	4a	di
+佐藤たたみ店	15klm16z7b	4a	162
+佐藤たたみ店	1ey0i1bzvq	4a	65
+佐藤たねや	15l9g17w9q	4a	15u
+佐藤たね屋	14rzc1acna	4a	ob
+佐藤たばこ店	0sd4y0ovik	4a	dk
+佐藤たばこ店	0wsi8162iu	5i	110
+佐藤たばこ店	0xna2164rn	4a	ur
+佐藤たばこ店	14f4e17ets	2w	kd
+佐藤たもつ歯科医院	1671l19bf6	4n	o0
+佐藤ダイヤビルディング	0xl1w16h48	3n	v0
+佐藤だんご店	13e5d17grn	5i	jy
+佐藤ダンボール工業所	0upo70trb3	3d	1dk
+佐藤つり具店	1amye18pt2	2t	4h
+佐藤つる商店	14g7416hkm	5f	ki
+佐藤テレビ音響社	0x6tx160l5	3y	10t
+佐藤デザインルーム	0yztx13hk8	4b	19w
+佐藤でんき	0xclc15n8c	3y	v6
+佐藤デンキ商会	12zxx18uav	3y	h3
+佐藤デンソー	13lj419jpl	59	hx
+佐藤デンタルクニリック	0ypl5168k6	4n	17j
+佐藤デンタルクリエーション	12eto14v75	4n	t7
+佐藤デンタルクリニック	0ypl6168k5	4n	17j
+佐藤とうふ店	0vj4n0wmfo	l	3b
+佐藤トヨ子理容所	12jky175ts	50	km
+佐藤なし園	14cp5198ll	48	hs
+佐藤ニット	0xkij15fic	55	u3
+佐藤のちゃんぽん	0rdwl0n2if	1o	ys
+佐藤のちゃんぽん	0re5w0n2bz	n	ys
+佐藤のぬくもり	0z19313x91	1v	1ap
+佐藤のビストロ	0xhma168uy	11	u8
+佐藤ノーズル	14jcm1a9fh	3d	ht
+佐藤の灰焼きおやき	0zc5v12hd0	5i	19n
+佐藤ハイツ	0xsl0163tz	37	vc
+佐藤ハイツ	0y2wf163ej	37	bi
+佐藤ハイツ	1300p18qby	37	h3
+佐藤ハイツ	1320o18px0	37	h3
+佐藤ハイツ	134z018olo	37	h7
+佐藤ハイツ	135tn18o3w	37	h7
+佐藤ハイツ	135vl18y6u	37	h4
+佐藤ハイツ	1f0fq1f7y6	37	4q
+佐藤ハイツ2	1344b18sz3	37	h6
+佐藤ハイツデンタルクリニック	0xpp016cyl	4n	ul
+佐藤ハイツデンタルクリニック	0xpxw16cpn	4n	u5
+王子 佐藤 ハイム	0xrpu16ays	4b	u5
+佐藤はきもの店	12gxd15f0v	4a	tf
+佐藤はりきゅう治療院	12elt14vb2	4f	t7
+佐藤はり・きゅう治療院	0xhjg15nux	2h	uc
+佐藤ハリ キュウ院	148cn19an8	50	hs
+佐藤はり温灸院	0y5uz178zm	4f	181
+佐藤はり灸治療院	0wtat14kng	4f	1co
+佐藤バナナ屋北原店	0w5mf16l9r	5i	ai
+佐藤バレエ	0y8xs16bto	2s	ck
+佐藤パーキング	0y3nb163cu	5k	bi
+月極駐車場 佐藤パーキング	169xk175eu	5k	164
+佐藤ひさし動物病院	12dzk1728u	3k	ke
+佐藤ひでつぐ整形外科	132wl18r0s	2h	h3
+肉の佐藤 ビナガーデンズテラス店	0x4ds15k7q	7	111
+佐藤ビニール	0vff80xbpt	3d	er
+佐藤ビル	0otgq0ml5j	37	1gd
+佐藤ビル	0u5ds0v6xp	37	pz
+佐藤ビル	0ujac0qxr6	4b	p0
+佐藤ビル	0uukn0qpjy	3n	p7
+佐藤ビル	0wdhf14f3d	4b	1cu
+佐藤ビル	0wikx108d6	4b	r5
+佐藤ビル	0wjof106zt	4b	rk
+佐藤ビル	0wk751071c	4b	rk
+佐藤ビル	0x4ed15kod	4b	111
+佐藤ビル	0xbde1651g	37	10b
+佐藤ビル	0xk6416ce4	4b	v3
+佐藤ビル	0xkn5166ej	4b	v7
+佐藤ビル	0xl3n16cr5	4b	u0
+佐藤ビル	0xmf216a51	4b	um
+佐藤ビル	0xmyv168aw	4b	um
+佐藤ビル	0xn4416d0t	4b	u6
+佐藤ビル	0xn6216eqb	4b	u7
+佐藤ビル	0xn9t16gku	4b	ub
+佐藤ビル	0xnci167ru	4b	um
+佐藤ビル	0xnk1165hx	37	u1
+佐藤ビル	0xnlb16dj8	4b	u6
+佐藤ビル	0xnmq16gyv	4b	ub
+佐藤ビル	0xntf16abh	4b	um
+佐藤ビル	0xntx165db	4b	u1
+佐藤ビル	0xnwu16fe2	4b	u7
+佐藤ビル	0xnxb16dke	4b	u7
+佐藤ビル	0xo2t16dzd	3n	u7
+佐藤ビル	0xpdy16fes	4b	u7
+佐藤ビル	0xpwu16b2d	4b	vi
+佐藤ビル	0xq0u16ats	37	vi
+佐藤ビル	0xtc9169gx	3n	u5
+佐藤ビル	0y0qq163yg	3n	bl
+佐藤ビル	0y19v164jc	3n	bl
+佐藤ビル	0y3zn160zf	37	bi
+佐藤ビル	0y601160zo	4b	bg
+佐藤ビル	0y6gi167yg	3n	bj
+佐藤ビル	0y6o71639n	4b	bo
+佐藤ビル	0zhzl16m6k	50	vt
+佐藤ビル	134kx18s2x	37	h6
+佐藤ビル	1357y18shi	4b	h4
+佐藤ビル	135ay18svk	4b	h4
+佐藤ビル	135if18qx9	57	h7
+佐藤ビル	135jn18r5q	37	h7
+佐藤ビル	168zt1752q	3d	164
+佐藤ビル	168zz174el	3n	164
+佐藤ビルディング	0xnqx16d98	4b	ul
+佐藤ピアノ教室	136eh18rms	3r	h7
+佐藤ピアノ教室	1dl5s19jq5	41	6e
+佐藤ファミリー歯科	0vqdk11832	4n	sm
+佐藤ファーム	0zbie13oag	2u	16m
+佐藤フォーク	135kb18wnh	3d	h4
+佐藤ふとん店	0xc1x14j0v	4a	ld
+佐藤ふとん店	13jt917jco	3x	kb
+佐藤ふとん店	13v3q1928n	4a	hf
+佐藤ふとん店	1eu0t1b8ww	4a	78
+佐藤フラワー	0xsgo166cm	28	uv
+佐藤フルーツ	0t4sh0mb2t	5i	138
+佐藤ぶとう酒	12ort178ac	5f	jt
+佐藤ぶどう園 / S.A.V	15jdh19ars	1m	o3
+佐藤ぶどう狩り園	12pvd178wj	1m	jt
+佐藤ぶどう酒	12orj178at	1m	jt
+佐藤ブランド工業	0yms60yvb0	47	11l
+佐藤ブルーベリー農園	0shdb0nx2i	5i	dr
+佐藤ブロック	0twwl0oarm	4a	je
+佐藤ベーカリー	0xuw116sbt	m	9v
+佐藤ベーカリー	0xuw716sbt	5i	9v
+佐藤ほねつぎ院	1d3vr1dqlh	4f	5n
+佐藤ホルモン店	0ym6e0yq63	t	11l
+佐藤不動産/佐藤ホーム	0yge115rmt	3d	dd
+佐藤ホーム一級建築士事務所	0ygdx15rmu	3d	dd
+佐藤ボタン店	17zby1835q	4a	1bo
+佐藤ボデー	16bs91717i	59	164
+佐藤ボデー工業	12e90189br	59	hw
+佐藤ボデー工業	12ftv18aer	59	hw
+佐藤ボデー工業	12jli186je	59	hw
+佐藤ポンプ	0x45z0zw0s	3d	lx
+佐藤まごころ歯科	133cq18w79	4n	h6
+佐藤まごころ歯科	13j4919mrz	4n	hx
+佐藤まさひでクリニック	13tff18xx8	2h	hf
+佐藤マシナックス工商	122pl17t20	47	15b
+佐藤マシナックス工商 仙台支店	135jl18v9e	3d	h4
+佐藤マタニティクリニック	1074w18iot	2h	13y
+佐藤マッサージ	0zib816df3	50	wa
+佐藤マッサージ	1363d18osq	50	h7
+佐藤マッサージ治療院	13ibb19mhu	50	hx
+佐藤まゆみメンタルクリニック	0t28j0mco3	2h	137
+佐藤マリンモータース	1d84q1gdog	2t	8k
+佐藤マンション	0pj7q0oguq	4b	i7
+佐藤マンション	0v7vj0x4s8	37	e6
+佐藤マンション	0xsn616471	4b	vc
+佐藤みかん園	0vodm0zaoc	48	l
+佐藤みみ・はな・のどクリニック	13k3u19m0j	2h	hx
+佐藤ミンク飼育場	11wnw14tko	4a	t1
+佐藤ミート	13i9619o3w	5i	hx
+佐藤ミートショップ	0xsk616ggy	5i	vj
+佐藤メリヤス	0xmab140us	55	l1
+佐藤メンタルクリニック	0xqec165tr	2h	vc
+本田・佐藤モダンバレエ研究所	0xc9h16ax6	4c	ue
+佐藤もち店	1853b17u4j	4b	1br
+佐藤モーターサイクル	0uet20wj0l	5i	au
+佐藤モーターサービス	0xd0o16b6y	59	ue
+佐藤モータース	0v19c0x11c	59	f5
+佐藤モータース	0vcfz0tr9i	59	mw
+佐藤モータース	0w3t513bjw	2e	1db
+佐藤モータース	0x1bu15xc4	59	10q
+佐藤モータース	0xp9n16m4k	59	uz
+佐藤モータース	0z7jk15h4l	59	16u
+佐藤モータース	0zq5c173mr	59	w6
+佐藤モータース	108ts18jd2	59	13y
+佐藤モータース	11eew1840x	59	154
+佐藤モータース	12bu915abw	59	tu
+佐藤モータース	1349g17lrg	59	k1
+佐藤モータース	13r6419vwq	59	hx
+佐藤モータース	13tkk19j6q	59	hv
+佐藤モータース	13umr18vj2	59	hf
+佐藤モータース	13wxg19dfn	59	hv
+佐藤モータース	13zoo19c7e	59	hv
+佐藤モーター商会	0wj0i10afp	59	rf
+佐藤モーター商会 カーライフサポーター車楽	108ts18jcw	59	13y
+佐藤ヤキトリ店	0vltx11aw7	p	sp
+佐藤やす子フラメンコ教室	0vm5y0x44a	2s	2v
+佐藤ライトモールド	0w2v013gng	47	1dc
+佐藤ライト工業	0vp6s0zdiu	4b	l
+佐藤ランドリー	12ccc14vu1	2i	t7
+佐藤ランドリー	12ewg14x9x	2i	ta
+佐藤ラーメン店	0z3zf16sbj	n	vz
+佐藤りさ眼科	0tsvu0n5of	4x	12b
+佐藤リフォーム工業	1fb7v1aebi	4a	7h
+佐藤りんご園	11xbx155bc	5a	sx
+羽山りんご 佐藤りんご園	11n091859n	5a	143
+佐藤レディースクリニック	0t0c10obpn	2h	dm
+佐藤レディースクリニック	15otq17y1x	2h	15u
+佐藤レディースクリニック	15p1d17xs9	2h	15u
+佐藤ロック	12tw918pun	52	hm
+佐藤わた寝具店	18mu318fcp	4a	1c5
+佐藤一	0xeqk163mb	50	107
+佐藤一夫工務店	12zml18s5k	3d	hb
+佐藤一斎翁像	0wxj911e8q	3m	m0
+佐藤一雄商店	135wk18q3g	2w	h7
+佐藤万太夫の墓	14riw1adk2	57	ob
+佐藤万年筆店	0v1vk0snh3	4g	po
+佐藤萬香園	1dhk219piv	4a	6i
+佐藤丈平商店	0vat40tn1q	4a	n0
+佐藤三十郎家	155ow181bn	51	15z
+まぜそば 佐藤三郎商店	0xga61690q	0	u8
+佐藤下宿	1apy418h9n	4b	4h
+佐藤不動産	0x5js0rygv	3d	oj
+佐藤不動産	0xs4b15py0	3d	uu
+佐藤不動産商事	12iy218jzx	3d	i1
+佐藤不動産浦和店	0y1ka164b1	3d	bl
+佐藤不動産鑑定事務所	169ks175xg	3d	164
+佐藤不動産顧問	0vge80x84l	3d	eb
+佐藤中町公民館	0vj7w121hi	3h	1cv
+佐藤中華そば楼	17g9i181au	n	15w
+佐藤丸源工務店	12f7k14z6c	4b	ta
+佐藤乳販 青森センター	18mrd18ia8	3d	1c5
+佐藤事務所	0w0sz0xnmc	4b	1f
+佐藤事務所	0woen10dmk	3d	s0
+佐藤事務所 公認会計士 不動産鑑定士 税理士	0w1dk0xnly	3d	1f
+佐藤京呉服	17g14182cc	55	15w
+佐藤仁彦歯科医院	12zo718rbr	4n	hb
+佐藤仏具店	0v29z0sneq	4a	po
+佐藤仏壇仏具店	155fe17q5k	4a	166
+佐藤仏壇店	17ctq17nps	3x	15t
+ボーキ佐藤 仙台支店	135jg18vqw	3d	h4
+佐藤・代田整骨院	0xkkx1658c	4f	tz
+佐藤伊右衛門商店	151fy182q5	28	160
+川連塗 佐藤伊右衛門商店	151g0182pw	4a	160
+佐藤会弓削病院	0rjvg0n49x	4v	yq
+社会 佐藤会 弓削病院	0rjus0n4b2	2h	yq
+佐藤会計事務所	0vhhu0wksn	2a	36
+佐藤会計事務所	0vkvi0x07l	3d	2v
+佐藤会計事務所	0xtxu15bxi	4a	vl
+佐藤・会計事務所小野事務所	0vu160w07k	3d	2u
+佐藤伝六商店	1561o16ng3	2w	15l
+佐藤伝兵ェ薬局	14jp216ip0	54	ki
+佐藤伝兵エ薬局	14jpf16ip3	54	ki
+佐藤伴幸ダンススクール時計台前	1dfh119rjy	3u	6a
+佐藤住宅	0xydv16m9z	3d	bs
+佐藤住宅設備	13xey19fsd	3d	hv
+佐藤住建	0x5bl0vk19	3d	3l
+佐藤住建	15cnt17ria	4a	15z
+佐藤住設	0uzr20sps6	4a	po
+蛇崩川と佐藤佐太郎	0xiyp167dh	57	v7
+佐藤佐平治翁記念碑	109hu13y28	3m	ti
+佐藤俊雄眼鏡時計店	0xt2315u0i	4y	v1
+佐藤保険事務所	0xx5i16oh7	3d	9v
+佐藤信	0vfc70x6v9	4a	eo
+佐藤信一公認会計士・税理士事務所	0viz411yqs	3d	1cv
+佐藤信京都支店	0w3420xqzd	4a	15
+江東区議会委員 佐藤信夫	0xmny16gts	3d	v0
+佐藤修商店	0wupf14z2g	5i	zz
+佐藤修商店 開成店	0wuxi14zux	5i	11g
+佐藤修治税務会計事務所	0xmsg16dbl	3d	u6
+佐藤健レディースクリニック	1659q19by9	3l	o0
+佐藤健一果樹園	1f2u61a58w	2c	52
+佐藤健二公認会計士事務所	0vhbc0x8io	3d	eb
+佐藤健太郎|中小企業診断士(元町工場経営)	0oul80ofpr	1a	id
+佐藤健康堂整骨院 , さいたま市 , 自力整体	0y0a61647c	4f	bl
+わーるどほーむ 佐藤健業	12sig189qz	3d	i0
+佐藤儀右ヱ門商店	15e8h1831z	2w	15z
+佐藤元宣FP事務所	16bhk173tx	3d	164
+社会保険労務士 佐藤元明事務所	0xtjy16doz	2y	vj
+石造宝篋印塔(伝 佐藤兄弟供養塔)	0zpjx12zcf	57	1at
+佐藤兄弟商会	1341s18rmc	3d	h6
+佐藤充崇法律事務所	144c316hbp	3d	ko
+佐藤光生税理士事務所	135id18rbl	3d	h7
+佐藤八幡社	0vllf11b10	40	sp
+佐藤八百屋	13fqs17h55	5i	jy
+佐藤八百屋	147b617j4j	5i	k6
+佐藤公園	0tsxv0n5g7	3g	12b
+佐藤公園	0vlly11az5	3g	sp
+佐藤共同木建	0xsqu16guy	4a	vj
+佐藤典子舞踊団・付属バレエ教室事務所	0vkxj12ais	2p	1d3
+佐藤内科	0u5ij0ucxt	2h	q8
+佐藤内科	0vfkl0tunc	2h	mv
+佐藤内科	0wbca0zr77	2h	k
+佐藤内科	0wc8m10dsd	3l	rj
+佐藤内科	0wjgl10ajf	2h	rf
+佐藤内科	0x8hi15mto	2h	10f
+佐藤内科	0xp6c17cns	3l	91
+佐藤内科	0xsdd16jhq	2h	vf
+佐藤内科	0yczh16p6k	2h	17l
+佐藤内科	0z89y16kci	2h	vo
+佐藤内科クリニック	0t6y60mcht	2h	13b
+佐藤内科クリニック	0uvlq0sg7y	3l	p6
+佐藤内科クリニック	0vii80x8vl	2h	ee
+佐藤内科クリニック	0wvu10rb4w	3l	od
+佐藤内科クリニック	0xdj415k37	2h	114
+佐藤内科クリニック	0xjyo167qv	3l	v2
+佐藤内科クリニック	0xkfy164mt	2h	tz
+佐藤内科クリニック	0xnuh1634s	2h	ur
+佐藤内科クリニック	0z8co180vv	4v	17c
+佐藤内科クリニック	0zolp10cck	2h	j1
+佐藤内科クリニック	133q818ut4	2h	h6
+佐藤内科クリニック	185vg19hiv	2h	1bk
+佐藤内科医	16bpo171f0	2h	164
+佐藤内科医院	0sjd60ng8s	3l	do
+佐藤内科医院	0uoh80tp3s	2h	1dk
+佐藤内科医院	0v8t10x5xl	2h	e6
+佐藤内科医院	0vlaj11ywx	3l	1cv
+佐藤内科医院	0w32313f39	2h	1dc
+佐藤内科医院	0wla613swt	2h	1ci
+佐藤内科医院	0wvc815gck	2h	10e
+佐藤内科医院	0wvzi150qa	2h	10h
+佐藤内科医院	0x57f0rzdj	2h	oj
+佐藤内科医院	0y05r17153	3l	9q
+佐藤内科医院	0yew70ysnv	2h	11r
+佐藤内科医院	135wd18j7r	2h	h7
+佐藤内科医院	13jel19kuw	2h	hx
+佐藤内科医院	141rp19g37	2h	hv
+佐藤内科医院	16bp2171ed	2h	164
+佐藤内科医院	1734k1710c	2h	15m
+佐藤内科医院	185kd17uwy	2h	1br
+佐藤内科外科クリニック	12zyy18pyk	2h	h3
+佐藤内科外科医院	0y3as163g0	2h	bi
+佐藤内科小児科医院	0xm9516a75	2h	um
+佐藤内科小児科医院	11hq916ovs	2h	147
+佐藤内科小児科医院	11s5o14dkj	2h	tk
+佐藤内科小児科医院	12rtr15xke	4b	ts
+佐藤内科小児科医院	145js1927c	2h	hs
+佐藤内科小児科医院	1ezz51bwyv	2h	65
+佐藤内科小児科取上医院	184kk17wjs	2h	1br
+佐藤内科循環器科クリニック	0xpmm15c2d	2h	tw
+佐藤内科循環器科医院	0scz10ov0l	2h	dk
+佐藤内科循環器科医院	11hv816pvp	2h	147
+佐藤内科胃腸科クリニック	0tng80n0a5	2h	127
+佐藤内科胃腸科医院	0zh6u187iu	2h	17v
+佐藤内科胃腸科医院	11q7t17uhq	2h	143
+佐藤内科胃腸科医院	13gb517oj7	2h	ka
+佐藤内科診療所	0x5x5162gt	2h	10t
+シェラトンホテル 佐藤写真	0xhns16lr6	1v	a0
+佐藤写真	0xeb715mj4	3y	v6
+佐藤写真	0xhor16ltq	4a	a0
+佐藤写真	0xo7p169qm	3y	um
+帝国ホテル 佐藤写真室	0xla116ckb	3y	u6
+佐藤写真店	17bn116x75	4a	167
+佐藤写真 日本橋三越店	0xm9q16drz	3d	u0
+佐藤写真館	0vas40tmyb	3d	n0
+佐藤写真館	0wdmf13sfu	3y	1da
+佐藤写真館	0wi9810bws	3y	r9
+佐藤写真館	0zq4i131x2	3y	1at
+佐藤写真館	13had19gpd	4a	hp
+佐藤写真館	147n116at8	4a	ko
+佐藤写真館	168h719bqj	4a	o0
+佐藤写真館	17bme16x8w	3y	167
+佐藤写真館(網走市)	1fhfi1g0eq	3d	7w
+佐藤利吉鮮魚店	144mq16i0x	5i	ko
+佐藤刺繍	0vfrg0xbjm	4b	el
+佐藤前児童遊園地	0vo9g0wzy2	3g	2j
+佐藤加工所	0xn6x16eh9	3d	u7
+佐藤勇太郎商店	1448c16r3z	5i	ko
+佐藤勇洋服店	15ees182ty	55	15z
+佐藤勇畳店	0xh3e154ib	4a	116
+佐藤動物病院	0redu0n0vb	3k	yp
+佐藤動物病院	0xfmc169ge	3k	u8
+佐藤動物病院	0xg2s169bb	3k	u8
+佐藤動物病院	0yn0g15jke	3k	cw
+佐藤勘六商店	157sh16qx0	5i	15l
+佐藤勘十郎釣具店	14ec916o0k	2t	k4
+佐藤勘建材	11q5s16mu9	47	14e
+佐藤化成	0xps616l1e	5i	vf
+佐藤医院	0pcu40mw3x	2h	1gc
+佐藤医院	0rgrs0mxjs	3l	yt
+佐藤医院	0rkxs0m0iq	2h	191
+佐藤医院	0s90g0oj2x	2h	ds
+佐藤医院	0tc400mzgo	2h	13w
+佐藤医院	0tpyk0ncvj	2h	128
+佐藤医院	0ts4j0n081	2h	12b
+佐藤医院	0u3ep0uyl0	2h	pz
+佐藤医院	0u4lr0paz9	2h	jb
+佐藤医院	0uo3w0tp3t	2h	1dk
+佐藤医院	0upl00u3ub	2h	1dt
+佐藤医院	0v5iz0tg8o	2h	mo
+佐藤医院	0vdjl0x76q	3l	eu
+佐藤医院	0ve630tfnz	2h	n8
+佐藤医院	0vh1y12iut	2h	1cp
+佐藤医院	0vplu116s7	2h	sm
+佐藤医院	0vs2k139ir	2h	1d0
+佐藤医院	0vtov0xl6y	2h	fb
+佐藤医院	0vwr20tsr1	2h	mv
+佐藤医院	0w4i60xpqh	2h	11
+佐藤医院	0w66x13l6j	2h	1da
+佐藤医院	0w6r10xb8j	2h	v
+佐藤医院	0wc8m10cvz	2h	rj
+佐藤医院	0wdh114fzn	3l	1cu
+佐藤医院	0wib30vpjp	2h	31
+佐藤医院	0wvb115o3y	3l	11b
+佐藤医院	0x2si164re	2h	10i
+佐藤医院	0x77w14anq	3l	kw
+佐藤医院	0xam30wkb7	2h	1l
+佐藤医院	0xao01661h	3l	10z
+佐藤医院	0xaxn15mi7	2h	115
+佐藤医院	0xb9617r10	2h	9u
+佐藤医院	0xl3616kyh	3l	uz
+佐藤医院	0xn5j15oq9	2h	ua
+佐藤医院	0xpzx16mnp	2h	uz
+佐藤医院	0xvvi16k4v	2h	by
+佐藤医院	0xzre1652h	3l	bl
+佐藤医院	0z59a14nph	2h	178
+佐藤医院	0z99214qon	2h	16j
+佐藤医院	0zklc189n7	2h	17v
+佐藤医院	1074h16u3f	3l	w5
+佐藤医院	10t26134vq	2h	sw
+佐藤医院	10z4416l9a	2h	141
+佐藤医院	11a1t13v5g	2h	th
+佐藤医院	1225717ut5	2h	15b
+佐藤医院	1258q155dr	3l	tu
+佐藤医院	12ojo189ks	2h	i0
+佐藤医院	12td418q8s	2h	hm
+佐藤医院	12x0s17gld	2h	jr
+佐藤医院	13tc818xal	2h	hf
+佐藤医院	13tv019je4	2h	hv
+佐藤医院	13zbz199hd	2h	hv
+佐藤医院	144c916mc8	2h	ko
+佐藤医院	1466r18eko	2h	hf
+佐藤医院	14a8j17cai	2h	k6
+佐藤医院	157z817623	2h	162
+佐藤医院	15zn1182qy	2h	15q
+佐藤医院	1eiby1aysu	2h	7d
+薄島(佐藤医院前)	0xb9b17r1i	31	9u
+佐藤医院 胃腸科循環器科呼吸器科	137et18o73	2h	h7
+佐藤十弥	14jta16hzg	3m	ki
+佐藤千夜子顕彰碑	13c5417obs	57	jx
+佐藤千枝子商店	13hqw18rw7	2u	hk
+佐藤半兵衛商店	0y90r16ce3	4a	ck
+佐藤卓デザイン事務所	0xlcq16d2k	4a	u0
+佐藤博商店	14q3316ozx	5f	kh
+佐藤印刷	0sswz0obs6	3d	dm
+佐藤印刷	0xnwe16elp	3d	u7
+佐藤印刷	12by718m4q	3d	h1
+佐藤印刷	142221a06f	4b	ha
+佐藤印刷	1dfzv19qtx	3d	6b
+佐藤印刷所	0v5sg0tlu3	3d	mo
+佐藤印刷所	11hg216ovt	3d	147
+佐藤印刷所	13tth18wxb	3d	hf
+佐藤印舗	1d9im1g9he	4a	8k
+国分町 佐藤印鋪	135fx18q35	4g	h7
+佐藤厨房	0wv9710pct	4a	lq
+佐藤又六家	155qp181ay	51	15z
+佐藤友一電機	0xnob16dr1	3y	u7
+佐藤友鍼灸整骨院	0v7b00x74w	4f	e4
+佐藤友鍼灸整骨院	0v9a30x848	4f	e4
+佐藤司法書士事務所	0vesh0xcj6	3d	f9
+佐藤司法書士事務所	0vkt111znp	3d	1cv
+佐藤吉司翁頌徳碑	16fhm174pk	3m	164
+佐藤吉哉弓具店	118rf17oeh	2t	15f
+佐藤呉服店	0suyw0p28b	55	dj
+佐藤呉服店	0uz510sewb	55	po
+佐藤呉服店	13ngu199qu	55	hy
+佐藤呉服店	13tao18x5b	55	hf
+佐藤呉服店	147z218s1b	55	hs
+佐藤呉服店	1e8vo1az8b	55	7o
+佐藤呉服店	1ecpr1ayey	55	7o
+佐藤呼吸器科医院	0z1b014q1l	2h	178
+佐藤和吉建築設計事務所	12fbm14t1g	3d	t7
+佐藤・和紙絵工房	0yjhy154mv	3h	c6
+佐藤和裁	0xy8j16sgh	55	9w
+佐藤商事	0vdv90xc83	3n	er
+佐藤商事	0vk190x4ix	47	ev
+佐藤商事	0xftq15oxs	4a	v6
+佐藤商事	0xllv167hd	4a	v2
+佐藤商事	0xmlm16ekh	55	u0
+佐藤商事	0yxp41694l	4b	vx
+佐藤商事	151fn182rw	28	160
+佐藤商事	169ls1740f	3d	164
+佐藤商事前	0yxpr1692m	31	vx
+佐藤商事 大分支店	0seze0p2il	5i	dk
+佐藤商事 栃木支店	0yxp51694f	4a	vx
+佐藤商事 浜松支店	0vmgt11yo7	4a	1cv
+佐藤商事 神奈川コイルセンター	0x1av15now	3d	11a
+佐藤商事 秋田支店	169aq171ii	4b	164
+佐藤商事 総務部	0xm4i16dg6	4a	u6
+佐藤商事 長岡支店	11g5814cqg	4b	tr
+オートパーツいわて(佐藤商会)	16b5t197zt	59	ny
+カネクラ佐藤商会	1dmri19nef	4a	7n
+佐藤商会	0udzx0olg4	4a	jf
+佐藤商会	0wy2c15qrk	59	11d
+佐藤商会	0x4su161op	3d	10v
+佐藤商会	0xmlk16fr0	4a	v0
+佐藤商会	0xncg16o5k	59	uz
+佐藤商会	12aeh14pci	3d	td
+佐藤商会	12opa18gc1	36	hg
+佐藤商会	139l518ro9	3d	h5
+佐藤商会	13ula18xto	3n	hf
+佐藤商会	156su17ze9	59	15z
+佐藤商会	1deut19vlc	4a	6h
+佐藤商会	1dpd71914w	59	5i
+佐藤商会 自動車整備工場	15khy199q6	59	o3
+佐藤商会遠見塚店	133mw18tu7	5i	h6
+佐藤商工	13s0r18mwy	59	hz
+佐藤商工社	0xa2o16b5y	4a	10a
+佐藤商店	0f7dk1bkbg	3n	uh
+佐藤商店	0sj230mjo4	7	124
+佐藤商店	0t4350m487	7	13c
+佐藤商店	0tutb0o50z	5i	je
+佐藤商店	0ua190uvqm	4a	pt
+佐藤商店	0uwlp0rc5d	5i	pj
+佐藤商店	0v2o50sz5e	55	n7
+佐藤商店	0vasl0tmu6	5i	n0
+佐藤商店	0vb2k0xaq8	5i	ek
+佐藤商店	0vhiu0wjbk	5i	36
+佐藤商店	0vm2p0x2pe	4a	2v
+佐藤商店	0w33b148xh	2k	1cu
+佐藤商店	0ww5415qdg	3d	11d
+佐藤商店	0x0bm0sb48	5i	oh
+佐藤商店	0x0y115ypa	5i	10q
+佐藤商店	0x57x15zdu	2w	10j
+佐藤商店	0x6c20u4e9	4a	1f8
+佐藤商店	0x97510dhs	2e	mi
+佐藤商店	0xap814vs9	2t	lc
+佐藤商店	0xatf14gby	4a	ld
+佐藤商店	0xb9l1658p	4a	10b
+佐藤商店	0xezt15q9m	5i	v6
+佐藤商店	0xfrp15hx1	5i	v6
+佐藤商店	0xl4816iuu	5i	v0
+佐藤商店	0xlag15q9g	5f	uj
+佐藤商店	0xn1o16e8z	55	u6
+佐藤商店	0xndl15uin	5i	ui
+佐藤商店	0xpuq168jw	1o	vi
+佐藤商店	0xqj816a9r	5i	vi
+佐藤商店	0xrd3165lb	5i	vc
+佐藤商店	0xsor16ljv	4a	vf
+佐藤商店	0xt1e16i2c	3d	vj
+佐藤商店	0xtjp169q0	7	u5
+佐藤商店	0xutg1676g	5i	uv
+佐藤商店	0xwqi16k9v	5i	by
+佐藤商店	0z0jp145ob	5i	16n
+佐藤商店	0z88r1586s	4a	16u
+佐藤商店	10c7i18p45	36	13y
+佐藤商店	11twd16lhq	4a	14e
+佐藤商店	12o4b18dls	5f	hg
+佐藤商店	12paa18i7q	4a	hr
+佐藤商店	12tr918pdf	2w	hm
+佐藤商店	132ke18u6r	5f	h6
+佐藤商店	133ys18rne	5i	h6
+佐藤商店	134xq18r2y	2j	h7
+佐藤商店	1359218plr	2u	h7
+佐藤商店	135op183rb	2u	hn
+佐藤商店	135ze18opr	2u	h7
+佐藤商店	139bb18819	2w	h3
+佐藤商店	13a3j193r1	2u	hc
+佐藤商店	13dem17o2g	5i	jx
+佐藤商店	13p7b17lcf	2u	k9
+佐藤商店	13tiq18wl3	2w	hf
+佐藤商店	14oi717n5i	5i	160
+佐藤商店	15e1r182pc	3n	15z
+佐藤商店	15hqy1anr0	5f	oa
+佐藤商店	15yni182te	4a	15u
+佐藤商店	1842b17x59	4a	1br
+佐藤商店	185a317w0r	55	1br
+佐藤商店	1a4r116vp0	2e	6m
+佐藤商店	1ak7g191mg	2e	4h
+佐藤商店	1aoix18jsb	2k	4h
+佐藤商店	1btrw18y8o	5i	5e
+佐藤商店	1c1z9170gn	5i	4a
+佐藤商店	1d24x1fah3	4a	8k
+佐藤商店	1d9ux1g960	5i	8k
+佐藤商店	1doos19100	5i	5i
+佐藤商店	1dorg19154	5i	5i
+佐藤商店	1dpnz190ud	7	5i
+佐藤商店	1eg811c3y7	5i	82
+佐藤商店	1exnu1bxnt	5i	65
+佐藤商店	1exyb1bwvt	5i	65
+佐藤商店上大岡支店	0x10215yxz	5i	10q
+佐藤商店前	1fohb1fh7v	31	4q
+佐藤商行	1et6d1fhjj	4k	72
+佐藤善一郎翁頌徳碑	124aj17uz6	3m	15b
+一関市長 佐藤善仁	14l0519a5x	4c	nh
+佐藤善仁事務所	15zv0182zv	4b	15q
+佐藤善太郎商店	14jdm16itb	5i	ki
+佐藤喜代松商店	0w7z50xptr	28	14
+佐藤喜代重海産物朝市販売店	1anz318f4a	5i	4h
+佐藤喜助商店 野川SS	12u2016y1a	2e	kk
+佐藤喜助商店 長井SS	12sgd16y56	2e	kk
+佐藤喜美枝ニットソーィング、hc明野新町	1ckbk1adiv	21	88
+佐藤嘉寅法律事務所	0xnzr16djk	3d	ul
+佐藤器具	1321w18tfn	3d	h6
+佐藤園	0w65c136ga	47	1db
+佐藤園お茶カフェ	0w63t136l5	1a	1db
+GEN 佐藤園芸	15jiw19b0g	4a	o3
+佐藤園芸	0v6ja0t8rd	28	mo
+佐藤園芸	0zm4112yq1	53	1at
+佐藤園芸	130et18qul	28	h3
+佐藤土地家屋調査士事務所	0wb3k0u1fu	3d	n1
+佐藤土地建物	0xucc16tdl	4a	9v
+佐藤土木測量設計事務所 仙台支店	1356r18vwk	3d	h4
+佐藤型枠工業	0xv3216fe6	3d	vj
+佐藤堂	1dfvz19rch	1a	6a
+佐藤堂	1dilc19km9	1a	6e
+佐藤塗工	0sdu00p27i	3d	dk
+佐藤塗装	0vfb512psr	4a	1cp
+佐藤塗装	0vnl211wfg	47	1cv
+佐藤塗装	18gc317vbn	2y	1c8
+佐藤塗装工業所	0vex10xgj6	4a	f9
+佐藤塗装工業所	1dny4193ib	59	5i
+佐藤塗装店	11acg18xj5	3n	14h
+佐藤塚	0xx95156ql	57	vl
+佐藤塾	0ole30nsa6	3r	1fx
+佐藤塾	11aiq17jx7	3r	15f
+王道流空手道 佐藤塾	0xmxq15m7d	4h	vb
+佐藤増彦税理士事務所	15dd1181p1	3d	15z
+佐藤売店	13hjz19o47	7	hx
+佐藤夏はぜ農園	0zzvz1336n	5a	19b
+佐藤外科	0vmgl0xetp	2h	f1
+佐藤外科内科	12qz618qoy	3l	h2
+佐藤外科内科胃腸科クリニック	0xf0j166ry	2h	ue
+佐藤外科医院	0yzl613hwm	3l	19w
+佐藤外科医院	145ic192a3	2h	hs
+佐藤外科医院さとう整形外科クリニック	129c717zdi	2h	14u
+佐藤外科総合クリニック	0t07w0mcu1	2h	137
+佐藤外科肛門科	0whx110dfz	3l	r9
+佐藤外科肛門科医院	14kyh199mb	3l	nh
+佐藤外科胃腸科	153g217w38	2h	160
+佐藤多三郎家	155qe181d8	51	15z
+愛媛大学 佐藤大規研究室	0toje0rded	3t	qs
+佐藤大農園	11s8414n0c	4a	sv
+炉端の佐藤大阪難波店	0vfjf0x849	1j	eb
+佐藤 太一	0s4cl16fzr	21	u2
+佐藤太吉商店	155h517q7c	4a	166
+佐藤威文前立腺クリニック	0xb9315ot6	2h	v6

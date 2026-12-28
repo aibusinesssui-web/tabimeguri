@@ -1,0 +1,2595 @@
+高千穂倉庫運輸	0opt90mlgd	4b	1gd
+高千穂 古民家民宿 神楽の館(かぐらのやかた)	0raum0o5g5	1x	ip
+高千穂大学	0xm33163aj	3t	ur	高千穂商科大学
+JA高千穂地区ミートセンター	0r8jt0o8di	5i	ip
+高千穂地区農業協同組合 五ヶ瀬支所Aコープ 五ヶ瀬店	0r6rh0o057	5i	i5
+高千穂地区農業協同組合農機・自動車	0r8cm0o8zx	2t	ip
+高千穂大学	0xm33163aj	3t	ur
+高千穂大学体育館	0xm5h1639b	2s	ur
+高千穂大学弓道場	0xm50163cr	2s	ur
+高千穂大学登戸総合グラウンド	0xhqf15xob	3t	108
+高千穂大学白根セミナーハウス	0zj7x13sog	3t	172
+高千穂大橋	0r8cy0o7t9	4m	ip
+第二の高千穂 大神山 大元神社	0uvcm0sbb4	40	p6
+高千穂天寿会 特別養護老人ホームごかせ荘	0r6ti0o03r	3c	i5
+高千穂天寿会 雲居都荘	0rb5r0o7va	3c	ip
+高千穂大学	0xm33163aj	3t	ur	高千穂学園
+高千穂学園	0p5w80nocd	3c	im
+高千穂学校発祥の地	0xnd5168tg	57	um
+西南戦争 高千穂官軍墓地	0r8yq0o8b1	3m	ip
+JA高千穂 岩戸支所	0rakg0obo8	3d	ip
+名勝 高千穂峡	0r83p0o80e	3m	ip
+宮崎 高千穂峡	0r8370o7z6	46	ip
+宮崎県 高千穂峡	0rjdt0n2s9	57	yq
+高千穂峡	0r82r0o7zi	57	ip
+高千穂峡 峡谷団子屋	0r85h0o806	1c	ip
+高千穂峡淡水魚水族館	0r83r0o7yr	4o	ip
+高千穂峡貸しボート	0r8i50o7fe	2s	ip
+高千穂峯山頂山小屋	0pirt0nj1a	24	iq
+高千穂峰	0ph5i0neid	45	im
+高千穂工芸	0xvrd15uea	4a	ch
+高千穂幼稚園	0pgx00n6qz	49	1gc
+高千穂幼稚園	0pjf70ogno	49	i7
+高千穂幼稚園	0xm1a163c7	49	ur
+高千穂建材	0hzt60kf11	3d	1fs
+高千穂建設	0xnk9165we	3d	u1
+高千穂急送	0xpb116kpc	4a	vf
+高千穂挟	0pin10oivd	57	i7
+高千穂挟	0pk8s0ohmy	57	i7
+高千穂挟	0r8c50o7sb	57	ip
+高千穂挟	0r8qc0o7t1	57	ip
+高千穂教會	0xr0d16kuj	40	vf
+高千穂新光石油	0r9830o8i2	2e	ip
+高千穂東京営業所	0xi5115xvs	4a	v4
+高千穂橋	0uh8w0wjr9	4m	au
+高千穂橋	0xym615a98	4m	db
+高千穂橋梁	0r8i80oa55	57	ip
+ファミリーマート高千穂武道館前店	0r8zv0o88e	2k	ip
+高千穂河原	0p5by0n1ga	57	1gc
+高千穂河原	0p5w00n2c4	57	1gc
+高千穂河原	0ph300ncot	57	1gc
+高千穂温泉	0r9gh0o8y5	50	ip
+高千穂漢方研究所	0vk5r0vtw8	5i	2l
+高千穂牧場	0p59e0mrwv	1d	1ft
+高千穂牧場	0pdok0nb9j	5a	1gc
+高千穂牧場	0pdqj0nbf8	3n	1gc
+高千穂牧場売店	0pdow0nb9l	28	1gc
+高千穂牧場宮崎山形屋店	0pjgd0ohgp	3j	i7
+高千穂物産	0xrvd166k5	4a	uv
+高千穂理容所	0vu31139m6	50	1d0
+高千穂産業	0xqdc15o89	59	ut
+高千穂町コミュニティセンター(歴史民俗資料館)	0r9410o864	51	ip
+高千穂町保健福祉総合センター げんき荘	0r98w0o93h	4c	ip
+高千穂町商工会	0r8rz0o8r6	3o	ip
+高千穂町国民健康保険病院	0r8uc0o88z	4v	ip
+高千穂町国民健康保険病院	0r9790o92l	4v	ip
+高千穂町国民健康保険病院	0r9w10o933	4v	ip
+高千穂町在宅介護支援センター	0r9780o92l	3c	ip
+高千穂町役場	0qyyb0ozf6	4c	ia
+高千穂町役場	0r8ud0o8ig	4c	ip
+高千穂町役場上野中学校	0rcbu0o7vo	3a	ip
+高千穂町役場上野出張所	0rd530o8hl	4c	ip
+高千穂町役場高千穂町コミュニティセンター	0r93y0o85m	4c	ip
+高千穂町役場高千穂町自然休養村管理センター	0r92y0o84o	4c	ip
+高千穂町折原グラウンド	0r9r10o7f5	2s	ip
+高千穂町折原グラウンド	0rcha0o5tn	2s	ip
+高千穂町武道館	0r90b0o84f	2r	ip
+高千穂町田原出張所	0rdvn0o4ib	3w	ip
+高千穂町社会福祉協議会	0r8p00o8ru	3o	ip
+高千穂町立上野小学校	0rcbq0o7vz	43	ip
+高千穂町立図書館	0r8mp0o8xp	3p	ip
+高千穂町立田原中学校	0rdfe0o4io	3a	ip
+高千穂町立高千穂小学校	0r8u60o8qb	43	ip
+高千穂町総合公園	0r8zy0o84c	3g	ip
+高千穂町観光協会直営売店	0r82o0o7y5	1i	ip
+高千穂町観光協会高千穂町観光協会旅行センター	0r8lq0o8j6	3b	ip
+高千穂町養護老人ホームときわ園	0re580o4jj	3c	ip
+高千穂神楽	0vsnr0x5nl	5f	fl
+高千穂神楽	0vsnt0x5nn	7	fl
+高千穂神社	0f2sb0i2lr	40	1fc
+高千穂神社	0fv4d0ij7s	40	1fm
+高千穂神社	0hy830kc8s	40	1fs
+高千穂神社	0ogff0n3fd	40	1ge
+高千穂神社	0r8ge0o82f	40	ip
+高千穂神社	0u2jm0u0sd	57	q8
+高千穂神社	0xo19177b4	40	91
+高千穂神社前	0r8ey0o856	31	ip
+高千穂神社御座所	0og0b0n2up	40	1ge
+高千穂神社駐車場	0hy900kc9e	5k	1fs
+高千穂精密	0vs3q11b2z	47	sm
+高千穂精砥	0vhet0xiry	4a	f9
+高千穂総合公園前	0r91z0o86t	31	ip
+高千穂総合運動公園	0r91v0o857	3g	ip
+高千穂薬局	0yoxq17iag	54	182
+高千穂街区公園	0pjrk0ogr7	3g	i7
+高千穂警察署	0r8tm0o8d5	58	ip
+高千穂警察署三田井交番	0r8oh0o8jt	58	ip
+高千穂警察署上野駐在所	0rbyc0o7p2	58	ip
+高千穂警察署五ケ瀬駐在所	0r6qd0o04o	58	i5
+高千穂警察署八戸駐在所	0r1rb0oi26	58	ia
+高千穂警察署岩戸駐在所	0ra7q0obm3	58	ip
+高千穂警察署日之影駐在所	0r4fq0oei9	58	ic
+高千穂警察署日之影駐在所	0r4sx0oe1g	58	ic
+高千穂警察署河内駐在所	0rdvw0o4j0	58	ip
+高千穂警察署鞍岡駐在所	0r3rv0nx9e	58	i5
+高千穂警察署高松駐在所	0r79e0o9y7	58	ip
+トラストパーク 高千穂通	0pjna0ohpa	5k	i7
+トラストパーク 高千穂通2	0pjl20ohpy	5k	i7
+高千穂通2丁目	0pjfw0ohr0	31	i7
+セブンイレブン 高千穂通2丁目店	0pjmz0ohu6	2k	i7
+高千穂通り2丁目バス停	0pjfw0ohrd	31	i7
+ケンタッキーフライドチキン/高千穂通り店	0pj1z0ogp2	u	i7
+セブンイレブン 高千穂通り店	0pjfu0ohyn	2k	i7
+きっちょううどん高千穂通店	0pjc60ohd9	1	i7
+高千穂通歯科・口腔外科診療所	0pjfu0ohon	4n	i7
+ザ・パーク高千穂通第1	0pjk00ohs7	5k	i7
+高千穂通駐車場	0qz5v0p078	5k	ia
+高千穂郵便局	0r8vt0o8lv	5d	ip
+高千穂酒造	0r8m90o74s	1m	ip
+高千穂酒造	0t3y70mci4	1m	138
+高千穂醫院	0sosy0qsqg	2h	qv
+高千穂金属	0xssx16bkw	47	vj
+高千穂橋梁	0r8i80oa55	57	ip	高千穂鉄橋
+高千穂鉄道 早日渡駅跡	0r0lr0om6l	57	ia
+高千穂鉄道 槇峰駅跡	0r13t0ojap	57	ia
+高千穂鉄道 細見駅 跡	0qxng0otky	57	ia
+高千穂鉄道 行縢駅 跡	0qyly0ow5c	57	ia
+高千穂 離れの宿 神隠れ	0r8eq0o8h3	1v	ip
+高千穂電子	0w11z0xoac	47	1f
+高千穂養魚場霧島店	0pddh0n8sp	7	1gc
+ファミリーマート高千穂馬門店	0r8nr0o9ir	2k	ip
+高千穂駅	0r92g0o8hl	31	ip
+高千穂駐車場	0wwhd15v3k	5k	11f
+高千穂大学	0xm33163aj	3t	ur	高千穂高商
+宮崎県立高千穂高等学校	0r8p40o87i	5m	ip	高千穂高校
+高千穂高校	0r8gl0o86b	5m	ip
+高千穂大学	0xm33163aj	3t	ur	高千穂高等商業学校
+宮崎県立高千穂高等学校	0r8p40o87i	5m	ip	高千穂高等学校
+高千穂 鶏の炭火焼 吾平店	0r9m20o8yi	7	ip
+高千穗國民宿舍	0r8br0o7w5	1x	ip
+高千穗峽	0pinj0ohn3	3g	i7
+高千穗牧場	0pdwd0nb92	5k	1gc
+一般社團法人 高千穗町觀光協會	0r8lw0o8hp	3d	ip
+高千診療所	12ybp13978	2h	sy
+高千農村公園	16qmz17bgk	3g	15o
+高千郵便局	12yv6139g6	5d	sy
+高千里山	0w6z00tbfw	45	n5
+高升理容院	0uw190rb7a	50	pj
+食事処 高半	0y84a15wt4	8	bt
+高半	12f5t14u22	1v	t7
+高南の風	0xn8k1642j	1k	ur
+高南みどり公園	0xnke164jt	3g	ur
+高南中学校	0v4480x2ml	3a	fw
+高南中学校	0xn2e164t3	3a	ur
+高崎市立 高南中学校	0yzeb14vhc	3a	178
+高南保育園	0v6rh0r4oj	49	pj
+高南保育園	0xom4169dq	49	vi
+高南公民館	0vl4a12g2m	3h	1d6
+高南小公園	0xnkl1642k	3g	ur
+豊島区立高南小学校	0xooi1694r	43	vi	高南小学校
+高南小学校	0vkxv12ftu	43	1d6
+高南幼児公園	0xnss164ha	3g	ur
+高南幼稚園	0vkya12f91	49	1d6
+高南幼稚園	0yy0514vk9	49	178
+高南接骨院	0vkt412f6n	4f	1d6
+高南歯科医院	0yzmc14uot	4n	178
+区民ひろば高南第一	0xom51696f	3h	vi
+高南郵便局	0v6vg0r4z3	5d	pj
+高南集会所	0v6wj0r4ok	3h	pa
+うわの高原	0x35e0v9c7	45	3o
+かやの高原	0y2y512mkd	21	1al
+さのう高原	0wom60vnqy	25	31
+しらびそ高原	0w0uw10rws	57	rr
+しらびそ高原	0x2xi12n3q	57	1b0
+すいは高原	0tvpc0t0eq	7	ql
+のうが高原	0usyd0qb5a	45	pi
+ひるがの高原	0yadi107ua	45	mg
+ひるがの高原	0yb0f10934	3g	mg
+ひるがの高原	0yb9010ava	45	mg
+ひるがの高原	0ybdi10aqy	45	mg
+れすぱいと高原	0vx1c14x3o	50	1cc
+インターオート高原	0pkm00nlya	59	iq
+オートキャンプいわしろ高原	11maf183mj	25	143
+ギフトの高原	16r1r17153	5i	15s
+ギャラリー高原	0vvwi0yfa0	28	xq
+コーポ高原	138jq1907u	37	hd
+スコラ高原	0vtyf0sax2	31	pf
+バラギ高原	0zflx13nii	45	16m
+バラギ高原	0zix713rww	45	16m
+パーラー高原	11ut014tcc	1b	t1
+マキノ高原	0vitf0xrkn	45	gb
+メゾン高原	132xy18sv8	37	h6
+リゾートハウス高原	109t113jjc	1y	1ar
+レストハウス高原	0vx180wil0	1a	2f
+レストハウス高原	0vx920wiqi	2c	2f
+レストパーラー高原	0ypjc15brd	1o	cu
+レストラン 髙原	0yk9015mg5	1o	cw
+ログキャビン高原	0upa90y6tz	1y	gf
+星降る高原	0vilh0seip	3c	pn
+桜の森 高原	0uksp0tgnh	3g	1dl
+背あぶり高原	11g2w16uk6	2x	147
+道の駅あさぎり高原	0x1bl13ui2	5c	1ci
+郡山布引風の高原	11ai617omt	57	15f
+雪だるま高原	10k0w13m4o	1v	sw
+霧の高原	0tuq10tai3	25	ql
+高原	0dk140grm3	31	x3
+高原	0zxf814niw	21	16b
+高原	17y451a3rf	1a	1bh
+高速ひるがの高原	0y9l4108os	31	mg
+高原cafe 森の玉手箱	0vdcm0xe5g	1a	f9
+レオマ高原GC	0tz2s0ti1r	2l	pr
+高原GC	0tawy0rqnv	2l	qf
+高原IC	0pkab0nmbu	2b	iq
+高原IC	0pkon0nlys	2b	iq
+ひるがの高原SA (上り)	0y9mg108v0	2m	mg
+ひるがの高原SA(上り)/スマートIC	0y9rj1092z	2b	mg
+ひるがの高原SA (下り)	0y9mb108r3	2m	mg
+ひるがの高原SA(下り)/スマートIC	0y9eq108he	2b	mg
+ハチ高原 THE PARK	0wywr0v5x2	25	3n
+なす高原Yumoto Camp	10ldc16vzf	25	w7
+高原アイスクリーム研究所	0pp1z0ngxm	1d	i8
+ひるがの高原あぐりの丘	0yawj107g6	2s	mg
+ひるがの高原あやめ沢湿原	0yavx108l3	45	mg
+高原あらたけ歯科クリニック	0pkji0nkhx	4n	iq
+高原アートギャラリー八ヶ岳	0y0it13dbq	2g	ks
+セブンイレブン 高原インター前店	0pkgg0nlsp	2k	iq
+霧島・えびの高原エクストリームトレイル	0plqs0n8o2	2s	i2
+伊豆・高原 おおき牛乳	0vyml14bk0	1o	1ce
+なえば高原オートキャンプ場	0zzhi149eu	25	tj
+らかん高原 オートキャンプ場	0ur5z0pu5t	25	jh
+らかん高原オートキャンプ場	0ut7c0pu1l	25	jh
+エルム高原オートキャンプ場	1ejnc1b7n2	25	8g
+エルム高原オートキャンプ場	1ekcn1b9c0	25	8g
+エルム高原オートキャンプ場	1ekdl1b9af	2f	8g
+信州おしば高原オートキャンプ場	0y20i12grx	25	19g
+高原カフェ こもれび	0wsfj11t5v	1a	1a2
+高原カフェこもれび	0xfhu12dy0	1a	1aa
+ロマン高原かよう総合会館	0vuux0tcms	3h	mr
+きぬがわ高原カントリークラブ	10azn16aq9	2l	w5
+高ボッチ高原キャンプエリア	0ykyn12nrq	2f	1ab
+きじひき高原キャンプ場	1azmr186x6	25	4o
+きじびき高原キャンプ場	1azof186rg	2f	4o
+さのう高原キャンプ場	0vlk30xemp	25	ft
+ちくさ高原 キャンプ場	0wlx30uun9	25	n9
+カクレハ高原キャンプ場	0yj6v11brq	25	ml
+カクレハ高原キャンプ場	0yjia11bxz	25	ml
+バラギ高原キャンプ場	0zgdx13lpi	25	16m
+マキノ高原キャンプ場	0x7o60yd5k	25	xy
+星降る高原キャンプ場	0wfd70vffx	4h	3f
+マキノ高原キャンプ場 川サイト	0x7uk0ycra	25	xy
+マキノ高原キャンプ場広場サイト	0x7rz0ycun	25	xy
+高原キャンプ場樹庭夢	0w8w914pfa	25	1cd
+えびの高原キャンプ村	0pll90n8cg	2f	i2
+えびの高原キャンプ村	0pshu0n6n8	25	i2
+風の高原ギャラリーとカフェ	0sito0kppw	1a	18j
+高原クリニック	0sc4p0m05o	2h	1w
+高原クリニック	0virj11zxn	3l	1cv
+高原クリニック	0vm390wzqe	2h	2v
+高原クリニック	0vq410xd0y	2h	fo
+つぐ高原グリーンパーク	0wkv911qer	25	sk
+やぶはら高原 こだまの森	0xxit12hdu	1a	198
+かぐらみつまた高原コテージ	107pm148s3	23	tj
+きぬがわ高原コテージ	10aod16as9	23	w5
+ひるがの高原 コテージパーク 四季の郷	0yav6107g2	23	mg
+ジェイズカントリークラブ 高原コース36	0pniz0o2fk	1v	i7
+ジェイズカントリークラブ 高原コース36	0pnlr0o2sd	2l	i7
+たんばら高原 コーヒーカップ ミルキー館	0zynz14vxy	21	16w
+ボナリ高原ゴルフクラブ	11ru217cjq	2l	152
+高原ゴルフクラブ	0dq4b0gse8	2l	wb
+レオマ高原ゴルフ倶楽部	0tzau0thuw	2l	pr
+レオマ高原ゴルフ倶楽部	0tzhi0tig3	4a	pr
+高原さかえ荘	0xybq11lmy	1s	1ag
+しらびそ高原サンセットポイント(信州の夕日百選)	0x2z312n3i	57	1b0
+ひるがの高原サービスエリア	0y9m1108wj	2m	mg
+高原ショップ 小野	0s7kq0o1w2	2u	dg
+奥中山の高原ジェラート雪あかり	171hq19f3q	1d	ng
+高原スウィーツ&カラオケ ヴィラ	158ff16og5	2c	15l
+ハチ高原スキーアカデミー	0wyzu0v5jf	3u	3n
+ハチ高原スキー場	0wzew0v5d9	2s	3n
+ハチ高原スキー場駐車場E	0wz0s0v5ql	5k	3n
+あだたら高原スキー学校	11rrf17k8r	2s	143
+くりこま高原スペシャリティーズ	146o8195wq	1a	hs
+ヒルゼン高原センター	0wrvt0t84n	5b	n5
+ヒルゼン高原センター ジョイフルパーク	0wrse0t81d	5b	n5
+ヒルゼン高原センター・ジョイフルパーク	0wb8o0th6s	5b	n5
+きくや高原そば	105uj13174	0	t4
+富士の高原そば	0x74a147xf	5j	ky
+高原そば	0y3li13j7j	5j	ks
+高原そば 壱心	0wc5d0s3ut	0	og
+高原タイヤセンター	0uuak0sae5	4a	p6
+おいし高原 たまごや たまご牧場まきば 本店	0u7zd0wv9t	48	b2
+むろらん高原だんパラキャンプ場	1c1ev190i0	2f	5e
+むろらん高原ダンぱらキャンプ場	1c1f5190hl	25	5e
+かたしな高原 チャイルドロッヂ	1018d157c9	23	16y
+高原テニスクラブ	0vy9r0xk4g	2s	1s
+法華院温泉 高原テラス	0s45c0o2bt	1v	dg
+えびの高原ドライビングスクール	0ptv20n7iu	3r	i2
+くま高原ドライビングスクール	0t9y60rnif	41	qf
+高原ドライブイン	0z0t613kgm	7	19w
+高原どり	0pew20n2ee	48	1gc
+高原のお宿 スカイランド きよみず	0ym4f128fj	1v	1a4
+高原のカフェ	0z90w0zokv	1a	zn
+高原のキャセロール	10kej16xcb	3z	w7
+高原のテーブル	10md616vkb	1o	w7
+高原のパンやさん	0yfvf13lk8	1f	19v
+高原のパンやさん	0yqr113ml7	5i	199
+高原のパンやさん 臼田店	0yqrh13mmn	1f	199
+高原のパン屋さん	0yfvj13lke	5i	19v
+高原のパン屋さん	0z8ij0zo12	1f	zn
+高原のパン屋 麦の家	0w2ma11bvr	1f	ry
+高原のホテル ラパン	0zgyv13l40	1v	16m
+高原のミルク屋	0zfe013ass	8	193
+高原の丘 ル・マルシェ	0zezo13ndl	1v	16m
+高原の味直売所 みはらし	0wyo211wi8	1o	1av
+高原の天然温泉	0zbx413kn3	4s	16m
+高原の宿	0rmq70nmwt	21	y6
+高原の宿	11ujn172dp	3z	148
+高原の宿 アルバータロッジ	1d0g118f7c	23	4e
+高原の宿さかた	0wrny0t8bp	1v	n5
+高原の宿 ブッガーブー	0zflb13ce8	21	193
+高原の宿氷太くん	0wvn90uv6m	1v	1f7
+あぶくま高原の宿 花の湯	11ep11835g	1v	154
+星降る高原の小さなホテル	0zwkv12ats	1v	19x
+ペンション 高原の小枝	0zy01161gs	22	vw
+くじゅう高原の店	0sgo10ond0	1o	di
+高原の店	0yi4x12xa7	7	1an
+高原の店山城	10gtk16adh	5i	vw
+高原の時計台	0yc4j0zit8	7	11m
+高原の月	10kvr16v8d	1v	w7
+高原の池	0wh5h0vhi5	46	3f
+高原の自然館	0vi470q4f4	51	oz
+高原の自然館	0viwh0q4fj	51	oz
+高原の華	0rmqh0nmwt	1o	y6
+高原の貸別荘 くるみテラス	0zd0j13ptw	23	16m
+高原の里オートキャンプ場	0s6km0o3kx	25	dg
+天童市立 高原の里 交流施設 ぽんぽこ	13cx317uxf	3h	jx
+高原の里 百井 ふれあい広場 ちょっといっぷく	0whxv0xvvc	1a	xh
+高原の風	0vg900si8a	1o	pn
+高原の香り	0vy1714yy0	55	1cc
+高原の駅 たかの	0w7cr0rm2d	1o	pf
+高原の駅 なんじょう	0d6420gnb0	7	wo
+高原の駅 なんじょう	0d75k0goxg	7	wo
+高原の駅よさようなら	11hqf18zmm	3m	150
+高原の駅よさようなら 歌碑	11hqi18zme	57	150
+高原の駅 レストハウスこまがね	0xqga12dsr	4a	1b2
+高原の駅丸沼	101je15fht	1o	16y
+高原の駅鳥海山鉾立	14zh116ui6	4c	15l
+マキノ高原ハイランドアリーナ	0x7wr0yd3i	2s	xy
+高原ハウス	0x8850vgy8	3z	3l
+高原ハウス	0ztwr14i3d	1v	16b
+高原はり治療院	0y61j15izp	4f	de
+高原バス停	0si7h0lvla	31	24
+ミス高原バーベキュー	0w8sk14pwc	o	1cd
+瑠璃渓温泉 高原バーベキュー	0w7ya0x04d	o	1d
+きじびき高原 パノラマ展望台	1b185186q1	57	3u
+きじひき高原パノラマ眺望台	1b176186r2	45	3u
+アサギリ高原パラグライダースクール	0x0wy13tzu	4h	1ci
+ひるがの高原パン工房 Paku・Paku	0yau910854	1f	mg
+ポロシリ高原パークゴルフ場	1cpy01d9bj	2p	5n
+なべくら高原・ひぐらし農場	1070a13ejp	5a	1ay
+高原ヒュッテ	0xw76144a0	24	l1
+高原ビル	0vkch0x7xo	3n	ep
+高原ビール前	0vyki14zbd	31	1cc
+あさぎり高原ファーム	0wws413wnx	5a	1ci
+くじゅう高原 フラワーズヴァレー 空	0sc4t0ow6y	1b	dk
+ひるがの高原 ふるさと市場	0y9mg108xc	1p	mg
+かわのえ高原ふるさと館	0u1000t3u5	51	ql
+高原ふれあい広場	0wpee14q44	3g	119
+高原ふれあい産直ハウス	15vul18nvu	5i	oc
+高原フーズ	0ysy512kp9	5i	1ab
+高原ブロイラー	0wakn14mnl	3d	1cd
+ひるがの高原 ペンショングリーンレイク	0yaqk109uj	22	mg
+たんばら高原 ペンション バン・デ・ルージュ	0zyjk14voo	22	16w
+たんばら高原 ペンションラポール	0zykf14vv6	22	16w
+あずまや高原ホテル	0xmxp16cr2	1v	u6
+あずまや高原ホテル	0zdjb13e9l	1v	193
+いわない高原ホテル	1d6sz17yzr	3z	5k
+いわない高原ホテル	1d6vf17ywj	1v	5k
+キトウシ高原ホテル	1eutx1cb7e	1v	6k
+ニセコ高原ホテル	1d04f18d6j	1v	4e
+高原ホテル ニュー富士	0wwm413tpt	1v	1ci
+峰山l高原ホテル リラクシア	0wfmt0vfq2	3z	3f
+高原ホテル対山	107is12ymh	1v	t4
+ハチ高原 ホテル 谷常	0wz0b0v5m6	1v	3n
+ゆり高原ホースパーク	15bbk171ou	2s	162
+見晴台 高原まで0.5km, 緑岳まで4km	1enf81d5dc	57	3z
+高原ミネラル	0pmzp0oia3	5i	i7
+高原ミネラル	0t7o00md97	4b	13b
+歴史考古博物館 -高原ミュージアム-	0u0zo0t3v6	51	ql
+マキノ高原 メタセコイア並木道	0x70w0ydfu	57	xy
+高原モータース	0v19n0x0zp	59	f5
+高原やきとうもろこし	0z9yk14x4m	5i	16g
+高原やきとうもろこし	0zfal151pa	4a	16g
+阿蘇くじゅう高原ユースホステル	0s0vb0nywm	1y	y4
+ひるがの高原リゾート	0yay210adx	21	mg
+ハチ高原 リゾートイン ロッヂみゆき	0wyzp0v5eg	1v	3n
+あてま高原リゾートベルナティオ	10ji4145m2	1v	t2
+本家ちちや 高原ルート店	0zmfe13uo4	1h	172
+富士急あだたら高原レストハウス	11rrm17kba	8	143
+高原レストラン	10bcm13e00	7	1ay
+高原レストラン 山ぼうし	1009f17zzn	7	17u
+高原レスト 北極星	115bd14qgb	8	tv
+高原ロッジ・メープル猪名川	0w19w0wurt	23	34
+高原ロッジ下栗	0wyb312jih	23	1b0
+高原ロッジ旅人木	0yh4812x21	23	1an
+高原ヴィラ	158f716ofo	1a	15l
+高原ヴィラ田沢荘	16e9g18i2o	3z	15q
+南くりこま高原一迫ゆり園	14geu1a6xg	57	ht
+高原上	0wy6r14f9f	31	1ck
+緑十字会 高原中央医院	0rbjf0l6dv	4v	190
+高原中央病院	0rbkc0l6ep	4v	190
+Lodge高原亭	0x7390vg07	23	3l
+神鍋高原 高原亭	0x7cr0vgir	1v	3l
+セブンイレブン 高原仲町店	0pknk0nll5	2k	iq
+高原住宅前	1333n18syr	31	h6
+高原保育園	0vx830qwpu	49	os
+高原保育園	0zqxv115ty	49	j2
+高原保育所	0u75z0uxwp	49	q5
+高原児童公園	0w8870xtyu	3g	18
+高原公園	0xrc71626i	3g	vc
+高原公民館	0si610lvj1	4b	24
+高原公民館	0up5o0y6nu	3h	gf
+高原内科クリニック	0s9un0lhnh	3l	26
+高原内科循環器科	0uulu0s9py	2h	p6
+高原内科循環器科医院	0risq0li0m	2h	18y
+えびの高原 北展望	0pmmy0nan3	3g	i8
+えびの高原・北展望所	0pmmr0namp	3g	i8
+高原医院 (整形外科)	0y0nc12hnq	2h	198
+高原千葉村	0zrif14kjr	21	16b
+高原千葉村	0zvvx14i1p	21	16b
+高原千葉村	0zwgl14hql	3g	16b
+高原 卓玄|フリーランス美容師	0xl1r168mr	55	v2
+高原南	0djlf0grh6	31	x3
+高原古墳	136f617nk2	57	k1
+高原台別荘地	0ugwo0x5fu	2f	al
+高原商店	0uvmi0sadc	4a	p6
+高原商店	0vfm40xae8	14	eh
+高原商店	0vss20vj3s	47	2r
+高原商店	0xalm166x6	5i	10b
+高原商店	0xng9163vk	5i	ur
+きじびき高原 噴火湾展望台	1b1vf185c7	57	3u
+きじひき高原 噴火湾眺望台	1b1ub185cz	57	3u
+緑会 高原園	0yvml15mkb	3c	16l
+高原園	0yvs615mtc	3c	16l
+きりしま高原地鳥炭火焼き 半蔵	1cifl1aakk	u	88
+きりしま高原地鳥炭火焼き 半蔵	1cz9h1ae9g	7	4r
+きりしま高原地鳥炭火焼き 半蔵苫小牧店	1cj2j1a93m	1k	88
+高原城址	0uzs50u03z	57	1dq
+高原堂	0s7760o3e2	1d	dg
+高原売店	0zfaq151pa	4a	16g
+高原大橋	1eo5f1dc5k	4m	3z
+しらびそ高原 天の川	0x2wa12n34	3z	1b0
+つぐ高原天文台日記	0wkna11qb2	51	sk
+高原安瀬平乳業	0vgzl0rgcu	5i	ox
+エルム高原家族旅行村	1ekjv1b96o	2a	8g
+エルム高原 家族旅行村キャンプ場 管理棟	1ekk51b96l	25	8g
+高原家珈琲	0xo2b1634q	1b	ur
+ニッポニア高原宿夢海月	0vy7214yxl	21	1cc
+高原寺	0vvlw0wyo6	40	2w
+髙原寺	0wr1l16p8b	40	9j
+高原小児科医院	0vf990tuj6	2h	mv
+高原小学校	0pkdh0nlay	43	iq
+高原小学校	0u6oe0uwrr	43	q5
+ファミリーマート 高原小学校前店	0djya0grlp	2k	x3
+高原小校入口バス停	0djxt0grxz	31	x3
+越谷市立あだたら高原少年自然の家	11rva17lkd	20	143
+おもちゃの高原屋	0x3ax15huc	27	100
+えびの高原屋外アイススケート場	0plos0n8i8	2s	i2
+つげの畑 高原屋 (農産物直売所) 道の駅 針テラス	0vb9w0y7nd	5c	gb
+高原山	0zihc16ul3	45	vt
+高原山	107vu16drg	45	w5
+高原山	1080916dza	45	w5
+まだらお高原山の家	104ki137sh	3d	1ay
+やぶはら高原山の家	0y7w9120yr	1s	1a7
+しらびそ高原 山岳オートキャンプ場	0x2r512mxf	2f	1b0
+なぎ高原 山彩村 滝川うどん	0wekp0ucs6	45	mt
+明教寺	0uupv0qolh	40	p7	高原山 明教寺
+あぶくま高原岩代りんご 菊地果樹園	11l1m184v6	5a	143
+高原川	0yxse115dz	46	mj
+高原川	0za7010yvj	46	iv
+高原川オートキャンプ場	0yted11jqa	2a	ml
+高原川橋	0sreb0mlb7	4m	12r
+高原川漁協事務所	0z0kd112ma	3o	mj
+日本道路公団福岡建設局(えびの〜高原)工事概要	0pne20nh2j	57	i8
+高原工務店	0uaby0tcsh	3d	1ds
+高原工業	0vdb10xbzc	47	ei
+高原工業	0xl7515pti	47	uj
+やくの高原市	0wvi70vzz0	3n	1n
+わいわい高原市場	0w79w0rlxq	48	pf
+高原幼稚園	0djv60grvn	49	x3
+高原幼稚園	0u6o70uwsl	49	q5
+高原建設	15ko116zbb	3d	162
+らかん高原憩いの広場	0ur2k0pv24	3g	jh
+高原接骨院	0w3uj13bfv	4f	1db
+高原接骨院	0zqc010yck	4f	iv
+高原接骨院	0zqnm10y8n	4f	iv
+軽井沢 高原教会	0xmjz164vk	4e	ur
+輕井澤 高原教會 石の教會	0z0zk13xu0	4e	1ap
+輕井澤 高原教會 石の教會	0z11c13y4r	4e	1ap
+高原整形外科	10img18pi0	2h	13y
+高原整骨院	0v5wb0tq6f	50	mw
+高原旅館大扇	15bdw18es6	1s	o5
+高原旅館 野辺山荘	0y6zm13lf6	3z	19f
+高原旅館野辺山荘	0y73q13lgf	24	19f
+高原明美パッチワーク教室	12h1415fqs	41	tf
+高原時計店	0vywr10d30	4j	r3
+高原月極駐車場	0vdp10yjft	5k	5
+高原朝市	0y82v1365b	4h	19h
+さのう高原朝来市営ログハウス村	0wogo0vnne	3c	31
+ひるがの高原 木曽馬牧場	0yapg107re	2s	mg
+ひるがの高原木曽馬牧場	0yag4107zu	57	mg
+なべくら高原森の家	10eqd13j9p	21	1ay
+高原橋	0tnr70nezc	4m	129
+高原橋	0zzf7160rn	31	vw
+高原歩道入口	0zzlq160lf	31	vw
+メディカルファミリー高原歯科	0vetq0u2tg	4n	mx
+高原歯科クリニック	0vjgl0xcof	4n	ey
+高原歯科クリニック	11a8917kvo	4n	15f
+高原歯科医院	0vxvx14yk8	4n	1cc
+高原治療院	0v9t90tfm6	4f	mo
+高原沼	1en1b1d3m6	46	3z
+高原清流ランド	0pj0m0nhye	1v	iq
+おんたけ高原温泉	0xzhl11mcm	5k	1ag
+エルム高原温泉	1ekph1b97e	4s	8g
+マキノ高原温泉	0x7p10yd9t	5k	xy
+えびの高原温泉キャンプ村入口	0plte0n8g8	25	i2
+マキノ高原温泉さらさ	0x7p80yd8l	50	xy
+高原温泉ヒグマ情報センター	1dgg019rbt	1v	6b
+エルム高原温泉・ゆったり	1ekpf1b973	50	8g
+やくらい高原温泉保養センター やくらい林泉館	13t2o18fhk	3z	h9
+やくらい高原温泉保養センター 総合交流ターミナル施設・ぶな林	13t2d18ff2	2p	h9
+げとう高原温泉 兎森の湯	158ga18t5m	50	nn
+ちくさ高原湿性植物園	0wly90uuoo	3g	n9
+髙原(高原)滋夫先生之像	0veko0tu1n	57	mv
+高原熊野神社	0tfbc0wyiz	57	b7
+高原熊野神社	0tkdu0xa9t	40	b7
+高原熊野神社の大楠	0tkdo0xa97	57	b7
+みつえ高原牧場	0v2td0ymmx	57	gk
+やまなみ高原牧場	0rxug0nxhk	5j	yx
+ナイタイ高原牧場事務所	1dwlc1dsxs	4c	3x
+高原理容所	0vb3y0top5	50	mw
+高原琉球ダイニング	0dk7x0gr5u	7	x3
+高原田公民館	10sqh1462e	3h	t2
+高原町	0w88z0xu1y	31	18
+高原町シルバー人材センター	0pkah0nl4g	4c	iq
+高原町在宅介護支援センター	0pkag0nl4e	3c	iq
+高原町大字蒲	0phx40nifg	7	iq
+高原町役場	0pjqf0nl5y	4c	iq
+高原町役場	0pkee0nldf	4c	iq
+高原町役場狭野小学校	0pik00nj8m	43	iq
+高原町役場高原中学校	0pkto0nl3q	3a	iq
+高原町役場高齢者工芸センター	0pikj0nicv	4c	iq
+高原町御池キャンプ村	0ph5r0ni64	25	iq
+高原町御池キャンプ村	0pidu0niew	25	iq
+富山信用金庫 高原町支店	0zqs010ycv	5g	iv
+高原町総合運動公園	0pkpn0nl9g	3g	iq
+高原町長谷川ガレージ	0w3fp0xsm6	5k	19
+高原町養護老人ホーム峰寿園	0pkem0njyn	3c	iq
+高原病院	0ozf60nm62	4v	1g0
+高原病院	0xeor13kqg	4v	kt
+高原病院前	10eq7170dq	31	w7
+高原療術院	0v6bm0slqo	4f	po
+高原百貨店 久住屋	0scsy0ovjx	5i	dk
+高原社	0yt1812jf4	4c	1ab
+高原稲荷神社	0vneu0ykuj	40	3
+あだたら高原空の庭	11q6r17mpr	1v	143
+高原竜	0vy8v14xv9	57	1cc
+高原竜 温室入口	0vy8f14xsi	4b	1cc
+高原第三公園	0dk3i0grfi	3g	x3
+マキノ高原管理事務所	0x7n80yd9n	3g	xy
+ゆだ高原簡易郵便局	15d6o18fzy	5d	o5
+高原紙店	0y40y0ymlj	3d	11u
+高原組	0v9nt0tisq	3d	mo
+高原結納店	0vwm30wmrp	4a	2f
+カクレハ高原総合案内所	0yhll118c3	2s	ml
+塙町立あぶくま高原美術館	109lu180uz	51	17h
+あだたら高原美術館青・ao	11nwm17mdu	51	143
+高原耳鼻咽喉科	0vk6q0wgp8	2h	38
+高原育ちのカフェレストラン 九重珈琲筑紫野店	0sxd30mipc	1b	13h
+高原自動車	0zxdt10l4y	59	iw
+高原自動車工業	0v9nk0x5ta	47	e6
+高原自動車工業	0vckk0xayp	59	ek
+高原自動車工業 第二工場	0v9l90x5rb	47	e6
+高原自動車整備工場	0xlv316ltn	59	uz
+高原自動車鈑金塗装	0sbul0mggu	59	13g
+高原自治会公民館	0djzd0gret	3h	x3
+高原自治公民館	0djzg0greg	3h	x3
+栃木県立なす高原自然の家	10o7e16vcw	3h	w7
+栃木県立なす高原自然の家	10o9v16vcm	21	w7
+高原茶屋	18baw18vo5	4a	1c5
+高ボッチ高原草競馬場	0ykiy12nf8	2s	19k
+えびの高原荘	0plqv0n8hq	1s	i2
+みかぼ高原荘	0yln614jc5	3z	171
+ハチ高原荘	0wz3j0v5cj	1s	3n
+岳南厚生会 高原荘	0wl4k13wz9	3c	1ci
+高原荘	0y7wo120wd	1s	1a7
+高原荘	0zw9312avy	1s	19x
+高原荘	0zwmt12arg	1s	19x
+高原荘	10aid13et8	1s	1ay
+高原荘	1383b18mav	37	h7
+高原荘	1d0n01c3vk	1s	64
+高原荘B	1383i18mak	37	h7
+高原街区公園	0x41b0s0b6	3g	oj
+高原製麺	0u5gf0t93i	37	1ds
+高原西口	0zqqx10ybp	3b	iv
+高原記念碑前	0q7d50n6m9	31	z0
+高原記念館	0v9vl0x8ce	4b	ed
+高原記念館 2f特別会議室	0v9uo0x8cd	3t	ed
+高原誠一郎税理士事務所	0vrgi0x2nd	3d	fd
+高原誠吉食堂	0uvqw0sapa	8	p6
+高原諏訪城跡	0yzhv113zz	57	mj
+高原農場	0yqbz12g11	4a	1ab
+高原農芸	0v9ql0tir8	4a	mo
+中島書店 高原通り店	0ykh212h09	4k	19k
+高原通商店	0u5g00t93t	7	1ds
+高原造船所	0uuv70s9u6	3d	p6
+高原運動公園	0pkoe0nl4l	3g	iq
+福島県道路公社あぶくま高原道路管理事務所	10v6417net	4c	157
+高原郵便局	0pkig0nld4	5d	iq
+高原郵便局	0u6ql0uwn6	5d	q5
+高原郵便局	0vxu20qwpd	5d	os
+高原郷土館	0z00d1133d	51	mj
+高原郷土館(旧松葉家)	0z00d1133e	51	mj
+あだたら高原野営場	11rn217nzx	25	143
+市営あだたら高原野営場	11rn717nzv	2f	143
+ゲストハウス高原野菜	0y83513mz7	1y	19f
+高原野菜直売わたなべ	0y6dx13jwq	48	19f
+高原野菜直売所 やさいやさん	0zdd213r25	48	16m
+高原鉱泉	0zqju10ye5	4s	iv
+高原鍼灸整骨院	0v9a10xop7	4f	gr
+高原開発	0zpc0138nd	3d	1ax
+高原電器	1d5ny1do9r	3y	5n
+高原電気商会	0xtft1683s	4a	uv
+高原電気商会蓮根支店	0xtv2166hx	4a	uv
+高原電装・ モリタ 浦和営業所	0y4be165kc	3d	bo
+高原霧の里休憩所	0tkfi0xabp	5k	b7
+和歌山県朝日夕陽百選 高原霧の里 (熊野古道)	0tkfd0xaby	57	b7
+あさぎり高原食品	0ws4m13uzh	5i	1ci
+高原食堂	0so5s0qst0	8	qv
+高原食堂	0xz46121zy	8	1a6
+高原食堂	0y3tj13iv5	8	ks
+高原食堂	0y3ty13j5j	5j	ks
+高原食堂	0y6tw11oi1	8	1a6
+高原食堂	0zvte13guk	8	19y
+高原食堂	0zyo313pqk	8	19y
+高原食堂	1b8ja185xy	8	6q
+高原食堂 麻衣	0z0ed13mvj	8	1a3
+高原飯店	0z3ku14x3l	12	16g
+くりこま高原駅	146nv195wb	4b	hs
+ほたか高原駅	0zs2014ya2	1v	16p
+くりこま高原駅A駐車場	146re195wh	5k	hs
+くりこま高原駅D駐車場	146ob195zn	5k	hs
+えびの警察署えびの高原駐在所	0plsg0n8in	58	i2
+高原駐在所	0wpey14q46	58	119
+高去集会所	0vl380y1yf	3h	1m
+高又商店	10ivb14enc	4a	t3
+高又商店	155s517yid	5f	160
+高又沢橋	167pa17tpa	4m	15u
+高友ワンダーファーム	144nf18fy2	1v	hf
+高友亭	0v4dm0xxs3	7	gp
+高友会立川メディカルクリニック	0xnqp15m9f	2h	vb
+高友工務店	0xhtk168qg	3d	v7
+高友旅館	1467l18g1g	1s	hf
+高友橋	0ytrk17ahu	4m	182
+高友/澤之鶴	15bcp1awhd	5f	oa
+高反山	0y2r81562h	45	db
+高反山	0yhvu149c1	45	16c
+キルンズ高取	0t3sk0m6mf	37	13a
+サンガーデン高取	0t3za0m6wq	3n	13a
+シェレステ高取	0t3z70m6wi	3n	13a
+シャトレ高取	0t3xc0m6rz	4b	13a
+シャンボール高取	0t3sw0m6nr	37	13a
+セイント高取	0t3xl0m6ve	3n	13a
+ファインガーデン高取	0t3xj0m6td	3n	13a
+ヘアーサロン高取	0xmg615cm5	50	u3
+ユーテラス高取	0t3sd0m6sz	3h	13a
+高取	0o3iw0mh93	31	1fj
+高取	0t3ze0m6oz	31	13a
+高取	0v0tb0qnlk	31	pb
+高取	0vxzc0s1rh	31	pf
+高取1丁目	0t3vw0m6s6	5k	13a
+高取1丁目第2	0t3w80m6vh	5k	13a
+アルゴパーク高取2丁目III	0t3oi0m6mm	5k	13a
+高取2丁目第3	0t3wy0m6on	5k	13a
+キルンズ高取ガーデン	0t3sk0m6l8	37	13a
+高取セムティゴルフクラブ	0uzxp0xsqu	2l	gj
+高取レディスクリニック	0t3xg0m6tl	2h	13a
+高取一丁目コインパーク	0t3vb0m6v8	5k	13a
+高取一丁目コインパーク (藤月極駐車場)	0t3lq0m6mn	5k	13a
+高取一貫楼	0vg1p0wg4v	12	3d
+高取丁商工会館支所	0uyly0xv4y	4b	gy
+高取上	0v0sh0qneb	31	pb
+高取丹生谷簡易郵便局	0uxgu0xsbo	5d	gj
+高取伊好像	0sexa0lmgs	3e	20
+高取保育園	0ry1v0mgra	49	12k
+高取保育園	0t3fm0m6x8	49	13a
+高取児童公園	0uyi10xvbn	3g	gy
+高取児童遊園	0w07k10fx9	3g	su
+高取入口	0zcdj17h8j	31	17m
+高取八仙高取焼窯元	0suqn0n848	4a	12z
+高取八山高取焼宗家	0stje0n8f0	28	12z
+高取公園	0t3v80m74d	3g	13a
+高取公民館	0t3rd0m6vf	3h	13a
+高取内科医院	0v65o0trt5	2h	n4
+高取内科医院	0xc20164xi	4v	10b
+高取内科医院	0xk8015fzg	3l	u3
+高取北部老人憩の家	0vzz410g55	3c	su
+高取南部老人憩の家	0vzah10fot	3c	su
+高取台中学校 22回生	0vg1y0wg05	43	3d
+高取台幼稚園	0vfxn0wg3f	49	3d
+高取商店	12fiv14u0y	1i	t7
+高取商店街	0t41f0m6so	4a	13a
+奈良県立高取国際高等学校	0uzk70xul6	5m	gm	高取国際高等学校
+高取土佐郵便局	0uyhv0xva2	5d	gy
+高取城	0uxe20xx7f	3m	gy
+高取城 二ノ門跡	0uxox0xx2a	57	gy
+高取城及び高取藩	0uym70xv5j	57	gy
+高取城 国見櫓跡	0uxml0xx2o	57	gy
+髙取城址	0uxdj0xx8k	3m	gy
+高取城 御堀跡	0uxot0xx2g	57	gy
+高取城 猿石	0uxp90xx20	57	gy
+高取城跡	0sp6t0mfzr	3m	2b
+高取城跡	0uxds0xx7h	57	gy
+高取城跡	0y7li15chd	57	d8
+史蹟 高取城阯	0uxa20xwuc	3m	gy
+史蹟 高取城阯	0uxz30xwr1	3m	gy
+高取墓苑	0v1gk0qnem	3s	pb
+高取大明神	0vg600wfxb	40	3d
+高取小前	0t3lv0m6tf	3b	13a
+高取小学校	0rxis0mgu4	43	12k
+高取山	0q9yo0liun	45	yc
+高取山	0uclr0s11v	45	qg
+高取山	0uxdd0xx9a	45	gy
+高取山	0vgg20wfgh	45	3d
+高取山	0x0gj159oi	45	zy
+高取山	0x7q215c7o	45	100
+高取山	0xa0c159d8	45	10g
+高取山	0zdl617h88	45	w2
+高取山	13b7m17dxl	45	jy
+高取山	163rg1apq3	45	nr
+高取山	17ozd1aedk	45	nx
+高取山ふれあい公園	0wj060yxaa	3g	xm
+高取山公園	0snpd0m5l1	3g	2a
+高取山公園	0so520m4wx	3g	2a
+高取山山頂	0x9zb159d0	45	10g
+高取山山頂展望台	0xa0a159d2	57	10g
+高取山復興記念碑	0vgfz0wfih	57	3d
+高取山 清水茶屋	0vgar0wfw4	1c	3d
+高取山湧水路	0vf7i0wgge	3g	3d
+高取峠 モニュメント広場	0vp4c0uycn	3g	35
+高取川	0v3l20xt88	46	gq
+高取市民グラウンド	0t3ky0m6xf	3g	13a
+高取幼稚園	0t3ik0m6xx	49	13a
+高取幼稚園	0vzuj10fzd	49	su
+高取整形外科医院	0u45z0pb64	2h	jb
+高取村	0w8jk0u792	4c	mq
+高取橋	0slqb0n1vo	4m	11y
+高取歯科	0xjl2163vs	4n	tz
+ファミリーマート 高取清水谷店	0uyjg0xuxp	2k	gy
+高取焼	0suck0mpik	2g	13f
+高取焼宗家東京店	0xkd4169co	2t	v3
+高取焼永満寺窯	0tft90n2ps	4a	135
+高取焼窯元(亀井味楽)	0t3t60m6pt	57	13a
+高取焼 鬼丸雪山窯	0sv850n7aa	28	12z
+高取焼 鬼丸雪山窯 東京店	0xnp116dsc	28	u7
+高取産婦人科医院	0vdf40wa1k	2h	39
+高取町リベルテホール	0uyuw0xuc8	3h	gy
+高取町リベルテホール	0uz020xueh	3h	gy
+高取町 わくわく市場	0uym40xv4u	4a	gy
+高取町保健センター	0uyok0xv58	3h	gy
+高取町役場	0uyxj0xulm	4c	gy
+高取町役場 リベルテホール	0uz020xufm	3h	gy
+高取町砂防公園	0uy780xwbl	3g	gy
+高取町立たかとり幼稚園	0uyf30xust	49	gy
+高取町立たかむち小学校	0uyf00xuv6	43	gy
+高取町立高取中学校	0uz020xub1	3a	gy
+高取町観光ガイド・エリアガイド	0uykc0xv6b	3d	gy
+高取町観光駐車場	0uyil0xv95	5k	gy
+高取町道路元標	0uyql0xuz9	3m	gy
+高取神明宮	0w05u10fxh	40	su
+高取神社	0vgfm0wfhu	40	3d
+高取稲荷大明神	0xo8h16c3h	40	ul
+高取第一公園	0v0z40qnl8	3g	pb
+高取第三公園	0v0z20qnxg	3g	pb
+高取第四公園	0v0kn0qnw5	3g	pb
+高取簡易郵便局	0rxsb0mgpp	5d	12k
+高取簡易郵便局	0rxtu0mgw3	5d	12k
+高取聖マリア幼稚園	0rxrj0mgu9	49	12k
+日本調剤 高取薬局	0t3xu0m6ti	54	13a
+高取薬局	0t3xs0m6th	54	13a
+高取薬局	13e4b17b66	54	ju
+高取薬局	13htp176mt	54	kg
+高取調剤薬局	0t3yl0m6qe	54	13a
+高取造園土木	0sm8i0mfek	3d	2b
+高取郵便局	0uyvb0xuxe	5d	gy
+高取酒匠離れ	0t3wz0m6sp	1k	13a
+高取鉱山	0zda217hae	45	17m
+アストラムライン 高取駅	0v0wb0qnqp	3b	pb
+高取駅	0v0wk0qnqz	31	pb
+キルンズ高取駐車場	0t3ta0m6m8	5k	13a
+中・高受験塾 啓明館 大学受験 啓明館ゼミ	0ve730w4v1	3r	30
+高口仏壇店	0s9c20m9qz	3d	12i
+髙口自動車販売	0s5c90matz	3d	130
+高口花店	0rx720mear	28	12k
+高口花火製造所	0s4ce0mhri	47	120
+高口鮮魚店	0siz80mj7o	4	124
+高古屋館跡	13tsn19zez	57	hx
+高古 華竹庵 (完全予約制)	0yth2158w2	7	16f
+高句麗	0vqiw1173y	o	sm
+焼肉 高句麗 ひがしほんごうてん	0xx1e16csn	o	cb
+高可 キヲスク店	0uuyx0qqnz	5j	p9
+高可 こうか	0uuw80qqe3	5j	p9
+ウォッシュランド高台	1aqw818ghu	59	4h
+スズキアリーナ高台	0vmm411zfn	59	1cv
+メゾン高台	0xqt516bu1	37	u5
+打上神社横の高台	0vmhu0xk4t	57	f3
+高台	0vpg20x14s	31	2j
+高台	0zlv714veq	57	16r
+高台	1d7c71a6cz	31	4n
+高台	1d9tw1c0bb	31	4u
+高台2号公園	0vz2f0xljw	3g	1s
+高台3号公園	0vyws0xlq8	3g	1s
+高台4号公園	0vyr70xlmg	3g	1s
+高台5号公園	0vz2i0xlp6	3g	1s
+高台6号緑地	0vz4h0xllv	3g	1s
+高台 - Curry & Yakuzen -	0xfx6167wm	m	ue
+とうやこ高台コトヤ食堂	1cksz18mn7	8	71
+高台ストアービル	1d2401a98l	2s	5w
+高台ストアービル	1dcm319toe	2s	6j
+高台の宿三景	10y7d13b24	1s	sw
+高台の宿味楽亭三桝家	0wgiu14wdm	1v	113
+高台ハイツ	0v5y50x44m	37	e9
+高台はり灸整骨院	1dcpi19t12	4f	6j
+高台ふれあい公園	12trw16xs9	3g	kk
+高台一丁目西公園	0vz9c0xld6	3g	1s
+高台之頌碑	0vfuu0x91o	57	eb
+点鬼堂 高台会館	0vpfz0x155	3d	2j
+高台会館	0vfz00x7ak	3h	et
+高台児童遊園地	0vpfp0x18b	3g	2j
+ふじの高台公園	1d7je19mx1	3g	6c
+高台公園	15l5i18hd0	3g	o5
+高台公園	1ddni19uq4	3g	6j
+高台公園	1ddwg1a1v7	31	6d
+高台公園	1dswr1dy0j	3g	3x
+高台公園パークゴルフ場	1dt1w1dy28	3g	3x
+高台公民館	0vkzc11z8f	4b	1cv
+高台公民館	16alh171ex	3h	164
+高台内科クリニック	1d7x81a6y2	2h	4n
+浜松市北消防署 高台出張所	0vky811zu8	4r	1cv
+高台協働センター	0vkzh11z86	4c	1cv
+TOKAI 浜松支店 高台営業所	0vmko12014	3n	1cv
+レストランひらまつ 高台寺	0w5ax0xtpe	1o	19
+清水寺、高台寺	0w5360xskg	40	11
+高台寺	0w5fk0xtp3	40	19
+高台寺	0wttb0wmwe	40	1q
+高台寺	1drqw1916t	40	5i
+高台寺	1f1n61f8ea	40	4q
+鷲峰山 高台寺	0w5dr0xt9p	40	19
+高台寺 おりおり	0w5jr0xtmk	4a	19
+高台寺お茶所	0w5do0xtnd	2c	19
+高台寺 とよ川	0w5eh0xthq	7	19
+高台寺まちか	0w5gf0xtle	1i	19
+高台寺 一念坂 金網つじ	0w5eo0xra0	4a	11
+高台寺 中谷	0w56h0xtan	28	19
+高台寺 京・洛市 ねね	0w5jm0xtkx	2o	19
+高台寺傘亭	0w5da0xts8	57	19
+高台寺公園	0w5d40xtl9	3e	19
+高台寺十牛庵	0w59v0xtq2	7	19
+高台寺和久傳	0w5j50xtkf	7	19
+高台寺土井	0w5a00xtq6	7	19
+高台寺墓地管理事務所	0w5gv0xtnl	3d	19
+高台寺天満宮	0w5ef0xtnk	40	19
+高台寺寺務所	1f1mz1f8ex	40	4q
+高台寺掌美術館	0w5ge0xtks	51	19
+高台寺 春光院	0w5dh0xtks	40	19
+高台寺 極	0w5bm0xthn	x	19
+高台寺 羽柴	0w5h30xtkc	7	19
+高台寺茶寮 Kodaiji Saryo	0w5jk0xtky	5j	19
+高台寺 賑店	0w5dx0xtnp	4a	19
+高台寺 都路里	0w5gm0xtkx	28	19
+高台寺 鐘楼	0w5fp0xtn7	40	19
+高台寺門前マルシェ	0w5ex0xtnb	3i	19
+高台寺 駐車場	0w5er0xtno	5k	19
+高台小学校	1cy0r1ae9k	43	4r
+高台山源空寺	0det30gl0s	40	wx
+高台幼稚園	0vpe111wnd	31	1cv
+高台幼稚園	0vpit11wm1	49	1cv
+曽根田川親水公園 高台広場	0sw480mr1y	3g	13h
+高台接骨院	0vkyw11zm0	4f	1cv
+中部ガスショップ高台桔川	0vl6911zl7	3n	1cv
+旧中山道 高台橋	0y2bi1631c	4m	bi
+高台橋	0y51c166du	4m	bo
+高台橋	0y6vs162wz	4m	bo
+高台橋	0yd0x164p8	4m	cy
+高台橋公園	0vg470x77e	3g	et
+高台橋公園	0vg4h0x779	3g	et
+高台理容院	1f1s11bx6i	50	65
+高台町	1eu7o1fhor	31	72
+高台町4丁目	1d7im1a6im	31	4n
+高台町5丁目	1d7jc1a6q6	31	4n
+高台町6丁目	1d7oq1a6ye	31	4n
+高台病院	0wwej14yqo	4v	zz
+高台病院	1dcto19tu3	2h	6j
+高台神社	1dm5z1c1ln	40	4s
+いなほ高台緑地	1dk0m19hwg	3g	6e
+高台荘 7	12aqs14m24	57	td
+高台西	0vyx80xl87	31	1s
+高台西口	0vyzu0xlce	31	1s
+高台野球場	1dcyz19txq	2s	6j
+高台院	0yput15bt1	40	cu
+高台駐車場	1dd0i19tv9	5k	6j
+高司5丁目公園	0vomt0wxxn	3g	2t
+高司グランド	0voun0wxos	4h	2t
+高司ふれあい公園	0vous0wxqd	3g	2t
+高司ふれ愛公園	0votw0wxr7	2n	2t
+高司上池	0ujnl0txuu	46	1dr
+宝塚市立高司中学校	0vowq0wxan	3a	2t	高司中学校
+高司中学校前	0vox00wx5g	31	2t
+高司丸	0wpmf16ajv	2t	110
+高司二丁目	0vp0n0wxip	31	2t
+高司四丁目	0vp1k0wxq6	31	2t
+高司小学校	0voqg0wxtl	43	2t
+高司接骨院	0vp2a0wxul	4f	2t
+高司神社社務所(本殿内)	11ib617goa	4e	15f
+高司観光農園	0rnmg0n16r	3d	y7
+オーシャン高吉	0urye0qgxt	37	p8
+正一位 高吉大明神(新池のトメ公)	0vjgr0xjfm	40	ea
+高吉橋	0xbpp161rj	4m	10p
+高吉機器製作所	0xacy16auc	3d	10a
+会津三十三観音	11svz16l7j	57	14e	高吉観音
+高吉観音堂	11svx16l7j	4b	14e	高吉観音
+高吉観音堂	11svx16l7j	4b	14e
+吉例山徳勝寺駐車場	11svn16l79	5k	14e	高吉観音駐車場
+高名寺	0yg5b0ycpn	40	11r
+高名彌神社	0xn530y8wy	4e	11s
+高名橋	0yqyj15flq	4m	cu
+高名橋橋詰広場	0wwit15plx	3g	11d
+高名清養病院	0x04a16q4t	4v	9s
+高名秀人光(たかなひでみつ)漆芸工房	11a3k107ly	51	zs
+髙名荘	0xu3r151q7	3z	vl
+高向	0uxqv0xbli	31	fe
+高向保育園	0uxft0xb1a	49	fe
+高向児童公園	0v3a80zsm0	3g	2
+高向公民館	0uy2t0xbx9	3h	fe
+高向公民館	0v3ad0zsir	3h	2
+高向公民館前	0uy2m0xbxo	31	fe
+高向大社	0v3ds0zsc6	40	2
+高向小学校	0uxr70xbke	43	fe
+高向歯科	1df2z19pkg	4n	6a
+高向玄理公顕彰碑	0uxwl0xbz8	57	fe
+高向神社	0uxto0xbs0	40	fe
+高向神社	0yjxh0ywew	40	11l
+高向第1公園	0uyky0xcma	3g	fe
+高向第2公園	0uyig0xcl6	3g	fe
+高向第3公園	0uyiz0xcnu	3g	fe
+高向西公園	0v35n0zsfe	3g	2
+高吾北広域町村事務組合消防本部	0szjd0sf3n	4r	1ej
+高吾北広域町村事務組合立特別養護老人ホームあがわ荘	0t4dn0s7dq	3c	1dw
+高吾北広域町村事務組合立特別養護老人ホーム もみじ荘	0t6m50s88f	3c	1dw
+高吾北広域町村事務組合立特別養護老人ホーム五葉荘 五葉荘	0t07i0sf13	3c	1ej
+高吾北広域町村事務組合高吾北消防署	0szjm0sf2p	4r	1ej
+高吾北広域町村事務組合高吾北消防署仁淀川分署	0t3fr0s814	4r	1dw
+高吾北消防署仁淀川分署	0t3f60s7zz	4r	1dw
+高吾苑	0szcd0sf6w	3d	1ej
+高呂塚公園	0xadb175jm	3g	9m
+高周	141xo19g28	3y	hv
+高周工務店	13lgc19kzz	3d	hx
+三菱電機 高周波光デバイス製作所	0vpt30x06y	47	2j
+高周波前	0x8zd15wf0	31	10u
+高周波応用	0vnx811wsn	47	1cv
+高周波文化ホール	0zyp910m0j	3h	iw
+高周波文化ホール・新湊中央文化会館	0zyp410lyy	3i	iw
+高周波熱錬	0vi8y0wzd0	47	2v
+高周波熱錬	0vvpk0wj54	47	2f
+高周波熱錬	0xhih16ab0	3d	u8
+高周波熱錬 寒川工場	0wxbl15jeb	4b	104
+高周波熱錬 尼崎工場	0vi960wzd2	47	2v
+高周波熱錬 湘南事業所	0wxxw15ide	47	10e
+高周波鋳造 本社工場	17zxx1a2ye	47	1bh
+高味園	0txil0ngrg	5i	j9
+高味建具店	0vl3b0xwki	4a	1m
+高味苑	0uo6110437	12	e
+とんかつ高和	0w26p10u1a	b	rr
+ホワイトファミール高和	1371118pmi	37	h7
+メゾン高和	0wfe510et6	37	rc
+高和	0vj5a0w0ic	5i	3c
+高和	0vliw0w6ft	31	3c
+高和	0xmpg16eec	55	u0
+高和ビル	0xprt1694s	4b	vi
+高和会元住吉クリニック	0xcvp164jd	2h	107
+高和会成瀬皮フ科診療所	0xapr15qln	2h	v6
+高和保育園	0xsfr16g9x	49	vj
+高和商事	0u2xl0phm7	4a	j8
+高和工務店	0x34x15p3v	4a	102
+高和工業	0waqv10abo	59	rj
+高和橋	0vlgc0w6ef	31	3c
+髙和皮フ科	0vqnx119ek	2h	sm
+髙和精機製作所	1347018ueh	3d	h6
+高和製作所	0zks312ulz	47	1at
+高品	0wvpa0vtsx	50	31
+高品オリーブの丘公園	0xhiu175qc	3g	9b
+高品クリニック	0xllx15kyl	2h	up
+ライフケア高品会堂	0xhak175d5	2u	9b
+高品公園	0xh7p175km	3g	9b
+高品内科婦人科医院	0xh8c175ew	2h	9b
+高品北公園	0xhz4176cp	3g	9b
+高品北第2公園	0xhyj176af	3g	9b
+高品北第3公園	0xhwy1766n	3g	9b
+高品北第4公園	0xhzz1764u	3g	9b
+高品台公園	0xivx176nr	3g	9b
+高品坂下 バス停	0xhcp175m0	31	9b
+高品宮ノ腰公園	0xhns175ql	3g	9b
+高品本郷公園	0xhll175kx	3g	9b
+高品歯科医院	0xllv15kyp	4n	up
+高品第2公園	0xh7q175ev	3g	9b
+高品第3公園	0xhig175t4	3g	9b
+高品第二公園	0xhg017582	31	96
+高品西の台公園	0xhbz175g7	3g	9b
+高品西第1公園	0xhl8175gm	3g	9b
+高品西第2公園	0xhfo1757p	3g	96
+高品西第3公園	0xhae1751d	2n	96
+ベティーブルーインターナショナル 高品質BMW&メルセデス・ベンツ専門店	0wy161606j	59	10s
+Mabroc 高品質のスリランカ紅茶	0y0gx15nx6	1b	cx
+高品質珈琲と名曲私の隠れ家	0xmkr169tc	1b	um
+高品質輸入車専門店 オートチェック	0x2y915h8x	59	100
+高商	0x10h15xha	4a	10q
+高商	0xhn215za3	28	v4
+高商	0xpfg164hn	5i	u1
+高商	0yn4q16mz1	4a	17f
+高商新宿二丁目スタジオ	0xmoy168ml	3y	um
+高啓水産	0vskx0vix1	5i	2r
+カーサ高善	0v26p0x9u6	37	e5
+雑貨たばこ 高善	13qj619ag8	2w	hu
+高善	0vk6q0wt5y	5i	3i
+高善	0xlub16en9	5i	u0
+高善	14b3f189ai	2w	hf
+高善	15dww18394	3n	15z
+カーサ高善B	0v27d0x9u9	37	e5
+カーサ高善C	0v27e0x9t9	37	e5
+カーサ高善D	0v2830x9tj	37	e5
+カーサ高善E	0v28d0x9t4	37	e5
+高善商会	1dcg119qzw	4a	6a
+高善商店	12m9917v4y	5i	hw
+高善商店	154g419dkj	5i	nq
+浄土真宗本願寺派 高善寺	0p7o90n1nx	40	1gc
+高善寺(浄土真宗本願寺 瀧谷山 高善寺 )	0y4je0yvci	40	11u
+高善森	0szky0u7o2	45	1en
+高喜商店	0xcph164hy	5i	107
+RSS高喜屋	10gu814cn0	59	t3
+高喜屋	0xgl516b6m	7	u8
+高喜工務店	12m5t178xc	3d	km
+高喜書房	1358p18pyg	4k	h7
+高喜自動車	0w09o10ji2	59	ro
+高喜自動車整備工場	1369d18qxf	59	h7
+高嘉旅館	0tos10mgws	1s	12o
+高囲	1ddxb19we9	1k	6h
+高国寺	0yds612ubz	4e	1an
+高国寺	11ryb17y1s	40	143
+高国寺	12edt1745q	40	ke
+高園寺	0xnlc164ff	2c	ur
+高園寺	0z9s015j6x	40	16u
+髙園寺	0zfa412stl	40	19d
+高園茶屋	0syvl0ttfy	1c	1e9
+高土の峰	0tafa0rha2	45	qf
+高土内	0xkwu1846n	31	95
+高土山	0w48d11twm	45	ry
+高土山	10kyp1673r	45	149
+高土山	1139d178mt	45	15i
+高土幾山	0xbyx11nu2	45	li
+高土戸	0xy6y156nq	31	vl
+高土手公園	0xwxz16bn0	3g	cb
+いわしや高土町薬局	10pab134dl	54	sw
+高土町郵便局	10pbe134na	5d	sw
+ヨシダ高圧	0x9yy166k6	4a	10z
+高圧ガス保安協会	0xko316bg1	3w	v3
+高圧ガス保安協会ISO審査センター	0xkdx16bff	3w	v3
+高圧ガス保安協会中国支部	0uufk0qp3i	3d	p7
+高圧ガス保安協会中部支部	0wi6n107wk	3d	r5
+高圧ガス保安協会九州支部	0t4qn0mbl8	3d	138
+高圧ガス保安協会四国支部	0uqjn0u407	3w	1dt
+高圧ガス保安協会液化石油ガス研究所	0xdvo15mpi	3d	v6
+高圧ガス保安協会 近畿支部	0vi1k0x8qu	4c	ee
+高圧ガス工業	12tjn18ein	47	ho
+高圧ガス工業大宮工場	0y725161vr	3d	bg
+高圧ガス工業 浜松営業所	0vgyg11zi2	47	1cv
+高圧ガス工業 羽田営業所	0xcac16bov	3d	ue
+高圧ガス工業貯蔵庫	0vore0vtf1	4b	2l
+高圧ガス第1種貯蔵所	0xd5g16bt7	47	ue
+高圧ガス製造施設	0xhwf173ad	4b	97
+會澤 高圧コンクリート 静内工場	1bwl81byiu	47	5z
+高圧変電所	0yu8x14hfa	57	16o
+高圧実験室	169m719ao9	3t	o0
+高圧実験施設	11cec148w7	3t	tr
+高圧技研	128m414h0l	4b	td
+シンコー高圧洗浄	0x1fe15v08	3n	10l
+高圧洗浄セイビ	10d2t16yvp	4a	w5
+高圧滅菌棟	0ycbz174na	3d	17b
+東京電力 高圧線(駒沢線) 61号鉄塔	0xjz21656b	3m	tz
+DS高圧酸素カプセル	0y1ib12jtg	4a	19g
+高圧電気設備	0ve8j0x9l0	4b	eh
+1200高地	0wkqk11od1	45	sq
+アジアの高地エリア	0whf510dvm	3j	r9
+85高地カクタスリッジ	0dfn70glh2	3m	wx
+高地グラウンド	0rz1q0ktip	3b	18x
+高地トレーニング Dope	0w4qj13ha7	2p	1db
+高地トレーニングdope横浜店	0x3de163wi	2p	10i
+高地トレーニングジムHaya-Ashi	0w18j0y3m8	2p	xh
+Boulder -高地トレーニングスタジオ-	0xflw16167	2p	10c
+高地トレーニングスタジオ 30peak	0vh360x83m	2p	eb
+高地トレーニングスタジオTrigger	0wprc0ytx6	2p	xj
+高地トレーニング スタジオ グリーンテラス	0x5mg1625r	2p	10t
+高地トレーニングスタジオ サクラス	185az17wh9	2p	1br
+高地の池(上)	0t11m0p3oe	46	dj
+高地の池(下)	0t1080p40p	46	dj
+高地公園	0se3o0p3iv	3g	dk
+高地公園	0u5v90rtag	3g	qg
+高地内科	0xp5916ycb	2h	a6
+高地場山	18l5f18uxt	45	1c5
+高地屋	0xur716bs2	7	cb
+高地山	0suy20mffh	45	13t
+高地山	17lgs18e5g	45	15x
+高地山	188k017pxf	45	1br
+高地山	18r7718u7h	45	1bp
+高地歯科クリニック	0xw1e16a9m	4n	cb
+高地歯科医院	0xnkn16hr3	4n	v0
+高地眼科医院	0xpzu16m7m	4x	uz
+旧東山371高地 高射砲 砲台跡	0vjkl0wl1x	57	36
+SBS高坂	0yahq15kkx	59	co
+SBS高坂	0yaqg15kbx	59	co
+アイクリニック高坂	0yauw15kvs	2h	co
+アルムクイーン高坂	0yaty15kmv	37	co
+エム・コート高坂	0yaz515kai	37	co
+カーサ高坂	0yacg15k9e	37	co
+クレイノ高坂	0wv5p16nja	37	9e
+グランシェフ高坂	0tho50r8ko	1o	qh
+ココファン高坂	0yaez15kxz	3c	co
+サニーハウス高坂	0yb0q15kdj	37	co
+シティパレス高坂	0yavr15kfe	37	co
+ナマステ高坂	0yav115koo	5j	co
+ビューハイツ高坂	0yb0m15kft	37	co
+ヘルシースリム高坂	0yala15kof	50	co
+メゾン高坂	0yajo15j8t	37	co
+ロイヤルプラザ高坂	0yaqa15kon	3n	co
+味のかまぼこ高坂	1diho19nka	5i	6i
+足整体 高坂	0yaqw15kah	4f	co
+高坂	0wns51694i	31	110
+高坂	0wv2m16nnj	31	9e
+高坂	0zujs1304t	31	1b1
+高坂	169b91752q	55	164
+高坂	17cs417npf	55	15t
+拂田稲荷神社/高坂13号墳	0yall15ktc	4e	co
+レモンハウス高坂2号	0yb0c15kb7	37	co
+レモンハウス高坂5号	0yaq515kfp	37	co
+レモンハウス高坂9号	0yagp15krs	37	co
+高坂BS	0v0i80rw1e	3b	ow
+高坂BS	0v0j30rvw5	31	ow
+サンヒルズ高坂II	0yae815koe	37	co
+サンヒルズ高坂III	0yaej15kog	4b	co
+高坂PA (上り)	0v0hc0rvuo	32	ow
+高坂PA(上り) IC	0v0330rvhp	2b	ow
+高坂PA (下り)	0v0ic0rw01	32	ow
+高坂PA(下り) IC	0v0pt0rwbr	2b	ow
+高坂SA	0y9i415joq	2m	co
+高坂SA2号橋	0y9n315jmq	4m	co
+高坂SA (上り) IC	0y9qg15joq	2b	co
+高坂SA上り おみやげコーナー	0y9fd15jqi	4a	co
+高坂Sa(上り)ショッピングコーナー	0y9g115jr0	4a	co
+高坂SA上りフードトラック	0y9fz15jqc	1p	co
+高坂SA (下り) IC	0y99p15jfw	2b	co
+高坂SA (下り) ドッグラン	0y9jq15jmw	3g	co
+ウォークインゲート高坂SA駐車場	0y9eo15jr0	5k	co
+高坂アパートI	18mrq18hxv	37	1c5
+高坂アーバンハイツ	0yauz15kjv	37	co
+高坂カントリークラブ	0yb7315jem	2s	co
+高坂カントリークラブ岩殿コース	0yb6o15iqu	2l	co
+高坂カントリークラブ米山コース	0ybb115jf3	2l	co
+高坂クリニック	10jav18od5	3l	13y
+高坂こども園	0wdlf10emf	49	rc
+高坂ゴム店	0z56514v6v	47	16g
+高坂サイクル	0yak715lgw	59	co
+もしもしモンキー 高坂サカス店	0yarl15kf3	3y	co
+高坂SA	0y9i415joq	2m	co	高坂サービスエリア
+高坂サービスエリア 上り レストラン	0y9gq15jqq	1o	co
+高坂サービスエリア 下り線	0y9g315jfa	5k	co
+高坂センター	0wdvt10eso	37	rc
+高坂たたみ店	0y9a116byg	4a	ck
+高坂ダム	14nly177ts	46	kd
+高坂デンキ 国領店	0xjh915x3s	3y	vh
+高坂デンタルオフィス	0xnpn15xba	4n	uy
+高坂どうぶつ病院	0yaiy15kwl	3k	co
+高坂ニュータウン入口	0yabd15jnd	31	co
+高坂(のみバス)	0z8by0z9he	31	zr
+高坂の公園	0z8k80z9cz	3g	zr
+高坂の大カツラ	14n7b177ts	57	kd
+高坂整骨院 高坂はり灸院	14j8416iq7	4f	ki
+高坂パーキング	0wv7216ngd	5k	9e
+高坂パーキングエリア上り線	0v0ic0rvu8	3g	ow
+高坂ひまわり保育園	0yaqo15kx8	49	co
+セントラル錦ビル	0wim1108hw	4b	r5	高坂ビル
+高坂ビル	0wia910a16	37	r9
+高坂ビル	0ximo167fg	4b	v7
+高坂ビル	0xl2s16cnl	4b	u0
+高坂ビル	0xnrf16e77	3n	u7
+高坂ビル	11edq14edb	3n	tr
+髙坂ビル	0vh9i0x7ny	4b	et
+高坂プラスチック	0yaf615kqc	4a	co
+高坂マスターズゴルフ練習場	0ybs315ist	2l	co
+高坂ミシン工業	0yzw515523	28	16f
+高坂一里塚	11bjf16yto	3m	15f
+高坂上	0zubn1304e	31	1b1
+高坂下	0zur91307r	31	1b1
+高坂丘陵ショッピングプラザ	0ya3c15jko	3n	co
+高坂丘陵地区センター第2駐車場	0ya4i15jj0	5k	co
+東松山市 高坂丘陵市民活動センター	0ya5215jkv	3h	co
+高坂丘陵市民活動センター	0ya4y15jku	3w	co
+高坂丘陵配水場	0y9sj15j9v	47	co
+高坂丘隣2号公園	0y9ml15jvs	3g	co
+高坂中国漢方・マッサージ	0veaf0tsfj	50	mv
+高坂中央公園	0wdtz10eoh	3g	rc
+埼玉県企業局 高坂中継ポンプ所	0yagk15jwp	47	co
+NTT 高坂交換局	0yat215kke	3n	co
+高坂保育所	0uxv50rv3d	49	ow
+高坂保育所	10jj718p6d	49	13y
+高坂保育所前	0uxry0rv4q	31	ow
+高坂停車區	0v0hy0rvx8	3g	ow
+高坂公園	0wdl510ewi	3g	rc
+高坂公園	0z8iq0z9as	3g	zr
+高坂公園前(のみバス)	0z8eo0z97z	31	zr
+高坂公民館	0z8f60z981	4c	zr
+高坂公民館	14m0f178qm	3h	kd
+高坂公民館前	0uxnn0ruzc	31	ow
+東和銀行 高坂出張所	0ya4115jlo	5g	co
+高坂団地簡易郵便局	10jcn18ot2	5d	13y
+高坂墓園	0vxfc105s7	3s	rt
+いわき市立高坂小学校	10iwg18pci	43	13y	高坂小学校
+高坂小学校	0uxur0rv2h	43	ow
+高坂小学校	0wdpx10enu	43	rc
+高坂履物店	0xefy162q6	55	107
+高坂工房	0xnrf16e77	4a	u7
+高坂市民活動センター	0ya0215l5u	3w	co
+高坂幼稚園	0wdly10ekg	49	rc
+高坂幼稚園	0yap315kye	49	co
+高坂幼稚園	10j3y18p00	49	13y
+高坂幼稚園(休園中)	0uxuu0rv27	49	ow
+ENEOS 高坂店(ENEOSモビリニア)	0yavm15lho	2e	co
+高坂整骨院	0vne30x9ub	4f	e0
+高坂新都市ビル	0yatp15kli	3n	co
+高坂昌澄の墓	0vyf611ju2	3m	ry
+高坂書店	0vfmf0xaab	4k	eh
+高坂書店八尾萱振店	0vdi90xg0u	4k	dy
+高坂板金店	1ecto1ayhc	4a	7o
+高坂果樹農園	1d8dg19n08	5i	6c
+高坂橋	0y9fj15l53	4m	c4
+高坂池	0vw8e0wixf	46	2f
+高坂生菓子店	0zf1v0zngl	5i	zu
+高坂町	0wdlc10eo7	31	rc
+高坂町歯科クリニック	10j8a18pp8	4n	13y
+高坂白鬚神社	0z8hh0z9go	40	zr
+高坂皮膚科	0xkgu15ugn	2h	vh
+高坂眼科	0yoqg16suq	4x	17d
+高坂眼科医院	0yoqc16suq	4x	17d
+高坂神社	0yapi15lbu	40	co
+高坂神社 鳥居	0yaor15lc4	4e	co
+高坂福祉会 扶桑苑	0wy8q109eq	3c	sa
+高坂福祉会 高坂苑	0wdqh10es5	3c	rc
+高坂第2駐車場	0yamo15kv0	5k	co
+高坂米店	0xnyl16ebf	5i	u7
+高坂繊維	0z38615jgt	55	w3
+高坂耳鼻咽喉科医院	0yaua15k4i	2h	co
+高坂自動車	0w96a0xrmc	59	14
+高坂自然休養村	0uznb0rwql	25	ow
+高坂自転車店	17d6d17odx	52	15t
+高坂苑	0wdqo10esn	3c	rc
+高坂荘	0we1h10esw	31	rc
+高坂薫税理士事務所	0wndz10a32	3d	s0
+高坂衣料品店	0xk1f12dl5	55	1az
+キタノイチバ 高坂西口駅前店	0yasy15kox	1j	co
+高坂賃貸センター	0yaqn15kfk	3d	co
+高坂郵便局	0uy390rve9	5d	ow
+高坂郵便局	0yaut15kzx	5d	co
+高坂郵便局前	0yavk15l1s	31	co
+高坂郵便局前 バス停	0yavm15l1g	31	co
+高坂霊園	0wvei16ndx	3s	9e
+高坂青果店	1aojp18jy2	5i	4h
+高坂青果店	1eckd1ayfx	5i	7o
+高坂館跡	0yb4b15l02	3m	co
+高坂駅	0yasg15koc	31	co
+高坂駅入口	0yaub15kv8	3b	co
+クレアメゾン高坂駅前	0yasl15knb	37	co
+酒のやまや 高坂駅前店	0yarx15kfb	5i	co
+高坂駅前店	0yaqi15kp1	1p	co
+高坂駅前第3	0yat815knq	5k	co
+高坂駅東口	0yatj15krp	31	co
+セブンイレブン高坂駅東口店	0yaql15krb	28	co
+高坂駅東口駐車場	0yau115kqg	5k	co
+高坂駅西口	0yas915kpk	31	co
+高坂駅西口有料駐輪場 (ちゃりん庫オアシス)	0yaqi15knr	5l	co
+高坂高区配水場	0yahl15igl	47	co
+高坊公園	0tp960nck0	3g	128
+高坊 旧跡	0vgb00xxhj	40	gb
+高坊歩道橋	0tp2b0ncgz	4m	128
+高坊西公園	0tpa40ncf5	3g	128
+高坊西年長者いこいの家	0tp9a0ncfl	3c	128
+高坐招魂社	0vi0f0x8yu	40	ee
+高坪	0x3ka15fwy	31	100
+高坪入口	0x36y15ge9	31	100
+高坪公園	0wnaq108yr	3g	r8
+高坪公園	0x3jy15fry	3g	100
+高坪公民館	0x3k215fw2	3h	100
+高坪山	0u85e0wmoy	45	b5
+高坪山	0voaq0vkol	45	2r
+高坪山	12o2315ie4	45	tp
+高坪橋親水広場	0x3tx15fpw	3g	100
+高垣医院	0u5lb0wirf	2h	b3
+髙垣医院	0vkgl0xc3a	2h	f1
+高垣商店	0tigh0wu3n	5f	an
+高垣土木	0v0pu0sjli	47	po
+高垣工務店	0tesk0wz75	3d	b7
+高垣建具店	0xq8u16d7b	4a	u5
+高垣木材工芸	0wi090xi0x	4a	16
+高垣歯科	0vicc0x7q1	4n	ee
+高垣歯科	0ygye0yr1v	4n	11r
+高垣歯科医院	0wtmi15tvr	4n	11f
+高垣瓦工業所	0v4bl0s74b	3d	p6
+高垣町公園	0vum90xirq	3g	fv
+髙垣皮膚科クリニック	0wwf10r7v3	2h	od
+高垣硝子店	0xkoe15jyq	4a	up
+高垣米穀店	0v70o0xl3c	4a	gx
+札幌南区/高垣美加ピアノ教室	1da7k19rqh	41	6c
+高垣自動車	0v0r40sq7g	59	po
+高垣自転車店	0xbyj0uzgf	52	2z
+高垣製パン	0uz8r0s8qa	1a	p6
+高垣製作所	0xq2w16hc7	4a	ub
+高垣遵税理士事務所	0wsnx1007c	2y	r0
+高垣酒造場	0u6ak0wr0c	1m	b2
+GiGO 高城	0sdqg0oxy5	2j	dk
+auショップ高城	0sdum0oyrk	3y	dk
+イオンバイク高城	0sdpx0oz3v	2u	dk
+シェアオフィス102in高城	0se330oz83	3d	dk
+セガワールド高城	0sdqs0oxxr	2j	dk
+タウンショップ高城	0sdtv0oz5s	4b	dk
+ハイシティ高城	0sdvc0oz1h	37	dk
+ファガスの森 高城	0tsvt0ui75	3z	q6
+ボートピア高城	0pk6p0o039	2j	i7
+ロゼ高城	0sduv0oz4u	37	dk
+高城	0ozid0mhvj	31	1gd
+高城	0p9my0nwgw	31	im
+高城	0u4r70rm57	31	qg
+高城	0vkqd121pn	1k	1cv
+ジュネス高城A	0sdf30oz8r	37	dk
+ジュネス高城B	0sdfg0oz8w	37	dk
+ジュネス高城C	0sdfr0oz90	37	dk
+高城イオンチャンスセンター	0sdp80oz53	2j	dk
+高城ガラス店	0xol315x56	4a	uy
+高城クリーニング	0wt410y9qy	2i	xy
+高城こうのクリニック	0sdqz0oyu7	3l	dk
+高城こども園	18308183kb	49	1bq
+高城ゴルフセンター	0olgd0n02d	2l	1fo
+高城ストアー	12id818jvl	2u	i1
+高城タイヨーチャンスセンター	0paxa0nug4	2j	im
+高城デンキ	0vg080yjke	3y	5
+高城の湯 山桜桃(ゆすら)	0pjf10lzf7	1s	1gb
+高城はりきゅう整骨院	0wh3p14ib8	4f	1d7
+高城ふれあいセンター	0pcc00nvj9	4c	im
+高城まんじゅう	0xhzu14yl6	1g	kp
+高城みよ子のミラクルリフティング	0xl16169bk	50	v3
+高城むつみ公園	0sdgs0oz6f	3g	dk
+高城やまだ歯科	0sdqt0ozjv	4n	dk
+ハッピーライフ高城介護老人保健施設	0pan10nuhd	3c	im
+高城保育園	0penl0m23p	49	1g7
+松島町立 高城保育所	13eog1966l	49	hq
+高城児童会館	0vmwp0xa8c	3h	e0
+高城児童公園	13eia195z6	3g	hq
+高城児童館	0q2r40olce	3h	if
+高城公会堂	13efl195qj	3h	hq
+高城公園	0rj3o0ljih	3g	18y
+高城公園	0sdf90oywt	3g	dk
+高城公民館	0x2e80tgy8	3h	1es
+高城利江整形外科	13rp319458	2h	hy
+高城南	13e8k195px	31	hq
+高城原児童遊園	0p9l00nw6a	3c	im
+サクラハイツ高城台	0sddw0oz80	37	dk
+高城台中央	0rdx50lbk9	31	190
+高城台北公園	0sdf50ozbw	3g	dk
+高城台南	0rdre0lbhc	31	190
+高城台西	0rdv50lb7c	31	190
+高城商店	0xcl21542q	5i	116
+髙城商店	1dg7819s4m	5f	6f
+高城団地公民館	0sdco0oz50	3h	dk
+高城城趾	11mem14yss	45	sv
+高城城跡	0q2vx0olcu	57	if
+高城塗装工業 作業場	0vrxp0xhhf	3d	fv
+昭島台幼稚園・高城学園	0xnqh15if9	49	uq
+高城寺	0y36g15y64	40	bn
+高城寺	0y3ch15xtd	40	bn
+高城屋敷門	0wb7a0wm3w	57	2i
+Takajoyama - 高城山	0re8q0msat	45	yt
+高城山	0rg870nlyb	45	y6
+高城山	0trvu0uiqo	45	q6
+高城山	0uicx0xvj0	45	g9
+高城山	0ur0q0x03h	45	fg
+高城山	0ur9t0y15r	45	g5
+高城山	0uwv20qyfg	45	pc
+高城山	0v39k0yc3j	45	gc
+高城山	0vo590pohp	45	om
+高城山	0vz590tqs2	45	mv
+高城山	0wa6a0wp51	45	2i
+高城山	0x1hm0tgm3	45	1es
+高城山	149t419nz6	45	hv
+高城山	14a6119tnk	45	hv
+高城山	15sc31727s	45	162
+高城山	17389173nm	45	15m
+高城山休憩所	0urak0y15g	57	g5
+高城山保育園	0xmvs15rw3	49	ui
+高城山子安観音	0sdhf0oyzm	40	dk
+高城山展望台	0ur7v0y161	31	g5
+高城山展望台	0usec0xzyc	45	g5
+高城山山頂	0urag0y15r	45	g5
+高城山山頂公園	0wtx90woic	3g	1q
+高城川 やすらぎの水辺	13h541958p	46	hq
+高城川 やすらぎの水辺	13ik5195d3	46	hf
+東北本線 高城川橋梁	13g9n195gf	4m	hq
+高城川橋梁	13e4i195np	4m	hq
+高城幼稚園	0pafk0nv1n	49	im
+高城店	0sdso0oyqa	1p	dk
+十兵衛うどん 高城店匠の茶屋	0pawr0nufm	1	im
+十兵衛うどん高城店匠の茶屋	0pafi0nu88	1	im
+ケイスパ高城店 (小野自動車)	0sdvu0oz7t	59	dk
+高城庵	0oe1k0me4x	7	1fj
+高城建材店	12onb18git	36	hg
+高城循環器科内科医院	0tfg80niuu	2h	13p
+高城橋	0rj7i0ljo8	4m	18y
+スマイル髙城歯科	0sdiv0m4o6	4n	1w
+高城歯科クリニック	0rf4h0m7we	4n	18p
+高城歯科医院	13iuw19krb	4n	hx
+高城治工具	0vfha0xcaw	4b	f9
+高城洋裁研究所	0xlqf160yq	4c	ur
+高城煙火店	0xz4r16x5f	4a	9w
+高城理容店	0xi3r15f84	50	u3
+高城町	13eh2195q3	31	hq
+高城町ふれあいセンター	0pcc50nvjn	4b	im
+高城町入口	13epr195rw	31	hq
+高城町在宅介護支援センター	0pan70nuhp	3c	im
+高城町 (薩摩川内市)	0pebi0m1xf	57	1g7
+高城町郵便局	0paiw0nuwd	5d	im
+高城町養護老人ホーム友愛園	0pcqt0nvjz	3c	im
+高城町駅	13eez1960n	4b	hq
+伊藤商店 高城町駅前店	13ef1195z1	2u	hq
+高城病院	0rhio0m62r	4v	18p
+高城神社	0rj2z0ljd6	40	18y
+高城神社	0san60qwrs	40	qn
+高城神社	0v4cn0zwnk	40	2
+高城神社	0ylsk15jx0	40	cw
+高城神社 一の鳥居	0rj2q0ljen	4e	18y
+高城神社 三の鳥居	0ylre15jwl	57	cw
+ファミリーマート 高城穂満坊店	0paii0nucw	2k	im
+都城市役所 高城総合支所	0paip0nutg	4c	im
+高城総合支所	0paia0nuts	57	im
+高城興業	0x6nu15teq	3d	10m
+高城茶屋	0uwk70xjn2	4a	dz
+高城菓子店	0xhzu14ykw	7	kp
+高城観音吉祥院	0sdhf0oyyu	40	dk
+高城観音池公園	0pc2z0nv7o	3g	im
+高城記念館	0ylsp15jw8	40	cw
+高城跡	0q2ux0olec	3m	if
+高城運動公園	0pbgt0nut3	3g	im
+高城郵便局	0peao0m1wi	5d	1g7
+高城郵便局	0pefq0m1xg	5d	1g7
+高城郵便局	0to1a0wwbk	5d	b7
+高城郵便局	0x25q0thr8	5d	1es
+高城郵便局	108q917qnr	5d	158
+高城郷土資料館	0palr0nv4r	51	im
+高城金属製作所	0vevg0xbjk	4b	er
+高城電子工業	0sdsk0ozci	4a	dk
+高城食品	0wqmy165q5	5i	110
+高城養護老人ホーム友愛園	0pcr10nvjz	3c	im
+高城館	0uvtq0qyky	3t	pc
+高城館前	0wtk90wo5n	31	1q
+セブンイレブン 高城香禅寺店	0pdt60nuqb	2k	im
+高城駅前	0sdu60oz9j	31	dk
+高城駅駐輪場	0sdtx0ozbt	2n	dk
+高城高速バス停	0p9o10nwg0	31	im
+ヤマザキショップ高堀	0zkvw10biq	2k	iu
+高堀入口	0xuf017ueu	31	9g
+高堀営農会館	0zkqo10bk0	3h	iu
+高堀団地	0xui117tew	31	9p
+高堀小学校跡	0zkqx10bic	3m	iu
+高堀工務店	0xt1516o22	4a	9v
+サーパス高堂	1339517ja7	4b	k1
+高堂保育所	0z8aa0zbkh	49	zi
+高堂商店	11dik10zqa	2u	zm
+高堂商店	16ymw171j6	4a	15m
+高堂山	17pss19alk	45	1by
+高堂建設 大樹事務所	1c6mt1dvku	3d	57
+高堂書店	15k8916yph	4k	162
+高堂 蕎麦工房 森藏	1334k17jho	5i	k1
+高場クリニック	0vna10rs2f	2h	ox
+セブンイレブンひたちなか高場下ノ前店	0z7b5180h6	4a	17c
+メガネハットひたちなか高場十字路	0z70k180ty	4y	17c
+高場南	0zw2010oie	31	iw
+高場南下	0z76z180d5	31	17c
+高場口	0zwkn10osb	31	iw
+高場大橋	0zwkw10oka	4m	iw
+高場山	10ybc14d1g	45	t5
+高場接骨院	0zyt110mei	4f	iw
+高場森	16rst18706	45	15q
+高場池	0pjzt0oel8	46	i7
+高場池	0yq2n17rtu	46	17r
+高場池	0yq7n17s1v	46	17r
+高場池緑地広場	0yq4o17rx8	3g	17r
+高場簡易郵便局	0zwgg10oqt	5d	iw
+高場陸橋	0z739180ll	4m	17c
+高塒山	145ss19r9m	45	hv
+高塔児童館	0tsm60n5n0	3h	12b
+高塔山公園	0tsre0n54z	3g	12b
+高塔山墓苑	0tsk60n4l2	4e	12b
+高塔山展望台	0tss10n591	57	12b
+高塔山音楽堂	0tsu00n55k	3i	12b
+高塔霊園	0tscc0n4ns	4c	12b
+さわやか高塚	0vhfc11vwf	z	1cv
+ウォッシュアイランド高塚	0xs8916qiz	4p	9v
+グリーンハイツ高塚	0vhu40xsrd	37	gb
+炉ばた高塚	0tq1p0nbmc	1j	128
+肉の高塚	0zmto12x4e	5i	1at
+高塚	0roon0nrll	45	za
+高塚	0vhbc11w6z	31	1cv
+高塚	0ws3y14h2t	45	1co
+高塚	0xsal16qow	31	9v
+エネオス 高塚SS	0xsdx16q3j	2e	9v
+高塚かしの木遊園	0vop00x94g	3g	e0
+高塚かまぼこ店	0x8c80tbqq	5i	1f5
+高塚クリニック	0umax0u09r	2h	1dt
+高塚クリニック整形外科・耳鼻咽喉科	0umb20u09q	2h	1dt
+高塚ゴルフセンター	0vkat0w6ay	2l	3c
+高塚テニスコート	0v6ee0xp3b	2s	gx
+高塚ふれあい会館	0yrma0ysj8	3h	11h
+高塚ポケットパーク	0vhok11wcg	3g	1cv
+高塚モータース	0vh7z11vzs	59	1cv
+高塚わかば幼稚園	0xre216qqr	49	9v
+高塚不動尊参籠所	0w0ce16qul	40	9c
+高塚不動産	0xr7016g3r	3d	vj
+アーバン高塚 不動産事業部	0pjio0ofg5	3d	i7
+高塚中継ポンプ場	0u2n40pfsp	4b	j8
+セイコーインスツル高塚事業所	0xrk016q1w	3d	9v
+高塚会館	0vhfk11w72	3h	1cv
+高塚保育園	0vfnl11amp	49	sp
+高塚入口	0xr2q16qo4	31	9v
+高塚八幡神社	0xryj16q5t	40	9v
+深井中町高塚公園	0v5o70x7iu	3g	e3	高塚公園
+高塚公園	0vcdb0xy4v	3g	ga
+高塚公園	0vkbo0w6rw	3g	3c
+高塚公園	0vljd0wtzr	3g	3j
+高塚公園	11mpv16qxl	3g	147
+高塚公園前	0vk7l0w6xe	31	3c
+高塚公民館	0qym90mxwy	3h	ye
+高塚北児童遊園	0vhld11w55	3g	1cv
+高塚北子供運動場	0vhmi11we8	3g	1cv
+高塚北集会所	0vhlf11vsi	3h	1cv
+高塚医院	125gk14zl5	3l	tc
+高塚南子供運動場	0vh9211wid	3g	1cv
+高塚南第1児童遊園	0vhfr11w9a	3g	1cv
+高塚南第2児童遊園	0vhg411wgs	3g	1cv
+高塚南緑地	0xpyj15y1i	3g	vc
+高塚南遊園	0vojq0x8uf	3g	e0
+高塚古墳	0wpid104b6	40	r2
+高塚古墳	0z7nx14pmk	3m	16v
+高塚台1丁目	0vl430w74z	31	3c
+高塚台2丁目	0vkvh0w6y3	31	3c
+高塚台4丁目	0vkhq0w7pt	31	3c
+高塚台5丁目	0vkes0w6gi	31	3c
+高塚台公園	0v8xq0xpfz	3g	gr
+高塚台第1公園	0v93f0xpae	3g	gr
+高塚台第1緑地	0v9ca0xpug	3g	gr
+高塚台第2公園	0v96g0xphf	3g	gr
+高塚台第2緑地	0v9f70xpqw	3g	gr
+高塚台第3緑地	0v95j0xplx	3g	gr
+高塚台緑地	0vkcd0w7l0	3g	3c
+高塚商事	1dide19squ	4a	6f
+高塚商会	0vfz512ojd	59	1cp
+高塚商店	0vhx011z6t	5i	1cv
+高塚商店 森田店	0vhwz11z6q	5f	1cv
+高塚団地	0xrm516qm0	31	9v
+高塚団地管理事務所	0xrp716qml	3d	9v
+高塚団地診療所	0xrpm16qmf	2h	9v
+高塚団地集会所	0xrp516qmq	3h	9v
+高塚地区公園	0v6b90xp5i	3g	gx
+高塚地区公園(香芝1号公園)	0v6b20xp5f	3g	gx
+高塚塗装	0z8av130jp	4a	19j
+スズキ 高塚寮	0vhm811vzr	37	1cv
+高塚小屋	0m7ez0mkio	23	1fv
+CTC 高塚局	0vhqx11wjd	47	1cv
+高塚山	0m7qs0mkr8	45	1fv
+高塚山	0pig20malh	45	1fa
+高塚山	0qdfw0o9lo	45	ii
+高塚山	0qkjf0nvho	45	ig
+高塚山	0qma10ngj9	45	y1
+高塚山	0s39j0o7da	45	dt
+高塚山	0uku80whyt	45	au
+高塚山	0uuf20x53q	45	e1
+高塚山	0vel90yedp	45	5
+高塚山	0vsgn0xxt4	45	1h
+高塚山	0vttj12qa1	45	1cl
+高塚山	0vxsf0wyqp	45	34
+高塚山	0vy7v12faw	45	1cs
+高塚山	0vz8212o3w	45	1cl
+高塚山	0w0kp16qm8	45	9c
+高塚山	0w2cb0xxzx	45	13
+高塚山	0w3q212goz	45	1cw
+高塚山	0w6nw14ojw	45	1cd
+高塚山	0waxd0zpz8	45	k
+高塚山	0webf12l66	45	1cm
+高塚山	0wp8m17d5t	45	9h
+高塚山	0wvod0srgu	45	1er
+高塚山	10tmn0zxk5	45	zd
+高塚山	112l810115	45	zs
+高塚山	116qq18eek	45	154
+高塚山トンネル	0vgcs0wad2	1k	39
+黒岳-高塚山ピーク	0s39e0o7da	45	dt
+高塚山南公園	0vg000wa6l	3g	39
+高塚山古墳群	0vge30waax	57	39
+高塚山 展望台	0ucme0ywqv	51	o
+高塚山 山頂	0xe6s155i5	45	116
+高塚山緑地	0vk740w7gk	31	3c
+高塚山緑地東	0vkb60w7nq	3b	3c
+高塚工機	0vh9o11vt5	47	1cv
+高塚幼稚園	0xryy16qg8	49	9v
+高塚建設工業	0yo3i16mbc	3n	17f
+高塚建設工業 つくば支店	0ykst171zv	3d	17b
+高塚愛宕地蔵尊	0si420nol8	57	do
+高塚愛宕地蔵尊略縁起抄	0si3j0nola	4e	do
+高塚接骨院	0wtef105dy	4f	s6
+学研教室 高塚教室	0vhjv11wib	3r	1cv
+高塚整体鍼灸院	0xntr169yb	4f	um
+高塚新田こどもの遊び場	0xr6b16qi6	3g	9v
+高塚新田マミーマートチャンスセンター	0xr6v16qol	2j	9v
+高塚新田入口	0xrh516qnf	31	9v
+サイゼリヤ 高塚新田店	0xrug16qba	1o	9v
+マツモトキヨシ高塚新田店	0xrkt16qnj	2y	9v
+マミーマート 高塚新田店	0xr6q16qot	2u	9v
+高塚新田消防センター	0xrsp16qkd	4r	9v
+高塚東	0vhbd11wl2	31	1cv
+高塚橋	0vh6511wj5	4m	1cv
+高塚橋	0vjwm0w6o9	31	3c
+高塚橋	0xoiz168j2	4m	vi
+高塚歯科	0w8jv0xtra	4n	18
+高塚歯科医院	0vrmn1379r	4n	1d0
+明石石油 高塚油槽所	0vhke11w6x	47	1cv
+高塚流通	0ypir16qzw	3d	17d
+高塚海岸	0vf4r11a70	2s	sp
+高塚海岸	0vf7q11app	2s	sp
+高塚温泉 命の湯	0sfwz0noy2	4s	do
+高塚熊野座神社	0qynz0mxvc	40	ye
+熊野神社	0vhg111w86	40	1cv	高塚熊野神社
+高塚熊野神社	0vhfh11w6y	4e	1cv
+高塚熊野神社 参拝者用駐車場	0vhfi11w6j	5k	1cv
+葉っぱ 高塚町	0vhb011wpa	7	1cv
+高塚町2179駐車場	0vhjy11vyd	5k	1cv
+高塚町 KT25 駐車場	0vhpd11wap	5k	1cv
+高塚町 KT26 駐車場	0vhmo11wbj	5k	1cv
+高塚町 KT27 駐車場	0vhlj11wb9	5k	1cv
+高塚町フジタ	0vhb311wgf	4a	1cv
+高塚町中央公園	0vqh30xj14	2n	fb
+高塚石油	0ymm316ky2	2e	17f
+高塚硝子店	0v8ic0x795	3n	e6
+高塚第一公園	0wasw0zqe0	3g	k
+高塚第一駐車場	0vhoq11wlt	5k	1cv
+高塚第三公園	0wawd0zq4v	3g	k
+健康第一薬局P	0vhhe11wok	5k	1cv	高塚第三駐車場
+喜田歯科医院P	0vhh811woe	5k	1cv	高塚第三駐車場
+高塚第二公園	0waym0zqf1	3g	k
+高塚第二駐車場	0vhlg11wkj	5k	1cv
+高塚米店	0vh4n12zwk	5i	1d2
+高塚精機	0xfx5169j9	4a	u8
+高塚美容室	0vhid12ztf	50	1d2
+高塚自動車鈑金	0w5n713l0m	59	1da
+高塚自動車鈑金	0xa3f160lp	59	10p
+高塚製作所	0yipj17qa1	3d	18a
+高塚製茶工場	0vp5312voc	47	1d2
+高塚西	0vhbi11vxy	31	1cv
+高塚西跨線橋	0vhiv11w26	4m	1cv
+杏林堂薬局 高塚調剤センター	0vhrz11w2f	54	1cv
+高塚農事集会所	0vgom12pme	3h	1cp
+庭哲 高塚造園	0wdie10axy	3d	ra
+グリーンパーキング 高塚駅前	0vhhk11wi5	5k	1cv
+ブライトタウン高塚駅前	0vhgp11wbm	37	1cv
+ラッキーパーキング高塚駅前	0vhml11wdd	5k	1cv
+チケパ 高塚駅前第5	0vhok11wal	5k	1cv
+チケパ 高塚駅前第7	0vhlx11wbf	5k	1cv
+チケパ 高塚駅前第8	0vhn311wce	5k	1cv
+高塚駅前郵便局	0vhh911wjo	5d	1cv
+高塚駅北自転車等駐車場	0vhkr11wba	5l	1cv
+高塚駅南自転車等駐車場	0vhid11w7s	5l	1cv
+高塚駐車場	0vhho11wkm	5k	1cv
+高塚高校前	0vk5g0w68y	31	3c
+高塩	0zyj116o42	31	w0
+高塩公民館	0zyjz16o3h	3h	w0
+高塩商店	0uexu0tm92	3n	1dp
+高塩歯科医院	1014o16ptb	4n	w0
+高塩菓子店	0zzsi16q2i	7	w0
+高塩開拓入口	0zxrt16ni7	31	w0
+高墓埼灯台	0e0eh0hc2g	3q	wr
+高増屋ビル	0xmd016abm	4b	um
+高増屋ワイシャツ店	0xmd516ab6	55	um
+高増工務店	0w2d10zjzt	3d	6
+高増温泉	18el917wx2	4s	1bv
+高増温泉大衆浴場不動の湯	18el717wx4	50	1bv
+高増神社	18elm17wwv	40	1bv
+高増食堂	18ewv17wqt	8	1bv
+高壇簡易郵便局	149lp17j08	5d	k6
+高士医院	0w6t20zoma	2h	6
+高士山	0w48f11twl	45	ry
+高士郵便局	10n0w13ali	5d	sw
+高士館	0wzbh161dl	4b	10s
+高士館剣道場	0wzbl161dn	3r	10s
+高壮アパート	135os18u2u	37	h4
+巌窟ホテル高壮館	0ydh715mh7	57	co
+高声寺	0w5gc0y4lf	40	xt
+高売布神社	0w2830wq1a	40	2f
+高壺山	0tvf20pcib	45	j8
+高壺山	0uezy0wvc8	45	ba
+高壺山	0v1xz0uftf	45	1dj
+割烹 高大	13om219ofh	c	hx
+高大レストラン	0uvwn0ofss	7	jm
+高大割烹	13om119of0	5j	hx
+高大水産	0yyr614ux5	5i	178
+高天グリーンハイツ	0vh400xx13	37	gb
+高天ヶ原	0yifv11n2l	45	1ab
+高天ヶ原	0zuyt13o1l	31	19y
+高天ヶ原ホテル	0zo5x12zfe	1v	1at
+高天ヶ原ホテル	0zuyi13o1p	1v	19y
+高天ケ原神社白蛇殿	0y07215rhb	57	cd
+高天原	0sgmw0ont8	7	di
+高天原	0sisx0ofs4	o	ds
+高天原	0uyyw0xpys	57	gj
+高天原	0z3q917rcc	31	17y
+高天原	0zx3i16019	40	vw
+浪速学院 高天原スポーツキャンパス	0v4vj0xe17	3u	e8
+高天原団地	0z3ea17reo	31	17y
+高天原墓園	0uvd90qru5	3s	pd
+高天原墓園	0uvho0qs0v	3s	pd
+高天原山	0y9xj1421c	45	d1
+高天原山荘	0z8iv11oqg	24	iv
+高天原温泉	0z8xq11ov0	4s	iv	高天原山荘
+高天原峠	0z88611o0h	45	iv
+高天原本宮奥津宮神社	0vpdg0xnkd	40	dx
+高天原橋	0z3aj17rf6	4m	17y
+高天原温泉	0z8xq11ov0	4s	iv
+髙天原社	0yxuj176b9	40	17x
+高天原遙拝所	0r8ms0o92x	40	ip
+高天原遥拝所	0r8m90o92q	4e	ip
+高天原(阿紀神社旧社地)	0v1380y4sb	4e	gc
+高天宮神社	0vx1w0xltc	4b	1i
+高天寺橋本院	0uwtx0xni6	40	gj
+高天山	0xlfs0w5vx	45	x
+コインパーク高天市町	0vh4w0xx5z	5k	gb
+高天市町パーキング	0vh3i0xx6k	5k	gb
+高天建材店	0vgg80xua7	4a	gb
+高天彦神社	0uwib0xn3t	40	gj
+高天町	0rl9u0lmty	31	18y
+高天神	0x32w0zagw	45	m1
+高天神入口	0vimk12o72	31	1cp
+高天神城	0vi3u12nql	57	1cp
+高天神城 二の丸跡	0vi4x12nig	57	1cp
+高天神城合戦将士英魂之碑	0vi4l12njp	3m	1cp
+高天神城址	0vi5z12nnp	3m	1cp
+高天神城址 追手門入口	0vi6212odh	57	1cp
+史跡 髙天神城跡	0vi7p12nke	3m	1cp
+高天神城跡	0vak8132qq	57	1cn
+高天神城跡	0vi5k12nln	3m	1cp
+高天神城跡追手門	0vi2r12nr3	3m	1cp
+高天神城 馬場平跡	0vi2x12nhu	57	1cp
+高天神城	0vi3u12nql	57	1cp	高天神山
+高天神山	0vi5b12no0	45	1cp
+郷社 高天神社	0vi8812nkr	3m	1cp
+高天神社	0vi4212nio	40	1cp
+髙天神社参道	0vifm12nlj	3m	1cp
+高天良山	0xm0210wkz	45	lh
+高天良神社	13v7d195zz	40	hf
+高天酒造	0yftt12p2l	1m	1a0
+高太石山	11pj118f8w	45	15j
+おでん 高太郎	0xg0s165fa	j	tz
+高太郎	0xjzi167zx	7	v2
+高太郎公園	0o6se0lxgg	3g	1fi
+高央ユニフォーム	0y65515mhy	55	de
+高女	0xbh70scb0	3e	1ew
+高妙寺	0vouq0vojq	40	3p
+高妻ロッヂ	0zwo812rya	1v	1at
+高妻山	100ay12ow9	45	1at
+高妻山 登山者用無料駐車場	0zxxf12rvi	5k	1at
+高妻神社	0thus0m7ww	40	12w
+カットハウス高子	1diz019rnj	50	6f
+高子ハロハロマーケット	12713181vt	3i	144
+高子沼	125we17zha	46	144
+高子沼キャットワールド	125hh17zl4	57	144
+高子沼キャットワールド	125vf17ztu	57	144
+高子沼グリーンランド 跡地	125uc17z9p	5b	144
+高子神社	0w7ek16nd9	40	9c
+高子荘	125sn17znr	1s	144
+染の高孝	0xoid1682n	2g	um
+高孝物産	0xlge16d5y	4c	u0
+高孝畳店	13jom19m6r	4a	hx
+高学館	0uz3t0xdho	3r	fe
+高学館	0v2u40xfgn	3r	f2
+高学館	0vaqq0x8kq	3r	ed
+高学館 河内長野校	0uz360xdg0	3r	fe
+ゆるり高安	0vc060xhq6	3c	dy
+アピテ高安	0vbu00xhpc	37	dy
+エスペラント高安	0vbzc0xhry	37	dy
+エスポワール高安	0vbt10xhnk	37	dy
+カラオケ高安	0xlkc1831v	2d	95
+グラッティ高安	0vbyg0xhl1	37	dy
+グレイスコート高安	0vbs60xi32	37	dy
+サクラコート高安	0vbze0xhy9	37	dy
+サンハイツ高安	0vbt60xhvb	37	dy
+シエソワ高安	0vbu00xhog	37	dy
+シャトレット高安	0vc5w0xhm9	37	dy
+ジュネス高安	0vc230xhr9	37	dy
+ストロベリーハウス高安	0xwyr18few	5i	183
+ソレアード高安	0vbzh0xhu3	37	dy
+パークサイド高安	0vc3j0xi35	37	dy
+ブランシェ高安	0vcd20xi2m	37	dy
+プラザハピネス高安	0vbw10xhku	37	dy
+プランドール高安	0vc3f0xi04	37	dy
+プロスベール高安	0vbzs0xgzy	37	dy
+メゾン・ド・高安	0vi4i0xa5i	37	ew
+ライフステージ高安	0vbs80xhpz	37	dy
+レオパレス高安	0vbtt0xhre	37	dy
+ローレルコート高安	0vc5a0xhlg	37	dy
+ヴェルデコート高安	0vc630xhq5	37	dy
+中華そば 高安	0w8w70xtzc	n	18
+高安	0d8t00ggy0	31	xd
+エステート高安A	0vbya0xhkh	37	dy
+サニーコート高安A	0vbuy0xhnh	37	dy
+エステート高安B	0vbym0xhkg	37	dy
+サニーコート高安B	0vbui0xhnq	37	dy
+マンション高安No1	0vc0s0xhp7	37	dy
+高安クリニック	0y20g170i6	2h	17i
+高安クリニック	0yh8f17ahh	3l	17k
+高安グリーンハイツ	0vc450xi04	37	dy
+高安グリーンハイツ	0vc7g0xhrd	37	dy
+高安さくら整骨院	0vbzi0xhia	4f	dy
+高安の郷	0vchj0xiwy	3c	dy
+高安の郷	0vctk0xiot	3c	dy
+高安ビル	0y4za162yz	4b	bg
+高安マンション	0vbj40xho3	37	dy
+高安萬栄堂	0vc480xxc1	1i	ga
+高安中池	0vbw00xro3	46	g6
+陶房 高安亭 教室と作品	0vcs80xj5z	51	dy
+八興運輸 高安倉庫	0vbi80xgkc	47	dy
+高安入口	0d8zf0ggzj	31	xd
+高安公民館	0d8p70gh2z	4c	xd
+高安内科クリニック	0v8l70x5nm	2h	e6
+高安内科循環器科クリニック	0z2cb17puu	2h	17y
+八尾市 高安出張所	0vcz40xiw5	4c	dy
+大正銀行 高安出張所	0vbzj0xhu6	5g	dy
+高安医院	0w0dp0xple	2h	13
+高安医院	0zcwk171ih	2h	vy
+高安古池	0vbtr0xrki	46	g6
+高安商店	0vn9w0vp3c	5i	3p
+高安商店	0xnof17in2	5i	93
+高安商店	152ri17x7h	36	160
+高安園	0z9ti17lay	1e	17m
+高安城倉庫跡	0vbr50xkgb	57	dy
+高安城跡碑	0vccx0xk21	57	dy
+高安 大阪営業所	0vgwa0x83g	55	eb
+高安天満神社	0vbmt0xrid	40	g6
+高安寺	0srax0r2x8	40	qv
+高安寺	0x3jk11abz	40	m0
+高安寺	0xkzq15qsc	40	uj
+高安寺	0xl2115qgn	40	uj
+高安寺	144yr16h4b	40	ko
+高安寺保育園	0xl2e15qfp	49	uj
+高安山	0vbko0xjvg	31	dy
+高安山	0vbuh0xk57	45	dy
+高安山	0vbz70xi56	45	dy
+高安山	13jwj16ikf	45	ko
+高安山 おりば	0vbl20xjuj	31	dy
+高安山山頂	0vbum0xk52	45	dy
+高安山霊園	0vavd0xjpj	3s	fc
+高安工芸	0xb6y15if8	55	114
+髙安幸枝税理士事務所	0vgzu11yne	3d	1cv
+高安幼稚園	0vcuh0ximm	49	dy
+高安建築	0xgqy18006	3d	9l
+高安整形外科クリニック	0vjnt12avz	3l	1d3
+高安断層鞍部(中央構造線)	0xho512pd3	45	19o
+高安柔整院	0vc0m0xhmi	4f	dy
+高安桐工芸	0yr5y17eaa	4h	182
+高安橋	0d8p60ggxr	4m	xd
+高安歯科クリニック	0vba70xhry	4n	dy
+髙安歯科医院	0v4cy0x9vc	4n	e3
+高安町南公園	0vbtj0xhsr	3g	dy
+高安畳店	0xag5162yp	4a	10p
+高安石油潮来駅前給油所	0y5mk1824d	2e	180
+高安禅寺	0vdnd0xj0l	40	dy
+高安自動車商会	0xbm815lel	59	115
+高安駅前商店会	0vbzk0xhqo	3o	dy
+高安駅前第2	0vc4a0xhm8	5k	dy
+高安駅前第4	0vbxd0xhgq	5k	dy
+高宕大滝	0wl8816uz9	4u	9e
+高宕山	0wkph16umq	45	9e
+高宕山山頂	0wkfh16vf9	45	9e
+高宕山岩峰	0wkwx16vdy	45	9e
+高宕山自然動物園	0wjwf16rxr	3j	9j
+高宕川	0wlb116sp8	57	9j
+高宕観音	0wkvf16ui2	40	9e
+Bar 高宗	0xmyj168ff	5e	um
+高宗台公園	0wuy51610q	3g	10x
+高宗寺	0zhbg1703s	40	w1
+高宗工芸	0x3wy0zoxs	47	m2
+高室	0vz3k0vt57	31	2n
+高室保育園	0uaqw0ta4d	49	1ds
+高室医院	0ubc50t9n7	2h	1ds
+観音寺市立 高室小学校	0ubke0t9mg	43	1ds
+高室山	0vyzo14yxc	45	1cc
+高室山	0wme90z1uf	45	xg
+高室山 奥之院	0wa9w0tz05	40	n1
+高室山 浄光院 愛染寺	0wa4a0tzj0	40	n1
+高室池GC	0vzvg0w5ur	2l	2m
+高室池ゴルフ倶楽部	0w0220w5sc	2l	2m
+高室池スポーツクラブ	0w0710w6e1	2p	2m
+高室畳工業所	0w7wn0xrc6	4a	10
+高室神社	0vgaf12lbo	40	1cp
+高室自動車興業	0xibm167hi	59	v7
+高室院	0ugpb0xepq	40	be
+高室院	0vje70wmjn	40	3b
+高室院山門(四脚門)	0ugok0xepn	4e	be
+Branche高宮	0t2vd0mc0n	37	137
+TRACE高宮	0t2sz0mbkd	2h	137
+エニタイムフィットネス高宮	0t2tp0mbs0	2p	137
+キョクトウ高宮	0vjo80r6yi	47	p5
+ハーベスト高宮	0t2h60mbwe	3c	137
+フェアリー高宮	0t31x0mbb5	37	137
+メディカルホームグランダ高宮	0t2ew0mbh3	3c	137
+神宮前 高宮	0xlad1692z	5i	v2
+高宮	0vm1w0r9sv	31	p5
+髙宮	0tn0n0mj7v	40	12o
+TRIALGO高宮1丁目店	0t3510mb74	5i	137
+ピア高宮3丁目パーキング4	0t2ze0mbdz	5k	137
+高宮3丁目第2	0t2wu0mbg6	5k	137
+高宮4丁目	0t2my0mb9a	5k	137
+高宮4丁目第2	0t2tr0mb5o	5k	137
+高宮5丁目パーク	0t2qt0mbk1	5k	137
+ピア高宮N棟	0t2sy0mblq	37	137
+スギセキ 高宮ss	0w44a13efw	2e	1db
+モービル 高宮SS	0w1ik13hoq	2e	1dc
+高宮かくら小児科	0t35p0mawq	42	137
+高宮カトリック幼稚園	0t2z00mbad	49	137
+高宮カトリック教会	0t2nq0mb9i	4e	137
+高宮カメラ	0t2ta0mblm	3y	137
+高宮ガーデン歯科クリニック	0x88j173nh	4n	9m
+高宮こころ整骨院	0t2ss0mbk3	4f	137
+高宮サンディ	0t2tl0mbk9	1k	137
+高宮しんすい園	0uopp0towb	5i	1dk
+高宮どうぶつ病院	13luh17pg0	3k	k9
+高宮ライディング・パーク	0wks60xij9	2s	16
+高宮レディース鍼灸整骨院	0t2q60mbn0	4f	137
+ローソン高宮三丁目	0t2tf0mbig	2k	137
+高宮中央歯科	0yr5412hkc	4n	1ab
+高宮中学校	0vn940r8lw	3a	p5
+高宮二丁目	0t3390mb82	31	137
+高宮交番	0yqtc12hos	58	1ab
+高宮会高宮病院	0v7ev0xyd2	4v	ga
+高宮八幡宮	0t2nr0mb7b	40	137
+高宮八幡宮	0t9hi0muso	3o	13w
+高宮公民館	0t3jp0maua	3h	136
+高宮公民館	0vjs00z4uo	4c	l
+高宮公民館	0vmma0xidx	3h	f3
+高宮公民館	0zgpq1061f	4c	iu
+高宮共同墓地	0vmsv0xijl	3s	f3
+彦根市 高宮出張所	0wnim0yudd	4c	xj
+彦根市役所 高宮出張所	0wnit0yudn	3w	xj
+高宮北公園	0ynqd12hci	3g	19k
+高宮北公園	0yr7g12hyz	3g	1ab
+高宮北公園	0yrgy12hot	3g	1ab
+サーパスシティー高宮南	0t2d20mbkt	4b	137
+高宮南緑地	0t2d50mbp7	3g	137
+高宮商店	0vahm0tmom	3d	n0
+高宮商店	0y4t311or5	5i	1a6
+高宮商店	0y56311ofx	2u	1a6
+高宮在宅ケア・ホットライン	0t2vh0mbiv	3c	137
+高宮地域文化センター	0wniu0yudl	4c	xj
+高宮城	0d88h0glhr	31	wo
+高宮城皮フ科	0ddb80gk0k	2h	x4
+高宮変電所	0t2mb0mbwn	4b	137
+高宮外科内科医院	0t0uh0m9cl	2h	139
+中山道 高宮宿	0wnlx0yue5	57	xj
+高宮宿 常夜灯	0wnyp0yunl	57	xj
+中山道 高宮宿 本陣跡	0wnfl0yu9f	57	xj
+高宮宿 本陣跡	0wnfo0yu9e	57	xj
+高宮寺	0wnf50yuew	40	xj
+高宮小児科	0woy7166du	42	110
+高宮小学校	0vjui0z4sq	43	l
+高宮小学校	0wnec0yuj1	43	xj
+福岡炭処おおくす(高宮・平尾・大橋・福岡市南区)	0t35y0mbqg	1o	137
+高宮幼稚園	0wnee0yugc	49	xj
+高宮店	0t2t80mbli	2j	137
+とをしや高宮店 (調剤薬局)	0yqyg12hcz	54	1ab
+高宮庭園茶寮	0t2nh0mbjy	3d	137
+大社御祖神社と高宮廃寺	0vmk80xiob	3e	f3
+高宮廃寺	0uvfv0xmml	40	g3
+国指定史跡 高宮廃寺跡 出土軒丸瓦	0vmj60xii8	3m	f3
+高宮建設	0wjd50ynrq	4a	xm
+高宮征矢野公園	0yrav12hll	3g	1ab
+高宮接骨院	0xr441695l	4f	uv
+高宮 晩酌酒場まりお	0t2uf0mbih	1j	137
+アシャンテ高宮 本町II	0vl5i0xe2s	37	ft
+高宮村 元標	0vmj40xif5	3m	f3
+高宮氏墓所	0wnfr0yue1	57	xj
+高宮池	0t4gy0mjta	46	13v
+高宮池	0wmjr0ywjv	46	xg
+高宮消化器科内科医院	1610j19d65	2h	o1
+高宮理容室	1434y165hh	50	ko
+高宮産業	0xulz16fpn	4a	vj
+高宮田園パラッツォ	0vndw0r9k3	3h	p5
+高宮町立かわね保育園	0vrxb0r78m	49	p5
+高宮町立くるはら保育園	0vlyg0r7t1	49	p5
+高宮町立ふなさ保育園	0vnyd0r97g	49	p5
+高宮町老人福祉センター福寿荘	0vmai0r7fa	3c	p5
+高宮画廊	0vhbn0x7vq	4a	eb
+高宮病院	0v7f00xycz	4v	ga
+高宮病院売店・はる	0pjdf0oixr	4v	i7
+高宮神社	0u5fy0ovkb	40	jo
+高宮神社	0u8720yv8g	40	o
+高宮神社	0vl3v1060z	40	r4
+高宮神社	0vmlr0xiel	3e	f3
+高宮神社	0wnq90yubk	40	xj
+高宮神社	0x74b0ukin	40	1f8
+高宮神社	0zqjz17zbm	40	17u
+高宮神社	0zs5i17yyz	40	17u
+高宮第6 ちびっこ老人憩いの広場	0vmjy0xilo	3g	f3
+高宮美土里福祉会 高美園	0vk190r6my	3c	p5
+髙宮自動車	0w0tb10uq5	59	rr
+高宮西鉄名店街	0t2v90mbkg	2o	137
+高宮輪店	13lo317p6i	52	k9
+高宮通りこさかデンタルクリニック	0t2h80mbys	4n	137
+セカンドストリート高宮通り店	0t2iy0mbuq	38	137
+筥崎とろろ 高宮通り店	0t2pd0mbp6	7	137
+高宮通り心療クリニック	0t2tu0mbgu	2h	137
+高宮道場	0xr4516959	4h	uv
+高宮遺跡	0vmi60xihr	57	f3
+高宮郵便局	0vjp30z4sv	5d	l
+高宮郵便局	0vnhv0r9pg	5d	p5
+高宮郵便局	0wnl40yudv	5d	xj
+高宮酒造	13lkr17pe0	5i	k9
+高宮鍼灸整骨院	0t2wr0mbfq	4f	137
+高宮飯店	0t2u30mbl6	12	137
+高宮駅前	0t2uv0mbin	31	137
+吉野家 高宮駅前店(テイクアウト・デリバリー専門店)	0t2te0mblh	2y	137
+高宮(高速)	0vm1s0r9st	31	p5
+高宰神社	0xjde15dia	4e	u3
+高家	0xsve17uhw	3	9g
+高家グラウンド	0yvkx12ff3	3g	19q
+高家グランド	0yvl612ff6	2s	19q
+高家スポーツ広場	0yw3f12g8v	2s	19q
+JAあづみ高家ふれあいセンター	0yvkc12fae	3n	19q
+高家保育園	0t2z80o90t	49	dm
+高家八幡神社	0tnmg0rag6	4e	qs
+高家八幡神社	0tnnf0ralc	40	qs
+高家公園	0yvld12fcy	3g	19q
+高家寺	0veq80w5pg	40	30
+高家寺	0x2cp103ey	40	lm
+高家川橋	17hgl1aoks	4m	ni
+高家王子神社	0tvey0wg8j	40	b1
+高家神社	0w2ie16rbk	40	9c
+高家神社入口	0w2os16rta	31	9c
+高家 裕明	0uk730tghk	7	1dl
+高家郵便局	0yu8512eim	5d	19q
+高寄歯科医院	0w6ip0xne3	4n	16
+高寅	1697h174wj	5i	164
+高寅商店	15d9x182sf	5f	15z
+高寅商店	15vq9188eg	4a	15u
+auショップ 高富	0x8g20zzff	3y	lv
+高富	0xh1q17um7	31	9l
+高富	0y0w115k6t	31	cx
+夢屋 高富505店	0x88e0zzbh	5b	lv
+山県IC	0x8ut0zz2v	2b	lv	高富インターチェンジ
+山県市図書館分室/高富コミュニティセンター図書室	0x7ua0zyzf	3p	lv
+高富ゴルフ倶楽部	0xbz20zwq5	2l	lv
+高富ダム	1duil19z3b	46	5u
+高富デンタルクリニック	0y0tk16j7k	4n	c1
+高富中央公民館	0x7ug0zyzw	3g	lv
+高富中央公民館	0x8gi0zytw	4c	lv
+高富中央公民館	0x8qx0zz9o	4c	lv
+高富保育所	0x7m90zzg6	49	lv
+高富児童遊園	0xhri17v5h	3c	9l
+高富公園	0y0mm16j6o	3g	c1
+高富公民館	0x7hm0zz6x	3h	lv
+高富北	0y0qv16j2z	31	c1
+高富士橋	0xqt0161vf	4m	vc
+高富大竜寺前 バス停	0x78h0zz7b	31	lx
+高富小学校	0x7kk0zzbj	43	lv
+高富平和堂チャンスセンター	0x8cz0zzha	2j	lv
+スガキヤ 高富平和堂店	0x8di0zzgy	n	lv
+高富旅館	12ps518ikf	3z	hr
+ミニストップ 高富東深瀬店	0x9eg0zzea	2k	lv
+高富桜尾郵便局	0x9rm0zz7n	5d	lv
+高富橋	0v4u60x3du	4m	fw
+高富物産	0oogg0mjyi	4b	1gd
+高富町児童館	0x7lt0zzi9	3h	lv
+高富町在宅介護支援センター	0xbte0zxw2	3c	lv
+高富町子どもげんきはうす	0x8na0zzev	3c	lv
+高富荘	0w0ln0xnmg	37	1f
+高富製作所	16d1g16zvr	47	164
+高富貯水池	1dujn19zl3	46	5u
+高富郵便局	0x7sr0zzgy	5d	lv
+高富陣屋跡	0x7os0zzfl	57	lv
+高寺	0ser70m2ow	40	1w
+高寺	0zuf510ni1	31	iw
+高寺サイクル	0vmjw0x2rz	52	2v
+高寺たばこ文具店	0vk9b0wt7z	4g	3i
+高寺下	0z8q316v6t	31	vz
+高寺北	0zum810nk9	31	iw
+高寺山	13n8z192xi	45	hf
+高寺山	17khi18igk	45	15x
+高寺山 照光寺	142vl16ldl	40	ko
+高寺工務店	0z7yt138ur	3d	193
+高寺歩道橋	0z8r116vbh	4m	vz
+高寺鍼灸治療院	0vm510wyz1	4f	2v
+高寺院	0q91h0n2gt	40	yg
+高寺院	0qzvu0mxoi	40	ye
+高寿し	0r1jb0p25f	3	ia
+高寿会山本内科小児科	0vdiv0x8wa	2h	ex
+髙寿会髙津診療所	0vpfe0x84z	2h	e0
+津山福祉会 高寿園	0wcwk0u3a2	3o	n1
+高寿園	14rwd1acwf	3c	ob
+高寿園 デイサービスセンター高田デイサービスセンター	14rwf1acwf	3c	ob
+高寿園在宅介護支援センター	0wd9z0u3ou	3c	n1
+高寿建設	0xbn715soc	3d	10y
+高寿薬局	0w5bi0y4ks	54	xt
+神山まるごと高専	0txrn0usdt	3u	q6
+神山まるごと高専	0ty5j0us80	3u	q6
+神山まるごと高専	0tyz90us7s	3u	q6
+高専ダゴ 山鹿店	0rwyg0mw9j	o	yi
+高専ダゴ山鹿店	0rw8r0mwem	7	yi
+高専ダゴ 新みつや 倉永店	0s1oz0mf2b	7	12k
+高専ダゴ 新みつや 荒尾本店	0rv1f0mfud	7	12k
+高専ダゴ 旭町店	0rxx30mecx	7	12k
+高専ダゴ 玉名店	0rpgy0mlan	7	yu
+高専ダゴ 船津店	0rvqu0mdf7	7	12k
+高専まえ接骨院	0txa10shfs	4f	qp
+内浜循環線 高専・中彦名(米子駅-河崎団地-高専-中彦名-河崎団地-米子駅)	0x4mj0shfw	3b	1f6
+高専入口	0z45z14s2d	31	16g
+高専前	0x7ja0rx6r	31	oj
+高専前	11d7u14hj1	31	tr
+高専前	17x7j19z48	31	1bh
+高専前	1dbu91g08m	31	8k
+高専前	1f1bm1bwvp	31	65
+高専前 バス停	10icb18ryt	31	13y
+高専柔道之碑	0w6nb0xto1	3m	18
+国立高等専門学校機構	0xisn15ctd	4b	u3	高専機構
+高専正門	0yz7a16j2w	31	vu
+仙台電波高校・高専跡碑	133rx18q2q	3m	h3
+嘉手納空軍基地史跡 高射砲台	0dm2y0gloi	57	ws
+高島番岳 高射砲台 第一聴音照射所 跡	0s91d0kjgw	3m	18j
+高島番岳 高射砲台 第二聴音照射所 跡	0s7ve0kjqb	3m	18j
+高射砲台跡	0u0df0p3do	3m	jb
+高射砲砲台跡	0wd1c10b3b	3m	ra
+高射砲第七連隊正門跡	0xqzc15kot	57	ux
+高射砲跡	0vksu0x0u2	3e	2v
+高射砲連隊将校集会所跡	0y1ts16uf0	57	9w
+高射砲陣地跡	0sysf0mhda	3m	12m
+高射砲陣地跡	0vlmi0x8z2	57	em
+高射砲陣地跡	0yx3l15kv9	57	16l
+高小学校前	0vwad0s0p4	31	pf
+高小屋山	0vhpg0r9iz	45	p5
+高小山	16czn1976b	45	ny
+高尻へき地保育所	0uxmj0pl0p	49	oe
+高尻川リバーサイドログハウス村	0ux9e0pkmy	46	oe
+高尻木山	0t9w00t389	45	1eo
+高尻海岸	0usfe0ucdn	4q	1dt
+高尻海水浴場	0us7z0ucdt	50	1dt
+高尽	0pjd90ohw5	1k	i7
+Nicopa イーアス高尾	0xj6t15cin	2s	u3
+Sayuri*高尾	0xiwq15c28	50	u3
+Stride Lab 高尾	0xiwf15bxl	2s	u3
+boms高尾	0xipt15c6a	50	u3
+らーめん髙尾	0xnlk161td	n	ur
+アーバン高尾	0vjrg0wm31	37	3b
+イーアス高尾	0xixw15ccy	31	u3
+グリーンタウン高尾	0xlba15b9d	31	u3
+ドーミー高尾	0xiva15bwo	2n	u3
+ニチイケアセンター高尾	0xid715c8z	3c	u3
+フォレストコート高尾	0v2lj0x5e0	37	e5
+ホテルウイル高尾	0xgw9158rt	1v	u3
+ホテルニュー高尾	0w38h13f3x	1v	1dc
+メゾンエイコーン高尾	0xj2t15cqy	2n	u3
+ラーメン高尾	0wsfe15zyv	n	11e
+中国料理 高尾	0zqkq10v0e	12	iv
+京王リトナード高尾	0xixp15c0g	2o	u3
+足かたり 高尾	10bx518slj	1k	13y
+遠州屋本店 高尾	0xpfg16fuw	7	u7
+高尾	0vgaw0x8k2	4a	eb
+高尾	0vl8m12g29	1k	1d6
+高尾	0xnuf16f5r	7	u7
+高尾1丁目緑地	0zest0znwl	3g	zu
+高尾1号公園	0sbnb0oyw0	3g	dk
+高尾2丁目緑地	0zevs0znyi	3g	zu
+高尾2号公園	0sbfj0oz0e	3g	dk
+啓文堂書店 高尾2号店	0xiyo15bxa	4k	u3
+高尾599ミュージアム	0xi1q15as7	51	u3
+八王子・高尾−あさおか音楽教室 ピアノ・エレクトーン・リトミック	0xj1h15cq6	41	u3
+高尾アパート	0usjb0qgrc	37	pi
+高尾アートギャラリー春しるべ	0xiyg15bjg	2g	u3
+高尾アートギャラリー春しるべ	0xkij15cp0	2g	u3
+高尾エステート	0xcba15myn	3d	v6
+高尾きくらげ	0xl3w158tg	4a	u3
+イーアス高尾クリニック	0xj2t15cfc	3l	u3
+高尾クリニック	0tpm70n2ow	2h	127
+高尾クリニック	0xkvi16dv4	3l	u0
+高尾グリーンセンター	0xge615ahc	1v	u3
+高尾コメヤ薬局	0zen80zn2a	54	zu
+高尾サイクル	0vn3b0x3p5	52	2v
+高尾さくら公園	0ychy15t60	3g	c0
+高尾さんかく堂	0xi4l15arj	1h	u3
+高尾スターレーン	0xiy415cfw	2s	u3
+ベレッサ高尾ステーションビュー	0xiwx15c1d	37	u3
+高尾スポーツ広場	0ycs915sv6	2s	c0
+高尾すみれ庵	0xi3r15aoq	1a	u3
+高尾ため池	0s94c0ouuv	46	dk
+高尾タンメンイタダキ 松木店	0xhfv15k4w	7	u3
+高尾タンメン 頂	0xjqa15dc3	7	u3
+高尾ダイエー店	0xiz315byv	1p	u3
+高尾の森	0ze640zo6q	3g	zu
+高尾の森わくわくビレッジ	0xkaw15ga8	2s	u3
+高尾の森わくわくビレッジ	0xlck15bcr	31	u3
+高尾の森わくわくビレッジ	0xldj15beb	25	u3
+高尾の森わくわくビレッジ	0xloj15hrs	2s	u3
+高尾の森ワクワクビレッジ	0xkzt15hcp	25	u3
+高尾の森作業小屋	0xjis157kg	4b	u3
+高尾の森自然学校	0xl3b15bqm	3o	u3
+高尾の池	0ybgv15tfp	46	c0
+高尾の湯	0w5e10s7vs	4s	pf
+高尾の湯	0wueh0rmkg	4s	ou
+高尾の里山 kitchen garden	0xii515f87	1o	u3
+高尾の里手打ちそば道場	0xkn315hom	0	u3
+高尾ハイツ	0usit0qgrc	37	pi
+高尾ハイヤー	15uqu17d5j	3d	164
+高尾ハイヤー	15zne17871	3d	164
+高尾ハイヤー 本社管理部	166qx174xw	2v	164
+高尾ハナレ	0xipv15atc	2t	u3
+高尾バッティングスタジアム	0xid915cad	2s	u3
+高尾バレエ・ジャズダンススタジオ	0vk6c0wxb7	3u	3j
+高尾バレエダンススタジオ	0vk6c0wxb7	3h	3j
+高尾パークウェイ	0w8m70xldb	3g	16
+高尾パークハイツA棟	0xiza15c0c	37	u3
+高尾パークハイツB棟	0xiwt15bzy	37	u3
+高尾ビル	0oueg0mmrq	37	1gd
+高尾ビール おんがたブルワリー	0xl6i159tq	4a	u3
+高尾ビールタップルーム	0xizc15bsu	1k	u3
+高尾ふれあい公園	0w89j0txmt	3g	n1
+高尾ブドウ	0xiol15stk	5i	va
+高尾ホーム	0xivr15c0f	3d	u3
+高尾ポテト	0xk1a15g8h	1i	u3
+高尾ポテト	0xkg615jex	1i	up
+高尾ポテト	0xl1815eua	1h	u3
+中野上町郵便局(高尾ポテト前)	0xkyx15ewl	31	u3
+高尾みころも霊堂	0xik615btz	4c	u3
+高尾メディカルビル	0xivs15bxq	4b	u3
+高尾やすらぎ霊園	0xih015bwq	4c	u3
+高尾よしだクリニック	0xiw415c2t	2h	u3
+高尾一丁目公園	0tpug0n9wk	3g	128
+高尾上池	0u53f0tayk	46	1ds
+ヨガルンタ高尾・上野原	0xjtz15dg9	2p	u3
+高尾下	0x8vq15rio	31	v6
+高尾下池	0u5590taym	46	1ds
+高尾中公園	0tptr0n9o4	3g	128
+高尾中央公園	0zesw0zn7u	3g	zu
+高尾中央公園小グラウンド	0zet70zn9o	3g	zu
+高尾事務機	0yljt0yvgp	4g	11l
+高尾二丁目	0ycu815ty3	31	c0
+高尾 二等三角点	0xhnb158uh	57	u3
+高尾亭	0xmoj15lxn	7	vb
+高尾保育園	0xj1415b7o	49	u3
+高尾保育園	0yc4515tig	49	c0
+高尾保養院東京高尾病院	0xi2915a7i	4v	u3
+高尾健康機器販売	0xipz15b7o	3y	u3
+高尾公園	0sy9v0mlfh	3g	12m
+高尾公園	0tpbc0mri6	3g	12s
+高尾公園	0tpj90mxi3	3g	132
+高尾公園	0tpyi0na1e	3g	128
+高尾公園	0vjwh0wmf9	3g	3b
+高尾公園	0w57o0stzk	3g	mz
+高尾公園	0xph9158cv	3g	tw
+高尾公園	0xymn12htx	3g	198
+高尾公民館	0w4wz0ssx4	3h	mz
+高尾内科医院	0ui0r0wuc4	2h	ba
+高尾力栄ビル	0xiwt15c27	4b	u3
+高尾動物病院	0s2gc0lmsd	3k	2c
+高尾動物病院	0sjr40mn04	3k	124
+高尾北平公園	0rdtn0l5wh	3g	190
+高尾医院	0snuc0mjl3	2h	2b
+高尾医院	0uoif0tp3o	2h	1dk
+高尾医院	0wu9d0w5v4	2h	1n
+髙尾医院	0vl080x5n3	3l	fq
+高尾南ゆうあい公園	0zehg0zn9e	3g	zu
+高尾南三丁目バス停	0zelu0zn38	31	zu
+高尾南公会堂公園	0w7wr0txbp	3g	n1
+サイゼリア高尾南口店	0xudm16tby	10	9v
+花のすずらん 高尾南口店	0xiyj15bye	28	u3
+高尾南口調剤薬局	0xixj15bx7	54	u3
+笑笑 高尾南口駅前店	0xix015bx0	1j	u3
+高尾厚生病院	0xh0n1594e	4v	u3
+高尾原	0x8u415r4f	31	v6
+高尾台	0vex30welm	31	3e
+高尾台	0wfve14f9q	31	1cu
+高尾台1丁目小緑道	0zezg0znv0	3g	zu
+高尾台1丁目緑道	0zeuh0znhr	3g	zu
+高尾台2丁目小緑道	0zeym0zncj	3g	zu
+高尾台2丁目緑道	0zevf0znae	3g	zu
+高尾台3丁目小緑道	0zetr0zn3q	3g	zu
+高尾台4丁目小緑道	0zez20zn0z	3g	zu
+高尾台4丁目緑道	0zf160zmws	3g	zt
+セルフ高尾台SS	0zev60zn0x	2e	zu
+高尾台ストア	0xjr815axn	2u	u3
+高尾台ストアー	0xjrb15axo	5i	u3
+高尾台テラス	0xjsb15atn	3h	u3
+高尾台上	0wgbk14f8g	31	1cu
+高尾台中央	0xjnu15ata	31	u3
+高尾台中学校	0zewx0znid	3a	zu
+高尾台住宅	0xjf415anj	31	u3
+高尾台住宅自治会館	0xjko15ao3	3h	u3
+高尾台公園	0vf3k0weq1	3g	3e
+高尾台東公園	0xjo015b12	3g	u3
+高尾台緑地	0xjda15alu	3g	u3
+高尾台西公園	0vf0s0wehj	3g	3e
+高尾台西公園	0xjri15asa	3g	u3
+高尾名店街	0xiyx15bz1	2u	u3
+高尾呉服店	0slqq0mwst	55	124
+高尾呉服店	1exmr1by3j	55	65
+高尾商事天王寺サービスステーション	0veiu0x9df	2e	eh
+高尾商店	0xnxv16dn2	5i	u7
+高尾団地 遊園地	0sese0m4i2	3g	1w
+春風会 高尾園	0wg9v14ene	3o	1cu
+高尾 城山手	0xk5815bwb	21	u3
+高尾墓園	0xk4615c4x	4c	u3
+高尾墓園 回向山 常修寺	0xk4w15c5k	3s	u3
+髙尾大明神	0vkdu0wlnv	40	3b
+高尾天満宮	0xipi15a3z	40	u3
+高尾天神社	0ximp15bpq	4e	u3
+高尾天神社	0xiqi15bbt	4e	u3
+高尾学校給食センター	0u52e0pct4	4b	jb
+算命学総本校・高尾学館	0vizl0x7pk	3u	ee
+高尾学館	0xp5q16c0k	3u	ul
+高尾宿橋	0sens0m4hr	4m	1w
+高尾寿司	0x9s014e4a	3	la
+高尾小公園	0vjqu0wm24	3g	3b
+高尾小学校	0w50a0sto1	43	mz
+高尾屋本店	0xfzk15gdp	4a	v6
+高尾屋本店	0xfzm15gdf	7	v6
+東京都 高尾山	0xi7d15awf	45	u3
+板野町 高尾山	0uccu0v05c	45	q2
+秋田市 高尾山	1690v174jh	25	164
+高尾山	0scml0obmk	45	ds
+高尾山	0sr9i0ldk8	45	1y
+高尾山	0ss1u0r6hq	45	qv
+高尾山	0tc3q0xjw3	45	b7
+高尾山	0tjp90kvmy	45	18l
+高尾山	0to4h0xjpk	45	b7
+高尾山	0ufn80wv3t	45	ba
+高尾山	0uwju0qujv	45	pd
+高尾山	0v9xk0xiug	45	fc
+高尾山	0vf790wejt	45	3e
+高尾山	0viuc0wfdg	45	38
+高尾山	0vokl0wnp1	45	38
+高尾山	0vqhm0un1z	45	mp
+高尾山	0vu3k12q69	45	1cl
+高尾山	0vxqf0pv50	45	om
+高尾山	0w1zg12zvj	45	1d5
+高尾山	0x29h0r4gi	45	od
+高尾山	0x8wi15rd8	45	v6
+高尾山	0xcmb0sdl5	45	1ew
+高尾山	0xhnf158up	45	u3
+高尾山	0xi5k15as5	45	u3
+高尾山	0xwhw12n9l	45	198
+高尾山	0ybej0zhp7	45	11m
+高尾山	0yeux12m99	45	1a0
+高尾山	0yvwr0sc2v	45	ot
+高尾山	0z9q80zxfc	45	zu
+高尾山	15w2q179oe	45	164
+高尾山4号路	0xi12159ki	45	u3
+高尾山 599.15	0xhmz158ui	3m	u3
+高尾山IC	0xhds15afw	2b	u3
+高尾山IC	0xhq215aa7	2b	u3
+高尾山 Mt. Takao	0xn9m15rbp	45	u9
+風之荘 高尾山あけの	0sbaw0oznd	4a	dk
+高尾山IC	0xhq215aa7	2b	u3	高尾山インターチェンジ
+高尾山かりんとう	0xhom159di	7	u3
+高尾山かりんとう販売所	0xhod159db	4a	u3
+高尾山ケーブルカー	0xi3w15and	4a	u3
+高尾山ケーブルカー あおば号	0xi3t15a99	3b	u3
+高尾山さる園・野草園	0xi07159px	57	u3
+高尾山スミカ	0xl61160rq	1i	tz
+高尾山スミカ スミカテーブル	0xi3j159tj	1a	u3
+高尾山の展望岩	0uwho0qufs	45	pd
+高尾山の杉並木	0xhsw159cg	57	u3
+高尾山ビアマウント	0xi2q159tc	1n	u3
+高尾山リフト	0xi7a159zm	57	u3
+高尾山不動堂	0xhqj159ae	40	u3
+高尾山佛舎利奉安塔	0xhvs159fm	40	u3
+高尾山元気堂	0xi3o15ar0	7	u3
+高尾山公園	0so5g0l5m5	3g	18v
+高尾山公衆便所	0tirn0x2e7	2x	b7
+高野山真言宗 高尾山 円光寺	0wy2y0vd0n	40	3n
+航空自衛隊 高尾山分屯基地	0xbvk0sch6	4b	1ew
+高尾山	0v9xk0xiug	45	fc	高尾山創造の森
+日蓮宗 高尾山 助体院	15xkg17ayz	40	164
+サロモン高尾山口	0xi4q15ar3	2t	u3
+高尾山口	0xiaa15au5	5k	u3
+高尾山口駅	0xi8f15ax0	31	u3
+高尾山口駅自転車駐車場	0xi9u15awn	2n	u3
+高尾山古墳	0wewh14fc1	3m	1cu
+高尾山吊り橋	0xi0d1595i	45	u3
+高尾山商店会	0xi3y15aq8	2o	u3
+高尾山大本坊	0xhop159bv	3m	u3
+高尾山 大見晴園地	0xhlm158t8	57	u3
+高尾山天狗屋	0xi3n159t2	1p	u3
+八王子市立高尾山学園	0xhl215cbe	3u	u3	高尾山学園
+高尾山学園小・中学部	0xhlo15cbq	43	u3
+高尾山展望台	0tixw0x2bl	57	b7
+高尾山山頂	0uwjo0quju	1v	pd
+高尾山山頂	0uyw10qvwo	1v	pd
+高尾山山頂	0v9x20xitv	45	fc
+高尾山山頂	0xjwp167ng	45	v2
+高尾山山頂	0z9p60zxe1	45	zu
+高尾山山頂 御食事処 やまびこ茶屋	0xhn5158ue	1c	u3
+高尾山旭稲荷	0xi1q15aoe	4e	u3
+東京都指定天然記念物「高尾山 杉並木」	0xhsk159cl	3m	u3
+高尾山 (横浜市緑区)	0x8w815rd3	45	v6
+高尾山焼き処 たこ住	0xi3x15as4	7	u3
+高尾山玉龍寺	15woh17b0r	40	164
+高尾山 琵琶瀧	0xi2315a9j	40	u3
+高尾山登山道	0wy7o15tgf	45	10l
+富士河口湖町船津 高尾山神社	0xlnh15kc2	57	up
+高尾山稲荷山コース	0xhp5159jg	45	u3
+高尾山 稲荷山コース 展望台 - あずま屋	0xhph159vz	45	u3
+高尾山穂見神社	0wev214ff0	4e	1cu
+高尾山穂見神社 中宮	0wokk144vn	4e	1cj
+高尾山第二ポンプ所	0xig615a8s	47	u3
+高尾山自動車祈祷殿	0xhyn15auq	40	u3
+高尾山自然公園	0sbf90ozcy	3g	dk
+高尾山自然公園	0sbl70p0og	3g	dk
+高尾山自然動植物園	0xi0z159pm	3g	u3
+高尾山自然研究路	0xi5u15am3	57	u3
+伝説の高尾山荘	0xine15awc	24	u3
+秋田市雄和 高尾山荘	15wai17a5u	3z	164
+高尾山荘	15wai17a5s	3z	164
+高尾山薬王院	0xhpi159bh	40	u3
+高尾山薬王院別院不動院	0xi5215apf	40	u3
+高尾山薬王院祈祷殿駐車場	0xhxl15aud	5k	u3
+高尾山道	0xig3156rt	3m	u3
+高尾山道	0xio2159qw	3m	u3
+真言宗 高尾山 長光寺	0wqxb164zc	40	110
+高尾山 長光寺	0wqx8164yx	40	110
+高尾山門前もみじや	0xhpp159ej	7	u3
+高尾山頂	0xhm9158tq	45	u3
+高尾山飯縄権現遥拝所	0xi5515ao6	40	u3
+高尾山駅	0xj0015iw1	45	u3
+高尾山駅展望台	0xi3d159u4	57	u3
+高尾山麓氷川神社 二の鳥居	0xi8k15avi	4e	u3
+高尾山麓駐車場	0xi7t15axj	5k	u3
+高尾嵐山パークウェイ	0w7p50xo03	3g	16
+高尾嵐山パークウェイ	0w8zy0xl0y	3g	16
+高尾嶺	11eyi16bcr	45	14t
+高尾川	0sxl20mlci	46	12m
+高尾工業	0yjwn16qxs	3d	17s
+高尾市場	0sb6v0ozrj	5i	dk
+高尾幸治商店	0x3zm162ns	1o	10i
+高尾幼稚園	0xj1015fnw	49	u3
+高尾幼稚園	0xj8015cz2	49	u3
+HalfBacks高尾店-ハーフバックス	0xivn15c08	50	u3
+野ふうど 高尾庵	0zf060znc8	7	zu
+高尾建設	0ziwd11a9o	3d	iv
+高尾料理店	0y3y812jxx	7	1al
+高尾新橋	0xi1n15av8	4m	u3
+髙尾最中種商店	0uouo0u3jn	5i	1dt
+高尾木山	0ugo90t9z7	45	1dg
+高尾木材	0woey105zq	4a	r2
+高尾材木店	0x8zd0t73m	4a	1f5
+高尾東公園	0tpwi0n9u3	3g	128
+高尾東迎接骨院/鍼灸院	0xiug15byi	4f	u3
+高尾根公園	0xfpy15sbk	3g	10d
+高尾梅の郷まちの広場	0xinw159t6	3g	u3
+高尾梅の里町の広場	0xios159sx	3g	u3
+高尾梅郷	0xioc159se	3m	u3
+高尾橋	0uqs80qtse	4m	p1
+高尾橋	0x97115r72	4m	v6
+高尾橋	0xi3s15auh	4m	u3
+高尾橋	0xplv158c1	4m	tw
+高尾橋	0ycpr15t0k	4m	c0
+高尾橋北	0xmrj15d70	31	u3
+髙尾武道具	0sjce0m13o	2t	1w
+イーアス高尾歯科	0xj3215cet	4n	u3
+高尾歯科	0sdch0ovjw	4n	dk
+高尾歯科	0vl6t0x5hm	4n	fq
+高尾歯科	0w7mf13m8z	4n	1da
+高尾歯科	0xpt51777s	4n	91
+アイエイ高尾歯科クリニック	0vhyb0tldc	4n	mv
+高尾歯科医院	0t2hb0m5r5	4n	13a
+高尾歯科医院	0ui5y0tjd6	4n	1di
+高尾歯科医院	0w3p50xpxs	4n	15
+高尾歯科医院	0xkkd160om	4n	tz
+高尾歯科医院	0xopi17byc	4n	91
+高尾歯科医院	0xps61772q	4n	91
+高尾歯科医院	0ylu516gp1	4n	17j
+高尾水産	0rnei0lppr	4	18y
+高尾水産	1d75s19nwl	5i	6c
+高尾池	0t9np0n10y	46	13w
+高尾池	0u4xh0taac	46	1ds
+高尾池児童公園	0s95l0out8	3g	dk
+高尾活性化センター	10kvv13hf7	4c	sw
+高尾淳子省胎七宝ギャラリー	0xjdl167u9	51	v7
+高尾温泉	0vs4b0vh1u	4s	2r
+高尾温泉前	15vyi17b74	31	164
+高尾溜池	0scee0loof	46	21
+くすりの高尾漢方堂	0tnn60nb25	4f	129
+高尾灯籠	0zpno12zcp	40	1at
+高尾牧場	0rsrh0ny05	5a	za
+高尾珈琲	0vfja0xaaa	1b	er
+高尾珈琲	0vfk60xaap	3d	eh
+高尾理容店	0x0pq15hma	50	100
+高尾理容所	0z1j7159b6	50	16f
+高尾田	0tjgl0rf1i	31	qu
+高尾田北口	0tjjy0rf05	31	qu
+高尾田東	0tjfx0rff7	31	qu
+高尾田橋	0z0kr14rbw	4m	178
+高尾町dining	0vlkh12f2r	1o	1d6
+高尾町五丁目会館	0xi6c15awi	3h	u3
+高尾町公園	0vlr312f79	3g	1d6
+高尾町公民館	0rdxy0l5t7	3h	190
+高尾町公民館	0zelz0znd8	3h	zu
+高尾町集会所	0yzv50yz1m	3h	zg
+きやま高尾病院	0sr430mjq6	4v	1z
+すむのさと高尾病院	0slz10mk20	4v	2b
+高尾登山電鉄	0xi4715an8	3d	u3
+イーアス高尾眼科	0xj2u15cf2	4x	u3
+高尾神社	0o4xx0n8hi	40	1g9
+高尾神社	0un710qwy6	40	p0
+高尾神社	0whcd0rvq7	40	og
+高尾神社	0xc3k14ivt	40	ld
+高尾神社	0xm4w16emq	40	u0
+高尾神社	0xpd4158hn	40	tw
+高尾神社	0xyoc12hv1	4e	198
+高尾神社	0z3ld173ft	40	17x
+高尾神社	0zjyy16koj	40	vt
+高尾神社	0zpcq16ryu	4e	vm
+高尾神社	102pp169bc	40	vw
+高尾神社	15w2u179n5	40	164
+高尾神社の碑	0o4yc0n8g2	3m	1g9
+高尾神社 奥宮	15w5m17a2j	40	164
+高尾神社奥宮	0xpf3158nr	40	tw
+高尾神社奥院	0xpex158nw	40	tw
+高尾神社 里宮	15x0i17azv	40	164
+高尾稲荷神社	0xlr016ep2	40	u0
+高尾第1架道橋	0xiwc15bol	4m	u3
+高尾第2児童公園	0zel60zndt	3g	zu
+高尾第3児童公園	0zebv0znip	3g	zu
+高尾第5架道橋	0xibu15axx	4m	u3
+高尾第三児童公園	0zec70znir	3g	zu
+高尾簡易郵便局	0zeug0znyc	5d	zu
+高尾耳鼻咽喉科医院	0xiw615c4g	2h	u3
+高尾自動車	156dv16njx	59	15l
+高尾自動車整備工場	15zk2178ck	59	164
+高尾自転車商会	0ryki0me4t	52	12k
+高尾茶わん店	0ve610w46f	4a	30
+高尾 蕎麦と雑穀料理 杜々 - とと	0xipn15atj	0	u3
+高尾製作所	0w7a30xtpe	2h	18
+高尾製作所 七条工場	0w4ck0xsqz	47	19
+高尾製粉製麺	0vv4p0vd6f	5i	2r
+高尾西公園	0tpve0n9jn	3g	128
+上恩方駐在所 高尾警察署	0xlf11571k	58	u3
+高尾警察署	0xjh615cu0	58	u3
+高尾警察署めじろ台交番	0xj2415dpn	58	u3
+高尾警察署下恩方駐在所	0xlbu15a6d	58	u3
+高尾警察署元八王子交番	0xksb15cce	58	u3
+高尾警察署前	0xjfe15ctc	31	u3
+高尾警察署前バス停	0xjf615ct5	31	u3
+高尾警察署多摩御陵警備派出所	0xjh315c2t	58	u3
+高尾警察署寺田団地駐在所	0xhhr15dqt	58	u3
+高尾警察署散田交番	0xjpl15db2	58	u3
+高尾警察署東浅川駐在所	0xizq15chz	58	u3
+高尾警察署横川町交番	0xkvt15ddp	58	u3
+高尾警察署西寺方駐在所	0xm9g15ank	58	u3
+高尾警察署西浅川駐在所	0xiue15az2	58	u3
+高尾警察署諏訪交番	0xlil15chm	58	u3
+高尾警察署長房町交番	0xjz315cv9	58	u3
+高尾警察署館ヶ丘駐在所	0xhvg15c7k	58	u3

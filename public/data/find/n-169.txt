@@ -1,0 +1,2600 @@
+JA福島さくら 農産物直売所 旬の庭大槻店	119rx17jur	2u	15f
+JA福島さくら 郡山喜久田総合支店	11f7217l11	4b	15f
+JA福島ビル	1257117up4	3n	15b
+JA秋田おばこ 中仙支店	15w961813t	3d	15u
+JA秋田おばこ 仙北支店	15pdl17z88	5g	15u
+JA秋田おばこ 仙南支店	15l4i17z5g	3d	165
+JA秋田おばこ 大曲北支店	15r8l17wnz	3d	15u
+JA秋田おばこ 大曲常保寺倉庫 品質向上物流合理化施設	15qwy17wem	4b	15u
+JA秋田おばこ 大曲支店	15orq17vtb	5g	15u
+JA秋田おばこ 畑屋支店	15npy182k7	3d	165
+JA秋田おばこ 畑屋資材センター	15nqc182i3	3d	165
+JA秋田おばこ 豊成支店	15wrf184ea	4b	15u
+JA秋田おばこ 農業倉庫	15qyd17wf6	4b	15u
+JA秋田しんせい	159oa16oum	5g	15l
+JA秋田しんせいSS 鳥海給油センター	15607179v2	2e	162
+JA秋田しんせいサービス本荘中央SS	15h0l17119	2e	162
+JA秋田しんせい 上川大内支店	15m3k17cl3	4b	162
+JA秋田しんせい 仁賀保自動車センター	15c2n16sfe	5g	15l
+JA秋田しんせい 大内支店	15o9r172qp	5g	162
+JA秋田しんせい 大内支店	15odl173mj	3d	162
+JA秋田しんせい 本荘支店	15jfn16yuo	5g	162
+JA秋田しんせい 東由利支店	15dfj17gyx	5g	162
+JA秋田しんせい 由利支店	15ec6173tj	5g	162
+JA秋田しんせい 由利支店	15eh9172sr	5g	162
+JA秋田しんせい矢島SS	157uj175zq	2e	162
+JA秋田しんせい笹子SS	14yfj17hni	2e	162
+JA秋田しんせい 西目支店	15grp16whl	5g	162
+JA秋田しんせい 象潟町	155xe16nkz	5g	15l
+JA秋田しんせい農業協同組合 鳥海総合支店	155s9179we	5g	162
+JA秋田しんせい 金浦支店	159wc16oxc	4b	15l
+JA秋田なまはげライフサービス 本社	169xf176az	3d	164
+JA秋田なまはげ 低温倉庫	169wk176ag	4b	164
+JA秋田なまはげ 飯島支店	16d6d172jo	5g	164
+JA秋田ふるさと	15ezu181xx	3d	15z
+JA秋田ふるさと ケアプランセンター旭	15elc17zcj	3c	15z
+JA秋田ふるさと ジュース加工工場	157tu182a9	47	15z
+JA秋田ふるさと ぶどう集出荷所	15ckf185jy	4b	15z
+JA秋田ふるさと 十文字支店	157g717zdn	3n	15z
+JA秋田ふるさと十文字農産物検査場	157tc17yvs	3d	15z
+JA秋田ふるさと 営農センター	15cb817sku	3d	15z
+JA秋田ふるさと 増田支店	155vh1826w	3d	15z
+JA秋田ふるさと 大森営農センター	15gfd17shs	3d	15z
+JA秋田ふるさと 大森支店	15ggk17shz	5g	15z
+JA秋田ふるさと 大雄営農センター	15fr417w1s	3d	15z
+JA秋田ふるさと 大雄支店	15fpf17vti	3d	15z
+JA秋田ふるさと 山内資材店舗	15bhx1871t	4a	15z
+JA秋田ふるさと 平鹿支店	15aho17xi5	3d	15z
+Ja秋田ふるさと 平鹿総合支店	15ah017xho	4a	15z
+JA秋田ふるさと 平鹿総合支店 醍醐選果場	159gh180px	3d	15z
+JA秋田ふるさと 本店	15dzl182m0	3d	15z
+JA秋田ふるさと 沼館倉庫	15coi17sg6	4b	15z
+JA秋田ふるさと 深間内倉庫	15c2417z8h	4b	15z
+Ja 秋田ふるさと (秋田ふるさと農業協同組合)	15dyv182lt	3d	15z
+JA秋田ふるさと 職員駐車場	15dty182nq	5k	15z
+JA秋田ふるさと 農産物総合分析センター	15bqb17tx0	3d	15z
+JA秋田ふるさと 野菜集出荷所	15g9417zv2	4b	15z
+JA秋田ふるさと 金沢営農センター	15j2n183c9	3d	15z
+JA秋田ふるさと 金沢支店	15j7o183i3	3d	15z
+JA秋田ふるさと 雄物川支店	15cpu17sg5	3d	15z
+JA秋田ふるさと 集荷センター	15cb817snj	3d	15z
+JA秋田やまもと 八竜支店	172qv16x1s	5g	15m
+JA秋田やまもと農協 沢目支店	17hyi16y6a	5g	15r
+JA秋田やまもと 野菜集出荷施設	172sz16x2i	4b	15m
+JA秋田中央省	169j81721p	3d	164
+JA秋田北	17gab180g0	5g	15w
+JA秋田厚生連 平鹿総合病院	15e5j181k3	4v	15z
+JA秋田電算センター	169d11747e	3n	164
+種子屋久農業協同組合(JA種子屋久) 上屋久支所	0mbyz0mnqs	5g	1fv
+種子屋久農業協同組合(JA種子屋久) 中種子支所	0mknd0nhn3	5g	1fd
+種子屋久農業協同組合(JA種子屋久) 南種子支所	0mbks0nd8b	5g	1fl
+種子屋久農業協同組合(JA種子屋久) 屋久支所	0lxyz0mmhq	5g	1fv
+種子屋久農業協同組合(JA種子屋久) 本所	0n0df0nk8i	5g	1g8
+JA稲敷 中部支店	0y7bx17k6v	4b	184
+稲敷農業協同組合(JA稲敷) 中部支店	0y7bw17k6y	5g	184
+JA稲敷新利根直売所	0y2s417gzs	3n	184
+JA稲敷東支店	0y51o17tu1	5g	184
+稲敷農業協同組合(JA稲敷) 東部支店	0y52b17um0	5g	184
+JA稲敷 河内支店	0y1ko17dzv	5g	17z
+稲敷農業協同組合(JA稲敷) 西部支店	0y2ti17h10	5g	184
+JA穀類共同乾燥調製施設	0whcb0v6f5	4b	2s
+JAおやま思川ホール前	0yymm16e0t	31	vu	JA穂積支店前
+JA竹駒支店	14sii1ac6v	5g	ob
+JA 笠懸SS	0z59b15bw6	2e	16a
+JA第10駐車場	0uzzc0x0z0	5k	f5
+JA第36号駐車場	0uzzl0x0xd	5k	f5
+Ja筑前あさくらうどんコーナー	0soqn0mzhb	1	12y
+JA筑前あさくらセルフステーション杷木	0sn270n64f	2e	12y
+JA筑前あさくら三輪カントリー	0ss0u0mri7	4a	13f
+Ja筑前あさくら中部総合選果場	0sr4o0mvpe	5i	12y
+Ja筑前あさくら加工センター	0soq00mzfx	1p	12y
+JA筑前あさくら夜須選果場	0sudx0mpb1	4a	13f
+Ja筑前あさくら宝珠山営農センター	0spkl0navp	5g	12z
+Ja筑前あさくら志波支店	0snk20n40n	5g	12y
+JA筑前あさくら昭和カントリーエレベーター	0suu30mqg8	4a	13f
+Ja筑前あさくら 朝倉柿選果場	0solc0mzg7	2a	12y
+JA筑紫	0sxr80mi7i	4b	13h
+JA筑紫 やすらぎ会館那珂川	0sy570md62	4a	13t
+JA筑紫 ゆめ畑 太宰府店	0syxl0mkm8	48	12m
+筑紫農業協同組合(JA筑紫) 下大利支店	0sz9f0mh33	5g	12l
+筑紫農業協同組合(JA筑紫) 二日市支店	0sxev0mjej	5g	13h
+筑紫農業協同組合(JA筑紫) 二日市東出張所	0swwp0mk1t	5g	13h
+筑紫農業協同組合(JA筑紫) 光支店	0t08l0mfh3	5g	12x
+JA筑紫 南畑支店	0suzq0mcj3	4a	13t
+筑紫農業協同組合(JA筑紫) 南畑支店	0suzz0mciw	5g	13t
+筑紫農業協同組合(JA筑紫) 原田支店	0stry0mlhh	5g	13h
+筑紫農業協同組合(JA筑紫) 向佐野支店	0syeb0mhzg	5g	12m
+筑紫農業協同組合(JA筑紫) 大土居支店	0sz1t0mene	5g	12x
+筑紫農業協同組合(JA筑紫) 大野城支店	0t06o0mgxe	5g	12l
+筑紫農業協同組合(JA筑紫) 大野東支店	0t1mf0mhda	5g	12l
+JA筑紫 太宰府中央支店	0syqf0mk47	5g	12m
+筑紫農業協同組合(JA筑紫) 太宰府中央支店	0syqg0mk43	5g	12m
+JA筑紫 太宰府支店	0sz7x0mko3	5g	12m
+筑紫農業協同組合(JA筑紫) 太宰府支店	0sz7v0mko3	5g	12m
+筑紫農業協同組合(JA筑紫) 安徳支店	0symg0mcy4	5g	13t
+筑紫農業協同組合(JA筑紫) 山口支店	0svfp0mjo4	5g	13h
+筑紫農業協同組合(JA筑紫) 山家支店	0sw6w0mo14	5g	13h
+筑紫農業協同組合(JA筑紫) 山田支店	0t1340mg37	5g	12l
+筑紫農業協同組合(JA筑紫) 御笠支店	0syof0mmmf	5g	13h
+筑紫農業協同組合(JA筑紫) 日の出支店	0t0t20megh	5g	12x
+JA筑紫 春日南支店	0sz5n0mfwb	4b	12x
+筑紫農業協同組合(JA筑紫) 春日南支店	0sz5p0mfwc	5g	12x
+筑紫農業協同組合(JA筑紫) 春日市役所内出張所	0t06g0mfyp	5g	12x
+筑紫農業協同組合(JA筑紫) 春日支店	0szxv0med0	5g	12x
+筑紫農業協同組合(JA筑紫) 本店	0sxrh0mi7h	5g	13h
+Ja筑紫 本店 企画管理部	0sxre0mi7j	3d	13h
+筑紫農業協同組合(JA筑紫) 榎寺出張所	0syay0mj71	5g	12m
+筑紫農業協同組合(JA筑紫) 水城支店	0sysc0mirn	5g	12m
+筑紫農業協同組合(JA筑紫) 片縄支店	0sz3j0mc8b	5g	13t
+JA筑紫牛頸支店	0sxrz0mfzc	5g	12l
+筑紫農業協同組合(JA筑紫) 筑紫駅前支店	0surx0mm5y	5g	13h
+JA筑紫 米工房 中部グリーン店	0t07g0mgvg	48	12l
+Ja筑紫西部グリーン店	0sylj0mcyi	2a	13t
+JA筑紫 那珂川支店	0sxlu0mc1i	5g	13t
+JA筑紫那珂川支店	0sxbx0mc8a	5g	13t
+筑紫農業協同組合(JA筑紫) 那珂川支店	0sxle0mc1p	5g	13t
+筑紫農業協同組合(JA筑紫) 針摺支店	0swj20mkm9	5g	13h
+筑紫農業協同組合(JA筑紫) 阿志岐出張所	0swqy0mm8g	5g	13h
+JA 米沢北部SS/ ジェイエイサービスおきたま	12gjv17318	2e	ke
+JA粕屋 やすらぎ会館すえ斎場	0t49a0mi9u	3d	13v
+JA粕屋久山支所	0t9wk0mhub	5g	123
+粕屋農業協同組合(JA粕屋) 久山支所	0t8xe0milk	5g	123
+粕屋農業協同組合(JA粕屋) 仲原支所	0t6e60mg2q	5g	13k
+JA粕屋 北部プラザ	0tewq0mgui	3o	12d
+粕屋農業協同組合(JA粕屋) 古賀インター支所	0tewu0mguj	5g	12d
+粕屋農業協同組合(JA粕屋) 古賀支所	0tffd0mfwn	5g	12d
+粕屋農業協同組合(JA粕屋) 宇美支所	0t3170mj6h	5g	12n
+粕屋農業協同組合(JA粕屋) 志免支所	0t4dz0mgwn	5g	12v
+JA粕屋 新宮支所	0tdur0mdrq	3d	12w
+粕屋農業協同組合(JA粕屋) 新宮支所	0tdu10mds2	5g	12w
+粕屋農業協同組合(JA粕屋) 本所	0t7980mhth	5g	13k
+粕屋農業協同組合(JA粕屋) 篠栗支所	0t7370mjkq	5g	13j
+粕屋農業協同組合(JA粕屋) 須恵支所	0t4ct0mipc	5g	13v
+JA精米所	0x3lk15k9h	4b	111
+JA糸島アグリ店舗	0t2kv0ltt3	3n	13l
+JA糸島 前原支店	0t2f30lvmw	3d	13l
+糸島農業協同組合(JA糸島) 前原支店	0t2f60lvmu	5g	13l
+JA糸島 加布里支店	0t12o0lt6y	5g	13l
+糸島農業協同組合(JA糸島) 加布里支店	0t11u0lt61	5g	13l
+Ja糸島営農総合センター	0t2kr0ltt0	3d	13l
+JA糸島園芸流通センター	0t2j30ltub	3n	13l
+糸島農業協同組合(JA糸島) 引津支店	0t2ks0ltwe	5g	13l
+糸島農業協同組合(JA糸島) 志摩支店	0t41w0ltl4	5g	13l
+糸島農業協同組合(JA糸島) 怡土支店	0t13w0lywc	5g	13l
+糸島農業協同組合(JA糸島) 波多江支店	0t2nd0lx2x	5g	13l
+JA糸島産直市場 伊都菜彩	0t1zi0lx7q	48	13l
+糸島農業協同組合(JA糸島) 福吉支店	0sxv50llso	5g	13l
+糸島農業協同組合(JA糸島) 西部支店	0syvp0lsby	5g	13l
+糸島農業協同組合(JA糸島) 雷山支店	0t0g40lwly	5g	13l
+JA紀の里	0uk890wxfb	3d	ba
+JA紀ノ里ファーマーズマーケットめっけもん広場	0ulq40wwmf	5i	ba
+Ja紀の里 めっけもん広場	0ulqh0wwm0	48	ba
+JA紀の里 丸百選果場	0uj9j0wxdi	48	ba
+JA紀の里 川原選果場	0umke0x2jy	47	ba
+Ja紀の里桃山支所 ふれあい市場	0uixg0wvz5	48	ba
+Ja紀の里貴志川支所営農 購買	0uh8s0wtli	1f	ba
+JA紀の里 農産物流通センター	0uleh0x1lq	5i	ba
+JA紀の里 那賀ふれあい市場	0ulyu0x3h9	5i	ba
+JA紀の里 那賀支所	0ulfq0x39r	4b	ba
+Ja紀の里那賀支所営農 購買	0ulfp0x39w	1f	ba
+JA紀の里 那賀流通センター	0ulcv0x39p	4b	ba
+JA紀の里 鞆渕集出荷場	0uh620x3p6	4b	ba
+JA紀北かわかみ かつらぎ南支店	0ulsa0x6ag	4b	al
+紀北川上農業協同組合(JA紀北かわかみ) かつらぎ南支店	0ulsr0x6aa	5g	al
+紀北川上農業協同組合(JA紀北かわかみ) かつらぎ支店	0umte0x7g3	5g	al
+紀北川上農業協同組合(JA紀北かわかみ) かつらぎ東支店	0unaf0x9sy	5g	al
+JA紀北かわかみデイサービスセンター えびすかつらぎ	0umry0x6j1	3c	al
+JAバンク	0umtq0x9ty	5g	al	JA紀北かわかみ 三谷グリーン店ATM
+紀北川上農業協同組合(JA紀北かわかみ) 九度山支店	0umpw0xcgx	5g	aq
+JA紀北かわかみ 妙寺総合選果場	0unpx0x9oy	4b	al
+紀北川上農業協同組合(JA紀北かわかみ) 本店	0unhy0xcju	5g	b4
+Ja紀北かわかみ橋本支店	0uojw0xfwl	5g	b4
+紀北川上農業協同組合(JA紀北かわかみ) 橋本東支店	0upm00xjdq	5g	b4
+紀北川上農業協同組合(JA紀北かわかみ) 橋本西部支店	0up9g0xejz	5g	b4
+JA紀北かわかみ 高野口支店	0unj30xckk	5g	b4
+JA紀北かわかみ 高野支店	0ugqp0xemy	4b	be
+紀北川上農業協同組合(JA紀北かわかみ) 高野支店	0ugq40xemq	5g	be
+JA紀南 Aコープ	0tcpl0x1mz	2u	ao
+紀南農業協同組合(JA紀南) すさみ支所	0t1pv0x7o7	5g	am
+Ja紀南 とんだSs	0t9f20wzzj	2e	b9
+紀南農業協同組合(JA紀南) とんだ支所	0t9i80x02q	5g	b9
+紀南農業協同組合(JA紀南) 三栖支所	0tgdi0x2vz	5g	b7
+紀南農業協同組合(JA紀南) 上秋津支所	0ther0x0l5	5g	b7
+JA紀南中央SS	0tgh60wzbu	2e	b7
+紀南農業協同組合(JA紀南) 中央支所	0tghz0wzdh	5g	b7
+JA紀南中央購買センターCopia	0tgfi0wzc4	4b	b7
+JA紀南 串本支所	0svet0xtof	5g	ap
+紀南農業協同組合(JA紀南) 串本支所	0sver0xtoi	5g	ap
+紀南農業協同組合(JA紀南) 口熊野支所	0te090x3p0	5g	ao
+JA紀南 富田支所 白浜町農業会館	0t9hk0x02i	4b	b9
+紀南農業協同組合(JA紀南) 新庄支所	0teik0x0my	5g	b7
+JA紀南日置SS	0t3850x2k7	2e	b9
+紀南農業協同組合(JA紀南) 日置出張所	0t3130x450	5g	b9
+JA紀南 朝来支所	0tcnt0x1nl	5g	ao
+紀南農業協同組合(JA紀南) 朝来支所	0tcnz0x1nh	5g	ao
+紀南農業協同組合(JA紀南) 東支所	0tfo20wzus	5g	b7
+紀南農業協同組合(JA紀南) 栗栖川出張所	0tjv90x8qr	5g	b7
+JA紀南田辺支所	0tflc0wyqs	5k	b7
+紀南農業協同組合(JA紀南) 田辺支所	0tfln0wyqd	5g	b7
+JAバンク JA紀南白浜支所	0tbzi0ww76	5g	b9	JA紀南 白浜支所
+紀南農業協同組合(JA紀南) 白浜支所	0tbwo0ww53	5g	b9
+JA紀南白浜支所駐車場	0tbz50ww7e	5k	b9
+紀南農業協同組合(JA紀南) 芳養谷支所	0tip70wwqw	5g	b7
+JA紀南鮎川支所	0tf5h0x71u	5g	b7
+紀南農業協同組合(JA紀南) 鮎川支所	0tfeq0x6u3	5g	b7
+Ja紀州 フレッシュマート	0tro10whjo	4a	ay
+Ja紀州中央	0tsgo0whan	5g	ay
+JA紀州中央会御坊支所	0tri70whjq	5g	ay
+紀州農業協同組合(JA紀州) 中津支店	0tx7q0wrrr	5g	b0
+紀州農業協同組合(JA紀州) 切目出張所	0tkp60wnvu	5g	as
+紀州農業協同組合(JA紀州) 切目川出張所	0tnvi0wpor	5g	as
+JA紀州 南部出張所	0tido0wu3c	5g	an
+紀州農業協同組合(JA紀州) 南部出張所	0tidi0wu3a	5g	an
+紀州農業協同組合(JA紀州) 印南支店	0tm6o0wm96	5g	as
+紀州農業協同組合(JA紀州) 名田支店	0tmz60wjny	5g	ay
+紀州農業協同組合(JA紀州) 岩代出張所	0tje10wr1i	5g	an
+紀州農業協同組合(JA紀州) 川辺支店	0ttgq0wjif	5g	b0
+紀州農業協同組合(JA紀州) 日高支店	0tugi0wgjz	5g	b1
+紀州農業協同組合(JA紀州) 本店	0tsg60whdb	5g	ay
+紀州農業協同組合(JA紀州) 梅の郷支店	0tk470wuyn	5g	an
+紀州農業協同組合(JA紀州) 湯川支店	0tssq0whu4	5g	ay
+紀州農業協同組合(JA紀州) 由良支店	0txxc0wfbv	5g	b8
+紀州農業協同組合(JA紀州) 稲原出張所	0tpg20wnc0	5g	as
+紀州農業協同組合(JA紀州) 龍神支店	0ts3f0x72n	5g	b7
+紀州農業協同組合(JA紀州) 美山支店	0tyv50wxob	5g	b0
+JA紀州 美浜支店	0ts610wfhw	5g	bc
+紀州農業協同組合(JA紀州) 美浜支店	0ts5z0wfht	5g	bc
+紀州農業協同組合(JA紀州) 高城出張所	0toem0wwth	5g	b7
+JA経済センター	0wx3j10942	3d	rx
+JA経済センター前	0wipl0xh6p	31	16
+JA綾町 本所	0ppr80o4eg	4b	ih
+Ja総和支店	0ynu416c1l	4a	17j
+JA緑茶加工施設	0w82411mf4	4b	ry
+JA美瑛オートセンター	1ekkl1c5ha	59	82
+JA美里SS	0dluy0gqrq	2e	x3
+JA美里集出荷場	0dnfn0gr59	4b	x3
+JA美馬ふれあいセンター	0u5uw0ud2v	48	q8
+美馬農業協同組合(JA美馬) 本所	0u5ht0ucyt	5g	q8
+美馬農業協同組合(JA美馬) 美馬支所	0u45l0u42l	5g	q8
+JA羽地セルフSS	0e6ja0h5za	2e	wr
+JA羽茂	1291e139d5	4b	sy
+JA羽茂 大崎支所	12b9w13awb	4b	sy
+鹿児島県鹿屋市ja 肝付吾平町	0oabz0ncxv	2e	1ge
+JA胎内市	12pjs15kuw	3d	tp
+JA能登わかば 七尾支店	10jb010dvs	5g	zd
+Ja能登わかば中島支店	10ool104cq	3d	zd
+JA能登わかば 中能登町支店	10dp3108qm	5g	ze
+JA能美中央	0z9s10zd5o	4b	zr
+能美農業協同組合(JA能美) 寺井支店	0z8bs0zcjj	5g	zr
+JA能美 川北支店	0zan20zgrj	5g	zj
+JA能美 川北支店	0zb2f0zf3l	5g	zn
+能美農業協同組合(JA能美) 本店	0z9s00zd6c	5g	zr
+JA能美本店セルフSS	0z9sb0zd3u	2e	zr
+JA能美 辰口セルフSS	0z9lg0zisc	2e	zr
+JA能美 辰口支店	0z9ib0zied	4b	zr
+能美農業協同組合(JA能美) 辰口支店	0z9j30zidt	5g	zr
+JA興津支所前	0wa7913pdp	31	1da
+JA花咲ふくい	0yjgg0yxm6	2e	11l
+Ja花咲ふくいソートフル芦原	0yrti0ypl4	5i	11h
+Ja花咲ふくいファーマーズマーケットきららの丘そば処 みの吉	0yt7u0yqfi	28	11h
+JA花咲ふくい 三国給油所	0yri60ymto	2e	11l
+Ja花咲ふくい 坂井カントリーエレベーター	0yn8t0yrgy	2a	11l
+Ja花咲ふくい旅行センター	0ync50ysi3	5g	11l
+Ja花咲ふくい 芦原給油所	0yrp80yqd6	2e	11h
+Ja花咲ふくい高椋東支店	0ykka0ywbg	5g	11l
+JA花園	0yjxs157n3	28	cu
+JA花園	0ykgq1578f	5g	cu
+花園農業協同組合(JA花園) 本所	0ykgm1578b	5g	cu
+JA花園 農協直営食堂	0yjy0157mm	5j	cu
+JA花園 農産物直売所	0yjxq157ol	5i	cu
+JA花巻 カントリーエレベーター	15lg0195w3	4b	o3
+Ja花巻 北上営農センター	15ehy1980d	4a	nn
+JA芸南	0unk30rfcx	4a	pj
+JA芸南本所	0uonj0rh4z	5g	pj
+JA苓北SS	0qtex0ljtb	2e	z3
+Ja若狭Ja葬祭西部やすらぎホール	0x7590xfcz	3d	11w
+JA常陸金砂郷支店前	0zfzd17uzr	31	17u	JA茨城みずほ前
+JA茨城みずほ 里美SS	0zvhi17wwf	2e	17u
+JA茨城みなみ	0y7f516ylz	5g	17a
+夢とりで JA茨城みなみ農産物直売所	0y3qj170p3	5i	17i
+JA茨城むつみ	0yp7b16hbb	4b	17j
+JA茨城むつみ会館	0yk3a16g3l	4b	17n
+JA茨城むつみ品質管理センター	0ykzn16giu	4b	17j
+JA茨城むつみ境グリーンショップ・配送センター	0yh5f16hz0	4b	17l
+JA茨城むつみ境支店	0yk2s16g8h	4b	17n
+JA茨城むつみ境第二出荷所	0yh0u16hq9	4b	17l
+JA茨城むつみ第一集出荷所	0yk4j16g4z	4b	17n
+Ja茨城厚生連総合病院 水戸協同病院 東棟	0z3ci17vla	4v	17y
+茨城旭村農業協同組合(JA茨城旭村) 本店	0yrxv17yye	5g	18c
+茨城県信用農業協同組合連合会(JA茨城県信連) 本店	0z3c317vdx	5g	17y
+JA茨城西南医療センター病院	0yjrh16fgp	4v	17n
+JA茨木市 フーズマーケット みしま館	0vs250xedr	48	fo
+茨木市農業協同組合(JA茨木市) 中支店	0vtaj0xc2d	5g	fo
+茨木市農業協同組合(JA茨木市) 北支店	0vwcf0x9xt	5g	fo
+茨木市農業協同組合(JA茨木市) 南支店	0vpw00xede	5g	fo
+JA茨木市営農経済センター	0vtaz0xc0o	3n	fo
+茨木市農業協同組合(JA茨木市) 本店	0vron0xcm4	5g	fo
+Ja茨木市本所	0vroo0xcm0	5i	fo
+JA草津市 アオバナ支店	0w7dl0y7og	5g	xt
+JA草津市 山田支店	0w7i20y571	5g	xt
+JA草津市 常盤支店	0w9lw0y6gp	5g	xt
+JA草津市 志津支店	0w5tm0y8jb	5g	xt
+JA草津市 本店	0w7sz0y676	5g	xt
+JA草津市 笠縫支店	0w7sz0y676	5g	xt
+JA草津市 老上支店	0w5qw0y5rj	5g	xt
+JA草津市 老上東支店	0w55e0y6nu	5g	xt
+JA草津市 草津支店	0w6kd0y7l6	5g	xt
+JA草津野菜センター	0w80o0y4fv	5i	xt
+JA菅平 農産物直売所 (Aコープ 菅平店)	0zff213and	48	193
+JA菅谷支所前	0z9sm17xe1	31	18b
+JA菊川中央支店	0vlj012rky	31	1d4
+JA菊池	0rpol0n7pj	5g	z5
+熊本県菊池市 Ja菊池 パシオン	0rpms0n7px	3h	z5
+熊本県菊池市 Ja菊池 パシオン	0rr6o0n9pm	3h	z5
+菊池地域農業協同組合(JA菊池) 七城中央支所	0rsmg0n2hc	5g	z5
+菊池地域農業協同組合(JA菊池) 合志中央支所	0rmuq0n5a4	5g	y7
+菊池地域農業協同組合(JA菊池) 大津中央支所	0rldn0nat8	5g	yb
+菊池地域農業協同組合(JA菊池) 旭志中央支所	0rqgt0n8ly	5g	z5
+菊池地域農業協同組合(JA菊池) 泗水中央支所	0rpf40n38v	5g	z5
+JA菊池給油所	0rjb80n80x	2e	z6
+JA菊池菊池中央	0rtfj0n6bc	3d	z5
+JA菊池 菊池中央SS	0rtkc0n65n	2e	z5
+菊池地域農業協同組合(JA菊池) 菊池中央支所	0rtfo0n6bm	5g	z5
+JA菊池 菊陽SS	0rjbi0n810	2e	z6
+菊池地域農業協同組合(JA菊池) 菊陽中央支所	0rkna0n7tp	5g	z6
+菊池地域農業協同組合(JA菊池) 西合志中央支所	0rnuf0n0mf	5g	y7
+JA菊間	0u3730rj36	31	qg
+JA萩間支店	0vjfa12ynq	31	1d2
+Ja葬儀式場虹のホール	0w5ui16omd	3d	ai
+JA葬祭	0sho30ucjb	3s	1ea
+JA葬祭	0y9dv16ubr	40	17a
+JA葬祭	0yduw173ej	3s	17b
+JA葬祭 JAライフ新潟 白根営業所	126td14tpm	4a	t9
+JA葬祭 エトワールれいほく	0qt9c0ljtp	4a	z3
+グリーンたまな JA葬祭 グリーン会館	0rp660mlx8	3s	yu
+JA葬祭 セレモニーホールいわて	166y619bwh	3n	o0
+JA葬祭 ソートフル芦原	0yrtg0yplh	4a	11h
+JA葬祭 ソートフル金津	0yqwa0ysv4	4a	11h
+JA葬祭 プリエールほんど	0qp4t0lunx	4a	yc
+JA葬祭むさしのホール鴻巣	0yfkd15uma	3d	dd
+JA葬祭 やすらぎホール・せんまや	14jqd19qil	4a	nh
+JA葬祭やすらぎ西部	0p5ay0ms95	4a	1ft
+Ja葬祭やすらぎ西部斎場(姶良)	0p5ax0ms98	3d	1ft
+JA葬祭やすらぎ館	0oxfh0mk18	4a	1gd
+Ja葬祭 三豊事業所 協同セレモニー会館 観音寺	0u9q60tbuf	3d	1ds
+JA葬祭中部やすらぎホール	0x6dn0xu83	4a	11n
+JA葬祭会館 やすらぎホールいしこし	1476819ekh	4a	hv
+JA葬祭会館ルミエールこうち	0t2ae0t2se	4a	1eo
+JA葬祭会館清香苑けたか	0x98v0u65c	3d	1f8
+JA葬祭会館 蓮月季	12mey18paw	3s	h2
+Ja葬祭・協同セレモニー会館	0ujfa0tnlb	3d	1dh
+Ja葬祭協同セレモニー会館	0uhpt0tkia	3d	1di
+JA 葬祭場 あいりす	10zj417m4q	4a	15h
+JA葬祭天祥館	0omw10miog	4a	1gd
+JA葬祭天祥館	0oqhs0mjef	4a	1gd
+JA葬祭天祥館法要会館	0oqii0mjfy	4a	1gd
+JA葬祭東部やすらぎホール	0x5720xz00	4a	11t
+JA葬祭 牛深斎場	0q5vk0lhwo	4a	yc
+JA葬祭 虹のホール	0vez20z8na	3d	l
+JA葬祭虹のホール伊勢	0v37q0zovk	3d	2
+JA葬祭西部やすらぎホール	0x73g0xfhc	40	11w
+蒲郡市農業協同組合(JA蒲郡市) 三谷支店	0vr4110yr4	5g	sh
+JA蒲郡市中部支店	0vsf810xca	5g	sh
+JA蒲郡市営農センター	0vsh310x7a	4b	sh
+Ja蒲郡市営農部農機センター	0vsh310x7d	2t	sh
+蒲郡市農業協同組合(JA蒲郡市) 塩津支店	0vs2k10vfd	5g	sh
+蒲郡市農業協同組合(JA蒲郡市) 大塚支店	0vr4m1123n	5g	sh
+Ja蒲郡市店舗部西部生活センター	0vpvr10tth	3o	sh
+蒲郡市農業協同組合(JA蒲郡市) 形原支店	0vqb510tsu	5g	sh
+JA蒲郡市本店	0vsfp10x4i	5g	sh
+蒲郡市農業協同組合(JA蒲郡市) 本店	0vsff10x4j	5g	sh
+蒲郡市農業協同組合(JA蒲郡市) 東部支店	0vs5m10yn7	5g	sh
+蒲郡市農業協同組合(JA蒲郡市) 西浦支店	0vovp10tmr	5g	sh
+メセナ JA藤岡西部SS	0ytkq14t00	2e	173
+JA虹のホール	0d9o90gig1	4a	xe
+JA虹のホール	0y3m413399	3d	19s
+JA虹のホールアップルしゃぼん玉館	0zwqr13cb5	4a	197
+JA虹のホールさかき	0zagl12z14	3s	19j
+JA虹のホール はた	0yqoj12bmz	4b	1ab
+Ja虹のホールレゼール仁井田	1667k175g4	3d	164
+JA虹のホール明和	0v5130zlqt	4a	f
+JA西いわみ中央支所	0vggj0pdn3	5g	oo
+Ja西いんば 戸手たてさんちょくかん いんざいてん	0xvgu176sq	48	9d
+JA西びわこ 本店	0wv010yc0v	5g	xy
+JA西びわこ 高島支店	0ws5e0ybim	5g	xy
+JA西三河Jセルフ一色SS	0vqaq10iai	2e	sj
+Ja西三河グリーンセンター 幡豆店	0vpjy10on6	28	sj
+西三河農業協同組合(JA西三河) 一色中部支店	0vqi710i1b	5g	sj
+西三河農業協同組合(JA西三河) 一色東部支店	0vple10iz2	5g	sj
+西三河農業協同組合(JA西三河) 一色西部支店	0vrgg10hhi	5g	sj
+西三河農業協同組合(JA西三河) 三和支店	0vw4e10n8l	5g	sj
+西三河農業協同組合(JA西三河) 北部支店	0vw5s10ki6	5g	sj
+JA西三河 吉田支店	0vpks10ldz	3d	sj
+西三河農業協同組合(JA西三河) 吉田支店	0vpjf10let	5g	sj
+西三河農業協同組合(JA西三河) 室場支店	0vual10ne8	5g	sj
+西三河農業協同組合(JA西三河) 寺津支店	0vsy810gyl	5g	sj
+Ja西三河小牧センター	0vs8z10lpc	2a	sj
+西三河農業協同組合(JA西三河) 幡豆支店	0vplx10opp	5g	sj
+西三河農業協同組合(JA西三河) 平坂支店	0vupe10hg5	5g	sj
+西三河農業協同組合(JA西三河) 平東支店	0vu3l10i5k	5g	sj
+西三河農業協同組合(JA西三河) 本店	0vurs10kff	5g	sj
+西三河農業協同組合(JA西三河) 横須賀支店	0vs9910lpi	5g	sj
+西三河農業協同組合(JA西三河) 福地支店	0vt7b10jhm	5g	sj
+JA西三河米中支店	0vx4e10kck	5g	sj
+西三河農業協同組合(JA西三河) 米中支店	0vx4e10kch	5g	sj
+西三河農業協同組合(JA西三河) 荻原支店	0vqgc10ky3	5g	sj
+西三河農業協同組合(JA西三河) 西ノ町支店	0vvwr10iqn	5g	sj
+JA西印旛	0xvj4176rn	5g	9d
+西印旛農業協同組合(JA西印旛) 本店	0xvj1176rm	5g	9d
+西印旛農業協同組合(JA西印旛) 東部支店	0xz1p17d5w	5g	9x
+Ja西印旛白井中央梨選果場組合	0xvx316zy0	3d	a1
+Ja西大寺やすらぎ会館	0vemx0u28o	3d	mx
+JA西宇和中央選果場	0sui60qnmm	2a	qj
+JA西宇和保内支店	0swg50qlwn	2e	qj
+Ja西宇和流通センター	0swkt0qtd6	3d	qm
+ヤマザキワイショップJa西宇和舌田店	0st6y0qm0l	2k	qj
+JA西宇和農業協同組合 矢野崎支店	0suut0qmoj	5g	qj
+JA西日本くみあい飼料四国支店営業課・業務課動薬・資材	0upgy0toe4	4a	1dk
+JA西春支店	0wodp104ma	3n	r2
+西春日井農業協同組合(JA西春日井) 師勝支店	0wof4106yb	5g	r2
+西春日井農業協同組合(JA西春日井) 新川支店	0wl7m1045s	5g	s8
+西春日井農業協同組合(JA西春日井) 春日支店	0wnqt103gb	5g	s8
+西春日井農業協同組合(JA西春日井) 清洲支店	0wm3f1032b	5g	s8
+西春日井農業協同組合(JA西春日井) 西春支店	0woef104mm	5g	r2
+JA西春日井 西枇杷島支店	0wkzb105gi	3d	s8
+西春日井農業協同組合(JA西春日井) 西枇杷島支店	0wkzg105g3	5g	s8
+西春日井農業協同組合(JA西春日井) 青山支店	0wp7l108pt	5g	sl
+西春日井農業協同組合(JA西春日井) 鹿田支店	0wosp1064t	5g	r2
+Ja西条ときめき水都市本店	0tty00s8u5	5i	qw
+JA西条氷見支所	0ts8f0s54g	5g	qw
+JA西東京	0xuov15ch4	31	vl
+JA西東京 かすみ直売センター	0xug315d4b	48	vl
+JA西東京 グリーンセンター	0xu891579f	5i	vl
+JA西東京 二俣尾支店	0xvdi156r1	5g	vl
+西東京農業協同組合(JA西東京) 二俣尾支店	0xvdg156r4	5g	vl
+JA西東京前	0xuny15ciw	31	vl
+西東京農業協同組合(JA西東京) 古里支店	0xwbm151px	5g	uf
+JA西東京古里経済店舗	0xwbg151q6	4a	uf
+JA西東京 吉野支店	0xu801578s	5g	vl
+JA西東京専用駐車場	0xucl15b70	5k	vl
+JA西東京 小曽木支店	0xwun15bk8	5g	vl
+西東京農業協同組合(JA西東京) 小曽木支店	0xwuq15bkr	5g	vl
+Ja西東京指導経済部	0xug715d4b	1f	vl
+JA西東京 新町支店	0xti315dfj	5g	vl
+西東京農業協同組合(JA西東京) 新町支店	0xti315dfh	5g	vl
+JA西東京 本店	0xuog15chv	5g	vl
+西東京農業協同組合(JA西東京) 本店	0xuof15cid	5g	vl
+JA西東京 東青梅支店	0xudo15b78	5g	vl
+西東京農業協同組合(JA西東京) 東青梅支店	0xudq15b72	5g	vl
+JA西東京 河辺店	0xu7715c04	5g	vl
+JA西東京 調布支店	0xtrh15aex	5g	vl
+西東京農業協同組合(JA西東京) 調布支店	0xtrd15afg	5g	vl
+JA西東京駐車場	0xthg15dfp	5k	vl
+ファミリーマート JA西箕輪店	0y0xe12fbi	2k	198
+JA 西袋SS/ JAサービス夢みなみ	112hf17mu4	2e	15i
+JA西部共乾センター	0yx2v16bla	4b	vu
+JA西部支店前	0w7zm0x71u	31	v
+JA 西郷SS/ JAサービス夢みなみ	10r2p179j8	2e	15e
+Ja西都 いっちゃが広場	0pxu80ofwj	4a	ik
+JA計根別本所	1ec9j1h72a	5g	4j
+JA設楽給油所	0wd6g11o3c	2e	sk
+JA詫間支店	0uh9b0tbjl	30	1dg
+JA豊南レタス貯蔵庫	0u6w40taa4	4b	1ds
+JA豊橋	0vmcj117hx	3n	sp
+JA豊橋 Aコープ 産直プラザ二川	0vk9311f2x	2u	sp
+豊橋農業協同組合(JA豊橋) いなみ支店	0vh1k11ewh	5g	sp
+JA豊橋グリーンセンター	0vkoc118bu	2u	sp
+JA豊橋 グリーンセンター磯辺	0vkob118cx	48	sp
+JA豊橋 ジョイフル たかね	0vg0i11bu2	48	sp
+豊橋農業協同組合(JA豊橋) 中央支店	0viq3119fz	5g	sp
+豊橋農業協同組合(JA豊橋) 二川支店	0vk8l11f39	5g	sp
+豊橋農業協同組合(JA豊橋) 前芝支店	0voq1115vh	5g	sp
+豊橋農業協同組合(JA豊橋) 吉田方支店	0vnts118cw	5g	sp
+JA豊橋大村支店	0vp7y11ajn	5g	sp
+豊橋農業協同組合(JA豊橋) 大津支店	0viaw115y0	5g	sp
+豊橋農業協同組合(JA豊橋) 岩田支店	0vmef11cg7	5g	sp
+JA豊橋 本店総務部総務課	0vino119gt	3d	sp
+豊橋農業協同組合(JA豊橋) 東田支店	0vngu11bdc	5g	sp
+JA豊橋 産直プラザ二川	0vk8x11f2l	48	sp
+JA豊橋 産直プラザ岩田	0vmeg11cgg	48	sp
+JA豊橋石巻支店	0vq6e11ds0	5g	sp
+豊橋農業協同組合(JA豊橋) 磯辺支店	0vkow118cn	5g	sp
+JA豊橋 第一事業所	0vhju11fgm	3d	sp
+JA豊橋 西支店	0vmcl117ii	4b	sp
+豊橋農業協同組合(JA豊橋) 西支店	0vmcm117ik	5g	sp
+JA豊橋 開発相談センター	0vmcs117hs	4b	sp
+JA豊橋 駐車場	0vmb9117gu	5k	sp
+豊橋農業協同組合(JA豊橋) 高師原支店	0vjtq11bfg	5g	sp
+豊橋農業協同組合(JA豊橋) 高豊支店	0vfp9119ss	5g	sp
+豊頃町農業協同組合(JA豊頃町) 本所	1cw9l1eerj	5g	8e
+JA販売所	0xno015iz2	5f	uq
+JA 資材センター	1cplu1bsff	4a	5r
+JA資材店	1dsm21dx3o	4b	3x
+JA赤名マーケット	0w55p0r93n	2u	ov
+赤城橘農業協同組合(JA赤城たちばな) 北橘支所	0zbkd14tky	5g	16x
+JA赤城たちばな 本所	0zea914t3f	3d	16x
+赤城橘農業協同組合(JA赤城たちばな) 赤城支所	0zgpb14tc8	5g	16x
+JA赤生木出張所前	0of880lvik	31	1fi
+Ja越前たけふ コープたけふみどり館	0y44m0yp9e	48	11u
+Ja越前たけふ南条支店	0xxrl0ypke	5g	11k
+JA越前丹生 丹生膳野菜直売所	0ycrk0ylzw	48	11r
+JA越後おぢや千田支店	115j714bjx	5g	t5
+Ja越後おぢや片貝車輌農機センター	1184z14955	2t	t5
+JA越後さんとうメイプルこしじ	11a2c14aqs	4b	tr
+Ja越後さんとう 出雲崎格納整備工場	11km11448o	2a	sz
+Ja越後なか おか上川西	11gn914dec	5i	tr
+JA越後ながおか	11fxf14inx	5g	tr
+JA越後ながおか下川西支店	11hu414crx	4b	tr
+JA越後ながおか大豆乾燥調整施設	11f5o14akq	4b	tr
+Ja越後ながおか山古志支店	116zt14kgz	5g	tr
+JA越後ながおか 川崎給油所	11ejl14ger	2e	tr
+Ja越後ながおか日越支店	11ei014aj3	5i	tr
+JA越後ながおか栃尾支店	11h4n14poh	5g	tr
+JA越後ながおか精米施設	11c3e14f8u	3w	tr
+JA越後ながおか荷頃支店	11enx14oip	5g	tr
+Ja越後ながおか 農産物直売所とれたて旬鮮市なじらーて東店	11dwc14fug	48	tr
+Ja越後ながおか長岡支店	11e8q14g0q	2a	tr
+JA越後中央乾燥調製貯蔵施設	11wln14lpk	3d	tk
+Ja越後中央分水営農センター	11sze14g60	5i	tk
+JA越後中央吉田支店	11xaz14h9w	5g	tk
+JA越後中央四ツ郷屋	128q714hc5	4b	td
+JA越後中央国道給油所	11t0514g4b	2e	tk
+JA越後中央巻支店	1229014hhf	5g	te
+Ja越後中央弥彦営農センター	11x1q14eki	5g	t6
+JA越後中央東部園芸センター	127w714qay	3d	td
+JA越後中央柿集出荷場	1233e14g30	4b	te
+Ja越後中央潟東	122qr14nd3	1f	te
+Ja越後中央 西川営農センター	1254x14k2a	5g	te
+JA越後中央角田支店	1267514e6v	5g	te
+Ja越後中央黒埼	127sl14p5j	5i	td
+JA越後農機整備研修センター	12ilv15ef3	47	tf
+JA越智今治 ジョイスクエアSS	0u5d60ruer	2e	qg
+JA 越王の里	1234v14g4h	48	te
+Ja越谷市 グリーンマルシェ	0y36j16gyh	48	d9
+JA越谷市 中央支店	0y19e16dmp	3d	d9
+越谷市農業協同組合(JA越谷市) 北支店	0y4xp16ezc	5g	d9
+越谷市農業協同組合(JA越谷市) 南支店	0y01y16hbl	5g	d9
+越谷市農業協同組合(JA越谷市) 東支店	0y1vn16hma	5g	d9
+越谷市農業協同組合(JA越谷市) 西支店	0y3qz16d1x	5g	d9
+JA越谷市農産物直売所	0y36i16gxm	3d	d9
+JA越路さんどうこしじ中央支店	11a9r149mj	4b	tr
+JA足利サービス	0yxos15pet	59	w3
+足利市農業協同組合(JA足利) 北支店	0z2bc15qmk	5g	w3
+足利市農業協同組合(JA足利) 南支店	0yxim15qbf	5g	w3
+足利市農業協同組合(JA足利) 坂西支店	0z2nn15jwk	5g	w3
+JA足利山前	0z1om15la7	4b	w3
+足利市農業協同組合(JA足利) 山辺支店	0yyny15nug	5g	w3
+足利市農業協同組合(JA足利) 本店	0z0ob15qgg	5g	w3
+Ja足利本所	0z0oe15qgj	1f	w3
+足利市農業協同組合(JA足利) 東支店	0yze415rgt	5g	w3
+JA足利 毛野支店	0yze215rhc	5g	w3
+JA足利葉鹿支所	0z2nh15jww	4b	w3
+足利市農業協同組合(JA足利) 西支店	0z1ol15la4	5g	w3
+足利市農業協同組合(JA足利) 足利支店	0z10v15pwo	5g	w3
+JA跡地	0u59i0rpoo	3n	qg
+JA農作物直売所かみかわ館	0yrbh14ymv	48	d0
+JA農協	0u9pl0tje0	4a	1dg
+JA農協八木支店	0waza0xawr	3d	1d
+JA農業倉庫	10a4d11hvq	4b	it
+JA農業協同組合	0xf3k13p7n	4b	kq
+JA農業資材館	0w1sh0vlze	4a	3g
+JA農産物加工処理施設	15w7g1810n	47	15u
+JA農産物 直売所	11ay217n1k	4b	15f
+JA農産物直売所	0xc4615ysz	48	10w
+JA 農産物直売所 あだち菜の郷	0xsuk16g3j	5i	vj
+JA農産物直売所 きららの丘	0yt8d0yqfj	3n	11h
+Ja農産物直売所愛情館	11axv17n2j	5i	15f
+JA農産物直売所 食彩の森	0zpv014ya9	5i	16w
+JA農産物直売所 鶴ヶ島農産物直売所	0y5qd15jgi	2u	de
+JA造賀	0v1t90rcu7	31	pj
+道北なよろ農業協同組合	1g2h71c1ux	3d	4z	JA道北なよろ
+道北なよろ農業協同組合 名寄支所	1g7021c59p	3d	4z	JA道北なよろ
+道北なよろ農業協同組合 営農センター	1g8a11c4jy	3d	4z	JA道北なよろ
+道北なよろ農業協同組合 智恵文支所	1gdli1c0lp	3d	81	JA道北なよろ
+Ja道北なよろメカニックセンター	1g2ie1c1to	2a	4z
+Ja道北なよろ風連給油所	1g2l41c20l	59	4z
+JA道央	1cuat1agxt	48	4r
+JA道央 北広島支店	1d9qt1a7xx	5g	4n
+JA道央 千歳支店	1cy481aeom	3d	4r
+道央農業協同組合(JA道央) 千歳支店	1cy4c1aeop	5g	4r
+道央農業協同組合(JA道央) 大曲支店	1d8jg1a180	5g	4n
+道央農業協同組合(JA道央) 本店	1d4gn1a8pk	5g	5w
+道央農業協同組合(JA道央) 東千歳支店	1d41r1aq2q	5g	4r
+道央農業協同組合(JA道央) 江別支店	1djas1a70b	5g	6w
+道央農業協同組合(JA道央) 相生支店	1d1q51a9fp	5g	5w
+道央農業協同組合(JA道央) 野幌支店	1dhwp1a5al	5g	6w
+JA遠州中央 みなみ市場	0vlm112fdh	5i	1d6
+遠州中央農業協同組合(JA遠州中央) 下阿多古支店	0vwtx124fy	5g	1cw
+遠州中央農業協同組合(JA遠州中央) 中泉支店	0vj3u129a6	5g	1d3
+遠州中央農業協同組合(JA遠州中央) 佐久間支店	0wcgz126kt	5g	1cw
+JA遠州中央 園田支店	0vqtz12ddl	5g	1cs
+遠州中央農業協同組合(JA遠州中央) 園田支店	0vqt612dd0	5g	1cs
+JA遠州中央天方支店	0vuc912ggp	5g	1cs
+JA遠州中央天竜営農センター	0vuz2126r9	4a	1cw
+JA遠州中央 天竜 山の市	0vuyp126qk	48	1cw
+遠州中央農業協同組合(JA遠州中央) 天竜支店	0vuza126sz	5g	1cw
+JA遠州中央 山梨支店	0vp4w12dp7	3d	1d6
+遠州中央農業協同組合(JA遠州中央) 山梨支店	0vp3y12dp2	5g	1d6
+遠州中央農業協同組合(JA遠州中央) 広瀬支店	0vr741297z	5g	1d3
+遠州中央農業協同組合(JA遠州中央) 於保天竜支店	0vh7p1295z	5g	1d3
+遠州中央農業協同組合(JA遠州中央) 春野支店	0w3yw12ct7	5g	1cw
+JA遠州中央 本店園芸課	0vkja129dm	3d	1d3
+遠州中央農業協同組合(JA遠州中央) 東部支店	0vjeg12c8m	5g	1d3
+JA遠州中央 森支店	0vsaa12evo	5g	1cs
+遠州中央農業協同組合(JA遠州中央) 森支店	0vsak12evj	5g	1cs
+遠州中央農業協同組合(JA遠州中央) 水窪支店	0wi4112arj	5g	1cw
+遠州中央農業協同組合(JA遠州中央) 浅羽北支店	0viwe12fjt	5g	1d6
+遠州中央農業協同組合(JA遠州中央) 浅羽支店	0vhb512fpe	5g	1d6
+遠州中央農業協同組合(JA遠州中央) 磐田北支店	0vni6129gp	5g	1d3
+遠州中央農業協同組合(JA遠州中央) 磐田南支店	0vhv6127aq	5g	1d3
+遠州中央農業協同組合(JA遠州中央) 福田支店	0vh6u12bm4	5g	1d3
+遠州中央農業協同組合(JA遠州中央) 竜川支店	0w15t126qu	5g	1cw
+遠州中央農業協同組合(JA遠州中央) 竜洋支店	0vghu125mq	5g	1d3
+遠州中央農業協同組合(JA遠州中央) 袋井南支店	0vlm112fdj	5g	1d6
+遠州中央農業協同組合(JA遠州中央) 袋井支店	0vmq512ei4	5g	1d6
+JA遠州中央 見付どっさり市	0vkju129eo	48	1d3
+遠州中央農業協同組合(JA遠州中央) 見付支店	0vkd312a6j	5g	1d3
+遠州中央農業協同組合(JA遠州中央) 豊岡支店	0vswv128ny	5g	1d3
+遠州中央農業協同組合(JA遠州中央) 豊田北支店	0vlb61286b	5g	1d3
+遠州中央農業協同組合(JA遠州中央) 豊田支店	0vjxp127d5	5g	1d3
+JA遠州中央 農産物直売所 ふくの市	0vh8l12bl3	5i	1d3
+JA遠州中央飯田支店	0vqwy12et2	5g	1cs
+JA遠州夢咲	0vi9w12s09	3d	1d4
+JA遠州夢咲 ミナクル市 大城店	0vfsp12oma	48	1cp
+JA遠州夢咲やすらぎホール 葵	0vmi912rs8	4b	1d4
+JA遠州夢咲やすらぎホール 雅	0vmiu12run	4b	1d4
+JA遠州夢咲ライスセンター	0vgf512irv	4b	1cp
+JA遠州夢咲合戸店	0ve3e12roy	4b	1cn
+JA遠州夢咲土方支店	0vinz12o7d	5g	1cp
+遠州夢咲農業協同組合(JA遠州夢咲) 土方支店	0viom12o7x	5g	1cp
+遠州夢咲農業協同組合(JA遠州夢咲) 大坂支店	0vftb12nyf	5g	1cp
+JA遠州夢咲 大坂支店大城融資センター	0vftd12nzq	5g	1cp
+JA遠州夢咲大東 ライスセンター	0vgje12q0f	4b	1cp
+JA遠州夢咲大須賀店	0vgmt12jyw	4b	1cp
+遠州夢咲農業協同組合(JA遠州夢咲) 大須賀支店	0vgms12k39	5g	1cp
+JA遠州夢咲小笠営農経済センター	0vi7s12s1i	36	1d4
+JA遠州夢咲 小笠支店	0vi8f12s30	3d	1d4
+遠州夢咲農業協同組合(JA遠州夢咲) 小笠支店	0viid12rnd	5g	1d4
+JA遠州夢咲 本店	0vibh12s1p	5g	1d4
+JA遠州夢咲池新田支店	0ve1012upk	3d	1cn
+遠州夢咲農業協同組合(JA遠州夢咲) 池新田支店	0ve1012upo	5g	1cn
+JA遠州夢咲 河城支店	0vnyy12tfy	5g	1d4
+遠州夢咲農業協同組合(JA遠州夢咲) 浜岡中央支店	0vepo12uxi	5g	1cn
+JA遠州夢咲浜岡東支店	0vd6c12x2r	5g	1cn
+遠州夢咲農業協同組合(JA遠州夢咲) 浜岡東支店	0vd5m12x2c	5g	1cn
+JA遠州夢咲 浜岡青果物流通センター	0vdhq12u0j	4b	1cn
+JA遠州夢咲菊川	0vmk812rs3	4b	1d4
+JA遠州夢咲菊川センター	0vmhz12rr3	31	1d4
+JA遠州夢咲菊川中央支店	0vljv12rjk	4b	1d4
+遠州夢咲農業協同組合(JA遠州夢咲) 菊川中央支店	0vlij12rm3	5g	1d4
+遠州夢咲農業協同組合(JA遠州夢咲) 菊川支店	0vmk912rru	5g	1d4
+JA遠州夢咲 菊川茶直売所	0via312s01	5i	1d4
+JA遠州夢咲資材倉庫	0vlkj12rla	4b	1d4
+JA遠州夢咲農協大坂支店	0vfrs12o16	5g	1cp
+JA遠州夢咲青果物流通センター	0vfru12nz4	4b	1cp
+JA遠州夢咲 高松支店	0vees12tbi	5g	1cn
+JA遠州森支店	0vsb312euy	31	1cs
+JA選果場	0vqcn11m1x	4b	1cx
+JA邑楽館林 ミートセンター	0yssy15q0g	5i	174
+邑楽館林農業協同組合(JA邑楽館林) 三野谷支所	0yrgz15rml	5g	176
+JA邑楽館林不動産センター	0ytjb15uyk	3d	176
+邑楽館林農業協同組合(JA邑楽館林) 六郷支所	0yss015ulx	5g	176
+邑楽館林農業協同組合(JA邑楽館林) 分福町支所	0ys3415u80	5g	176
+JA邑楽館林 北支店	0yuc915vx2	5g	176
+邑楽館林農業協同組合(JA邑楽館林) 千代田支所	0yqnt15npk	5g	16h
+邑楽館林農業協同組合(JA邑楽館林) 多々良支所	0yuv815tmx	5g	176
+JA邑楽館林 大手町支店	0ytnx15vnp	5g	176
+邑楽館林農業協同組合(JA邑楽館林) 大泉支所	0yu7o15lsx	5g	16k
+邑楽館林農業協同組合(JA邑楽館林) 明和支所	0yqld15upb	5g	16q
+JA邑楽館林 本所	0ys0m15xsm	3d	176
+邑楽館林農業協同組合(JA邑楽館林) 板倉北支所	0yur91620s	5g	vx
+邑楽館林農業協同組合(JA邑楽館林) 板倉東支所	0yr2n16397	5g	16t
+邑楽館林農業協同組合(JA邑楽館林) 板倉西支所	0ys3x1603e	5g	16t
+邑楽館林農業協同組合(JA邑楽館林) 邑楽支所	0yuqs15q5n	5g	174
+邑楽館林農業協同組合(JA邑楽館林) 館林北支所	0yuc615vwx	5g	176
+JA郡山市会館	11b0s17n01	4b	15f
+ja都城インターセルフss朝霧	0p8oy0nsjk	2e	im
+JA里庄直売所 里ちゃん	0v3tc0t279	48	nd
+里浦農業協同組合(JA里浦) 本所	0udsn0vcgo	5g	qd
+JA野津	0ry1n0p1sh	5b	du
+JA野田資材店	122v717s1h	4a	15b
+JA 野菜集出荷場	147vw19a8u	3d	hs
+JA野菜集出荷施設	12b5c150of	5i	tb
+JA野菜集出荷施設	15w6v1811j	4b	15u
+JA野菜集荷場	0u4a70ov2k	4b	jo
+JA野辺地町	18pyv19a2p	5g	1c3
+JA金山SS	14gsk17l46	2e	kj
+金山農業協同組合(JA金山) 本所	14gtl17l43	5g	kj
+金沢中央農業協同組合(JA金沢中央) 三馬支店	0zgk60znhh	5g	zu
+金沢中央農業協同組合(JA金沢中央) 二塚支店	0zimd0zkq3	5g	zu
+金沢中央農業協同組合(JA金沢中央) 大徳支店	0zk980zlsa	5g	zu
+金沢中央農業協同組合(JA金沢中央) 戸板支店	0zjbn0znmj	5g	zu
+金沢中央農業協同組合(JA金沢中央) 本店	0zjvh0zl1u	5g	zu
+JA金沢中央米丸支店	0zi0o0zn23	3d	zu
+金沢中央農業協同組合(JA金沢中央) 鞍月支店	0zkyn0znkd	5g	zu
+JA金沢市 ほがらか村 テルメ店	0zii30zkz9	48	zu
+Ja金沢市 ほがらか村崎浦	0zgr60zr0z	2a	zu
+JA金沢市 ほがらか村 本店	0zld50zpfe	48	zu
+金沢市農業協同組合(JA金沢市) 安原支店	0ziah0zjgs	5g	zu
+金沢市農業協同組合(JA金沢市) 小坂支店	0zk8b0zqj2	5g	zu
+金沢市農業協同組合(JA金沢市) 弓取支店	0zks60zobw	5g	zu
+金沢市農業協同組合(JA金沢市) 押野支店	0zh6t0zlfl	5g	zu
+金沢市農業協同組合(JA金沢市) 本店	0zlfi0zpei	5g	zu
+JA金沢市森本支店	0zm8b0zruo	3d	zu
+金沢市農業協同組合(JA金沢市) 野田支店	0zftg0zpmj	5g	zu
+JA金沢市金浦	0zgf00zs5m	5g	zu
+金沢市農業協同組合(JA金沢市) 金浦支店	0zgnt0zrxl	5g	zu
+金沢市農業協同組合(JA金沢市) 額支店	0ze110zmcb	5g	zu
+JA大田原北支店前	106gi16yfz	31	vs	JA金田支所前
+真山	0zlty17t6u	31	17t	JA金砂支所前
+JA釧路太田	1dhwt1h4tr	3d	4v
+JA釧路太田	1di971h47r	3d	4v
+JA釧路太田本所	1dhwz1h4te	3d	4v
+釧路太田農業協同組合(JA釧路太田) 本所	1dhw61h4vx	5g	4v
+JA 鈴鹿	0vx050zn7f	3d	r
+JA鈴鹿	0w26m0zafb	3d	r
+JA鈴鹿さつき温泉	0vwth0zek7	4s	r
+鈴鹿農業協同組合(JA鈴鹿) 一ノ宮支店	0vxli0zkz8	5g	r
+鈴鹿農業協同組合(JA鈴鹿) 久間田支店	0vzm20zfzd	5g	6
+鈴鹿農業協同組合(JA鈴鹿) 亀山支店	0vtxa0z9jr	5g	1
+JA鈴鹿 亀山神辺支店	0vucg0z6wi	3n	1
+鈴鹿農業協同組合(JA鈴鹿) 亀山神辺支店	0vucd0z6w9	5g	1
+JA鈴鹿 井田川支店	0vvav0zcjv	5g	1
+鈴鹿農業協同組合(JA鈴鹿) 加佐登支店	0vxir0zeed	5g	r
+鈴鹿農業協同組合(JA鈴鹿) 加太(母店:関支店)	0vt2g0yzbx	5g	1
+鈴鹿農業協同組合(JA鈴鹿) 合川支店	0vrfs0zd6r	5g	r
+鈴鹿農業協同組合(JA鈴鹿) 国府支店	0vuac0zdvz	5g	r
+鈴鹿農業協同組合(JA鈴鹿) 天名支店	0vs2a0zff7	5g	r
+鈴鹿農業協同組合(JA鈴鹿) 川崎支店	0vx1e0zapq	5g	1
+鈴鹿農業協同組合(JA鈴鹿) 平田駅前支店	0vvp00zghc	5g	r
+鈴鹿農業協同組合(JA鈴鹿) 庄内支店	0vzct0za4v	5g	r
+鈴鹿農業協同組合(JA鈴鹿) 庄野支店	0vw7a0zez5	5g	r
+JA鈴鹿整備センター	0vwtq0zeht	4a	r
+鈴鹿農業協同組合(JA鈴鹿) 昼生(母店:亀山支店)	0vs0t0zazh	5g	1
+鈴鹿農業協同組合(JA鈴鹿) 本店	0vvor0zive	5g	r
+JA鈴鹿 果菜彩亀山店	0vtwt0z9kg	5i	1
+JA鈴鹿 果菜彩 稲生店	0vsqw0zhx0	48	r
+JA鈴鹿栄支店	0vr8e0zh2x	3d	r
+鈴鹿農業協同組合(JA鈴鹿) 栄支店	0vr8c0zh31	5g	r
+鈴鹿農業協同組合(JA鈴鹿) 桜島支店	0vu0g0ziut	5g	r
+鈴鹿農業協同組合(JA鈴鹿) 椿支店	0w27a0zag2	5g	r
+鈴鹿農業協同組合(JA鈴鹿) 河曲支店	0vx0f0ziup	5g	r
+鈴鹿農業協同組合(JA鈴鹿) 深伊沢支店	0w0240zbhw	5g	r
+鈴鹿農業協同組合(JA鈴鹿) 深溝支店	0vzd20zdkl	5g	r
+JA鈴鹿牧田支店	0vwl90zgzf	3d	r
+鈴鹿農業協同組合(JA鈴鹿) 玉垣支店	0vuzk0zk72	5g	r
+鈴鹿農業協同組合(JA鈴鹿) 白子支店	0vskn0zk26	5g	r
+鈴鹿農業協同組合(JA鈴鹿) 白川(母店:亀山支店)	0vvr90z6yv	5g	1
+鈴鹿農業協同組合(JA鈴鹿) 石薬師支店	0vxq60zgro	5g	r
+JA鈴鹿研修センター	0vwur0zehv	4a	r
+鈴鹿農業協同組合(JA鈴鹿) 稲生支店	0vste0zhsr	5g	r
+鈴鹿農業協同組合(JA鈴鹿) 箕田支店	0vw720zm9g	5g	r
+鈴鹿農業協同組合(JA鈴鹿) 若松支店	0vv880zm7x	5g	r
+鈴鹿農業協同組合(JA鈴鹿) 野登支店	0vxms0z8ej	5g	1
+JA鈴鹿鈴鹿南部ライスセンター	0vrz10zhii	4b	r
+鈴鹿農業協同組合(JA鈴鹿) 長太支店	0vx050zn7a	5g	r
+鈴鹿農業協同組合(JA鈴鹿) 関支店	0vu5s0z4x0	5g	1
+JA鈴鹿 飯野支店	0vw5e0zimh	5g	r
+鈴鹿農業協同組合(JA鈴鹿) 飯野支店	0vw5f0zime	5g	r
+JA 鍋島SS	0seu50lzy0	2e	1w
+JA長上支店バス停	0vl5k123a7	31	1cv
+JA長岡支店入口	0xtfd15fiq	31	v5
+JA長岡本所	0t4on0t9b5	2e	1dz
+JA長崎	0rhuw0l3ts	4b	18t
+JA長崎せいひグリーンセンター	0ryq50kw5q	2u	18x
+JA長崎せいひ ふれあい市	0rdf00lbwp	3n	190
+Ja長崎せいひ ふれあい市 東長崎店	0rdev0lbwt	3d	190
+長崎西彼農業協同組合(JA長崎せいひ) 三和支店	0r2tr0l2u8	5g	190
+長崎西彼農業協同組合(JA長崎せいひ) 三重支店	0rhip0kw5d	5g	190
+長崎西彼農業協同組合(JA長崎せいひ) 多良見支店	0rhvs0ldxx	5g	18y
+長崎西彼農業協同組合(JA長崎せいひ) 大瀬戸支店	0rpwe0knyj	5g	18x
+長崎西彼農業協同組合(JA長崎せいひ) 時津支店	0rhuw0l3u9	5g	18t
+長崎西彼農業協同組合(JA長崎せいひ) 本店	0rbpo0l64s	5g	190
+JA長崎せいひ 東長崎支店	0rdf70lbvi	3n	190
+長崎西彼農業協同組合(JA長崎せいひ) 東長崎支店	0rdf70lbvi	5g	190
+長崎西彼農業協同組合(JA長崎せいひ) 琴海支店	0rnya0kyte	5g	190
+長崎西彼農業協同組合(JA長崎せいひ) 茂木支店	0r8dc0l8q0	5g	190
+長崎西彼農業協同組合(JA長崎せいひ) 西彼支店	0ru4z0ky3p	5g	18x
+長崎西彼農業協同組合(JA長崎せいひ) 西海支店	0rzld0ksdo	5g	18x
+JA長崎西彼 喜々津支店	0rhw30ldxx	3d	18y
+JA長崎西彼本店	0rbq50l5q3	5g	190
+JA長崎西彼西彼支店	0rtvp0kya0	5g	18x
+長柄小学校前	0yt1115pdg	31	174	JA長柄支所前
+JA長沼	1dbcf1ai9u	4b	8n
+JA 長沼SS / JAサービス夢みなみ	111as17g6l	2e	15i
+JA長瀬駅前	0veeq0xe02	5g	f9
+JA長生一宮支所	0wy6s17nbp	3d	8z
+長生農業協同組合(JA長生) 日吉支所	0x2lg17csb	5g	af
+長生農業協同組合(JA長生) 本所	0x2pw17hba	5g	a8
+Ja長生本所グリーンウェーブ長生	0wzd617nq0	3d	ah
+長生農業協同組合(JA長生) 本納支所	0x6ql17iw1	5g	a8
+長生農業協同組合(JA長生) 東郷支所	0x41317knh	5g	a8
+長生農業協同組合(JA長生) 白子支所	0x4fz17na7	5g	a2
+JA長生 白子給油所	0x46w17ol0	2e	a2
+長生農業協同組合(JA長生) 睦沢支所	0wxus17l0m	5g	a3
+JA長生茂原支所	0x2q917hbw	5g	a8
+長生農業協同組合(JA長生) 茂原支所	0x29g17gxw	5g	a8
+Ja長生農産物直売所 ながいき市場	0x2ir17k8i	48	a8
+長生農業協同組合(JA長生) 長南支所	0x0cy17d99	5g	af
+長生農業協同組合(JA長生) 高根支所	0x1n217mzy	5g	ah
+JA長砂	0z6xx184kv	31	17c
+JA長野 うえまつ農産物直売所	0zqdf13063	48	1at
+JA長野八ヶ岳	0y72513lee	5g	19f
+JA長野八ヶ岳	0yjxu13l68	2e	19a
+長野八ヶ岳農業協同組合(JA長野八ヶ岳) 北相木支所	0yf4z13rf0	5g	19v
+長野八ヶ岳農業協同組合(JA長野八ヶ岳) 南牧支所	0yc2o13mwo	5g	19f
+長野八ヶ岳農業協同組合(JA長野八ヶ岳) 南相木支所	0yddb13r23	5g	19f
+長野八ヶ岳農業協同組合(JA長野八ヶ岳) 小海支所	0yhy113m6g	5g	19v
+JA長野八ヶ岳 小海駅前支所	0yher13m4x	5g	19v
+長野八ヶ岳農業協同組合(JA長野八ヶ岳) 川上支所	0y8s413pm6	5g	19f
+長野八ヶ岳農業協同組合(JA長野八ヶ岳) 本所	0y73213leq	5g	19f
+Ja長野八ヶ岳本所農業部農機センター	0y9c013mbw	2t	19f
+JA長野厚生連 佐久総合病院小海分院	0yhu613m7r	4v	19v
+JA長野厚生連 富士見高原医療福祉センター 富士見高原病院	0y3yq133n0	4v	19s
+JA長野厚生連長野PET・画像診断センター	0zmx912zs2	3l	1at
+Ja長野厚生連 長野松代総合病院附属ちくま診療所	0zewn12wxg	4v	19d
+JA長野厚生連長野松代総合病院附属若穂病院	0zlpl134bd	2h	1at
+JA長野県ビル	0zoje12z7t	4b	1at
+JA長門大津俵山支所	0uml90ns9s	5g	jn
+Ja長門大津営農センター	0us5i0nwws	2a	jn
+JA長須	0yeuz16k4q	31	17l
+門別町農業協同組合	1c6sz1bb7p	3d	64	JA門別
+門別町農業協同組合 厚賀支所	1c2fy1bn1p	3d	60	JA門別
+門別町農業協同組合(JA門別町) 厚賀支所	1c2g11bn1n	5g	60
+門別町農業協同組合(JA門別町) 本所	1c6sq1bb7q	5g	64
+Ja防府とくぢ 中部営農センター農産物直売所とれたて満菜	0u44t0osnt	4a	jo
+Ja防府とくぢ右田支所	0u5ok0orjh	5g	jo
+JA防府とくぢ本所	0u46f0osp9	5g	jo
+阿寒農業協同組合(JA阿寒) 本店	1djno1fpo3	5g	8k
+阿寒農業組合 JA阿寒本店	1djnk1fpnv	5g	8k
+阿寒農業協同組合(JA阿寒) 釧路支店	1dcb41g7i3	5g	8k
+JA阿新 ふれあい市場	0w2km0svex	48	mz
+Ja阿新葬祭センターやすらぎ	0w4km0suao	3d	mz
+JA阿新 高尾SS	0w5770stds	2e	mz
+JA阿波みよし三加茂支店	0u35r0tv8s	5g	q0
+JA阿波みよし本店	0u3gs0tqkf	5g	pr
+JA阿波みよし 箸蔵SS	0u2zi0tngw	2e	pr
+Ja阿波町 土柱の里	0u5vz0ufyq	4a	qc
+阿波市農業協同組合(JA阿波町) 本所	0u7490ui0u	5g	qc
+JA阿波郡東部 JA夢市場	0u7jd0uo6h	48	qc
+JA阿波郡東部 本所	0u7at0uocu	5g	qc
+阿蘇農業協同組合(Ja阿蘇)	0rrqm0nufw	3d	za
+Ja阿蘇グリーンなんごう	0ri860nq6f	3d	y6
+Ja阿蘇中部Lpガスセンター	0rrju0no8s	2e	za
+阿蘇農業協同組合(JA阿蘇) 小国郷中央支所	0s3qw0npk8	5g	yf
+Ja阿蘇小国郷中央支所営農部北部事業所	0s3nn0npms	48	yf
+Ja阿蘇小国郷中央支所小国郷給油所	0s3nz0npo9	2e	yf
+JA阿蘇小国郷物産館	0s4rv0npj2	1o	yf
+阿蘇農業協同組合(JA阿蘇) 蘇陽(阿蘇南中央支所)	0r9uf0nxkm	5g	yh
+阿蘇農業協同組合(JA阿蘇) 西原(阿蘇南中央支所)	0rilr0ndd3	5g	z7
+阿蘇農業協同組合(JA阿蘇) 阿蘇南中央支所	0rhoy0nq88	5g	y6
+阿蘇農業協同組合(JA阿蘇) 阿蘇町中央支所	0rrjs0no94	5g	za
+Ja阿蘇阿蘇町中央支所葬祭阿蘇町斎場	0rt6s0nnq3	3d	za
+阿蘇農業協同組合(JA阿蘇) 高森(阿蘇南中央支所)	0rhnn0nuax	5g	zb
+陸別町農業協同組合(JA陸別町) 本所	1eaqz1ew91	5g	8o
+JA隠岐どうぜん地区本部	0yit90ry0e	5g	or
+JA隠岐どうぜん知夫支所	0ybjt0rydc	5g	op
+JA集出荷場	0vy7n11ige	4b	ry
+JA雲南三井野原野菜集出荷所	0wc9r0s3tj	4b	og
+JA青森 なみおかフルーツショップ	18emf183xd	48	1c5
+JA青森 中央南支店	18liz18i9p	5g	1c5
+青森農業協同組合(JA青森) 大野支店	18ktt18gdq	5g	1c5
+JA青森本店	18oe218bz8	5i	1c5
+青森農業協同組合(JA青森) 東支店	18nfo18mdd	5g	1c5
+JA青森 浪岡フルーツショップ	18emh183x9	5i	1c5
+青森農業協同組合(JA青森) 浪岡支店	18e1m184b7	5g	1c5
+JA青森蟹田支店	193oh188ue	4b	1bm
+青森農業協同組合(JA青森) 蟹田支店	193oj188u1	5g	1bm
+JA静岡厚生連 中伊豆温泉病院	0w30a14nwk	4v	1ce
+Ja静岡厚生連 中伊豆温泉病院	0w2cc14os3	4v	1ce
+Ja静岡厚生連清水厚生病院	0w8vi13lk2	4v	1da
+JA静岡厚生連 看護専門学校	0vna612396	41	1cv
+Ja静岡厚生連 静岡厚生病院	0w3t913dil	4v	1db
+JA静岡市	0w6ur13cds	4h	1db
+Ja静岡市あさはた北支店	0w7zj13fbm	5g	1db
+静岡市農業協同組合(JA静岡市) あさはた支店	0w62t13eu8	5g	1db
+Ja静岡市 しづはた支店	0w7rs13e3r	3d	1db
+静岡市農業協同組合(JA静岡市) 上土支店	0w5wi13gmp	5g	1db
+静岡市農業協同組合(JA静岡市) 下川原支店	0w06613dyj	5g	1dc
+静岡市農業協同組合(JA静岡市) 中藁支店	0w65o1365o	5g	1db
+JA静岡市 丸子支店	0w1h913bl4	5g	1dc
+JA静岡市 千代田支店	0w4zf13gcd	2n	1db
+静岡市農業協同組合(JA静岡市) 千代田支店	0w50213gcq	5g	1db
+静岡市農業協同組合(JA静岡市) 大谷支店	0w1wk13hy2	5g	1dc
+JA静岡市 大里支店	0w1nf13fgw	5g	1dc
+静岡市農業協同組合(JA静岡市) 大里支店	0w1ux13faf	5g	1dc
+静岡市農業協同組合(JA静岡市) 昭府町支店	0w5d613dhs	5g	1db
+静岡市農業協同組合(JA静岡市) 東豊田支店	0w45d13hno	5g	1dc
+静岡市農業協同組合(JA静岡市) 松野支店	0wb8w13d86	5g	1db
+静岡市農業協同組合(JA静岡市) 美和支店	0w76b13csj	5g	1db
+静岡市農業協同組合(JA静岡市) 藁科支店	0w3wo13bbu	5g	1db
+静岡市農業協同組合(JA静岡市) 西奈支店	0w6cm13hlq	5g	1db
+静岡市農業協同組合(JA静岡市) 豊田支店	0w3o413got	5g	1dc
+JA静岡市 長田支店	0w1cb13cpp	4b	1dc
+静岡市農業協同組合(JA静岡市) 長田支店	0w1c913cpp	5g	1dc
+JA静岡市 高松支店	0w1pn13gx4	2n	1dc
+静岡市農業協同組合(JA静岡市) 高松支店	0w1r613gyi	5g	1dc
+JA静岡燃料サービス 伊東SS	0w1we14wqm	2e	1cc
+JA須高 小布施支所	0zsdy138wo	5g	19u
+Ja須高豊洲分室フルーツセンター	0zqrm137rz	5i	1ax
+JA飛騨 飛騨支店	0y10110vyz	5g	lh
+Ja食肉かごしま 南薩工場知覧加工場	0ob2i0mcw3	5i	1fj
+JA飯山坂本支店前	0uks10tp90	31	1dh
+Ja飯田高原ドライブイン	0s75l0o3bm	7	dg
+JA香川	0ur660u3zd	3d	1dt
+Ja香川の店	0uhss0u1ud	48	1dt
+JA香川ホウナン農村活性化センター	0u6up0ta2t	3h	1ds
+JA香川女木出張所	0uucu0u445	2k	1dt
+JA香川県	0ujhr0upd3	5g	1do
+JA香川県	0ur5v0u3zl	5g	1dt
+香川県農業協同組合 桜町支店	0upfm0u472	3d	1dt	JA香川県
+JA香川県 Aコープホウナンふれあい産直市・マーケット	0u6ts0ta4d	2u	1ds
+Ja香川県 いきいき産直 林店	0un520u687	5i	1dt
+JA香川県エネルギーサービス	0uhl50tqdq	2e	1dh
+Ja香川県エネルギーサービス かんおんじSs	0ua3k0taxi	2e	1ds
+JA香川県エネルギーサービスジャスポート長尾SS	0uknw0uds0	2e	1dd
+Ja香川県エネルギーサービス とよなかセルフSs	0ucr60tdw6	2e	1dg
+JA香川県エネルギーサービス とよなかふれあいSS	0ud340tcaq	2e	1dg
+JA香川県オートエナジー宝山SS	0u9jn0tgc5	2e	1dg
+JA香川県 ふれあいセンター 多度津店	0uk740th8b	4a	1dl
+JA香川県 ふれあいセンター 東讃店	0uhun0uu1x	4a	1do
+JA香川県 ふれあいセンター高瀬店	0uetm0tekl	3n	1dg
+JA香川県 みろくふれあい市場	0uk840uiyy	48	1dd
+JA香川県 一ノ谷支店	0uaau0td0e	3d	1ds
+香川県農業協同組合(JA香川県) 一ノ谷支店	0uab30td0g	5g	1ds
+香川県農業協同組合(JA香川県) 三木町支店	0ukyh0uas0	5g	1df
+香川県農業協同組合(JA香川県) 三谷支店	0ulm50u5lc	5g	1dt
+香川県農業協同組合(JA香川県) 三野支店	0ufrk0td7j	5g	1dg
+香川県農業協同組合(JA香川県) 上郷出張所	0uh2u0tiud	5g	1di
+香川県農業協同組合(JA香川県) 下笠居支店	0urxg0txrk	5g	1dt
+香川県農業協同組合(JA香川県) 与北出張所	0ui8d0tl9r	5g	1di
+JA香川県 丸亀北支店	0um9t0tjpl	3d	1dh
+香川県農業協同組合(JA香川県) 丸亀北支店	0um9q0tjpl	5g	1dh
+香川県農業協同組合(JA香川県) 丸亀支店	0uk9k0tm02	5g	1dh
+香川県農業協同組合(JA香川県) 丸亀東支店	0um4s0tmbo	5g	1dh
+香川県農業協同組合(JA香川県) 五郷支店	0u4to0tc5o	5g	1ds
+香川県農業協同組合(JA香川県) 井戸出張所	0ukt60ucow	5g	1df
+香川県農業協同組合(JA香川県) 仁尾町支店	0uful0t8pt	5g	1dg
+香川県農業協同組合(JA香川県) 仏生山支店	0um3w0u3mh	5g	1dt
+JA香川県 仮本店ビル(旧ニューフロンティア)	0ur630u3vy	1v	1dt
+香川県農業協同組合(JA香川県) 仲南支店	0udgo0tmvu	5g	1dp
+香川県農業協同組合(JA香川県) 内海支店	0v17e0uodp	5g	1dn
+香川県農業協同組合(JA香川県) 円座支店	0um630u0h5	5g	1dt
+香川県農業協同組合(JA香川県) 前田支店	0ung70u8ut	5g	1dt
+香川県農業協同組合(JA香川県) 北浦支店	0v4wz0uhud	5g	1dj
+JA香川県 協栄支店	0uerr0tnzy	4b	1de
+香川県農業協同組合(JA香川県) 協栄支店	0uert0tnzt	5g	1de
+香川県農業協同組合(JA香川県) 古高松支店	0uq570u8ht	5g	1dt
+香川県農業協同組合(JA香川県) 吉原出張所	0ui1p0th39	5g	1di
+香川県農業協同組合(JA香川県) 和田支店	0u5j50t8va	5g	1ds
+JA香川県 和田支所	0u5is0t8uv	4b	1ds
+香川県農業協同組合(JA香川県) 善通寺支店	0ui9u0tjrw	5g	1di
+香川県農業協同組合(JA香川県) 善通寺麻野出張所	0uh9a0tkef	5g	1di
+香川県農業協同組合(JA香川県) 四海支店	0v3zb0ud5w	5g	1dj
+香川県農業協同組合(JA香川県) 国分寺南支店	0um6n0tx5u	5g	1dt
+香川県農業協同組合(JA香川県) 国分寺支店	0untd0txph	5g	1dt
+香川県農業協同組合(JA香川県) 土庄支店	0v1p00ueoi	5g	1dj
+JA香川県 坂出市支店	0uocl0tp2t	5g	1dk
+香川県農業協同組合(JA香川県) 坂出市支店	0uocl0tp2j	5g	1dk
+JA香川県 坂出支店	0uqcw0tt18	3d	1dk
+香川県農業協同組合(JA香川県) 坂本支店	0ukt70tp94	5g	1dh
+香川県農業協同組合(JA香川県) 城南出張所	0ul280tk9o	5g	1dh
+香川県農業協同組合(JA香川県) 報徳出張所	0uldw0tiz8	5g	1dh
+JA香川県塩上支店	0uqip0u4o2	5g	1dt
+香川県農業協同組合(JA香川県) 塩上支店	0uqij0u4nx	5g	1dt
+香川県農業協同組合(JA香川県) 塩江支店	0udj50u6l1	5g	1dt
+JA香川県多度津	0uk680th7t	5g	1dl
+香川県農業協同組合(JA香川県) 多肥支店	0umos0u493	5g	1dt
+香川県農業協同組合(JA香川県) 大内丹生支店	0ujtd0uni5	5g	1do
+JA香川県大川北部支部	0uoda0uhh9	5g	1dd
+香川県農業協同組合(JA香川県) 大川造田出張所	0ulxx0uefs	5g	1dd
+香川県農業協同組合(JA香川県) 大野原支店	0u6wr0ta81	5g	1ds
+香川県農業協同組合(JA香川県) 宇多津支店	0uo5h0tmr6	5g	1dm
+JA香川県宝山農機センター	0u9h70tgao	4b	1dg
+香川県農業協同組合(JA香川県) 富田支店	0ukht0uifk	5g	1dd
+香川県農業協同組合(JA香川県) 屋島支店	0uqyy0u7tk	5g	1dt
+香川県農業協同組合(JA香川県) 山本支店	0u9gh0tetu	5g	1dg
+香川県農業協同組合(JA香川県) 岡田支店	0uhhe0tpcs	5g	1dh
+香川県農業協同組合(JA香川県) 川岡出張所	0ul6b0u0hf	5g	1dt
+香川県農業協同組合(JA香川県) 川島支店	0ulmd0u726	5g	1dt
+香川県農業協同組合(JA香川県) 川東支店	0ui6t0u2xb	5g	1dt
+香川県農業協同組合(JA香川県) 川津町支店	0umok0tov3	5g	1dk
+香川県農業協同組合(JA香川県) 川添支店	0unqe0u7eu	5g	1dt
+香川県農業協同組合(JA香川県) 常磐支店	0ua2m0tass	5g	1ds
+香川県農業協同組合(JA香川県) 幸町支店	0uqr20u39k	5g	1dt
+香川県農業協同組合(JA香川県) 府中支店	0un5s0ttw5	5g	1dk
+JA香川県庵治支店	0uub80ua6b	5g	1dt
+香川県農業協同組合(JA香川県) 引田支店	0uhj90uvgp	5g	1do
+香川県農業協同組合(JA香川県) 弦打支店	0upvg0u0o1	5g	1dt
+香川県農業協同組合(JA香川県) 志度支店	0uoz60ue1p	5g	1dd
+香川県農業協同組合(JA香川県) 昭和出張所	0uj610tyrv	5g	1dt
+香川県農業協同組合(JA香川県) 木太北部出張所	0upyz0u69d	5g	1dt
+JA香川県 木太支店	0up950u5wh	3n	1dt
+香川県農業協同組合(JA香川県) 木太支店	0up8k0u5wm	5g	1dt
+香川県農業協同組合(JA香川県) 松山支店	0uqd20tt15	5g	1dk
+香川県農業協同組合(JA香川県) 林田支店	0upp90ts2f	5g	1dk
+JA香川県 柞田支店	0u8m90ta1f	4b	1ds
+香川県農業協同組合(JA香川県) 柞田支店	0u8lk0ta1c	5g	1ds
+JA香川県 栗林別館	0up4x0u3wc	3d	1dt
+香川県農業協同組合(JA香川県) 桜町支店	0upfh0u476	5g	1dt
+香川県農業協同組合(JA香川県) 植田支店	0ujnn0u77o	5g	1dt
+香川県農業協同組合(JA香川県) 檀紙北出張所	0uo7y0u06f	5g	1dt
+香川県農業協同組合(JA香川県) 檀紙支店	0unef0u00q	5g	1dt
+香川県農業協同組合(JA香川県) 氷上支店	0ujvv0uak3	5g	1df
+JA香川県池田支店	0v1fw0ui8c	5g	1dn
+香川県農業協同組合(JA香川県) 法勲寺支店	0uk180tp65	5g	1dh
+香川県農業協同組合(JA香川県) 津田支店	0umca0ujm5	5g	1dd
+香川県農業協同組合(JA香川県) 滝宮支店	0ujfe0tu5t	5g	1dr
+香川県農業協同組合(JA香川県) 牟礼支店	0uqj40uanj	5g	1dt
+香川県農業協同組合(JA香川県) 王越支店	0usjy0ttc9	5g	1dk
+香川県農業協同組合(JA香川県) 琴南支店	0ub2g0tx68	5g	1de
+香川県農業協同組合(JA香川県) 琴平支店	0ufej0tmqm	5g	1dp
+Ja香川県琴平町榎井支店	0uf4b0tmvx	5g	1dp
+JA香川県 産地直売所 多度津店	0uk7s0th85	5i	1dl
+香川県農業協同組合(JA香川県) 田中支店	0uj8q0u9ls	5g	1dt
+香川県農業協同組合(JA香川県) 白鳥支店	0uj270urhk	5g	1do
+香川県農業協同組合(JA香川県) 直島支店	0uztf0u01a	5g	1dq
+香川県農業協同組合(JA香川県) 相生支店	0ugz70uwct	5g	1do
+香川県農業協同組合(JA香川県) 石田支店	0ukrj0ufv9	5g	1dd
+香川県農業協同組合(JA香川県) 福田支店	0v62v0uqpt	5g	1dn
+香川県農業協同組合(JA香川県) 龍川出張所	0ujgi0tk6o	5g	1di
+香川県農業協同組合(JA香川県) 筆岡出張所	0uim30ti3c	5g	1di
+JA香川県 紀伊支店	0u7fq0tcdg	4b	1ds
+香川県農業協同組合(JA香川県) 紀伊支店	0u7fq0tcd6	5g	1ds
+香川県農業協同組合(JA香川県) 綾上支店	0uh9p0txlt	5g	1dr
+香川県農業協同組合(JA香川県) 綾歌支店	0uika0tr2r	5g	1dh
+香川県農業協同組合(JA香川県) 苗羽支店	0v0jv0uozw	5g	1dn
+香川県農業協同組合(JA香川県) 萩原支店	0u5wk0tbd7	5g	1ds
+JA香川県西共済事務センター	0u9gs0tgcz	4b	1dg
+香川県農業協同組合(JA香川県) 観音寺町支店	0ua270t9cl	5g	1ds
+香川県農業協同組合(JA香川県) 詫間支店	0uhay0tbje	5g	1dg
+香川県農業協同組合(JA香川県) 誉水支店	0ujhe0upcv	5g	1do
+Ja香川県 讃さん市場	0uklw0tnu7	48	1dh
+JA香川県 豊中支店	0ube00tci9	1k	1dg
+香川県農業協同組合(JA香川県) 豊島支店	0v1sj0u50x	5g	1dj
+香川県農業協同組合(JA香川県) 豊浜支店	0u68e0t8lg	5g	1ds
+JA香川県 豊田支店	0u8nb0td7g	4b	1ds
+香川県農業協同組合(JA香川県) 豊田支店	0u8o60td80	5g	1ds
+香川県農業協同組合(JA香川県) 財田支店	0u9p70tjdn	5g	1dg
+香川県農業協同組合(JA香川県) 長尾支店	0uknz0udrk	5g	1dd
+香川県農業協同組合(JA香川県) 長炭出張所	0uecp0tr7h	5g	1de
+香川県農業協同組合(JA香川県) 陶支店	0ujsv0tw58	5g	1dr
+香川県農業協同組合(JA香川県) 香南支店	0uisf0u19k	5g	1dt
+香川県農業協同組合(JA香川県) 香西支店	0ur1e0tzyb	5g	1dt
+JA香川県高室支店	0ub930t9vh	5g	1ds
+香川県農業協同組合(JA香川県) 高室支店	0ubi60t9o6	5g	1ds
+香川県農業協同組合(JA香川県) 高松南部十河支店	0ulfb0u8do	5g	1dt
+香川県農業協同組合(JA香川県) 高松市中央一宮支店	0umhe0u295	5g	1dt
+香川県農業協同組合(JA香川県) 高松市太田支店	0uolk0u4gu	5g	1dt
+香川県農業協同組合(JA香川県) 高松市西部鬼無支店	0uphm0tzsb	5g	1dt
+JA香川県 高瀬会館	0ueu70telo	48	1dg
+JA香川県 高瀬支店	0ueu80telt	4b	1dg
+香川県農業協同組合(JA香川県) 高瀬支店	0ueub0telu	5g	1dg
+香川県農業協同組合(JA香川県) 高瀬東部支店	0udsn0the4	5g	1dg
+香川県農業協同組合(JA香川県) 高田出張所	0umh90u8v1	5g	1dt
+香川県農業協同組合(JA香川県) 高篠出張所	0ugsr0tn35	5g	1de
+香川県農業協同組合(JA香川県) 鴨庄支店	0upjz0ufy9	5g	1dd
+香川県農業協同組合(JA香川県) 鴨部支店	0uoco0uhfp	5g	1dd
+JA香川県 鶴尾支店	0uou20u3au	3d	1dt
+香川県農業協同組合(JA香川県) 鶴尾支店	0uou90u3bb	5g	1dt
+JA馬路村柚子の森加工場	0t1l50u3y4	2w	1en
+JA駐車場	0t6ty0mcpb	5k	13b
+JA駐車場	0xtek16s7v	5k	9v
+JA高千穂地区ミートセンター	0r8jt0o8di	5i	ip
+JA高千穂 岩戸支所	0rakg0obo8	3d	ip
+JA高岡	0zrto10e0b	4b	j4
+高岡市農業協同組合(JA高岡) さと山支店	0zx2p10d2r	5g	j4
+高岡市農業協同組合(JA高岡) 中田支店	0zri510hdb	5g	j4
+高岡市農業協同組合(JA高岡) 伏木支店	0zzq010k80	5g	j4
+高岡市農業協同組合(JA高岡) 佐野支店	0zufu10fi4	5g	j4
+JA高岡市農産物直売所 あぐりっち 佐野店	0zufy10fje	48	j4
+高岡市農業協同組合(JA高岡) 戸出支店	0zrmn10e94	5g	j4
+高岡市農業協同組合(JA高岡) 本店	0zwqd10hdf	5g	j4
+JA高岡立野支店	0zufh10cp4	5g	j4
+高岡市農業協同組合(JA高岡) 立野支店	0zunx10cgu	5g	j4
+高岡市農業協同組合(JA高岡) 西部支店	0zwuu10fcx	5g	j4
+高岡市農業協同組合(JA高岡) 高岡病院支店	0zvy910fdj	5g	j4
+JA高崎ハム	0yxos14wqy	47	178
+JA高崎 西部支店	0z0p314msi	5g	178
+JA高松支店	0vefq12tba	31	1cn
+JA高槻	0vtig0xh4l	3d	fv
+JA高知はた ジャスポート大方	0rx2l0rvvx	2e	1ep
+JA高知はた 姫の井給油所	0rfmx0raq2	2e	1e5
+JA高知ビル	0t2zk0t2ad	3n	1eo
+Ja高知ビルja高知中央会監査部	0t2zq0t2ac	3l	1eo
+JA高知信連	0t2q40t2he	5g	1eo
+高知県信用農業協同組合連合会(JA高知信連) 本所	0t2zu0t2b1	5g	1eo
+高知県信用農業協同組合連合会(JA高知信連) 馬路村代理店	0t1p30u3x5	5g	1en
+JA 高知市	0t2970t5y6	4b	1eo
+Ja高知市一宮支所	0t45e0t31r	5i	1eo
+JA高知市三里園芸部 Misato Gloriosa	0syvn0t49a	3d	1eo
+高知市農業協同組合(JA高知市) 大津支所	0t35q0t53a	5g	1eo
+高知市農業協同組合(JA高知市) 旭支所	0t2sw0sxi4	5g	1eo
+高知市農業協同組合(JA高知市) 朝倉支所	0t1a00swum	5g	1eo
+JA高知市本所	0t25g0t4qf	3d	1eo
+高知市農業協同組合(JA高知市) 潮江支所	0t1sy0t12y	5g	1eo
+高知市農業協同組合(JA高知市) 秦支所	0t3tb0t0ig	5g	1eo
+高知市農業協同組合(JA高知市) 高須支所	0t29a0t3wd	5g	1eo
+JA高知市鴨田	0t1c40sy5g	4b	1eo
+JA高知市鴨田センター	0t1c00sy4q	3h	1eo
+高知市農業協同組合(JA高知市) 鴨田支所	0t1c20sy5k	5g	1eo
+JA高知春野	0sxvu0sx5v	4b	1eo
+Ja高知春野はるちゃんのアイス屋	0sxvn0sx64	1d	1eo
+JA高知春野本所SS	0sxuq0sx2e	2e	1eo
+JA高知病院	0t3230t75z	3c	1dz
+高知県農業協同組合(JA高知県) あき北支所	0sz9v0tt3j	5g	1e9
+高知県農業協同組合(JA高知県) あき支所	0sxxb0tsmn	5g	1e9
+高知県農業協同組合(JA高知県) あき東支所	0sxyw0tutn	5g	1e9
+高知県農業協同組合(JA高知県) おおとよ支所	0tjsa0tf23	5g	1e6
+高知県農業協同組合(JA高知県) とさのさと支所	0t2z40t2d4	5g	1eo
+高知県農業協同組合(JA高知県) なんごく北支所	0t4pb0t9ch	5g	1dz
+高知県農業協同組合(JA高知県) なんごく南支所	0t2pd0t9op	5g	1dz
+JA高知県 みどり市	0sbgy0s5rx	5i	1e1
+高知県農業協同組合(JA高知県) れいほく支所	0tfwu0t0d4	5g	1e4
+高知県農業協同組合(JA高知県) 三原出張所	0rntq0rjb3	5g	1e0
+高知県農業協同組合(JA高知県) 三崎出張所	0reyq0rllo	5g	1e3
+高知県農業協同組合(JA高知県) 中村支所	0ru5f0rqgt	5g	1e0
+高知県農業協同組合(JA高知県) 仁淀出張所	0t0j50s55x	5g	1dw
+JA高知県 伊野支所	0t1dp0ssbo	5g	1du
+高知県農業協同組合(JA高知県) 伊野支所	0t1dz0ssbv	5g	1du
+高知県農業協同組合(JA高知県) 佐川支所	0sxyv0sh2j	5g	1dx
+高知県農業協同組合(JA高知県) 佐賀出張所	0s1c00s369	5g	1ep
+高知県農業協同組合(JA高知県) 北川支所	0sti40u36y	5g	1dy
+高知県農業協同組合(JA高知県) 十和支所	0sd2n0rjjp	5g	1e1
+高知県農業協同組合(JA高知県) 十市出張所	0t0930t6lj	5g	1dz
+高知県農業協同組合(JA高知県) 吉良川支所	0skla0u7zb	5g	1ea
+高知県農業協同組合(JA高知県) 吾北支所	0t7gf0si8i	5g	1du
+高知県農業協同組合(JA高知県) 吾川支所	0t3ge0s82x	5g	1dw
+高知県農業協同組合(JA高知県) 四万十支所	0sbfb0s5s7	5g	1e1
+高知県農業協同組合(JA高知県) 土佐山田支所	0t6570td2e	5g	1em
+高知県農業協同組合(JA高知県) 土佐市支所	0sx7v0sr26	5g	1e2
+高知県農業協同組合(JA高知県) 大川出張所	0tjkd0sv58	5g	1e4
+高知県農業協同組合(JA高知県) 大方支所	0rx2n0rvvz	5g	1ep
+高知県農業協同組合(JA高知県) 大月出張所	0rj4z0r8nc	5g	1e5
+高知県農業協同組合(JA高知県) 大野見出張所	0sl300s5lw	5g	1e1
+高知県農業協同組合(JA高知県) 奈半利支所	0sruh0u21q	5g	1e7
+高知県農業協同組合(JA高知県) 安田支所	0ssxg0tysa	5g	1e8
+高知県農業協同組合(JA高知県) 室戸支所	0shsk0ucrk	5g	1ea
+高知県農業協同組合(JA高知県) 宿毛支所	0rq0j0r9xh	5g	1eb
+高知県農業協同組合(JA高知県) 岡豊出張所	0t4t20t7eu	5g	1dz
+高知県農業協同組合(JA高知県) 戸波支所	0sut20sm0c	5g	1e2
+高知県農業協同組合(JA高知県) 斗賀野支所	0svsk0sh1w	5g	1dx
+高知県農業協同組合(JA高知県) 新居支所	0su940sv0h	5g	1e2
+高知県農業協同組合(JA高知県) 日高支所	0t0b50snrw	5g	1ec
+高知県農業協同組合(JA高知県) 春野支所	0sxwk0sx4b	5g	1eo
+高知県農業協同組合(JA高知県) 本山出張所	0thjv0t4rs	5g	1ed
+高知県農業協同組合(JA高知県) 東洋支所	0t1de0unbw	5g	1ee
+高知県農業協同組合(JA高知県) 東津野出張所	0spe10rx2k	5g	1eg
+高知県農業協同組合(JA高知県) 梼原支所	0spbr0rpgd	5g	1ef
+高知県農業協同組合(JA高知県) 興津出張所	0s8ce0samx	5g	1e1
+高知県農業協同組合(JA高知県) 芸西支所	0szv90tl1s	5g	1ei
+高知県農業協同組合(JA高知県) 西土佐出張所	0s8xr0regn	5g	1e0
+高知県農業協同組合(JA高知県) 越知支所	0t06y0se88	5g	1ej
+高知県農業協同組合(JA高知県) 野市支所	0t2kf0td6l	5g	1el
+高知県農業協同組合(JA高知県) 香北支所	0t94z0tjal	5g	1em
+JA高部屋農産物直売所	0x1x315ctb	48	zy
+魚沼農業協同組合(JA魚沼) きたはら支店	10ten148uo	5g	t2
+JA魚沼みなみセルフSS	10mkb14hgi	2e	t3
+Ja魚沼みなみ五十沢支店	10k2b14l6j	5g	t3
+Ja魚沼みなみ営農部大和カントリーエレベーター	10qc414k2i	2a	t3
+Ja魚沼みなみ大和給油所	10smf14l8d	2e	t3
+魚沼農業協同組合(JA魚沼) 中里支店	10jqr142to	5g	t2
+魚沼農業協同組合(JA魚沼) 十日町支店	10pwg147m8	5g	t2
+魚沼農業協同組合(JA魚沼) 吉田支店	10q75146bd	5g	t2
+JA魚沼 営農部 生活資材課	10y8b14lox	4b	tv
+魚沼農業協同組合(JA魚沼) 堀之内支店	10y7m14kgc	5g	tv
+魚沼農業協同組合(JA魚沼) 小出支店	10whf14nk2	5g	tv
+JA魚沼 小千谷基幹営農センター	113kj149vr	4b	t5
+魚沼農業協同組合(JA魚沼) 小千谷支店	113qc14a2j	5g	t5
+JA魚沼 小千谷車両センター	113o2149x7	4b	t5
+魚沼農業協同組合(JA魚沼) 川口支店	110kg14faq	5g	tr
+魚沼農業協同組合(JA魚沼) 川治支店	10p7914739	5g	t2
+魚沼農業協同組合(JA魚沼) 川西支店	10sk7145zt	5g	t2
+魚沼農業協同組合(JA魚沼) 広瀬支店	110wq14ojo	5g	tv
+魚沼農業協同組合(JA魚沼) 松代支店	10q5k13vv2	5g	t2
+魚沼農業協同組合(JA魚沼) 津南支店	10grj13zbl	5g	ti
+魚沼農業協同組合(JA魚沼) 片貝支店	11846148tf	5g	t5
+JA魚沼 第1カントリーエレベーター(小粟田)	116c114a1r	4b	t5
+Ja鯉沢バイパス給油所	0zer314qvc	2e	16x
+JA鯖江北支店	0y9cc0ynkp	31	11x
+JA鳥取SS	0x7uw0uhar	2e	1f8
+JA鳥取いなば	0x8yh0uex3	3d	1f8
+JA鳥取いなばキャッシュコーナー	0wyi20uflv	5g	1f8
+JA鳥取いなば 吉方金融支店	0x70n0uite	5g	1f8
+JA鳥取いなば国府	0x5tr0ukzb	3n	1f8
+Ja鳥取いなば国府支店	0x5to0ukyr	5g	1f8
+JA鳥取いなば 城北金融支店	0x9e10uhgm	5g	1f8
+JA鳥取いなば大御門支店	0wzi60um0z	3d	1et
+JA鳥取いなば 岩美支店 営農経済課	0xd7c0uph3	5g	1ey
+JA鳥取いなば 岩美支店 金融課	0xd6l0upgs	4a	1ey
+JA鳥取いなば智頭支店	0wpv60uhpf	3d	1f2
+JA鳥取いなば本店営農部野菜畑のシンデレラ	0x8yd0uf0p	1a	1f8
+JA鳥取いなば用瀬支店	0wvvi0ug00	4b	1f8
+JA鳥取いなば 神戸支店	0x0ud0ubsm	3d	1f8
+JA鳥取いなば芦津支店	0wrpj0unx9	3d	1f2
+Ja鳥取いなば 郡家梨選果場	0x27z0uki2	3d	1et
+JA鳥取いなば 郡家燃料センター	0x1t00ukaw	2e	1et
+JA鳥取いなば鹿野支店	0x56u0u4x8	4b	1f8
+鳥取中央農業協同組合(Ja鳥取中央)	0x2ws0tm22	3d	1es
+Ja鳥取中央Ja中央サービス セルフ湯梨浜	0x56i0tr17	2e	1f4
+Ja鳥取中央ジャコム中央 Aコープ東郷店	0x5vw0tt0q	1a	1f4
+Ja鳥取中央ジャコム中央aコープ赤碕店	0x94r0t89j	5i	1f5
+JA鳥取中央 ハワイ夢マート	0x76x0tpv1	5i	1f4
+鳥取中央農業協同組合(JA鳥取中央) 三朝支所	0x0h50tpir	5g	1eq
+鳥取中央農業協同組合(JA鳥取中央) 久米支所	0x1wb0tjkp	5g	1es
+Ja鳥取中央倉吉スイカ選果場	0x2o10thuj	2a	1es
+JA鳥取中央北条支所	0x6lj0tnwt	3d	1es
+鳥取中央農業協同組合(JA鳥取中央) 北条支所	0x6kp0tnyh	5g	1es
+鳥取中央農業協同組合(JA鳥取中央) 大鴨支所	0x04g0tk1m	5g	1es
+JA鳥取中央山守出張所山守生活センター	0wx9a0te7t	5g	1es
+鳥取中央農業協同組合(JA鳥取中央) 東伯支所	0x7s80tcir	5g	1f5
+JA鳥取中央 東郷支所	0x5jw0tsuw	3d	1f4
+鳥取中央農業協同組合(JA鳥取中央) 東郷支所	0x5if0tst4	5g	1f4
+鳥取中央農業協同組合(JA鳥取中央) 栄出張所	0x7b80thgb	5g	1eu
+鳥取中央農業協同組合(JA鳥取中央) 河北支所	0x4kf0tokp	5g	1es
+Ja鳥取中央河北支所組合員課	0x4hl0tohu	5g	1es
+鳥取中央農業協同組合(JA鳥取中央) 泊支所	0x76z0tpv8	5g	1f4
+JA鳥取中央湯梨浜営農センター 出張所	0x5250tquh	5g	1f4
+JA鳥取中央 琴浦梨選果場	0x5ym0tcg3	3d	1f5
+JA鳥取中央直売店 あぐりポート琴浦	0x8i90ta9f	5i	1f5
+鳥取中央農業協同組合(JA鳥取中央) 赤碕支所	0x94k0t88f	5g	1f5
+鳥取中央農業協同組合(JA鳥取中央) 関金支所	0wxx50th49	5g	1es
+鳥取県信用農業協同組合連合会(JA鳥取信連) 本所	0x7m80uhw6	5g	1f8
+Ja鳥取西部 JaショップAコープ名和店	0x8v40sxes	5i	1ex
+Ja鳥取西部 ふれあい村アスパル	0x3w10sokc	48	1f0
+鳥取西部農業協同組合(JA鳥取西部) 中山支所	0x9wp0t408	5g	1ex
+鳥取西部農業協同組合(JA鳥取西部) 会見支所	0wyfo0sn1d	5g	1ev
+鳥取西部農業協同組合(JA鳥取西部) 余子支所	0x9z50sdml	5g	1ew
+JA鳥取西部 境港支所	0x9he0sbrp	5g	1ew
+鳥取西部農業協同組合(JA鳥取西部) 大山支所	0x6pt0suel	5g	1ex
+鳥取西部農業協同組合(JA鳥取西部) 岸本支所	0wzfr0sqf4	5g	1er
+JA鳥取西部広域育苗施設	0x1dv0sp86	3d	1f6
+鳥取西部農業協同組合(JA鳥取西部) 庄内支所	0x8wl0sxep	5g	1ex
+鳥取西部農業協同組合(JA鳥取西部) 日吉津支所	0x3vi0sokf	5g	1f0
+鳥取西部農業協同組合(JA鳥取西部) 本所	0x30s0sltf	5g	1f6
+鳥取西部農業協同組合(JA鳥取西部) 江府支所	0wrcq0swqt	5g	1f3
+鳥取西部農業協同組合(JA鳥取西部) 法勝寺支所	0wx720skl4	5g	1ev
+鳥取西部農業協同組合(JA鳥取西部) 淀江支所	0x4rk0ss9h	5g	1f6
+鳥取西部農業協同組合(JA鳥取西部) 溝口支所	0wvon0sst5	5g	1er
+鳥取西部農業協同組合(JA鳥取西部) 石見支所	0wi3s0siq3	5g	1ez
+鳥取西部農業協同組合(JA鳥取西部) 米子みのかや支所	0x14y0sp7v	5g	1f6
+鳥取西部農業協同組合(JA鳥取西部) 米子弓浜支所	0x63d0sgzk	5g	1f6
+鳥取西部農業協同組合(JA鳥取西部) 黒坂支所	0wnuf0st27	5g	1f1
+JA鳴沢村道の駅なるさわ物産館	0x69u1429t	5c	lf
+JA鶉支店前	0wyh60zumc	31	lx
+JA鶴岡ファーマーズマーケット もんとあ~る白山店	144w716e1k	4b	ko
+Ja鶴岡 もんとあ~る 白山店	144vb16e24	48	ko
+鶴岡市農業協同組合(JA鶴岡) 中央支所	144vz16e2v	5g	ko
+J A鶴岡 園芸特産課	14aov16fol	48	ki
+JA鶴岡 大山支店	146ka16d1i	3d	ko
+JA鶴岡大泉支所	144o916ec7	5g	ko
+鶴岡市農業協同組合(JA鶴岡) 本所	145os16iif	5g	ko
+JA鶴岡 西郷支所	1493316elj	3d	ko
+鶴岡市農業協同組合(JA鶴岡) 西郷支所	1493916em0	5g	ko
+JA鶴岡西郷選果場	14ao316fo1	48	ki
+JA鶴岡 金融本店	145oo16iix	5g	ko
+JA鶴瀬支店	0xz2j15vst	31	c7
+JA鹿児島いずみ	0q1x80lonw	4b	1ga
+JA鹿児島いずみ三笠支所	0pw4j0luwk	3n	1gb
+JA鹿児島いずみ 出水給油所	0pw7e0m6sh	2e	1fg
+JA鹿児島いずみ本所	0pwf10m1uk	5g	1fg
+JA鹿児島いずみ 葬祭センター ルミエールながしま	0q4lg0lqqs	4a	1ga
+JA鹿児島きもつき	0omr10mxb4	4b	1fo
+Ja鹿児島きもつき どっ菜市場	0odyn0ncky	48	1ge
+JA鹿児島きもつき合併記念碑	0omq90mxbu	3m	1fo
+JA鹿児島きもつき 本所金融共済部共済事務課	0odxz0n9ka	5g	1ge
+JA鹿児島みらい	0oleu0mijo	4b	1gd
+JA鹿児島みらい	0ouvm0mmzg	4b	1gd
+JA鹿児島みらい	0oxdh0mi2w	4b	1gd
+JA鹿児島みらい	0p5lo0mnn7	4b	1gd
+JA鹿児島みらい 下田支所	0oyhy0mltp	4b	1gd
+JA鹿児島県会館	0orpu0mmqp	4b	1gd
+JA鹿児島県会館駐車場	0orrz0mmqf	5k	1gd
+鹿児島県信用農業協同組合連合会(JA鹿児島県信連) 本所	0orpk0mmqi	5g	1gd
+JA鹿児島県厚生連健康管理センター	0osvq0mnab	2h	1gd
+JA鹿児島県経済連	0orpj0mmq6	3d	1gd
+鹿本農業協同組合(JA鹿本) 山鹿支所	0rwz30mwe2	5g	yi
+鹿本農業協同組合(JA鹿本) 本所	0rtys0mxne	5g	yi
+鹿本農業協同組合(JA鹿本) 植木支所	0rnqo0mx3g	5g	yq
+Ja鹿本福祉センター天寿苑	0rviz0mwgw	3d	yi
+鹿本農業協同組合(JA鹿本) 菊鹿支所	0rwyf0n2eq	5g	yi
+鹿本農業協同組合(JA鹿本) 鹿北支所	0s3oe0mws0	5g	yi
+鹿本農業協同組合(JA鹿本) 鹿央支所	0rte70mw3d	5g	yi
+鹿本農業協同組合(JA鹿本) 鹿本町支所	0rv920n0q9	5g	yi
+JA鹿追町 本所	1diyf1daab	5g	8v
+JA鹿追町 瓜幕事業所	1dnj91dck1	5g	8v
+JA麻植郡	0u5ei0urw0	4b	px
+麻植郡農業協同組合(JA麻植郡) 本所	0u5ef0urw4	5g	px
+JA麻植郡 森山給油所	0u55x0usx1	2e	px
+麻植郡農業協同組合(JA麻植郡) 西部支所	0u4yb0ujh7	5g	px
+Ja黒石市あっぷるはうす	187jf188ta	1i	1c9
+JA黒谷ガソリンスタンド	0yd4t14ybk	2e	d1
+Cafe JB	0x3hp15sp1	1a	10r
+Garage J&B	0w5if10k7e	59	sd
+J&B	0w7pc13d8u	1k	1db
+Sanoya J&B	0xq4r16a3j	55	vi
+さのや J&B	0xq5916a3q	4a	vi
+まぁじゃんくらぶ j.b	0ve950xemt	1k	f9
+ショットパブJB	0rfr50my6b	1k	yp
+メンズカットJB	0w79a10nl2	50	sq
+レイアウトカフェ Jb	0ve0q0wfck	1a	3e
+平和会 吉田病院jb	0vi800xsxv	4v	gb
+美容室 J&B	0y4si15mcl	50	de
+パーラーJB1	0yilp17r08	2j	18a
+JB`s Restaurant (HALAL)	0yvv9159su	1o	16f
+Studio JBA	0xmnd16eae	2s	u0
+JBA 3x3 Official	0xnut16bq4	2s	ul
+JBA Bar	0xl3916cwy	1k	u0
+Jba Bar Suzuki	0xl8816cwz	1k	u0
+Jba Bar 受け月	0xl1x16ctu	1k	u0
+J Bacchus	0x6821630x	1o	10t
+J Back	0wmy210psk	1f	s9
+apool×j-bag	0wiqw10jk4	55	sr
+J-Bag Kakamigahara Store	0wzow1021h	55	lm
+ApoolL/J-Bag トレッサ横浜	0x9w0163to	55	10p
+J Ballet Studio	0u7o10pvqw	2s	jh
+J Bar	12gzo15f8d	1k	tf
+J-Bar	0z5ge134j0	1k	193
+JBAR	0yfup166hq	1o	bv
+Triple J Bar	0wia81092j	1k	r5
+J Bar Tokyo	0xotd16h1b	1k	ub
+Bistro J BAR しゅんや	1d8rg1g8sc	11	8k
+Bistro J BAR しゅんや	1da571gcne	11	8k
+Bistro J Bar しゅんや	1d9gn1g9ph	11	8k
+Jbar ジェーバー	0t0r50m5uo	1k	13a
+イタリアンダイニング J BAR ジェーバー	0vgao0x8bh	w	eb
+Jbaビル 日本ボイラー協会	0xkmr16c7a	4c	v3
+日本柔整鍼灸協会 - Jba協会	0wijw10aua	4f	r9
+JBA横浜	0x5tr165x2	59	10z
+J-B Bar	11xex14h55	11	tk
+JBBA 七戸種馬場	18ehz19cbj	3k	1b9
+JBBA軽種馬セリ場	1bwjy1bzcu	48	5z
+JBBQ Club	0vhtv0x8zk	o	ee
+JBB Studio Tae School of Ballet	0v54x0x7tp	2s	e3
+JB CAFE	0w9fz0y9f5	1a	xi
+JB Cafe	0xky416klu	1a	uz
+JB cafe	0w3fm0y5hh	1a	xh
+JBC Cafe	0wfcx108fw	2c	rh
+J.B.Chopper	0vii60x87d	7	ee
+J & B Club K.Blood	0wsxb0we4x	2t	1n
+Jbcクリニック	0vgp90x8ra	2h	eb
+JBC ジュノビューティークリニック 川崎院	0xab7167z7	2h	10a
+JBC ジュノビューティークリニック 新宿院	0xmrn168cd	2h	um
+JBCフィットネススタジオ	0vs3u0xofd	2p	fb
+JBC 広島紙屋町店	0uuoe0qpej	50	p7
+福岡 Jbc 貴賓室	0t47b0mdwo	1a	138
+J-beer	0xuax15pdm	1k	ch
+J.Bees’	0zekb0znhp	4a	zu
+JB Espresso Morihico	1dcx919xy5	1b	6h
+JB Fit	0x2jj0zrdi	2p	lk
+JB. GAIA	0vjp10wpl4	7	3a
+JBhair	0xcpl165xw	50	107
+JB Hair Inage	0xim9172je	50	97
+JB Halal Food	0xnd616e30	1o	u6
+JB Halal Food	0xnev1681s	5i	um
+JB Halal Food	0z3ts1597k	4a	16f
+Jbha sierra school Komaki	0wt9d10915	50	rp
+JB HIFI	0z4e113ul3	3y	1ap
+アウトレット-J BIG HOPガーデンモール印西店	0xvff177l7	55	9d
+JBIG meets art gallery	0xk7e1699z	2g	v3
+JB Jidousha - Echizen	0y0ro0ymez	59	11u
+JB Jidousha - Suzuka	0vx770zk5x	59	r
+ハリウッド Jbk	0uuux0qsgs	2j	ph
+バー JBK	0w5kp10ifp	1k	sd
+Karaoke JB Kinan Store	0wzhb0zza4	3i	lw
+パチンコハリウッドJBK(ジェビケ)	0uuuz0qsgt	3n	ph
+JBL	0vhsy0x5z6	3i	es
+j.blood	10le7134w0	4a	sw
+J. Blood Tsubaki-ten	0tlgz0rd9b	50	qs
+J-BLUE	0zmes16ju1	4a	vt
+J.BLUE HAIR 霞ヶ関	0y4rz15nyu	50	cd
+J-bly	0vkxt0xcsc	50	f1
+JBLパーキング	0whm01083k	5k	r5
+JB Mart	0xmtp1679k	4a	um
+JBMパーキング別府駅前本町	0sgql0onev	5k	di
+JB NAHAビル	0dbma0ggft	3n	xe
+j body care	0w5sx0xrq8	50	12
+J-bot	0qwsq0mw4e	3n	ym
+J - Bowl	0tsci0wgw0	2s	ay
+Jbowl	0xoax169o4	1p	um
+Omuta J Bowl	0ry1l0meem	2s	12k
+J BOWL GRAN CAFE ジェイボール グランカフェ 宇治小倉店	0vx630xtvz	1a	1j
+J BOWL ジェイボウル 心斎橋店	0vg840x872	1a	eb
+JBOWL 久喜店	0yg8d1658v	8	bv
+J BOWL 新宿東口店	0xmv7168ba	1h	um
+JBOWL群馬大学前店	0z7k614t8e	8	16g
+J-BOX	0x54n15unh	37	10m
+J-Box 本社	0xwe916qcl	2n	9v
+J-BOY	166w2174xi	59	164
+J-Boy	18awy19tkk	59	1bb
+J-boy	0qy3g0p0e1	55	ia
+J. Boy	0tnvj0rdg2	1k	qs
+J.BOY	0dgqa0gm2z	1k	wx
+J.BOY	0wepj105nr	1k	r6
+J.BOY	0wszf100bd	1k	r0
+J.BOY	0xjnt16302	3i	tz
+J.Boy	15c6s199f7	7	nn
+J’boy	1ddvf19ukr	50	6h
+J・BOY	0y26d16s5c	59	9w
+Shotbar J Boy	11e6a14ebv	1k	tr
+カットスタジオJBOY	0ttyl0scne	50	qw
+ヘアーステージJ.BOY	1dd5w19wlu	50	6j
+J.BOY・HairSalon	0x9780uheu	50	1f8
+J.BOY Motorcycle	0w4nu0xnln	59	1a
+J-Boy 加古川店	0vmca0vu5o	59	2l
+J・BOY柏16号店	0y26416s5n	59	9w
+J-BOY町田店	0xduu15m35	59	v6
+J-BOY 磐田店	0vk2e129x7	2j	1d3
+J-BOY足立中央店 土屋自動車	0xsmy16epy	2e	vj
+Sound Bar J.Bridge	0vf7b0x8fc	3i	eo
+コーヒーロースト J BRIDGE	0xp6o16fvg	1b	u7
+J.Bridgeビル	0vf6t0x8fa	3i	eo
+J-BRIGHT NISHIKUJO	0vh0s0x4zk	37	en
+Bar JB's	0vfjs0tu3d	1k	mv
+Dance Studio JB's	0vczh0xbju	2s	ei
+JBS	0xlm816djw	4b	u0
+JBS	0xqui16dbz	59	ve
+club JB'S	0widr108wq	4h	r5
+JB's Bar	0t3zz0mash	1k	136
+JB's Bar	0xq2r16lry	1k	uz
+JB's Crêpes	1dg1c19su2	x	6f
+JB’s crêpes	1dfqq19pfo	1a	6a
+JB Sound Studio	0w45q0xrwc	3i	11
+JB Sports Boxinggym	0xtcv16fgl	2p	vj
+JB's RANCH	1b9e2186ez	2s	6q
+JBS Shibuya	0xk3t167tk	1k	v2
+Jbstetson_store_tokyo	0xmh116e5y	4a	u0
+JB's TOKYO	0x4bk15keo	1p	111
+JB's Tokyo	0xm3a16888	z	v2
+JB's Tokyo	0xxqn16w56	z	9w
+JB's TOKYO ミヤシタパーク店	0xkfp1687e	5j	v2
+JB’s TOKYO 御茶ノ水店	0xnf016d26	z	u6
+JBstudio	0xi550ydvg	3o	11o
+JB Studio R1	0wdbx109vl	2a	ra
+JBS仙台宿舎	133cf18p7d	37	h3
+JBS東北物流センター	12zmq18sb9	4b	h3
+JBS 美容事業部	0z2121502e	50	16g
+J・B・Trading	0yusp15l94	59	16k
+JBT SHOP TATEYAMA	0w54416klj	4a	ai
+Jbt Shop Tokyo	0xlu116dbr	4a	u0
+J BUILD.	0xptk16b7y	3n	vi
+J-burrow	0xbdy160k5	5i	10w
+Jbworks Gomas Shijonishiki	0w5t40xs7p	38	12
+JB Works GOMAS 四条錦店	0w5su0xs7e	4a	12
+JB Works GOMAS 新京極本店	0w5xl0xsqp	55	12
+JBx college st.	1dh2319qyv	1b	6b
+Bar JB Yell	0rcxo0l578	1k	190
+JB Yokohama Kaminoki	0x7i3163yk	1k	10t
+JBイレブン	0w8u210cv6	7	rj
+JB オートサービス	0z0ps154im	59	16f
+J・B ガラージュ	0w1oq0xnr2	55	1f
+JBコスメティクス ジュバン	0xm2k16deq	4a	u6
+JBサービス	0xmjt168ap	4a	um
+J.Bジャパン	0xnv716dpd	55	u7
+JBスタジオR23	0wcra1088f	3i	ra
+J・Bダイハツ	0wn0u0yvbk	59	xj
+J.B.ハウス	1amqt18eit	1b	4h
+JBビル	0vexv0xe01	4b	f9
+JBビルディング	0xkg316cd1	4b	v3
+JBホールやず	0x20k0ukkf	4a	1et
+JBミートセンター工場直売所	0xq6317xgl	5i	9g
+カラオケJB リゾートHANA	0x0gr10arx	2d	lm
+カラオケ JB 三田洞店	0x3wk0zw39	2d	lx
+カラオケ Jb 三田洞店	0x5x40zyu3	2d	lx
+カラオケJB 北島店	0x2ji0zv1l	2d	lx
+JB 北広島乗馬クラブ	0vicz0qwyl	2s	oz
+J&B 北目町店	134ld18qqc	2w	h7
+JB四貫島	0vh6t0x4jk	4b	en
+JB 恵比寿店	0xj88168m4	1k	v2
+JB接骨院	0xmpo166l0	4f	u1
+JB日本接骨師会	0xmpo166l0	2h	u1
+JB本四尾道ビル	0uvfg0s9va	3n	p6
+J&B 泉店	139sr18rnh	2w	h5
+JB自動車	0vx7c0zk5p	59	r
+JB自動車	0w3mb10jp3	3d	ro
+伊三郎製ぱん JB那珂川店	0sycr0mc4w	1f	13t
+j&c	0vgdd0x7vl	50	eb
+クラブJ&C	1357218qal	1k	h7
+ホームシステム JC	13fin18s6n	3d	hk
+ライズJC	1dfaj19ou6	2p	6a
+Jc‐21教育センター	135bq18r7t	3u	h7
+JCA Cafe	0xwr216gun	1a	d4
+Archi J cafe	1dg8l19sgj	2c	6f
+Arki J Cafe	1dg8j19sgh	1a	6f
+J CAFE	0ux1d0rblx	1a	pj
+J Cafe	0xh78163ot	1a	tz
+J-CAFE	0wqfn10i4v	1a	s0
+J-Cafe	0w6200y06r	1k	xh
+J-Cafe	1djh119t3x	1a	6f
+Jcafe	0v9i90xheu	1a	fc
+R.J.cafe	0vhir0wk2t	1a	36
+R・J CAFE	0vhnp0x95l	1a	ee
+SUN J CAFE	0xnwj16ku8	5j	uz
+C&J Cafe&Bar	0xeso16aru	1a	u8
+Captain J Cafe & Bar	0xeji16acu	1a	ue
+Lion-J Cafe&Bar	0ra1n0lvki	1k	191
+J-Cafe&Grill Motel	0uv0i0qqtl	1k	pd
+J Cafe Kumamoto Store	0rfvw0myd0	1a	yp
+Jcafe ジェイカフェ滝沢市	16ahh1977t	1a	ny
+J Cafe 福山	0v1zr0sn2x	1a	po
+J Cafe 紙屋町店	0uume0qp43	1a	p7
+J-CAMPUS ふじと台校	0uljk0wgsg	3r	au
+GES・J-Campus楠見校	0ukfg0wjsm	4b	au
+個別指導塾 J-Campus 河北校	0uilu0whdy	4a	au
+J CANDLE	0xk4k15gmh	28	u3
+J-CASA	0vc3f0xbpa	2m	ei
+JCAキャンドルスタジオ 東京本校	0xkks169ga	2g	v3
+ジェーシービー	0xkns1690f	3d	v3	JCB
+JCBエクセ	0x41w0ujwr	3n	1f8
+ジェーシービー	0xkns1690f	3d	v3	JCBカード
+JCB札幌東ビル	1dfbe19rwg	37	6a
+JCC	0xn7g16eil	3d	u7
+JCC	0xpzj168ve	50	vi
+JC・CONNECT	0xlm316isv	4a	v0
+JCCP M	0xpoz169h1	4c	vi
+Jcc接骨院 自由が丘コンディショニングセンター	0xgm2165r3	4f	v7
+Jcc - 日本華人基督徒中心/日本華人クリスチャンセンター	0xqlm16drs	4e	ve
+J&C Direct	0xi2c1646g	2o	tz
+Jcd(一般社団法人日本商環境デザイン協会)	0xhu9169ys	7	u8
+サイバー大学	0ta8f0mc6y	3t	13b	JCEI
+Texas-jcf	0w72t13mgl	5i	1da
+J-Chamonix Forest A	0x2dw0s6sw	37	oj
+J-Chamonix Forest B	0x2du0s6s5	37	oj
+J-chan 冷麺	0dbt00gh4v	18	xe
+J-chan冷麺	1bunb18x2h	14	5e
+Baby J Chicken	1degk19qiw	u	6a
+J.CHICKEN 横浜関内店	0x3ld162r7	u	10i
+J.CHICKEN 西川口店	0xw9v1688b	u	cb
+JCHO Akita Hospital	17ai816xwp	4v	167
+JCHO Chiba Hospital	0xefo177r1	4v	96
+JCHO Fukuokayutaka Central Clinics	0thmy0n0ge	2h	135
+JCHO Hokkaido Hospital	1dcns19ruk	4v	6j
+JCHO Osaka Hospital	0vhma0x6qc	4v	es
+Jcho Sendai hospital	13bjr18ne1	4v	h5
+Jc Hotel Naha	0dc510ggm0	1v	xe
+JCHO Tokyo Shinjuku Medical Center	0xnof16bb7	2h	um
+JCHO Yokohama Hodogaya Central Hospital	0x5w515z2l	4v	10j
+JCHO Yufuin Hospital	0sew80ocrx	4v	ds
+JCHO あきたびょういん	17akc16xvp	31	167
+JCHOうつのみや病院駐車場	0zbss16lbf	5k	vt
+JCHOさいたま北部医療センター	0y5dk161v4	4v	bg
+Jchoさいたま北部医療センター	0y4yp162em	4v	bg
+JCHO 三島総合病院	0weh914krf	4v	1ca
+JCHO三島総合病院 健康管理センター	0wexm14mdi	4v	1ca
+ファミリーマート JCHO中京病院店	0wdvs10859	2k	ra
+Jcho 久留米総合病院	0sjna0mj95	4v	124
+JCHO 九州病院	0tpa40n2oi	4v	127
+JCHO仙台南病院	12zl118snc	4v	h3
+JCHO仙台南病院入口	12zqo18sgo	31	h3
+JCHO仙台病院	13bkb18nga	4v	h5
+旧JCHO仙台病院	137cq18qeg	4b	h7
+JCHO仙台病院前	1377318qhl	4v	h7
+JCHO佐賀中部病院	0sfhz0m466	4v	1w
+JCHO北海道病院	1dcnc19ruy	4v	6j
+埼玉社会保険病院	0y0qd163on	4v	bl	JCHO埼玉メディカルセンター
+JCHO大阪病院	0vhlz0x6r4	2n	es
+大阪厚生年金病院	0vhn10x6mj	4v	es	JCHO大阪病院
+大阪厚生年金病院	0vhn10x6mj	4v	es	JCHO大阪病院附属看護専門学校
+JCHO宇和島病院	0sbr40qxvp	4v	qn
+地域医療機能推進機構宇和島病院	0sbql0qxw0	4v	qn	JCHO宇和島病院
+JCHO札幌北辰病院	1ddws1a0xk	4v	6d
+JCHO東京城東病院	0xn1e16ja9	4v	v0
+JCHO 東京山手メディカルセンター	0xns9167zl	4v	um
+JCHO東京新宿メディカルセンター	0xnp116bbj	4v	um
+Jcho東京新宿メディカルセンター 二輪駐車場	0xnpm16bax	5k	um
+JCHO東京高輪病院	0xi4h16ajm	2h	v3
+地域医療機能推進機構東京高輪病院	0xi4d16aij	4v	v3	JCHO東京高輪病院
+Jcho横浜保土ケ谷中央病院	0x3mp1637y	4v	10i
+JCHO清水さくら病院	0w7ap13mop	4v	1da
+JCHO玉造病院	0x2o70rwgo	4v	oj
+JCHO登別病院	1c4rp19e7k	4v	7i
+JCHO相模野病院	0xdmg15k12	4v	114
+JCHO神戸中央病院	0vl340whei	4v	38
+ニューヤマザキデイリーストア Jcho群馬中央病院店	0z4e014uqx	2k	16g
+JCHO 若狭高浜病院	0x74c0xbnd	4v	11w
+JCHO金沢病院	0zk8q0zozm	4v	zu
+Jcho高知西病院 健康管理センター	0t0vs0sxvm	2h	1eo
+JCII クラブ25	0xmcr16bca	2g	u6
+JCIIビル	0xmce16bch	4b	u6
+JCII一番町ビル	0xmcc16bd8	4b	u6
+J Circuit Kiikawanabe	0ukhx0wpxc	2p	au
+J-Circuit Takatsuki	0vtyl0xgvz	2p	fv
+J-Circuit三木	0vpz40w43g	2p	2e
+j-city	0xrol161z0	4b	vc
+j-city park	0xrp61620p	3g	vc
+J'city 中山森の台	0x8nz15vfx	37	10u
+Jcity五日市アベニュー	0utei0qh41	37	p8
+生活彩家J.City光が丘店	0xrpf161yx	2k	vc
+Jcity千舟	0tnow0rcg7	37	qs
+J'city東大宮	0y6jc164gy	37	bo
+J'City 橋本町 音楽大学前	0uuoy0qq2j	37	p7
+J'city 西荻窪	0xoep160ep	37	ur
+Jci長野事業協同組合	0zl4u12vzj	3l	1at
+J・C・K	0xmw716df5	2h	u6
+JCK Co.,Ltd (TokyoTransfer.com)	0xokd16k5l	3b	vf
+JCKリンクス	0vrsy0vbi7	4a	2r
+C&J Clarks	0xlf016cpi	5h	u6
+J-Click Tap Irish Dance Studio	0vk3d0x7xk	3u	ep
+J Clinic	0vzsd10tba	2h	rr
+Nanba J Clinic	0vfqp0x85j	2h	eb
+Jclinic2nd	0v0i30wzef	2h	f5
+J Cloud Tokyo Haneda	0xc7216a8q	1v	ue
+J-Cloud Yokohama Tsurumi	0x8pp1666k	4b	10z
+Hotel J Club	0x8s2168ys	1v	10a
+J Club	0wjv414jys	59	1d7
+J-Club	0vi8e12ame	59	1d3
+J-Club	0xmsj168c3	1k	um
+J.club	0rmsd0nyi7	2f	zb
+J・club	0vxxz0xox0	37	13
+B.J. Club Furano	1e5q01c0zl	21	42
+J club hair art	12c1i14pyf	50	td
+SoundExpert Jclub(ジェイクラブ)	0wz3g0rav5	3y	od
+Jclubトックブランシュ赤坂TBS	0xl8c16aq3	1o	v3
+J-CLUB河北店	13h0f17ipt	2j	kb
+JCL外国語学院	0w29d0xsgg	37	13
+JCL外国語学院B館	0w2s00xs7a	37	13
+JCl外国語学院 H館	0w29x0xsh4	3u	13
+Jcl外国語学院 中央館	0w2a50xsgq	3t	13
+JCL外国語学院 新館	0w2a00xsgd	3u	13
+JCL深草中公園	0w2be0xsg0	3g	13
+アットJCM	0xmtk16csm	59	u6
+Studio JC Meguro	0xjcl167od	3d	v7
+神戸 JCM INK TATTOO at cisco diner タトゥー	0vhmk0wk3t	50	36
+Jcmu こども英語教室	0wsef0yua1	3u	xj
+JCMかっぱ橋総代理店	0xoow16eyf	3d	u7
+JCMシステムズ	133fk18s19	3d	h6
+JCMシステムズ 福岡営業所	0t51w0md2t	4a	138
+JCMプロ	1df0l19xev	4a	6h
+JCMメイホウ	0xo6g16e2a	3d	u7
+JCM札幌支店	1df9k19r5x	59	6a
+JCN	0xnf216ekr	3d	u7
+JCN	0xpfq166k3	3h	um
+JCO	136f218rj6	3d	h7
+JCOB Gosen	1209b1542k	4e	sx
+JCOB Kawagoe	0y2be15ryd	4e	cd
+JCOB Kawaguchi	0xy6g169aq	4e	cb
+JCOB Mishima	0wf0h14jd3	3o	1ca
+JCOB Tokorozawa	0xvoi15ou8	4e	ch
+J.COCO	0vldp0x9s7	5j	em
+J-coffee koenji	0xnsq164le	1b	ur
+J collection	0x6h515kte	50	10f
+J. College	0vpsa0wwi5	41	2t
+JCOM	0xnqu160cg	3d	ur
+JCOM	0xnsx165qo	4a	u1
+JCOM	0xrn8163wh	4b	vc
+B'J company	0rb4y0l66l	1k	190
+S&JCOMPANY	0xr07167xx	4a	uv
+J-Complete	0vic30x40f	59	ev
+J Conditioning Labo	15c7y199eb	2s	nn
+J contact Shinjuku	0xmu416879	3l	um
+J-COOK	0xl8f16901	7	v2
+J-COOL	0yddu0ypdg	3d	11r
+Jcotton	0vqhj0xt4v	28	z
+Jcourt	0wqpu0yuo1	2s	xj
+Jco付属西荻オステオパシーセンター	0xnhd160ck	4f	ur
+JC PARKみずほ台	0xy9n15wox	37	c7
+Jcqバイリンガル幼児園	0xk6516egj	49	u0
+J Craft	0y3gt168vq	59	bm
+J-CREST羽田	0xbwo16bq0	37	ue
+J Croissant	0zonv130go	1f	1at
+JCRファーマ 東京事務所	0xkq616bz4	4a	v3
+JC'S BAR	0x3cr163uh	1k	10i
+JCSGO Itabashi-ku full Gospel Church	0xm6j16b6n	4e	u6
+JCS調剤薬局 幸店	0wws510mrs	54	lq
+Ebinag JCT	0x23n15j4i	3b	111
+Higashifunaba JCT	0vguv0x8sb	3b	eb
+Tenpozan JCT	0veuh0x39m	3b	eq
+いわきJCT	10ieu18m4h	2b	13y
+いわきJCT	10iol18m85	3b	13y
+いわきJCT	10itj18m0s	2b	13y
+いわきJCT	10ivl18mg7	2b	13y
+えびすJCT	0vexa0x8nu	2b	eo
+えびのJCT	0ps2s0n50z	2b	i2
+えびのJCT	0psd50n5hd	2b	i2
+えびのJCT	0pssk0n59f	2b	i2
+つくばJCT	0ycug1754f	2b	17b
+つくばJCT	0yd66174pe	2b	17b
+つくばJCT	0ydbp175eg	2b	17b
+りんくうJCT	0uvs90wsoh	2b	fg
+りんくうJCT	0uw9s0wsmm	2b	fg
+りんくうJCT	0uwab0ws16	2b	fg
+一宮JCT	0wr1u0zzq0	2b	r0
+一宮JCT	0wrac0zy9k	2b	r0
+一宮JCT	0wrh50zyv5	2b	r0
+三ヶ日JCT	0vrhn11m63	2b	1cx
+三宅JCT	0va030xcfg	2b	fa
+三宝JCT	0vahg0x4x4	2b	ec
+三宝出口/JCT	0va5d0x55f	2b	e6
+三木JCT	0vqfx0wbiu	3b	2e
+三木JCT	0vqhj0wav4	2b	2e
+三木JCT	0vqj00wbd8	2b	2e
+三木JCT	0vr840wbni	2b	2e
+三次東JCT	0vq4s0rnwc	2b	ox
+三次東JCT	0vq7b0rocs	2b	ox
+三郷JCT	0xxmd16kph	2b	bs
+三郷JCT	0xxo416k3w	2b	bs
+三郷JCT	0xy7616k2u	2b	bs
+三郷JCT	0xy7j16krd	2b	bs
+上社JCT	0wif610g6d	2b	rb
+上社JCT	0wisp10g16	2b	rb
+上越JCT	10qar131e3	2b	sw
+上越JCT	10qix131s5	2b	sw
+上越JCT	10qlo1316g	2b	sw
+下関JCT	0u6pf0nr4d	2b	j9
+下関JCT	0u7kp0nq36	2b	j9
+下関JCT	0u7lg0nrdq	2b	j9
+中之島JCT	0vhis0x7sw	2b	et
+丸田町JCT	0whna1098g	2b	r5
+丸田町JCT	0whrt109xi	2b	r9
+丸田町JCT	0wi2q1096m	2b	r5
+久喜白岡JCT	0ydvp164zd	2b	bv
+久喜白岡JCT	0ye7z165cy	2b	bv
+久喜白岡JCT	0yeeq1646x	2b	bv
+久喜白岡JCT	0yeh4164so	2b	bv
+久御山JCT	0vwxj0xr7k	2b	u
+久御山JCT	0vxia0xqtl	2b	u
+久御山JCT	0vxie0xrj7	2b	u
+久御山JCT	0vxqw0xr8y	2b	u
+亀山JCT	0vwym0z9p3	2b	1
+亀山JCT	0vxqh0za3w	2b	1
+亀山西JCT	0vyuw0z4kr	2b	1
+亀山西JCT	0vywv0z55p	2b	1
+二見JCT	0v2b30zz2o	2b	2
+二見JCT	0v2e70zyh5	2b	2
+京葉JCT	0xnnt16pra	2b	9n
+京葉JCT	0xo2516q1k	2b	9n
+京葉JCT	0xo9a16ozr	2b	9n
+仁保JCT	0urib0qs9y	2b	p9
+仁保JCT	0urqu0qskh	2b	p9
+仁保JCT	0ursc0qrwa	2b	p9
+仁保JCT	0us2q0qsan	2b	p9
+仁杉JCT	0wufm14iol	2b	1co
+仁杉JCT	0wure14ign	2b	1co
+今町JCT	0zna60zstw	2b	zu
+仙台南IC / JCT	131a218lag	2b	hb
+仙台南IC / JCT	131ov18l2w	2b	h3
+仙台若林JCT	130oa18w1e	2b	h6
+仙台若林JCT	130ye18vv3	2b	h6
+仙台若林JCT	1318218w8g	2b	h6
+伊勢原JCT	0x0zu15elm	2b	zy
+伊勢原JCT	0x11z15dg8	2b	zy
+伊勢原JCT	0x1c115en7	2b	zy
+伊勢原JCT	0x1em15dht	2b	zy
+伊川谷 JCT	0vgo70w5wy	2b	3c
+佐久小諸JCT	0yxjt13lzy	2b	199
+佐久小諸JCT	0yy0013m0e	2b	199
+佐用JCT	0w6zv0utxm	2b	2k
+佐用JCT	0w77c0uumq	2b	2k
+佐用JCT	0w7c70uu9k	2b	2k
+倉敷JCT	0vcem0tkef	2b	mo
+倉敷JCT	0vcjw0tjyg	2b	mo
+倉敷JCT	0vcsj0tkrd	2b	mo
+八代JCT	0qsir0mtc5	2b	y3
+八代JCT	0qt010mthe	2b	y3
+八幡京田辺JCT	0vt8q0xpuh	2b	z
+八戸JCT	17ukj19zp6	2b	1bh
+八戸JCT	17uz319zm1	2b	1bh
+八戸JCT	17vb719zoi	2b	1bh
+八戸JCT	17vby19z7q	2b	1bh
+八王子JCT	0xip6159s3	2b	u3
+八王子JCT	0xium1593p	2b	u3
+八王子JCT	0xizn15afq	2b	u3
+八王子JCT	0xj6b159jb	2b	u3
+六戸JCT	189ac19rng	2b	1b6
+利府JCT	138nk18ymx	2b	h8
+利府JCT	1395l18y90	2b	h8
+利府JCT	139bn18yvh	2b	h8
+加古川中央JCT	0vmt90vufb	2b	2l
+加古川中央JCT	0vn660vugr	2b	2l
+加古川中央JCT	0vn9p0vtxh	2b	2l
+加治木JCT	0p6da0mv28	2b	1ft
+加治木JCT	0p6kz0muro	2b	1ft
+助松JCT	0v42n0x1gw	2b	fi
+助松JCT	0v4800x1tg	2b	fi
+助松JCT	0v4j20x1x6	2b	fw
+勝央JCT	0w80d0uax2	2b	mq
+勢和多気JCT	0uzvd0zdtn	2b	7
+勢和多気JCT	0v0790zdoz	2b	7
+北上JCT	15aua1968n	2b	nn
+北上JCT	15b9g1961g	2b	nn
+北上JCT	15bk4196gu	2b	nn
+北九州JCT	0tlpy0nbkt	2b	129
+北九州JCT	0tlxl0ncba	2b	129
+北九州JCT	0tmn50nccr	2b	129
+北房JCT	0w3y50tbwj	2b	n5
+北房JCT	0w3yy0tbbe	2b	n5
+北房JCT	0w4by0tc1w	2b	n5
+北港JCT	0vfjj0x23u	2b	en
+北港JCT	0vg0g0x1u0	2b	en
+千代田JCT	0vf250quda	2b	oz
+千代田JCT	0vfgy0quna	2b	oz
+千歳恵庭JCT	1cym31a9xr	2b	4r
+千歳恵庭JCT	1cyvf1a968	2b	4r
+千歳恵庭JCT	1cyx61a9sk	2b	4r
+千葉東JCT	0xfpr176r0	2b	96
+千葉東JCT	0xftf177au	2b	96
+千葉東JCT	0xgc4176yy	2b	9b
+千鳥橋JCT	0t5sj0mb62	2b	138
+千鳥橋JCT	0t6770mb67	2b	13b
+半田中央JCT	0vxoa107zc	2b	r3
+半田中央JCT	0vxz4107mk	2b	r3
+半田中央JCT	0vyjp10860	2b	r3
+南港JCT	0vck50x2ra	2b	ec
+南開JCT	0veig0x6vn	2b	eu
+友部JCT	0yypa17n3t	2b	185
+友部JCT	0yz2i17lrp	2b	185
+友部JCT	0z02617moq	2b	17y
+双葉JCT	0xmfx13ne0	2b	l8
+双葉JCT	0xmuy13myg	2b	l8
+吉川JCT	0vx3l0whha	2b	2e
+吉川JCT	0vx5k0wgtv	2b	2e
+吉川JCT	0vxdr0wh52	2b	2e
+名古屋南JCT	0w8yt10ak3	2b	s3
+名古屋南JCT	0w8yu10c12	2b	rm
+名古屋南JCT	0w9jp10b2p	2b	rj
+名古屋南JCT	0w9yn10ajm	2b	rj
+名古屋西JCT	0whbj101q8	2b	r6
+名古屋西JCT	0whjy1022d	2b	r6
+名古屋西JCT	0whln101qc	3b	r6
+名古屋西JCT	0whmb101fz	2b	r6
+名古屋西JCT	0wi1p101n2	2b	rn
+名谷IC/JCT	0vedo0wbp8	2b	39
+名谷JCT	0vef70wax4	2b	39
+君津JCT	0vdnl0u1di	2b	mx
+吹田JCT	0vpyi0xb27	2b	e0
+吹田JCT	0vqjh0xaih	2b	e0
+吹田JCT	0vqkq0xbd5	2b	e0
+吹田JCT	0vqlr0xbr1	2b	e0
+吹田JCT	0vr5s0xbre	2b	fo
+和歌山JCT	0uldk0wnyw	2b	au
+和歌山JCT	0umb20wqsm	2b	aw
+和歌山JCT	0umj60wqav	2b	au
+和田山JCT	0wti00vtw2	2b	31
+和田山JCT	0wtkw0vtfa	2b	31
+和田山JCT	0wtw30vtgw	2b	31
+嘉島JCT	0rc0d0n4gf	2b	y9
+嘉島JCT	0rccw0n4h0	2b	ys
+四日市JCT	0w83t0zmhu	2b	6
+四日市JCT	0w87b0znjg	2b	6
+四日市JCT	0w8o80zmj5	2b	6
+四日市JCT	0w9150znge	2b	k
+土岐JCT	0wwz210sdv	2b	ln
+土岐JCT	0wx3i10srn	2b	ln
+土岐JCT	0wxfw10saf	2b	ln
+土岐JCT	0wxm910t7q	2b	ln
+坂出JCT	0ulx00tp7a	2b	1dh
+坂出JCT	0ulzo0toac	2b	1dk
+坂出JCT	0um940toss	2b	1dk
+垂水JCT	0vetl0waf7	2b	39
+垂水JCT	0vfnl0wanq	2b	39
+城陽JCT	0vtbu0xs1y	2b	1h
+城陽JCT	0vtko0xrne	2b	z
+城陽JCT	0vtys0xs5g	2b	1h
+堀切JCT	0xqlm16hqr	2b	vf
+堀切JCT	0xqqy16hd5	2b	vj
+堺JCT	0v4en0x7g2	2b	e3
+大井JCT	0xgem16c53	2b	u8
+大内JCT	15nye170s5	2b	162
+大内JCT	15ooe170gm	2b	162
+大山崎JCT	0vxo90xncz	2b	1c
+大山崎JCT	0vxov0xn8a	3b	1i
+大山崎JCT	0vxwq0xn22	2b	1i
+大山崎JCT	0vy0f0xmnu	2b	1i
+大師JCT	0xasz16b93	2b	10a
+大月JCT	0xflu14jou	2b	kv
+大月JCT	0xft214j8z	2b	kv
+大月JCT	0xgxm14mxc	2b	kv
+大栄JCT	0xvmb17px7	2b	9p
+大栄JCT	0xvw517p09	2b	9p
+大栄JCT	0xw0317px7	2b	9p
+大栄JCT	0xw9r17pau	2b	9p
+大根布JCT	0zp2j0znrl	2b	zf
+大橋JCT	0xjkb167c1	2b	v7
+大橋JCT	0xjm8166v8	2b	v7
+大泉IC/JCT	0xs8b15ztm	2b	vc
+大泉IC/JCT	0xsb2160b6	2b	vc
+大竹JCT	0uiki0q6ge	2b	p3
+大谷JCT	0tpa00n5og	3b	126
+大谷JCT	0tpo40n5ut	2b	126
+大高JCT	0w9rr10aoj	2b	rj
+大高JCT	0wa7210adj	2b	s3
+大黒JCT	0x4wm166bt	2b	10z
+大黒JCT	0x5e41670q	2b	10z
+天保山JCT	0veyg0x39h	2b	eq
+天神橋JCT	0vhs90x8gx	2b	eb
+太子上太田JCT	0vtir0vav1	2b	2q
+姫路JCT	0vpxq0vlda	2b	2r
+宇部JCT	0tzs50o946	2b	je
+宇部JCT	0u04h0o9di	2b	je
+守口JCT	0vm950xdxj	2b	f1
+守口JCT	0vmnb0xdq9	2b	f1
+安代JCT	172ql194jt	2b	nm
+安代JCT	173ex195cp	2b	nm
+安代JCT	173hb194u2	2b	nm
+宍粟JCT	0w68u0v4d5	2b	2s
+宍粟JCT	0w6f60v3x9	2b	2s
+宍粟JCT	0w6mp0v3kz	2b	2s
+宍道JCT	0wz1e0rm6g	2b	od
+宍道JCT	0wzf40rm9w	2b	oj
+宮古中央JCT	161yy1b035	2b	nr
+宮野木JCT	0xk3b172ro	2b	97
+宮野木JCT	0xk3w173aw	2b	97
+宮野木JCT	0xkhr1723c	2b	9a
+宮野木JCT	0xknd1738w	2b	9a
+富谷JCT	13dcs18rji	2b	hk
+富谷JCT	13dju18sb6	2b	hk
+富谷JCT	13e7v18ryw	2b	hk
+小坂JCT	17nk518epl	2b	15x
+小坂JCT	17nvf18dzv	2b	15x
+小坂JCT	17o8w18e5h	2b	15x
+小松川JCT	0xncn16ksb	2b	uz
+小松川JCT	0xnkb16kcs	2b	uz
+小樽JCT	1dn6d194pz	2b	5i
+小樽JCT	1dnqu1963e	2b	5i
+小牧JCT	0wr3e10enq	2b	s0
+小牧JCT	0wrhz10dlj	2b	s0
+小牧JCT	0wrnr10e9l	2b	rp
+小矢部砺波JCT	0zmrb108md	2b	ix
+小矢部砺波JCT	0zn4n10921	2b	ix
+小矢部砺波JCT	0znai1089w	2b	ix
+小矢部砺波JCT	0znl1108n0	2b	ix
+小菅JCT	0xret16he6	2b	vf
+小菅JCT	0xrl816h6i	2b	vf
+小菅JCT	0xrtm16hd1	2b	vj
+小郡JCT	0u9ve0og9q	2b	jf
+小郡JCT	0u9zt0ofh2	2b	jf
+小郡JCT	0uaji0oftm	2b	jf
+尾道JCT	0uznm0sac2	2b	p6
+尾道JCT	0uzs00s9l8	2b	p6
+尾道JCT	0v08c0s9s3	2b	p6
+山口JCT	0ua330ojuz	2b	jf
+山口JCT	0ua9v0oiv9	2b	jf
+山口JCT	0uamf0ok6r	2b	jf
+山形JCT	138be17j77	2b	k1
+山形JCT	138qx17jn3	2b	k1
+山形JCT	1395k17j41	2b	k1
+山王JCT	0wh58107gt	2b	r5
+岡谷JCT	0yee412osn	2b	1a0
+岡谷JCT	0yefe12nnq	2b	1a0
+岡谷JCT	0yerx12o6j	2b	1a0
+岩舟JCT	0z0y616275	2b	vx
+岩舟JCT	0z1j7161v0	2b	vx
+岩舟JCT	0z24y162ff	2b	vx
+川之江JCT	0u02f0t53e	2b	ql
+川之江JCT	0u0kx0t57c	2b	ql
+川之江東JCT	0tzoa0t6xu	2b	ql
+川之江東JCT	0u01a0t6g3	2b	ql
+川之江東JCT	0u03c0t780	2b	ql
+川口JCT	0xyxx16aqq	2b	cb
+川口JCT	0xz6v16aas	2b	cb
+川口JCT	0xz8m16b0x	2b	cb
+川口JCT	0xzhu16aph	2b	cb
+川崎浮島JCT	0x8wz16ep3	2b	10a
+川崎浮島JCT	0x9ac16f2g	2b	ue
+川崎浮島JCT	0x9lq16esd	2b	ue
+布引JCT	0viug0wkdb	2b	36
+布施畑JCT	0vhd70waxm	2b	3e
+布施畑JCT	0vht60wb5x	2b	3e
+布施畑JCT	0vhvx0wbq5	2b	3e
+帯広JCT	1d83k1di7h	2b	5n
+帯広JCT	1d89h1dhkd	2b	5n
+帯広JCT	1d8ie1dif2	2b	5n
+広島JCT	0uyix0qlgp	2b	pb
+広島JCT	0uz190qlf2	2b	pb
+広島JCT	0uz8u0qlzf	2b	pb
+広島北JCT	0v89d0qp4l	2b	pa
+広島北JCT	0v8ku0qos3	2b	pa
+広島北JCT	0v8t40qphw	2b	pa
+広島東IC/JCT	0uyyg0qw92	2b	pd
+広島東IC/JCT	0uz8j0qvkl	2b	pd
+延岡JCT	0qxtp0owux	2b	ia
+延岡JCT	0qydu0owbv	2b	ia
+延岡JCT	0qyff0ox33	2b	ia
+廿日市JCT	0upkp0qciu	2b	pi
+廿日市JCT	0uqe10qcyb	2b	pi
+御殿場JCT	0wopf14j3d	2b	1co
+御殿場JCT	0wp4n14j1x	2b	1co
+御殿場JCT	0wq8p14j6d	2b	1co
+御殿場JCT	0wq9m14jkb	2b	1co
+徳島JCT	0u82g0va7w	2b	pz
+徳島JCT	0u8450v9sy	2b	pz
+徳島JCT	0u8rx0va0t	2b	pz
+徳田大津JCT	10k2c103lx	2b	zd
+徳田大津JCT	10kdv10377	2b	zd
+愛宕JCT	0tr590nahf	2b	128
+成田JCT	0xtee17ljm	2b	9p
+成田JCT	0xtqy17m4r	2b	9p
+成田JCT	0xu6g17lzy	2b	9p
+播磨JCT	0vs930v1tz	2b	35
+播磨JCT	0vsce0v2a0	2b	2d
+敦賀JCT	0xi6g0yhr2	2b	11o
+敦賀JCT	0xitb0yhtb	2b	11o
+新四日市JCT	0w90q0zj93	2b	6
+新四日市JCT	0w9660zk47	2b	6
+新四日市JCT	0w9f10zjn5	2b	i
+新洲崎JCT	0whoy107cz	2b	r5
+新洲崎JCT	0whsj106sl	2b	r7
+新清水JCT	0waug13k33	2b	1da
+新清水JCT	0wb4v13ktt	2b	1da
+新清水JCT	0wbv513kmp	2b	1da
+新清水JCT	0wc2513l5j	2b	1da
+新潟中央JCT	12arl14tjj	2b	tb
+新潟中央JCT	12axy14ssi	2b	tb
+新潟中央JCT	12b3o14tow	2b	t7
+日出JCT	0sm5v0ojmw	2b	di
+日出JCT	0sm820oiy7	2b	dn
+日進JCT	0wgvc10k5n	2b	rz
+日進JCT	0whq310iyn	2b	rz
+明道町JCT	0wj4j10787	2b	rk
+春日IC/JCT	0whw70wem8	2b	2h
+春日IC/JCT	0wi1r0wdwa	2b	2h
+春日IC/JCT	0wieq0wem1	2b	2h
+昭和島JCT	0xdl416bw3	3b	ue
+更埴JCT	0zgx412vpy	2b	19d
+更埴JCT	0zh6312v46	2b	19d
+更埴JCT	0zhdd12wbu	2b	19d
+月隈JCT	0t26x0mfxp	2b	12l
+月隈JCT	0t2bb0mf02	2b	12l
+月隈JCT	0t3050mexu	2b	138
+有明JCT	0xht416e0o	2b	v3
+有馬口JCT	0vpeq0wmt2	2b	38
+木更津JCT	0wy0316txs	2b	9s
+木更津JCT	0wy4316t78	2b	9s
+木更津JCT	0wyqr16u1k	2b	9s
+木更津JCT	0wywg16tf6	2b	9s
+木更津南JCT	0wwhh16r16	2b	9s
+木更津南JCT	0wwy516rjb	2b	9s
+本別JCT	1dijy1eh63	2b	69
+本別JCT	1dj2o1ehv4	2b	69
+本牧JCT	0x2ri165s5	2b	10i
+本牧JCT	0x3cx1652j	2b	10i
+本牧JCT	0x3pc165ka	2b	10i
+札幌JCT	1dgd319wvp	2b	6h
+札幌JCT	1dgpg19x5c	2b	6h
+札幌JCT	1dgwd19wre	2b	6h
+村田JCT	12vhw18eqx	2b	ho
+村田JCT	12vva18fd9	2b	ho
+村田JCT	12vvz18etb	2b	ho
+東名JCT	0xho8160kf	2b	tz
+東名JCT	0xhrj1610y	2b	tz
+東大阪JCT	0vg6w0xfj9	2b	f9
+東大阪JCT	0vgin0xflr	2b	f9
+東大阪JCT	0vgmf0xf0u	2b	f9
+東大阪JCT	0vgtc0xffl	2b	f9
+東海JCT	0w96p108tl	2b	s3
+東海JCT	0w9fg1074h	2b	s3
+東海JCT	0xelt16cbj	2b	ue
+東港JCT	0trqm0nav8	2b	128
+東港JCT	0ts050nae9	2b	128
+東片端JCT	0wj3o1093k	3b	rf
+東片端JCT	0wj63108sz	2b	rf
+東船場JCT	0vgu10x937	2b	eb
+東船場JCT	0vgv30x8hs	2b	eb
+東船場JCT	0vh5t0x8qz	2b	eb
+東金IC / JCT	0xd7t17jny	2b	9u
+東金JCT	0xdnp17jce	2b	9u
+東金JCT	0xe2k17jj2	2b	9u
+松下JCT	0v1zi1004w	2b	2
+松下JCT	0v21f100t6	2b	2
+松原JCT	0v9hb0xdjm	2b	fa
+松原JCT	0v9nb0xdys	2b	fa
+松原JCT	0v9x90xdl2	2b	fa
+松山JCT	0tkt50rdyq	2b	qs
+松江JCT	0x3t40s2i2	2b	oj
+松江JCT	0x4280s25h	2b	oj
+板橋JCT	0xr2u168p7	2b	uv
+板橋JCT	0xr8h1695n	2b	uv
+板橋JCT	0xrmh168ov	2b	uv
+柳谷JCT	0vqo70wko8	2b	38
+栃木都賀JCT	0z6y4169mk	2b	vx
+栃木都賀JCT	0z7hl169ru	2b	vx
+桑折JCT	127ta17wsl	2b	144
+桑折JCT	1285717x5j	2b	144
+楠JCT	0wn2a108rx	2b	r8
+楠JCT	0wn3y1097a	2b	r8
+横浜港北JCT	0x9dd1601n	2b	10w
+横浜青葉IC/JCT	0xb0r15vfu	2b	10y
+横浜青葉IC/JCT	0xblf15vyl	2b	10y
+武雄JCT	0s6450lfbr	2b	26
+武雄JCT	0s6i80lf8e	2b	26
+武雄JCT	0s6p00lflf	2b	26
+比布JCT	1f9an1c5rp	2b	6v
+比布JCT	1fa041c5n6	2b	6v
+永井谷JCT	0vgv90w7hg	2b	3c
+永井谷JCT	0vgyg0w6xh	2b	3c
+江北JCT	0xsg616coq	2b	vj
+河辺JCT	1635q17bok	2b	164
+河辺JCT	163ck17b51	2b	164
+河辺JCT	163vk17bb0	2b	164
+泉佐野JCT	0usfh0wuz4	2b	fg
+泉佐野JCT	0usg70wvdg	2b	fg
+浜崎橋JCT	0xjj316ckq	2b	v3
+浜崎橋JCT	0xjy716cpj	2b	v3
+浜松いなさJCT	0vw3s11u9x	2b	1cx
+浜松いなさJCT	0vwns11u5g	2b	1cx
+浜松いなさJCT	0vwoo11v71	2b	1cx
+浜松いなさJCT	0vx0k11t4o	2b	1cx
+浜田JCT	0vy0p0pzgh	2b	om
+浜田JCT	0vybe0pyzo	2b	om
+海老名JCT	0x1xa15ixx	2b	111
+海老名JCT	0x21n15jm7	2b	111
+海老名JCT	0x2e915j41	2b	111
+海老名南JCT	0x0mf15iwr	2b	111
+海老名南JCT	0x10115irt	2b	111
+海老江JCT	0vhm90x57j	2b	en
+海老江JCT	0vi4m0x54t	2b	es
+深川JCT	1epzp1b75l	2b	78
+深川JCT	1eq421b7na	2b	78
+清武JCT	0pdst0ocgr	2b	i7
+清武JCT	0pe0v0oc18	2b	i7
+清武JCT	0peeq0ocur	2b	i7
+清武JCT	0pf2y0ocb9	2b	i7
+清水JCT	0w8xm13m5p	2b	1da
+清水JCT	0w90w13mrv	2b	1da
+清水JCT	0w9ar13mgx	2b	1da
+清洲JCT	0wm8z104nb	2b	rk
+清洲JCT	0wmht1047t	2b	s8
+清洲JCT	0wmjb104wk	2b	rk
+清洲JCT	0wmt2104f3	2b	s8
+温品JCT	0uvaz0qspo	2b	ph
+温品JCT	0uvhq0qtb7	2b	ph
+湊川JCT	0vf2x0whb5	2b	3d
+湊町JCT	0vfnk0x7w0	2b	eb
+瀬田東JCT	0w3030y4ym	3b	xh
+瀬田東JCT	0w35n0y5dp	2b	xh
+熊野町JCT	0xqpl168o6	2b	uv
+狩場JCT	0x3fh15yxu	57	10j
+生麦JCT	0x6ze1661b	2b	10z
+生麦JCT	0x762165f0	2b	10z
+生麦JCT	0x7f7165oo	2b	10z
+生麦JCT	0x7fz1663m	2b	10z
+白川JCT	0vinf0wd5z	2b	3e
+白川JCT	0vink0wcpw	2b	3e
+白川JCT	0vj060wdag	2b	3e
+真亀JCT	0x7s717sai	2b	9i
+真亀JCT	0x86717sj2	2b	90
+石川町JCT	0x35g163c5	2b	10i
+石川町JCT	0x3du163zg	2b	10i
+石川町JCT	0x3hc163gg	2b	10i
+神戸JCT	0vt2w0wn66	2b	3j
+神戸JCT	0vtre0wlu2	2b	38
+神戸JCT	0vtyw0wnb1	2b	38
+神戸JCT	0vu5h0wm9u	2b	38
+福井北JCT	0ygxe0yw2y	2b	11r
+福井北JCT	0yh7v0yw92	2b	11r
+福島JCT	124gi17rb6	2b	15b
+福島JCT	124sh17r7y	2b	15b
+福島JCT	124t617ro0	2b	15b
+福重JCT	0t2yf0m3q0	2b	13c
+米原JCT	0wtsi0yz3q	2b	xs
+米原JCT	0wtyb0yznm	2b	xs
+米子JCT	0x20y0spyz	2b	1f6
+米子JCT	0x2460spdx	2b	1f6
+紫川JCT	0tpup0naxh	2b	128
+紫川JCT	0tq780naq1	2b	128
+綾部JCT	0ww9x0wrr2	2b	1q
+綾部JCT	0wwj70ws7l	2b	1q
+綾部JCT	0wx2c0wrqx	2b	1q
+美原JCT	0v6j60xdi8	2b	fm
+美原JCT	0v6od0xcv2	2b	e8
+美原JCT	0v7270xd3w	2b	fm
+美女木JCT	0xwoy1639f	2b	cg
+美女木JCT	0xx5k1644f	2b	cg
+美濃関JCT	0x9051080p	2b	mi
+美濃関JCT	0x999107ff	2b	md
+美濃関JCT	0x9ek107z2	2b	md
+美祢東JCT	0udhd0o9pq	2b	jl
+美祢東JCT	0udkw0o96m	2b	jl
+舟橋JCT	0zr260zuc2	2b	zl
+舟橋JCT	0zrds0zugc	2b	zl
+船穂JCT	0v8bj0tcpn	2b	mo
+船穂JCT	0v8mt0td2r	2b	mo
+芝浦JCT	0xjg116cjl	2b	v3
+花巻JCT	15mds198gh	2b	o3
+花巻JCT	15mta198ba	2b	o3
+茅ヶ崎JCT	0ww2k15k28	2b	11b
+茅ヶ崎JCT	0wwgt15kt4	2b	11b
+茅ヶ崎JCT	0wwhe15k87	2b	11b
+茨城町JCT	0yxrw17qxp	2b	189
+茨城町JCT	0yy0w17qhn	2b	189
+茨城町JCT	0yy4717rb5	2b	189
+草津JCT	0w3or0y7l0	2b	xt
+草津JCT	0w3tp0y6so	2b	xt
+草津JCT	0w41a0y7ad	3b	xt
+草津JCT	0w4fq0y7p4	2b	xt
+落合JCT	0w97u0tl69	2b	n5
+落合JCT	0w9kj0tlpn	2b	n5
+藤原JCT	0spem0oruo	2b	dn
+藤原JCT	0spot0osa6	2b	dn
+藤岡JCT	0yuzr14xps	2b	173
+藤岡JCT	0yvnb14wvv	2b	173
+藤岡JCT	0yw9414xib	2b	173
+西原JCT	0dc980gl2x	2b	xe
+西宮山口JCT	0vsp10wpz6	2b	3j
+西新宿JCT	0xlla16745	2b	v2
+西新宿JCT	0xlxo166y2	2b	v2
+西新宿JCT	0xmkf166pa	2b	v2
+西船場JCT	0vgmd0x7tm	2b	eb
+谷町JCT	0xkyh16b5l	2b	v3
+豊JCT	0t5170mck0	2b	138
+豊岡北IC/JCT	0xcvv0voj3	2b	3l
+豊田JCT	0w6o210q6q	2b	sq
+豊田JCT	0w6qe10rol	2b	sq
+豊田JCT	0w7c610rlo	2b	sq
+豊田JCT	0w7ha10qql	2b	sq
+豊田東JCT	0w8lg10tg0	2b	sq
+豊田東JCT	0w8qe10vbb	2b	sq
+豊田東JCT	0w9b910uvd	2b	sq
+貝塚JCT	0t7za0mbxv	2b	13b
+貝塚JCT	0t8db0mc5s	2b	13b
+辰巳JCT	0xj9716hg0	2b	v0
+郡山JCT	11fe017mzi	2b	15f
+郡山JCT	11fkj17mnw	2b	15f
+郡山JCT	11fsc17ma8	2b	15f
+郡山JCT	11fz017n4t	2b	14s
+金港JCT	0x5941626h	2b	10v
+金港JCT	0x5ks162fo	2b	10t
+釜利谷JCT	0ww2t15zsl	2b	10x
+釜利谷JCT	0wwlj1605p	2b	10x
+釜利谷JCT	0wwy41608g	2b	10s
+釜石JCT	159hp1asyh	2b	oa
+釜石JCT	159xq1at00	2b	oa
+長岡JCT	11euz149th	2b	tr
+長岡JCT	11fdy149kq	2b	tr
+長岡JCT	11fo914agg	2b	tr
+長泉JCT	0wgrv14gc4	2b	1cu
+長泉JCT	0wgzy14gnn	2b	1d9
+門真JCT	0vj3p0xf2n	2b	ey
+門真JCT	0vjt60xeoq	2b	ft
+関JCT	0vtbk0z5v5	2b	1
+関JCT	0vtbn0z6h2	2b	l
+関JCT	0vths0z69c	3b	l
+阿波座JCT	0vgt90x76s	2b	et
+青森JCT	18kfr18b3r	2b	1c5
+飛島JCT	0w9e5102d1	2b	st
+飛島JCT	0w9ew101cr	2b	st
+飛島JCT	0w9po101ox	2b	st
+養老JCT	0wtd70zj7v	2b	mk
+養老JCT	0wtyl0zizr	2b	mk
+養老JCT	0wu1c0zi49	2b	mk
+香椎浜JCT	0t9ot0mcvg	2b	13b
+高屋IC/JCT	0uxw00rg10	2b	pj
+高屋JCT	0uxit0rg0t	2b	pj
+高崎JCT	0yz3h14w8t	2b	178
+高崎JCT	0yzix14vku	2b	178
+高崎JCT	0yzjr14vys	2b	178
+高槻JCT	0vuuc0ximn	2b	fv
+高槻JCT	0vv5i0xgyb	2b	fv
+高津JCT	0vfwf0x8su	2b	eb
+高谷JCT	0xm5f16qoh	2b	9n
+高谷JCT	0xmln16qzd	2b	9n
+高谷JCT	0xmp416rle	2b	9n
+高針JCT	0wgiw10fp2	2b	rc
+高針JCT	0wh9q10fyf	2b	rb
+鳥栖JCT	0sp860ml4s	2b	12r
+鳥栖JCT	0sppw0mlnu	2b	12r
+鳥栖JCT	0sqd90ml4h	2b	1z
+鳴門JCT	0ud4g0v7kc	2b	qd
+鳴門JCT	0ud720v75k	2b	qd
+鳴門JCT	0udjs0v86f	2b	qd
+鶴ヶ島 JCT	0y4sh15lse	2b	de
+鶴ヶ島 JCT	0y55v15kth	2b	de
+鶴ヶ島 JCT	0y5mn15lgk	2b	de
+鶴岡JCT	146vc16ee9	2b	ko
+鶴岡JCT	1478j16eae	2b	ko
+鶴舞南JCT	0wgzx1093i	2b	re
+鹿屋串良JCT	0ojdz0ndem	2b	1ge
+鹿屋串良JCT	0ojoz0nd59	2b	1ge
+黒松内JCT	1citv17t05	2b	8x
+黒松内JCT	1cj2r17tbh	2b	8x
+尾道JCTBランプ橋	0uzq60s9ug	4m	p6
+八戸JCT Dランプ橋	17v7f19zfy	4m	1bh
+川口JCT Dランプ橋	0xz9416ash	4m	cb
+JCT Field 室内練習場	0xp44172j4	2s	92
+JCTGBTG Gamagōri church	0vsha10xfg	4e	sh
+いよ小松JCT/IC	0tr2a0s1os	2b	qw
+いよ小松JCT/IC	0tray0s2ay	2b	qw
+函館JCT/IC	1ater18fmg	2b	4h
+函館JCT/IC	1athi18gvx	2b	4h
+函館JCT/IC	1atya18g9v	2b	4h
+瀬田東JCT/IC	0w2nw0y4is	2b	xh
+箕谷JCT/IC	0vmk70whdo	2b	38
+箕谷JCT/IC	0vmsn0whvg	2b	38
+舟橋JCT/IC	0zrk40zubj	2b	zl
+高屋JCT/IC	0uxhc0rfyp	2b	pj
+高屋JCT/IC	0uxib0rghm	2b	pj
+高屋JCT・IC	0uxo00rg6w	3b	pj
+高知JCT/IC	0t4ht0t2jd	2b	1eo
+JCT New Tower	0xo5016gna	4b	ub
+JC TOOLS	0vd1m0xd4x	3d	ei
+佐賀JCT(仮称)	0sctn0lzwh	2b	1w
+大津JCT(仮称)	0w1qa0y7xx	2b	xh
+大津JCT(仮称)	0w2ay0y94k	2b	xh
+大津JCT(仮称)	0w2d10y8de	2b	xh
+常滑JCT(仮称)	0vxk6103tt	2b	rt
+東名JCT(仮称)	0xiki15zs3	2b	tz
+松本JCT(仮称)	0yqfo12fi9	2b	1ab
+松本JCT(仮称)	0yqrh12fgj	2b	1ab
+大谷JCT/出口	0tp8z0n5pp	2b	126
+紫川JCT/出口	0tptk0nag7	2b	128
+小坂JCT料金所	17nv918e1f	4c	15x
+福島JCT料金所	124tz17r76	4c	15b
+茅ヶ崎JCT料金所	0wwdn15ka2	4c	11b
+高谷JCT料金所	0xmom16quv	4c	9n
+鶴岡Jct.本線料金所	146af16ea3	4c	ko
+中央JCT・東八道路IC(仮称)	0xkoq15ym8	2b	ty
+中央JCT・東八道路IC(仮称)	0xlcz15yi9	2b	ty
+中央JCT・東八道路IC(仮称)	0xlfq15ze3	2b	tz
+中央JCT・東八道路IC(仮称)	0xm8h15z82	2b	ty
+横浜港北JCT/横浜港北出口	0x96p15zm2	2b	10w
+横浜青葉JCT/横浜青葉出口	0xap715vrz	2b	10y
+大泉JCT・目白通りIC(仮称)	0xr8e1604d	2b	vc
+清洲Jct 第一料金所(上社方面)	0wmjd104pm	4c	rk
+長野道 岡谷JCT~豊科IC間 開通記念碑	0yi2p12kmo	57	19k
+J-CUBE.	0t8r10n0a6	2s	13w
+J-Cube	0vfti0xua1	59	gb
+J-cube	0xkt4168ey	2n	v2
+J Cube A	0vpse0x5zn	37	fq
+ジェー・キューブ	0x3vw163vb	3d	10i	J-Cube Inc.
+JCU inc.	0xdk516d61	3d	ue
+J-cuore	0xrqb16w2x	50	ae
+J-Curry Bento J-カレー弁当	0xjx916l6e	l	uz
+J‐cut	0vbeb0x8v6	50	ed
+Jcvn 東京五反田会場	0xhq4169nm	2h	u8
+J-Cycle	0w5bd0xrwb	52	11
+J-Cycle	0w5ea0xs4l	2n	11
+JCカルチャー	0voya0xhwv	3h	f3
+J&C カンパニー	0vke00tr1t	3d	mv
+JCカーセンター JCエンタープライズ	0yonn15tdw	59	d3
+J&Cサプライ	0xq8c1686b	59	vi
+日本JCシニアクラブ	0xlvu16b9s	3o	u6
+ジェー・シー・スタッフ	0xnlx15vy5	3d	uy	JCスタッフ
+JCセピア会	0vfgx0tnpi	2a	mo
+Jcダンススクール&レンタルスタジオjc	0tpyr0n8m0	2s	128
+Jcトリミングサロン1	0xxw515wx2	3k	c7
+Jcトリミングサロン1	0xzan15vac	3k	c7
+J.C.バール オートクチュール宝飾サロン	0zho00zp2y	55	zu
+JCビル	0xkyk16c1u	4b	v3
+JCフォークリフト教習センター伊丹	0voev0x30u	3r	2j
+JCフォークリフト教習センター厚木校	0x2ju15hut	3r	100
+JCフォークリフト教習センター 埼玉	0yaq5160xv	3r	bw
+JCフォークリフト教習センター横浜	0xbhl1645m	3r	10p
+JCフォークリフト教習センター 横浜校	0xbhk1645d	3r	10p
+J&C プランニング	0t7080mc6r	59	13b
+J.C.マノンジュエリーアートスクール	1df8a19rdd	3u	6a
+富士見工業団地コミュニティセンター(Jcルーム)	0y6hs15lm8	3i	de
+S.J.C レジデンス	0v6fs0x9o0	37	e7
+つくしJc(一社)つくし青年会議所	0swvc0mjgx	3o	13h
+上州屋 JC中川店	0wffn103q8	2t	r6
+鳴門jc会館	0udpl0vb88	4c	qd
+JC住宅	0xn7q165qw	3d	u1
+J&C倶楽部	11aet17l5f	x	15f
+安来JC児童図書館	0x2tt0se4m	3p	oh
+JC千本桜	0otky0mmc2	3m	1gd
+JC千本桜	0otzw0mlr9	3m	1gd
+ノースウイングjc南店	0x02g0zval	59	lx
+JC湯島ビル	0xnrf16df6	4b	ul
+JC生鮮市場長野中央店	0zo1g12z3k	5i	1at
+生鮮市場JC 長野中央	0zo1512z4h	2u	1at
+生鮮市場Jc長野中央花の店	0zo1b12z4e	4a	1at
+JD	0yp3f16f1i	1v	17j
+アトリエJD	0xn9o15oji	50	ua
+コーヒーショップ J&D	1dfsm19qnk	1b	6a
+トーウンJD	0xuff165r7	28	uv
+美容室.J.D.	0xxeo16bjl	50	cb
+美容室JD	1677s174a0	50	164
+JD24	1dgd619nuy	4b	6i
+JD45	1dgd019nur	4b	6i
+JDA	0vh2i0x7kf	3d	et
+アンダーウォーターサービスJDA	0xcxo168ax	2t	ue
+ダイビングスクール Jda	0xcxv168ar	2s	ue
+ダンス教育振興連盟jdac	0virw0xbhy	2s	ef
+A.j.d Accessories	0z3tc14w2c	55	16g
+a.j.d accessories イオンモール水戸内原	0z3fx17mw5	55	17y
+JDACダンススクール	0xwy415yb1	3r	cf
+Jdacダンススクール	0virp0xbhi	4h	ef
+Jdacダンススクール八王子堀之内校	0xhk715kyo	2s	u3
+Jdacダンススクール戸越銀座駅前校	0xgwa16939	2s	u8
+JDANCE	0sb7f0p137	2s	dk
+J.D. Annex	0pl9s0ogzd	50	i7
+J-dash	0xjps15wb4	50	vh
+J-dash	0xnte1637t	50	ur
+J-dash	0xrbf15qnm	50	uu
+J-dash	0xusf160bj	50	cl
+JD Bridal	1dfgo19sb2	28	6a
+JDBインターナショナル	0xo651648r	17	u1
+JDcafe(ジェイディカフェ)	1dij919qpk	1a	6b
+J.D.CROSS	0xka91695m	28	v3
+JDDC	1d8l61apik	3g	7f
+J. de Rijke	0w2vv0ya2t	3m	xh
+J・DETAIL	0y1we16ewh	50	d9
+j-deux	0xmd816b5s	2t	u6
+J. DEUX CERCLE	0xcxj15wrs	5i	10y
+J.DEUX CERCLE 渋谷ヒカリエ店	0xk9j168cd	1i	v2
+JDF	0xlzt1680r	4a	v2
+J.Diner KAMACHI	0vjok11lfx	7	1cz
+J.Disciple Church	0vfpv0x8zj	4e	eb
+JDI/TDI	0xkq216c09	47	v3
+JDM Cafe	0w6310xsvb	1a	12
+JDM Cafe Liberty Walk	1df3a19rpq	2c	6a
+JDM Co	0zurk10x3v	59	iv
+JDM EXPO	0wbcu0zy1a	59	rv
+JDM Export Zone	0y3fe161re	59	bi
+RT JDM Performance	0yo6d12gxd	59	1ab
+J & dog	0x0j80zum3	3i	lx
+Jdogcafe&Photostudio	0wqef166n2	1a	110
+J’DORIES	0wpcm152cy	1o	105
+jdox.stores.jp	0xpn9168s3	5i	vi
+Atelier JD PARIS	0xaec167wp	50	10a
+Atelier JD Paris	0xjzb16aq2	50	v3
+Atelier JD Paris	0xl3816127	50	tz
+Atelier JD Paris	0xl9g165n5	50	v2
+JDPARISBis	0xmha160zm	50	ur
+atelier JD PARIS 武蔵新城店	0xetq162q2	50	107
+Atelier JD Paris 美園店	1ddfy19u1e	50	6j
+ライダースカフェ J Dream 1	0ykdb132li	1a	1aj
+J-DREAM江古田	0xq2w16683	37	vc
+J・D・Rスミヤ	0z3sk17uxs	55	17y
+JDSakaguchi	0xpkb167dl	50	vi
+JD's Bar	0xnl516f0a	1k	u7
+JD's CAFE BAR GOTEN	0vfuc0ttgd	1a	mv
+J.D.S.T.A.	0uuwv0qpqy	3d	p7
+JD Style	0vu3l0z9v0	55	1
+JDSインターナショナル	0xs4m15zfz	4a	vc
+JDS八丁堀ビル	0uutl0qpn3	3n	p7
+JDS袋町ビル	0uufs0qp89	3n	p7
+JD Terrace	0zhsv16m6y	1k	vt
+J.D.TIME	0vhgi0x96e	4a	eb
+ジャズダンススタジオJdカンパニー	0sjcg0miwq	2s	124
+JDサイン 判田店	0s7on0oyol	3d	dk
+JDスタイル	0vu3g0z9ux	55	1
+Jdテラス宇都宮オリオン通り	0zhto16m7l	1k	vt
+アトリエJDパリ	0xe4s169fy	50	ue
+アトリエJdパリ大森プリモ店	0xes916a94	50	ue
+JDビル	0xtz016nhp	4b	9v
+アトリエJd 久が原店	0xe6s16715	50	ue
+JD大阪本店	0vgax0x8d1	55	eb
+JE	0vaxq0xca0	2e	ei
+Lux Je	0xrfa15w6h	50	vg
+JEA Curso de Solda	0ws4k1089i	41	rp
+Music Bar Jealous Guy	0zhux0zotn	3i	zu
+BAR JEAN	0vgfc0x63m	1k	et
+Billie Jean	0vfir0x9n6	2c	eh
+Canal jean	0vhj80wk4q	47	36
+Norma Jean	0xtcq169sq	1k	u5
+JEANA	0vhjp0wjyu	1a	36
+hair JEaNa	1ar4k18dxh	50	4o
+Jeana Harbor	0xktr169cr	50	v3
+JEANASIS	0xacp167u3	55	10a
+JEANASIS	0xl1b168hf	55	v2
+JEANASIS	0xmak16uli	55	a6
+JEANASIS	0xnad15m0d	55	vb
+JEANASIS	0xpox168si	55	vi
+JEANASIS	0y3ei1627c	55	bi
+JEANASIS	0z37517vye	55	17y
+JEANASIS	169f41753q	55	164
+JEANASiS	0ui5f0wk5d	55	au
+JEANASiS	0w0ld10sgb	55	rr
+JEANASiS	0xo7d16gre	55	ub
+JEANASiS	0xpoj169oc	55	vi
+JEANASiS	0xr7516g5g	55	vj
+JEANASiS	11ala17p7m	55	15f
+Jeanasis	0w4dg0xrzn	55	11
+Jeanasis	0xtyj16niz	55	9v
+JEANASIS アミュエスト博多店	0t4nf0mc3k	55	138
+JEANASIS 横浜ジョイナス店	0x5gm161z0	55	10v
+JEANASIS 越谷レイクタウン	0y16m16hnn	55	d9
+JEANASIS 静岡パルコ店	0w3bi13eob	55	1db
+Jean-Baptiste	0xgd5174cp	2t	96
+Jean-Charles Rochoux	0xkfu1692b	1h	v3
+JEAN CLAUDE BIGUINE	0xkrt168ty	55	v2
+Jean Claude Biguine Ginza Le Grand	0xkzq16cvi	50	u0
+Jean Claude Biguine Jiyugaoka	0xg9s165lq	50	v7
+Jean Claude Biguine Meguro	0xii41696j	50	u8
+Jean Claude Biguine Omotesando	0xkrr168u7	50	v2
+Jean Claude Biguine Shimokitazawa	0xkj8165ex	50	tz
+JEAN CLAUDE BIGUINE 梅屋敷 PRIVE	0xd4h16a7j	50	ue
+Jean Claude Biguine 武蔵小山店	0xh36168k0	50	u8
+Saint Jean de Luz	0xlvj168e7	1i	v2
+JEANE	0wjum10a4e	1k	rf
+JEAN FRANÇOIS	0x5bb1625h	1f	10v
+Boulangerie JEAN FRANÇOIS Echika表参道店	0xkqr16906	5i	v3
+Viennoiserie JEAN FRANÇOIS GINZA SIX店	0xl3x16d0j	5i	u0
+Boulangerie JEAN FRANÇOIS ビーンズ登戸店	0xhbf15y12	1f	108
+Boulangerie Jean François 有楽町イトシア店	0xlfn16cys	1f	u6
+Boulangerie JEAN FRANÇOIS 東京ミッドタウン日比谷店	0xleh16cmr	5i	u6
+Jean-Georges Tokyo	0xk9a16afj	x	v3
+Berumodo Jean Kariya	0w5qr10fia	50	r1
+JEAN NASSAUS RETAIL STORE KAMAKURA	0wtix15vte	55	11f
+Jeanne D'arc Hair Produce	0xocs174ou	50	92
+Jeanne D'Arc 秋葉原	0xnd716dgc	1a	u6
+BOUTIQUE JEANNE VALET	0xjkk168ew	55	v2
+Jeannie	0xdsy15j6k	50	114
+Jean Pablo	0uusb0qpo1	55	p7
+JEAN-PAUL BIGOT	0vo060wwy2	5i	2t
+Jean Paul GAULTIER銀座店	0xl5n16cz2	55	u0
+Jean-Paul Hevin Japan - Kyoto	0w62u0xsg8	1o	12
+Jean-Paul Hevin Japon	0xoaz169xh	1h	ul
+Jean Paul Hevin Omotesando Hills Store	0xkwd168r4	1h	v2
+Jean-Paul Hévin Chocolate Bar Marunouchi	0xlr716cvx	1a	u6
+jeanrene plus	11i1016pon	55	147
+Atelier Jean Rousseau	0xl3z16ctn	55	u0
+Amerikaya_jeans	1304a18qlu	4a	h3
+Cook Jeans	0vg2y0x7wi	55	eb
+JEANS	0ui5v0wk5m	55	au
+Momotaro Jeans	0t48o0m9v2	55	136
+Monotaro Jeans	0vg5n0x7ml	55	et
+ONZO JEANS	0uykp0tkrn	55	mo
+Samurai Jeans	0vjak0x7o7	55	ee
+TCB Jeans	0v0xt0tmnu	55	mo
+Tommy Jeans	0wdtb106om	55	rg
+桃太郎JEANS	0xnpo163xl	55	ur
+Music Bar Jeans 703	0xeq5162np	3i	107
+DeeTA Jeans and Bar	0xl0v168mv	55	v2
+Momotaro Jeans Aoyama	0xkmh168vh	55	v3
+Robin Jeansbug	13bbb17nzv	55	jx
+JEANS & CASUAL WEAR	0x3bn162dc	55	10i
+Jeans Center Three Love	0yc5v16v0o	55	17s
+Nudie Jeans Co	0xof417hwo	55	aa
+Gloria Jean's Coffes	0xs6i17owo	1a	9p
+JEANS FACTORY	0unxu0u54e	55	1dt
+Jeans Factory	0usap0qpdg	55	p9
+Jeans Factory Lalaha	0y1d916hz1	55	d9
+JEANS FACTORY OUTLET 南国店	0t2ud0t7mc	55	1dz
+JEANS FACTORY 宇品店	0usaq0qpdf	55	p9
+JEANS FACTORY 岡山店	0vc1n0tp45	55	mw
+JEANS FACTORY 沼田店	0uznl0qldx	55	pb
+JEANS FACTORY 福山店	0v5p50snl2	55	po
+Jeans First	0xqi916bml	55	u5
+jeans GEO 押熊店	0vjq60xszz	55	gb
+Jeanshouse	19mx919gm0	55	1b8
+MOMOTARO JEANS Koenji	0xnpl163xn	55	ur
+Nudie Jeans Laforet Harajuku	0xl17168h6	55	v2
+Tommy Jeans Lucua Osaka Store	0viiq0x7nm	55	ee
+Nudie Jeans Lumine Shinjuku	0xmmx16855	55	um
+JEANS MATE	0xc0515yqw	55	10w
+Jeans Mate	0xny81648j	55	ur
+Jeans Mate Frespo Yashio Store	0xvt516j6u	55	by
+Jeans Mate Kawasaki Ekimae	0xab6167z4	55	10a
+JEANS MATE 両国店	0xmzq16fem	55	ub
+JEANS MATE 大須店	0whmb108dq	55	r5
+JEANS MATE 平和台店	0xrug164ac	55	vc
+JEANS MATE 新小岩店	0xoev16knt	55	uz
+JEANS MATE 新杉田店	0wz4b161uh	55	10s
+JEANS MATE 本通り店	0uujs0qpei	55	p7
+Jeans Mate横須賀	0wr2o1656a	55	110
+JEANS MATE 立川店	0xn7615lzy	55	vb
+JEANS MATE 竹下通り店	0xl7q168ea	55	v2
+JEANS MATE 高円寺店	0xnye1648k	55	ur
+Tough Jeansmith Sapporo	1dqan1anl4	55	5l
+Nudie Jeans Namba Parks	0vf9a0x84o	55	eo
+Momotaro Jeans Osaka	0vg5z0x7mm	55	et
+Jeans Repair GOEMON	0xzlp16t8q	3d	9w
+Nudie Jeans Repair Shop Hanshinumeda Honten	0vicp0x7vi	55	ee
+Jeans Repair Workshop jeans704	0xjg716byh	3d	v3
+Jeans Rocky	0xr3n15xoh	55	vg
+Jeans Shop	0vdat12v8f	55	1cn
+MIKI Jeans Shop	148au19c74	55	hs
+Jeans Shop 3rd Down(ジーンズショップ サードダウン)	1650x19cz7	55	o0
+Jeans Shop iB 瓢箪山店	0vfnb0xitk	55	f9
+Jeans Shop James	0w5wd0xzwd	55	xh
+ジーンズショップロッキ / Jeans Shop LOKKI	1dq7m18zyu	55	5i
+Jeans Shop Osada	0vnry12jxv	55	1cp
+Jeans Shop Osada Shizuoka Nakada Store	0w2gb13fa7	55	1dc
+Jeans Shop U	0d9pd0gf1w	55	xe
+JEANS SHOP YAMATO アピタ向山店	0vmi311apt	55	sp
+JEANS SHOP YANKEE	12gvp15f7d	55	tf
+Jeansstation_official	0vn710vrd8	55	2l
+兒島 Jeans Street	0v0en0tl1z	55	mo
+Jeans Street Kojima	0v8m70tms9	55	mo
+Nudie Jeans Tokyo	0xkl91688q	55	v2
+Unique Jean Store	1ddju19s6q	55	6j
+Jeans Yamato Mukaiyama	0vlz711ae8	55	sp
+Maruni-Jeans/マルニジーンズ	10gfe1352w	55	t4
+JEANSリバーサイド千秋	11fai14crd	4w	tr
+Gloria Jean's 大阪IMP店	0vhmg0xace	2c	eb
+桃太郎JEANS 青山店	0xkmd168wf	55	v3
+Gentil (Jean Ti) Hair Salon	0zvuu11881	50	j0
+Jeanzoo	0v0er0tl1m	55	mo
+Jean 宜野湾店	0dgtd0gm9e	55	wx
+JEAN小禄店	0d9z20ggdu	55	xe

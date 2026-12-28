@@ -1,0 +1,2595 @@
+理学・作業名古屋専門学校( たちばな学園)	0wix410855	41	r5
+作業員棟	135hs18x1y	47	h4
+作業員輸送の客車	0wish12udo	57	1cm
+スズキペンキ作業場	0vhhc11yjl	47	1cv
+トップハウザーササキ 作業場	14grf1a5za	4a	ht
+作業場	0v4260xw99	4b	gq
+作業場	0wb620xt3o	4b	18
+作業場	0xc6516467	4b	10p
+名倉建設 作業場	0vh5o11yyx	47	1cv
+岩下建設 作業場	0puvd0omhp	3d	ib
+本田工務店 作業場	145hs18x9p	3d	hs
+第2作業場	0vjnw0wrn8	4b	3a
+第3作業場	0vjmo0wrmc	4b	3a
+高城塗装工業 作業場	0vrxp0xhhf	3d	fv
+森づくり作業場所	0x1up15tco	4b	10o
+鳴門市趣味の作業室	0udm30vato	3h	qd
+カフェ作業室 Room68(ルームロバ)	0utu60qo06	3h	p7
+作業小屋	0x6vx15eru	4b	100
+作業小屋	12ylg18tnw	4b	hb
+あかつき作業所	0v6n70u1jq	3c	n4
+あかつき作業所	0xqva15j7m	3c	ux
+あけぼの作業所	0vtai1191g	3c	sm
+あけぼの作業所	0zg8m0zrak	3c	zu
+あけぼの作業所	0zpfi106ga	4c	ix
+あさやけ 第2作業所	0xpop15q55	4c	ug
+あさやけ作業所	0xppe15q4x	3c	ug
+あしたば作業所	0xp8q15t5o	3c	ug
+あじま作業所	0wmad109wu	3c	r8
+あやべ作業所	0wwnn0wmei	3c	1q
+あゆみ作業所	0vewt0x2r0	3c	eq
+あゆみ作業所	0wdnf0ym12	3c	xm
+あゆみ作業所	0yoc3159sk	3c	cu
+いこい作業所	0w9sv0yo9s	3c	xm
+いずみ作業所	0wuc2101u1	4c	r0
+おおい作業所	0xyk915rkc	3c	bq
+かめおか作業所	0w6od0xa1j	3c	v
+かんぎ作業所	0v9tc0x7hn	3c	e6
+がんばれる作業所	0twqh0ve67	3o	qb
+きそがわ作業所	0wvk80zxp4	3c	r0
+きんとーん作業所	0vl0q0wuyl	2h	3j
+くさのみ作業所	0ur630qeli	3c	pi
+くるみ作業所	0vh7h1203v	3c	1cv
+けやき作業所	0w58t10j7q	3c	sd
+こぶし作業所	0zb2d16m2x	3o	vt
+こもれび作業所	1047010cpa	3c	iz
+さかた作業所	0wu410yzdk	3c	xs
+さくら作業所	0urwe0qf7t	3c	pi
+ささゆり作業所	0usc40wx0s	3c	fg
+さざなみ作業所	0t2l70m83m	3c	139
+さつき作業所	0w5tl0yk4p	3c	xo
+さわらび作業所	0w22q0yol4	3c	xq
+しおかぜ作業所	0we7a104rs	3c	rg
+しらさぎ作業所	0vud20vjvh	3o	2r
+すいよう作業所	0tx1s0sixo	3c	qp
+すぎな作業所	0w49j10gtu	4b	r1
+すぎのこ作業所	0vkof14fl7	3c	1cb
+すずかけ作業所	0vk7u0wwbs	3c	3j
+すまいる作業所	1388i18u1p	4b	h5
+すみれ作業所	10qoc0zvf8	3c	zk
+たかぎ作業所	0wk3m10he7	3c	rd
+たんぽぽ作業所	0wbwn10f72	3c	rj
+たんぽぽ作業所	0wmm50yqeu	3c	xj
+ときわ作業所	0ww6w103jd	3c	s6
+とんぼ作業所	0vq0s0xfho	3c	fo
+どんぐり作業所	0wex10yv2l	3c	xm
+なるみ作業所	0wb8r10ftw	3c	sn
+にしはるひまわり作業所	0wozb1053v	3c	r2
+にっこり作業所	0wazl0ye1w	3c	xw
+のぞみ作業所	0wtac14jlm	3c	1co
+のぞみ作業所	0xqpv15saw	3c	ug
+のびろ作業所	0xzhf1661l	3c	bh
+はるかぜ作業所	0v9lv0x79w	4c	e6
+ひかり作業所	0sy1k0m536	3c	13a
+ひかり作業所	0vdxw0xb5q	4c	er
+ひかり作業所	0xi0q15zpe	3c	v4
+ひだすき作業所	0vl6x0ue0s	4c	mp
+ひだまり作業所	0yjep154nw	3o	c6
+ひとは作業所	0vann0r72g	3c	p5
+ひびき作業所	0vf3m0xf5k	3c	f9
+ひびき作業所	0wx3010dt3	3c	sa
+ひまわり作業所	0v4ol0w4dp	4b	33
+ひまわり作業所	0v9co0xb0h	3o	fa
+ひまわり作業所	0xna715zs9	3c	ur
+ひよこ作業所	0vaba0x8ps	4b	ed
+ひらの作業所	0vbxb0xcqf	3c	dy
+ひろびろ作業所	0zfu10zr60	3c	zu
+ふきのとう作業所	0wt6z0wcu3	3c	1n
+ふくちやま作業所	0wt6z0wcu3	3c	1n
+ふれあい作業所	0ouh40mmcz	4h	1gd
+ふれあい作業所	0ynl8168bm	4c	17j
+ほほえみ作業所	0uslg0qguh	3c	p8
+ほほえみ作業所	0wkzy10bn7	3c	rd
+ほほえみ作業所	1dg7819vrk	3c	6h
+まいづる作業所	0x99u0wzcr	3c	1r
+みどり作業所	0xbzv169g5	3c	ue
+みねやま作業所	0xidh0wbsy	3c	x
+みのり作業所	0uvbo0s08o	3c	ow
+みやづ作業所	0xa460wki5	3c	1l
+みんなの作業所	0yp0t0skx8	3c	ot
+むつみ作業所	0wuuw14l5h	4c	1co
+めじろ作業所	0xjn215wkk	3o	vh
+やちぐさ作業所	0zhq80zuea	3c	zu
+やまびこ作業所	0wb3j0yj5a	3c	xr
+やわた作業所	0vvi50xnhl	3c	1c
+ゆずりは 作業所	0vp4e0x701	3o	fq
+ゆたか作業所	0wctw108ey	3c	ra
+りんどう作業所	10hko174if	3c	w7
+れんげそう作業所	0ydba16blv	3c	cn
+わかたけ作業所	0s9u50minf	3c	13g
+わかたけ作業所	0xgj7161dx	3c	10c
+アザレア作業所	0wscf109iv	3c	rp
+オレンジ作業所	0unil0s7i2	4c	p6
+カタバミ作業所	0xmwd15no8	4c	ua
+コスモス作業所	0vhna0xbkt	3c	ef
+サンウッド作業所	0rsf80lvc0	3c	22
+セント・ポプリ作業所	0vli80x5ed	3c	fq
+タンポポ作業所	0xp0j16q0q	38	9n
+ハオ作業所	0vkbm0x1ag	2h	2v
+ピノキオ作業所	0v5p10x7wp	3c	e3
+プラム作業所	0yzx714i5c	4c	16n
+リサイクルみなみ作業所	0wcu3108f6	3c	ra
+一宮市立いずみ作業所	0wuli101lk	3c	r0
+三原きぼう作業所	0utvf0ryzh	3c	ow
+上野ひまわり作業所	0virz0yhuh	3c	3
+作業所	11p8s16ljg	4b	14e
+作業所	13qym19toi	4b	hx
+作業所	13rc419ux5	4b	hx
+刈谷市立すぎな作業所	0w4ac10gto	4c	r1
+唐崎やよい作業所	0w9fq0y003	3c	xh
+墨田区向島ことぶき作業所	0xp2116gz2	3c	ub
+大和つきみの作業所	0x8pf15oy8	4c	102
+大和のぎく作業所	0x2z215q6z	3c	102
+大垣市立かわなみ作業所	0wvdt0znng	3c	lr
+大場建設 作業所	0x0gg0zkut	47	lr
+大阪ひかり作業所	0vdxt0xb5i	3c	er
+安浦町やすらぎ作業所	0ulz60rb6u	4c	p0
+寒川工務店(作業所)	0xc9x15xuw	3d	10w
+小平第2みどり作業所	0xpsw15slc	1f	ug
+小平第二みどり作業所	0xpsv15slh	3c	ug
+尾道さつき作業所	0uwjt0s7pv	3c	p6
+広島どんぐり作業所	0uyfk0qkl5	3c	pb
+恵那たんぽぽ作業所	0x5dm119qm	3c	m0
+新宿あした作業所	0xnpf169en	4c	um
+新生したまち作業所	0xlql16g67	3c	v0
+日鋼大石曽束第2作業所	0vxzx0y13u	4a	xh
+望月静建築 作業所	0wee213tob	4a	1da
+杉並区 あすなろ作業所	0xlf116500	4c	ur
+杉並区立あけぼの作業所	0xotg16047	3c	ur
+杉並区立あすなろ作業所	0xlfb164zt	3c	ur
+東員いずみ作業所	0wb260zjo8	3c	i
+東浅井郡ふくら作業所	0x2dp0yxo8	3c	xx
+栗東なかよし作業所	0w7hp0y928	3e	xn
+櫻花会夙川さくら作業所	0vl750wuur	3o	3j
+武生市ひまわり作業所	0y1by0yq5s	3c	11u
+江東区あすなろ作業所	0xlyj16j9v	3c	v0
+江東区まつのみ作業所	0xn4416j2p	3c	v0
+江東区第2あすなろ作業所	0xmp816h10	3c	v0
+津市たるみ作業所	0vgdd0zexy	3c	l
+浜名学園組合浜名学園なぎさ作業所	0vh5y11lhq	3c	1cz
+淡路市 あいあい作業所	0v0le0vts5	4c	33
+淡路市ひまわり作業所	0v4om0w4ds	3c	33
+深谷市立たんぽぽ作業所	0yn14159y1	3c	cu
+清水ぶつだん 作業所	0umxk0qaz9	4a	pi
+港つぼみ作業所	0we251039i	3o	rg
+熱海ふれあい作業所	0w8ra14xpy	3o	1d1
+畑中昭男かき作業所	0vem40udlt	5i	n3
+知的障害者小規模通所授産施設つばさ作業所	0sd3i0koc4	3c	18i
+知的障害者通所授産施設ひばり作業所	0xysv15m4r	3c	cx
+碧南市役所碧南ふれあい作業所	0vwre10fx7	4c	se
+碧南市社会福祉事業団碧南ふれあい作業所	0vwrd10fxd	3c	se
+稲沢市まつのき作業所	0wnid100ly	4c	sf
+第2にっこり作業所	0wazl0ye1w	3c	xw
+第3ひびき作業所	0vgxc0xkav	3c	f9
+第一もみじ作業所	0uta30qo9e	3c	p7
+第一ゆき作業所	0vp3w0sfpv	3c	pf
+第二すぎのこ作業所	0vjll14ja2	3c	1cb
+第二なでしこ作業所	0wxi815hei	4c	10e
+第二ひびき作業所	0vf3u0xf5j	3c	f9
+第二もみじ作業所	0uta30qo9e	3c	p7
+第二ゆき作業所	0vp3w0sfpv	3c	pf
+芽ばかり作業所	0qz7p0p06m	3c	ia
+若あゆ作業所	0yl6h155sf	3c	cu
+菰野町役場菰野町わかば作業所	0w63e0zat1	4c	q
+蓮田市役所 はすのみ作業所	0y8yd165hg	4c	d5
+蓮田市役所 はなみずき作業所	0yca5162qu	4c	d5
+貝塚いぶき作業所	0uxsm0wyqy	3c	f5
+鈴木建設 作業所	1cbaa19q1f	47	7k
+長良ひまわり作業所	0x49i0zyow	3c	lx
+青いとり作業所	0wuon162ef	2h	10x
+ふれあい作業所あまてらす グループホームつよし荘	0r8hg0o8ag	3c	ip
+作業所なのはな 作業所ららら	0t10o0ssbr	3c	1du
+作業所まごころ	0yjxt160wi	2y	bz
+恵那たんぽぽ作業所モグハウス・エンジェル	0x3f111atm	5i	m0
+作業所ゆう	0vx0g0wjq5	2h	2f
+作業所わくわく	0vwiv0xl7w	3c	f6
+竹中工務店 作業所 事務所	0t2190sylu	4b	1eo
+かめおか作業所前	0w6ns0xa1h	31	v
+きぼう作業所前	0utv80ryxu	31	ow
+どろんこ作業所手づくり山	0xqfo15wns	4c	vg
+やわた作業所放生の景	0vwc00xnlt	3m	1c
+こづつみ作業所第二	0vhfb12zx6	3c	1d2
+クサキハラ 作業服	0rry40qx5j	55	qo
+ナシモト作業服	0xozn16h0r	55	ub
+作業服	0t1rt0m9g6	55	137
+作業服K	0vew30xie8	55	f9
+作業服K	0vkh60xdyn	55	f1
+作業服K 南野口店	0vl370xg68	55	ft
+作業服K 末広店	0vew30xie6	55	f9
+作業服K 渋川店	0vdu00xcwz	55	f9
+作業服K 菊水店	0vkh30xdyj	55	f1
+作業服K 菱江店	0vgar0xggt	55	f9
+作業服いちのせ 福富店	0vclo0tv64	55	mw
+作業服スーパーアタック 玉野店	0v2xy0twgj	55	n4
+作業服スーパーアタック越谷店	0y3mq16eyk	55	d9
+作業服センターナカノ	0v8iy0xbwl	55	fa
+オカジマ作業服センター久留米店	0sg8r0mkyb	55	124
+作業服タジマ	0ycna15vro	55	c0
+作業服、つなぎ服通販専門店縫い屋とよた	0v8yj0ssnp	55	mn
+作業服 ナカノ	0v8iv0xbwb	55	fa
+作業服のアイビー金沢中央店	0zjzk0zn4b	55	zu
+作業服のカドヤ	0xarx15y8f	55	10w
+作業服のツルヤ 長吉店	0vb6v0xd9q	55	ei
+作業服のマルマサ	0v3430xfpq	55	f2
+作業服のワールド	0tk8o0reni	55	qs
+作業服の日興佐野店	0yz5b160ph	28	vp
+作業服の竹内	0wcui0ys81	55	xm
+作業服の銀座 新津店	124dm14yum	55	tc
+作業服の銀座 燕店	11vge14jm3	55	tk
+作業服の駒	0x59t15qk0	55	10r
+作業服ひまわり出雲店	0wwp40rbfz	55	od
+作業服 ワーク21	0xct715n1z	55	v6
+作業服ワークハンター	1f0e11f2r6	55	4q
+作業服 入部商店	0sysq0m5ig	55	13a
+コバックス作業服 城南店	0xavg0vrws	55	3l
+作業服・安全靴・森田商店	0xty015e1o	55	vl
+イナイ作業服専門店	0txqh0sgfo	55	qp
+アサヒ 作業服屋	0vnec0x6o7	55	fq
+作業服屋 Wave 飯田高森本店	0yju511fam	55	ml
+作業服屋 アサヒ	0vkaz0xajq	55	ej
+作業服屋さん	0w2xm0zmnk	55	6
+作業服屋さん	1f24d1f95d	55	4q
+作業服屋さん	1ffxp1g1sd	55	7w
+作業服屋さん 三輪店	1f08q1f45u	55	4q
+神戸の作業服屋 ムラカミ	0vgff0wiu3	55	37
+作業服 廣瀬屋	0xtus16g0w	55	vj
+作業服店	0ukeh0u2hq	55	1dt
+コバックス作業服 昭和町店	0xa3c0vrk0	55	3l
+作業服流通センター	0x8ny15g7h	55	10g
+作業服流通センター	0xhwk15n4p	55	uc
+作業服流通センター	0xtve15ecl	55	vl
+作業服流通センター小野路店	0xflg15oi3	55	v6
+作業服流通センター 金田店	0x57t15ifj	55	100
+作業服流通センター 青梅店	0xtvi15eck	55	vl
+作業服 緑ショップ 山本商会	0x9s615tzk	55	10u
+制服・作業服販売 大宮武蔵	0y5t8163yx	55	bo
+事務服・作業服 金子商店	0xsn316a91	55	u5
+作業服銀座	12i2s15emk	55	tf
+作業服 銀座 会津若松店	11gjb16q42	55	147
+作業服銀座 山木戸店	12ewr14wpw	55	ta
+作業服 銀座 新潟 長野 会津 米沢 12店舗	0z1re0z6hw	55	zi
+作業服 銀座 新発田店	12i2y15emg	4a	tf
+作業服 銀座 長岡新保店	11fil14fqj	55	tr
+作業服銀座 長野大豆島店	0zn9x133ck	55	1at
+作業棟	0uyux0r9jp	3w	pj
+作業棟	0wy4e159wu	4b	118
+作業棟	0yiwm0yvsc	4b	11l
+作業棟	0yknz15spx	4b	d7
+作業棟	13h1x19o6c	47	hx
+作業機器庫	1dh1u19q9j	4b	6b
+作業用品 サワタマキ	0w17q0xvu1	55	13
+作業用品のデパート 銀座	12ewq14wq2	55	ta
+作業用品のハト	0x4a70wuba	55	1r
+作業用品のハト	0xa4u0wene	55	t
+作業用品の専門店 サクライ	0xake16b7k	55	10a
+サカエ 作業用品専門店	0w3nr0q3bp	55	ok
+作業用品専門店アタック 上越店	10qbr133i8	55	sw
+作業用品専門店 一番星	0vexy0w3b0	55	30
+作業用機械棟	1dgao19qc9	3t	6a
+作業療法棟	0xthz15e6r	4b	vl
+滝澤病院 作業療法棟	0z2l5137kw	4v	193
+作業着セイワフジマン	0wy9q154p1	55	118
+作業着のビッグウェーブ浜野店	0xbns176dd	55	9m
+作業着の日興	0zje016msn	55	vt
+黒田商会 作業着やさん	0x3ej163bl	55	10i
+作業着屋	0xroo163zi	55	vc
+作業着屋	0xsru16o85	55	9v
+作業着屋 草津店	0w5vm0y7a2	52	xt
+作業衣センター 福島屋	0xpmt16fg2	55	u7
+作業衣 まことや	0vijf1211p	4b	1cv
+作業衣専門店 浜田	0xuhj16f5v	55	vj
+作業衣屋	0xroz163zg	55	vc
+作業衣料小室屋	0y4un163yc	55	bo
+capic 作業製品展示場	0x0af15zxs	28	10q
+作業道ムネダ線竣工記念	0szpb0rd39	3m	qm
+作楽クリエイト 上田スタジオ	0z5lq133nn	3d	193
+作楽クリエイト 本社	0z5mf133nd	3d	193
+作楽クリエイト 東京スタジオ	0xpln15wor	3d	vg
+作楽会館	0xow316apn	4b	ul
+作楽整体院	0wb2o0u3xv	4f	n1
+作楽神社	0wa7a0tvuy	40	n1
+作楽神社	13lbt19kwa	40	hx
+作楽神社	13lu819ljh	40	hx
+作楽神社 社務所	0wa5q0tvuc	57	n1
+作橋	0wuif15prn	4m	11d
+作橋	0wupg15psg	4m	11d
+作橋	0x4zw0rzr1	4m	oj
+作次郎	102gz16r99	5i	w0
+作永産婦人科	0x2ie17ibu	2h	a8
+作江商店	0ua3n0t0ce	2k	1ds
+奥の作池	0umji0xan9	46	al
+作沢沼	16yxe18j57	46	169
+作沢神社	1729d18ia5	40	169
+作治	0xnbr16bu9	1k	u6
+作治	119x5108i8	7	zs
+作治小屋	0x2xl153f0	23	118
+作法室	0wuw115sy5	4b	11f
+作清	0x248160f7	5i	10k
+三重大学 農場 作物研究室	0w99p0zepa	3t	q
+農研機構 作物研究部門	0ycxq172us	3d	17b
+作田	0wj0310hxq	31	sr
+作田キャスト	0zrsa108g3	3d	ix
+作田丘児童遊園	0xckv17tji	3c	9l
+作田中川岸	0xbq017uqu	31	9l
+ワインショップ作田 - 作田商店	0uta8100pb	5i	e
+作田北	0xbw417uwp	31	9l
+作田南	0xbm717umy	31	90
+作田商店	0v8fb0x60i	4a	e6
+作田屋	0ygtm17aiu	3y	17k
+作田屋	0yqfl0sjip	1v	ot
+作田岡やすらぎの家	0xcha17tlo	4b	9l
+作田島船魂稲荷神社	13hsi19obm	40	hx
+作田建設	0uspj1013a	2a	e
+作田排水路第1調整池	0y0t21619w	46	bk
+作田接骨院	0w40l10tan	4f	rr
+作田樋管	0y07n160fh	4b	bk
+作田洋紙	0v17k0so41	4a	po
+作田海岸	0xbik17v5n	4q	9l
+作田海岸	0xbqs17urn	31	9l
+作田溶工所	0ui090r1kh	47	p0
+作田石油	0v0tm0so3h	2e	po
+作田神社	0vwlm0xtdz	40	1j
+作田縫製	0x2b117hv0	3d	a8
+作田 (西ノ根集会所)	0wj6k10i2f	31	sr
+作石製作所小牧工場	0wrqr10cb0	3d	rp
+作礼山	0smmq0lkou	45	1y
+作礼山キャンプ場管理棟	0smnw0lkv9	4b	1y
+ケアハウス作礼荘	0sm5w0lgtq	3c	1y
+作礼荘在宅介護支援センター	0sm5w0lgtq	3c	1y
+作神公園	0vm311174g	3g	sp
+作神社	0vm3o11757	40	sp
+作組	0aapt0bbh6	1k	wy
+作網代	0rqpc0ppur	31	dh
+生粉打 作美	0vztc0ynoj	7	xq
+歌碑 作者不詳	0vx4t0xw5b	3m	1j
+作耳鼻咽喉科医院	0pot50ojjh	2h	i7
+作興橋	0xdux13rff	31	kq
+ビバホーム作草部	0xhpi174cr	5k	97
+作草部ファッションモール	0xib2174p8	2o	9b
+作草部保育園	0xhun174u2	49	96
+作草部公園	0xi1q173zm	3g	97
+作草部北公園	0xi37174ky	3g	9b
+作草部南公園	0xhmg1746h	3g	97
+作草部南第2公園	0xhl11748l	3g	97
+作草部台公園	0xhy51746m	3g	97
+作草部坂通り	0xhoy174ov	3b	96
+作草部市民の森	0xhlb174fc	3g	97
+作草部幼稚園	0xhy7174bb	49	97
+作草部神社	0xhwj174en	4e	97
+ヤックスドラッグ作草部薬局	0xhxp1744a	54	97
+作菜	0y0x315nd3	1k	cx
+のみくいところ作蔵	11hsg16oyx	5e	147
+作蔵	0w37v14xe5	7	1cc
+作蔵中央店	11iom16pwu	7	147
+ナノデバイス作製・評価センター	0vk9l11z74	4b	1cv
+作見保育園	0yzll0z1xp	49	zg
+作見児童センター	0yzif0z1c9	3c	zg
+作見商店	0rps90mkjo	4a	yu
+作見小学校 学校情報テレホンサービス	0yzja0z1ve	43	zg
+箔山堂 作見薬局	0yz6r0z20l	54	zg
+関門海峡 作詞作曲 山本譲二	0twug0ngko	57	j9
+郷土の作詞家井田誠一先生歌碑	0xhow159el	57	u3
+作谷	0yn0r16yf2	57	17b
+作谷	0yol216yb9	31	17b
+作谷沢郵便局	1355k179yr	5d	k1
+つくば作谷郵便局	0yomi16y7g	5d	17b
+作谷 長寿館	0yoij16yju	3c	17b
+つくば北警察署 作谷駐在所	0yoii16ygm	58	17b
+作造ハンバーグのみせ 竹乃や	13tve18ycn	v	hf
+作道クリニック	0to1e0rdgn	2h	qs
+作道保育園	0zwa110mrf	49	iw
+作道公民館	0zwlw10mws	3h	iw
+作道労務管理事務所	0yxmn16fkj	4a	vu
+作道小学校前	0zw6s10mqm	31	iw
+作道接骨院	0zyqv10msv	4f	iw
+作道橋	0zx8m10mm5	4m	iw
+作道診療所	0vlb50x1z5	2h	2v
+作道郵便局	0zwpv10msa	5d	iw
+作部屋	0w64n0xtz6	4b	19
+アネックス作野	0w43p10lfz	37	ro
+サンバレー作野	0w3wo10lff	37	ro
+タウニー作野	0w3xd10lrp	37	ro
+パークサイド作野	0w3x310ldf	37	ro
+リブレ作野	0w3y410lf9	37	ro
+レジーナ作野	0w3o610llf	37	ro
+グランパス作野A	0w41o10lgw	37	ro
+コーポ作野A	0w3vp10lku	37	ro
+グランパス作野B	0w42310lgm	37	ro
+コーポ作野B	0w3w110lkn	37	ro
+コーポ作野C	0w3wd10lkg	37	ro
+グリーンフィールド作野ヶ丘	0w3wn10ldr	37	ro
+グリーンフィールド作野ヶ丘II	0w3vs10lb0	37	ro
+グリーンフィールド作野ヶ丘III	0w3tg10ldh	37	ro
+安城警察署 作野交番	0w49b10lma	58	ro
+作野保育園	0w3uf10lev	49	ro
+作野児童センター	0w3qf10lqa	3c	ro
+作野公園	0w40y10ln5	3g	ro
+作野公民館	0w3pn10lkv	31	ro
+作野公民館	0w3qh10lq6	3h	ro
+作野小北	0w47x10lgo	31	ro
+作野小学校	0w40010llg	43	ro
+ECC 作野教室	0w3rr10l9b	3r	ro
+作野福祉センター	0w40p10kz7	31	ro
+エネオス 作開SS	1crzr17hup	2e	5g
+北海道電力 作開変電所	1crjm17i1o	4b	5g
+作開神社	15v4j17zt0	40	15u
+作間内	0xjeu17yx4	31	9y
+作間内上	0xjnp17yq0	31	9y
+作間内児童遊園	0xjdj17yxg	3c	9y
+作間屋支店	12pzt18pok	4a	h2
+作間屋菓子舗	12syb18q12	5i	hm
+作間歯科	0xfpq1618l	4n	10c
+作間神社	0zhmz14ii3	40	16x
+作間神社の鳥居	0zhke14ij1	4e	16x
+作間第二歯科医院	0xfud161c1	4n	10c
+たご作阪急高槻店	0vtpu0xhb0	1j	fv
+とば作 阿南店	0tsw90vfum	n	qb
+作陶室	0wrjm15ym2	4b	11e
+朝日焼・作陶館	0vwx40xvxi	4h	1j
+作陽保育園	0w9kf0tzut	49	n1
+作陽印刷工業	0w6u30th35	3d	n5
+くらしき作陽大学音楽学部・作陽短期大学音楽学科	0v8m40tbem	3u	mo
+作陽学園	0v8m30tbea	3t	mo
+作陽学園入試広報室	0v8mu0tbfq	3t	mo
+作陽学園北	0v8rs0tbnm	31	mo
+作陽学園 図書館	0v8k10tbd3	3t	mo
+作陽学園正門	0v8fz0tbhn	31	mo
+岡山県作陽高校	0v7lw0tayw	5m	mo	作陽学園高等学校
+作陽警備保障	0wb880u1ko	2a	n1
+作陽音楽短期大学	0v8nq0tbel	3t	mo
+岡山県作陽高校	0v7lw0tayw	5m	mo	作陽高校
+ローソン 作陽高校前店	0w9ra0u0uo	2k	n1
+作陽高等学校	0w9s40u124	5m	n1
+岡山県作陽高校	0v7lw0tayw	5m	mo	作陽高等学校
+オキナ作靴房(おきなさっかぼう)	0wuko15pcy	55	11d
+作食 ワノカ	0vs6z0vht1	1o	2r
+油山研修所(作)駐車場	0t0l20m8wm	5k	139
+とぼ作 鳴門店	0udsm0varo	5j	qd
+佞武多吉家	18lmq17tqk	7	1be
+M。你好	0xqr616e3l	12	ve
+中国家庭料理 你好	0xnk616c41	13	u6
+中国料理 你好	0uiia0wkj5	12	au
+你好	0t2410m8ll	12	139
+你好	0vfrz0x8qd	12	eb
+你好	0vqnc136au	12	1d0
+你好	0w34110ibi	12	r1
+你好	0xdk316809	12	ue
+你好	0xgiv13p01	12	kq
+你好	0xgr513po7	12	l5
+餃子工房 你好	0tr460namg	13	128
+你好 GEMS新橋店	0xkvb16car	12	v3
+你好 ニイハオ	0xu1117f3w	12	9p
+你好(ニイハオ) グランデュオ蒲田店	0xctl1699i	12	ue
+你好 ニイハオ 大井町店	0xg7u16au1	13	u8
+你好 ニイハオ大森店	0xem516a9t	12	ue
+你好 ニイハオ 大飯店	0xcly169qk	12	ue
+你好(ニーハオ) 元住吉店	0xd1l164a0	12	107
+你好 ニーハオ田町店	0xjgr16bo6	1o	v3
+你好 大森店	0xery16aa2	12	ue
+你好武蔵小杉店	0xdz2164ow	7	107
+你好 渋谷店	0xkb9168du	12	v2
+你好 目黒店 ニイハオ	0xg5216ane	12	u8
+你好 蒲田別館	0xct6169ai	12	ue
+你好 蒲田別館	0xd4u169dg	12	ue
+你好食堂	1dfoe19qeh	8	6a
+你好 魚町店	0trdu0nbhv	12	128
+你好麻辣烫日暮里店	0xpoi16djz	12	ve
+佩(ハク・hac)	0uhcu0uvvj	55	1do
+佩楯山	0rrgp0oyli	45	dv
+佰吉	0wrpn10h78	12	s0
+佰年食堂太助目黒店	0xibz1696f	8	v7
+焼肉 佰式 黒毛和牛完全個室	121z217v2c	4h	15b
+ラーメン佰来軒	0vsfg0wxsa	n	2t
+佰老亭	0xgai16225	12	10c
+京都焙煎 佰荳屋	0w8aw0xu10	1a	18
+佰華	0x69d10a5i	7	mi
+麺や 佰道	0w4ae10nug	n	ro
+三陸魚河岸処 佰食亭	135ue18q67	3	h7
+佰食厨房	186ta17r0b	7	1br
+佰食屋	0w5gm0xpq9	5j	16
+佰食屋1/2	0w5o70xqsu	7	12
+佰食屋 SUKIYAKISENKA	0w5nt0xsuk	5j	11
+佰食屋 すき焼き専科	0w5o20xsu5	s	11
+佰香亭	0xxr915pxb	12	ch
+麺鶏 佰鶏	0w5sl0xt6c	n	19
+佳-KEI-	0x4t7161ml	5e	10v
+佳い日	0w0380xtxx	1o	1j
+佳ウィメンズクリニック	0wu2a0zzqt	2h	r0
+佳ジツ	0wucy16j3h	1o	9j
+酒席料理 佳すい	0w3cf13eeo	7	1db
+佳すみ	0zgkp0zp5o	1k	zu
+佳ど	0xky716gfz	1o	v0
+コムシェいばらき佳のか	0vqwz0xfbi	3c	fo
+佳のこ	104mq14utx	7	16b
+佳与	13hby19nau	7	hx
+佳世小料理	0rfsd0my95	7	yp
+佳世美容室	0z4tr14vdl	50	16g
+佳世美容室南部店	0z2ms14whb	50	16g
+味っ佳中国東北料理	11k5a14jqd	12	tq
+味っ佳中国東北料理	11kdn14kaq	12	tq
+すなっく佳乃	0vn0c11r51	5e	1cv
+佳乃	0y5eh15tl5	1a	cd
+旬味食彩 佳乃	1355x18qdl	7	h7
+佳乃や	0zam1173xz	28	vy
+佳乃や	0zmka13uyq	3z	172
+佳乃や駐車場	0zmim13uyq	5k	172
+佳乃屋	0t4bs0mcer	1k	138
+佳久こどもクリニック	0xbpc1635o	2h	10p
+佳久医院・歯科	0xc9h163va	4n	10p
+丼丸 佳久屋	0y2fy15qja	g	cd
+佳人	0t56o0mbaw	1o	138
+佳人	0xl1y16fly	1a	v0
+佳人食堂(かじんしょくどう)	18loh18eqr	8	1c5
+佳人館	0wg010znsu	37	k
+佳仙	0to950ng5e	12	129
+佳仙	0y0r715u14	7	bq
+居酒屋 佳仙	0x2mr1614g	5e	10k
+ビューティサロン佳代	0t5j00mbec	50	138
+佳代	0vgeg0xber	7	el
+佳代	1dqru1902e	1j	5i
+佳代美容室	0v7o10x9gw	50	e4
+佳伶	0vloc0x7mk	12	ep
+佳伸会 栗山眼科クリニック	0xopq16q4t	4x	9n
+佳余	0v09r0wz7k	1k	f5
+佳作座	186s419gxz	7	1bk
+佳佳	0xl6616bha	12	v3
+佳佳中華	0t3yk0m0g9	12	13c
+佳佳 北品川店	0xh6d16bi2	12	u8
+佳佳熟食	0t6350mbxf	5j	13b
+佳佳紅	0ww2a15hbo	12	10e
+中華料理 佳佳苑	0xzvi16t1g	12	9w
+佳佳苑	0xmon16x77	12	a5
+佳佳苑北習志野店	0xp6d16ypj	12	a6
+佳修会小川歯科医院	0y4bo174mf	4n	17i
+佳倉	0vnok148rw	7	1d8
+佳倉城南町店	0r7q90mzq3	7	yr
+時忘れの宿 佳元	0zru3148mw	3z	16e
+佳八	0yxow12di9	1o	19q
+佳兵衛	0v2mu0xris	1k	g7
+あきもと佳内科クリニック	0xe3n166d3	2h	ue
+和食 佳助	0wcum14vun	7	1d1
+佳千ビル	0vdbz0yj75	4b	5
+佳千ビルIII	0vda50yj5f	4b	5
+佳南園	0hxc10kdcr	4b	1fs
+キッチン 佳名	0v6ig0xaka	7	e7
+佳名	0xnbf16hvj	12	v0
+やきとり佳味	0xxed15ktd	p	bx
+佳味のかしや	0yfi816ji5	7	17l
+佳味亭	0t2j10t110	1k	1eo
+佳味亭	0vnj411bhd	1o	sp
+佳味 光月	0vreq0vgv3	7	2r
+佳味光月八尾	0vb910xeum	7	dy
+佳和会野村医院	0yovt0yqza	2h	11l
+佳和商事	0ve2d0xboo	3d	er
+佳和津	0xp4p16dcs	7	u7
+佳園	0uok40xg2d	2c	b4
+佳園	0w4dl0xw12	12	17
+點心 佳園	0vhf90wjxs	5j	36
+木工工房 佳城建具	0vgpf11r99	3d	1cv
+佳夕	0w33a0w2i5	3	3k
+佳奈	0v6ls0x4gf	1o	e9
+佳奈	0vw3i0xnx4	7	1c
+佳奈	0wmhe106vk	1k	rk
+佳奈	1186v13rwz	7	th
+佳奈家	0x1go104s2	7	lm
+スナック 佳子	0zshr10w4h	2y	iv
+スナック佳子	0z4sf14vvv	1l	16g
+ビューティーサロン佳子	0t2tl0o18t	50	df
+佳子の父ちゃん	0t8qx0mwz8	1b	13w
+丸山海道・佳子夫妻の歌碑	0w5qs0xtiw	3m	19
+佳実窯	0ucv30v61b	2g	qd
+佳宴	0xm5c168dj	12	v2
+佳宴 飯田橋本店	0xneh16btm	12	u6
+ナ佳宵	0uqhz0u8qm	7	1dt
+季節料理 佳容	0vitd0x90w	7	ee
+佳寿己	0vrsa10x5p	1j	sh
+サロンドイン佳寿美	0yoae15gkg	50	cw
+佳寿美	0vp2y0xhxp	1k	f3
+佳居	0ub750uz9r	3	q2
+佳山	0w5li0xzq2	7	xh
+佳山ビル	0vh0s0wjhb	4b	36
+佳山明生健康カラオケクリニック	0xnl216ei7	2d	u7
+佳山歯科医院	0yn5z17i3j	4n	182
+ホテル佳山水	0wogd14sts	1v	119
+佳岩寺	0zgso0zpew	40	zu
+うなぎの佳川	0vjrj121mq	9	1cv
+佳川	0xwmv16ooi	4a	9v
+和食処 うなぎの佳川	0vjrm121mp	3n	1cv
+うなぎの佳川葵 浜松駅前店	0vijs120iq	9	1cv
+佳平	0xn4v15myz	1k	vb
+居酒屋 佳平	0z4r417mn5	1j	17y
+佳幸	0xpzz13hit	7	le
+佳彩利伊	0tmb20mzd5	55	122
+佳志会Y's歯科クリニック	0vpfc0x6ai	4n	fq
+佳成	0xy8h167p6	12	cb
+佳成会特別養護老人ホームケアガーデンてらやま	0ozd20mq4p	3c	1gd
+Kyoto佳扇	0zje10zm52	4a	zu
+スナック佳扇	0r46d0mwtb	1l	ye
+佳整体	0y3qb1627b	4f	bi
+佳整骨院	0vsd310gw2	4f	sj
+佳文会うえだ歯科	0vm820xarj	4n	em
+佳日	0wijw109df	x	r5
+佳日	1cl1n1afk6	4a	88
+佳景	0vhbz0wjnt	1o	36
+佳景山	13nbr19iv1	31	hx
+佳景酒場 黄	0xm4b16odw	1j	9n
+佳晴会綾園歯科	0v4cy0x2w9	4n	fw
+人形の佳月	0y5le1683y	4a	bj
+人形の佳月	0y6nf167ji	4a	bj
+人形の佳月	134p518va6	4a	h6
+佳月	0uzx10tl8p	5e	mo
+佳月ビル	1350h18qgh	3n	h7
+人形の佳月 仙台市卸町店	134ot18v8l	27	h6
+佳月園	0w6j414ls4	1h	1cd
+佳月堂	0w4c40w3a1	5i	3k
+佳月堂	0x0xf0ztpm	1o	lx
+佳月堂和菓子店	0vlbj0x85z	1g	ep
+佳月庵	0vgsu0xxfs	2w	gb
+佳月橋	0xpfm156pp	4m	tw
+佳朋	0vhtn0wk68	1k	36
+佳松亭積善	0zrje148jf	4b	16e
+佳松園	15p6i195jg	1v	o3
+奥定山渓温泉 佳松御苑	1d67g19abu	21	6c
+佳松苑 別邸ふうか	0xk9t0w2v9	3z	x
+佳松苑第一駐車場	0xkaq0w2wo	5k	x
+佳松苑第二駐車場	0xk8r0w2wq	5k	x
+ヴィレッジハウス佳林	0vn4l0wdum	5j	38
+佳栄丸	0wti615i99	5i	10e
+佳栄丸	0wts915ib9	5i	10e
+佳桜	0tno40rdjv	7	qs
+ニュー佳楽	0r4gz0mw58	7	ye
+佳楽	0r45d0mwsu	1k	ye
+佳楽	0vi0j0x86y	7	ee
+佳楽	0xkyl16ftg	14	v0
+佳樂	0wbbe0yu25	3	xm
+佳楽戸畑店	0ts8s0n6up	7	12a
+佳樹会羽咋東部クリニック	108qw103p3	2h	zp
+伝統火鍋 佳樹園	0xmjq16cxn	12	u6
+佳歩八百トミ	0ws1a10aus	5i	rp
+佳水亭 ひまじん	0v8zc0tfkk	5j	mo
+佳水園	0w60r0xu88	4b	18
+佳泉郷 井づつや	0xcb50v208	3z	2z
+佳泉郷井づつや	0xcac0v1y9	1s	2z
+佳洛菴 志馬クリニック京都	0w4gk0xs20	2h	11
+佳洛菴 志馬クリニック四条烏丸	0w5pb0xrxw	2h	11
+佳津	0vgnj0xxdw	4a	gb
+佳津屋	0wbyl104ki	7	rg
+佳源	0xudg15nxv	12	ch
+カラオケスナック佳澄	0v19r0x2mi	5e	e1
+佳照庵	0xnmd16e7y	1o	u7
+中国上海料理 佳燕	0xl4y161jp	1o	ur
+中華 佳燕	0xl4s161ju	5j	ur
+佳牛味	0vka70tt3g	14	mv
+佳珍菜楼	0pawr0m6lb	12	1g7
+佳生会 野木病院	0vi8a0vyp6	4v	30
+Cafe佳留	0we4v0qo55	1a	of
+佳真会 なかむらクリニック	0vgy20x87e	2h	eb
+佳研スクール	0w1su0ymb9	4b	xq
+佳祥坊福松	102at169g2	1v	vw
+佳祥坊福松	102i8169hd	3z	vw
+茶懐石 佳秀	0y1i90yk5w	c	11u
+佳秀屋	0wd1814vas	5f	1d1
+佳秋の工房	0xrna16k0n	59	vf
+佳筍	0vsia0x5pz	7	fl
+たかつじ 佳粋	0w5f70xsib	7	11
+先斗町・佳粋	0w5zt0xswo	1k	12
+佳紋	0rfx80mykk	7	yp
+佳純会 はじめクリニック	0voql0x60d	2h	fq
+麺や 佳紗寧	0v7mh0xidz	n	fc
+佳緒	0x9s615qk6	3	v6
+ティア 佳織の店	0wdy510rnr	1q	sq
+佳羅奈夢	0xjg41634n	5i	tz
+佳羅守すし半	0uufq0wv10	5j	fg
+佳翠苑 皆美	0x1ne0rvpo	3z	oj
+佳老山	1025w17t3q	45	158
+佳肴	0vl7b0wyb9	1k	3j
+佳肴	0vyi31099p	7	r3
+佳肴	0w26w13fa9	7	1dc
+佳肴	0w7fp0zfeb	12	q
+佳肴	0w7hj0zfro	12	q
+佳肴	0xo0i16iyu	12	uz
+焼鳥居酒屋 佳肴あり井	0yg4412r7f	p	195
+佳肴 さとうつぼ	135au18q9m	7	h7
+佳肴とー	1686c19bq7	5j	o0
+佳肴ながつき	0vrfa0xdx8	7	fo
+佳肴 ひさ松	0vsew0vh9h	7	2r
+佳肴 みを木	0xmpm16e8a	1j	u0
+佳肴やきとり	0wj9s0s2e1	5e	og
+佳肴 わたなべ	0pje10oh7s	u	i7
+佳肴三佐和	0xpkv16d52	7	u7
+佳肴中華居酒屋	0xqft16adp	1j	vi
+佳肴刀削麺	0ym6515gyv	n	cw
+佳肴 季凛	0wk0d13znh	7	1cj
+佳肴岡もと	0w4tc0xt9g	7	19
+佳舎	0sfcf0oc77	1v	ds
+佳色庵	0yyix16t9i	7	186
+佳芳みつ蜂	0xdg012bsp	1f	1b4
+佳芳みつ蜂	0xdg412bsj	4a	1b4
+佳莱	0vguz0x826	4a	eb
+佳華	0xmcd16ei2	12	u0
+中国料理 佳華園	0xrbf15w0i	12	vg
+佳葵飯店	0wehd10b8j	12	ri
+佳蕎庵 くぼた	0xmku169s5	7	um
+佳談花	0zgn50zle4	1k	zu
+佳談花	0zgrw0zm5d	1k	zt
+スナック佳豊	0v3e00sxws	1l	n7
+佳豊	0vwau0wd0q	7	2e
+佳賀久	0w62y0xrn1	8	12
+コスメティック佳資	0uu800wuya	50	fg
+佳趣	11ii316rhf	2w	147
+佳辰会泉佐野おかざきクリニック	0ux7q0wvhc	2h	fg
+佳道会藤城歯科医院	0vmxx119fo	4n	sp
+佳還処はり灸	0xg79165gv	4f	tz
+佳都美旅館	0u4w40v7mn	3z	pz
+佳酒佳菜 花はな	0vi2a0x7ub	7	ee
+佳酒千架	0wxgu0zm48	1k	lr
+佳酒地鶏 辻田	0vhn70x7kc	u	et
+佳酒旬肴 のすけ	0xkx21645n	1j	tz
+佳酒真楽 さかふね	0vieq0x7gc	7	ee
+佳酒真楽 まゆのあな	0vggi0x8n8	7	eb
+佳酒真楽やまなか	0vf2g0x7hi	1j	eo
+佳里保育園	0ypcd13lpi	49	199
+スナック佳野	0ww77150yy	1l	10h
+佳野	0z72x16fg3	4a	vr
+中目黒 佳鍼堂	0xj32167v3	4f	v7
+佳長	0wt9q0vynp	1i	31
+佳門	0v3iw0x1ix	7	fi
+佳門	0wl0n10du7	5e	rd
+佳雅	0x2y9162cn	5j	10k
+佳雅	0x62x162zn	3d	10t
+台湾料理 佳集	0vitt0x8if	12	ee
+ティーラウンジ 佳風	0xltg16b7s	1a	u6
+泡盛古酒専門店 佳風	0dc810gk9g	5f	xe
+佳颯	0tr300nbmj	3	128
+佳食堂	0vbrk0xfao	8	dy
+佳香	0vf030tufg	1k	mv
+佳香園	0vctc0xb82	4a	ek
+佳鱗亭	0z3o317v9i	4	17y
+佳鼎 火鍋屋	0xogj16f62	18	u7
+にぼし併呑	0sde00ovl0	n	dk
+併呑	0wig61082p	1o	r5
+併呑中目黒店	0xizo167sk	1o	v7
+併呑 名駅店	0wica1076l	7	r7
+テニス・バレー併用コート	0vhx90vxrf	2s	30
+弥栄郷土図書館(併稱・山口良忠判事記念図書館)	0s9d20lq8k	3p	29
+ダイヤクリーニング併設	0v8rf0tih3	2i	mo
+高知動物医療センター併設 ドッグラン	0t0xu0sxoz	3g	1eo
+ぼでぃらっくす 併設ほどる堂整骨院	0x8jg1669u	4f	10z
+デイサービスセンターあじさい併設医院	0vaa40tj9c	2h	mo
+手打そば佶更	0xj8k16aj5	0	v3
+手打ちそば 佶更	0xj57169yx	0	v3
+天麩羅 佶祥	0viur0x8be	a	ee
+立正佼成会	0xmgk164sd	40	ur	佼成会
+佼成会聖堂前	0xmh5164u5	31	ur
+佼成会通り商店会	0xmog165da	2o	ur
+佼成保育園	0xmp0165d5	49	ur
+佼成出版社	0xme4164p0	4b	ur
+佼成図書館	0xmn2165cy	3p	ur
+佼成学園中学高等学校	0xmfj164rm	5m	ur
+佼成学園女子中学校	0xkqr1603k	3a	tz
+佼成学園女子中学校・高等学校	0xkra1602r	5m	tz	佼成学園女子中学校
+佼成学園女子中学校・高等学校	0xkra1602r	5m	tz
+佼成学園女子中学校・高等学校	0xkra1602r	5m	tz	佼成学園女子高等学校
+佼成学園幼稚園	0xklm15zz9	49	tz
+佼成学園 総合グラウンド	0xm85163ap	3u	ur
+立正佼成会	0xmgk164sd	40	ur	佼成新聞
+立正佼成会	0xmgk164sd	40	ur	佼成新聞社
+佼成武徳会柔道部	0xmcr164rk	4h	ur
+佼成病院	0xmlv164og	4v	ur
+杏林大学医学部付属杉並病院	0xmn6164nv	4v	ur	佼成病院
+佼成看護専門学校	0xmn7165ay	41	ur
+佼成育子園	0xmpd165d3	49	ur
+佼成行学園	0xmn6165ci	31	ur
+佼成行学園 バス停	0xmno165c2	31	ur
+佼成霊園	0xq3415m48	3s	ut
+竜宮の使い	0vnhq14sl2	1v	1cq
+使い捨て時代を考える会:コミュニティカフェ&アンテナショップふっと	0w5h10xseq	3o	11
+からだの使い方をカイゼンする野球塾・キャッチボールカンパニー	0v6t50spgq	2s	po
+使い道がわからない像	0xzlg163jo	57	bh
+使えるねっと	0zopv12z45	3d	1at
+チーズを使ったケーキ専門店ちー’s	0z4lq14vgk	4a	16g
+糀を使った創作和食 わら糀	0wcpn16k7w	1o	9c
+自然素材を使った、木の香りとぬくもりを感じるナチュラルな暮らし(注文住宅/河合工務店)	0vnv2117zs	3d	sp
+使って実感!!歯ブラシ 自動販売機	0w4pv0xr7g	4a	11
+卵を使わないお菓子 mao-chai.cafe(マオチャイカフェ)	0xr4815vk6	4a	vg
+薬剤を使わない髪質改善ドナダルテ(DONNAD’ARTE)	121wt17uyq	50	15b
+昭和の初めに使われていた回転扉	0x3py163zt	57	10i
+使命を果す (南部鉄道)	17yr719qrt	3m	1bh
+アヅマランド使役犬訓練所	0rfac0l47a	3k	190
+空間への使徒	0vnow0x5nc	3e	fq
+使徒ヨハネ像	0xd1x15l3f	3e	114
+日本基督教団 使徒教会	0xjk51656l	3o	tz
+使徒的実現チャーチ東京	0xnu115ygp	4e	uy
+伏見城石垣に使用されたと思われる石材	0w0ev0xtfd	3m	13
+琵琶湖疎水で使用された岸和田煉瓦	0w3bb0xsru	57	13
+使用済吸着塔一時保管施設	11bqg192pq	4b	14h
+使用済吸着塔一時保管施設	11cdq192gz	4b	14h
+車いす使用者用駐車スペース	1dgrp19qo5	5k	6b
+車いす使用者等用駐車場	0ww5s0srqz	5k	1er
+季節の使者	0zu6m16731	3e	vw
+お使者橋	0z45d16hqw	4m	vo
+例のエスカレーター	0yydb18329	2o	17p
+例のところ AJITORI	0xkyj16chi	15	v3
+例のプール	0xmma16927	3d	um
+例の自販機	0xt8f15z9i	2y	vc
+例幣使そば 荒川屋	0yy7415p1o	0	w3
+例幣使街道 柴宿	0yx2k1537e	57	16f
+例幣使街道 玉村宿	0yxxb14ymw	57	16z
+例慶公園	0w1o70xnbm	3g	1f
+古四王神社 例祭社	16alv171p9	40	164
+侍JET	0rfoi0my3o	1k	yp
+侍MANEKI珈琲	0vs0w0vhil	1b	2r
+ペイント侍 tkworks和泉店	0v1ai0x5pt	4a	e1
+侍 ゙	0xo0y1670d	5j	u1
+宿場町矢掛の 侍イタリアン	0vcew0t4k4	w	n6
+侍.うどん	0t3xy0mbzk	1	138
+侍うどん	0ta9y0n7tf	1	13x
+ミッション侍お庭倶楽部	0xxrq169pv	4a	cb
+侍かふぇ	0vjar0x8s3	3i	ee
+侍カフェ	0xtdh16e9z	1a	vj
+侍が恋するパン屋	0vceb0t4i9	1f	n6
+侍くれーぷ	0x51m0vvni	4a	3l
+侍サイクル	0wq7q0yu7m	52	xj
+つくね侍 さかのうえ	0xk22167o3	7	v2
+侍シェフ	0xl2o16cw8	7	u0
+侍ちゃんぷる	0w3cl13eic	1k	1db
+侍ちゃんぷる 清水店	0w75u13mkp	7	1da
+侍ちゃんぷる 溝の口店	0xftl1612e	7	10c
+らうめん 侍の侍	0zj6v0zok1	7	zu
+らうめん 侍の侍 近江町いちば館店	0zio90zp6v	n	zu
+侍の台所 ようざん	0xko816a9m	7	v3
+侍の杜 (鏑木小路市民緑地)	0xopl17ci4	57	91
+俺ん侍の海鳥	0z3j917vnx	5e	17y
+侍の湯 きのこ屋	17fvi1ar55	1v	ni
+侍バッティングセンター深谷	0yo0215d8z	2s	cu
+侍ファクトリー	1dhv219qx4	1f	6b
+侍ホルモン山形店	134be17lgs	t	k1
+侍ホルモン 清水駅前店	0w74v13ml7	t	1da
+侍もん	0pj7j0ohfc	7	i7
+侍や	0slhc0n1z5	7	11y
+侍ラーメン	11u7b14mfh	n	sv
+侍ーsamuraiー	152vg17wwq	1o	160
+侍 亀戸店	0xn6y16hzc	2c	v0
+侍 伏見店	0wiho107tx	7	r5
+侍会館	0vj6o0x8mt	4b	ee
+侍倶楽部	0otn10mmrp	59	1gd
+らーめん 侍元	12bu214oq9	n	td
+らーめん 侍元	12cpf14q9o	n	td
+らーめん侍元そうる	11wi314gxs	n	tk
+麺屋 侍 八王子店	0xk4915fxk	n	u3
+海鮮居酒屋 侍 北野坂店	0vhxu0wk9p	4	36
+らうめん侍 名古屋栄店	0wi9w108w0	7	r5
+侍塚駐車場	101c5174n9	31	vs
+侍士の門	0u5vi0v6u0	5e	pz
+侍学園スクオーラ・今人	0z3gm131d2	3u	193
+侍家BAR	0zhpe0zov3	1k	zu
+侍寿し	0t25t0luvy	3	13l
+侍寿し	0tq7b0nbbn	3	128
+侍寿し 老司店	0t0ce0mcdx	3	137
+侍小僧	0ys1h12ijt	1k	1ab
+侍庵	185mn17vl3	1k	1br
+侍弦	0t3zf0m4l8	n	13c
+侍従川	0wuvd160zl	46	10x
+金沢区 侍従川	0wsdl16255	46	110
+侍悠	0xpr315qkj	4a	ug
+焼肉 侍 新宿店	0xn7s168dn	o	um
+やきとん侍 新小岩店	0xom316k9l	1j	vf
+侍.時々 酒肴	1df5m19rc7	1j	6a
+焼肉酒家 侍 本川越店	0y3za15rb5	o	cd
+侍橋	0xg4m0vqkh	4m	3l
+侍気分 鎌倉	0wucl15wvy	4a	11f
+侍浜IC	17gug1ap3l	2b	ni
+侍浜IC	17h7x1aosx	2b	ni
+侍浜南IC	17f9s1ap2w	2b	ni
+久慈市役所 侍浜地区農村センター	17fy41aptb	4c	ni
+侍浜小学校	17fwy1apw7	43	ni
+侍浜海岸	17ffu1arkd	4q	ni
+侍浜海岸	17zm51a27i	4q	1bh
+侍浜海水プール	17g3i1arad	57	ni
+侍浜郵便局	17g351apr4	5d	ni
+侍 湯珈哩	1dezj19re4	1o	6a
+侍 湯珈哩	1df5f19rc9	1o	6a
+侍 湯珈哩	1df8119s1z	1o	6a
+侍珈琲	1dgjy19llj	1b	6i
+侍町一丁公園	0tzq50njo9	3g	j9
+侍石	0rdo40lcny	31	190
+ダイニングバー 侍神谷町店	0xlf116az9	7	v3
+侍茶屋	0q4x00ma18	1c	yl
+お侍茶屋彦右衛門光店	0u1630ppw3	7	ja
+お侍茶屋 彦右衛門 大島本店	0ttnj0qdb9	7	jc
+侍 藤が丘 店	0wjfc10hcn	7	rb
+侍 金沢本丸	0zj7d0zoif	5j	zu
+横浜家系らーめん侍 長崎店	0rc080l5qq	n	190
+炙り侍響	11hp518zpv	1k	150
+侍麺	0vrr311acr	7	sm
+侍麺	0vrzj118qp	n	sm
+和食杜 侑 Washoku no Mori Yuki	0xkg8169xc	7	v3
+侑久上海	0t4x00ma2e	1o	136
+侑久上海 THE BUND	0t4qc0maie	1o	136
+侑久上海 高砂店	0t40c0maxs	1o	136
+侑佳会岡田内科クリニック	0xr64163mj	2h	vc
+侑和	0xubu15q7n	7	ch
+ビューティサロン 侑桂理	136ri18uu7	50	h4
+侑桜会 たじり歯科クリニック	0rhgd0my59	4n	yt
+Hotel侑楽京八坂	0w5jc0xtp4	1v	19
+肴小料理屋 侑歩	0vlvv0xbaj	5j	em
+侑洪園	0rtwu0jj9y	1v	18s
+寺坊 侑烏	0xh4g16bbe	2g	u8
+侑禅	0xcqm1694o	1j	ue
+花の侑聖園	1d92s1a0f9	28	6g
+中国料理 侑膳	1din419pst	12	6b
+侑里チャームサロン	1dpju1907b	50	5i
+侑里奈	0wete10exd	1k	rc
+いちばぎゃらりぃ侑香	0vhk90wihs	2g	37
+侘sabi	0x377163n9	7	10i
+cafe 侘と寂	1dfc719o6u	1a	6a
+侘びすけ	0vse00vhsh	4h	2r
+侘び寂び禅	0zhk20zp7g	8	zu
+きっちん侘助	0vgbv0qvf5	1o	oz
+とんかつ 侘助	0yzzo13w17	b	1ap
+らーめん侘助	1dhf819rjg	n	6f
+らーめん侘助	1dhp419t7g	n	6f
+スナック 侘助	0vikf0x871	1l	ee
+侘助	0oty90mnbg	5j	1gd
+侘助	0tmtd0namu	1k	129
+侘助	0tn250nag7	1j	129
+侘助	0unnh0ufck	8	1dd
+侘助	0uo2n0xybn	7	gz
+侘助	0v0i40x86z	1a	e5
+侘助	0veqk0w5mx	5e	30
+侘助	0vli20wujq	7	3j
+侘助	0vszu0vhef	1k	2r
+侘助	0w02w10sig	7	rr
+侘助	0wsff159zf	5e	zx
+侘助	0wvfd15w38	1b	11f
+侘助	0wvj415vir	1b	11f
+侘助	0wxda10u9l	7	ln
+侘助	0wxqc15u2j	7	10n
+侘助	0xktg16bow	7	v3
+侘助	0ylpj10zn8	1k	ml
+侘助	10pdc17a3g	1k	155
+侘助	1686b19beq	3d	o0
+侘助	169ct1749p	1k	164
+創作料理 侘助	0vlu90xa9n	5j	em
+古美術 侘助	0xlou16dn4	28	u0
+根ぎし侘助	0xpcm16ej5	7	u7
+茶屋 侘助	0w4r313fjz	1e	1db
+茶屋 侘助	0xk6615uz6	1e	vh
+餃子の侘助	0v97b0xoq4	13	gr
+侘家三昧	0w4850xruv	1k	11
+侘家古暦堂	0vfi60x84z	7	eb
+侘家古暦堂うま味さん	0w5nq0xt65	7	19
+侘家古暦堂先斗町店	0w5zv0xsw7	o	12
+侘家古暦堂祇園花見小路本店	0w5k60xt73	7	19
+侘家洛中亭	0w5vk0xsws	7	12
+侘寂	0vmgt12rpj	7	1d4
+侘寂-WabiSabi-姫路城下町古民家旅館	0vt5p0vibl	1s	2r
+侘寂亭	0wc9210qbf	1k	sq
+侘屋洛中亭	0w5vp0xswp	5j	12
+角館山荘 侘桜	164ig1820j	3z	15q
+供合保育園	0rim80n3aa	49	ys
+供合郵便局	0riyh0n3ri	5d	ys
+供屋	0dbqm0gjlf	3m	xe
+供屋・万国津梁の鐘	0dbqh0gjlc	57	xe
+お供山展望台	1ddvf1h9nn	57	4v
+旧朝香宮邸 供待所	0xikc169kk	57	v3
+供御所	0vw2c0xnfc	40	1c
+供御所	0w8eg0xt0b	3m	18
+供物所	0w2wg0xt49	4b	13
+二枚橋地区コミュニティ供用施設	0wt8914l6o	4c	1co
+供田書店	0zirs0zpv6	4k	zu
+供米田三丁目	0wfz01011j	31	r6
+供米田中学校	0wfwm101ha	31	r6
+供米田公園	0wfx81019a	3g	r6
+供米田霊園	0wftl101ep	3s	r6
+ガス供給施設	0zfn116k85	4b	vt
+供給棟	0x73n166v2	47	10z
+献血供給事業団供給部・供給課	0xncu169ec	4a	um
+長崎地方法務局 供託課	0rbl40l61m	4c	190
+供記	0xqyo15f6x	5j	v9
+ペット供養	11b5y16v28	4b	147
+供養	0vieb0x8bc	3m	ee
+正念寺ペット供養	0tpjj0r9bf	4c	qs
+供養ギャラリーmemorial	0da1l0gk9b	4a	wq
+供養ギャラリー リ・ノイ札幌東店	1dhb919t7p	4a	6f
+三浦氏が供養されているやぐら (三浦泰村一族墓所)	0wuli15xe6	57	11f
+葬儀の供養センター	0x1hg15wjh	3k	10l
+ペット供養の里・えとわーる	0tur30slf7	3k	qp
+祈祷と供養の霊場 多良木町 延壽寺	0qa870ng6j	40	ya
+供養之塔	0up6715741	3m	un
+佐々成政公 供養五輪塔	0vjmi0x19a	3m	2v
+浦和宿石橋と供養仏	0y0ir163v7	57	bl
+供養地蔵尊	0vgvx0xjq8	3m	f9
+供養堂	0thhx0rev3	31	qu
+UCC上島珈琲 供養塔	0uh3o0xg3z	57	be
+ねずみ小僧次郎吉の供養塔	0vjr411z71	57	1cv
+キリングループ 供養塔	0uh4n0xg3x	57	be
+人康親王 蝉丸 供養塔	0w4qy0xwtt	57	17
+仏の供養塔	15mzl1a56e	3m	o7
+伊集院源次郎忠真の供養塔	0pmux0nsau	57	i8
+供養塔	0owxn0ml0f	3m	1gd
+供養塔	0p2f10njva	3m	1g0
+供養塔	0r5f70mll3	3m	yd
+供養塔	0ug55150jt	3m	v8
+供養塔	0um6g0zhia	3m	4
+供養塔	0v6fh0x832	3m	e4
+供養塔	0vsv40v8oi	3m	2q
+供養塔	0vu9s113fn	3m	sm
+供養塔	0w2f90xvo4	3m	17
+供養塔	0w3c70wbqt	3q	2m
+供養塔	0wg83162us	3m	zv
+供養塔	0wimy0uq7z	3m	nb
+供養塔	0x3o2160yx	57	10k
+供養塔	0x8b40uy9c	3m	2z
+供養塔	0xcet0wb8g	3m	x
+供養塔	0xgyu15ghf	3s	u3
+供養塔	0xjr516758	3m	v7
+供養塔	0xtyx16bqt	3m	vj
+供養塔	0xu0a15opq	40	ch
+供養塔	0xuhl15pha	3m	ch
+供養塔	0y14o1653c	3m	bl
+供養塔	0zpmf12zam	57	1at
+供養塔	1335x18s69	3m	h6
+供養塔	156q116npv	3m	15l
+供養塔	16qwy174cx	3m	15o
+加藤清正 供養塔	0xe1x168es	57	ue
+勾当内侍 供養塔	0w76x0xkuz	57	16
+十方法界 供養塔	0v2w40xfq3	3e	f2
+回向院 馬頭観音(供養塔)	0xmx416f70	57	ub
+大宮前「當村開起慈宏寺大檀那」供養塔	0xmv81611c	57	ur
+天保飢饉の供養塔	0xtqo163sb	57	uv
+宇喜多秀家 豪姫 供養塔	0zhld0zol4	57	zu
+安寿姫と厨子王丸の供養塔	10toj133va	57	sw
+宗堅寺 供養塔	0w60o0xel3	4e	v
+小杉駅と供養塔	0xecc164j9	57	107
+岡倍丹波の供養塔	0w3rx13i2r	57	1dc
+市場城主の供養塔	0wmwm112j8	57	sq
+平敦盛 供養塔	0w6uj0xu9d	57	18
+平維盛の供養塔	0t8vp0y5i0	3s	bd
+平重衡 供養塔	0vi8l0xxw1	3m	gb
+懐良親王 供養塔	0tlhn0rd7o	57	qs
+春日局 供養塔	0wo3x14yxt	57	105
+昭宣塚(藤原基経 供養塔)	0w2jy0xtaa	57	13
+松平日向守信之公の供養塔	0vfad0w751	57	3c
+歯の供養塔	0sk2j0lw3m	57	24
+池田輝政 供養塔	0vvi10vj5g	57	2r
+法光寺 供養塔	0wc0a0y1td	4e	xh
+浅間山大噴火の供養塔	0ywfx1543s	3m	16f
+源頼朝 亀谷禅尼 供養塔	0w2e60y3ar	57	xh
+熊谷蓮生直実 供養塔	0w6ub0xu9e	57	18
+羅漢水の井戸と供養塔	0zdwf14r30	57	16x
+藤原頼長 供養塔	0vi940xxxx	57	gb
+西蓮寺の供養塔	0vmv80yir9	57	3
+諏訪照雲頼重の供養塔	0y9zc12v7x	57	1am
+鎮魂・供養塔	0xaow15cr4	3m	10g
+長純寺の長野業政公の供養塔	0z5ef14lh8	57	178
+阿毘縁の供養塔	0wkt10s9de	3m	og
+鯨の供養塔	0tvn60yoiz	57	m
+供養塔(六地蔵尊・庚申塔・二十三夜塔)	0wxs115v9e	57	10n
+ほつけし供養塔再建記録碑	10z57190h2	3m	14w
+越中治郎兵衛盛嗣悪七兵衛景清 供養塔建立之跡	0xkrw0vpiu	3m	3l
+供養塔建設記念	10z52190h4	3m	14w
+供養塔群	0xa5m15b3k	3m	10g
+浮間渡船場跡の供養塔群	0xttx16813	57	uv
+耕雲寺の供養塔群	0z9iz13760	57	193
+日泰上人の供養塔跡	0xcwa1756u	57	96
+地蔵院主 供養塔(道邃・善慶[小寺休夢]・善栄)	0vvha0vj5c	57	2r
+供養塚	0x1ge15whw	3m	10l
+供養塚児童公園	0xhip15yya	3g	v4
+シャープ供養廟	0uh2c0xg3r	3s	be
+滝不動尊 供養池	0ukck0vm4h	3m	2o
+かつお供養碑	0skcj0scyh	57	1dv
+くじら供養碑	0t41f0y7a9	57	av
+しろあり供養碑	0ugzi0xg1i	57	be
+ふぐ供養碑	0xoct16dkx	3m	u7
+供養碑	0xmrj1682w	3m	um
+供養碑	0xvsi14ysu	3m	uf
+土方歳三と新撰組隊士の供養碑	1anq918dcl	57	4h
+仙人掌 供養碑 多肉植物	0vron0wxpy	3m	2t
+生田萬の墓碑及び供養碑 柏崎招魂所及び戊辰墓石群	118ds13rka	57	th
+ペット供養菩薩	0uvgl0qq8x	3e	pd
+供養車	11inx16rni	3m	147
+中華そば 依々恋々	0zk0y12yk5	n	1at
+王命に依って催さるゝ事	0wjmh1084x	3m	r5
+依り代	0v37r0xfst	3e	f2
+依上	0zyl717i6d	31	17o
+NTT依上電話交換センター	0zylg17i78	3d	17o
+依京寺	0wknq14i74	40	1d7
+依仁会原クリニック	0xsdg1698y	2h	u5
+依佐美スペース	0w2g810g0g	1a	r1
+依佐美住宅	0w3rv10jai	31	ro
+依佐美住宅集会室	0w3sd10jak	3h	ro
+依佐美第三尋常小学校跡地	0w3mz10htt	3m	r1
+依佐美送信所記念鉄塔	0w37g10h1h	3q	r1
+依佐美送信所記念館	0w37t10h2b	51	r1
+依佐美送信所鉄塔	0w37t10h12	57	r1
+依光かまぼこ老舗本社・本店	0t1ue0t28s	5i	1eo
+依古島	0x9kk17oxq	31	9u
+依奈キッチン	0w2w10xs81	5j	13
+依奈小厨(イナキッチン)	0w2w10xs85	12	13
+依居神社	0x51v0xe93	40	11w
+酒処 依屋	0vfhh0x8f2	1j	eb
+蛸焼 依屋文左衛門	0vg230x9kf	7	eb
+依岡ビル	0v3uo0xw90	37	gq
+依岡歯科	0t1ar0t1f5	4n	1eo
+依岡歯科クリニック	0t2ly0szxa	4n	1eo
+依岡鍼灸整骨院	0vl2d0x5jr	4f	fq
+依岳神社	0tpke0ml8a	40	12o
+依成	0vlc40x7ty	1k	ep
+依水園	0vh480xy3e	3m	gb
+依水園 前園	0vh5k0xxzt	4h	gb
+依然	0xcs0169fj	50	ue
+依瑞美	0x78a162ii	7	10t
+依田クリニック	0xbwi16973	2h	ue
+依田デンタルクリニック	0xnhc16d9p	4n	ul
+依田めいぜん事務所	0yhh513m5f	3o	19v
+依田レディスクリニック	0xkhd165g8	2h	tz
+依田之庄	0vmqt14cx3	1v	1cr
+大沢温泉 依田之庄	0vmqb14cvx	4s	1cr
+大沢温泉 依田之庄 休憩所	0vmqw14cvh	4b	1cr
+依田佐二平翁之像	0vmol14cmi	3e	1cr
+依田保育所	1d54x1drfj	49	5n
+依田克彦	0xleb13sog	50	l7
+依田内科医院	1db5z1ga2p	2h	8k
+依田医院	0xdpd166jw	3l	ue
+依田医院	0z66a133ei	2h	193
+依田原新田第1公園	0wi4y140vf	3g	1cj
+依田原新田第2公園	0whx4140yu	3g	1cj
+依田原新田第3公園	0whmv1410a	3g	1cj
+依田原新田第4公園	0whit140s4	3g	1cj
+依田原新田第5公園	0wi52140f5	3g	1cj
+依田商店	0xl7q1611s	5i	ur
+依田善	14e7f16nwo	3	k4
+依田學海旧居跡	0xoti16gne	57	ub
+依田家	0z1yl13ajb	5j	1a8
+依田屋	0zxkk17q91	7	17o
+依田屋	0zxkp17q9d	28	17o
+依田屋豊岡商店	0xse716as2	5i	u5
+依田川・内村川	0z13a135ze	3g	193
+依田時計店	0xj1q163w0	55	tz
+依田村道路元標	0z1pw135z9	57	193
+依田橋	0wh6k142oz	31	1cj
+依田橋	0z1lg136je	4c	193
+依田橋村の一里塚	0wh8l142ol	57	1cj
+依田橋村一里塚	0wh8c142oj	3m	1cj
+依田橋東	0wgv5142zs	31	1cj
+依田橋町	0wh1i142qr	31	1cj
+依田デンタルクリニック	0xnhc16d9p	4n	ul	依田歯科
+依田歯科医院	0xd63167i7	4n	ue
+依田歯科医院	0xnbl16dcc	4n	u6
+依田歯科医院	0ys3w13mv9	4n	199
+依田治療院	0xn8m1642s	2h	ur
+依田淑史司法書士・行政書士事務所	0yvse13kt3	3d	199
+依田理容室	0xpm215c0g	50	tw
+依田産科婦人科クリニック	0xk5g13tnd	2h	l7
+依田畳店	0xm6v160xt	4a	ur
+依田石材店	0xj8c13sye	4a	l7
+依田石材店	0xjke13yee	4a	l9
+依田窪病院総務課	0yvnt135ew	4v	1as
+依田窪老人保健施設いこい	0yvne135h1	3c	1as
+依田耳鼻咽喉科	0yhfb165k1	2h	bv
+依田英和建築設計舎	0xlol168v9	4a	v2
+依田資生堂	0wodg0w5a2	4a	2h
+依田邸	0vmue14cq5	2g	1cr
+依田食堂	0xgv213l52	8	kt
+依田養商店 カーパラダイス岩谷堂SS	154c519e85	2e	nq
+依知サッシ	0x93r15i5t	4a	100
+依知モータース	0x8et15i5z	59	100
+依知交番	0x78e15i5f	58	100
+依知保育園	0x74p15i4i	49	100
+依知北公民館	0x8kt15hqo	3h	100
+依知北公民館図書室	0x8kx15hqr	3p	100
+依知北地区市民センター	0x8kq15hqt	4c	100
+依知南公民館体育室	0x5o015isk	2s	100
+依知南公民館図書室	0x5nk15isn	3p	100
+依知南公民館・地区市民センター	0x5nv15isw	3h	100
+依知南小学校	0x5vn15ioc	43	100
+厚木市吾妻坂古墳(依知地区123号墳)	0x5p515ijx	3g	100
+依知小学校	0x7c515i39	43	100
+依知小学校前	0x79415i61	31	100
+依知小学校前バス停	0x72515i7a	31	100
+串揚げ 依知川	0xn9x16gkl	1k	ub
+依知村役場跡	0x7bt15i99	3m	100
+依知神社	0x9e415i9o	40	100
+依知神社前	0x9cc15i9u	31	100
+依知神社神楽殿ふれあいホール	0x9di15ib8	3w	100
+デイサービスさくら依知運動機能回復センター	0x99i15i7m	3c	100
+依網池跡	0va2l0x9d5	57	ed
+よしのや依緑園	0ytdq0z39c	1v	zg
+依胡田	0x2ez15ges	31	100
+依胡田公園	0x2fy15giw	3g	100
+依藤先生頌徳碑(概要)	0x7vs0ui16	3m	1f8
+依藤歯科	0vkr10wt8c	4n	3i
+依藤産婦人科医院	0w4p713f68	2h	1db
+依藤診療所	0vtn30w0du	2h	2u
+依遅ヶ尾山	0xq1u0wg0k	45	x
+依那具公民館	0vkvr0ylmb	3h	3
+依那古保育所	0vjv00ymda	49	3
+依那古第2保育所	0vj3u0ym7v	49	3
+依那古郵便局	0vjfw0ymcj	5d	3
+依離澄整体院イリスビューティーサロン	0omna0mxed	4f	1fo
+不動産の依頼所 浦添本店	0ddwd0gl0g	3d	x4
+不動産の依頼所 那覇小禄支店	0d9lp0ggpl	2y	xe
+侠客	0wi86108w6	7	r5
+侠客関東綱五郎住宅跡	0xioo15az9	3m	u3
+一品菜酒家 侠竹林	0xzql164r3	12	bl
+価値あるパンを創造し続けるパン屋 Bon Bon 松原店	0v9nh0xaqt	1f	fa
+価値住宅 板橋支店	0xrab1692u	3d	uv
+価値創造空間Space360	1df7p19r7u	3i	6a
+価値組サテライトスタジオ	0v0sf0sqal	3i	po
+日本政策投資銀行	0xmiw16d1a	3w	u6	価値総合研究所
+YUJIN価格	0t3el0lzuj	59	13c
+価格 レオ	0vfdw0x7m6	4b	eo
+価格激安格安屋鶴ヶ島店	0y5xb15ipk	38	de
+侭田産業	0ynn715vsy	55	d3
+侵雪橋	0w4qa0xsbc	4m	11
+侶南	0xj4w13rz8	7	l7
+便々館湖鯉鮒狂歌碑	0xmyf167sl	57	um
+聖岳	0x20c12vnw	45	1db	便ヶ島
+便ヶ島森林公園	0wz3i12ryu	3g	1b0
+エフワン便 コールセンター	0vn140x7b5	3d	e0
+バイク便タイムボックス渋谷	0xke5168gx	2a	v2
+ふくろう便&ふくろう小屋	0vfrz0x2pi	28	en
+りすのお便り	0w6xf0y7zm	42	xt
+ミモザハウス便り	0vnbc0wvr1	4a	3j
+北の便り	0z1nk14qhj	1j	178
+夏の便り	0yxw116tw9	n	186
+宅老所風の便り	0ubea0q3gu	3c	jh
+山の便り	11nji16ye9	1v	15a
+旬のあくね便り	0ppcy0lvac	4c	1gb
+海からの便り	0vgp60wj3w	3e	36
+畑のお便り	0v8sr0x7q0	5i	e6
+夏の便り(ラーメン)	0yy3m16u2l	5j	186
+えこ便 並木町局	0vbbc0tvhl	3d	mw
+徳島ふるさと便 中洲青果	0u5hx0v75s	48	pz
+まちの便利スーパー ベンリー京成小岩駅前店	0xqn216m9r	5i	uz
+まちの便利スーパー ベンリー南小岩6丁目店	0xprw16lsy	5i	uz
+まちの便利スーパー ベンリー柴又店	0xroc16l9y	5i	vf
+まちの便利スーパー ベンリー西篠崎店	0xom416mx0	5i	uz
+便利パーク 神宮丸太町駅前	0w6o30xt1b	5k	18
+KANOH便利パーク 薬屋町	0w6i00xrik	5k	12
+便利マン	1dev819t23	3d	6h
+便利や&リサイクル・リバティー	0yfie166dh	4a	bv
+京都 便利堂	0w6480xsfr	4a	12
+京都 便利堂	0w6l30xrrh	28	12
+便利堂	0v6tj0zfsi	2a	j
+便利堂コロタイプギャラリー	0w6lq0xrrz	2g	12
+ISC便利屋	0xrt61677a	3b	uv
+きそば便利屋	0xdzw15sz6	0	v6
+ガーラ便利屋	1bwma191lq	4b	5e
+便利屋	0v5tc0tgg2	4a	mo
+旅の便利屋	1d3wq1dond	3d	5n
+便利屋BACK UP	0xp3q16fjo	4h	u7
+リサイクルショップ&便利屋jam	0vwtu0puw5	38	om
+便利屋あか助	1cik51ab76	4a	88
+便利屋 あんしん横浜	0xbu51614t	3d	10p
+便利屋いろいろ	0u5ie0os3h	4a	jo
+地元の便利屋オタ助	0w66h0y8ya	3d	xt
+便利屋!お助け本舗 粕屋郡店	0t5gf0mfh3	4a	12v
+便利屋お助け本舗茨城土浦店	0yfg61791q	4a	17k
+便利屋ぐっち	0yqhj155v3	3d	cu
+パソコンまわりの便利屋さん	1ffv81g1px	3y	7w
+マッキーの便利屋さん	0xo7n163u2	3d	ur
+一家太助の便利屋さん	0vxlt108pv	3c	r3
+便利屋サンキュー仙台本店	133oz18upc	3d	h6
+町の便利屋さんファミリー	0xqsh168bf	3d	uv
+便利屋じょうそん	0xs89161eb	3d	vc
+便利屋すまーと	14idd16k0d	3d	ki
+便利屋すわ店	0yeu712txs	3d	1an
+便利屋ぞうさん	0xpt916aq2	4a	vi
+リサイクルショップ 便利屋タイガー	0x8n6163rj	4a	10z
+便利屋タスケット	0s6150kzad	2a	18j
+便利屋てじま	0u4no0nyht	4n	jg
+便利屋とらさん	1diqg19p22	4a	6b
+便利屋 ねこの手	0zhsa0zqtk	4a	zu
+便利屋 ねこよし本舗	0xnot164a7	3d	ur
+便利屋・パピー	0xzay15lhu	5i	cx
+便利屋ファミリー	0x5ot0rzcn	3d	oj
+便利屋ファミリー巣鴨店	0xqrh16a7j	5k	vi
+便利屋ファミリー松江店	0x2r90rzzm	3d	oj
+便利屋ファミリー銀座店	0xkrn16dph	5k	u0
+便利屋べん助	0wvv415r9r	3d	11d
+便利屋まごころ	0vhja11y1i	3d	1cv
+便利屋マサオ	0ynur16afz	1a	17j
+便利屋ミヤナミ	0xqid16blt	4a	u5
+便利屋ムナカタ	0yb5h15xm7	4a	cr
+便利屋やんべ	13fmt19d1z	3d	hp
+便利屋ゆあーず	15h8216vrd	3d	162
+便利屋よろずや本舗旭店	0xnjs18ez2	3d	9r
+便利屋らいふ	0wvhp15n2i	3d	11b
+便利屋ライフパートナーズ札幌	1dgzw19y3n	3d	6h
+便利屋 ライフワーク	0xffg15guv	1a	116
+便利屋リサイクル	0xk4m16e4l	38	u0
+便利屋&リフォーム まごのて便利サービス	0yu511643p	3d	vx
+便利屋 万事屋	0wqjy1668x	1a	110
+介護の便利屋・介護の110番	0xn50166w5	3c	u1
+便利屋古賀	0o49s0mbj0	38	1fj
+便利屋 困りごと解決本舗	0xere15oky	3d	v6
+便利屋工務店 幸建	0vwsc0xov8	3d	1c
+便利屋本舗伏見屋	0vpae0xfuy	4a	fv
+便利屋本舗 沼津店	0wand14gnh	3d	1cu
+便利屋本舗 沼津店	0wawv14gfb	3d	1cu
+便利屋深野	0xei915pmg	4a	v6
+情熱の便利屋熊博商会	0y8u612k8b	59	1aq
+情熱の便利屋熊博商会	0ya2e12j26	59	1aq
+便利屋 生活総合支援サービス J・サポート	0xl38166v3	2v	v2
+まちの便利屋 白石優商店	0vhlq0xwd8	3d	gb
+便利屋 福島生活お助け隊	11zun17tm1	3d	15b
+便利屋食堂	1df2019rs6	8	6a
+車の便利屋 鶴ケ谷ベース	137t918udk	59	h4
+便利工房	0vl6d0x9to	3d	em
+便利工房なかやま 楽天市場店	0xsiu167ro	4a	uv
+さくらみくら便利店 みどり市大間々町4丁目	0z6mw15cal	4a	16a
+さくらみくら便利店 伊勢崎境上渕名	0yyv51590r	2k	16f
+さくらみくら便利店 大泉東小泉店	0yugk15mww	4a	16k
+さくらみくら便利店 太田下浜田	0yvtr15i2e	4a	16l
+さくらみくら便利店 太田内ケ島店	0ywha15kow	4a	16l
+さくらみくら便利店 太田新田市野井	0yy7k15czy	4a	16l
+さくらみくら便利店 桐生広沢町1丁目	0z4qm15fia	4a	16u
+さくらみくら便利店笠懸町阿左美店	0z3zm15dc4	4a	16a
+さくらみくら便利店館林瀬戸谷	0yty115vu1	4a	176
+便利弥やったろ本店	0w85l0xnrb	4a	16
+エコリサイクル便利片付け不用品回収・遺品整理センター 中目黒・受付センター	0xjey167my	4a	v7
+便利百般	0z60e15ct9	4a	16a
+エスラインギフトワロー便名古屋ターミナル	0wmmi104mo	3b	s8
+便坂	0vwoj0re1h	31	ox
+便坂口	0vwjz0re6h	31	ox
+便宜午餐 薩州濱田屋伝兵衛	0xn9c16ds5	7	u6
+しあわせ便引越センター	135br18wua	3d	h4
+便心寺	188pc17xeh	40	1br
+第5便所	0xnw016ug6	2x	a6
+第6便所	0xnvm16uhe	2x	a6
+第7便所	0xntq16ues	2x	a6
+キノコ便所待合室	0yzpb112ty	57	mj
+兵営の便所跡	0xp9317c0f	57	91
+便殿	0ul0z0y18k	4b	g9
+便益施設	0yztj113kh	4b	mj
+便石山	0u7ku0yoqu	45	a
+便石山 牛の背	0u7jl0yopn	45	a
+便石山 象の背	0u7kl0yosd	3z	a
+リサイクル便経	125fi17zs7	4a	144
+便船塚	0ws2u14lob	31	1co
+便船塚第2公園	0ws9m14lgo	3g	1co
+えこ便 西古松局	0ve7u0tswu	3d	mv
+カンガルー便西濃運輸新潟支店	12b1w14rl2	2a	td
+カンガルー便西濃運輸浜松支店	0vlay124xi	3b	1cv
+カンガルー便西濃運輸福島営業所	1214f17snp	2a	15b
+カンガルー便西濃運輸 郡山支店	115er17n65	3d	15i
+便覧舎址	0yzlx14hkv	57	16n
+係留ピット	0xk2z16f37	57	v0
+係留気球格納庫	0yeyq174t4	4b	17b
+係留気球観測室	0yex8174sf	4b	17b
+係留熱気球体験・神鍋そらんど	0x80n0vgjn	3d	3l
+係船堀厚生センター	0uhvg0qwaw	4b	p0
+係長	0x6bv162rs	7	10t
+花の係長	0ov1u0mmsp	l	1gd
+促成野菜 山伝	0xkpd16dhq	5i	u0
+促織蟲	11e4p14egp	1b	tr
+促進住宅前	0vqw70rkxi	31	ox
+促進住宅口	0vtrt0rvx8	31	pf
+俄zen	0p5ib0nqkg	1j	im
+俄京都本店	0w62p0xsfo	55	12
+俄 南青山店	0xkr91693j	55	v3
+NIWAKA 俄 名古屋店	0wij7108k4	55	r5
+Niwaka 俄 名古屋店	0wins1080a	55	r5
+俄山	0v2xb0sj57	5k	po
+俄山弘法大師堂	0v2yj0sj4g	40	po
+NIWAKA 俄 札幌ステラプレイス店	1dfvi19rfo	55	6a
+俄札幌ステラプレイス店 - Niwaka	1dfvg19rfq	55	6a
+俄然風太	0ylhh15juj	1k	cw
+NIWAKA 俄 熊本店	0rfwk0myg2	55	yp
+Niwaka 俄 神戸店	0vhcj0wkbd	55	36
+俄神戸店	0vhcm0wkb4	4a	36
+俄虫タクシー	1az5n17chv	4b	4w
+俄虫温泉旅館「大成」	1b0be17dgb	4b	4w
+俄銀座店	0xlc916dax	55	u0
+俄飯店	13kmm190gn	12	hf
+俊カイロプラクティック院	0vpgl0xbxu	50	f8
+俊カフェ	1df0o19r77	1a	6a
+ベーカリー 俊ちゃん	104m710e0o	3n	iz
+俊ちゃん	0xlkh16e9c	14	u0
+俊ちゃん	104dw10e8y	1o	iz
+俊ちゃん	104m710e0s	1f	iz
+俊乗堂	0vhel0xyd6	4b	gb
+東大寺伴墓五輪塔(伝 俊乗房重源墓)	0vhzh0xyfq	57	gb
+にとう俊事務所	133xt17lbi	3o	k1
+いざかや 俊亭	0v6gp0smuk	1k	po
+俊仁会 大植病院	0woa00vr2f	2h	31
+俊仁会寄居第一病院	0yk72152sk	4v	c6
+早稲田土地区画整理事業 俊功記念碑	0xz8g16m9o	3m	bs
+俊友会渡辺整形外科	0ws1y10i1r	2h	s0
+俊和会寺田病院	0xsa216djr	2h	vj
+俊基卿終焉之地	0wusb15vwo	3m	11f
+俊基朝臣墓所	0wuq115vy1	3m	11f
+あべ俊子事務所	0w9yr0u2iy	3d	n1
+俊実工務店	0xmi615vlo	4a	ty
+俊宣茶房	0xexy15on0	7	v6
+俊寛の墓	0htnp0laer	57	1fn
+俊寛像都旧跡道	0w6xv0xv77	3m	18
+俊寛僧都忠誠之碑	0w6vc0xvke	3m	18
+俊寛僧都忠誠之碑	0w6vd0xv6a	3b	18
+俊寛僧都故居之碑	0w6jz0xu3e	57	18
+俊寛僧都鹿谷山荘遺址碑記	0w6vb0xvk7	3m	18
+俊寛堂	0n4jy0m1pd	57	1fb
+此奥 俊寛山荘地	0w6z40xusq	3m	18
+俊寿し	0w9r510hv3	3	sn
+俊寿司	1361l18u54	5j	h4
+俊峰書道教室	0dkao0gqvr	3u	x3
+ケアハウス俊幸	0us3v0trzn	3c	1dk
+俊幸モータース	0y0c916ppa	59	9w
+俊幸建設	0vfoy0xsuq	3d	gb
+俊建ホームクリエート	0wtf114loe	4a	1co
+俊彦窯(丹波焼)	0w4160wf7e	4h	2i
+俊彩	0vlvx0xamb	5e	em
+サン・シャトー俊徳	0vf050xdmn	37	f9
+シャルム俊徳	0vera0xdno	37	f9
+ソフィア俊徳	0veqy0xdnn	37	f9
+ブーブーパーク 俊徳2駐車場	0vf340xdk6	5k	f9
+俊徳モータープール	0vep70xdd7	5k	f9
+俊徳会整形外科みなとクリニック	0vd6w0x8q4	2h	ex
+俊徳工業	0vhwo0xhx1	3d	f9
+ソレイユ俊徳道	0veyk0xdlu	37	f9
+タイムズ 俊徳道	0vf0w0xdlw	5k	f9
+俊徳道せせらぎ広場	0vejw0xajp	3g	er
+俊徳道チャンスセンター	0veyl0xdqa	2j	f9
+俊徳道公園	0vev60xdng	3g	f9
+NT俊徳道駅前ビル	0vezv0xdlr	4b	f9
+JR俊徳道駅前第2駐輪場	0vf160xdmw	2n	f9
+俊徳道駅前第3	0veyi0xdmg	5k	f9
+俊徳道駅前第4	0veyl0xdiu	5k	f9
+中華そば 俊徳道駅前食堂	0vez50xdnh	n	f9
+JR俊徳道駅前駐輪場	0vf1i0xdlg	2n	f9
+サイクルタイムズ俊徳道駅南	0vey90xdkf	5k	f9
+タイムズ 俊徳道駅南	0vexl0xdk7	5k	f9
+タイムズ 俊徳道駅南第2	0vewt0xdk0	5k	f9
+ファミリーマート 俊徳道駅西店	0vf0q0xdeq	2k	f9
+俊徳道高架下1号B駐車場	0vfel0xd91	5k	f9
+俊徳集会所	0vevn0xdjp	3h	f9
+俊恵法師 歌碑	0w26w0xoms	57	15
+俊慈会大阪城デンタルクリニック	0vhmj0xacc	4n	eb
+俊成会大谷歯科医院	0xd7g169ax	4n	ue
+俊成社	0w5at0xs0i	4e	11
+俊成苑	0vr6210xpt	3g	sh
+俊成鍼灸整骨院	0vnuj0x5fz	4f	fq
+俊成鍼灸整骨院	0vqoe0x3q4	4f	fd
+俊明会 サトウ歯科医院	0w8lb10nt6	4n	sq
+俊林山 雄香寺	0so9t0khh5	40	18r
+俊栄	0vzdm0wi01	59	2f
+俊栄ビル	0xw7316oby	4b	9v
+俊栄土地	0w6kf0xd99	4b	v
+俊栄堂	0x1ck15q12	4k	11d
+俊樹	0xknq166di	7	v7
+俊歯科医院	0sip00mkr8	4n	124
+俊歯科医院	0xrrl10ddy	4n	mg
+俊江会	0y3k315xw7	49	bn
+俊生堂鍼灸療院	0t29o0m4yr	4f	13a
+俊睿会南埼玉病院	0y2hu16h4p	4v	d9
+俊龍寺	0uf3t0olk0	40	jf
+俊美会野村歯科医院	0uqxw0qut2	4n	pc
+俊美美容室	0wu1s15t09	50	11f
+俊翠園	0vzdc10n5j	53	ro
+俊聖会甘木中央病院	0sr8b0mufo	4v	12y
+俊肴からこ	0otag0mmd1	1k	1gd
+俊英ゼミ	14ivo1a898	3u	ht
+俊英マンション	0vf3a0xdjp	37	f9
+自立型個別指導 俊英塾 (木幡・六地蔵校)	0vzxr0xv45	3r	1j
+俊英塾柏原教室	0v9bh0xhq7	3r	fc
+俊英幼稚園	0zm3x12zb9	49	1at
+俊英舘保育園	0vj6a0xecb	49	ey
+俊英舘保育園分園・こぐま園	0vj4n0xeej	49	ey
+俊英舘第2保育園	0vji30xefm	49	f1
+俊英館	0ydcz15l85	3r	co
+俊英館Flex	0z5b314xsj	3r	16g
+俊英館フレックス熊谷籠原校	0ynx815fmv	4b	cw
+俊英館フレックス 西浦和校	0xyz4162oh	3r	bk
+俊英館ライフケア	0xxz415pbu	3d	ch
+俊英高等学校	0zijd12w0j	5m	1at
+Kitchen 俊貴	0wjsh10ehc	x	r9
+kitchen俊貴	0wiiw109w9	7	r5
+俊郎丸	0vhtl0vwjv	2s	30
+やきとり 俊雲	132e218rgb	p	h3
+俊雲	138ee18grs	7	h7
+電気設備 俊電社	10bup16xic	4a	w5
+俊麺なが田	0zgki16m12	n	vt
+俎倉山	113an10joi	45	zq
+俎倉山	118l7160mf	45	14r
+俎倉山	1257v15r7n	45	tt
+俎山	16kov17bd5	45	164
+俎岩	0vw4n15097	57	1cc
+俎岩	0vy1b14zq7	57	1cc
+俎岩橋	0vwah1506p	4m	1cc
+俎崎	10mih109yx	4q	zd
+俎嵓	10c9n15cbn	45	14x
+俎橋	0xn1t16c4g	4m	u6
+俎橋児童遊園	0xn3j16c42	3g	u6
+俎石灯標	0ujmj0qhpd	3q	pk
+俐ノ月 りのつき 田無店	0xpi515vrn	7	vg
+俐庵	0vn320x646	1k	fq
+俗位橋	0vo6q0x9le	4m	e0
+俗明院公民館	0swag0mkrh	4c	13h
+金山神社(俗称かなまら様)	0xann169zn	3o	10a
+俚ん	185kp17vf2	7	1br
+俚楽	14h5l19rgg	7	nh
+保々中学校	0w9gh0zhu0	3a	6
+保々呂川橋	0vohz0uaai	4m	nc
+保々団地自動公園	0w89m0zidp	3g	6
+保々地区市民センター	0w99c0zhuc	3h	6
+保々小学校	0w9eb0zhrq	43	6
+保々屋	0wbfw0zogf	1i	k
+保々工業団地中央公園	0w8e50zhx6	3g	6
+保々幼稚園	0w9co0zhwy	49	6
+保々西城趾	0wa6q0zggm	57	6
+保々郵便局	0w90c0zhpi	5d	6
+保々高架橋	0w8ou0zisr	4m	6
+保ちゃん食堂	0vjlf0x13t	8	2v
+保ット	0vtdz0rtky	50	pf
+美味しさ保つタイムマシン冷凍食品専門店の寄宮(よせみや)	0ddpo0ggkn	5i	xe
+弘明寺門前 道標「保と可や道」	0x24j1606s	57	10k
+保のか	0txx70pkvw	28	ja
+保ビル	0xlto166mg	4b	v2
+保よし	10ayy14b3d	7	tj
+保りか和	0yfjp15tgt	7	dd
+保一丁目	0y18n16j97	31	c1
+保一堂スポーツショップ	0x3sz162w7	2t	10i
+保中はり灸整骨院	1e1df1bzkx	4f	5f
+保丸	16a6a173et	1k	164
+保乃家	0uy0k0tkl9	7	mo
+保久城主山下家墓所	0w66j112x9	57	rr
+保・久工代1-14	0x3ih15phg	47	102
+保久斗	1arjl188r5	7	4o
+保久曽の地蔵様(ツノワリの地蔵様)	1271i14nng	40	te
+保久礼小屋	11bcd14xlw	3z	tr
+保久良夢ひろば	0vkvb0wqs4	3g	3a
+保久良神社	0vl030wqv0	40	3a
+保之瀬	0xu7p14lss	31	kr
+保之瀬公民館	0xu7b14lml	4b	kr
+保井寺	0xi6415kur	40	u3
+保井歯科	0votd0vioh	4n	2r
+保井田	0uudj0qhdv	31	p8
+保井禅寺	0xi5z15kve	4b	u3
+保井野	0tjr70ryfz	31	qq
+保井野集会所	0tje50ryn4	31	qq
+保代口	0w0oq14z59	31	1cc
+喫茶 保以屋(ほいや)	0vqgd0xcwg	1b	fo
+保伍楼	0z02f15ol6	7	w3
+保住宅	0ov8c0mjiz	2y	1gd
+保住洋装	0xp5i16m6t	55	uz
+レストラン保保	1056g16r71	7	vs
+保倉	0xs9x16j1v	12	vf
+保倉保育園	10sul139oy	49	sw
+保倉歯科医院	0v8dj0xex2	4n	fp
+保倉産婦人科医院	0zvny13doy	2h	197
+保倉眼科	0vpg80x8pw	4x	e0
+保倉設備工業	11wuz14lnc	4b	tk
+保倉郵便局	10stw139k5	5d	sw
+ウェル・ビーイング・メディカ保健クリニック	0vfib0tu1v	2h	mv
+鯖江市 健康福祉部健康課健康づくり・保健グループ	0y7m00yp25	4c	11x
+保健サービスセンター本郷支所	0xpi916cq4	2n	ul
+保健センタ-	0tw8d0t8mi	31	ql
+こども保健センター	0y98d15z1e	4c	bt
+さわやか保健センター	0w6fz0y7hd	4c	xt
+エルム保健センター	18kf817tyv	3d	1be
+ダイハツ保健センター	0vr4o0x1sa	3l	fd
+体育・保健センター	11chh1490g	4b	tr
+保健センター	0q2hi0oks2	4b	if
+保健センター	0twfp0shgp	4c	qp
+保健センター	0ua5y0ta66	4b	1ds
+保健センター	0ueve0ozbf	4b	jf
+保健センター	0uh9m0rubo	3w	qg
+保健センター	0uko30wh1j	2h	au
+保健センター	0upqp0u49b	3w	1dt
+保健センター	0v2or0xbcw	4b	ez
+保健センター	0v33s0xedn	4b	f2
+保健センター	0v8o70xfsf	4c	fp
+保健センター	0vgbc0xy8o	2h	gb
+保健センター	0vlf30xj1s	3l	e2
+保健センター	0vn8b0x94l	4c	e0
+保健センター	0vnrs148qg	57	1d8
+保健センター	0vq110xt0n	3u	z
+保健センター	0vriv0xk1w	4c	fb
+保健センター	0vuir13972	31	1d0
+保健センター	0w2am10lfc	31	ro
+保健センター	0w6sy0yti4	3l	xl
+保健センター	0wagq0y9hz	4b	xi
+保健センター	0wc7p10llk	31	qz
+保健センター	0wdfx14iqn	3w	1cy
+保健センター	0wdng0ypou	3l	xm
+保健センター	0whep109ux	3t	re
+保健センター	0wsx90zh1h	4b	mk
+保健センター	0wvcm0zpw3	3c	lt
+保健センター	0wy410zekx	31	lp
+保健センター	0x6nl0zqwb	4c	m2
+保健センター	0x8g0165yp	4b	10z
+保健センター	0xka5166t5	3t	v7
+保健センター	0xmws15ogm	3t	ua
+保健センター	0xsqt15e3t	31	vd
+保健センター	0xui015r4k	31	ch
+保健センター	0y05f160ui	3t	bk
+保健センター	0y3gd16er1	31	d9
+保健センター	0y5sp15jvd	31	de
+保健センター	0yabp15x69	3w	cr
+保健センター	0yc19169uo	3w	c5
+保健センター	0ydzq15p31	3w	c2
+保健センター	0yg0w12qxg	3w	195
+保健センター	0yjtj16gcz	4b	17n
+保健センター	0ynos15w8k	3l	d3
+保健センター	0yu2h15pt6	3h	174
+保健センター	0zcao12wha	31	19d
+保健センター	0zenj15dro	3h	16a
+保健センター	0zmh313uf6	3l	172
+保健センター	0zo7r0zo6d	4b	zf
+保健センター	11b0d18yeg	31	14h
+保健センター	11f3q16j9y	3c	146
+保健センター	11hom16q0o	3w	147
+保健センター	12bcp18u8f	3c	14q
+保健センター	12ki517t6y	2h	hw
+保健センター	1707g17i4c	3h	15n
+保健センター	1curh1ee4d	4b	8e
+保健センター	1dgs419qpy	3l	6b
+保健センター	1dlsl19nm0	3l	7n
+保健センター	1h6gs1bb1i	3w	43
+保健所・保健センター	0y4vw15pgx	2n	cd
+保健所・保健センター	0z4dz14wyk	31	16g
+前橋市保健所・保健センター	0z4dz14wzg	4c	16g
+南城市役所 保健センター	0d7jy0gnl9	4c	wo
+南魚沼市塩沢庁舎塩沢市民センター 保健センター	10is614ea0	4c	t3
+境町役場健康推進室・保健センター	0yjtl16geg	4c	17n
+大崎市役所田尻勤労青少年ホーム・保健センター	13v48194m2	4c	hf
+大胡町 保健センター	0z789152pk	4c	16g
+大胡町 保健センター	0z7ca153ri	5i	16g
+小林市 保健センター	0pppt0nj0u	4c	i8
+小金井市役所 福祉保健部健康課 保健センター	0xnk015rv5	4c	ui
+山田町役場 保健センター	15q631b1mt	4b	ns
+市原市 保健センター	0x8yf172w3	3w	9m
+市立さわやか保健センター	0w6h10y7hu	3w	xt
+常滑市 保健センター	0vxak104en	2h	rt
+常滑市役所 保健センター	0vwni1035z	4c	rt
+幸田町役場健康福祉部健康課・保健センター	0vuyp10sfg	4c	ru
+新地町図書館(保健センター)	12bci18u9h	3p	14q
+新篠津村役場 新篠津村社会福祉協議会 保健センター	1ds3f1aeih	4c	63
+早稲田大学 保健センター	0xo37169tb	2h	um
+春日井市 保健センター	0wqvs10jgx	3w	s0
+渋川市 保健センター	0zcjb14pwo	3w	16x
+福智町役場 コスモス保健センター	0tcx10n2hi	4c	13d
+秩父市 保健センター	0yb5i14wkh	4v	d1
+稲城市 保健センター	0xioa15sg1	2n	va
+立命館大学衣笠キャンパス 保健センター	0w7w10xpdb	3t	14
+糸田町 保健センター	0t9ev0n3qs	2h	13m
+美唄市役所 保健センター	1e0861au5s	3w	7z
+美里町 保健センター	0ynox153i2	4b	d2
+能代市 保健センター	178za170v0	3l	167
+調布市役所 - 保健センター	0xjno15vs5	2h	vh
+豊中キャンパス 保健センター	0vqa20x4ha	3t	fq
+豊川市役所 保健センター	0vrv411808	4v	sm
+豊橋市保健所・保健センター	0vku4118d2	3w	sp
+鈴鹿市役所健康福祉部健康づくり課 保健センター	0vvzn0zijp	4c	r
+防府市 保健センター	0u39l0osgy	2h	jo
+霧島市すこやか保健センター	0p65n0n0h1	2h	1gc
+静岡大学 保健センター	0vk4x11z69	2h	1cv
+韮山福祉・保健センター	0w9yv14mbz	3c	1cd
+保健センター、 eラーニング推進機構	0rgs90mzpu	4b	yp
+美浦村 保健センター サンテホール	0yayv17ihr	4c	188
+立川市子育て支援・保健センター はぐくるりん	0xmy915mhp	4c	vb
+保健センターハートフルセンター	13efi17glx	4b	jy
+保健センター ふれあいの湯	11i5u16l57	50	147
+豊橋市保健所・保健センター「ほいっぷ」	0vktn118e4	2h	sp
+常総市 保健センター(保健所ではない)	0yd3y16uey	4c	17s
+保健センター 健康院	0xd6z15q7u	3u	v6
+大治町 保健センター健康館すこやかおおはる	0wi9f101oq	4c	rn
+保健センター・働く女性の家	0pqxs0lumf	4b	1gb
+保健センター入口	0wq2a1546b	31	105
+保健センター入口	0z4cu14wz6	31	16g
+日野市生活・保健センター分室	0xlle15kxp	3h	up
+保健センター前	0d71w0gk3f	31	wk
+保健センター前	0vtk00xtdb	31	1h
+保健センター前	0w0dv0xn2j	31	1s
+保健センター前	0w9xe14mfq	31	1cd
+保健センター前	0wxm90uqkq	31	1et
+保健センター前	0xx8y16gkz	31	d4
+保健センター前	0y19w16ow5	31	9z
+保健センター前	0y8z315fv5	31	dc
+保健センター前	0yc22169uj	31	c5
+保健センター前	0yf0v153ul	31	cp
+保健センター前	0yj0k16bve	31	17e
+保健センター前	0zs9c14jlx	31	16b
+保健センター前	1868217wbw	31	1br
+大田原女子高校南	104vl16xs4	31	vs	保健センター前
+消防本部西	0z11615ovx	31	w3	保健センター南
+保健センター南千里分館	0vpga0x8my	3w	e0
+保健センター 吹田分室	0vrm80x9yc	4b	e0
+保健センター(子育て世代包括支援センター)	0ysmw16b5g	4b	w8
+保健センター 新館	0sbg40mmlo	4b	125
+保健センター 旧館	0sbg10mmm9	4b	125
+保健センター本郷支所	0xo4u16cxr	2h	ul
+保健センター東公民館	0y64415fva	31	ct
+保健センター第1駐車場	0wq3i1549k	5k	105
+保健センター第2駐車場	0wq4k1549g	5k	105
+保健センター第3駐車場	0wq691548u	5k	105
+保健センター第4駐車場	0wq6m15489	5k	105
+保健センター 西早稲田分室	0xnvh168ky	2h	um
+保健センター静岡支援室	0w2p513i7v	4v	1dc
+大学会館 保健センター静岡支援室	0w2p713i7l	4b	1dc
+保健センター駐車場	0wq5n154bg	5k	105
+保健センター駐車場	10db416zfl	5k	w5
+保健センター駐車場	1ehep1hjef	5k	45
+保健センター駒場支所	0xka9166tc	2h	v7
+保健ふれあいセンター	1hc5x1am6f	3w	59
+保健メディカル整骨院	0xd2i1680m	50	ue
+保健メディカル整骨院	0xgh2166y6	50	ue
+藤沢市 保健所 保健予防課	0wuze15rr1	4c	11d
+江東区保健所 保健予防課 保健係	0xkrv16guy	4c	v0
+中川保健センター 保健予防課 公害保健担当	0wgbk104j4	4c	r6
+えひめ保健企画	0txmc0sgln	2y	qp
+みやぎ保健企画 セントラルキッチン	13bf718xbo	3d	h8
+保健会谷津保健病院	0xm8f16vqv	4v	a5
+保健会館クリニック	0xmya16aul	2h	um
+保健会館新館国井記念館	0xmvs16au9	2h	um
+保健体育教官研究棟	0decf0gnfp	3t	xb
+保健体育棟	0w9ex10jkn	3u	r1
+保健体育棟	0x5eu0zvft	3t	lx
+二番構・保健医療センター	0wxut15oi0	31	11d
+湯沢町 保健医療センター	10b0814bnh	4v	tj
+保健医療センター前	0vrid0xcy7	31	fo
+保健医療大学	0xjr516z6q	3t	9a
+埼玉医科大学(保健医療学部)	0y4hl15f5f	3t	cj
+広島国際大学(保健医療学部)	0uofh0r6xu	3t	pj
+昭和大学 保健医療学部	0x9pl15t3m	41	10u
+目白大学(保健医療学部)	0y4p71692e	3t	bj
+香川県立保健医療大学(保健医療学部)	0up3d0ucgl	3t	1dt
+保健医療学部棟	1dewf19pzo	3t	6a
+国際医療福祉大学 保健医療学部 理学療法学科	105pm170nw	3t	vs
+文京学院大学(保健医療技術学部)	0xotu16chc	3t	ul
+全日本民医連	0xnoj16d0r	2h	ul	保健医療研究所
+保健医療福祉サービス のばな	0uzyq0wyh7	2h	f5
+保健医療福祉センター	0xreq16sh9	31	9n
+埼玉県立大学(保健医療福祉学部)	0y55716cdb	3t	d9
+保健医療福祉情報センター図書室	0tqzk0nbc6	3p	128
+保健・医療・福祉総合センターほのぼの	0wpqh0uhip	4v	1f2
+保健医療福祉総合プラザ	0xk5116473	3w	tz
+保健医療経営大学	0s5yr0mf1y	3t	120
+宮崎市保健所 保健医療課	0pja70oi5z	2h	i7
+広域紋別病院企業団 広域紋別病院 保健医療連携室	1g7rg1e1g0	4v	7v
+くすり保健堂	0xo6616ea2	54	u7
+まつや保健堂	1868419h6x	54	1bk
+保健堂治療院	11k8116rqv	4f	147
+保健堂薬局	10gwd13z9g	54	ti
+保健堂薬局 宮野原店	10f4613udx	54	1ac
+熊本市北区役所 保健子ども課健康増進係	0rnn40mx66	4c	yq
+すみだ保健子育て総合センター	0xntj16h6r	3h	ub
+大阪大学大学院 医学系研究科 保健学専攻 地域ヘルスケアシステム科学研究室	0vrdj0x9kg	3t	e0
+保健学科棟	16afk1770v	3t	164
+保健学科研究棟	0utpc0qqy8	4b	p9
+山口大学医学部 保健学科研究棟	0tx970o3yy	3t	je
+山口大学医学部 保健学科第2研究棟	0tx8s0o40k	3t	je
+杏林大学(保健学部)	0xo2r15dpp	41	u3
+保健学類1号館	0zhdz0zqsg	3t	zu
+保健学類2号館	0zhcw0zqsd	3t	zu
+保健学類3号館	0zhdp0zquy	3t	zu
+保健学類4号館	0zhdu0zqw9	3t	zu
+保健学類5号館	0zheo0zqv7	3t	zu
+保健学類福利施設	0zhck0zqvr	3t	zu
+体育館 保健実習棟	0rr1e0mm9v	4b	yu
+みんなの保健室	0yf9p0yrir	2h	11r
+保健室	0vboz0yjxe	4c	5
+保健室	0wz1h16rtl	3l	9s
+保健室	0z18q14o9y	3l	178
+北新地の保健室	0vi3h0x7x9	2y	ee
+唐戸まちの保健室	0twzx0ngex	4f	j9
+女性とこどもの保健室	0xzc716ol0	2h	9z
+宇都宮こころの保健室	0zj2y16l7j	2h	vt
+小城まちなか保健室	0sg810lwf5	2h	24
+暮らしの保健室	0xnl2168ru	3c	um
+木更津高専 保健室	0wz1616rs8	2h	9s
+栃木こころの保健室	0za731721w	2h	vy
+錦生地区まちの保健室	0vadw0yf8t	3c	5
+暮らしの保健室あつぎ	0x49d15i7a	3h	100
+暮らしの保健室 かなで	0xsu516lnh	2h	vf
+暮らしの保健室・かなで	0xocz16kqp	3c	uz
+まちの保健室カフェ to be	0vlja0vq4n	1a	3p
+まちの保健室カフェ to be	0vll40vq4o	2c	3p
+暮らしの保健室 こうふ薬局	0xl8313sel	54	l7
+まちの保健室 とこわか	1dg2i19p4h	2h	6a
+暮らしの保健室やまがた	134cs17l65	2h	k1
+暮らしの保健室 亀山	0v4160qrn0	2h	pa
+街かど保健室 訪問看護ステーション街家	0wxjj0zmbl	2h	lr
+まちの保健室 陽の芽	0veh70xaid	3h	er
+ひたちなか保健所	0z3ri183zg	4b	17c
+保健所	0xm8916zh2	31	a5
+保健所	132bf15q9z	3w	tg
+保健所	1g6iy1e22i	4b	7v
+東京都島しょ保健所	0xmm0167f5	3w	um
+港区みなと保健所	0xjv516bdy	4c	v3
+神奈川県鎌倉健康福祉事務所(保健所)	0wtj115w9n	3w	11f
+茨城県つくば保健所	0yfg41734i	4b	17b
+茨城県ひたちなか保健所	0z3pz1841h	4c	17c
+保健所・メディカルセンター入口	0z1pa17uk5	31	17y
+東京都島しょ保健所三宅出張所	0u9c815sxr	3w	tx
+みなと保健所保健サービスセンター	0xjup16bct	3w	v3
+明石市福祉局 あかし保健所・保健予防課・感染症対策係	0vgx60w0kj	4c	30
+横須賀市 保健所 健診センター	0wrck164eg	3w	110
+保健所入口	0xbt615o5w	31	v6
+保健所入口	0yjut1606i	31	bz
+東京都島しょ保健所八丈出張所	0s3r416fax	4v	u2
+保健所前	0ohf90m4oc	31	1fi
+保健所前	0rrtd0pi2y	31	dh
+保健所前	0u9cr15swf	31	tx
+保健所前	0uu060qpho	31	p7
+保健所前	0wmcr10lzr	31	s9
+保健所前	0wph90ytug	31	xj
+保健所前	0wv7x15kxp	31	11b
+保健所前	0xo8a15xh8	31	uy
+保健所前	0y6xk16l04	31	ab
+保健所前	0yfk015u3f	31	dd
+保健所前	0z90z16w8c	31	vz
+保健所前	1dik11a58f	31	6w
+東松山保健所	0ycqp15lov	31	co	保健所前
+茨城県つくば保健所 外国人エイズ相談窓口	0yfg81734d	4c	17b
+島しょ保健所大島出張所	0ug1d150ki	3w	v8
+東京都島しょ保健所大島出張所	0vmn315ho2	2h	ud
+千葉市総合保健医療センター 保健所感染症対策課予防接種係	0xgg71731d	4c	96
+保健所東	0utzj0qpjj	31	p7
+保健所東	0viq011yxo	31	1cv
+岡山市 保健所 検査課	0veqv0ttyw	2h	mv
+保健所消防合同庁舎	0tov00rce5	4c	qs
+みなと保健所生活衛生センター	0xkdo16ari	3l	v3
+保健所発祥之地	0xu4115qop	57	ch
+千葉市総合保健医療センター 保健所総務課総務係	0xggg1730f	4c	96
+千葉市総合保健医療センター 保健所食品安全課 管理栄養係	0xgh41731a	4c	96
+保健所 駐車場	1bdfo182qe	5k	6q
+保健教育センター前	0wcqg14ev7	31	1cu
+あき保健整骨院	0v4pb0qsf9	4f	pa
+さかい保健整骨院	0xsfh16ar1	50	u5
+しょうなん保健整骨院	0wx7615a9v	4f	118
+そら保健整骨院	0uzyy0qq5l	4f	pb
+たろう保健整骨院	0y5oz16e2m	4f	d9
+たろう保健整骨院	0y5xu16dtm	4f	ck
+アプリ保健整骨院	0ycvg16afo	4f	cn
+かい保健整骨院 本院	0rcvx0mvv7	4f	yr
+保健文化センター	0x9o717jwg	4c	9i
+わたらせ保健施術所	0yz2e160zk	50	vp
+倉敷市役所 保健施設 呼松保健の家	0v3o10tini	4c	mo
+長岡市福祉・保健施設川口地域福祉センター 末広荘	110p914f6j	4c	tr
+保健棟	0vqgf112ac	3l	sh
+保健環境センター前	0zku416qnd	31	vt
+保健環境センター 青年会館前	1369h18t90	31	h4
+福岡市保健医療局 保健環境研究所	0t4zl0m7qf	3w	136
+渡島総合振興局 保健環境部 森地域保健支所	1bdgd182qj	3w	6q
+日高振興局 保健環境部 環境生活課	1biuf1cstb	4c	76
+三沢市 保健相談センター	18bzo19spw	3w	1bb
+浦添市美術館入口(保健相談センター前)	0de510gjnt	2n	x4
+和歌山県立医科大学(保健看護学部)	0ufba0wk37	3w	au
+順天堂大学 保健看護学部	0wf3r14js4	3t	1ca
+ポラリス保健看護学院	11apl17phy	3u	15f
+ポラリス保健看護学院	11bha17ouu	2h	15f
+アジア保健研修所	0wfp110me5	3o	rz
+おとしより保健福祉センター	0xrca167rn	3c	uv
+保健。福祉センター	0xo7n18ed9	31	9r
+保健福祉センター	0sh480lufp	4b	24
+保健福祉センター	0shjn0ucen	3c	1ea
+保健福祉センター	0t39f0t15k	3l	1eo
+保健福祉センター	0un3h0x88x	3w	al
+保健福祉センター	0vh2t0ydol	3c	gb
+保健福祉センター	0vln20xfac	31	ft
+保健福祉センター	0vt4r12ypo	31	1cl
+保健福祉センター	0wm9610iez	31	rq
+保健福祉センター	0xi9v1776k	3o	9b
+保健福祉センター	0xo7w16txb	3w	a6
+保健福祉センター	0xo9h15i4k	31	uq
+保健福祉センター	0ynzd12bu9	4c	19z
+保健福祉センター	0z3yv16blm	3c	vx
+保健福祉センター	11pv116mo7	5k	14e
+保健福祉センター	122l017uxf	31	15b
+保健福祉センター	15b5b1aw46	3w	oa
+保健福祉センター	16mnc16j4z	4c	163
+保健福祉センター	1h00e1bpo6	3w	8r
+保健福祉センター	1igsj1agjt	3w	7t
+多摩区 保健福祉センター	0xh7r15xfi	4c	108
+板橋区立おとしより保健福祉センター	0xsyg167ak	2n	uv
+潮来市 かすみ保健福祉センター	0y7cd17zrr	4c	180
+色麻町 保健福祉センター	13rgy18ov8	3w	hz
+見附市 保健福祉センター	11l0b14jxh	4c	tq
+豊能町 保健福祉センター	0vxto0x3kl	2h	fr
+山形村 保健福祉センター いちいの里	0ynzz12btr	3c	19z
+五條市 保健福祉センター カルム五條	0uqnv0xn6r	3w	g3
+那須烏山市 保健福祉センター・こども課	0zpef172ng	2h	w6
+新温泉町 保健福祉センターすこやかーに	0xbwk0v2as	3o	2z
+保健福祉センター どんぐり	13gfl194yn	3c	hq
+保健福祉センター ぬくもり	1h6hs1bb1m	3w	43
+保健福祉センターひまわり	1epjh1hu8y	3w	6s
+清川村役場 保健福祉センター ひまわり館	0x6kl15bet	4c	112
+下野市 保健福祉センター ゆうゆう館	0z4aq16ioq	4s	vo
+保健福祉センター入口	0vt0z12yns	31	1cl
+保健福祉センター入口	104ou16w9p	31	vs
+保健福祉センター前	0wy7015665	31	118
+保健福祉センター前	0x7ac15p4g	31	102
+保健福祉センター前	0z3yq16bn3	31	vx
+保健福祉センター東口	104m716wh4	31	vs
+保健福祉センター・湯遊館	0ruc90kw6f	4c	18x
+白井市 保健福祉センター 社会福祉課	0xufd16zho	4c	a1
+保健福祉センター 西高齢者福祉センター 保健所すこやかステーション	0vnqs0xgl4	3e	f3
+東通村役場 保健福祉センター野花菖蒲の里在宅介護支援センター	19lql19qe5	3o	1bu
+保健福祉センター野花菖蒲の里 東通村診療所	19lpj19qf2	2h	1bu
+保健福祉センター野花菖蒲の里 東通村診療所	19lry19q15	2h	1bu
+保健福祉の会あらぐさ保育園	0w3mn0xpz0	49	15
+保健福祉プラザ	0x39c15nia	2n	11a
+保健福祉会館	0verk0ttyu	2n	mv
+岡山県立大学(保健福祉学部)	0vhkf0tj83	4b	n8
+西南女学院大学(保健福祉学部)	0tr9g0n973	3t	128
+保健福祉学部棟	0vhks0tj8a	4b	n8
+県立広島大学 保健福祉学部附属診療センター	0uufv0rzfv	4h	ow
+岡山市役所 保健福祉局 保育園 鹿田保育園	0vec60ttr0	49	mv
+岡山市役所 保健福祉局 保育園 鹿田保育園	0vegt0tub9	49	mv
+北九州市役所 保健福祉局夜間・休日急患センター	0tqzy0nbcw	2h	128
+神戸市役所 保健福祉局市民福祉スポーツセンター	0vhpk0wkz6	2p	36
+保健福祉施設	0xggp11i6l	4s	li
+保健福祉施設あざさ苑	0v8hi0xsw0	3h	fx
+静岡市役所 保健福祉施設清水中央子育て支援センター一時保育室	0w6z313mnr	4c	1da
+静岡市役所 保健福祉施設 清水北部交流センター	0w8ko13l8x	4c	1da
+徳島県南部総合県民局 保健福祉環境部阿南庁舎	0tuha0vg1x	3d	qb
+尼崎市園田地区 保健・福祉申請受付窓口	0vmsh0x3c9	4c	2v
+保健福祉総合センター	0yfwg16avw	5k	ce
+保健福祉総合センター	0yvq1135f7	3w	1as
+保健福祉総合センター	11l8p1446r	4s	sz
+保健福祉総合センター	1f2u71gpqr	4c	7a
+保健福祉総合センター ウェルス幸手	0yfvr16avc	3c	ce
+幸手市 保健福祉総合センター「ウェルス幸手」	0yfvy16av1	2h	ce
+遠軽町役場 - 保健福祉総合センターげんき21・保健福祉課	1fke81ef9c	4c	8j
+保健福祉課	1d94u17yx9	4c	5k
+加美町 保健福祉課	13sz618p41	3w	h9
+猿払村役場猿払村保健福祉総合センター 保健福祉課	1iamy1ben5	4c	7e
+金武町役場 保健福祉課・こども支援課	0du4e0gzl8	4c	xf
+佐賀市大和支所 保健福祉課保険年金係	0sj570m10n	4c	1w
+東淀川区役所 保健福祉課健康づくり分室	0vl6q0x9a9	4c	em
+千代田区役所 保健福祉部	0xmxu16c6q	4c	u6
+結城市役所 保健福祉部 健康増進センター	0yy0f16lx2	4c	187
+気仙沼市 保健福祉部 健康増進課 すこやか	14j0g1a6pi	3w	ht
+室蘭市役所 - 保健福祉部 - 子育て支援課 - 児童発達支援・放課後等デイサービス	1btpz190c8	4c	5e
+桐生市 保健福祉部 新里町保健文化センター	0z706158kf	4c	16u
+松山市役所 保健福祉部 松山市総合福祉センター 老人福祉センター	0tofr0rcnb	4c	qs
+札幌市保健福祉局 保健福祉部 視覚障がい者情報センター	1df4419pn4	3o	6a
+大牟田市役所 保健福祉部 長寿社会推進課 地域支援 介護保険料	0rxem0me1f	4c	12k
+北海道庁 - 保健福祉部 - 高齢者支援局 - 高齢者保健福祉課 - 地域支援係	1dfnm19r50	4c	6a
+保健福祉館	0xtq417hm5	31	9p
+保健科学研究所	0z47914xik	2h	16g
+保健科学研究所中部支社	0wjkc106er	2h	rk
+保健科学研究所 仙台支社	135pq18vr3	3d	h4
+保健科学研究所札幌営業所	1dhn019s88	2h	6f
+保健科学研究所苫小牧営業所	1cifn1a7ml	2h	88
+保健科学研究所鳥取営業所	0x7kz0uio1	2h	1f8
+保健科学研究院A・B棟	1dggg19r1k	3t	6b
+保健科学研究院C棟	1dghh19r1o	3t	6b
+保健科学研究院D棟	1dghw19r14	4b	6b
+吉備国際大学(保健科学部)	0vpp10t707	3t	nf
+岐阜医療科学大学(保健科学部)	0x7b010byh	3t	mi
+愛媛県立医療技術大学(保健科学部)	0tjcu0rfia	3t	qu
+熊本保健科学大学(保健科学部)	0rjqq0mxfc	3t	yq
+筑波技術大学 保健科学部東西医学統合医療センター(東棟)	0yhyn172yg	2h	17b
+香川県環境保健研究センター 保健科学部門	0ur9o0u605	4c	1dt
+三重大学 保健管理センター	0vltv0zev6	2h	l
+保健 管理 センター	1byq81932o	4b	5e
+保健管理 センター	0uqk50u32k	3t	1dt
+保健管理センター	0sdss0m237	4b	1w
+保健管理センター	0vha70tu4r	3t	mv
+保健管理センター	0vhcp0xxa6	4b	gb
+保健管理センター	0w1ix0xt7p	4b	13
+保健管理センター	0x6yq0s0ac	3t	oj
+保健管理センター	0x9b70udlm	4b	1f8
+保健管理センター	0xc2f1641g	3t	10p
+保健管理センター	0xg9h166sy	3l	v7
+保健管理センター	0xk6m15w04	4b	vh
+保健管理センター	0xlqt13t3l	4b	l7
+保健管理センター	0xndk16b8x	2h	um
+保健管理センター	0xnwi15s11	4b	ui
+保健管理センター	0xotz16ahc	4b	ul
+保健管理センター	0ygfu0yqv1	3u	11r
+保健管理センター	0yinq1735h	2h	17b
+保健管理センター	0yint173pv	2h	17b
+保健管理センター	0z5gw17tem	4b	17y
+保健管理センター	0z8uo0zkem	2h	zr
+保健管理センター	0zgy016oi5	4b	vt
+保健管理センター	0zskm10ub9	4b	iv
+保健管理センター	12aqw14lw8	3u	td
+保健管理センター	134ut18osl	3t	h7
+保健管理センター	16a7i175i3	3t	164
+保健管理センター	184qy17vpp	2h	1br
+保健管理センター	1d11h1doav	3t	5n
+大学会館 保健管理センター	1f25a1f8ea	3t	4q
+大学会館・保健管理センター	0vkqe0xq0f	4b	gt
+岐阜大学 保健管理センター	0x55e0zvgu	3u	lx
+岡山大学事務局・保健管理センター	0vhas0tu6b	3u	mv
+東京医科歯科大学 保健管理センター	0xnl016d21	4n	ul
+東京海洋大学 保健管理センター	0xhvn16bo8	3t	v3
+神戸大学 保健管理センター	0vkae0wnke	3t	3b
+山梨学院大学 保健管理室	0xk3213v9i	3t	l7
+中央本町地域・保健総合支援課(旧中央本町保健センター)	0xsw616g31	4c	vj
+ひめじ保健薬局	0vtm60vglo	54	2r
+ウエモリ保健薬局	0v3ao0x3rs	54	e1
+サカイ保健薬局	0rowz0lcb2	54	18m
+チバ保健薬局	0vq570xdfl	54	fo
+ヤマキ保健薬局	11sz018xux	54	14a
+保健薬局	0v2ky0x91k	54	e5
+コトブキ保健薬局 布施店	0vftw0xdgu	54	f9
+コトブキ保健薬局本店	0vh8n0xe80	54	f9
+さくら保健薬局 枚方店	0vrhu0xk3v	54	fb
+さくら保健薬局 (高槻店)	0vun30xg39	54	fv
+保健行政室(釧路保健所)	1dasd1g9fd	4c	8k
+福島県 保健衛生協会 いわき地区センター	10jbz18rgw	3o	13y
+保健調剤薬局アシスト佐土原店	0rex20n3ee	54	ys
+保健農園ホテル フフ山梨 レストラン	0xrwz141u2	1v	l1
+プラウド保健鍼灸整骨院	0w8ay0y8f1	4f	xn
+保健館	0uhpg0tjkd	2h	1di
+保健館	0vnmv0wwdq	3t	3j
+保元クリニック	0xlyq162i7	2h	ur
+保元内科クリニック	0qu6t0mpl6	2h	y3
+保元堂薬局	0viog0x4oq	54	ev
+保元堂薬局町田店	0xboq15oad	54	v6
+保元寺	0xp7c16g9b	40	u7
+保元寺観音堂	0wr8g0ron4	40	ou
+保光園	0veai0x919	5i	eh
+保光神社	0upe10r735	40	pj
+いちえい保免	0tm120rbgc	3c	qs
+保免	0tm300rbfa	31	qs
+焼肉たちばな保免	0tm3k0rbh3	o	qs
+笑歩会 保免	0tmaj0rbnd	3c	qs
+藤村石油 保免SS	0tm0v0rbbi	2e	qs
+余土公民館 保免上分館	0tm7v0rbvk	3h	qs
+保免中緑地	0tm2n0rbpy	3g	qs
+保免中集会所	0tm310rbql	3h	qs
+保入沢	0xy1i15cvm	31	db
+裁判所長野地方裁判所 民事部受付・保全係	0zp2u12yuj	56	1at
+福島地方裁判所 相馬支部民事訴訟・保全・刑事係	1253w18tv6	56	156
+オオタカ保全地	0vx2z0x440	3g	fl
+保全屋	0xfbl15i2m	59	114
+保全棟	0uyz40x4ow	4b	e1
+緑のトラスト保全第10号地 浮野の里	0yl5b162dy	3g	bz
+緑のトラスト保全第11号地 黒浜沼	0y9ls166et	3g	d5
+緑のトラスト保全第13号地 無線山・KDDIの森	0y9lo161sx	3g	bw
+保全自動車	0xo2816aaz	59	um
+保全調整池	0wwk8109i2	46	rx
+保公園	0y1i316jbs	3g	c1
+沼の保公園	10c4m11n9j	3g	iy
+川島町役場八ツ保公民館	0ya7e15s2b	4c	cc
+保六坂公園	0vk3i11xd1	3g	1cv
+保具	0tqrr0rb4h	31	qs
+エネオス 保内	0swej0ql5e	2e	qj
+グループホームアクティブライフ保内	0swi10qkx6	2h	qj
+ショッピングセンター保内	0swd60qlat	5i	qj
+三島神社前(保内)	0swg80qkv2	31	qj
+保内IC	0sw4s0qlc4	2b	qj
+保内ガーデンカフェ	11tn614s44	1a	sv
+保内の杜	11syc14rib	3c	sv
+保内ボウル	0swfc0ql5u	44	qj
+保内中学校	0sw4w0qkjk	3a	qj
+山田電気 保内事業所	11ta014rn7	47	sv
+保内児童センターだんだん	0swbi0qkxm	3d	qj
+保内八幡神社社務所	0tv7f0s0wi	4e	qw
+保内公園	11sxc14rrp	3g	sv
+保内剣道スポーツ少年団	0suvq0qob1	4h	qj
+保内剣道スポーツ少年団	0sw5u0ql2u	4h	qj
+保内小学校	0zm3b10qdf	43	iv
+保内小学校	11sxi14r33	43	sv
+保内小学校	12tpq15p4p	43	tg
+保内幼稚園	0sx1w0qkgc	49	qj
+保内庁舎前	0swcw0qkrt	31	qj
+愛真塾 保内教室	0swgp0qkv5	3r	qj
+保内村道路元標	12u5915oj3	3m	tg
+保内熱帯植物園	11sx514rpz	3g	sv
+保内町在宅介護支援センター	0swl50qkuj	3c	qj
+保内簡易郵便局	11t1214r5t	5d	sv
+保内郵便局	0svr50qkd2	5d	qj
+保内郷厚生会保内郷メディカルクリニック	0zxzz17mkz	2h	17o
+保刈歯科医院	0y4if15rad	4n	cd
+保刈歯科醫院	0y4i715r9w	4n	cd
+保利	0vfsl0xcit	4b	f9
+保利クリニック	0stu20ldap	2h	1y
+保利山	0uzjq0jvvr	45	18n
+保利歯科医院	0trtb0ndio	4n	128
+保利沢山	0x64i134rt	45	l4
+保利神社	0vb4g0x9q0	40	ed
+保利薬品	12e8t14un4	2y	t7
+保加町公民館	0s8db0mb47	3h	130
+au Style 保原	126t21828c	3y	144
+コーポ保原	1360a18oev	37	h7
+ソフトバンク保原	12728181w4	3y	144
+ハイツ保原	0w35n0xn8v	37	1a
+ダイハツ保原カート	127sp182mz	59	144
+保原バスセンター	1272j181ud	30	144
+保原モータース	126x1181ox	59	144
+保原モータース 本社	126wy181o7	59	144
+保原中央クリニック	12723182e2	2h	144
+保原中央公民館	1272g1823u	3h	144
+保原商店 第一工場	13gsm19piz	3d	hx
+丸ほ保原商店第二工場	13gu819ter	5i	hx
+保原商店 第二工場	13hbt19ow5	3d	hx
+JAふくしま 保原営農センター	126al183c0	48	144
+保原屋	1285n17tyh	7	15b
+保原屋支店	14x2c1aix0	7	np
+保原屋本店	14wuk1aiz9	n	np
+保原屋洋品店	13i8y19o4n	55	hx
+セブンイレブン 保原市役所南店	126dw182k7	2k	144
+保原市民センター	1273l1824s	4c	144
+ダイユーエイト保原店宝くじ売場	126er1815a	2j	144
+保原柏屋	12725181x8	7	144
+ファミリーマート 保原泉町店	1273z181o7	2k	144
+保原町商工会	127181822y	4c	144
+保原総合公園	126wy18368	3g	144
+伊達市役所 保原総合支所保原歴史文化資料館	126z11836h	4b	144
+伊達市役所 保原総合支所保原総合公園管理事務所	126yl1838b	4b	144
+保原薬局	1271e182d4	54	144
+保原薬局 やぎた店	121my17tpx	54	15b
+保原薬局 本店	12731182cz	54	144
+保原薬局松川店	11u7l17wu0	54	15b
+保原薬局桑折店	129oa17z6o	54	14u
+保原薬局梁川店	12aer186ew	54	144
+保原薬局 渡利店	121ji17vux	54	15b
+保原薬師堂	12749182as	40	144
+メグミルク保原販売店ゴトー	12773181y2	3n	144
+保原運動公園	127me1833t	3g	144
+保原郵便局	127bd1820u	5d	144
+保原長谷寺	126xj181s9	40	144
+保原青果市場	1274i181q3	l	144
+保原食堂	12708181wo	8	144
+保原食堂/居酒屋ダイニングhobara	126qu17xsg	1j	144
+保原駅	126lf18241	31	144
+保原駅コミュニティーセンター	126ld1824p	3h	144
+福島県立保原高等学校	12789182c6	5m	144	保原高校
+福島県立保原高等学校	12789182c6	5m	144	保原高等学校
+保口岳	0qt8x0nbii	45	y3
+保古ノ湖	0x3jc11hr4	46	li
+保古の湖キャンプ場/根の上アウトドアパーク恵那	0x3d311hz4	25	li
+保古山	0x3i511h33	45	li
+保古東公園	0zhn40zmih	3g	zu
+北國銀行 保古町支店	0zhmj0zm3n	5g	zu
+保古野木保育園	126t114jw9	49	td
+保可里	11e5914eur	o	tr
+保台ダム展望台	0wh3b173la	51	ak
+保司	0x08w15v38	1k	10l
+保名倶楽部	0vd8g0x8s8	2s	ex
+保名貿易	0xjyy16bzd	4a	v3
+保名食堂	0vrku0xaa8	8	fo
+保呂公園	0wel010dac	3g	rc
+保呂神社	1d9ot1hc6l	40	4v
+保呂羽堂古墳	0yny315v1y	57	d3
+保呂羽山	13x201a2hp	45	hx
+保呂羽山	13zmx19vt2	45	ha
+保呂羽山	15iqi17j17	45	15z
+保呂羽山本宮波宇志別神社	15fay17fz0	40	162
+保呂羽山波宇志別神社	15ioo17j5j	40	15z
+保呂羽山神社	14evy19tvp	40	nh
+保呂羽神社	12qx1175ri	40	jt
+保呂羽神社	13ibk19dv8	40	hp
+保呂羽神社	1471d18vp4	40	hs
+保呂羽郵便局	14e4y19tch	5d	nh
+保呂輪神社	0z2us17jtb	40	185
+保呂酔	0vqnw0x3tc	1k	fd
+保命園	0w4gn10u79	1m	rr
+くすりの保命堂薬房	1df6619pzf	2y	6a
+保命水	0z5y5134fg	57	193
+保命酒屋	0uttd0soh8	5f	po
+保和尊	0x3xt163gj	w	10i
+保和苑	0z4tp17ucf	3g	17y
+保和苑・あじさい広場	0z4qf17u6m	2n	17y
+保和苑入口	0z4qt17u5k	31	17y
+保品児童遊園	0xs4w17613	3c	92
+保品近隣公園	0xrql174xo	3g	92
+保商店	0i3a70kg9t	5i	1fs
+保善会田上病院	0r9xn0l6x6	4v	190
+曹洞宗 保善寺	0xo3c166ac	40	u1
+保善寺(獅子寺)	0xo2u1669r	40	u1
+保善院	0wg7714wdk	40	1d1
+保善高校	0xny0168ag	3g	um
+保善高等学校	0xnxi168ai	5m	um	保善高校
+保善高校入間グラウンド	0xyvo15h4d	2s	bx
+保善高等学校	0xnxi168ai	5m	um
+保善高等学校入間グラウンド	0xyy315h4q	5m	bx
+全国保険医団体連合会(保団連)	0xmga167x7	3o	v2
+保国寺	0x0eu15bdw	31	zy
+保国寺 棟門	0trvr0s9dw	4e	qw
+CIAL保土ヶ谷	0x3un1609x	2o	10j
+ReHOPE 保土ヶ谷	0x60015y54	3c	10j
+TOMOS保土ヶ谷	0x3dt160he	2n	10j
+アシャワート 保土ヶ谷	0x4291609w	50	10j
+アニバーサルパレス 保土ヶ谷	0x3rz1602m	37	10j
+カサハラビル保土ヶ谷	0x3wh1607z	4b	10j
+カステル保土ヶ谷	0x40k160k9	37	10j
+カーブス 保土ヶ谷	0x3wg16085	2p	10j
+ガイアネクスト 保土ヶ谷	0x3w91609h	2j	10j
+キョウシンプラザ保土ヶ谷	0x3dq16069	37	10k
+クオス保土ヶ谷	0x3se160eb	37	10j
+グッドタイムナーシングホーム・保土ヶ谷	0x3pp15yp9	3c	10j
+グリーンコーポ保土ヶ谷	0x3mz16074	4b	10j
+コンフォート保土ヶ谷	0x40c160kf	37	10j
+サイクルプラザ保土ヶ谷	0x3ug16092	5k	10j
+サンデュース保土ヶ谷	0x3z91609j	37	10j
+サンライズマンション保土ヶ谷	0x3s915y4m	37	10j
+ザ・サンシャイン保土ヶ谷	0x3of15yoe	3c	10j
+スマイルクラフト保土ヶ谷	0x3rp15zl0	59	10j
+ソフトバンク保土ケ谷	0x3vc1609a	3y	10j
+ダスキン保土ヶ谷	0x4es15ykm	4a	10j
+ツクイ・サンシャイン保土ヶ谷	0x3oc15yof	3c	10j
+ネッツトヨタ保土ヶ谷	0x5nk15ymz	59	10j
+ハイネス保土ヶ谷	0x475160mi	57	10j
+ハーモニア保土ヶ谷	0x3u91605r	37	10j
+パシフィックパレス保土ヶ谷	0x3w516077	37	10j
+パル保土ヶ谷	0x3nb15yv1	37	10j
+ビレジ保土ケ谷	0x3ei1606f	37	10j
+ビーンズ保土ヶ谷	0x3wp160as	2o	10j
+リプラ保土ケ谷	0x3tw160dc	4b	10j
+神奈川県交通安全協会 保土ヶ谷	0x4x516039	4b	10j
+アーバン保土ヶ谷1	0x3vj1608r	2o	10j
+保土ヶ谷2丁目子どもの遊び場	0x3sp15zb3	3g	10j
+ヴィルヌーブ保土ヶ谷3	0x49n15x6q	3d	10j
+保土ヶ谷 IC	0x6le15zxn	2b	10t
+保土ヶ谷 IC	0x6le15zxn	2b	10t	保土ヶ谷JCT
+保土ヶ谷パーキングエリア	0x6lu15zyx	32	10t	保土ヶ谷PA
+保土ヶ谷PA (下り)	0x6np15zyj	32	10t
+松屋 保土ヶ谷PA 下り線店	0x6lv15zz3	1p	10t
+保土ヶ谷あだちクリニック	0x3y11607n	2h	10j
+保土ケ谷いいな眼科	0x5a015yxi	4x	10j
+保土ケ谷いいな眼科・和田耳鼻科専用駐車場	0x5at15yta	5k	10j
+保土ヶ谷 IC	0x6le15zxn	2b	10t	保土ヶ谷インターチェンジ
+ユナイト保土ヶ谷エル・エスコリアル	0x3vh15ze8	37	10j
+保土ケ谷オークヒルズ	0x3xq15z4j	57	10j
+保土ヶ谷オークヒルズ 1番館	0x3xo15z4j	37	10j
+保土ヶ谷オークヒルズ 2番館	0x3xe15z5o	37	10j
+保土ヶ谷オークヒルズ 3番館	0x3wg15z65	37	10j
+保土ヶ谷オークヒルズ 4番館	0x3vt15z61	37	10j
+保土ヶ谷カトリック教会	0x3yq15zs4	4e	10j
+保土ヶ谷カナンキリスト教会	0x74315x3f	40	10j
+セブンスデーアドベンチスト保土ケ谷キリスト教会	0x3ks15xlh	4e	10j
+保土ヶ谷クリニック	0x3wl1609v	3l	10j
+保土ヶ谷グリーンコープ	0x3xz15xue	37	10j
+保土ヶ谷こころのクリニック	0x4sv15zyx	2h	10j
+保土ヶ谷コーポラス	0x3nr15y1f	37	10j
+コスモ保土ヶ谷サニーヒルズ	0x3s615y69	37	10j
+ユナイト保土ヶ谷シャンティー	0x3vg15zef	37	10j
+保土ヶ谷 IC	0x6le15zxn	2b	10t	保土ヶ谷ジャンクション
+サーティフォー保土ヶ谷スタジアム	0x3f4163dq	2r	10i
+ナイスアーバン 保土ヶ谷ステーションプラザ	0x3vf16052	37	10j
+保土ケ谷スポーツセンター	0x4ha1600s	2n	10j
+保土ヶ谷スポーツセンター	0x51615yf0	2s	10j
+横浜市 保土ヶ谷スポーツセンター	0x4go15zzj	2s	10j
+Yakult 保土ヶ谷センター	0x3tg15yop	3d	10j
+保土ヶ谷せんべい店	0x3ga160mh	1g	10j
+第3保土ヶ谷パーキング	0x6m315zy8	5k	10t
+保土ヶ谷パーキングエリア	0x6lu15zyx	32	10t
+保土ヶ谷パーク・ホームズ ビサイドステージ	0x3us1606b	37	10j
+TS保土ヶ谷ビル	0x3ub16086	4b	10j
+保土ヶ谷ふみ歯科クリニック	0x41m160ae	4n	10j
+保土ヶ谷プール	0x36315yrq	34	10j
+保土ヶ谷メロン薬局	0x3kw160sv	54	10j
+保土ヶ谷ヨガスタジオ	0x3xk15zsd	2p	10j
+ガイアネクスト保土ヶ谷らくらく館	0x3w81607s	4b	10j
+保土ヶ谷リサイクルセンター	0x3os15wzz	47	10j
+保土ヶ谷一里塚跡	0x3o015zzh	57	10j
+保土ヶ谷三師会館	0x4b3160ln	2h	10j
+保土ヶ谷中央薬局	0x4wo16048	54	10j
+保土ヶ谷中学校前	0x5d415z12	31	10j
+保土ケ谷二丁目子供の遊び場	0x3sp15zay	3g	10j
+保土ヶ谷交通裁判所	0x5hv16068	56	10j
+クリエイトエス・ディー 保土ヶ谷仏向町店	0x4lp15yxh	2y	10j
+ローソン・スリーエフ 保土ヶ谷仏向町店	0x4wf15z6v	2k	10j
+保土ヶ谷八百屋	0x3u91604c	5i	10j
+保土ヶ谷公会堂	0x4pl1602e	3h	10j
+エクセル保土ヶ谷公園	0x49w15ypu	37	10j
+神奈川県立 保土ヶ谷公園	0x4kp15z6w	3g	10j
+保土ヶ谷公園 サッカー場	0x3na1636a	2r	10i
+保土ヶ谷公園 サッカー場	0x4ia15z68	2r	10j
+保土ヶ谷公園 テニスコート	0x4jk15z2t	2s	10j
+保土ヶ谷公園 プール	0x4bc15yyp	34	10j
+保土ヶ谷公園プール(25mプール)	0x4bh15z0j	34	10j
+保土ヶ谷公園 ラグビー場	0x4o715z82	2r	10j
+保土ヶ谷公園ラグビー場	0wfk6109hk	2r	ri
+保土ヶ谷公園体育館	0x4o715zc9	3g	10j
+保土ヶ谷公園(小)	0x4at15ywf	3g	10j
+保土ヶ谷公園 少年野球場	0x4kr15z5a	2s	10j
+保土ヶ谷公園 硬式野球場	0x4g415z0b	2r	10j
+保土ヶ谷公園 軟式野球場	0x4dm15yvy	2s	10j
+保土ヶ谷公園軟式野球場	0x4mp15z5p	2s	10j
+国土交通省 保土ヶ谷出張所	0x6ew15vki	4c	10m
+保土ヶ谷区今井町	0x49y15x88	3g	10j
+保土ケ谷区休日急患診療所	0x4pf160k6	2h	10j
+保土ヶ谷区体育協会	0x4gf15zz9	2s	10j
+保土ヶ谷区在宅医療相談室	0x4ok160jy	3c	10j
+保土ケ谷区地域子育て支援拠点 こっころ	0x4ut16023	3d	10j
+保土ケ谷区川辺公園	0x4rd16048	3g	10j
+保土ケ谷区役所	0x4vu16006	2n	10j
+保土ケ谷区役所今井地域ケアプラザ	0x4af15x8v	4c	10j
+保土ケ谷区役所初音が丘地区センター	0x42115yj2	3h	10j
+保土ケ谷区役所星川地域ケアプラザ	0x4us15zzn	3o	10j
+保土ケ谷区役所桜ケ丘コミュニティハウス	0x42p15zdy	3h	10j
+保土ケ谷区役所笹山小学校コミュニティハウス	0x7f515xm2	4c	10j
+保土ケ谷区役所西谷地区センター	0x68w15xwj	3h	10j
+横浜地方検察庁	0x3vz163lm	3w	10i	保土ケ谷区検察庁
+横浜地方検察庁 保土ヶ谷区検察庁	0x5hw1606g	4c	10j
+保土ヶ谷区 法泉	0x3ot15y4l	21	10j
+保土ヶ谷区瀬戸ヶ谷町	0x3hb15zpz	21	10k
+保土ヶ谷区福祉保健センター	0x4w016018	4c	10j
+保土ケ谷区総合庁舎本館駐車場	0x4wb1602h	5k	10j
+保土ヶ谷千成鮨	0wq3714qmt	3	119
+クリオ保土ヶ谷 参号館	0x3p115yvz	4b	10j
+スリーエフ保土ヶ谷和田町店	0x5bt15zgp	2k	10j
+平和交通 保土ヶ谷営業所	0x3eo16022	2v	10k
+横浜市交通局 保土ヶ谷営業所	0x4pk16081	5k	10j
+保土ヶ谷囲碁クラブ	0x3si1607a	3h	10j
+保土ヶ谷土木事務所	0x4co1609v	3w	10j
+保土ヶ谷地区センター	0x4o9160kv	3h	10j
+保土ヶ谷奉斎殿	0x4nl160rp	4a	10j
+東海道 保土ヶ谷宿	0x3o415zzv	57	10j
+保土ヶ谷宿本陣跡	0x3nz15zzr	3m	10j
+保土ヶ谷宿 高札場跡	0x3u11604j	57	10j
+スチール・ワン 保土ケ谷寮	0x72e15wry	4b	10m
+保土ヶ谷小柳歯科クリニック	0x3xr15yq8	4n	10j
+マンマチャオ保土ヶ谷岩間店	0x42s160cb	2i	10j
+ハックドラッグ保土ケ谷帷子町店 (調剤薬局)	0x4131609h	54	10j
+ガスト 保土ケ谷常盤台店	0x5o215zt5	1o	10j
+保土ケ谷幼稚園	0x44y15zf8	49	10j
+AJ 保土ヶ谷店	0x3uw160cr	50	10j
+Ash 保土ヶ谷店	0x3vu1607w	50	10j
+FUJI 保土ヶ谷店	0x3wh160a0	2u	10j
+IWASAKI 保土ヶ谷店	0x3sa16064	50	10j
+Nicole.保土ヶ谷店	0x3s61605v	50	10j
+ふらんすやま 保土ヶ谷店	0x3rw160cv	1b	10j
+ふらんすやま 保土ヶ谷店	0x3sf160cv	5i	10j
+カクヤス 保土ヶ谷店	0x40j160dz	5i	10j
+ガイア保土ケ谷店	0x3wn1609x	2j	10j
+ガスト 保土ケ谷店	0x6c115xrp	1o	10j
+ガトーマスダ保土ケ谷店	0x3v7160bc	1f	10j
+ココカラファイン 保土ヶ谷店	0x3y31607s	54	10j
+ゴルフ保土ヶ谷店	0x3il15wu4	2t	10j
+スタジオアリス保土ヶ谷店	0x5xy15ydm	3d	10j
+ドラッグストアいわい 保土ヶ谷店	0x3xs1608l	2y	10j
+ネオ21 保土ヶ谷店	0x3sn1603w	2i	10j
+ハングリータイガー保土ケ谷店	0x4kp15z01	7	10j
+フルハウス 保土ヶ谷店	0x3tz16081	4a	10j
+フーズガーデン保土ヶ谷店	0x3vo1609k	5i	10j
+ペットプラザ保土ヶ谷店	0x4yf15zxz	35	10j
+ホテルゴルフ保土ヶ谷店	0x3hz15xck	1v	10j
+ホンダ 保土ケ谷店	0x3qh15yxv	59	10j
+ポプラ保土ヶ谷店	0x3os15zu9	2k	10j
+大衆焼肉 保土ヶ谷店	0x3rv1609b	o	10j
+庄や 保土ヶ谷店	0x3ur1609v	7	10j
+日産神奈川販売 保土ヶ谷店	0x57a15zmy	59	10j
+横濱一品香 保土ヶ谷店	0x4z91604u	12	10j
+濱そば 保土ヶ谷店	0x3uk1609t	0	10j
+鈴木薬局 保土ヶ谷店	0x3wa16087	54	10j
+保土ケ谷接骨院	0x3sk1607h	4f	10j
+湘南信用金庫 保土ヶ谷支店	0x58015zd1	5g	10j
+カトリック保土ヶ谷教会	0x3z215zrw	40	10j
+保土ケ谷整備	0x3gy15ygn	59	10j
+保土ヶ谷整形外科・皮フ科	0x3wd16082	2h	10j
+創価学会 保土ケ谷文化会館	0x4ur15z5n	40	10j
+坂本祭典 保土ヶ谷斎場	0x3r81608u	4a	10j
+トランクハウス24 保土ケ谷新井町	0x71f15wst	4a	10m
+ローソン 保土ケ谷新井町店	0x78y15x4b	2k	10j
+ローソン 保土ヶ谷新桜ヶ丘店	0x44115xpj	2k	10j
+タイムズ 保土ヶ谷明神台	0x4nf15zh3	5k	10j
+コーナン保土ヶ谷星川店	0x4z515zvk	2n	10j
+ホームセンターコーナン保土ヶ谷星川店	0x4zc15zx2	36	10j
+文左亭 保土ヶ谷星川店	0x4yx15zv0	x	10j
+焼肉きんぐ 保土ヶ谷星川店	0x50516003	o	10j
+コーナン保土ヶ谷星川店チャンスセンター	0x4zb15zxn	2j	10j
+ハングリータイガー保土ヶ谷本店	0x2ri161am	q	10k
+カットマルシェ 保土ヶ谷東口店	0x3vb160cw	50	10j
+ローソン・スリーエフ 保土ヶ谷東口店	0x3tq160ax	2k	10j
+クリエイト 保土ヶ谷東川島店	0x6jz15yiw	54	10j
+加瀬倉庫 保土ヶ谷東川島町ヤード	0x5z415ya6	4a	10j
+タイムズ 保土ヶ谷桜ヶ丘	0x44s15zir	5k	10j
+タイムズ 保土ヶ谷権太坂	0x37l15xxx	5k	10j
+グラニー保土ケ谷・横浜	0x5gb15zon	3c	10j
+グランダ保土ヶ谷・横浜	0x5c015yqo	3c	10j
+メディカルホームグラニー保土ヶ谷・横浜	0x5gg15zoz	3c	10j
+保土ケ谷橋	0x3ka1601v	31	10j
+保土ヶ谷橋	0x3o81602c	4m	10j
+保土ヶ谷橋クリニック	0x3oq15zyi	2h	10j
+保土ヶ谷橋クリニック	0x3tn15z6n	3l	10j
+保土ヶ谷橋バス停	0x3sx16043	31	10j
+まいばすけっと 保土ヶ谷橋店	0x3nl1600h	2u	10j
+ハローストレージ 保土ヶ谷法泉1	0x3lr15xtq	4a	10j
+ハローストレージ 保土ヶ谷法泉2	0x3lm15xv3	4a	10j
+ハローストレージ 保土ヶ谷法泉パート4	0x3un15yfx	4a	10j
+保土ケ谷消防署	0x4hs1601t	4r	10j
+保土ケ谷消防署本陣消防出張所	0x3oj15zvd	4r	10j
+ハローストレージ 保土ヶ谷狩場	0x3rb15z1a	4a	10j
+ローソン 保土ケ谷狩場町店	0x3f015z3f	2n	10k
+サーティーフォー保土ヶ谷球場	0x8nw161lk	2r	10p
+サーティーフォー保土ヶ谷球場	0xpp316yzd	2r	a6
+保土ヶ谷球場	0x4fc15yyw	2r	10j
+銀のさら保土ヶ谷環状2号店	0x52k15xad	3	10m
+タイムパーキング 保土ヶ谷町	0x3ui15yul	5k	10j
+保土ケ谷町	0x3so15z8x	31	10j
+保土ケ谷町	0x3so15z8x	31	10j	保土ケ谷町2丁目
+保土ケ谷町2丁目	0x3rj15zhv	31	10j
+まいばすけっと保土ヶ谷町店	0x3oq15zu1	4a	10j
+保土ケ谷町自治会	0x3qb15zjr	3h	10j
+ストークマンション 保土ヶ谷石田	0x3sc16042	37	10j
+保土ヶ谷球場	0x4fc15yyw	2r	10j	保土ヶ谷・神奈川新聞スタジアム
+保土ヶ谷税務署	0x3sx1604v	4c	10j
+NPC 保土ヶ谷第2	0x3wk1605w	5k	10j
+ライオンズマンション保土ケ谷第6	0x40l160j2	37	10j
+保土ヶ谷第一クリニック(透析専門)	0x4p2160oa	2h	10j
+保土ヶ谷第一パーキング	0x3xh1609a	5k	10j
+横浜地方裁判所	0x3v2163ko	56	10i	保土ヶ谷簡易裁判所
+保土ケ谷警察署	0x4xw16039	58	10j	保土ケ谷署
+保土ヶ谷耳鼻咽喉科	0x3ve1607a	2h	10j
+保土ヶ谷葬儀社	0x64x15z85	4a	10t
+保土ヶ谷藤塚駐車場	0x40g15ylw	2n	10j
+ショウワパーク 保土ヶ谷西口	0x3ug1604p	5k	10j
+デイサービスコトコト保土ケ谷西口	0x3sg1606f	2h	10j
+保土ヶ谷西口商店街	0x3x71606u	2o	10j
+ハローストレージ 保土ヶ谷西谷	0x67l15y5g	4a	10j
+加瀬倉庫 保土ヶ谷西谷町ヤード	0x68o15y26	4a	10j
+ビーンズ保土ヶ谷 西館	0x3wb160b2	4b	10j
+保土ケ谷警察署	0x4xw16039	58	10j
+保土ヶ谷警察署	0x4t915zpg	58	10j
+保土ヶ谷警察署	0x51615yf0	58	10j
+ローソン保土ヶ谷警察署前店	0x4yu1605t	2k	10j
+保土ヶ谷警察署岡沢町交番	0x5uc16064	58	10j
+保土ヶ谷警察署西谷交番	0x6c315xqg	58	10j
+保土ヶ谷車庫前	0x4nw160b9	31	10j
+保土ケ谷車庫前 バス停	0x4rd1607j	31	10j
+保土ケ谷車庫前バス停	0x4ta15zpb	31	10j
+保土ヶ谷車輌整備	0x4qa160kz	59	10j
+保土ヶ谷郵便局	0x4yv1602h	5d	10j
+保土ケ谷野球場前	0x4f215z35	31	10j
+保土ヶ谷野球場前バス停	0x4f115z2r	31	10j
+保土ヶ谷鍼灸・整骨院	0x4lj160n7	4f	10j
+保土ケ谷電機	0xpth18nx4	3y	ac
+保土ヶ谷霊園	0x49916094	3s	10j
+保土ケ谷霊園斎場	0x48g160a3	4c	10j
+保土ヶ谷青果	0x4z616056	4a	10j
+保土ケ谷青色申告会	0x57p15z3q	3d	10j
+白洋舎 保土ヶ谷駅サービス店	0x3vk160bd	2i	10j
+ローソン・スリーエフ 保土ヶ谷駅ビル	0x3vu160a2	2k	10j
+横濱文明堂 保土ケ谷駅ビル店	0x3ui160bu	7	10j
+保土ヶ谷駅ビル歯科	0x3w31609f	4n	10j
+サンクレージュ保土ヶ谷駅前	0x3tz160bi	3n	10j
+フローレンスパレス 保土ヶ谷駅前	0x3vs16079	37	10j
+宝くじ 保土ヶ谷駅前チャンスセンター	0x3v9160az	2j	10j
+保土ケ谷駅前公園	0x3xb160c1	3g	10j
+保土ヶ谷駅前公園ー工藤推薦の公園	0x3x6160bx	3g	10j
+まねきねこ 保土ヶ谷駅前店	0x3wp1607w	3i	10j
+ガスト 保土ヶ谷駅前店	0x3xc1607w	7	10j
+マクドナルド 保土ヶ谷駅前店	0x3v91609k	1p	10j
+フローレンスパレス 保土ヶ谷駅前通り	0x3zg1609x	37	10j
+まいばすけっと 保土ヶ谷駅南店	0x3s31603g	2u	10j
+てもみん保土ヶ谷駅店	0x3vl160bd	4f	10j
+保土ヶ谷駅東口	0x3s3160ba	31	10j
+保土ケ谷駅東口バス停	0x3t8160bd	31	10j
+保土ヶ谷駅東口商店会	0x3tl160ah	2o	10j
+保土ヶ谷駅東口商店街	0x3xc1607e	5i	10j
+55station 保土ヶ谷駅東口店	0x3tq160at	3y	10j
+まいばすけっと 保土ヶ谷駅東口店	0x3ry160bd	2u	10j
+スリーエフ 保土ヶ谷駅東口店	0x3ta160aj	2k	10j
+ポニークリーニング 保土ヶ谷駅東口店	0x3t3160ab	2i	10j
+マツモトキヨシ 保土ヶ谷駅東口店	0x3tn160az	54	10j
+保土ヶ谷駅東口歩道橋	0x3t6160bq	4m	10j
+保土ヶ谷駅東口駐輪場	0x3wv160e6	2n	10j
+タイムズ 保土ヶ谷駅西口	0x3tj1603o	5k	10j
+ローソン 保土ヶ谷駅西口	0x3va1607g	2k	10j
+保土ヶ谷駅西口	0x3us1608u	31	10j
+保土ヶ谷駅西口タクシー乗り場	0x3qr15zyv	3b	10j
+保土ヶ谷駅西口タクシー乗り場	0x3v81607w	3b	10j
+Jr保土ヶ谷駅西口公園	0x42j160ei	3g	10j
+ファミリーマート 保土ヶ谷駅西口店	0x3tu16082	2k	10j
+保土ヶ谷駅西口第三駐輪場	0x42a1609e	2n	10j
+神奈川県立保土ヶ谷高等学校	0x5dr15xgk	5m	10m	保土ヶ谷高等学校
+保土内	0zjxh17yna	31	17u
+保土塚古墳	13qd3194po	57	hy
+保土梅	0x62h15wd6	5i	10m
+保土沢	0ws8v14ii8	3b	1co
+保土沢東口	0wsdb14iok	31	1co
+保土沢浅間神社	0wsca14ihj	40	1co
+保土田	0xknx16ke3	5i	uz
+保土田商店	0yb7b16nug	2j	17l
+保土谷化学	0u5n90p5sm	47	jb
+保土谷化学工業 総務課	0x6io1661s	2a	10z
+保土谷宿問屋場跡	0x3v21605o	57	10j
+保地原	0d80p0glqb	31	wo
+コーポ保坂	135m318rjl	37	h7
+フルーツガーデン保坂	0xn23146fw	48	l6
+レトア保坂	0xlt213tr9	4b	l7
+保坂	0x17n0y6gt	31	xy
+保坂	135m818rjf	2e	h7
+保坂アパート	1364p18txj	37	h4
+保坂クリニック	0xccf15mi4	2h	115
+保坂クリニック	13i0a17p00	2h	ka
+保坂こどもクリニック	0xpb516bxf	2h	ul
+保坂コーポ	135l518rj2	37	h7
+保坂の石道標	0x1eg0y63f	57	xy
+保坂ハイツ	134ys18tjr	37	h4
+保坂ビル	0wysc16pq2	4b	9s
+保坂ビル	0xn2m16d3r	4b	u6
+保坂ビル	0xq9816bwb	4b	u5
+保坂ビル	0xxkp16pwt	4b	9v
+保坂ビル	135ao18qn3	4b	h7
+保坂メディカルクリニック	0xjmw13pbb	2h	l8
+保坂メディカルクリニック	0xjv513oqi	3l	l8
+保坂一成/結接骨院	0yw9h16rf2	4f	186
+保坂丸	0w21616dn3	2s	ai
+保坂保温	0xu5i15bts	3d	vl
+保坂内科クリニック	0x72b14b0u	3l	kw
+保坂内科クリニック	1d93919zi7	2h	6g
+保坂内科消化器科医院	0xk3r13t1v	2h	l7
+保坂動物病院	0wety14evo	3k	1cu
+保坂商会	0xnhr15mf8	4a	vb
+保坂商店	0x6dy13l7l	5i	l2
+保坂商店	0xkik13rd0	1i	l7
+保坂園芸	0xjwa13irc	3d	kt
+保坂夙川診療所	0vle70wuoc	2h	3j
+ホルモン保坂 宮前店	0xa64168ef	t	10a
+保坂家具	0z3mz16sux	4a	vz
+保坂寝具店	0xuyf1608e	4a	cl
+保坂小児クリニック	0vpbr0xk0c	42	fb
+保坂屋根工事店	129g314k8m	4a	td
+保坂建設	0xtsm15es7	3d	vl
+保坂 憲作	1dedd19v4y	4f	6h
+保坂歯科医院	0xkgn13piy	4n	l8
+保坂歯科医院	0xlem13qnh	4n	l7
+保坂歯科医院	0xoai16245	4n	ur
+保坂歯科医院 since 1949	0t0hn0mg3c	4n	12x
+保坂特許事務所	0y15q163y0	3d	bl
+保坂猛建築都市設計事務所	0xnh3168tq	3d	um
+保坂獣医科病院	0y0tf16c7o	3k	cb
+保坂珠算学院	0xlvc15hky	3h	u3
+保坂産婦人科クリニック	0xi5115yn4	2h	v4
+保坂眼科	0xccd15ol7	4x	v6
+保坂眼科	0xexm13p8i	4x	kq
+保坂眼科医院	0xexl13p80	31	kq
+保坂神田ビル	0xmxn16dhf	3n	u6
+保坂米穀店	177nx16wr8	4a	167
+保坂紀夫竹の造形美術館	0y1hj13dq5	57	ks
+保坂組	10ibz1343c	3d	t4
+保坂美容院	0xn2g14288	55	l1
+保坂自動車	0xu4i16c7b	59	cb
+保坂自動車工業	0xcri16a0t	59	ue
+保坂自動車整備工場	0xrkr16f79	59	vj
+出光 保坂 萩野町SS	134wc18tkw	2e	h4
+保坂萩野町給油所	134wm18tkc	2e	h4
+保坂診療所	0vl190wvhl	2h	3j
+保坂車体	1696g171e7	4a	164
+保坂運輸	0wasn10abl	3d	rj
+保坂郵便局	0x19b0y69b	5d	xy
+保坂鍼灸治療院	10tgn1347q	4f	sw
+保坂鍼灸院	0xlnt165jm	4f	v2
+保坂青果店	0xr8q16e48	5i	ve
+保坂駐車場	0xqc116byk	5k	u5
+保城	0vua00vjqa	31	2r
+保城さくらんぼ保育園	0vugt0vjkg	49	2r
+保城住宅	0vufz0vjxv	31	2r
+保城保育園	0vue50vjrm	49	2r
+保城南口	0vu4a0vje1	31	2r
+保城第二保育園	0vuge0vjmg	49	2r
+保基谷岳	0zfxn136tn	45	193
+保場川集会所	0s1qv0qu4y	3w	qn
+保塚住区センター	0xu3q16h0m	3c	vj
+保塚児童館	0xu3t16h0d	3h	vj
+保塚公園	0xu4116gr8	3g	vj
+足立区立保塚公園	0xu3w16grq	3g	vj	保塚公園
+保塚町	0xu4916glq	31	vj
+保塚町バス停	0xu3n16glj	31	vj
+保塚診療所	0xu5c16gyy	2h	vj
+保塚調剤薬局	0xu4p16gza	54	vj
+保塩屋	0dlru0egk6	4a	wf
+保士ヶ谷消防団第四分団四班器具置場	0x6yn15x48	4b	10j
+保士沢	0ws8v14ihm	31	1co
+保士沢南	0ws1r14i5o	31	1co
+保多野交流センター	16fnf1755h	3h	164
+保夜万歩	0xp3f16jn3	1k	vf
+保夜萬歩	0xmqx16dha	7	u6
+保夜萬歩II	0xmxb16ddv	7	u6
+一ノ保天満宮旧跡	0w74r0xq23	57	10
+保子里1号墳	0vui30zcrp	3m	r
+保子里2号墳	0vuiv0zcq7	3m	r
+坂田家を保存する会	120a3156w9	38	sx
+南山手地区街並み保存センター	0ran90l5ib	3h	190

@@ -1,0 +1,2597 @@
+平和学園小学校	0wul415ndy	43	11b
+平和学園幼稚園	0wuh815nfh	49	11b
+平和学園幼稚園	0wulg15neu	49	11b
+アレセイア湘南中学校	0wugl15ng3	3a	11b	平和学園高等学校
+平和宮	100sm16912	3e	vw
+平和家政婦紹介所	0v3o20xq6z	3c	g7
+平和寮	0vcox0x970	3c	ex
+平和寺	0sy610ml4a	40	12m
+平和寺	0uuz90wt9t	40	fg
+平和寿司	0rey80l505	3	190
+平和寿司	0wa0r0zqwu	3	k
+平和小前	0xne9184mk	31	95
+平和小学校	0wgv6108ed	43	r5
+平和小学校	1deuu19jpo	43	6i
+平和小路ぴ	0xg9r16ax1	1k	u8
+平和小路酒場jj	0xg9s16awg	1j	u8
+平和屋	0xnkx16er7	4a	u7
+平和山ばと公園	1df4919job	3g	6i
+平和山公園	1fgk31e0or	3g	8j
+平和山明王寺	1depq19jln	40	6i
+Big Fun 平和島	0xcss169bj	4i	ue
+さくらさくみらい 平和島	0xe0s16amp	49	ue
+さわやかサポート平和島	0xe7z16aty	4c	ue
+ガリシア平和島	0xdvs16arj	2n	ue
+ジーベック平和島	0xdos16anj	2n	ue
+ビッグファン平和島	0xehr16b6v	2o	ue
+ボートレース平和島	0xelr16b3s	2s	ue
+レイトギャップ平和島	0xegx16b6e	2j	ue
+レジャーランド平和島	0xeew16b6p	31	ue
+ロジテムインターナショナル平和島	0xdwz16boe	4b	ue
+中華居酒屋福将 平和島	0xe1f16ar7	1j	ue
+天然温泉 平和島	0xek816b58	4s	ue
+平和島 IC	0xdvs16bqj	2b	ue
+平和島Ic(首都高速1号羽田線)	0xe8u16bk2	4c	ue
+ジーベック平和島II	0xdrl16an0	2n	ue
+シネマサンシャイン平和島/imm 3D sound シアター	0xegt16b6o	4i	ue
+安安 平和島 Korean Bbq	0xdzf16amr	o	ue
+平和島PA (上り)	0xen316bbm	32	ue	平和島PA
+平和島PA (下り)	0xehm16bfv	32	ue	平和島PA
+平和島パーキングエリア	0xemy16bbp	32	ue	平和島PA
+平和島PA (上り)	0xen316bbm	32	ue
+平和島PA (下り)	0xehm16bfv	32	ue
+平和島エイト	0xdzp16ate	2j	ue
+平和島サニー保育園	0xe2f16agq	49	ue
+平和島スターボウル	0xeip16b74	2s	ue
+平和島デイサービスセンター	0xe3716aly	4c	ue
+平和島デンタルクリニック	0xduj16au2	4n	ue
+平和島デンタルクリニック	0xe3g16akx	4n	ue
+平和島ドリームステーション	0xe0w16aqc	2j	ue
+エビス 平和島はなれ店	0xe0o16atk	1j	ue
+平和島パーキングエリア	0xeb116bnr	32	ue
+平和島パーキングエリア	0xemy16bbp	32	ue
+ボートレース 平和島 ピースター	0xela16b37	2s	ue
+平和島モーターボート駐車場	0xelx16b9p	5k	ue
+平和島 やきとり本舗	0xe5v16at6	p	ue
+平和島ユースセンター	0xefr16bdu	3w	ue
+平和島レディースクリニック	0xe1p16ajb	2h	ue
+平和島五丁目	0xe0216bf3	31	ue
+平和島五丁目	0xegh16bdj	3b	ue
+平和島休憩所	0xely16bco	4b	ue
+平和島入口	0xec916awe	31	ue
+平和島入口バス停	0xeiu16av0	31	ue
+平和島入口児童遊園	0xeeq16aye	3g	ue
+平和島公園	0xebm16bcb	3g	ue
+平和島公園	0xkmb16gse	3g	v0
+平和島公園プール	0xe9n16bbd	2s	ue
+平和島公園 屋外子供用プール	0xe9c16bar	34	ue
+平和島公園野球場	0xee416bed	25	ue
+平和島公園駐車場	0xe8y16b9r	5k	ue
+ボートレース平和島劇場	0xel616b5j	2j	ue
+まいばすけっと 平和島北店	0xe5616apd	2u	ue
+平和島医院	0xe2716aof	3l	ue
+平和島名物屋	0xdq3169st	1o	ue
+平和島名物屋	0xe6t16a9f	1o	ue
+大東運輸 平和島(営)	0xdu016boc	4b	ue
+ダイワコーポレーション 平和島営業所	0xej116btk	59	ue
+平和島地域安全センター	0xebp16bsy	58	ue
+芝信用金庫 平和島支店	0xe8k16aim	5g	ue
+平和島東京流通センター	0xe9416bsy	2a	ue
+タリーズコーヒー 平和島東京流通センター店	0xe9m16bsx	2c	ue
+ボートレース平和島正門前駐車場	0xeeg16b7o	5k	ue
+平和島歩道橋	0xef716b61	4m	ue
+ビッグファン平和島	0xehr16b6v	2o	ue	平和島温泉
+平和島無線	0xehf16atw	2a	ue
+日立物流 平和島物流センター	0xdyb16blv	4b	ue
+ミスタータイヤマン平和島田店	0vsv912x1t	59	1cl
+平和島競艇インフォメーション	0xek716b4x	2a	ue
+平和島第1歩道橋	0xeir16bex	4m	ue
+平和島第2歩道橋	0xeb416bik	4m	ue
+平和島第3歩道橋	0xe7b16bly	4m	ue
+平和島第4歩道橋	0xe0r16bo6	4m	ue
+タイムズ 平和島第二	0xe0316bjs	5k	ue
+平和島第二歩道橋	0xebn16bia	4m	ue
+日立物流 平和島第二物流センター	0xdww16bgt	4b	ue
+平和島運河	0xdhq16bmi	46	ue
+平和島陸橋	0xehi16bfk	4m	ue
+平和島駅	0xdxr16arv	31	ue
+平和島駅 タクシー乗り場	0xe0f16are	3b	ue
+ローソン 平和島駅前	0xe2d16aow	2k	ue
+平和島駅前整骨院	0xe2n16aob	4f	ue
+まいばすけっと 平和島駅北店	0xe4v16apm	5i	ue
+平和島駅駐輪場 エコステーション21	0xe1j16aqc	5l	ue
+Bigfun平和島 駐輪場	0xemf16b8f	5l	ue
+平和工材	0xs7016end	4a	vj
+平和工業所	0vk6m0x0be	3d	2v
+平和工業 東京営業所	0xq5g16bmp	3d	vi
+平和市民公園	0sdv20oxt7	3g	dk
+平和市民公園わんぱく広場	0sdet0oxp3	3g	dk
+平和市民公園(北)	0sdrv0oxtr	2n	dk
+平和市民公園和風庭園	0sdnx0oxsj	3g	dk
+平和市民公園国際交流広場	0sdkv0oxol	3g	dk
+平和市民公園能楽堂	0sdmb0oxrt	3i	dk
+平和平	0wp6a105ym	12	r2
+平和幼稚園	0pizt0ogwl	49	i7
+平和幼稚園	0vc4r0xht8	49	dy
+平和幼稚園	0vcbk0xa0j	49	ek
+平和幼稚園	0vha0121hz	49	1cv
+平和幼稚園	0x21n15s4g	49	10o
+平和幼稚園	1dexc19jqz	49	6i
+平和店舗デザイン	0xtxy16o9i	3d	9v
+平和建行	0xpqo16bcx	3d	ul
+平和建設	0z24p17y6f	2y	17y
+CUTHOUSE平和愛宕店	0raeq0l77t	50	190
+平和慰霊塔	0wv6o15gwn	57	10e
+平和慰霊塔	0x10g15dyz	3m	zy
+平和懐堂	15blt199vl	51	nn
+平和技研	0tqs70n3pp	47	127
+平和技研 八王子営業所	0xkay15dx5	4a	u3
+平和技研 東北営業所	12ud118qrt	3d	hb
+こども平和搭	0xkd416byc	57	v3
+稲沢市役所 平和支所	0wm0n0zvt8	4c	sf
+平和教会	0x1ua0zhnh	4e	m4
+平和教会	0x32f15i3h	40	100
+平和教 松本教会	0yszp12gu6	40	1ab
+くすぬち平和文化館	0dknl0gqmg	51	x3
+平和新町公民館	16b94173gm	3h	164
+ビジネス平和旅館	0wvrt15r8f	1s	11d
+平和旅館	0aav00bbgm	3b	wy
+平和旅館	0tn4v0und2	3z	qa
+平和旭川本店	1f0jt1bz1l	n	65
+プレイランド平和春日井店	0wqzw10hrf	2j	s0
+メガネの平和 晃オガタ通店	0v9oe0xhj3	4y	fc
+メガネの平和晃大正店	0v9h70xh84	4y	fc
+平和書店	0vgxn0xc5y	4k	ef
+平和書店	0vqm90xnkm	4k	fb
+平和書店	0vrod0xsrj	4k	z
+平和書店	0vsxt0xcab	4k	fo
+平和書店	0vxvi0xvde	4k	1j
+平和書店	0w3mw0ynnj	4k	xq
+平和書店	0w88y0y95h	4k	xn
+平和書店	0wfg40yhzk	4k	xv
+平和書店	0wqf20yus8	4k	xj
+平和書店・ANYTIME FITNESS専用駐車場	0w25v0xsnq	5k	13
+平和書店 TSUTAYA	0w4f70y54k	4k	xh
+平和書店 TSUTAYA 丸今出川店	0w7ny0xrz6	4a	10
+平和書店 あどがわ店	0wuqz0ycrs	4k	xy
+平和書店 アルプラザアミ店	0ykyz0yrhg	4k	11l
+平和書店 アル・プラザ木津店	0vl8h0xuhd	4k	1m
+平和書店 アル・プラザ武生店	0y3710ynpb	4k	11u
+平和書店 アルプラザ瀬田店	0w4ep0y54c	4k	xh
+平和書店アル・プラザ茨木店	0vsxa0xcab	4k	fo
+平和書店 アル・プラザ鯖江店	0y8610yp68	4k	11x
+平和書店 ビバシティ彦根店	0wo9s0ytue	4k	xj
+平和書店 らぽーる東舞鶴店	0x5fm0wzxc	4k	1r
+平和書店 今津店	0x0nh0ydiw	4k	xy
+平和書店栗東店	0w78x0yaf5	4k	xn
+平和書店石部店	0w68i0yf75	4k	xo
+平和木工	0vg140x7b1	4a	et
+平和木工葬儀部	0v57x0pd2o	3d	ol
+平和本屋	0wqet0yus7	4k	xj
+平和本社ビル	0xo3d16dzu	3n	u7
+平和来(朝倉文夫)	0xjft16bdx	2g	v3
+平和東公園	0t2s20mal4	3g	137
+平和板金塗装	0hzwa0kfiy	59	1fs
+ちゃいな平和楼	0t4jg0madj	12	136
+平和楼	0red60l5cc	12	190
+平和楼	0vija0x7u6	12	ee
+平和楼	0x1zu16259	12	10s
+平和楼チャイナガーデン大濠	0t4ma0m8kj	12	136
+平和楼天神本店	0t4ll0mab6	12	136
+平和楽器	0sdm00ous0	4k	dk
+平和樓	0rbfm0l67z	12	190
+平和樓	0vjof0x0px	5j	2v
+平和樓	13idd19oc5	5j	hx
+平和橋	0tqzz0nbhc	4m	128
+平和橋	0uh4g0xg60	4m	be
+平和橋	0uv9u0s9jp	4m	p6
+平和橋	0uy020xd67	4m	fe
+平和橋	0v0oh0qnjq	4m	pb
+平和橋	0vcvr0xam2	4m	ek
+平和橋	0vfd10tuac	4m	mv
+平和橋	0vfm50rk1q	31	ox
+平和橋	0vv810zdhe	4m	r
+平和橋	0wdmi106v0	4m	rg
+平和橋	0wjnb10ihg	31	sr
+平和橋	0wzp615452	31	118
+平和橋	0x56915zfy	4m	10j
+平和橋	0x78a15jzs	4m	10f
+平和橋	0xp3515gog	4m	v9
+平和橋	0xpk416jir	4m	vf
+平和橋	0xsip15vog	4m	us
+平和橋	0xsl0169zr	4m	u5
+平和橋	0y7i714pjf	4m	d1
+平和橋	0yfly16vod	4m	17s
+平和橋	0yfph16kay	4m	17l
+平和橋	0yn6k17h41	4m	182
+平和橋	0yprk15c94	4m	cu
+平和橋	0ys7j15j0c	4m	cw
+平和橋	0yxgi14kx4	4m	16o
+平和橋	0zee512tf7	4m	19d
+平和橋	1bkm61cv9n	4m	76
+東急ドエルアルス平和橋	0xpfv16jmd	57	vf
+平和橋チャンスセンター	0tr020nbik	2j	128
+平和橋バス停	0xpp816jdx	31	vf
+葛飾警察署 平和橋交番	0xpm016jhb	58	vf
+平和橋 (広島市)	0uu8d0qr3b	4m	p9
+平和橋自動車学校	0xpti16jd7	3r	vf
+平和橋自動車教習所	0xpsj16jfg	3r	vf
+平和橋通り	0xq3f16j0s	2y	vf
+平和歩道橋跡地	0tr4n0nbkp	57	128
+平和歯科	0toi40rcp4	4n	qs
+平和歯科	0wl460zv1l	4n	sf
+平和歯科	0x43o15pwy	4n	102
+平和 歯科 クリニック	1dfa619kdz	4n	6i
+平和歯科クリニック	1dftv19lwq	4n	6i
+徳和会 平和歯科クリニック	1dfan19ke9	4n	6i
+徳和会 平和歯科クリニック	1dfdx19kt5	4n	6i
+平和歯科医院	0vuxv10nn7	4n	sj
+平和歯科医院	0whdx104uc	4n	r7
+平和歯科医院	0xj8e0ye2o	4n	11o
+平和歯科診療所	0t3ny0t8yx	4n	1dz
+平和殖産	10k3d14ghw	3d	t3
+平和殿	0wtog126h1	40	1au
+平和殿	0xanp129uv	40	1b0
+六甲バター	0viwl0wls0	5i	3b	平和油脂工業
+平和浄苑	0xyts15q7z	31	cd
+平和浴泉	0xm121658x	50	u1
+平和渓流公園	1df6419jaz	3g	6i
+平和温泉	0pjaa0mevm	50	1fa
+平和温泉	0ve1c0xc9n	4s	er
+平和温泉	0vpap0xi09	4s	fb
+平和温泉	0vqoo0x3pg	4s	fd
+平和温泉センター	0pjah0mevc	4s	1fa
+平和湖	1deqj19hur	46	6i
+平和湯	0uvhj0qp2k	1o	p7
+平和湯	0vd6l0xai8	4s	ek
+平和湯	0vlid0x2qr	4s	2v
+平和湯	0witt106bs	1v	r7
+平和湯	0x0ie104ec	4s	lm
+平和湯	0x0io104eo	1o	lm
+平和湯	0x9lx1680r	1o	10a
+平和湯	0xodc163bo	4s	ur
+平和湯	0xpfn163id	4s	u1
+平和湯	0xq5b168xm	50	vi
+平和湯	0xsug16akf	4s	u5
+平和湯	0y0te163uo	50	bl
+平和湯ランド	0xuii16slx	4s	9v
+平和焼肉	0xioa0vc7f	o	3o
+平和物産	111n417wkg	4b	15i
+平和物産	1dex819trd	5i	6h
+平和物産 第2工場	111aa180g4	4b	14o
+平和理容院	0rb580l6kw	50	190
+平和理容院	0tvdi0pnlx	50	ja
+平和理美容所	0otm50mlfw	50	1gd
+平和産業	0vixz0x83s	55	ee
+平和産業	125mw18u99	3d	156
+平和産業 埼玉営業所	0xwah16jea	3d	by
+平和産業 板倉工場	10lbw137pe	3d	sw
+アルファステイツ平和町	0vfev0tucn	4b	mv
+シャトー平和町	0vfj30tudz	4b	mv
+メンタルクリニック平和町	0yznp155ar	2h	16f
+大願寺(平和町)	0v3qr0xz28	40	gp
+平和町	0sh3u0lrkq	31	20
+平和町	0vycp1088p	31	r3
+平和町	0w4dj13d4s	31	1db
+平和町	0wl2b0zvd2	4c	sf
+平和町	0wuib15mys	31	11b
+平和町	0zkcl18a0f	31	17v
+平和町	15dw81836g	31	15z
+平和町	16bbk174sv	31	164
+西川緑道公園(平和町)	0vfef0tuag	2n	mv
+平和町Mario	0vfjm0tue3	w	mv
+平和町 いけだ歯科医院	0rbk50l6cf	4n	190
+平和町ソーラー前	0sh0y0lrnb	31	20
+平和町 とき	0vfhc0tuaq	7	mv
+平和町 バス停	0zgbv0zpjx	31	zu
+平和町パーキング	0vffb0tud7	5k	mv
+平和町ふれあい公園	0z5ef14ux4	3g	16g
+平和町マンション	0wui615n2c	37	11b
+平和町交番	0wuiy15n5g	58	11b
+平和町体育館	0wm2v0zvug	2s	sf
+平和町児童公園	18kz117tdt	3g	1be
+平和町入口	0sgz60lrjw	31	20
+平和町公園	0zgbo0zpwj	3g	zu
+平和町商店街	0rdsp0l58b	2o	190
+豊田合成 平和町工場	0wlzo0zw5p	3v	sf
+平和町市立病院前	0zgbu0zpqv	4v	zu
+ディードットステーション 平和町教室	0rdpr0l53y	41	190
+平和町東	12h7o14wz4	31	ta
+平和町東公園	0wunk15nav	3g	11b
+平和町歩道橋	0zkdd189x6	4m	17v
+平和町第1児童公園	0zg5h0zpnr	3g	zu
+パークンパーク平和町第2	0vffu0tubp	5k	mv
+平和町第一児童公園	0zgbl0zpfz	3g	zu
+平和町第一公園	0wuj015n4r	3g	11b
+平和町菜の花薬局	0zgc60zplc	54	zu
+平和町薬局	0zgcy0zpro	54	zu
+平和町角	15dxu182yt	31	15z
+平和町農村環境改善センター	0wlx90zvoc	3h	sf
+平和町酒場	0zgai0zprx	1j	zu
+平和町集会場	0zgf10zpy1	3h	zu
+平和病院	0dmoy0gugk	2h	wb
+平和病院	0x8i8165ei	4v	10z
+平和病院	1df2l19j6q	4v	6i
+平和病院前	17yca1a5v1	31	1bh
+平和発條	0vkgs0x4jy	47	ep
+平和発條	0vzpx0yp11	47	xq
+平和 相互 ビル	0vidr0x8wo	4b	ee
+平和相互ビル	0vgf10x7hv	3n	et
+平和眼科	0xq3d168yn	4x	vi
+平和 石巻事業所	13i4n19ngu	3d	hx
+平和石油	0or6s0ocud	4a	id
+平和石油	1aps218g5r	2e	4h
+平和石油 Lapit豊田店	0wa3e10qqo	2e	sq
+平和石油 ラピット豊川	0vt26114u0	2e	sm
+平和祈念の像	0vfkv0x818	3e	eb
+平和祈念の碑	12u5h15oiu	3m	tg
+平和祈念之碑	0zfyf179gi	3m	w2
+平和祈念事業特別募金	0xmqh167i1	3w	um
+平和祈念像	0r3c70lxey	3e	18k
+平和祈念像	0rdvi0l53w	3m	190
+平和祈念像	0uulb0qou5	3m	p7
+平和祈念像	135i218qid	3e	h7
+平和祈念像 おはなし	0xoiz15lhb	57	vb
+平和の火 平和祈念公園	0d2ex0gjwy	3g	xa
+平和祈念公園	0d2c00gjxa	3g	xa
+平和祈念公園	0d3gb0gkzj	3g	wk
+平和祈念公園 こどもひろば	0d2lq0gjx7	3g	xa
+平和祈念公園入口	0d2en0gjsb	31	xa
+平和祈念公園 子ども広場	0d91b0gf7o	3g	xe
+平和祈念公園 子ども広場	0d9zf0ggbw	3g	xe
+平和祈念公園子供の広場	0d2hk0gjtq	3g	xa
+大船観音寺 平和祈念塔	0wwnm15utr	57	11f
+平和祈念塔	0wwdw104qv	57	s6
+平和祈念展示資料館	0xmqu167hf	51	um
+平和祈念・死没者追悼空間	0uuko0qox1	57	p7
+平和祈念碑	0uumd0qozx	57	p7
+平和祈念碑	0x2s415pa8	3m	102
+平和祈念碑	0x37g162d5	57	10i
+平和祈念碑	0x7pe0s8e1	3m	oj
+平和祈念碑	0yrbx13jkf	3m	199
+ひめゆり平和祈念資料館	0d2eq0ghe2	51	xa
+平和祈念資料館	0d2eo0gk3l	51	xa
+平和祈念資料館	0vpg50x8n5	51	e0
+かながわ平和祈念館	0x13l15zsx	3h	10q
+ウトロ平和祈念館	0vw760xt50	51	1j
+平和祈念館	0wpq40zof0	4b	m5
+平和祈念館	0xj4r166lc	3w	tz
+平和祈念館	1c9h317o27	51	8m
+平和神社	0zf1812woo	40	19d
+平和神社	0zghl0zpyy	40	zu
+平和第1ビル	0xm3f16b23	4b	u6
+スペース 平和第2	0wgxe108de	5k	r5
+平和 第一 会館	1df8t19k0u	3h	6i
+スペース24 平和第二	0wgxj108dg	5k	r5
+平和第二会館	1df3e19jpx	3h	6i
+平和簡易郵便局	0xnb9184ma	5d	95
+平和簡易郵便局	1df6z19jrs	5d	6i
+平和紙業 ペーパーボイスギャラリー大阪	0vggh0x8eq	2g	eb
+平和紙業 ペーパーボイスヴェラム	0witc1074f	3d	r7
+平和紙業 仙台支店	134ry18udp	3d	h6
+平和美容室	0vauo0tgi8	50	mo
+平和聖地霊園	0ylci177b0	3s	17k
+平和自動車	0vd4k0xw67	59	g6
+平和自動車	0wcoh0zst4	59	k
+平和自動車	0xudx1634h	59	uv
+平和自動車	0y0ww1636d	2v	bf
+平和自動車塗装	168fu17297	59	164
+平和自動車工業所	0v3940x0uf	59	fi
+平和自動車工業所	0vq7j0vmu4	59	2r
+平和自然園	1df3c19hql	1o	6i
+平和興業	0vbzh0x7ef	3d	ec
+平和興業	0viho11zx9	3n	1cv
+平和興産	0tr2g0ncaz	3d	128
+平和興産	0vf260tuve	4a	mv
+頓田の森 平和花園	0sqt30mvis	3g	12y
+平和苑	0uwgu0zas0	o	8
+平和苑	0x4ma160r8	o	10j
+平和苑	0xguc167yc	14	u8
+平和苑	0xoux164zb	o	u1
+平和苑	0xr55168cn	o	uv
+平和苑	0xslx16l6y	o	vf
+平和苑	0yf0o15a4v	o	c8
+平和苑	1e1fp1bzi9	o	5f
+焼肉 平和苑	0yfns15hwk	o	cv
+平和苑美濃屋ビル	0w3e713eg7	4b	1db
+平和荘	0krnc0kfbw	1s	1fh
+平和荘	0ttuc0vi3g	3z	qb
+平和荘	0ugfc150tn	1s	v8
+平和荘	0ursb0qgtn	37	pi
+平和荘	0vlmh11833	1s	sp
+平和荘	0w1mp0xnsq	37	1f
+平和荘	0xbnu16c0n	37	ue
+平和荘	0xbwa16bfs	4b	ue
+平和荘	0xnu4160p2	37	ur
+平和荘	0zb9q12vz8	37	19d
+平和荘	137ek18pgo	37	h7
+平和荘	179z41am9h	37	ni
+麻雀 平和荘	0vgiq0wih6	2s	37
+平和荘コーポ松美	133ni18paf	37	h3
+平和蒲鉾店	0t5ml0mcak	5i	138
+アガぺ平和薬局	0t2ro0m9ub	54	136
+平和薬局	0uqwm0u4e4	54	1dt
+平和薬局	0ur940u43s	54	1dt
+平和薬局	0ve1v0x8ag	54	eu
+平和薬局	0vhy80x5uo	54	es
+平和薬局	0xxg315k49	54	bx
+平和薬局	16912173m8	54	164
+平和薬局センター店	0q66u0maxc	54	yl
+平和薬局古賀町店	0q69h0ma6d	54	yl
+平和薬局本店	0xesb16avp	54	u8
+平和薬房	0uqwg0u4em	54	1dt
+平和製作所	0vsjs0xd2r	47	fo
+平和製粉	0vqbb0zhmp	1o	l
+平和製粉	0vqce0zhmn	47	l
+平和製菓	0w0wz0xr1p	1g	13
+平和西公園	0t2fa0m9wo	3g	136
+平和観光	0vhy80xao8	3d	ew
+平和観光	0y04m160of	2v	bk
+奈良OGMゴルフクラブ	0ve260y71y	2l	gb	平和観光J&Pゴルフクラブ
+平和観光タクシー	0rudt0rpys	2v	1e0
+平和観光タクシー	0zm9b12yv6	2v	1at
+平和観光高蔵寺社宅	0wrc110hdf	37	s0
+Heiwakannon 平和観音	0zvhw13hnm	3m	19y
+平和観音	0xn9p13tan	3m	l7
+平和観音	0xnf413jm0	2g	le
+平和観音	0xo5x13jju	3e	le
+平和観音	0xpi813hro	2g	le
+平和観音	0xt3i15sb2	57	uu
+平和観音	0xube15x8y	40	ci
+平和観音	0zkjl16hbw	40	vt
+平和観音	106b911sc6	40	it
+平和観音	13n39194lq	40	hf
+平和観音	17a0y17jjw	3m	15t
+平和観音事務局	0zvig13hma	40	19y
+平和観音像	0wch30zsi5	3m	k
+平和観音像	15f2d183ez	3m	15z
+平和観音参集殿	13n2w194nl	40	hf
+平和観音寺	0v3260w3p9	40	33
+平和観音展望台	0zkjr16hco	57	vt
+平和観音広場	12p0z18hhf	57	hr
+平和記念の像	0rx060mcmf	3m	12k
+平和記念像	0vhxk0xaoc	57	ew
+平和記念像	0xrn016avx	3m	u5
+平和記念公園	0uue90qosm	31	p7
+平和記念公園	0uv1b0qqxo	3g	pd
+平和記念公園	10thh1347b	3g	sw
+平和記念公園レストハウス	0uumw0qowg	3d	p7
+へんくつや 平和記念公園南店	0uua90qoyw	7	p7
+広島 平和記念公園、市電駅前など	0uy5w0rovv	3g	ow
+平和記念公園鼻専門クリニック	0uuod0qp6r	2h	p7
+平和記念医院	0xlqj16g2z	2h	v0
+平和記念堂	0d9re0gg3d	40	xe
+パゴダ平和記念塔	0u5el0v5qx	57	pz
+平和記念塔	0x5x6160sd	57	10t
+平和記念塔	0x92r0uicp	3q	1f8
+平和記念塔パゴダ	0u5jv0v5js	57	pz
+平和記念塔入口	0sieh0oly7	31	di
+ひたち平和記念墓地公園・礼拝堂	0zaij17h9d	4c	185
+住吉墓苑 平和記念広場	0vkrl1205j	3s	1cv
+平和記念広場	0vkrx12059	3g	1cv
+平和記念碑	0uun00qoz9	57	p7
+平和記念碑	0x37g162d6	3m	10i
+平和記念碑	0x4mm15zmy	3m	10j
+平和記念碑	0x7u315pnr	3m	102
+平和記念碑	0xki317xuf	3m	9y
+平和記念碑	0xww0168yo	57	cb
+平和記念碑	0z4n1150bq	57	16g
+平和記念碑	1538616o36	3m	15l
+平和記念碑「せいいっぱい」(終戦50周年記念)	0u5c70v7fl	3m	pz
+平和記念館	0uudu0qpky	3g	p7
+平和設備工社	0w0ii13fep	3d	1dc
+平和調剤薬局	0t3420maok	54	136
+平和 豊漁 繁栄	0vcnr0w9m3	3m	39
+平和貨物運送	0ypo216rjx	3d	17d
+平和貨物運送	11rlm18zsa	47	14a
+袋町小学校 平和資料館	0uugj0qpa9	51	p7
+平和赤堀工場	0z4x2159f4	47	16f
+ニュー平和車検&修理カーケアセンター	0xirv13sjm	59	l7
+平和車輌工場	1ddxl19xo9	59	6h
+平和車輌整備工場	0wvuc0vtaa	59	31
+山口とんちゃん平和軒	0x5nl15o0r	7	102
+平和軒	0veuu0wicd	n	37
+平和軒	0vv980xsry	12	1h
+平和軒	0xa5v166wb	7	10z
+平和軒	0xacy169v8	12	10a
+平和軒	0xgyn167uo	12	v7
+平和軒	0xha8168hf	12	u8
+平和軒	0xhbb169xv	12	u8
+平和軒	0xhhu169hy	12	u8
+平和軒	0xi7e167f9	12	v7
+平和軒	0xmmr16x0j	n	a5
+平和軒	0xzl416513	12	bl
+平和軒	0zi8u0zp2b	12	zu
+平和軒	179yo18k7b	n	169
+平和軒	1fhte1c1i1	o	50
+焼肉 平和軒	1e0381auqh	o	7z
+平和農産工業	0xl4916ctd	2l	u0
+くらしさ平和通	1de3519x8d	3c	6h
+イオル平和通	1dexq19vnu	3c	6h
+キュート平和通	1de1v19xa9	37	6h
+平和通	0rdj30l4sj	31	190
+平和通	0tr8d0nbm0	31	128
+平和通1丁目	1dexa19vm7	31	6h
+平和通1丁目南	1desf19vsg	31	6h
+りらくる 平和通1丁目店	1dezz19vnw	50	6h
+ツルハドラッグ平和通3丁目	1detc19w5d	2y	6h
+平和通4丁目	1deph19w6p	31	6h
+サンクス 平和通4丁目店	1der719w99	4a	6h
+平和通8丁目	1deal19wmb	31	6h
+平和通ハート内科	0x3vd0zy72	2h	lx
+平和通り	0rdjl0l4s1	3b	190
+平和通り	0tr8a0nblk	3b	128
+平和通り	0xjgk13sqk	3e	l7
+平和通り	0xq3v15wti	31	vg
+平和通り(6)バス停	0tr960nble	31	128
+Paac 平和通りアートセンター	0togf0rdp9	3h	qs
+平和通り いわお鍼灸院	0zrth10vm6	4f	iv
+平和通りハナヤ	12e2x1741z	53	ke
+平和通りパーキング	0tr870nbkz	5k	128
+ココカラファイン 平和通り中央店	0dbla0gh9r	2y	xe
+平和通り交差点東	0tr570nblb	2n	128
+平和通り交差点西	0tr5b0nbkg	2n	128
+平和通り保険薬局	0xq5d168z0	54	vi
+平和通り動物病院	1de4w19x57	3k	6h
+平和通り商店会	0xhfb167u9	2o	v7
+川崎 平和通り商店街	0xa97168au	2o	10a
+平和通り商店街-酒菜と炭 てりや	0xhi516974	1j	u8
+平和通り広場公園	0xlb615s65	3g	uj
+でんすけ 平和通り店	0u4940pb5s	7	jb
+にくまる 平和通り店	0tnrq0nbq0	1k	129
+にくまる 平和通り店	0tq8o0nad6	1k	128
+にくまる 平和通り店	0tqu70nan6	1k	128
+にくまる 平和通り店	0tr9r0nbl1	o	128
+ウパウパ平和通り店	0tohq0rdfk	l	qs
+メガネバスター平和通り店	0tog90rdn3	4y	qs
+ラマヤナ平和通り店	0d9x30gf6t	55	xe
+ラマヤナ平和通り店	0da6v0gf3o	55	xe
+丸八焼鳥店 平和通り店	0xkod13sov	p	l7
+平和通り接骨院	0y0ug163ua	4f	bl
+平和通り歯科	0xhgz167yg	4n	v7
+平和通り歯科医院	1de3519x65	4n	6h
+平和通り歯科口腔外科	0uudf0qp6i	4n	p7
+平和通り食堂	0dbm20gh9a	8	xe
+平和通り駐車場	0sez00m2hi	5k	1w
+平和通三丁目	0toha0rczp	31	qs
+平和通公園	1debk19wyk	3g	6h
+平和通六丁目	0tohk0rce7	31	qs
+平和通内居酒屋	0dbh80ghd5	1j	xe
+平和通小学校	1ddo619xnf	43	6h
+平和通桂公園	1ddr619xty	3g	6h
+平和通薬局	0toi20rdkp	54	qs
+ドラッグセイムス平和通薬局(保険調剤窓口)	1deyn19vo2	54	6h
+平和通買物公園	1exta1bxaa	2a	65
+平和運動公園第1球技場	1dc781b3t7	2s	56
+平和運動公園第2球技場	1dc4y1b45r	2s	56
+平和運動公園陸上競技場	1dc3m1b415	2s	56
+d-Net宅配センター	0vel50xc2a	4b	er	平和運輸
+平和運輸	0up2h0toyy	3d	1dk
+平和運輸	0vel60xc2m	4b	er
+平和運送	0sjz20mlqv	3d	124
+平和郵便局	0vdhj0xvok	5d	g6
+平和郵便局	0wm6k0zwg0	5d	sf
+平和郵便局東	0z5ev14v06	31	16g
+平和郷管理事務所	10ybb16zt7	4b	14j
+平和都市ぎのわん	0dexl0gkzk	3m	wx
+平和都市宣言	0vwap0xpxl	3m	u
+平和都市宣言	0xode16eab	3m	u7
+平和都市宣言	0ysc712jkm	3m	1ab
+平和都市宣言	18mi118hk3	3m	1c5
+核兵器廃絶・平和都市宣言	0xkar15m0f	3m	up
+平和都市宣言碑	0xkt516e0n	57	u0
+平和都市宣言記念像「Future Supporters 未来を支える人々」関正司	0xgaj174cz	57	96
+平和酒店 キーノ和歌山店	0uhx50wht4	5i	au
+平和酒店 キーノ和歌山店	0uig60wia0	5i	au
+平和酒造	0uc7l0wnuk	1m	b5
+平和酒造	0uclh0wrrq	1m	b5
+平和酒造	0uigf0wia4	1m	au
+平和金属工業	0vgdn0xbq8	3n	el
+平和金属工業	0vvvr0q3ym	47	om
+平和金属製作所	0xqsp16d3q	4a	ve
+平和鈑金	0u37s0ne50	59	j9
+平和鋼材	0vhxb0xhx6	3d	f9
+平和錦酒造	0x9ii10mrc	1m	ly
+センチュリー21平和開発	0xa7j1681e	3d	10a
+ニュー平和閣	0xgpr174h3	7	96
+平和閣	0xmib16fpi	7	v0
+平和電業社	0yzw80z6ea	3d	zg
+平和電業社	152po17x7b	3y	160
+平和電機	0wq9x1036n	3y	r0
+平和電機店	0v0hk0tunm	3y	n4
+平和電興 本社	0t41r0mae4	3d	136
+平和霊園	0wtrf10p7s	3s	lq
+手稲 平和 霊園	1deqh19i4l	3s	6i
+すがも平和霊苑	0xqg416ats	40	vi
+平和霊苑前	0vkpt0wbhr	31	3c
+平和青果	0xk6016dun	5i	u0
+平和非核都市宣言 西宮市 モニュメント	0vk1x0wxes	57	3j
+平和風の子橋公園	1dfdc19k9j	3g	6i
+友好・平和・飛躍	0xq7g12ff3	3e	1b2
+平和食品工業	0y7p515m9c	47	c4
+平和食品工業 坂戸工場	0y7ow15m9n	5i	c4
+平和食堂	0dkhk0gpwp	8	x3
+平和食堂	0rg4m0l3w9	8	190
+平和食堂	0sf0i0m2kq	8	1w
+平和食堂	0t2zk0maar	8	136
+平和食堂	0tsye0n5vn	8	12b
+平和食堂	0uskm0qkqw	8	pe
+平和食堂	0vn6q119hu	8	sp
+平和食堂	0wg6q13wk4	8	1cj
+平和食堂	0wic9105ou	8	r7
+平和食堂	0wt5w14k8p	8	1co
+平和食堂	0xglv174kf	8	96
+平和食堂	0yheb17jda	8	179
+平和食堂	179k718k44	8	169
+平和食堂我流風	0oubf0mn2m	8	1gd
+平和飯店	0t3690mbr0	12	137
+平和飯店	0xn1h16u0r	12	a6
+平和飲料工業	0xmq1165wa	5k	u1
+ビジネスホテル平和館	0wiyc1069r	1v	r7
+平和館	0yggs12rhy	4b	195
+平和館諫早本店	0rjfc0lipy	38	18y
+JR平和駅前 バス停	1de2i19y5r	31	6h
+平和駅前ビル	1cxdf1aeld	4b	4r
+平和駐車場	0x1ke0zwy7	5k	lx
+平哲商事	0xk1d16bh5	12	v3
+平 商事	0xk1q15klw	3d	up
+平商店	0y4p216eby	5i	d9
+平商店	1e85y1fms2	4a	8k
+福島県立平商業高等学校	10l4t18spa	5m	13y	平商業高校
+福島県立平商業高等学校	10l4t18spa	5m	13y	平商業高等学校
+平善	0uw0h0wuy1	3d	fg
+ルボア平喜	0xu2r165up	1a	uv
+平喜	0w1xx13d86	5i	1dc
+平喜園本店	0ygxp17aqs	5i	17k
+平喜旅館	13oni15via	1s	tg
+平喜酒造	0v5r40t4m9	1m	n2
+平喜酒造	0w1yu13d9j	1m	1dc
+平四波簡易郵便局	10lgx18sxc	5d	13y
+立喰寿し 平四郎	0trje0nbrn	3	128
+馬宿 平四郎	0x8kv0yrua	57	xx
+平四郎大手町店	0tqq00najc	3	128
+平四郎小倉アミュプラザ店	0trhs0nbnv	3	128
+平四郎峰	1353x16d1j	45	tg
+つつじ平団地	0vr891345b	31	1d0
+平国丸	0qarc0me3q	5i	yn
+平国簡易郵便局	0qav10meg7	5d	yn
+平園クリニック	0wxzg15eed	2h	10e
+平園公園	1ddea19tlb	3g	6j
+平園芸	10nog18qwy	4a	13y
+平土野	0gqsw0j22w	33	1fr
+エネオス 平土野SS	0gqqy0j29o	2e	1fr
+エネオス 平土野SS	0gr180j2gh	2e	1fr
+平土野港待合所	0gqw70j20m	33	1fr
+平土野発電所	0gqzy0j23m	47	1fr
+平土野郵便局	0gqtp0j2fn	5d	1fr
+平土野闘牛場	0gqwn0j29w	4b	1fr
+平地2号古墳	0xato12a9b	57	1b0
+平地にんにく灸療院	0vymu10cb1	4f	r3
+平地中央公園	0vyyu10c6a	3g	r3
+平地保育園	0vytz10c8z	49	r3
+平地児童遊園	0vyra10cbr	3c	r3
+平地公園	0vzfx10c0s	3g	r3
+平地公園	0vzmk10ulq	3g	rr
+平地公園	0w923109wa	3g	s3
+平地公園	0xb9t0wbv5	3g	t
+平地公民館	0vyza10c6i	3h	r3
+平地内橋	125yl17r0l	4m	15b
+平地商会	135db18v9u	3d	h4
+平地接骨院	0v8ec0x77d	50	e6
+平地接骨院	0v8ed0x77c	4f	e6
+平地東公園	0vyyu10c9r	3g	r3
+平地神社	0yrla14v78	40	173
+平地神社	0yu0l14u79	40	173
+平地神社古墳	0yu0014u8h	57	173
+平地蒔	0rp080li2f	31	18m
+イオンモール 平地駐車場	0x80r15msz	5k	10f
+平地駐車場	11f7g14cqb	5k	tr
+平坂上	0wqns165qj	31	110
+平坂中学校	0vukw10hbb	3a	sj
+平坂小学校	0vups10h87	43	sj
+平坂幼稚園	0vufl10h7w	49	sj
+スギドラッグ平坂店(保険調剤窓口)	0vunx10h1k	2y	sj
+平坂書房 More'S店	0wqvq165r5	4k	110
+平坂書房 北久里浜店	0wopz1670a	4k	110
+平坂書房 武山店	0wmek163cl	4k	110
+平坂書房 馬堀店	0wpgw168kh	4k	110
+平坂橋	0uyjb0rsas	4m	ow
+平坂橋	0vus010grk	4m	sj
+ゲンキー 平坂橋南店	0vuny10gte	2y	sj
+平坂歯科	0vunu10hlr	4n	sj
+平坂浄化槽	0vucp10gw7	38	sj
+平坂熊野神社	0vuhh10gzm	57	sj
+平坂眼科医院	0wgyp0w95t	4x	2h
+平坂製薬	0rj0h0l34f	2y	18t
+平坂郵便局	0vus810gnx	5d	sj
+健康遊具 平均台	11jd216lme	3g	147
+平均律	0xhz3166wj	1b	v7
+ストライプ・アーチ(平均律動)	0ysf212vdr	3e	193
+平垣	0whlp13yvy	31	1cj
+平垣公園	0whb313yyy	3g	1cj
+エスパシオ平城	0vi860xu0r	37	gb
+コーポ平城	0viek0xtwn	37	gb
+シャーメゾン平城	0vjhy0xsud	37	gb
+スーパー平城	0qqh70oyh1	5i	io
+パレスサイド平城	0vk0q0xsu0	37	gb
+ビュープラザ平城	15eqf182f4	37	15z
+プルミエール平城	15ee5182ih	4b	15z
+平城	0ttb00rzxm	7	qw
+平城2号公園	0vjpm0xus6	3g	gb
+平城3号公園	0vjqu0xu39	3g	gb
+平城4号公園 - 池公園	0vjvf0xtho	3g	gb
+エクレール平城A	0vja10xtej	37	gb
+グリーンライフ平城A	0vj8d0xted	37	gb
+ファミーユ平城A	0vids0xtwp	37	gb
+ラテール平城A	0vird0xttb	37	gb
+エクレール平城B	0vja60xtf0	37	gb
+ファミーユ平城B	0vidl0xtwt	37	gb
+ラテール平城B	0virs0xtsm	37	gb
+エクレール平城C	0vja90xtfk	37	gb
+ファミーユ平城C	0vidt0xtx2	37	gb
+エクレール平城D	0vj9m0xtfr	37	gb
+平城グランドパレス駐車場	0vj780xtnp	5k	gb
+平城グリーンマンション	0vi9l0xtzm	37	gb
+平城コミュニティ消防センター	15ec6182kf	3h	15z
+平城サイクル	0vjkh0xu87	59	gb
+平城スポーツ少年団	0vj3u0xtg7	43	gb
+平城セレモニーホール	0vky40xvd1	3s	1m
+毎日新聞 平城ニュータウン	0vivc0xvgu	4a	gb
+平城ニュータウンサービスステーション	0vjp40xsxx	2e	gb
+平城ねのひビル	15ed2182gg	4b	15z
+平城の飛鳥の万葉歌碑	0vgmg0xxw6	3m	gb
+平城ハイツ	0vht80xu8m	37	gb
+平城中山	0vj5j0xsv3	31	gb
+平城中山北口	0vjbh0xsvf	31	gb
+平城中山南口	0vizp0xstp	31	gb
+グリーンパーク平城京	0vhnm0xu88	37	gb
+タカラスタンダード平城京ショールーム	0vh1b0xupe	4a	gb
+平城京 九条大路跡	0ven40xu7e	3m	g6
+平城京 八条大路跡・西三坊大路跡	0vez90xtdb	57	g6
+平城京 八条大路跡・西四坊大路跡	0vez00xsx5	57	g6
+平城京和み館	0vguc0xv7k	4a	gb
+平城京 大極殿	0vht40xuot	51	gb
+平城京太極殿跡	0vgv30xwpe	3m	gb
+平城京左京三条二坊宮跡庭園	0vgr70xvjl	57	gb
+平城京左京三条二坊宮跡庭園	0vh0d0xvbl	3m	gb
+平城京羅城門跡	0vehk0xuhn	57	g6
+平城京羅城門跡公園	0vemo0xuv0	3g	gb
+平城京西市跡	0vf3p0xu44	57	g6
+平城京跡歴史公園 第一次大極殿院東楼復原整備工事 事務所 (竹中工務店)	0vhph0xukh	3d	gb
+平城亭	0weaq0x5xk	1a	1d
+平城保育所	0qqp40oye6	49	io
+平城典礼会館	0vji40xtfz	3s	gb
+平城商事 ティーゴ事業部	0shc20mkh8	4a	124
+平城園	0vmzm0x64y	7	fq
+平城園本店	0w85v0yb4y	o	xn
+平城園瀬田店	0w4z00y4j9	o	xh
+奈良市役所福祉政策課・平城地域包括支援センター	0vjh70xszj	3c	gb
+平城坂上陵	0vi7z0xvg7	4c	gb
+平城外科医院	0rxgt0md8e	2h	12k
+平城大橋	0vis30xvl1	31	gb
+平城天皇楊梅陵	0vhur0xuxn	57	gb
+道標「平城天皇第四皇子 阿保親王廟 是ヨリ五丁」	0vkqm0wtrs	57	3i
+平城天皇陵	0vhzg0xuwz	3m	gb
+平城学習教室	15ei1182g7	3r	15z
+平城宮いざない館	0vh650xust	51	gb
+平城宮若海藻上進之地	0urnw0nbd2	3m	j9
+平城宮跡	0vgyy0xv4w	57	gb
+平城宮跡	0vhj70xutd	57	gb
+平城宮跡	0vhsy0xv2r	31	gb
+平城宮跡Quick Guide	0vh4s0xulw	51	gb
+県営奈良めぐり平城宮跡前自動車駐車場	0vh0l0xukb	5k	gb
+平城宮跡前 駐車場	0vh1n0xunb	2n	gb
+平城宮跡歴史公園	0vh640xuqe	3g	gb
+平城宮跡歴史公園	0vhif0xutd	3g	gb
+平城宮跡歴史公園	0vjvc0xthk	3g	gb
+平城宮跡歴史公園parkrun - Heijo kyuseki Rekishi koen	0vc4s0xsa1	3o	g6
+平城宮跡歴史公園内天平みはらし館前	0vh6o0xujt	2n	gb
+平城宮跡歴史公園 天平みはらし館前	0vh6p0xujm	2n	gb
+平城宮跡資料館	0vho90xubb	51	gb
+平城宮跡資料館受付	0vhnw0xubz	3d	gb
+平城宮跡資料館駐車場	0vhrz0xuby	5k	gb
+産経新聞 平城専売所	0vivq0xvh0	4a	gb
+Volkswagen 平城山	0viwx0xvof	59	gb
+グランスイート平城山	0vj4x0xvwj	37	gb
+ピアッツァコート平城山	0vizc0xvqo	37	gb
+フォルクスワーゲン平城山	0viwm0xvof	59	gb
+レジデンス平城山	0vj1n0xvtf	37	gb
+リベ・グラート平城山ステーションフロント	0vj140xvsl	37	gb
+平城山駅	0vj2s0xvwp	31	gb
+チケパ 平城山駅前第2	0vizh0xvsc	2n	gb
+平城山駅前郵便局	0vj4i0xvxw	5d	gb
+平城山駅東口	0vizz0xw0y	31	gb
+UR平城左京団地	0vj7u0xvhf	5k	gb
+平城札所前	0rs8h0qxdk	31	qo
+平城札所前 バス停	0rs8k0qxdu	31	qo
+平城朱雀第2住宅公園	0vjjm0xv7h	3g	gb
+平城東公民館	0vhoz0xqmg	4c	gb
+平城東公民館	0vjw90xv1w	4c	gb
+平城水産	0vbzw0xako	5i	ek
+平城町	15eo5182dy	31	15z
+平城畑	12w3p13az0	45	sy
+平城第1号近隣公園	0vj3a0xvg6	3g	gb
+平城第2号公園	0vju20xutv	3g	gb
+平城第一コート・球技場	0vj3v0xvg9	2s	gb
+平城第一テニスコート	0vj3b0xvhb	2s	gb
+UR平城第一団地	0vjuk0xtli	5k	gb
+平城第二グラウンド	0vjos0xut0	2s	gb
+平城第二ショッピングセンター	0vjv60xube	2o	gb
+平城第二テニスコート	0vjmo0xutw	2s	gb
+平城総合法律事務所	0vh7e0xxcw	3d	gb
+平城自動車	0vi7v0xtx1	59	gb
+和牛炭火焼肉 平城苑	0xymj16gbc	o	d4
+和牛炭火焼肉 平城苑	0y7w116u21	5j	17q
+平城苑	0xbeh16d1w	o	ue
+平城苑	0xhi816dvb	o	v0
+平城苑	0xseh16hkp	1o	vj
+平城苑	0y0lx16pi2	7	9z
+平城苑	0y1gw16hyb	o	d9
+和牛焼肉 平城苑 Expocity店	0vqfh0xaok	o	e0
+平城苑お台場店	0xhug16dqm	o	v3
+平城苑すみ庵松原店	0xymm16gbj	o	d4
+平城苑 つくば学園店	0yged1732d	o	17b
+焼肉 平城苑 トリエ京王調布店	0xjon15w4e	o	vh
+平城苑一頭や 亀有店	0xtee16ji7	o	vj
+平城苑京急川崎店	0xag816841	o	10a
+平城苑千住曙町店	0xqn616gxk	7	vj
+平城苑寛雅亭八王子店	0xlpx15fw2	o	u3
+平城苑寛雅亭春日部店	0y9s216c89	o	ck
+平城苑寛雅亭浦和店	0y0hx166ga	o	bm
+焼肉 平城苑 寛雅亭 野田店	0y6sq16lvp	5j	ab
+平城苑岩槻店	0y6at168to	o	bj
+平城苑本館大泉学園店	0xrtm1605v	7	vc
+平城苑本館守谷店	0y7vw16u2i	o	17q
+平城苑本館橋本店	0xf9m15h2n	o	116
+平城苑本館浅草雷門店	0xoa316f8l	7	u7
+平城苑本館足立入谷店	0xvwg16ck9	o	vj
+平城苑本館野田店	0y6sl16lw0	7	ab
+平城苑松戸店	0xvzy16ofs	o	9v
+平城苑柏店	0y06g16tmw	o	9w
+平城苑江戸川店	0xnig16m3n	o	uz
+平城苑矢切店	0xrs416nfi	o	9v
+東京焼肉 平城苑 羽田エアポートガーデン店	0xbcl16d4w	o	ue
+東京焼肉 平城苑 銀座5丁目店	0xl4016d1e	o	u0
+平城苑錦糸町駅前プラザビル店	1f0rk1f673	1o	4q
+東京焼肉 平城苑 錦糸町駅前プラザビル店	0xn2016gwl	o	ub
+平城茶工場	0w7of12j7o	5i	1cw
+平城西公民館	0vju90xtdp	3h	gb
+平城西公民館	0vtlm0xo1k	57	fb
+平城西幼稚園	0vjas0xsdd	49	gb
+平城診療所	0vjzn0xuox	2h	gb
+平城貝塚保護プロジェクト	0rs7e0qxhw	51	qo
+上ノ平城跡	0y58u12kzc	57	1al
+平城跡	10ke018rwk	57	13y
+平城跡	15ecc182i7	57	15z
+貝の平城跡	0wd6m0rzip	57	og
+平城野外活動研修センター	0vih50xv6x	3i	gb
+平城 (金の丸) 跡	0z1vy160i8	57	vp
+平城鍼灸整骨院	0vj680xtm3	50	gb
+焼肉 平城門	0rrx60qxhz	o	qo
+平城館	1ao4q18jvk	1v	4h
+デミタス・平城駅前	0vidb0xtzu	1b	gb
+平城駅前三和マンション	0vidf0xtzy	37	gb
+奈良県立平城高等学校	0vjrp0xun9	5m	gb	平城高校
+平城高校 バス停	0vjtx0xurq	31	gb
+奈良県立平城高等学校	0vjrp0xun9	5m	gb	平城高等学校
+平埣終末処理場	13vgk19f86	4b	hv
+1の平場	0edrj0hho5	3m	wt
+2の平場	0edqh0hhon	3m	wt
+3の平場	0edqp0hhpa	3m	wt
+4の平場	0edq60hhpm	3m	wt
+8の平場	0edrc0hhna	3m	wt
+平場	10dlx172sv	31	w5
+平場内科クリニック	107ne0zyil	2h	zp
+DPL平塚	0wzno15hv5	4b	10e
+F.ドリーム平塚	0wvgr15i6u	2s	10e
+LandSitz 平塚	0wux915dmx	2n	10e
+mini平塚	0wza515hxq	59	10e
+ここち平塚	0wwcq15hb5	3c	10e
+らーめん平塚	0zc2316ktj	5j	vt
+アストロプロダクツ平塚	0wvax15hng	36	10e
+アップガレージ 平塚	0wxbm15hw2	59	10e
+アミューズメントランド・ヤズ平塚	0wxlb15hv7	2j	10e
+アレーゼ平塚	0wuyk15f9j	59	10e
+ウィンベルコーラス平塚	0wv1l15hoh	2n	10e
+エムイーベイクファクトリー 平塚	0wul015h8b	1h	10e
+カルチャープラザ平塚	0wvd215hde	3h	10e
+ガーデンコート平塚	0wv9315e4p	2y	10e
+クローバーライフ平塚	0wvy215hhr	3c	10e
+コンフォール平塚	0wve115h31	37	10e
+コーポラス平塚	0xyil15wjz	37	c7
+コーポ平塚	131st18p90	37	h3
+コーポ平塚	133oi18p3i	37	h3
+コーポ平塚	139di190w1	37	hc
+サニープラザ平塚	0wuq115gwu	4b	10e
+サンシャイン平塚	0wxw215hwg	37	10e
+ザザ 平塚	0wwlm15hi5	2j	10e
+シネプレックス平塚	0wuqh15hmq	4i	10e
+ジモティースポット平塚	0ww9i15hea	2n	10e
+ジャイアントストア平塚	0wvnu15h6l	2t	10e
+ジャンボリー平塚	0wweh159oi	2l	10e
+ソーレ平塚	0ww0q15f9b	3c	10e
+ソーレ平塚	0wwvv15egz	57	10e
+ハローワーク平塚	0wvc515h45	3d	10e
+パークサイド平塚	0wtvg15hwp	57	10e
+ピラティスライフ平塚	0wv0e15h35	2p	10e
+フォルクスワーゲン平塚	0wxtm15hx4	59	10e
+ボルボ・カー 平塚	0wzs015hzv	59	10e
+マイブックス平塚	0wuix15fis	4k	10e
+ラスカ 平塚	0wyau162bw	2o	10x
+ラスカ 平塚	0x3mp1637y	2o	10i
+ラスカ平塚	0wtzy15hc5	2o	10e
+ラスカ平塚	0wuqb15h1k	2n	10e
+リフレッシュプラザ平塚	0wz2r15irq	2n	10e
+ルノー平塚	0wuye15f9k	59	10e
+ルブラン平塚	0xqjc16apb	37	vi
+レクサス 平塚	0wxhw15hyf	59	10e
+レッドバロン平塚	0wyp415hzg	59	10e
+レモンガススタジアム平塚	0wvx315gdf	2r	10e
+ワミレスウインズサロン平塚	0wvbm15eiz	4a	10e
+ワンダーファクトリー平塚	0wwjk15h7f	55	10e
+和処 平塚	0xgg7173pp	7	96
+平塚	0wfs716roo	31	ak
+平塚	0wrd614anq	45	1d7
+平塚	0wwiy15gh3	4c	10e
+平塚	0wwu415g6s	4c	10e
+平塚	0y6ch15pp3	31	cd
+平塚	0y9xh160b2	31	bt
+平塚	0yjc515ime	31	cw
+戸越銀座-平塚	0xh1x169es	2n	u8
+撫子原 / 平塚	0wzbw15r7r	45	11d
+焼肉晴空 平塚	0wutx15gaz	o	10e
+平塚 0秒レモンサワー 仙台ホルモン焼肉酒場 ときわ亭	0wusn15gyv	t	10e
+平塚1丁目	0xgxq1698o	2n	u8
+セブンイレブン 平塚2丁目店	0wuzz15g93	2k	10e
+パル平塚3	0wunt15hhg	4b	10e
+平塚4丁目第2	0wuqm15g1d	5k	10e
+信濃運輸 平塚FCセンター	0wztw15i1z	4b	10e
+GLP平塚I	0wz7o15htq	4b	10e
+平塚 IC	0wxbi15djy	2b	10e
+平塚IC	0p45l0nmkl	2b	im
+平塚IC	0p4p60nml4	2b	im
+平塚IC・PA	0wxn815dv9	2b	10e
+GLP平塚II	0wzsy15i8z	4b	10e
+MFLP平塚II	0wzt215hud	4b	10e
+GLP平塚III	0wzsx15icc	4b	10e
+MFLP平塚III	0wzti15i4z	4b	10e
+Kenje 平塚Lusca	0wuqa15h23	50	10e
+カラダファクトリー 平塚OSC湘南シティ	0wuqp15hnd	50	10e
+平塚PA	0wxec15dpj	32	10e
+平塚PA (下り)	0wxem15dow	2m	10e
+スリーエフ 平塚PA店	0wxea15dpy	2k	10e
+平塚 YouUユーユー梅屋	0wuod15gaa	4a	10e
+平塚Ywca	0wujf15h33	3o	10e
+平塚あきやまデンタルクリニック	0wuu215h0l	4n	10e
+平塚アルミ工業	134k718wpe	4a	h6
+平塚アルミ工業 桃生工場	13sjg19j56	3d	hx
+平塚イタリアン Mecca	0wuo515hc6	w	10e
+平塚インターナショナルスクール	0wu8615gsw	49	10e
+平塚インドダイニング	0wvap15h4a	17	10e
+平塚 おいしい肉料理居酒屋 バー みずる	0wuqa15gus	1j	10e
+相模石油 平塚オイルヤード	0wvga15i6n	4b	10e
+タナカカミテン・平塚オフィスづくりドットコム( 田中紙店)	0wutz15gx0	4a	10e
+平塚カラー	0wurx15gu8	5e	10e
+平塚ガラス	0yk1c17er1	4a	179
+平塚ガレージ	0w0me0xqxa	5k	13
+Kg高等学院 平塚キャンパス別館	0wuph15gxc	5m	10e
+アッセンブリー平塚キリスト教会	0wvqq15hj1	4e	10e
+ミミー平塚クリニック	0wutx15h76	2h	10e
+ソーレ平塚ケアセンター	0ww0j15f9a	3c	10e
+平塚こばやし歯科	0wurb15hqi	4n	10e
+平塚サイクル	11idi16por	52	147
+平塚サンライフアリーナ	0wo4n14tv4	2p	119
+平塚シティ薬局	0wvjv15g12	54	10e
+平塚しまだ眼科	0wuqc15h3x	4x	10e
+平塚シルバーセンター	0xh0b1694y	3c	u8
+平塚 シンデレラ	0wuwa15gr4	1k	10e
+ポークたまごおにぎり810平塚シーテラス店	0wtpb15gs2	l	10e
+平塚ジンギスカンススキノ店	1df1619rsv	r	6a
+平塚競技場	0wvx515gdq	2s	10e	平塚スタジアム
+平塚スポーツケアセンター	0wutb15haq	50	10e
+トヨタウエインズグループサービス 平塚センター	0wyfq15hvw	59	10e
+平塚そば	0wurj15h5z	0	10e
+平塚たけのこ公園	0xgo31694l	31	u8
+スリーエフ平塚テクノロード店	0ww1a15hua	2k	10e
+ファミリーマート 平塚テクノロード店	0wv4r15i0d	2k	10e
+平塚テストセンター	0wura15gvf	41	10e
+平塚テレビ中継局	0wu5g15e0e	57	10e
+平塚デポー	0wty915g3c	4a	10e
+平塚とよしま	0wtyb15g6v	55	10e
+平塚のパーソナルジム トライニアルジム	0wutx15gwl	2y	10e
+平塚の塚	0wuqv15fww	3m	10e
+平塚の塚緑地	0wuqk15fwp	3g	10e
+平塚の碑	0wuqv15fx0	3m	10e
+平塚の里 歌碑	0wusx15gk0	57	10e
+玄品ふぐ平塚の関	0wuqm15gqr	6	10e
+平塚の餃子	0decr0gj0l	13	x4
+平塚ハイツA棟	0xtsr15pha	37	ch
+平塚ハイツB棟	0xtt015pho	37	ch
+マッサージ平塚はり灸院	0zgld17re9	4f	17t
+平塚バプテスト教会	0wv5115g73	40	10e
+平塚パイプライン	0wux915gyv	3i	10e
+平塚パーキング	0xlkt16fz7	5k	v0
+平塚パーキングエリア	0wwzb15dmu	32	10e
+マツモトキヨシ 平塚パールロード店	0wusf15gwu	2y	10e
+平塚ビル	0wz6j15y52	4b	10q
+平塚ビル	0xk4915fws	4b	u3
+平塚ビーチパーク	0wuk415hm7	4q	10e
+平塚ビーチパーク	0x4av15kdt	3g	111
+平塚ふじみ園	0wxhb15ht6	3c	10e
+ローソン 平塚ふれあいセンター前店	0wwyt15i6n	2k	10e
+ローソン平塚ふれあいセンター前店	0wx7t15hxa	2k	10e
+キャスティング平塚プラザ	0wxiw15hyo	2t	10e
+平塚プレジール	0wuks15h5k	2a	10e
+平塚ベルト 仙台営業所	12vr118mfb	3d	hb
+ふれあい平塚ホスピタル	0wu2c15h9s	2h	10e
+平塚ホルモンセンター 小太郎	0wuln15h8b	t	10e
+平塚まちなか美術館	0wuzg15guj	51	10e
+平塚まち活	0wus815gxa	3o	10e
+平塚マル薬局	0wxlu15egc	54	10e
+泪橋 平塚 マンモスラーメン	0wuvf15h84	n	10e
+平塚ミシン販売	0wutn15g4s	28	10e
+平塚みそ太郎	0wuur15g8e	4a	10e
+平塚めぐみこども園	0ww2015e3w	49	10e
+平塚めぐみ幼稚園	0ww1q15e41	49	10e
+平塚めぐみ幼稚園職員駐車場	0ww1d15e5i	5k	10e
+平塚モーター	0wuwh15h6g	59	10e
+平塚モータース	0xstz15qis	59	uu
+平塚 やいと屋	0wv4815g86	50	10e
+ココファンレジデンス平塚やさか	0wvym15haq	3c	10e
+スタジオありがとう平塚ユウユウ店	0wurp15h04	4a	10e
+ロピア 平塚ユニディ店	0wurh15hwk	2u	10e
+平塚ユニホーム	0wv1a15glu	55	10e
+平塚ライスセンター	0ymt616l3p	47	17f
+平塚ラスカ1f 星の広場	0wuol15gyb	2o	10e
+平塚ラスカ 1階銀座あけぼの	0wuq715h2f	7	10e
+平塚ラスカ4階平塚駅前アイクリニック	0wuqm15h1y	2h	10e
+ニチイキッズ平塚ラスカ保育園	0wuob15h5t	49	10e
+トモズ 平塚ラスカ店	0wuqs15h4l	2y	10e
+ハウスオブローゼ平塚ラスカ店	0wuqe15h3t	4a	10e
+モロゾフ 平塚ラスカ店	0wu3b15hsk	1h	10e
+ロペピクニック平塚ラスカ店	0wup015h2t	55	10e
+平塚ラスカ駐車場	0wuoi15h0s	5k	10e
+モンベル平塚ららぽーと	0wvck15hh9	2t	10e
+カメラのキタムラ 平塚・ららぽーと湘南平塚店	0wvdn15hjj	3y	10e
+平塚ラーメン うまみ屋	0wv4415h8h	n	10e
+平塚ラーメン 二代目	0zc2216kto	n	vt
+平塚リトルリーグ グランド	0wwol15icv	46	10e
+平塚リトルリーグ球場	0x5k1161xn	2s	10v
+平塚レンタサイクル	0wuo115gtg	4h	10e
+平塚ロフト	0wuqi15h43	4a	10e
+サーティワンアイスクリーム 平塚ロードサイド店	0wwp515hjr	2y	10e
+おたからや平塚七夕通り店	0wuv415guh	38	10e
+セブンイレブン 平塚万田店	0wv9015e4p	2k	10e
+平塚三旺製作所	0xguv168as	4a	u8
+セブンイレブン 平塚下島店	0wxo715ghj	2k	10e
+ローソン 平塚中原一丁目店	0wvoo15fzy	2n	10e
+Pcサテライト 平塚中原店	0ww4y15fr0	3y	10e
+セオサイクル 平塚中原店	0wvy815fu8	52	10e
+マンマチャオ平塚中原店	0wvru15fy2	2i	10e
+ユーコープ 平塚中原店	0wwbc15fmv	5i	10e
+小僧寿し 平塚中原店	0ww7w15fpu	3	10e
+葦 平塚中原店	0ww8f15fqy	5i	10e
+ウエルシア平塚中原店 (調剤薬局)	0wwdw15ftn	54	10e
+平塚中原教会	0ww5w15fbn	40	10e
+セブンイレブン 平塚中堂店	0wv4e15hqd	2k	10e
+オニキス平塚中央	0wwfa15fn5	59	10e
+ピザーラ 平塚中央	0wuuy15g86	y	10e
+ステップ 平塚中央スクール	0ww1t15ftw	3r	10e
+平塚中央公園	0uo2d0u58a	3g	1dt
+平塚中央公園	0xh4p169e7	3g	u8
+平塚中央公園管理事務所	0uo3e0u589	3g	1dt
+平塚中央薬局	0wuxq15h1d	54	10e
+平塚中央青果卸売	0ww6y15gnv	1p	10e
+平塚中央青果商業組合	0ww7b15go0	4a	10e
+平塚 中瀬珈琲店	0wvpb15gy2	1b	10e
+平塚中等受検・高校受験の堀口塾	0wuoi15h71	3u	10e
+神奈川県立平塚中等教育学校	0wvvi15g6v	3u	10e	平塚中等教育学校
+平塚中郡薬剤師会支援センター薬局	0wvbh15f30	54	10e
+セブンイレブン 平塚中里店	0wur915ff7	2k	10e
+デニーズ 平塚中里店	0wv3s15f82	2n	10e
+デニーズ平塚中里店	0wv2w15f7u	8	10e
+平塚乗馬クラブ	0wxtx15fgl	2s	10e
+キャノン 平塚事業所	0wyks15ijm	47	10e
+ジンマーバイオメット平塚事業所	0ww4915g7p	4a	10e
+平塚二丁目	0xh0w1690z	31	u8
+平塚二葉幼稚園	0wuz415gm4	49	10e
+ローソン・スリーエフ 平塚五丁目店	0wut615fog	2n	10e
+平塚亭	0xque16bjw	4a	u5
+平塚亭つるおか	0xqua16bk4	7	u5
+サンメゾン平塚代官町	0wuns15hjx	57	10e
+ユーミーパーク平塚代官町	0wuo715h9u	5k	10e
+パラカ平塚代官町第2	0wuqg15hhf	5k	10e
+平塚代官町第3	0wuo015h84	5k	10e
+平塚会館	0yudh15anp	3h	16f
+平塚住宅前	0y9r8160d3	31	bt
+平塚保健福祉事務所	0wv7i15gho	4c	10e
+平塚保健福祉事務所秦野センター	0wyqr157au	4b	118
+平塚保育園	0wv1t15h6i	49	10e
+平塚保育園	0xh5k169eo	49	u8
+平塚保育園	1372d17lwb	49	k1
+平塚信用金庫	0wxu615k01	5g	104
+平塚信用金庫	0x46l15pwe	5g	102
+平塚信用金庫 中原支店	0ww7915fpu	5g	10e
+平塚信用金庫 八幡支店	0ww2615hcn	5g	10e
+平塚信用金庫 南口支店	0wuna15h4b	5g	10e
+平塚信用金庫 南林間支店	0x7di15nyj	5g	102
+平塚信用金庫 厚木支店	0x3it15ics	5g	100
+平塚信用金庫 妻田支店	0x50415hmk	5g	100
+平塚信用金庫 座間支店	0x6fr15kxa	5g	10f
+平塚信用金庫 愛甲石田支店	0x1p415gkp	5g	100
+平塚信用金庫旭支店	0wv9p15ego	5g	10e
+平塚信用金庫 本宿支店	0wuol15g2p	5g	10e
+平塚信用金庫 本店営業部	0wutv15gxf	5g	10e
+平塚信用金庫 東海大学駅前支店	0wy5615b2e	5g	118
+平塚信用金庫桜ケ丘支店	0x46g15pwn	3d	102
+平塚信用金庫海老名支店	0x5l715mnm	5g	111
+平塚信用金庫 相模原中央支店	0xcy115inr	5g	114
+平塚信用金庫相模台支店	0x98m15mgk	5g	10f
+平塚信用金庫 相模野支店	0xc2315ipz	5g	114
+平塚信用金庫神田支店	0wxzi15hz7	5g	10e
+平塚信用金庫 花水支店	0wu0c15gc3	5g	10e
+平塚信用金庫 荻野支店	0x6jb15gdh	5g	100
+平塚信用金庫 追分支店	0wvbu15g4f	5g	10e
+平塚信用金庫金目支店	0wx4z15clp	3d	10e
+平塚信用金庫 須賀支店	0wub215hwx	5g	10e
+平塚元気整骨院	0wvgq15dlq	4f	10e
+平塚児童センター	0xh5v169fo	3c	u8
+平塚児童遊園	0wwnb1090f	3g	rx
+平塚入口	0wgb716rov	31	ak
+平塚八千代町	0wv3915het	5k	10e
+平塚八千代郵便局	0wv2q15hjo	5d	10e
+平塚八幡宮	0wv5g15gzc	40	10e
+平塚八幡宮前	0wv4515gu6	5k	10e
+タックルベリー 平塚八幡店	0ww0f15hjz	2t	10e
+上州屋 平塚八幡店	0wvzq15hih	2t	10e
+平塚八幡郵便局	0wvls15h70	5d	10e
+ウエルシア平塚八重咲店	0wukb15h34	2y	10e
+平塚八重咲町	0wuir15gty	5k	10e
+平塚公園	0uo8i0u5ci	3g	1dt
+平塚公園	0utxc0qq7p	3g	p7
+平塚公園	0vlni0vsf2	3g	2l
+平塚公園	0vou30x5bb	3g	fq
+平塚公園	0wmjn106hz	3g	rk
+平塚公園	0xgx2168p3	3g	u8
+平塚公園	0y9ld1613x	3g	bt
+平塚公園	0yu4u15b8h	3g	16l
+平塚公園駐車場	0y9ht1616o	5k	bt
+平塚公証役場	0wun015h90	3d	10e
+ホーメスト平塚共同ビル	0wurk15h67	4b	10e
+平塚共済病院	0wvhx15g4y	4v	10e
+平塚内科と呼吸のクリニック	0wuqj15h3n	2h	10e
+コンフォール平塚前	0wvf015h55	31	10e
+神奈川労働局 平塚労働基準監督署	0wvc115gyg	4c	10e
+平塚動物総合医療センター	0wur115hq6	3k	10e
+ENEOS 平塚北SS(ENEOSモビリニア)	0wzct15hz3	2e	10e
+Kygnus 平塚北サービスステーション	0wwqk15hvo	2e	10e
+平塚北交差点	0y9t8160r4	31	bt
+日本海庄や 平塚北口店	0wusr15h1p	1k	10e
+メディスンショップ平塚北口薬局	0wv0v15h35	54	10e
+サンドラッグ 平塚北口駅前店	0wurc15h1u	2y	10e
+山内農場 平塚北口駅前店	0wusn15gzv	1j	10e
+共栄工業 平塚北工場	0wvqs15hla	47	10e
+ローソン 平塚北金目店	0wxsd15c2k	2k	10e
+平塚区民センター	0wft816rxl	3h	ak
+平塚十全病院	0wv4l15dc7	4v	10e
+バーミヤン 平塚南原店	0wvjw15fgf	12	10e
+セブンイレブン 平塚南口店	0wuoh15hcr	2k	10e
+養老乃瀧 平塚南口店	0wuoq15h8q	1j	10e
+セイムス 平塚南口薬局	0wun515h9i	54	10e
+平塚南口郵便局	0wunm15h5e	5d	10e
+平塚南豊田店	0wws815fdv	1p	10e
+ウエルシア平塚南金目店(調剤カウンター)	0wx5l15cfb	2y	10e
+ウエルシア平塚南金目店 (調剤薬局)	0wx5j15cfk	54	10e
+ラスカ平塚南館	0wuo915h5y	4b	10e
+平塚古墳	0u6p60t9zi	57	1ds
+平塚古墳	0z0rn14lb5	3m	178
+平塚吉沢郵便局	0wvw115cts	5d	10e
+平塚商事	134jp18zcz	3d	h4
+平塚商工会議所	0wucs15h87	3o	10e
+平塚商店	148kt19ab3	2w	hs
+平塚商店	1c7na19bfe	5f	7i
+神奈川県立平塚商業高等学校	0wuze15fcs	5m	10e	平塚商業高等学校
+セコム 平塚営業所	0wuxr15h3s	4a	10e
+バンテックセントラル 平塚営業所	0wvl815hyr	3d	10e
+丸全昭和運輸 平塚営業所	0wvgt15i2c	4b	10e
+佐川急便 平塚営業所	0wwxc15fzo	3b	10e
+神奈川中央交通 平塚営業所	0wyfk15hpe	3b	10e
+湘南倉庫運送 平塚営業所藤沢センター	0wvl715r4o	4b	11d
+ドラッグセイムス 平塚四之宮2丁目店	0ww8v15hf3	2y	10e
+セブンイレブン 平塚四之宮7丁目店	0wxgr15hxq	2k	10e
+ローソン 平塚四之宮一丁目店	0wwaf15h63	2n	10e
+ローソン 平塚四之宮七丁目店	0wxn415i0h	2k	10e
+いなげや 平塚四之宮店	0wwgh15h27	5i	10e
+りらく 平塚四之宮店	0wx1i15hnz	50	10e
+ウエルシア平塚四之宮店	0wx5m15hty	2y	10e
+ガリバー 平塚四之宮店	0wwc115hj8	59	10e
+ガリバー平塚四之宮店	0wx3515hog	59	10e
+ハードオフ平塚四之宮店	0wweq15hff	38	10e
+ファミリーマート 平塚四之宮店	0wwbp15hkn	2k	10e
+フォーエル 平塚四之宮店	0ww7215he5	55	10e
+ブックオフ 平塚四之宮店	0wwmb15hko	4k	10e
+ペンギンベーカリー 平塚四之宮店	0wwpa15hj9	m	10e
+マックスバリュ平塚四之宮店	0wwim15hfs	1o	10e
+マックスバリュ平塚四之宮店	0wwim15hfs	4a	10e
+ラビット 平塚四之宮店	0wx7915hqm	59	10e
+ローソン 平塚四之宮店	0wwqe15i02	2n	10e
+大ちゃん 平塚四之宮店	0wwho15hh5	u	10e
+崎陽軒 平塚四之宮店	0wxkp15hyt	l	10e
+日産神奈川販売 平塚四之宮店	0wx9315hu0	59	10e
+熟成焼肉いちばん 平塚四之宮店	0wwt015hkv	4h	10e
+平塚四之宮郵便局	0wwdq15hms	5d	10e
+平塚四之宮霊園	0wwwu15iaw	4c	10e
+平塚国民学校跡	0xgww168o0	57	u8
+平塚園	0xx0h15lnr	5i	bx
+平塚園	0yyk516tt0	5i	186
+平塚園 サイボクハム店	0y25j15kk8	5i	cj
+COCOWASH 平塚土屋	0wvil159de	59	10e
+平塚土屋の直売所	0wwk4159fp	4a	10e
+平塚地下道ミュージアム	0wuqy15h0g	57	10e
+平塚地方合同庁舎	0wvbw15gya	4c	10e
+平塚城伝承地	0xqvt16bmq	57	u5
+平塚塗料店	0wv7015g6b	4a	10e
+平塚夕陽ケ丘第2	0wu9v15hbp	5k	10e
+平塚夕陽ケ丘第3	0wubi15hg7	5k	10e
+サンドラッグ平塚夕陽ヶ丘薬局(調剤窓口)	0wujk15hq5	54	10e
+デイリーヤマザキ平塚大島店	0wy8a15ghj	2k	10e
+平塚大橋	0wv6v15ezi	31	10e
+平塚大橋	0wvcf15etb	4m	10e
+平塚大神 THE OUTLETS 公園	0wzmc15i60	3g	10e
+平塚大神グランド	0wzc415itj	2r	10e
+スリーエフ平塚大神店	0wz1815i8x	2k	10e
+スリーエフ平塚大神店	0wzcl15hzg	2k	10e
+セブンイレブン 平塚大神店	0wzo915hx2	2k	10e
+デニーズ 平塚大神店	0wyti15hxw	1o	10e
+トヨタモビリティ 平塚大神店	0wyu615hxv	59	10e
+山田うどん 平塚大神店	0wzes15hxn	1	10e
+セブンイレブン 平塚天沼店	0wv4315hgx	2k	10e
+吉野家 平塚天沼店	0wv4a15hde	1p	10e
+平塚学園高等学校	0wtxq15hoo	5m	10e	平塚学園
+平塚学園高等学校	0wtxq15hoo	5m	10e	平塚学園商業高等学校
+平塚学園湘南球場	0wt7m15c51	2r	103
+平塚学園 湘南研修センター	0wt8615c5v	3t	103
+平塚学園湘南研修センター	0wstb15c1q	2r	103
+平塚学園高等学校	0wtxq15hoo	5m	10e	平塚学園高校
+平塚学園高等学校	0wtxq15hoo	5m	10e
+平塚宝町	0wuue15h6i	5k	10e
+Polathebeauty平塚宝町店	0wuu315h6x	50	10e
+Polathebeauty平塚宝町店	0wv4m15huy	50	10e
+平塚宝町第4	0wush15h7z	5k	10e
+平塚宮の前第2	0wuzs15h7j	5k	10e
+タイムズ平塚宮の前第6	0wux915h73	5k	10e
+シダックス平塚宮松クラブ	0wv9p15h8t	3i	10e
+FiT24 平塚宮松店	0wv9s15h8r	2p	10e
+平塚宮松町	0wv5w15h3r	5k	10e
+ヤオコー 平塚宮松町店	0wv8i15h5o	2u	10e
+ローソン 平塚宮松町店	0wv3o15h60	2n	10e
+スギドラッグ平塚宮松町店(保険調剤窓口)	0wv8b15h5k	2y	10e
+平塚宮松町第2	0wv9915h6e	5k	10e
+東海道五十三次 平塚宿京方見附之跡	0wuij15fo9	3m	10e
+平塚宿京方見附跡	0wuil15foc	57	10e
+平塚宿本陣旧跡	0wuoh15g46	57	10e
+平塚宿東組問屋場の趾	0wuou15g7q	57	10e
+平塚宿東組問屋場の蹟	0wuoz15g7s	3m	10e
+平塚宿江戸見附跡	0wuse15gl3	3m	10e
+平塚宿脇本陣跡	0wuq115gaw	3m	10e
+平塚宿西組問屋場の趾	0wumx15fzc	57	10e
+平塚宿西組問屋場の蹟	0wun715fzc	3m	10e
+平塚宿鎮守 春日神社	0wupq15fth	57	10e
+平塚宿高札場の蹟	0wupa15g7r	3m	10e
+平塚宿高札場跡	0wupc15g7r	57	10e
+平塚富士見CC	0wv2t158u4	2l	10e
+平塚富士見cc	0wuvk1593w	7	10e
+平塚富士見カントリークラブ	0wusm1599t	2l	10e
+平塚富士見町教会	0wv2z15ga4	4e	10e
+平塚富士見郵便局	0wvdj15g35	5d	10e
+平塚寝装	0uu590qq2h	4a	p7
+平塚居酒屋 とおまわり	0wusz15h0i	1j	10e
+平塚山下店	0wv9l15ea4	1p	10e
+平塚山下郵便局	0wuzk15efq	5d	10e
+平塚岡崎郵便局	0wykv15dfb	5d	10e
+平塚川添遺跡公園	0spmf0mtq6	3g	12y
+平塚工務店	0vlss0ww3z	4a	3j
+平塚工務店	12t6d18poe	3d	hm
+平塚工務店 上ヶ原倉庫	0vn2y0wvya	47	3j
+トノックス 平塚工場	0wvsc15i0e	3d	10e
+フリーデン平塚工場	0wx7215ba6	47	10e
+三菱樹脂 平塚工場	0wwuu15gln	47	10e
+大東化学 平塚工場	0wvd715irg	3d	10e
+日本特殊塗料 平塚工場	0wvlm15i7v	47	10e
+朝日容器工業 平塚工場	0wwk715hwa	2y	10e
+平塚工業	0xwt1161fa	4a	cl
+神奈川県立平塚工科高等学校	0wu9h15g30	5m	10e	平塚工科高等学校
+つかさ 平塚市	0wt27159o2	7	zx
+つかさ 平塚市	0wuxa156y4	7	zw
+座禅川橋(平塚市)	0ww5o15ahq	4m	10e
+座禅川橋(平塚市)	0wwdj15a6j	4m	10e
+平塚市129沿・一徹	0wwv815hm1	1o	10e
+平塚市しらさぎ保育園	0wwo615g2p	49	10e
+平塚市びわ青少年の家 多目的ホール	0wvkk15abr	2s	10e
+平塚市びわ青少年の家 宿泊管理棟	0wvm715ad0	3h	10e
+平塚市まちづくり財団総務施設課	0wurs15ghn	4c	10e
+平塚市リサイクルセンター	0wxla15i6o	47	10e
+平塚市リサイクルプラザ	0wxmd15i15	31	10e
+平塚市中央公民館	0wvaa15gri	3h	10e
+平塚市中央図書館	0wvg515gzx	3p	10e
+平塚市交通安全協会	0wvjx15gxv	3o	10e
+平塚市代官町	0wufi15h78	21	10e
+平塚市休日・夜間急患診療所	0wui315eoq	2h	10e
+平塚市休日・夜間急患診療所	0wx5h15gga	2h	10e
+平塚市保健センター	0wx5i15ggb	2n	10e
+平塚市公所	0ww6615d13	57	10e
+平塚市勤労者共済会	0wv9u15gqr	3o	10e
+平塚市北図書館	0wy8w15hq0	3p	10e
+平塚市南原保育園	0wvg515fdn	49	10e
+平塚市博物館	0wveo15gy9	51	10e
+平塚市博物館	0wymf15bsd	51	118
+平塚市博物館	0wzyf15fn1	51	zy
+平塚市博物館 プラネタリウム	0wvec15gy8	51	10e
+平塚市吉沢保育園	0wvux15ckf	49	10e
+平塚市唐ケ原	0wtly15fm9	1k	10e
+平塚市土屋霊園	0wvyk158s8	3s	10e
+平塚市夕陽ケ丘保育園	0wuag15hcr	49	10e
+平塚市大久保公園	0wv9815flz	2n	10e
+平塚市大神スポーツ広場	0wyxp15iua	3g	10e
+平塚市大神スポーツ広場	0x6b5162k0	2s	10t
+平塚市大神保育園	0wzf115i7j	49	10e
+平塚市大野公民館	0wwuh15hf5	3h	10e
+平塚市子ども教育相談センター	0wv6l15go7	3d	10e
+平塚市学校給食センター	0wypm15il2	47	10e
+平塚市宮の前	0wv3l15hai	21	10e
+平塚市 富士見公民館	0wuzz15fuy	3h	10e
+平塚市平塚球場	0wvrd15g6c	2s	10e
+平塚市役所	0wv9s15h0o	4c	10e
+平塚市役所 なぎさふれあいセンター	0wtux15gyl	4c	10e
+平塚市役所 なでしこ公民館	0wtu615fsd	3h	10e
+平塚市役所 ひらつか市民活動センター	0wume15h5t	4c	10e
+平塚市役所 ビーチセンター	0wtsp15hx9	2r	10e
+平塚市役所 ビーチセンター	0wuk615hlr	2r	10e
+平塚市役所中央公民館	0wvaq15gru	3h	10e
+コーナン 平塚市役所前店	0wvci15h30	36	10e
+ホームセンター コーナン 平塚市役所前店	0wvch15h34	36	10e
+平塚市役所勤労会館	0wv9u15gqo	4c	10e
+平塚市役所南原公民館	0wvni15f5n	3h	10e
+平塚市役所南図書館	0wtux15gyu	3p	10e
+平塚市役所吉沢公民館	0wvy315cip	4c	10e
+平塚市役所子ども教育相談センター	0wv6k15goa	3r	10e
+平塚市役所子育て支援センター	0www015fk5	4c	10e
+平塚市役所岡崎公民館	0wy3l15dtg	3h	10e
+平塚市役所 建築住宅課	0wvak15h09	4c	10e
+平塚市役所旭北公民館	0wvia15dzx	4c	10e
+平塚市役所旭南公民館	0wv7q15ecr	3h	10e
+平塚市役所松原公民館	0wuzh15hfn	3h	10e
+平塚市役所産業振興課	0wvaj15h09	4c	10e
+平塚市役所神田公民館	0wy8w15hqd	3h	10e
+平塚市役所粗大ごみ破砕処理場	0wvp215hp3	4h	10e
+平塚市役所花水公民館	0wu7n15gjs	4c	10e
+平塚市役所金田保育園	0wwnf15epb	49	10e
+平塚市役所金目公民館	0wxaf15ch5	3h	10e
+平塚市役所青少年会館	0wven15h0s	3o	10e
+平塚市役所須賀公民館	0wufv15hr8	3h	10e
+平塚市役所 駅前市民窓口センター	0wuqj15h30	4c	10e
+平塚市教育委員会	0wvam15h0a	4c	10e
+平塚市 教育施設課	0wv9h15h1e	4c	10e
+平塚市文化スポーツまちづくり振興財団	0wv2k15g72	4c	10e
+平塚市文化スポーツまちづくり振興財団 スポーツ事業課	0wvt215gne	4c	10e
+平塚市文化公園	0wvda15gxn	2n	10e
+平塚市明石町 新宿公園-しんしゅくこうえん	0wtue15h20	3g	10e
+平塚市明石町 新宿公園-しんしゅくこうえん	0wub515gmd	3g	10e
+平塚市東部福祉会館白寿荘	0wz0m15ikk	3c	10e
+平塚市桃浜町庭球場	0wu7215glf	2s	10e
+平塚市横内子どもの家	0wy3f15hc2	3h	10e
+平塚市民プラザ	0wusy15gpo	2g	10e
+平塚市民病院	0wvde15f6c	4v	10e
+平塚市民病院駐車場	0wvdo15f3g	5k	10e
+平塚市水産物地方卸売市場	0wu4g15i6b	5i	10e
+平塚市 油そば専門店 やま屋	0wtue15h20	0	10e
+平塚市 油そば専門店 やま屋	0wxy815b5f	0	118
+平塚市消防分団第九分団	0ww0115hb2	4r	10e
+平塚市消防分団第五分団	0wv0315hqw	4r	10e
+平塚市消防分団第八分団	0wvyc15dpj	4r	10e
+平塚市消防分団第十一分団	0wvwe15fjb	4r	10e
+平塚市消防分団第十九分団	0wx4p15ckk	4r	10e
+平塚市消防団第3分団	0wvb115h31	4r	10e
+平塚市消防団第十七分団	0ww8f159ux	4r	10e
+平塚市消防団 第十二分団	0wyqj15i04	4r	10e
+平塚市消防本部	0wvbb15h33	4r	10e
+平塚市消防署南原出張所	0wvd415f0g	4r	10e
+平塚市消防署大野出張所	0wx7w15ggj	4r	10e
+平塚市消防署旭出張所	0ww1715dlp	4r	10e
+平塚市消防署旭出張所土沢分遣所	0wvxx15ciq	4r	10e
+平塚市消防署海岸出張所	0wu0j15gjl	4r	10e
+平塚市消防署神田出張所	0wyfm15hed	4r	10e
+平塚市消防署管理担当	0wvb615h30	4r	10e
+平塚市消防署金目出張所	0wxlv15d27	4r	10e
+平塚市港こども園	0wuc015hn7	49	10e
+平塚市湘南ひらつかパークゴルフ場	0wwcs15bft	2s	10e
+平塚市漁業協同組合	0wu2c15i7n	3k	10e
+平塚市片岡	0wwhm15d4r	21	10e
+平塚市片岡	0wx8c15d22	21	10e
+平塚市片岡	0wxe215czg	21	10e
+平塚市神田保育園	0wykv15i2m	49	10e
+平塚市福祉会館	0wv2i15gfh	3o	10e
+平塚市福祉会館	0wvar15gpq	4b	10e
+平塚市立 さくら幼稚園	0wwpc15hof	49	10e
+平塚市立なでしこ小学校	0wtun15g6d	43	10e
+平塚市立ひばり幼稚園	0ww0e15fbb	49	10e
+平塚市立みずほ小学校	0wxh515c92	43	10e
+平塚市立中原中学校	0wwg315f50	3a	10e
+平塚市立中原小学校	0wvy515fhq	43	10e
+平塚市立八幡小学校	0wvya15ho0	43	10e
+平塚市立勝原小学校	0wv3x15dmh	43	10e
+平塚市立/南原保育園	0wws415fdo	49	10e
+平塚市立南原保育園	0wvgu15fdo	49	10e
+平塚市立南原小学校	0wvgt15fa4	43	10e
+平塚市立吉沢保育園	0wvun15ckw	49	10e
+平塚市立吉沢小学校	0ww4715cez	43	10e
+平塚市立土屋公民館	0wwgd15aap	3h	10e
+平塚市立土屋小学校	0ww7t15a3k	43	10e
+平塚市立土沢中学校	0ww3i15au9	3a	10e
+平塚市立城島小学校	0wy6915fjg	43	10e
+平塚市立大住中学校	0wy3y15ezf	3a	10e
+平塚市立大原小学校	0wvys15g76	43	10e
+平塚市立大野中学校	0wwql15gct	3a	10e
+平塚市立大野小学校	0wwpe15ho0	43	10e
+平塚市立太洋中学校	0wu2n15hj2	3a	10e
+平塚市立太洋中学校	0wucy15i80	3a	10e
+平塚市立富士見小学校	0wv2q15fuv	43	10e
+平塚市立山下小学校	0wuxn15ehv	43	10e
+平塚市立山城中学校	0wv0p15duh	3a	10e
+平塚市立岡崎小学校	0wy7015dot	43	10e
+平塚市立崇善小学校	0wv4w15gpo	43	10e
+平塚市立旭小学校	0wv9v15dw4	43	10e
+平塚市立旭陵中学校	0wvol15d6a	3a	10e
+平塚市立 春日野中	0wr2u154ys	5m	105
+平塚市立春日野中学校	0wv0h15fkt	3a	10e
+平塚市立松が丘小学校	0wwsz15gbu	43	10e
+平塚市立松原小学校	0wv8c15hiy	43	10e
+平塚市立松延小学校	0wvs815e6g	43	10e
+平塚市立横内中学校	0wy9j15hdv	3a	10e
+平塚市立横内小学校	0wy2j15h8b	43	10e
+平塚市立江陽中学校	0wva215gvm	3a	10e
+平塚市立浜岳中学校	0wu4915gm6	3a	10e
+平塚市立港小学校	0wu9l15hn2	43	10e
+平塚市立港幼稚園	0wubi15hmp	49	10e
+平塚市立相模小学校	0wylf15i0c	43	10e
+平塚市立相模小学校	0wziq15ict	43	10e
+平塚市立真土小学校	0wx8h15gyr	43	10e
+平塚市立神明中学校	0wwdx15h05	3a	10e
+平塚市立神田中学校	0wyo815hrq	3a	10e
+平塚市立神田公民館	0wy8w15hqw	3h	10e
+平塚市立神田小学校	0wygd15i1j	43	10e
+平塚市立花水小学校	0wtzl15gnc	43	10e
+平塚市立豊田小学校	0wx2a15fl9	43	10e
+平塚市立金旭中学校	0wwuv15dk6	3a	10e
+平塚市立金田公民館	0wwkq15emi	3h	10e
+平塚市立金田小学校	0wwpo15ecx	43	10e
+平塚市立金目中学校	0wx9p15ck6	3a	10e
+平塚市立金目中学校 五領ヶ台分校	0wwme15cuj	3u	10e
+平塚市立金目小学校	0wx2n15cg9	43	10e
+平塚市立金目小学校 五領ヶ台分校	0wwn715cuh	3u	10e
+神奈川県立高浜高等学校	0wu3915hmz	5m	10e	平塚市立高浜高等学校
+平塚市総合公園	0wuiz15h22	3g	10e
+平塚市総合公園	0wuuq15h76	3g	10e
+平塚市総合公園	0wvml15gax	2n	10e
+平塚市総合公園の大きなイチョウ	0wvrp15gft	3g	10e
+平塚市総合公園ふれあい動物園	0wvo415gh8	3j	10e
+平塚市総合公園 体育館駐車場	0wvsr15g48	5k	10e
+平塚市総合公園 宿泊研修所	0wvmo15g7u	21	10e
+平塚市総合公園宿泊研修所	0wvst15gj2	1v	10e
+タイムズ 平塚市総合公園西第1	0wvsh15g5q	5k	10e
+平塚市美術館	0wvhr15gub	2n	10e
+平塚市美術館	0xp9215ncj	51	vb
+平塚市聖苑	0wysd15ilx	3d	10e
+平塚市若草保育園	0wy4v15h8s	49	10e
+平塚市袖ケ浜ビーチパーク	0wu1l15h4e	4q	10e
+平塚市西図書館	0wuzi15eby	3p	10e
+平塚市軟式庭球場	0wyui15imm	2s	10e
+平塚市金田保育園	0wwng15ep8	49	10e
+平塚市/金田公民館	0wupl15dtd	4c	10e
+平塚市障がい者歯科診療所	0wx4u15gg8	4n	10e
+平塚市高齢者よろず相談センター	0wuzu15fu9	3o	10e
+平塚年金事務所	0wul115h0a	4c	10e
+平塚幸町郵便局	0wu8k15hyn	5d	10e
+平塚幼稚園	0xgv5168nd	49	u8
+平塚幼稚園	0xio9167ip	49	v7
+バーミヤン 平塚広川店	0wwwc15dd3	12	10e
+ローソン・スリーエフ 平塚広川店	0www615dc1	2k	10e
+平塚広川店	0wwqf15dcz	1p	10e
+アルズフーズマーケット 平塚店 食品館	0wunr15gr4	2u	10e
+平塚建商	0y8wk161w9	3d	bt
+平塚建装	13ikw19ksk	3d	hx
+平塚弁財天社	0wv4g15gza	40	10e
+ここち平塚弐番館	0wu6515g34	3c	10e
+平塚御殿1丁目	0wvq515fo3	5k	10e
+平塚御殿1丁目第3	0wvw915fqe	5k	10e
+平塚御殿1丁目第4	0wvs415fi8	5k	10e
+ミニストップ 平塚御殿店	0wvsv15fgs	2k	10e
+平塚御殿郵便局	0ww2615fnt	5d	10e
+ミモザ平塚徳延	0wvit15eim	3c	10e
+ココス 平塚徳延店	0wv9k15elh	4h	10e
+平塚徳延郵便局	0wvin15eq2	5d	10e
+平塚戦国焼鳥信長	0wuvu15gnh	p	10e
+平塚戦災復興事業完成記念碑	0wv6p15gt0	57	10e
+平塚撫子原	0wtz315fql	5k	10e
+平塚支援学校前	0wwuq15dvy	31	10e
+カトリック平塚教会	0wu8s15hb7	4e	10e
+世界心道教 平塚教会	0wx5315gpl	40	10e
+平塚教会	0wuzi15gml	40	10e
+アバカスつくば平塚教場	0yi6n172mb	4c	17b
+平塚整体院	0wuuc15h8w	4f	10e
+平塚整形外科	0t0ec0meu9	2h	12x
+平塚整形外科クリニック	0xz9p15wtb	2h	c7
+やまびこ 平塚整形外科リウマチ科	0wusu15h0m	2h	10e
+平塚整形外科医院	0tmv00nasj	2h	129
+創価学会 平塚文化会館	0ww5p15goa	40	10e
+平塚 文化公園	0wve415gzv	3g	10e
+ひらしん平塚文化芸術ホール	0wuux15gix	3i	10e
+平塚文化芸術ホール前	0wus515gmk	31	10e
+サン・ライフ 平塚斎場	0wypu15idb	3d	10e
+平塚料金所	0wveu15cuk	4c	10e
+平塚新港	0wthy15i7v	4t	10e
+平塚新港フィシャリーナ	0wto115i5x	57	10e
+横浜銀行 平塚旭支店	0wva915e5c	5g	10e
+平塚旭郵便局	0wve315dzb	5d	10e
+平塚明太子	0tqia0n6mf	4a	126
+平塚明太子	0tr2t0n7ue	4a	12a
+平塚明太子	0tsbm0n6xp	4a	12a
+平塚明太子 門司港店	0tw2k0nhyg	5i	12c
+平塚 明洞亭	0wvqw15fy4	14	10e
+ピザハット 平塚明石店	0wv1a15gt5	y	10e
+平塚明石町	0wux115gzs	5k	10e
+銀のさら平塚明石町店	0wuxp15gsd	3	10e
+平塚明石町第4	0wuvh15gv7	5k	10e
+平塚明石町第5	0wuvv15gyc	5k	10e
+平塚明石町第6	0wuxd15gyy	5k	10e
+平塚明石町第7	0wuvz15gze	5k	10e
+平塚明石薬局	0wuyp15gwx	54	10e
+平塚時蔵	1anfr18dxx	3e	4h
+平塚木材	148fc19bds	3d	hs
+平塚木芸舎	1ezlv1bwcd	28	65
+平塚本宿郵便局	0wupq15g8p	5d	10e
+平塚本宿郵便局	0x4z0162oh	5d	10v
+平塚本郷	0wfng16s2b	31	ak
+平塚東中原郵便局	0wwkz15gc9	5d	10e
+平塚東八幡2丁目	0ww2u15hhu	5k	10e
+ローソン 平塚東八幡一丁目店	0wvph15hiz	2n	10e
+デイリーヤマザキ 平塚東真土店	0wx6y15hd9	2k	10e
+平塚松風公園	0wu8115h4u	3g	10e
+平塚果樹園	17kvy18n59	48	169
+レオスイミングスクール平塚校	0wuoz15fh8	34	10e
+ローソン 平塚根坂間店	0wvam15dem	2n	10e
+オハナ平塚桃浜	0wuiq15ggk	57	10e
+auショップ 平塚桜ヶ丘	0wukx15fi6	3y	10e
+サイクルベースあさひ 平塚桜ヶ丘店	0wupu15fgc	2t	10e
+赤から平塚桜ケ丘店	0wuis15fjg	o	10e
+ワコール 平塚梅屋ユーユー館店 - Wacoal	0wusa15h08	2o	10e
+ワットマンスタイル平塚梅屋店	0wurf15h1i	38	10e
+ローソン 平塚横内北店	0wy9z15h73	2k	10e
+平塚横内団地	0wxns15gys	5i	10e
+ミニストップ 平塚横内店	0wxiy15h3b	2k	10e
+デイパーク平塚横内第一	0wygc15h9g	5k	10e
+平塚横内郵便局	0wxob15gz0	5d	10e
+平塚橋	0xgui168tb	31	u8
+平塚橋	0y62215q2x	4m	cd
+平塚橋	0y9dp161fr	4m	bt
+平塚橋	0yaoc15jc2	4m	co
+平塚橋	0yik81727a	4m	17b
+平塚橋の碑	0xgv1168oe	57	u8
+平塚橋ゆうゆうプラザ	0xgsp168tf	4c	u8
+平塚橋交番	0xgwb168r0	58	u8
+平塚橋東詰	0y5zg15qd4	31	cd
+平塚橋特別養護老人ホーム	0xgt6168tx	3c	u8
+平塚橋西詰	0y62r15pz7	31	cd
+平塚歯科	0t2730m4sd	4n	13a
+平塚歯科医師会	0wx5c15gfx	4n	10e
+平塚歯科医院	0xprj16ag2	4n	vi
+平塚歯科医院	0yzi314qyw	4n	178
+平塚歯科医院	165cm1783e	4n	164
+平塚歯科診療所	0wujn15gyh	4n	10e
+神奈川県立平塚江南高等学校	0wvim15fvw	5m	10e	平塚江南
+神奈川県立平塚江南高等学校	0wvim15fvw	5m	10e	平塚江南高校
+神奈川県立平塚江南高等学校	0wvim15fvw	5m	10e	平塚江南高等学校
+平塚沖合	0xnsn164gh	2s	ur
+築地銀だこ 平塚河内ドライブイン店	0wvfw15dy5	4h	10e
+平塚河内マックスバリュチャンスセンター	0wvwp15e0r	2j	10e
+ウエルシア平塚河内店	0wvvn15e1a	2y	10e
+ガスト 平塚河内店	0wva915ebi	1o	10e
+セルフィー平塚河内店	0wvnn15e9f	50	10e
+マックスバリュ 平塚河内店	0wvwn15e1t	4a	10e
+平塚泉土地家屋調査士事務所	0w69g0xrvo	4a	12
+平塚洋服修理センター	0wuqz15gcy	59	10e
+平塚海岸	0wtl015fmf	4q	10e
+平塚海岸	0wtq115gpe	4q	10e
+平塚海岸	0wtqm15hgb	4q	10e
+平塚海岸	0wtue15h20	4q	10e
+平塚海岸ビューポイント	0wtrm15htb	4q	10e
+ガスト平塚海岸店	0wtnz15foj	7	10e
+デニーズ 平塚海岸店	0wtvn15i07	2n	10e
+デニーズ 平塚海岸店	0wtvt15i00	8	10e
+ホワイトエッセンス 平塚海岸店	0wu5r15hbz	50	10e
+庄三郎丸 (平塚港)	0wtt015ibh	59	10e
+平塚港 Hiratsuka Port	0wtso15ibs	4t	10e
+平塚港 浅八丸	0yd1015k16	4h	co
+オニキス 平塚湘南	0wy4r15bst	59	10e
+平塚湘南ロータリークラブ	0wwwt15hs7	3o	10e
+ファミリーマート 平塚湘南銀河大橋店	0wwrc15i5h	2k	10e
+神奈川県立平塚湘風高等学校	0wy6715hox	5m	10e	平塚湘風高等学校
+abba平塚漁業	1bv3918vr4	5i	5e
+平塚漁港の工房 Fish Packing District	0wtvv15ib6	7	10e
+平塚漁港の食堂	0wtux15i5m	8	10e
+平塚漢方堂薬局	0wupx15g9m	54	10e
+平塚灯台(須賀の灯台)跡地	0wtw115i1y	57	10e
+平塚無線商会	0wur615gj2	3y	10e
+平塚焼きうどん 吉坊庵(きぼうあん)	0t3en0mufh	1	13w
+平塚燃料	0xkeg145dm	2e	l6
+平塚燃料店	0zp1y1773l	4a	w6
+伸生会 平塚特別養護老人ホーム	0ww0w15f9c	3c	10e
+バッティングパレス相石スタジアムひらつか	0wvxg15gk7	2r	10e	平塚球場
+平塚球場	0wvzw15gn5	31	10e
+平塚球場 売店	0wvxt15gjr	5i	10e
+平塚理容店	13iv119nwl	50	hx
+平塚生鮮卸売市場	0wuuj15h14	5i	10e
+ソフトバンク平塚田村	0wxth15hyk	3y	10e
+AOKI平塚田村店	0wxop15hyg	2n	10e
+GOLF5 平塚田村店	0wya315hvh	2t	10e
+au ショップ 平塚田村店	0wysf15hxz	3y	10e
+アップル平塚田村店	0wym715hzh	59	10e
+イエローハット 平塚田村店	0wxu015hwg	4a	10e
+カラオケまねきねこ 平塚田村店	0wxxl15hws	2d	10e
+カラオケバンバン平塚田村店	0wyrc15hy6	2d	10e
+カーマホームセンター 平塚田村店	0wyb115huz	36	10e
+ジョナサン 平塚田村店	0wypu15hy2	1o	10e
+スポーツデポ平塚田村店	0wyb715hv0	2t	10e
+ダイソー 平塚田村店	0wy9r15iac	2w	10e
+ドコモショップ 平塚田村店	0wxhh15hx2	3y	10e
+ハッピー 平塚田村店	0wxt515hyq	1o	10e
+ローソン・スリーエフ 平塚田村店	0wy2g15i7a	2k	10e
+日産 平塚田村店	0wy3515hz8	59	10e
+日産 平塚田村店	0wy9x15i08	59	10e
+旬菜酒坊花ぞの 平塚田村店	0wyoc15hzp	1k	10e
+眼鏡市場 平塚田村店	0wxno15hwc	4y	10e
+平塚田村車庫	0wyfg15hpe	3b	10e
+平塚田村道半公園	0wxsa15hrz	3g	10e
+平塚田村郵便局	0wyko15i6w	5d	10e
+平塚町	0utzy0qq7h	3b	p7
+平塚町	0uu8h0qq0b	31	p7
+平塚町	0zc2216ppr	31	vn
+平塚町役場跡	0wurj15gk6	57	10e
+平塚盲学校前	0wvlv15g6z	31	10e
+アール元気 平塚真土店	0wwns15h9m	2u	10e
+シャトレーゼ平塚真土店	0wwtv15h18	1f	10e
+セイムス 平塚真土店	0wx6v15hc3	54	10e
+ファミリーマート 平塚真土店	0wwpq15gs6	2k	10e
+フレシャスマート平塚真土店	0wwtv15h1a	4a	10e
+平塚真田1丁目	0wxx915bzg	5k	10e
+ウエルシア平塚真田店	0wy4t15bf4	2y	10e
+コメリ 平塚真田店	0wy5415bny	36	10e
+ザ・ビッグ 平塚真田店	0wy5m15ba8	2u	10e
+業務スーパー 平塚真田店	0wy4v15bm5	2u	10e
+平塚石材店	13j2019psg	4a	hx
+平塚砂丘	0wtsr15gkf	3g	10e
+平塚碑	0wuqw15fwr	3m	10e
+平塚社会保険事務所	0wul415h05	3w	10e
+平塚神社	0xqzg16bm8	40	u5
+平塚福音キリスト教会	0wufu15hh8	4e	10e
+平塚福音キリスト教会活水聖書学院信徒修行所	0wtv015fd5	4e	10e
+平塚、秦野、伊勢原市の肩こり専門整体ほほえみ整骨院	0x9wd1451b	4f	ky
+平塚税務署	0wvai15h0d	4c	10e
+平塚立野町	0wv5z15gk1	5k	10e
+クリエイトエス・ディー 平塚龍城ケ丘店	0wtyx15gu8	2y	10e
+レモンガススタジアム平塚	0wvx315gdf	2r	10e	平塚競技場
+平塚競技場	0wvx515gdq	2s	10e
+平塚競艇場	0wujb15hvx	31	10e
+湘南バンク平塚競輪	0wuix15i39	2s	10e
+平塚競輪場	0wuk615hvb	2n	10e
+平塚第3公園	0vlp10vsm4	3g	2l
+平塚第一工場	0wz8015imv	47	10e
+平塚第三工場	0wz3w15imo	47	10e
+平塚第二工場(防錆工場)	0wz3v15ine	47	10e
+平塚管材茅ケ崎営業所	0wxe515kyx	4a	11b
+平塚簡易裁判所	0wuws15gar	56	10e
+平塚簡易郵便局	0wdm70zg3i	5d	0
+本陣串や 平塚紅谷町店	0wurn15gyc	1j	10e
+平塚紅谷町第3	0wur115gtx	5k	10e
+平塚紅谷郵便局	0wuqt15gv5	5d	10e
+平塚経済懇話会	0wuua15h43	3o	10e
+トッケイセキュリティー平塚総合体育館	0xacm167si	2r	10a
+トッケイセキュリティ平塚総合体育館	0wvre15g6t	2r	10e
+平塚総合体育館	0wvre15g73	2p	10e
+平塚総合公園	0wy4l15i1p	3g	10e
+平塚総合公園	0xc3y1663y	3g	10b
+平塚緑化建設	13m1u19mlu	3d	hx
+平塚美術館	0wtvv15h9e	51	10e
+平塚義広	0wxud0z9gd	3e	mh
+セブンイレブン 平塚老松町店	0wuwd15hg2	2k	10e
+平塚耳鼻咽喉科クリニック	0xnq815m95	2h	vb
+平塚耳鼻咽喉科医院	0xq5215nfy	2h	ut
+平塚聖マリヤ教会	0wui615h4b	4e	10e
+平塚肉バル ソーレ	0wut315h71	w	10e
+平塚胃腸クリニック	0xptf168nw	3l	vi
+平塚胃腸病院	0xpms168j6	4v	vi
+平塚自動車	0vv8q0vdj8	59	2r
+平塚自動車	0ylp816sg1	59	17d
+平塚自動車ガラス	0wwz815hot	59	10e
+平塚自転車店	0xyrm15xb6	52	c7
+平塚・花巻交流の森キャンプ場	15nza194yj	25	o3
+平塚花水台	0wu3t15g1u	5k	10e
+マツモトキヨシ 平塚花水台店	0wtyt15g7l	2y	10e
+平塚花水台第2	0wtv615g10	5k	10e
+日産神奈川販売 平塚花水橋店	0wuim15fpm	59	10e
+心身統一合氣道・平塚・茅ヶ崎・辻堂教室	0wumj15l7y	4c	11b
+平塚茶や	0p3220nmkj	7	im
+チャイルドマインダー平塚荏原	0xgzl16930	49	u8
+平塚菫平	0wu1y15g8o	5k	10e
+平塚菫平郵便局	0wu0415gb7	5d	10e
+平塚薬局三条高倉	0w61k0xs9b	54	12
+平塚薬局大原	0we4n0xx45	54	18
+平塚薬局菅谷店	0ydw115eyb	54	ca
+セブンイレブン平塚虹ケ浜店	0wtw715glk	2k	10e
+平塚虹ケ浜第2	0wtt915g7j	5k	10e
+平塚袖ヶ浜海岸	0wxcp15b1h	2s	10e
+平塚製菓	0xovo16ep8	1g	u7
+平塚製菓ファクトリーショップ	0xypg186hn	1g	aj
+平塚製菓(ファクトリーショップ直売所.草加店)	0xzb616fz7	1g	d4
+旧横浜ゴム平塚製造所記念館 八幡山の洋館	0wv5w15gvs	57	10e
+スズキアリーナ平塚西	0wues15fjt	59	103
+ダイハツピット平塚西	0wuit15fms	59	10e
+平塚西ロータリークラブ	0wur115gdv	3o	10e
+平塚西八幡4丁目	0ww2815h05	5k	10e
+原価率研究所 平塚西八幡店	0wvi115h4b	7	10e
+焼きたてのかるび 平塚西八幡店	0wvxc15ha7	7	10e
+平塚西友チャンスセンター	0wwj715ggu	2j	10e
+ビッグエコー平塚西口店	0wupz15gwt	3i	10e
+平塚西口診療所	0wung15gmp	2h	10e
+オリックスレンタカー平塚西口駅前店	0wuof15gvp	39	10e
+ダイレクトパーク平塚西口駐車場	0wuoh15gsh	5k	10e
+スギドラッグ平塚西店(保険調剤窓口)	0wuj115fku	2y	10e
+ローソン 平塚西真土店	0wwrm15gzs	2k	10e
+チケパ 平塚西真土第1	0wxis15gum	5k	10e
+平塚西郵便局	0wxjk15d1x	5d	10e
+平塚西郵便局前	0wxjj15d2z	31	10e
+アクロスプラザ平塚見附(北側)	0wuss15gim	2n	10e
+おたからや 平塚見附店	0wuwj15gb6	38	10e
+デニーズ 平塚見附店	0wuzr15ga8	8	10e
+スリーエフ 平塚見附町店	0wuwa15gex	2k	10e
+焼肉きんぐ 平塚見附町店	0wus615gkh	o	10e
+ザ・パーク平塚見附町第4	0wut315gnw	5k	10e
+パークイット平塚見附磯崎	0wv0615gge	5k	10e
+平塚警察署	0wvi415gzy	58	10e
+平塚警察署 南原駐在所	0wvml15f1t	58	10e
+平塚警察署平塚駅前交番	0wutg15h43	58	10e
+平塚警察署 神田駐在所	0wyun15i5u	58	10e
+平塚豊原町	0wv8z15g5x	5k	10e
+ブックオフ平塚豊田店	0wx0g15f7z	4k	10e
+夢庵 平塚豊田店	0wwua15fcd	7	10e
+平塚豊田郵便局	0wwzs15faw	5d	10e
+平塚赤城神社	0yuex15apg	40	16l
+平塚車輌	1dbh31g5g4	59	8k
+平塚農商高校	0wv3j15fec	31	10e
+神奈川県立平塚農商高等学校	0wv7p15fb8	5m	10e	平塚農商高等学校
+いかす平塚農場	0wv6c15czj	5a	10e
+神奈川県立平塚農業高等学校	0wv5v15few	5m	10e	平塚農業高校
+神奈川県立平塚農業高等学校	0wv5v15few	5m	10e	平塚農業高等学校
+神奈川県立平塚農業高等学校	0wv5v15few	5m	10e	平塚農業高等学校初声分校
+セブンイレブン 平塚追分店	0wvmy15gh9	2k	10e
+須坂版画美術館・平塚運一版画美術館	0znqr139h5	51	1ax
+平塚郵便局	0wv8a15grd	5d	10e
+平塚郵便局駐車場	0wv9115gsd	5k	10e
+平塚金田バレーボールクラブ	0wwpa15eay	43	10e
+喜楽丸 平塚 釣り船	0wti615i9b	2s	10e
+セブンイレブン 平塚銀河大橋店	0wwru15ho1	2k	10e
+平塚錦町	0wurx15gm4	5k	10e
+平塚青年館	0wfsg16rxx	31	ak
+平塚青色申告会	0wvi015h4p	2a	10e
+とうふ 平塚食品	10d8w16zc9	4a	w5
+平塚食堂	0wve215hvm	8	10e
+平塚飯店	0wuyt15g8v	12	10e
+平塚養護老人ホーム	0ww0q15f9h	3c	10e
+平塚香貴園	0wr1t0zaiz	1e	lr
+平塚駅シーサイド歯科	0wupx15hdx	4n	10e
+auショップ平塚駅前	0wuue15h4g	3y	10e
+ホテルリブマックスBUDGET平塚駅前	0wuy215h1g	3z	10e
+平塚駅前あやべ皮膚科	0wuqs15h60	2h	10e
+平塚駅前サービスセンター	0wuoz15h3y	3d	10e
+平塚駅前ボックス	0wur415h2f	2j	10e
+平塚駅前ロータリー	0wuro15h36	3b	10e
+平塚駅前交番	0wut815h41	58	10e
+GEKIRIN2 平塚駅前店	0wuso15gzd	28	10e
+りらくる 平塚駅前店	0wurk15h6w	50	10e
+ガスト 平塚駅前店	0wuqa15gze	7	10e
+ダイワンテレコム 平塚駅前店	0wurq15h5y	3d	10e
+マツモトキヨシ 平塚駅前店	0wurg15h60	2y	10e
+吉野家 平塚駅前店	0wuso15h20	1o	10e
+Asiesta平塚駅前店<マッサージ&タイ古式>	0wusl15gx9	50	10e
+平塚駅前眼科	0wuq115h3n	4x	10e
+平塚駅前第2	0wuq115h0s	5k	10e
+平塚駅前郵便局	0wunl15h46	5d	10e
+シンコウパーク平塚駅北口	0wuqr15h79	2n	10e
+ホテルルートイン平塚駅北口	0wut715h0e	2y	10e
+平塚駅北口	0wur315h2z	31	10e
+平塚駅北口タクシー乗り場	0wurq15h27	3b	10e
+平塚駅北口 バスターミナル	0wuu715h35	3b	10e
+平塚駅北口喫煙所	0wurn15h5r	5k	10e
+なまらうまいっしょ 平塚駅北口店	0wuv615h0x	7	10e
+平塚駅北口降車専用バス停	0wutg15h3u	31	10e
+ローソン平塚駅南口	0wunx15h73	2k	10e
+平塚駅南口	0wun915h6n	31	10e
+平塚駅南口バスターミナル	0wumy15h6v	3b	10e
+平塚駅南口バス降車場	0wump15h5j	3b	10e
+平塚駅南口噴水広場	0wun815h5z	3g	10e
+平塚駅南口広場	0wun915h61	3g	10e
+赤から平塚駅南口店	0wume15h53	7	10e
+ザ・パーク平塚駅西口	0wulx15gvn	5k	10e
+ザ・パーク平塚駅西口(バイク)	0wulz15gvj	5l	10e
+ブックオフ 平塚駅西口店	0wupe15gt1	4k	10e
+平塚駅西口第2駐輪場	0wuns15gvp	5l	10e
+平塚駅西口第3駐輪場	0wuo215gtd	2n	10e
+平塚高村団地	0wvbo15dq5	57	10e
+プラスゲオ平塚高村店	0wv7r15dyc	4k	10e
+ミモザ平塚高浜台	0wtz115hrt	3c	10e
+平塚魚市場	0wvia15u7r	5i	11f
+平塚魚市場 厚木支店	0x1vb15i74	5i	100
+平塚魚市場食堂	0x3dd15i0z	3n	100
+平塚鳥見神社	0xwwe171ob	40	a1
+ニラク平塚黒部丘店	0wuim15gec	2j	10e
+平塩の丘	0xa3o13o5w	57	l2
+平塩寺	13ck717e0z	40	jy
+熊野神社(平塩舞楽)	13ckr17dxw	40	jy
+メガネの平増	0daf20gmty	4y	wc
+平壌亭	0w5nq0xezq	7	v
+平壌亭園部店	0wean0x5xv	7	1d
+元祖 平壌冷麺屋のファンページ	0vf5d0wgml	n	3d
+平壌冷麺食道園	0xcrm1693m	14	ue
+平壌冷麺食道園川崎店	0xa8516878	14	10a
+平壌園	1358l18q64	7	h7
+平壌園宮原店	0qw7y0mvxm	o	ym
+平壌園本店	0qt0w0mqgp	7	y3
+平壌屋	0t6t00nues	o	13q
+平壌池	0vs8n1144q	46	sm
+平壌苑	0sgj20onjc	o	di
+平壌苑	0xs8y16dmy	o	vj
+平壌郊外	0uyh40wvhc	57	fs
+平壌館	0t24h0t24q	7	1eo
+平壤亭敷島店	0z6et14uqz	o	16g
+平多整骨院	0y5sx1623t	4f	bg
+串やたる平大倉山本店	0x9oe162kj	1k	10p
+平大周	0xnp515ypp	5j	uy
+平大将	0xth816aj1	12	u5
+平大町変電所	10juj18s7h	4b	13y
+よし平 天ぷら海鮮 揚げたて放題	0xafn173qk	5j	9m
+あじ平天神橋別邸	0vf720x8wv	7	eh
+福島あじ平 天神橋別邸	0vi1c0x8wl	7	ee
+平太	0xme316ht5	7	v0
+平太とガタピシのなが~い一日	0x4s20rz0r	3e	oj
+平太周	0xo30169cz	n	um
+らーめん平太周 五反田本店	0xhgc169uu	n	u8
+平太周 吉祥寺店	0xnp715ypj	n	uy
+平太周 味庵 五反田本店	0xhfo169un	5j	u8
+らーめん 平太周味庵西大島店	0xmia16htt	n	v0
+平太周 味庵 西大島店	0xkum16h38	7	v0
+平太周 味庵 西大島店	0xmwx16j27	7	v0
+らーめん平太周 神保町店	0xn4v16cjl	n	u6
+割ぽう平太郎	0yyts183bx	7	17p
+平太郎	0vhe111mqd	1o	1cz
+平太郎	0zrmt10w5x	1k	iv
+平太郎のたいやき	0w3r610s1n	7	rr
+平太郎浜海水浴場	0yyma184g3	4q	17p
+平子	0we6f10bdc	31	ri
+平子	0wes610hmv	31	rz
+平子2丁目第2	0wdzy10biv	5k	ri
+平子 (N-バス)	0wj6110jje	31	sr
+平子ケ丘町	0wmiy10gu2	31	rq
+平子コミュニティセンター	0wb0s10d7t	3h	rj
+平子ばーがー	0we8r10bb5	1p	ra
+平子ビル・フラワーコーポ	0xq5k16ati	4b	vi
+平子ふとん店	0xp3d16hsm	4a	ub
+平子上池	0wn9h10hk5	46	rd
+平子公園	0vlzv11ayh	3g	sp
+平子公民館	0wmhb10hnv	31	rq
+平子医院	0wgq9108ij	2h	r5
+平子南	0wecl10i2h	31	rz
+平子台	0wfc110k3a	31	rz
+平子小学校	0wb5s10co5	43	rj
+平子工務店	0xjwa15zfn	4a	vh
+平子幼児園	0we4610bgm	3d	ri
+平子時計店	0xs98168kg	55	uv
+平子栗橋	0vyxp0s3tl	31	pf
+平子橋	0wdx010c36	31	ri
+平子橋バス停	0wdx510c3d	31	ri
+平子橋食堂	0wdz710bnn	8	ri
+平子水産	0xtfy16om3	5i	9v
+平子町中通	0wmfc10hg5	31	rq
+平子町長池上	0wmrf10hjt	31	rq
+平子石材工業	0wvee15m4l	4a	11b
+平子第一公園	0we6710bfs	3g	ri
+平子第二公園	0we4810bny	3g	ri
+平子自動車	0xnj616nt9	59	uz
+平子駅前	0vym90s2r1	31	pf
+平子駅前簡易郵便局	0vyoe0s2tk	5d	pf
+平孝	17bjt19nd9	5i	ng
+平孝商店	17bjs19ndb	4a	ng
+平孝酒造	13ijp19nav	1m	hx
+平孝酒造	13il819nbs	3d	hx
+平宇	0vnuh12e21	31	1d6
+平宇生活館	1beyt1d7bi	3h	6r
+アンジェリーク平安	0q6ag0n169	2a	y2
+エムズコート平安	0x8tq167fo	4b	10z
+シティハイツ平安	1328118tuc	37	h6
+セレモニーホール 平安	11f0i14es3	3d	tr
+セレモ平安	0ui070wlet	4a	au
+ハイツ平安	0xpzs16ca2	37	ul
+パラドール平安	0w6770xtoe	37	19
+フォルクスワーゲン 平安	0w8m70xtle	59	18
+フォルクスワーゲン平安	0w7sx0xpvf	59	14
+ペルレ平安	0zsdf10xga	37	iv
+ホテル平安	0xk3t13yn9	1v	l9
+ホテル平安	0z4yh14uz8	1v	16g
+ホテル平安	1c1cn198fw	1v	7i
+ラムセス平安	0zswm10vwx	37	iv
+ラーメン平安	118yi17m5v	n	15f
+リサイクルショップ平安	0xtb1168sx	4a	u5
+レストラン平安	0dl7l0h1ya	7	wb
+中華料理 平安	0vixu0xaru	12	ew
+中華料理 平安	0x1ki15xqp	12	10q
+平安	0dqsm0grqc	1k	wb
+平安	0t54m0nzdw	o	df
+平安	0uj4f0qxti	7	p0
+平安	0v3no0xu2c	5j	gq
+平安	0vcdz0xfnp	7	dy
+平安	0vix60xape	12	ew
+平安	0vrco1199u	o	sm
+平安	0vwss0xr0p	47	u
+平安	0vwxu1039l	3e	rt
+平安	0w4co0xmwe	4a	1a
+平安	0w5qm0xt54	12	19
+平安	0w8s30xufq	7	18
+平安	0wjqg0ztwx	7	s7
+平安	0x14q1604v	5e	10q
+平安	0x2sz161ao	12	10k
+平安	0xpxg1753s	4a	92
+平安	0xq7516mcf	4a	uz
+平安	0xwte16ist	12	by
+平安	0xxkg16py2	3d	9v
+平安	0yoz715ge6	7	cw
+平安	10c0418ssq	7	13y
+菜心酒家 平安	0xrdg16l0h	12	vf
+観光ビジネスホテル平安	0dl7d0h1ya	3z	wb
+ホテル平安 3210円	0slta0mjcw	1v	2b
+セレモール平安おみ	0ymvk15qqs	4a	d7
+平安オート	0w32x0xplb	4a	15
+平安ガレージ	0w5qp0xspq	5k	12
+桜台恵み平安キリスト教会	0xps416922	4e	vi
+桜台恵み平安キリスト教会	0xqc11657j	4e	vc
+平安コンディショニング	0w66q0xsl3	4f	12
+平安コーポレーション	0vrqr120ip	47	1cx
+平安コーポレーション-住宅事業部	0vcp90yink	3d	5
+平安コーポレーション契約駐車場	0viup121eq	5k	1cv
+セレモニーホール平安さかき	0z9gg12zfu	4a	19j
+平安サプライ	1359g18mgx	4a	h7
+平安ジュータン	0w62z0xsgr	4a	12
+平安ネーム	0w3xs0xq35	4a	15
+平安のまち	0u2hd0wjxe	3c	b6
+愛と平安の教会	0x32815i8q	40	100
+平安の桜	0w5ra0xth4	3m	19
+平安の森	0xvrp15mzx	3c	ch
+ホテル平安の森京都	0w6pm0xuab	1v	18
+平安の森記念病院	0vjfo120eo	4v	1cv
+米沢温泉 平安の湯	12fyp1748o	4s	ke
+髪切屋さん 平安の湯店	12fyq1748m	4h	ke
+平安の碑	0uh5q0z5g1	3m	o
+さいくう平安の社	0v5rw0zmao	57	f
+ちかの平安の郷 かめや	0tlyc0xgbe	1a	b7
+平安の里	0wmvt1049a	3c	s8
+平安の間 (卓球コーナー)	0wehz174jz	1k	ak
+平安の風わたる公園	15i61181zm	3g	15z
+平安ハイツ	0xpg915qzs	37	ug
+平安ハウジング	0w4nh0xnip	3d	1a
+ブラザー平安パーキング	0wkka10an3	5k	r8
+第23平安ビル	0xtgx15d8o	4b	vd
+平安フラワー	0x8zv126i0	28	1b0
+平安プラザ	0w2ko13ek9	3d	1dc
+平安ホール	0w52113c7t	3d	1db
+平安ホール本通| 函館平安システム	1aps918ivb	3d	4h
+平安マンション長岡	0vzss0xms0	37	1s
+セレモール平安もちだ	0ykea15or0	3d	d7
+平安モータース	0do6u0gmf1	59	xc
+平安モータース	0w9wi0xqlw	59	14
+平安モータープール	0w5av0xpn6	59	16
+セレモ平安 りんくうやわらぎホール	0uvgb0wstx	3d	fg
+平安ルーテルキリスト教会	0z1eh15m7b	4e	w3
+カルチャーパビリオン平安世田谷	0xk201625d	3d	tz
+龍谷大学付属平安中学校・高等学校	0w4o20xr5j	5m	11	平安中学校・高等学校
+龍谷大学付属平安中学校・高等学校	0w4o20xr5j	5m	11	平安中学・高等学校
+平安丸	0wnu0151eu	4h	105
+平安亀有店	0xsru16j8e	7	vj
+平安二丁目動物病院	0x8zz167dk	3k	10z
+平安互助会 平安祭典	0x8zv126i0	2y	1b0
+平安京と平安宮	0w68m0xqoi	3e	12
+平安京二条大路北側側溝遺跡	0w6h40xrc0	3m	12
+平安京創始待賢御門跡	0w6xb0xrb6	57	10
+京都市平安京創生館	0w6ve0xqde	57	12	平安京創生館
+平安京創生館	0w6vx0xqeb	51	12
+旧 平安京右京三坊北辺並一条 案内板	0w7dw0xpcl	57	14
+平安京大内裏 朱雀門址	0w6gv0xqpp	3m	12
+平安京 安嘉門旧蹟	0w7fm0xqfm	57	10
+平安京左京一条三坊二町跡(上京惣構推定遺構)	0w74b0xrqy	57	10
+平安京朱雀大路と朱雀門	0w69c0xqnt	57	12
+平安京朱雀大路跡 銘板	0w51e0xqqu	57	11
+平安京東洞院大路東側溝跡	0w3y60xs5d	3m	15
+平安京 神泉苑 東端線	0w6c80xr6o	3m	12
+烏丸御池遺跡•平安京跡	0w6980xs1l	3m	12
+烏丸御池遺跡・平安京跡	0w69a0xs1o	57	12
+平安京跡発掘調査記念碑	0w5p00xq6q	3m	12
+平安京跡発掘調査記念碑(推定 源高明 西宮領跡)	0w5p10xq6t	57	12
+平安京跡 神泉苑 西端線	0w6cr0xqzm	3m	12
+平安京高倉小路西側側溝跡	0w6430xs8o	57	12
+大丸別荘 平安亭	0swv10mj91	3z	13h
+平安仏所	0w6bj0xt2f	4a	12
+平安 伏見 天醫稲荷大明神社	0xvyl10yhk	3m	lh
+セレモニーホール 平安会堂	12ekr14sp4	3s	t7
+平安会王子調剤薬局	0xro116b26	54	u5
+セレモニア平安会館	0xem915ylp	3d	109
+平安会館	0w4pb10sx9	4a	rr
+平安会館	0wcj910blc	3s	rj
+平安会館	0wdm310fgt	4a	rc
+平安会館	0wf9a109l0	4a	ri
+平安会館	0wfbo14ix1	4a	1ca
+平安会館	0wh4o0ztyt	4a	rw
+平安会館	0wkct108y4	4a	r8
+平安会館	0wksj109wr	4a	r8
+平安会館	0wroz105za	4b	rs
+平安会館	0wttz105ld	4a	s6
+平安会館	0wvem1060b	4b	s6
+平安会館P	0wdbd10eh1	5k	rj
+セレモニア平安会館 あさお	0xfh015sm9	4a	10d
+平安会館さいわい	0xayn1675b	3d	10b
+平安会館しまだ	0vsx812y8j	4b	1cl
+平安会館 プレア小牧中央	0wrcg10a3r	3d	rp
+平安会館 みどり斎場	0wdcp10eep	4a	rj
+平安会館 みなと斎場	0we2t106vv	2y	rg
+平安会館みやまえだいら	0xenh15yks	3d	109
+平安会館わたりだ	0x9h8168cj	3d	10a
+平安会館 一宮中央斎場	0wt23100d7	3d	r0
+平安会館 一宮斎場	0wtqy101eg	3d	r0
+平安会館 中川斎場	0wf0d105fh	3d	r6
+平安会館 丹陽斎場	0wrjr1021b	3d	r0
+平安会館 今池斎場 別館	0wini10auy	3d	r9
+平安会館 八幡チタソーホール	0w50c106g1	3d	sc
+平安会館 加木屋チタソーホール	0w51p108ck	3d	s3
+平安会館 北名古屋斎場	0wp0i105ff	4a	r2
+平安会館半田中央斎場	0vxsa108sr	31	r3
+平安会館 半田乙川	0vyrm10bqs	4a	r3
+平安会館 半田乙川梅定ホール	0vyrt10bqn	3d	r3
+平安会館南陽富田斎場	0wf73101i4	3d	rg
+平安会館 名古屋斎場	0wksh109wt	2y	r8
+平安会館 名東猪高斎場	0wjg310fts	3d	rb
+平安会館 味美斎場	0wne210aoj	3d	s0
+平安会館 城東支所	0wkby1077u	3d	rk
+平安会館 大口斎場	0ww8c108vl	4a	rl
+平安会館 大府チタソーホール	0w7ew10ckc	3d	rm
+平安会館大府斎場	0w6sa10cbp	3d	rm
+平安会館 大治斎場	0wima101qg	3d	rn
+平安会館 天白斎場	0wgi910fd9	3d	rc
+平安会館 天白高島斎場	0wdm210fgn	3d	rc
+平安会館 安城城南斎場	0w1qj10lrj	3s	ro
+平安会館 安城斎場	0w2z410mo1	3s	ro
+平安会館 家族葬の栞 みよし	0wcij10m3c	3s	qz
+平安会館 家族葬の栞 十一屋	0wcrc104mu	2y	rg
+平安会館 家族葬の栞 岡田チタソー	0w337104v6	2y	sc
+平安会館 家族葬の栞 極楽	0whk210h8a	2y	rb
+平安会館 家族葬の栞 西枇杷島	0wkt61056d	4a	s8
+平安会館 尾張旭斎場	0wll610gsl	3d	rq
+平安会館 尾頭橋斎場	0wgi5107dw	3d	r6
+ユウベル 平安会館 岡山本部	0ve0y0ttji	4a	mv
+平安会館 岩倉斎場	0wros105yo	3d	rs
+平安会館 島田橋斎場	0wf0010dj9	2y	rc
+平安会館 巽が丘チタソーホール	0w2vh1095v	3d	sc
+平安会館 布袋斎場	0wttl105l0	3d	s6
+平安会館 平針赤池斎場	0we3m10h5s	3s	rz
+平安会館 斎奉閣	0w2zc0zlms	4a	6
+平安会館 星崎斎場	0wbra10b21	3d	rj
+平安会館 春日井中央斎場	0woff10ddy	3d	s0
+平安会館春日井東斎場	0wqg010hnu	2y	s0
+平安会館 春日井篠木斎場	0wp1m10epm	4a	s0
+平安会館 昭和川名斎場	0wgze10b9c	3d	re
+平安会館有松斎場	0waop10d1h	4a	rj
+平安会館 木曽川斎場	0wvrd0zyne	3d	r0
+平安会館 末広斎場	0wryf0zz6s	5k	r0
+平安会館 比良斎場	0wmu8107r8	3d	rk
+平安会館 江南斎場	0wvei1060b	3d	s6
+平安会館津北奉閣	0vln50zdoe	4b	l
+平安会館 津島斎場	0wiua0zv8q	3d	s7
+平安会館 浅井斎場	0wvvi102h3	4a	r0
+平安会館 犬山斎場	0wy2z10aad	3d	sa
+平安会館 瑞穂斎場	0wf9c109l1	2y	ri
+平安会館稲沢斎場	0wopp10063	3d	sf
+平安会館 美和斎場	0wki30zzaj	3s	qy
+平安会館 萩原斎場	0wqga0zwsd	3d	r0
+平安会館 豊明斎場	0w9jz10fj4	3d	sn
+平安会館 長久手斎場	0wjeq10ja7	3d	sr
+平安会館長福寺・葬祭部	0wls60zwi2	40	sf
+平安伸銅工業	0vhdv0x7i0	4a	et
+平安保育園	0sa1l0l41s	49	25
+平安保育園	0upkp0u5ce	49	1dt
+平安八ッ橋	0w6z40xtkn	1i	18
+平安公園	0wg090zynw	3g	si
+平安公園	0x8s8167jo	3g	10z
+平安公園グランド	0x3lt162p3	3g	10i
+平安公園グランド	0x51615yf0	3g	10j
+平安公園グランド	0x798161sy	3g	10t
+平安公園プール	0x8rx167gu	34	10z
+平安公園 児童野球場	0x8sp167ms	2s	10z
+平安典礼会館	0wtbd14iym	4b	1co
+平安典礼会館	12wmh17h5s	3d	jr
+平安典礼会館	13c6k17os6	4a	jx
+平安典礼会館 メモリアルホール葉山	13ieo17k17	4a	kb
+平安典礼南会館	0uaqb0q5ru	28	jh
+平安典礼岩国会館	0ucdb0q3v7	4a	jh
+平安写真館	0waok0ycbu	2g	xw
+平安前	0vhd3121o0	31	1cv
+うえの平安医院	0xo7p16e2o	2h	u7
+平安医院	0x9vd169vh	2h	10a
+平安古の総門跡	0uvuw0oep6	57	jm
+平安古公会堂	0uvmh0oewn	3h	jm
+平安古橋	0uvuy0oepk	57	jm
+平安台	0wu2710p0n	31	lq
+平安名	0djbx0gxdm	31	wb
+平安名公民館	0djqo0gx9r	3h	wb
+平安名区児童公園	0djm00gxbi	3g	wb
+平安名埼灯台	0a45s0bpyb	57	wy
+平安名第二公園	0djjm0gxhp	3g	wb
+フューネラル平安和み館	0ymnp15q9l	3d	d7
+セレモ平安 和歌山駅前やわらぎホール	0uhz10wk2n	3d	au
+平安商事モータープール	0vhn00xbnw	5k	ef
+平安商店	168n519c6y	4a	o0
+セレモ平安 土生やわらぎホール	0uyy30wyjj	3d	f5
+平安地蔵	0xrvo166yl	57	uv
+平安埋蔵文化財事務所	0w2c00xs4n	3d	13
+さくら平安堂	0xn9216ht2	4a	v0
+さくら平安堂	0xwil16q3q	4a	9v
+さくら平安堂	0xxpu168l2	4g	cb
+さくら平安堂	0xzqs15wdh	4g	c7
+さくら平安堂	0y1ae16hwv	4a	d9
+たにむら平安堂	0z7160z7hs	1f	zi
+クスリの平安堂	0xjax15yp2	54	v4
+和菓子の平安堂	1aoug18g6e	1g	4h
+寿司 平安堂	0vpuj0vd3l	3	2r
+平安堂	0wz5116qa2	4a	9s
+平安堂	0x7vs126ry	4k	1b0
+平安堂	0xk2316z5i	4g	9a
+平安堂	0xps215c8e	4g	tw
+平安堂	0xst216514	4g	uv
+平安堂	0y0rb12jr2	4k	198
+平安堂	0ybm612uqf	4k	1an
+平安堂	0yx0113mfp	4k	199
+平安堂	0z44f131c7	4k	193
+平安堂	0zocp12zhh	4k	1at
+平安堂	0zp94138g4	4k	1ax
+平安堂	12gzx151au	1f	t8
+生花の平安堂	1aoug18g6e	28	4h
+軽井沢書店	0z13d13x5n	4k	1ap	平安堂
+平安堂あづみ野店	0yxue12ex8	4k	19q
+平安堂 あづみ野文具館	0yy3112e2z	51	19q
+さくら平安堂 イオン葛西店	0xl2j16kc8	4a	uz
+平安堂セレモニーホール	13us217p61	3d	k0
+平安堂 上田しおだ野店	0z44v131b4	4k	193
+平安堂 上田店	0z5gz133ug	4k	193
+漆芸舎 平安堂京都	0w8pb0xr2j	28	14
+gashacoco 平安堂伊那(カプセルトイ専門店)	0y0rd12jrc	4k	198
+平安堂 佐久インターウェーブ店	0ywyx13mjc	2j	199
+平安堂内科	0xmwb16wui	2h	a6
+平安堂印章	0vf2h0x8ha	4g	eo
+平安堂塩尻店	0yk0812hrw	4k	19k
+gashacoco 平安堂川中島(カプセルトイ専門店)	0zkoi12x53	4k	1at
+平安堂 川中島店	0zko512x52	4k	1at
+平安堂 座光寺店	0xad912a2w	4k	1b0
+平安堂 更埴店	0zfcz12udr	4k	19d
+平安堂書店	0w5zr0xsqc	4k	12
+平安堂 東和田店	0zp2t1329e	4k	1at
+平安堂梅坪	0uskn0qjli	5i	pe
+平安堂梅坪	0uu7d0qqwh	7	p9
+平安堂 梅坪 ゆめタウン広島店	0ut9j0qppg	1i	p9
+平安堂 梅坪 ゆめタウン廿日市店	0uqwx0qfuu	28	pi
+平安堂梅坪広島駅ビルアッセ店	0uuvi0qqmm	7	p9
+平安堂梅坪福屋八丁堀本店	0uuly0qpm8	1o	p7
+平安堂清水店	0zrjr10x8z	1i	iv
+クスリの平安堂狛江東野川店	0xjav15yp1	2y	v4
+gashacoco 平安堂若槻(カプセルトイ専門店)	0zqob131or	27	1at
+平安堂 若槻店	0zqo9131om	4k	1at
+平安堂薬局	0w62q0xsof	54	12
+平安堂薬局	0wxwa163c4	54	10x
+平安堂薬局	0xja315ymm	54	v4
+平安堂薬局	0xmsa172fk	54	9a
+平安堂薬局	12ck814p81	54	td
+平安堂薬局	189w817xxc	54	1c1
+平安堂薬局あらき店	0wz670r7hl	54	od
+平安堂薬局コスメコーナー藤崎店	189x117xxh	54	1c1
+平安堂薬局 並木店	0wxw0163ca	54	10x
+平安堂薬局 桜木町店	0x3ys162s8	54	10i
+平安堂薬局渡橋店	0wxuv0rbhk	54	od
+平安堂薬局港町店	0x3xp162wj	54	10i
+平安堂薬局 西野川店	0xja815ymc	54	v4
+平安堂薬局馬車道	0x3zo1633y	54	10i
+gashacoco 平安堂諏訪(カプセルトイ専門店)	0ybmc12uqm	27	1an
+平安堂錦糸町店	0xn7z16gqt	4g	ub
+平安堂鍼灸治療院	0xqze16ppj	4f	9n
+平安堂長野店	0zode12zhv	4k	1at
+平安堂 須坂店	0zp91138ga	4k	1ax
+gashacoco 平安堂飯田(カプセルトイ専門店)	0x7vx126rp	4k	1b0
+さくら平安堂 鴻巣店	0yf7a15te4	4g	dd
+平安女学院中学校	0w6x90xrx4	3a	10
+平安女学院高等学校	0w6x10xrxo	5m	10	平安女学院中学校
+平安女学院高等学校	0w6x10xrxo	5m	10	平安女学院中学校・高等学校
+平安女学院中学校高等学校入試センター	0w6wc0xrwe	3a	10
+平安女学院大学	0vv8z0xekt	31	fv
+平安女学院大学 京都キャンパス	0w6wn0xrxl	3t	10
+平安女学院大学付属こども園	0vv6b0xelf	49	fv
+平安女学院大学入学センター	0w6wt0xrwj	3t	10
+平安女学院大学図書館	0vv860xemp	3p	fv
+平安女学院大学有栖館有栖川宮旧邸	0w6yn0xrzh	51	10
+平安女学院大学東	0vv2d0xewc	31	fv
+平安女学院大学 高槻キャンパス	0vv830xelo	3t	fv
+平安女学院大学 鳥丸校舎	0w70l0xrzc	3t	10
+平安女学院高等学校	0w6x10xrxo	5m	10
+龍谷大学付属平安中学校・高等学校	0w4o20xr5j	5m	11	平安学園
+平安宮一本御書所跡	0w6yg0xqzh	57	10
+平安宮主水司跡	0w6sj0xr2h	57	10
+平安宮内裏内郭回廊跡	0w6xx0xqsb	57	10
+平安宮内裏南限と建礼門跡	0w6wi0xqvm	57	10
+平安宮内裏宜陽殿跡	0w6yv0xqw8	57	10
+平安宮内裏承香殿跡	0w70s0xquj	57	10
+平安宮内裏昭陽舎跡(梨壺)	0w7100xqwj	57	10
+平安宮内裏淑景舎跡(桐壺)	0w72g0xqwl	57	10
+平安宮内裏清涼殿跡	0w70a0xqtc	57	10
+平安宮内裏紫宸殿跡	0w6yt0xquv	57	10
+平安宮内裏綾綺殿跡	0w6zw0xqvy	57	10
+平安宮内裏飛香舎跡(藤壺)	0w71d0xqsq	57	10
+平安宮内酒殿跡発見の井戸と木簡	0w7100xr1x	57	10
+平安宮 北西域と漆室跡	0w7bp0xqbu	57	10
+平安宮大蔵省跡	0w7bv0xqym	57	10
+平安宮式部省跡	0w6ih0xqwu	57	12
+平安宮朝堂院北回廊跡	0w6v40xqpr	57	10
+平安宮朝堂院大極殿跡	0w6va0xqo7	3m	12
+平安宮朝堂院小安殿跡	0w6uj0xqp8	57	12
+平安宮朝堂院昭慶門跡	0w6vh0xqpb	57	12
+平安宮朝堂院跡	0w6ts0xqo1	3m	12
+平安宮西限と藻壁門跡・左馬寮跡	0w6tw0xq7u	57	12
+史跡 平安宮豊楽殿跡	0w6sj0xqih	3m	12
+平安宮跡図	0w6t30xqpc	57	12
+史跡 平安宮跡 豊楽殿跡	0w6t20xqih	3m	12
+史跡 平安宮跡(豊楽殿跡)管理地	0w6s70xqjd	3m	12
+平安宮跡豊楽院跡	0w6sy0xqih	3m	12
+平安宮造酒司跡	0w6uy0xqdv	3m	12
+平安宮釆女町跡	0w76i0xqq7	57	10
+平安寺	0e06x0h34a	40	wr
+平安寺	0sdtn0lviu	40	24
+平安寺	0w5n40xof7	40	16
+平安寺	18qx519swd	40	1bi
+有職京人形司 平安寿峰	0w75m0xn4d	27	16
+平安小学校	0x8xv167gb	43	10z
+平安小学校前	0x8yt167d6	31	10z
+平安小学校歩道橋	0x8y1167do	4m	10z
+カルチャーパビリオン平安小岩	0xq7916mcb	3d	uz
+平安山医院	0e5tz0h320	2h	wr
+平安山商店	0dbif0gh9a	55	xe
+平安山宝石店本店	0dbkb0gh8x	55	xe
+龍泰禅寺	0se5d0m2ca	40	1w	平安山龍泰寺
+平安山良畴寺	0wxsr0yvq5	40	xx
+平安工房	0xn9a16clc	4a	u6
+平安幼稚園	0dgvy0gosu	49	wx
+平安幼稚園	0wvq81031c	49	r0
+平安幼稚園	0xj3x166fq	49	tz
+平安座東公園	0dlc10h1tw	3g	wb
+平安座海中大橋	0dkjv0gyoa	4m	wb
+平安座海中大橋	0dkjx0gyt9	4m	wb
+平安座自治会 - 沖縄本島東海岸・海中道路を渡って行く島の島人集団 -	0dl9q0h1ow	3o	wb
+平安座西公園	0dl8m0h152	3g	wb
+平安座郵便局	0dlc40h1i9	5d	wb
+平安建設	0w4aa0xn5y	2a	1a
+平安建都千弐百周年記念碑	0w6jt0xtqx	3m	18
+平安建都千貳百年記念 頼山陽詩碑	0w6jv0xtqi	57	18
+平安弁当	0dln60gqus	l	x3
+十三重層塔(平安後期)	0vhwh0y400	3m	gb
+平安徳義会乳児院	0w1l10xkw0	3c	1a
+平安徳義会養護園	0w1l10xkw0	3c	1a
+平安整骨院	0xpuz16d4s	50	ve
+平安朝御牧馬寮古址	0vxah0xq8e	3m	u
+セレモニーホール平安 東御	0z21t13b8y	4a	1a8
+平安染工	0w5vj0xrgv	4a	12
+平安染工	0w5wi0xrlv	4a	12
+平安楼	0x7mq14b8e	12	kw
+平安楼	0yb4r14ykt	12	d1
+平安楽	0yll210zbs	1o	ml
+平安楽市	0w6cl0xtsk	44	18
+セレモ平安榎原やわらぎホール	0ujzv0wf8v	4a	au
+平安橋	0uvuc0oepc	4m	jm
+平安橋	0vzzm0vte4	7	2n
+平安橋	0xn6m15rm4	4m	u9
+京菓子司 平安殿	0w8c50xrte	1g	10
+御菓子司 平安殿	0w6810xtsc	5i	19
+平安殿 本店 甘味処	0w67v0xtsp	1c	19
+セレモ平安 永穂やわらぎホール	0ujus0wokk	3d	au
+平安治療院	0t3xc0m6we	4f	13a
+平安法衣店	0w4qa0xs32	4a	11
+平安湯	0w71b0xtsk	4s	18
+平安湯	0x9ax167el	50	10z
+平安湯お客様専用駐車場	0w70u0xtsw	5k	18
+平安湯 京都	0w70y0xtsg	4h	18
+平安理容	0wkko109gj	50	r8
+平安産業	0yujy13g0v	3d	199
+平安町一丁目	0x99p1679s	31	10z
+平安町町会	0x94v167f9	3h	10z
+平安畳	0w3dy0xov1	4a	1a
+平安病院	0dd430gk0v	4v	x4
+社会 へいあん 平安病院	0dd3u0gk03	4v	x4
+平安病院前	0dcxu0gk42	31	x4
+若・平安白川ホテル	0w66o0xtnu	1v	19
+セレモ平安 直川やわらぎホール	0ukfb0wlu8	3d	au
+平安看護婦家政婦紹介所	0w7kq0xsmw	3c	10
+平安社受付問い合せ	0rc7v0l4zf	3d	190
+平安社諫早斎場	0rihx0ll1d	3d	18y
+平安神宮	0w6nl0xtte	40	18
+平安神宮会館	0w6l20xtwt	4b	18
+タイムズ平安神宮前	0w6b00xtti	5k	19
+今昔 平安神宮前パーキング	0w6b10xtuw	5k	19
+小倉山荘 平安神宮前店	0w6970xtsl	28	19
+平安神宮前 紅八重枝垂桜	0w6ik0xtre	3g	18
+JP 平安神宮前駐車場	0w6a90xtul	5k	19
+平安神宮前駐車場	0w6ab0xtun	5k	19
+平安神宮 右近の橘	0w6nz0xtrn	57	18
+平安神宮和傘屋北斎グラフィック	0w6kk0xtq6	4a	18
+平安神宮大鳥居	0w5eo0xra0	57	11
+平安神宮大鳥居	0w6cw0xtse	57	18
+京都おうち 平安神宮店	0w67h0xtso	28	19
+小倉山荘 平安神宮店	0w69d0xtte	5i	19
+キョウテク 平安神宮東パーキング	0w6n70xtyo	5k	18
+平安神宮社号標	0w6h40xtsu	3m	18
+平安神宮神苑	0w6nw0xtql	3m	18
+平安神宮西	0w6iy0xtku	5k	18
+平安神宮西第2	0w6ou0xtj6	5k	18
+平安神宮観光バス駐車場	0w6kp0xtmo	5k	18
+平安神社	176he18lc1	40	169
+平安祭典	0opgl0miz5	4a	1gd
+平安祭典	0oqjb0mjdq	4a	1gd
+平安祭典	0orwr0mjs5	4a	1gd
+平安祭典	0p5gr0n2wm	4a	1gc
+平安祭典	0rehl0mvz6	4a	yt
+平安祭典	0rfk10n15z	3d	yp
+平安祭典	0u43i0rv02	3d	qg
+平安祭典	0uzb90r8o1	3d	pj
+平安祭典	0vj0e0wo88	4a	3b
+平安祭典	0vjyv0w6qd	4a	3c
+平安祭典	0xk7216lf8	4a	uz
+平安祭典	0xnuv164gg	4a	ur
+平安祭典ウェルライフホール	0xn9516hhw	3d	v0
+平安祭典さくらホール松尾	0x80s12993	3d	1b0
+平安祭典ファミリーホール伊賀良	0x7rv12600	3d	1b0
+平安祭典ファミリーホール伊那	0xwxm12gt7	2y	198
+平安祭典ファミリーホール高森	0xb9512b50	2y	1b4
+平安祭典三次会館	0vq4n0rivb	3n	ox
+平安祭典 上郷	0xajm1289e	40	1b0
+平安祭典上郷斎場	0xak51288q	3d	1b0
+平安祭典 今治セレモニー会館	0u43p0rv0i	4a	qg
+平安祭典 今治北セレモニー会館	0u7650rtrg	3s	qg
+平安祭典 今治南セレモニー会館	0u44n0ru5v	4a	qg
+平安祭典 今治東セレモニー館	0u3o00rw9g	4a	qg
+平安祭典伊敷会館	0ow500mkfa	4a	1gd
+春日野 平安祭典会館	0viic0wl2l	4a	36
+平安祭典伯耆会館	0x26v0sps8	28	1f6
+平安祭典姶良加治木	0p5fy0msut	4a	1ft
+平安祭典安来会館	0x2f40sdil	2a	oh
+平安祭典 宍道湖会館	0x4w30s0jz	4a	oj
+平安祭典山本斎場	0x58y1222n	3d	1b0
+平安祭典岡山中央会館	0veb90tsom	3i	mv
+平安祭典川路斎場	0x3rb12687	3d	1b0
+平安祭典 広島南会館	0utjf0qpur	3s	p9
+平安祭典 広島南会館ウイングホール	0utjz0qpwr	3s	p9
+平安祭典広島東会館	0uu310qs2y	3d	p9
+平安祭典 廿日市会館	0ur140qebj	40	pi
+平安祭典松江会館	0x2mn0s058	4a	oj
+平安祭典 松江城西ウィングホール	0x65w0ryi8	4a	oj
+平安祭典熊本清水会館	0rhae0mz9l	4a	yp
+平安祭典熱海	0wc8e14v3i	3d	1d1
+平安祭典 神戸会館	0vgjd0wipz	4a	37
+平安祭典米子会館	0x3ov0skif	28	1f6
+平安祭典美すず斎場	0xy9q12m3d	2y	198
+平安祭典葛西会館	0xk6z16lf6	3d	uz
+平安祭典 行徳相之川	0xlou16nek	3s	9n
+平安祭典辰野斎場	0y9gq12k1z	4a	1aq
+平安祭典高円寺会館	0xnut164gc	3d	ur
+平安祭典 鹿児島会館	0otdv0mmvs	4a	1gd
+平安祭典鼎斎場	0x8xc126b5	3s	1b0
+平安稲荷社	1689h19dal	40	o0
+セレモ平安 紀ノ川	0ujki0whwi	4a	au
+セレモ平安 紀三井寺やわらぎホール	0uend0wjiy	3d	au
+小川珈琲 平安茶寮	0w6jb0xtpa	1c	18
+平安荘	10kf218ry0	1s	13y
+平安荘	1dd6w17zr1	1s	70
+平安葬祭 セレモニーホール平安沼津北会館	0wef614er3	3d	1cu
+平安蒸工場	0w2nj0xq8z	55	15
+平安薬局	0wslm159wy	54	zx
+平安薬局	0x2l115wus	54	10l
+平安薬局	0xyoo15jo6	54	bx
+平安薬局 小田原店	0woui152bm	54	105
+平安薬局 新横浜店	0x8d1161bc	54	10p
+平安製作所	0x3mz0yd1e	47	xy
+天理教 平安西分教会	0w6ct0xsj2	4e	12
+平安設計	0xqz3169ne	4a	u5
+平安警備保障	1dk3v19olo	3d	6b
+平安貴族のの暮らしと文化	0w4ze0xqio	3m	11
+シーズンコート平安通	0wkf510agn	2n	r8
+平安通	0wkhe10abg	31	r8
+平安通1丁目	0wkhl10aav	5k	r8
+平安通 バス停(名古屋市営バス)	0wkjh10ab0	3b	r8
+長命うどん 平安通り店	0wkkw10ab8	1	r8
+平安通四丁目	0wkdz10akf	31	r8
+平安通整骨院	0wkov10ac5	4f	r8
+平安通歯科クリニック	0wkl110abq	4n	r8
+上飯田線 平安通駅	0wkk310ab4	3b	r8
+平安通駅 (Heian-dori Sta.)	0wkiu10ac3	3b	r8
+平安速算会醍醐教場	0w1hl0xwax	3u	13
+比叡山と平安遷都	0waqp0xy68	3e	xh
+平安遷都千百年紀念塔	0wahe0xvvg	57	18
+ヤキトリハウス平安郷	0xh8u15y04	p	108
+平安郷	0w7j50xmu8	3g	16
+平安郷 Heiankyo	0w7cg0xmps	3o	16
+平安鍼療室	0v4t70tkh9	2h	mo
+仏壇の平安 長久手店	0wikw10j31	4a	sr
+よこすか平安閣	0wr6p165i2	2a	110
+ハートピア平安閣	0vq7s0rk52	2a	ox
+ベルクラシックリアン平安閣	1cx3p1advo	2a	4r
+平安閣	0sc390qxo2	12	qn
+平安閣	0sd7e0ovb5	7	dk
+平安閣	0y05q164b8	50	bl
+平安閣	0yl7615r10	55	d7
+平安閣	18mmt18hj8	4a	1c5
+平安閣	1dqfv1anof	3z	5l
+平安閣CACITA雫 tsutsui	18kn718isu	4a	1c5
+平安閣 CASITA	18mnj18hhz	4a	1c5
+平安閣CASITA katta光	18mfi18hp5	4a	1c5
+平安閣 アネックス	18mnt18hgw	4a	1c5
+リンクモア 平安閣カシータ	18mnr18hgu	4a	1c5
+平安閣 ひろば店	0ur0g0u3ts	12	1dt
+たねがしま平安閣ビューティサロン 髪風洗	0mz4e0njgu	50	1g8
+平安閣みまき	0z2aa13ab7	2a	1a8
+平安閣 三越前店	0uqz20u450	12	1dt
+平安閣四日市	0w3c60zl8u	2a	6
+リンクモア平安閣市民ホール(青森市民ホール)	18mzy18fsh	3i	1c5
+平安閣平安会館一宮西斎場	0wthb0zy37	3d	r0
+平安閣本社葬祭部平安会館平安ふれあい会館	0wini10auy	55	r9
+平安閣東津留店	0sdlw0oxim	o	dk
+平安閣衣裳店ピュアハート	0x9m11691k	3d	10a
+平安閣西内町パーキング	0ur1y0u3u8	5k	1dt
+平安閣諌早サンプリエール	0ri3p0ljyd	3i	18y
+平安院	0xpqr15r2f	40	ug
+平安院	0xps215qxb	40	ug
+平安陶花園	0w3wd0xt5t	4a	19
+平安陸送 本社	0w29c0xscq	4b	13
+平安食堂	0r7j90iyrl	8	18h
+平安食堂	0vyuu10exi	8	su
+平安食堂	0yd891719i	8	17b
+平安食堂	11atx17khb	8	15f
+平安飯店	0x3ev162i1	12	10i
+平安養育院	0w5sc0xtkp	3c	19
+平安養育院 東樹棟	0w5sg0xtl0	4b	19
+京都府警察 平安騎馬隊	0w9zm0xu2x	58	18
+平安騎馬隊	0w9x20xu2m	58	18
+龍谷大学付属平安中学校・高等学校	0w4o20xr5j	5m	11	平安高等学校
+仏壇の平安 黒川店	0wkxn108y3	4a	r8
+平宗	0vbcd0xq53	28	gl
+平宗	0vgq40xxha	5i	gb
+平宗	0vgrx0xwoe	28	gb
+平宗三条角振店	0vgv30xxac	5i	gb
+平宗 三条通店	0vguz0xwtq	3	gb
+平宗京都店	0w47r0xrun	7	11
+平宗 吉野本店	0uung0xzoa	7	g5
+平宗 大和八木店	0v3ui0xuj7	3	gq
+平宗 大阪上本町店	0vflp0x9ja	3	eh
+平宗 大阪難波店	0vfq90x7x1	3	eb
+平宗 奈良店	0vgq30xxhc	3	gb
+総本家 平宗 本社工場	0vawf0xv13	5i	ga
+平宗 柿の葉ずし 登大路店	0vh1d0xxda	5j	gb
+平宗梅田店	0vic00x7sg	3	ee
+平宗 法隆寺店	0vbbx0xq5q	3	gl
+平宗登大路店	0vh1n0xxdk	3	gb
+平宗盛卿終焉之地(平家終焉の地)	0wc0k0yg1f	57	xw
+平宮	0xveb15hss	47	bx
+ニュー平家	0w26x0xsfe	1k	13
+平家	0se1c0oy53	7	dk
+平家	0umzh0qedu	7	pi
+平家	0xa6d1686f	7	10a
+平家	0xi7415vfg	5j	108
+平家	0xpti1774g	7	91
+平家	0xpxm1693i	1k	vi
+平家	0xr0h169j4	12	uv
+平家G33	0w2130xs56	4b	13
+平家ヶ城山	0vj4b0quz3	45	oz
+平家ヶ岳	0uot70pi6o	45	jh
+平家そば処 交流庵	0wh7x0vhiq	0	3f
+平家そば志おや	10crd15zkw	0	vw
+平家の一杯水	0txx00ni2j	57	j9
+産湯井 / 平家の一杯水(門司側)	0tx1q0nhu9	57	j9
+民宿 平家の宿	0tq1l0u76l	3z	pr
+揚羽前	10cuy15zpo	31	vw	平家の庄前
+平家の滝	0t79v0srqg	4u	1eo
+平家の茶屋	0t8i40tg5g	1c	1em
+平家の郷	0pjft0oi29	q	i7
+平家の郷 入間館	0xx0415kxs	7	bx
+平家の郷八王子館	0xiup15hp9	q	u3
+平家の郷南館	0pgnf0oghp	1o	i7
+平家の郷大塚店	0pjd80ofdz	q	i7
+平家の郷 大塚本館	0pjbt0ofh1	5j	i7
+平家の郷宮崎東館	0pjxe0ojmq	q	i7
+平家の郷 小平館	0xpuj15ou5	q	ug
+平家の郷新別府店	0pkak0ojss	1o	i7
+平家の郷熊本店	0re0b0n0wp	1o	ys
+平家の郷 町田館	0xfgn15js8	1o	v6
+平家の里	0qswg0nhzw	51	y3
+平家の里	0xplj12qkj	o	198
+平家の里	10cr915z6n	51	vw
+平家の里 切山	0u1sv0t8ce	57	ql
+平家一門の墓	0tx4x0ngq5	4c	j9
+志戸桶 平家上陸の地	0hxd60lhye	57	1fn
+平家上陸之地	0hxd60lhyu	3m	1fn
+平家亭	0dbv80ggkd	1k	xe
+平家具店	0xo76165i5	3x	u1
+平家城山	0qj5j0lsai	45	yc
+平家城跡	0n5x90m2zk	3m	1fb
+平家城跡	0n8lq0l9ey	3m	1fb
+平家寿司	0rcke0mwau	3	yr
+平家屋	0ribo0n9uj	4a	yz
+平家屋敷	0tr8r0tjda	3d	pr
+平家屋敷民俗資料館	0tr7b0tjc9	51	pr
+平家屋敷跡	0uoc10phul	3m	jh
+平家山	0sgdx0o4cp	45	ds
+平家山	0ud6f0q41r	45	jh
+平家山	0vk8s0qod9	45	oz
+平家岳	0xvwc0zu1f	45	mi
+平家工房スマイルホーム	0vw3z0vzgc	3d	2u
+平家工房みとも	0u30d0pgvw	3d	j8
+平家平	0tly70sk9s	45	qp
+平家平	0tnc70ufkw	45	qa
+平家平	0y9380zc8d	45	11m
+平家平温泉	106ee15oaj	31	vw
+平家平温泉 御宿こまゆみの里	106dw15o6t	1s	vw
+平家庭園	10gbs0zx6b	3g	zk
+平家最中	10cxq15zta	7	vw
+平家本陣	0qq4i0o04b	7	ig
+平家本陣	0qqgd0nzk5	7	ig
+平家本陣	10cqy15z8i	1v	vw
+平家池	0wufp15wuf	46	11f
+平家清平衛	0ygfl15o5a	7	cw
+平家湯波	10cte15z8x	3d	vw
+平家眼科クリニック	0wauz0ya2x	4x	xi
+平家穴	0t0bk0sap5	57	1ej
+平家窯	0secm0odvf	2g	ds
+湯布院 平家窯	0sec50obg5	2s	ds
+平家終焉の地	0wapj0yby5	57	xw
+平家茶屋	0txmk0nhhm	1c	j9
+平家茶論	0wiz6107u9	1a	r5
+平家荘	0qw4k0nh0y	1s	y3
+平家荘	0tq3z0tswz	1s	pr
+平家落人民俗資料館	10cws15zs6	51	vw
+平家落人民俗資料館	10cxb15yi4	51	vw
+平屋専門店 平家製作所| 藤城建設	1dkmu19ybe	3d	6f
+平家谷そうめん流し	0sz8b0qko7	2	qj
+平家谷自然公園	0syan0qkix	3g	qj
+平家谷花しょうぶ園	0uv3x0sm0n	3g	po
+平家谷菖蒲園	0uuil0sk3t	3g	po
+平家越え	0whok142ot	57	1cj
+平家越え橋	0whnc142lz	4m	1cj
+平家越の碑	0whnj142mc	3m	1cj
+平家越橋	0whnw142l0	31	1cj
+平家越碑・東海道道標(源平合戦)	0whnh142md	57	1cj
+ループ 平富ビル	0xmpq16d7h	2n	u6
+平富ビル	0xmpr16d7c	3n	u6
+平富 仙台営業所	1349p18w3v	3d	h6
+平富恵スペイン舞踊研究所	0xmlv16dfm	2s	u6
+かっ平寿司	0wodh14tzw	3	119
+じん平寿司	0vaos0xdvi	5j	ei
+まん平寿司	0uuf90wrnt	5j	fk
+平寿司	0xo8g16am4	3	ul
+平寿司	1dfuw19li2	3	6i
+平寿苑	15aop17wjh	3c	15z
+平将門の首塚	0xmg416cw7	57	u6
+平将門像	0ydr316m92	57	17l

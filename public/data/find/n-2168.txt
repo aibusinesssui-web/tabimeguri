@@ -1,0 +1,2597 @@
+道東食材居酒屋 さかまる	1d9gm1g9nc	1j	8k
+道東飼料	1datu1g620	2a	8k
+道東鶏卵	1da721g8fc	4a	8k
+駅の道 松原	0v2170ztka	1k	2
+手打そば 道林	0vkvh0vz4j	0	3h
+道林(のみバス)	0z8nl0z8zo	31	zr
+道林児童公園	0yz4p14t38	3g	178
+道林寺	0tjac0wvfh	40	an
+道林寺	0v7er0xglg	40	fm
+道林寺	0vi8311snh	40	1cv
+道林寺	0vmeh0tus8	3w	mv
+道林寺	0xgd815g6k	40	v6
+道林寺	0xp8a16fue	40	u7
+道林寺	146tt16daj	40	ko
+道林寺公園	0z8mo0z8nm	3g	zr
+道林寺参拝者専用駐車場	0vi6f11snd	5k	1cv
+道林寺団地の公園	0zp1f10495	3g	ix
+道林寺跡	0z8n20z8sa	57	zr
+道林寺駐車場	0vi6p11spv	5k	1cv
+道林町公民館	0z8o60z8qw	3h	zr
+プログレス道栄	1dgcl19oxq	4a	6i
+道栄商事	1ehef1azya	5i	7d
+道栄塗装工業	1ddx219tdj	4a	6j
+道栄寺	0x6mh0ruja	40	oj
+道栄寺	0xodq16asl	40	ul
+道栄自動車工業	1d54f1doa6	2e	5n
+道栄荷役	1ckk71afxi	4b	88
+道栄荷役おにぎりヤード	1cko01ag6t	4b	88
+道栄荷役げんこつヤード	1cknf1ag53	4b	88
+道栄荷役 中央作業ヤード	1ckp01afwj	4b	88
+道栄荷役勇払ヤード	1ckn01afz4	4b	88
+道栄荷役沼ノ端ヤード	1ckpc1ag7q	4b	88
+道栗橋	13cua18u6j	31	hk
+道案内カフェ noumachi	0yce4169zx	1a	c5
+寿し道桜田	0wiyv1088a	3	r5
+道楠	0vln50xfwl	3d	ft
+Field&道楽	0ws8s0we7m	1j	1n
+あじ道楽	0v0f70tlmt	7	mo
+いか道楽	0t1lt0l6z3	4	1y
+いちもん道楽	0xggu165s7	3d	v7
+いなか道楽	0utra0qqqo	1k	p9
+おやじの道楽	0yyja12e20	7	19q
+かに道楽	0vf1y0tuwn	5j	mv
+かに道楽	0viun1202f	5	1cv
+ぎゅう道楽	0vl2x0wwnc	o	3j
+くい道楽	0v2nb0syvq	7	n7
+くい道楽	0x43r15fld	o	100
+くい道楽	19n2g19gls	7	1b8
+くるま道楽	0vm6q0wuc1	59	3j
+ごっそう道楽	0t4tr0mawh	3	138
+さかな道楽	0vumz0vdsf	1k	2r
+すし道楽	0x7fc15onb	3	102
+すし道楽	0xf2f15sjt	3	10d
+すっぽん道楽	0wstp10078	12	r0
+そば道楽	0x62w127ku	0	1b0
+そば道楽	0y72h0yq7z	5j	11x
+そば道楽	0zvqq13gzb	0	19y
+そば道楽	14kt216j7s	0	ki
+そば道楽	1eo2x1geqg	0	5t
+ぞの道楽	0vwj110f5h	1k	se
+たこ道楽	0oyw20mqc9	7	1gd
+たこ道楽	0wk2s0zz97	7	qy
+だし道楽	0wihm106wo	1o	r7
+だし道楽	0z0s813xof	1p	1ap
+だし道楽	1356c18r29	5i	h7
+とり道楽	0xe0t15iyo	1j	114
+どんぶり道楽	0upkk101e6	g	e
+にく道楽	0rw740mx9r	o	yi
+にく道楽	0z0cd157ma	o	16f
+めだか道楽	0yk201568c	35	c6
+めん道楽	1358118sum	7	h4
+やきにく道楽	0ww1k0zbte	o	lr
+らーめんみそ道楽	10qdx146mc	n	t2
+らーめん道楽	0w9hx10u67	n	sq
+らーめん道楽	0ys8m0yplt	n	11h
+カニ道楽	0vjr50x6ek	5	ep
+トレカ道楽	0xpvn16960	28	vi
+ピザ道楽	0aa600bcbd	y	wy
+ラーメン道楽	0verd0x7ya	n	eo
+ラーメン道楽	0xlz9167iv	n	v2
+ラーメン道楽	1eigx1axtl	n	7d
+リサイクルショップ道楽	0xy7b167ps	4a	cb
+リユースショップ 道楽	1dlt619dxx	38	5i
+中華 道楽	0zd5d16l0k	12	vt
+京料理 道楽	0w4sc0xsqt	c	19
+喰い道楽	0rnzn0lcie	7	18m
+家めし道楽	135ql18kj6	1j	h7
+寿し道楽	0vbft0x91a	3	ed
+居酒屋 道楽	0y4md16ea4	1j	d9
+居酒屋食い道楽	0sc8f0qx7v	5e	qn
+居酒屋食い道楽	0zhte16m8n	1j	vt
+我流厨房 道楽	0xf8b17y9j	12	9l
+浪速たこ道楽	0w8tp10kzk	5j	sq
+炭火焼 道楽	0ws8v0we7w	5e	1n
+道楽	0scjz0p7cl	5i	dk
+道楽	0t3pl0m8p8	7	136
+道楽	0uqpq0u46s	7	1dt
+道楽	0v30j0sq3r	7	po
+道楽	0va6p0xh12	3	dy
+道楽	0veru0xa1y	o	eh
+道楽	0vjxz0wyoo	7	3j
+道楽	0wc2410rlg	1j	sq
+道楽	0xn1q1683o	o	um
+道楽	0yfok0yr4g	5j	11r
+道楽	0z3gy17z9s	1a	17c
+道楽	12ewf152dd	n	t8
+道楽	1bjbf1cse2	3	76
+道楽	1d5991e7wn	1b	6y
+道楽	1dhox19qu9	1j	6b
+食い道楽	157bz17zya	1k	15z
+鮨処 道楽	0t4w40urey	3	q3
+麺や 道楽	0wy2715aox	n	118
+道楽うどん	0vkid0x7ry	1	ep
+道楽うどん	0vkin0x7zt	1	ep
+道楽うどん7号店	0vla10x7we	1	ep
+道楽うどん うすき店	0s3mf0p94b	1	du
+道楽うどん 南方駅前店	0vk960x7y6	5j	ep
+道楽うどん 坂ノ市本店	0scvp0p7cx	1	dk
+道楽うどん本店	0vkcn0x7sx	1	ep
+道楽うどん 東三国店	0vliu0x7u7	1	ep
+道楽うどん 梅田店	0vig90x8bj	1	ee
+喰い道楽おやじ	0yp6716hdw	1k	17j
+喰い道楽かかし	0snv50mjku	1k	2b
+道楽かぬま	0zif016d06	1k	wa
+道楽かぬま/ブルートステーキ	0zik116ctk	q	wa
+道楽サカバー かのあ金町店	0xsq616l6a	1k	vf
+ホルモン道楽 しまだや	1dd7l19wi5	t	6j
+食べ道楽 だんだん屋	0xblk0scwk	7	1ew
+すし道楽 のんき	0wd4x14vtp	3	1d1
+ラーメン道楽の店 あたりや	1512x19cb4	n	nq
+ラーメン道楽の店 あたりや 北上店	15d6m198qi	n	nn
+だし道楽の自販機	0xoo516f8e	7	u7
+道楽の郷	0wfz70zvrb	1o	rw
+喰い道楽 ハマナカ	0y73615e5p	7	d8
+そば道楽 ベガスベガス札幌店	1dfv919rrx	0	6a
+そば道楽 ベガスベガス鶴岡店	145er16fj3	0	ko
+道楽ぼうず	1d4kd1dqer	1j	5n
+道楽ぼうず	1dez519rpl	1j	6a
+てっぱん道楽 まる	0vksp0ze3l	7	l
+道楽や	0xo571671o	1h	u1
+道楽や ねこん家	0wt8f15rdt	1a	11d
+広島 道楽ゑもん	0uuju0qpom	4h	p7
+道楽ゑもん	0uuju0qpoo	5e	p7
+かに道楽三宮店	0vhp00wk5x	5	36
+のり道楽 三福海苔	0s8zp0m4ar	47	1w
+かに道楽上野店	0xo7b16dro	5	u7
+とり道楽下九沢店	0xe6615fwq	1k	116
+食い道楽中央町店	0sc6n0qxpc	1k	qn
+さかな道楽亀戸店	0xn8r16hqh	7	v0
+ラーメン道楽五反田店	0xhke169rg	n	u8
+かに道楽京都伏見店	0w1980xrgs	5	13
+かに道楽京都本店	0w6300xsla	5	12
+道楽亭	0rdza0rrlj	7	1e3
+道楽亭	16pm916d7p	1b	163
+たこ道楽仁保店	0t95r0mzsj	7	13w
+かに道楽伊丹店	0vpzn0wzdp	5	2j
+喰い道楽伍城	0rpko0mmwr	1k	yu
+かに道楽 倉敷店	0v91g0tic4	5	mo
+かに道楽倉敷店	0v8x50thyx	5	mo
+にく道楽北の大地	0z14l14p49	o	178
+かに道楽北新地店	0vi240x7w0	5	ee
+かに道楽北白川店	0w7rc0xuht	5	18
+かに道楽十三店	0vjsv0x6f8	5	ep
+すし道楽 十日町店	10qdk146mr	3	t2
+かに道楽千葉駅前店	0xgli1747e	5	96
+立呑み道楽史	0vj380wnzb	7	3b
+だし道楽 吉浦店	0ulbg0qttm	7	p0
+かに道楽和歌山店	0ui670wj0a	5	au
+うどん道楽和香松府中店	0unfp0tthw	1	1dk
+道楽問屋・陶楽房	0vitb121zu	3h	1cv
+道楽園	0zazh15a71	7	16a
+かき道楽城南店	0r9t20n0me	1o	yr
+道楽堂	0s0f70mfoi	1a	12k
+すし道楽塩沢本店	10hxm14dtf	3	t3
+かに道楽奈良本店	0vewt0xuyi	5	gb
+かに道楽奈良橿原店	0v4ef0xuhi	5	gq
+道楽寿し	0wic71064r	3	r7
+食い道楽居酒屋 さわき	134vv18qkp	1j	h7
+道楽屋	0otnq0mmnx	38	1gd
+道楽屋	0uutx0qmyd	5i	pe
+道楽屋	0uutx0qmyf	1i	pe
+道楽屋ぶろーくん	0dbaz0gidh	1k	xe
+旬の道楽屯	0x3jd163qo	7	10i
+かに道楽岡山店	0vfjp0tu6z	5	mv
+うみ道楽 岡山駅前店	0v5640t7h7	7	n2
+かに道楽岸和田店	0v0d40x04e	5	f5
+かに道楽川崎店	0xa4416810	5	10a
+ラーメン道楽川崎店	0x9qy167qa	n	10a
+ラーメン道楽巣鴨店	0xpuh16b9i	n	vi
+和竿教室 道楽工房	0x53s160ha	3r	10j
+かに道楽広島店	0uuap0qpo5	5	p7
+道楽座前	0ukzi0y183	5i	g9
+道楽庵	0vgxi0x7p8	1o	et
+道楽庵	10b2916o96	7	w5
+やきとりの道楽 御徒町店	0xnzm16dvx	2y	u7
+うみ道楽志木駅前店	0xwwj15yg2	7	ci
+道楽 息子	0uxy90sfpo	55	po
+道楽息子	0vf3s0tub7	7	mv
+道楽息子	0vfho0tudy	7	mv
+食い道楽恵美須町店	0scd60qxkv	1j	qn
+ラーメン道楽 揚子江	0u36k0rwn9	n	qg
+かに道楽 新宿本店	0xmtp168h1	5j	um
+かに道楽新宿駅前店	0xmqe16881	5	um
+ラーメン道楽旗の台店	0xg5u168em	n	u8
+そば道楽旭川店	1f06o1c18k	0	65
+かに道楽東大阪店	0vgno0xe3p	5	f9
+かに道楽松原店	0v7fl0xcd6	3n	fa
+かに道楽松原店	0v7fo0xcd2	5	fa
+かに道楽松山店	0to0q0rdhy	5	qs
+かに道楽枚方店	0vs5f0xmdp	5	fb
+たこ道楽 枝国店	0t8150mvi1	7	13w
+かに道楽梅田店	0vie70x81w	5	ee
+食い道楽横手駅前支店	15dzc182jk	n	15z
+かに道楽横浜店	0x3mh162px	5	10i
+トレカ道楽 横浜西口店	0x55z161ir	27	10v
+道楽橋	0xqwo162x3	4m	vc
+かに道楽江坂店	0vmsi0x7w3	5	e0
+ラーメン道楽洗足池店	0xfpc167d7	n	ue
+すし道楽浦佐店	10rps14jfo	3	t3
+すし道楽海斗	0w3ke10s8r	59	rr
+にっぽんばし道楽 滝野店	0w0sv0w2qx	4a	2m
+ラーメン道楽 環八矢口渡店	0xctb1688t	n	ue
+九州博多喰い道楽益正	0t4nm0ma79	1o	136
+とり道楽 相武台店	0x7wd15lol	u	10f
+とり道楽相武台店	0x7xm15lh1	1k	10f
+かに道楽神戸ハーバーランド店	0vgkq0wjhc	5	36
+ゴルフ道楽箱	0ufrq0wjd7	2t	au
+釣具買取販売の【道楽箱】三田店	0vw3i0wm4g	2t	2f
+道楽箱 和歌山塩屋店	0ufrs0wjd7	2t	au
+道楽箱 山科店	0w46h0xusf	38	17
+道楽箱 栗東店	0w80k0yaw8	2t	xn
+道楽箱 豊中店	0vngo0x50s	38	fq
+道楽箱 豊中店	0vnt60x4o2	38	fq
+かに道楽 網元本館	0vf720x8xg	5	eh
+かに道楽練馬谷原店	0xr8r161mv	5	vc
+だし道楽 自動販売機	0xk6516akd	5i	v3
+だし道楽 自動販売機	0xpr91693y	5i	vi
+だし道楽 自動販売機	0xze3164iq	5i	bl
+だし道楽自動販売機	0trey0nbrj	5i	128
+だし道楽自動販売機	0xfnm1611m	5i	10c
+だし道楽 自動販売機(調布)	0xjs815w2j	5i	vh
+だし道楽 自販機	0t3z80marl	5i	136
+だし道楽自販機	0uxfd0rbc8	5i	pj
+寿し道楽船橋駅前店	0xngv16u58	3	a6
+くるま道楽 苦楽園	0vm6j0wuc6	59	3j
+かに道楽茨木店	0vsrd0xdbt	5	fo
+宮崎産地鶏炭火焼 道楽茶屋	0wobw10bue	u	s0
+喰い道楽茶屋道光寺店	0vvjs10ka8	7	sj
+食い道楽茶屋道光寺店	0vven10jo2	1o	sj
+かき道楽菊水インター店	0rudw0mqbu	o	y8
+ラーメン道楽蒲田店	0xcnq169dh	n	ue
+焼き道楽 & 藤家	0ykt115z8s	7	bz
+かに道楽 西宮店	0vkfb0wvfy	5	3j
+かに道楽西新宿5丁目店	0xmna166vn	5	um
+かに道楽調布仙川店	0xkk215z33	5	vh
+だし道楽警固屋店	0ugk50qvxu	7	p0
+かに道楽豊中店	0vq7s0x5sw	5	fq
+道楽輪業	0xpel15wsa	3d	vg
+だいちと道楽農園	0p83o0nlyl	5a	im
+こり道楽 道頓堀マッサージタウン	0vfur0x7zn	50	eb
+かに道楽 道頓堀中店	0vfv70x88g	5	eb
+かに道楽 道頓堀本店	0vfuu0x83q	5j	eb
+かに道楽道頓堀本店	0vfza0x7uy	5	eb
+かに道楽道頓堀東店	0vfuq0x8fz	5	eb
+道楽酒場居酒屋久	0vj2x0xhjr	1j	ea
+喰ゐ道楽金町和光	0xsxw16l45	1o	vf
+かに道楽銀座八丁目店	0xkxc16cqp	5	u0
+かに道楽銀座本店	0xl0l16d7m	5	u0
+カニ道楽 長者町店	0x3jg162ok	5	10i
+すし道楽音羽店	0vvmy133d6	3	1d5
+かに道楽食品部	0veej0x53t	5i	eg
+たこ道楽 飯塚店	0t7u00mw98	7	13w
+かみふらの道楽館	1eds61c4xs	1v	3y
+かみふらの道楽館	1eiya1c3eo	1v	82
+(道標)	0voh30xam2	3m	e0
+カラオケノ道標	0v2u90x0k8	2d	fi
+ゴハンギョの道標	0wovj11oly	57	1ad
+三井寺観音道 道標	0w4qs0xxe7	3m	xh
+三州街道の道標	0xyz212i84	3m	198
+三州街道の道標	0y04y12isx	3m	19g
+上中野の道標	10aka16uwi	57	w5
+下石上のひやりみちの道標	104k216qz3	57	vs
+中山道の道標	0x8pd11l23	3m	li
+二本木上宿の道標	0xuos15hln	3m	bx
+五条別れ 道標	0w4q40xw0p	57	17
+五條の道標	0urdp0xn2h	57	g3
+伊勢参宮街道の道標	0vs800zjv4	57	r
+佐久間象山先生墓妙心寺内にあり(道標)	0w7k70xq6b	57	10
+元禄七年銘 道標	0xnjp16tb5	57	a6
+北浦定政墓所説明板 道標	0vf9p0xy64	4c	gb
+南河原村 道標	0xayl167wd	57	10b
+堂坂の道標	0x91h15i10	57	100
+堂所の道標	0xddh128l7	3m	1b4
+大峯山五十度供養の道標	0voyw0xm1f	3m	dx
+大横町道標(飯田最古の道標)	0x98q1274m	57	1b0
+孝心講建設の道標	0xuo016wlg	3m	ae
+安針塚 道標	0wr3l163vs	57	110
+干無川の道標	0x4uj15hl1	3m	100
+庚申塔および道標	0xiwc163zu	57	tz
+府中街道 道標	0x8vj15mb4	3m	10f
+旧日光街道本通の道標	0xmki16e20	57	u0
+書写への道標	0vtnq0vdlh	3m	2r
+有馬街道の道標	0vs250vkom	3m	2r
+望月宿 道標	0yv5v13cpe	57	199
+本町の道標	0vrfg0xdnk	57	fo
+村上天皇陵 参道 道標	0w7uz0xo10	57	16
+梅大路の道標	0synd0mk85	3m	12m
+楠葉野田の道標	0vvbm0xm84	3m	fb
+江戸時代の道標	0y57916h8a	57	cq
+江月院跡の道標	0s8a60mb24	3m	130
+深大寺元三大師参詣の道標	0xkx615whm	57	vh
+猩々の道標	1571r17zr8	3e	15z
+瑞光寺の道標	0vm1n0xax5	57	em
+甲山神呪寺への道標	0vn2s0wwrw	57	3j
+白岩の道標	0z4ev14l22	57	178
+真鍋の道標	0yh4q17afc	3m	17k
+石の道標	0wks70zwch	57	rw
+石林の道標	106x516vqd	57	w5
+磨針峠望湖堂 道標	0wrxp0ywm4	57	xj
+神郡の道標	0ypdy172de	57	17b
+秋葉古道の道標	0vqsf12hgf	57	1cp
+秋葉古道の道標	0vr5a12h5h	57	1cp
+秋葉古道の道標	0xeyk12op1	3m	19o
+立石の道標	0u2wz0wj5f	57	b6
+第六天神社前 道標	0xnnc166z1	57	u1
+箕面市牧落の旧札場と道標	0vrk40x5lt	57	fl
+繪堂の道標	0yo0e12ip2	3m	1ab
+羽束師川と道標	0vzxu0xp6m	3m	13
+表忠碑道の道標	0vssp0vgkm	3m	2r
+裸石神社 道標	0vmtc0w5ex	4e	3c
+西国街道の道標	0vsqe0vh5i	3m	2r
+調子八角の道標	0vymt0xmn7	57	1s
+諏訪坂古墳石棺蓋石と道標	0x98s165o2	57	10z
+辰街道 道標	0x8dh15myx	3m	10f
+追分の道標	0xkel15em4	57	u3
+追分の道標	0zdf216c0h	57	wa
+道標	0rb870l65l	1k	190
+道標	0v4mg0xgaa	57	f2
+道標	0v5ah0x4t4	57	e9
+道標	0vabp0tizk	57	mo
+道標	0vfef0x8g3	57	eo
+道標	0vhgl0xe7t	3m	f9
+道標	0vor90xlf2	3m	dx
+道標	0vr1d12gz5	3m	1cp
+道標	0vsky12fio	3m	1cs
+道標	0vsxb0vhaz	3m	2r
+道標	0vti80ve8v	3m	2r
+道標	0vzqw0xs3a	57	13
+道標	0w5n80xtn7	57	19
+道標	0w64t0xtst	3m	19
+道標	0w6na0xlmz	57	16
+道標	0wego10acd	3m	ri
+道標	0wzbd17dgj	57	af
+道標	0x76p15m4v	57	10f
+道標	0x8of127us	3m	1b0
+道標	0xltb1541t	3m	u3
+道標	0y1xl17xxu	3m	aj
+道標	0ynk112iqn	3m	1ab
+道標	0ytft15w5l	57	176
+道標	15ie417vn9	3m	15z
+道標大山道の道標	0xj36165tz	57	tz
+金比羅道 道標	0ti7v0racy	57	qh
+飯田最古の道標	0x98q1274k	57	1b0
+高札場跡と道標	0vmv40zdkn	57	l
+道標=鴉	0plaj0oheg	3e	i7
+森への道標II	0uet30vbee	3e	qd
+龍馬ハネムーンロード 道標No15	0p7il0n1ok	57	1gc
+皇紀二千六百年紀念 道標「←蕎麦喰木像 是ヨリ六丁」	0wak10xyib	57	xh
+道標「いなり とうふくじ道」	0w41n0xt4a	57	19
+道標「こゝよりひがし 五條坂」	0w51l0xsyp	57	19
+道標(こうぼう大し江のみち)	0xams16ach	3m	10a
+石部道 道標「すぐ いしべ道・高野郷新善光寺道 是ヨリ二十五丁」	0w9pb0ya3q	57	xi
+旧東海道 道標・上知我麻神社跡	0wer7108md	57	rh
+下柿沢の道標(中山道)	0yi8y12jr9	3m	19k
+道標「久能寺観音道」	0w67h13kdp	57	1da
+道標「京 右 大ふつちおいん大谷道 左 本願寺竹田かい道車道・左 いかいせ大和かい道」	0w1fp0xt6q	57	13
+道標「仁明天皇 御陵 つきあたり 南東五丁・深草十二帝 御陵 つきあたり 北東五丁」	0w20q0xsuc	57	13
+徳林庵 道標「伏見六ぢざう・南無地蔵菩薩」	0w4qm0xwtl	57	17
+道標「休天神社 従是東百三十米」	0ve750w5ku	57	30
+弘明寺門前 道標「保と可や道」	0x24j1606s	57	10k
+道標「北 かち於し(勝尾寺)・右 ほん庄・左 よこせき」	0vkjd0x86t	57	em
+日本一の道標北狭山茶場碑	0xwhh15i6e	57	bx
+日本一の道標 北狭山茶場碑入り道	0xwhn15i6a	3m	bx
+道標「南 江戸道・東 川口善光寺道 日光岩付道・西 西国冨士道 板橋道」	0xtsa169j2	57	u5
+道標「右 ぜヽ大津道・左 立木かん音石山道」	0w6lx0xssf	57	12
+道標『右つぼさか よし乃』	0v3ja0xo3w	57	gv
+道標「右ハ 梅田 十そう 大仁 尼がさき 左リ 安治川 やぐら迄 十七丁程」	0vho90x7i3	57	ee
+道標「右 三井寺観音道・右 山王唐崎道」	0w6gq0xzqj	57	xh
+京街道 道標「右 八まん宮山道 是より十六丁・左 津の国そうじ寺 大坂下り舩乘塲 道」	0vwi10xmbn	57	1c
+道標「右 北野天満宮・左 ちおんゐん・右 くろたに」	0w6tp0xtyr	57	18
+道標「右 堂島藥師堂」	0vi1z0x7nd	57	ee
+道標「右 法花寺 西大寺・左 かすが 大ぶつ」	0vh1a0xx54	57	gb
+道標「右 義仲寺・はせを翁(芭蕉翁)の墳 是より二丁」	0w5i90y1dp	57	xh
+道標「右 豊中々 梅花女 学校道、左 内田 箕面街道桜井谷村少路道、昭和二年三月」	0vp3x0x56r	57	fq
+道標(右 鎌倉古道、左 裏甲州路)	0xlf315ajk	57	u3
+道標「國寶毘沙門天王北山本山寺 西北二里」	0vu4o0xh3a	57	fv
+緑の道標 大和路田原	0vert0y2uc	5k	gb
+道標「大日本史所載 楠木正行公墓 従是南東十丁 往生院」	0vfc60xir0	57	f9
+道標「天満宮 是ヨリ東七丁」	0vi2w0x844	57	ee
+道標 奈良街道加美西二丁目	0vcg80xcp5	57	ei
+緑の道標(宇陀路 曽爾)	0v65k0ylun	5k	gn
+道標「將軍塚・庚申堂 登口」	0w62f0xtxo	57	19
+道標山荘	1037s15938	3z	16y
+道標「左リ 八まん宮 いせ京伏見道・左 八まん宮 山道」	0vwbw0xm6w	57	1c
+中山道 道標「左 中山道・右 ぎふ道」	0x0py0zxet	57	lx
+道標「左 久米田 右 信太山」	0v1wd0x242	57	e1
+道標 左 崇禪寺裏門	0vku60x8pt	3m	em
+能勢街道 道標「左 池田道 右 みのを 勝尾寺山こへ道」	0vnud0x5xg	57	fq
+岩間寺 道標「左 石山観音道 三十八丁・右 立木観音道 五十丁」	0w0630y180	57	xh
+道標「左 道明寺 た津た ほう里うし なら・右 つぼさか よしの はせ い勢」	0v85x0xfgd	57	fp
+道標「平城天皇第四皇子 阿保親王廟 是ヨリ五丁」	0vkqm0wtrs	57	3i
+道標(庚申塔:川口市指定文化財)	0xwcz16ae0	57	cb
+道標「弘法大師 右 神泉湯道」	0xk3e167l6	57	v2
+道標 従是大山道 大やまみち	0wrf0157mm	57	105
+道標「旧 嵯峨御所 大本山大覺寺 北十丁・南北両朝御媾和之旧蹟 大覺寺 北十丁」	0w6g60xlsi	57	16
+道標「明治天皇横須賀行在所入口」	0wr67165aq	57	110
+道標「是より志三づ道」	0w6iz13lbx	57	1da
+道標「是ヨリ東鶯の丘」	0vfdj0x9sl	57	eh
+道標「是より西一丁 足利家菩提所等持院」	0w7no0xpka	57	14
+道標「有馬道 是ヨリ北九十丁」	0vjp70wpio	57	3a
+元禄の道標、来迎寺町	0w5hs10lay	57	sd
+道標「東南 尼ヶ崎 大坂 西北 塚口 伊丹 池田」「西」「東」	0vmau0x274	57	2v
+道標「東 赤山道 六丁」	0w9ch0xueg	57	18
+道標「浄土門根元地粟生光明寺道 是より西三十町」	0w1v50xo0k	57	1f
+道標「清洲古城趾 是より弐丁」	0wlzh103f9	57	s8
+道標 甲州街道	0xjyv15dnp	57	u3
+黒埜宿の道標(甲州街道)	0xg4n14c1y	3m	kv
+道標石	15n5b181qx	57	165
+道標「石切神社参道西六丁」	0vgxh0xjua	57	f9
+四街道十字路の道標石塔	0xkf9177j3	57	9f
+道標「石川丈山先生舊蹟詩仙堂 北十二町」	0w7kj0xuib	57	18
+さんぐう道標(神社港歴史散策ガイド14)	0v3rn0zve4	57	2
+大池の道標(秋葉古道)	0vo4c12kjf	3m	1cp
+洞の道標(竜西線)	0xb8512aet	3m	1b0
+道標「粟田山陵 冷泉天皇陵 參道」	0w6m20xund	57	18
+道標群「右 大峰山上道」「左 御陵如意輪寺」	0usdo0xzzd	57	g5
+道標「聖武帝御感得 やくよけ観世音菩薩 是ヨリ北二丁」	0vh2b0xx51	57	gb
+道標「花山天皇陵 參道・二條天皇陵 三條天皇陵 參道」	0w7kr0xq8o	57	10
+五条坂 道標「西 すく 清水大津道・右 大谷とりへの・左 六はらきをん東」	0w4z50xtbo	57	19
+道標「角倉翁碑と高瀬川沿革図は二三〇米上る→」	0w5pi0xsuz	57	11
+道標「贈正四位象山佐久間先生墓道」	0w78c0xoxe	57	16
+庚申塔(道標)金毘羅神社境内	0x46w15q33	57	102
+道標「金華山道」	0x2qt0zxwx	57	lx
+文化五年 道標(長洲中通)	0vk3a0x2m0	57	2v
+道標「除疫守護 今宮神社参拝道 是ヨリ北五町」	0w8a70xqwa	57	14
+道標鳩	0y0iv163og	3e	bl
+道標・鴉	0vhi90wkjl	3e	36
+道標・鴉	0xlgs15s0z	3e	uj
+道標・鴉	15cmx181hf	3e	15z
+酔り道横川	0uvnx0qopg	1k	pe
+栃木の道 横川パーキング	10kkp16b9m	5k	vw
+道樹寺	0xazl105ym	40	md
+道樹山	0wt2510l9w	45	s0
+道樹山山頂	0wt2510l9c	45	s0
+道樹山 龍興寺	11jvr16onc	40	147
+道樹山龍興寺	11fjs16is9	40	146
+道樹山龍興寺本堂	11fk116ist	4b	146
+道樹山龍興寺駐車場	11fkr16iti	5k	146
+かき道橋	0rdcn0lc08	31	190
+上厚真こ道橋	1cjzs1asfl	4m	4x
+塩の道橋	0xmbp16iti	4m	v0
+大串こ道橋	0ypwg16t7a	4m	17d
+大芦こ道橋	16mh71az4a	4m	nz
+宇津目こ道橋	17djj1aor5	4m	ni
+小山田こ道橋	162jo1b11c	4m	nr
+山田原こ道橋	0v6bf0w441	4m	33
+川添こ道橋	1623a177n7	4m	164
+明野南こ道橋	1cmhb1aihb	4m	88
+柏原中央こ道橋	1cliv1alr7	4m	88
+柏原東こ道橋	1clhg1anhw	4m	88
+柏原西こ道橋	1cln21akkk	4m	88
+椿川こ道橋	161fr177ko	4m	164
+河原木こ道橋	180ea19zsq	4m	1bh
+浜岩泉こ道橋	16ney1ayo9	4m	nz
+渚滑こ道橋	1g8rt1dzgi	4m	7v
+落合こ道橋	16tut1auqw	4m	nw
+静川第1こ道橋	1ckxp1aq9g	4m	88
+静川第2こ道橋	1ckoi1aqxm	4m	88
+鳥谷こ道橋	17d011aomr	4m	ni
+鷹の道橋	0xp2i15lp9	4m	vb
+春の道橋(はるのみち公園そば)	0xcr7177w9	2n	98
+阿久こ道橋橋りょう	0y7sp12yjx	4m	1am
+道次商店	0wyqb0yvik	7	xx
+ハウス道正	0vlvl0x9hr	37	em
+天理教 道正分教会	0vc920tls3	40	mo
+道正台公園	0vgaa0wdem	3g	3e
+道正塚	0xkcx15v3y	3m	vh
+道正山公園	0x9j515p2m	3g	115
+道正昆布	0zs2m10wn3	5i	iv
+道歯企画	1dfqf19syw	4n	6a
+葛城の道歴史文化館	0uvpt0xnyw	51	gj
+道民カレッジ	1dfkg19r0y	3g	6a
+道民の森	1edux1acyq	3g	67
+ほべつ道民の森・つつじ園	1csw71bfs2	3g	3s
+道民の森 一番川地区キャンプ場	1e81e1aepf	25	67
+道民の森 月形地区陶芸館	1e3pm1abo1	2g	67
+道民の森牧場南案内所	1ebdb1aa9w	25	7n
+道民の森神居尻地区 中央案内所	1edv91ad0f	4b	77
+道民の森神居尻地区林間キャンプ場	1edof1ad9b	25	77
+道民の森 神居尻地区 森林学習センター	1edpe1ad79	4b	77
+道民の森青山ダム地区	1eb9j1aadh	3g	67
+道民の森 青山中央地区 案内広場	1e5hl1a95c	3g	67
+道民共済	1df2w19pkt	3d	6a
+道民焼鳥&生餃子のお店 鳥永すすきの総本店	1deu519rlx	p	6a
+西三荘ゆとり道 水のゾーン	0vkk40xdwn	3m	f1
+道水東京営業所	0xim716bq6	4a	v3
+道永公園	0to3e0n25q	3g	127
+道永医院	0xn1q16gph	2h	ub
+道永年長者いこいの家	0to430n24k	3c	127
+道永橋	0yhp715r26	4m	dd
+食ぱん道江戸川橋店	0xo3216afk	1f	um
+道池	0ukd60tmwc	46	1dh
+道池公園	0vwqw10787	3g	r3
+歴史の道 河内街道	0vcxd0xfo4	3m	dy
+道河原公民館	127pe14ko9	3h	td
+道治会 ひらた呼吸器内科クリニック	0se6c0ozqx	2h	dk
+ぐるっぺ道泉	0wm5210kfj	1o	s9
+ぐるっぺ道泉	0wms310mxc	1o	s9
+道泉庵	0sso70r4yj	40	qm
+道法寺公民館	0zbws0zlr1	3h	zn
+道法寺町第2号公園	0zbrt0zlv9	3g	zn
+道津歯科医院	0r9md0l4w7	4n	190
+ジェフサ道流	1dn7t19lox	5i	7n
+道浄公園	0wwtl0zq0a	3g	lt
+真宗大谷派 道浄寺	0v7dc0zpja	40	2
+道浄寺	0txdz0vd10	40	qb
+おひさま道 浜脇店	0sfwj0onxr	5i	di
+道浦クリニック	0uh6j0wl1u	3l	au
+道浦ビル	0veys0x8en	3n	eo
+食ぱん道 浦和美園店	0y2ol16atp	5i	bm
+食ぱん道 浦和美園店	0y2pv16asg	1f	bm
+たこやき道海	0sdcg0m8ow	i	12i
+道海公園	0xuxy16gn8	3g	vj
+焼肉 道海山	0xmxw16hbw	2y	v0
+道海山	0xmya16hbx	7	v0
+道海島簡易郵便局	0sdcj0m8fm	5d	12i
+道海永寿会 永寿園	0sczq0m8nd	3c	12i
+道海池	0ypnz17t5s	46	17r
+糸魚川 塩の道温泉	10b7412d3e	4s	tn
+白馬塩の道温泉岩岳の湯	0ztra12a5k	50	1ai
+野の道 湖水庵	0w91v0y0lu	5j	xh
+おたかの道湧水園	0xmxl15qil	3g	u9
+道湯川橋	0tn6z0xkw1	31	b7
+そばうどん 道満	0xvdd164to	1	cg
+アンテナショップ道満	0vsku0vhp8	5i	2r
+アンテナショップ道満	0vsvl0vhoq	5i	2r
+道満	0xx6u162yk	31	cg
+埼玉戸田彩湖•道満グリーンパーク	0xx15162u3	3g	cg
+彩湖・道満グリーンパーク	0xx2e162jp	3g	cg
+彩湖・道満グリーンパーク	0xx2y162n9	3g	cg
+彩湖・道満グリーンパーク入口	0xx4y16325	31	cg
+道満グリーンパーク 彩湖	0xnte161w3	3g	ur
+彩湖・道満グリーンパーク管理事務所前	0xx6e162y0	2n	cg
+彩湖・道満テニスコート	0xxa3162j8	2s	cg
+道満ドッグラン	0xx1n162th	3g	cg
+道満ハイツ	169nc175et	37	164
+道満モータース	0w7tl0th39	59	n5
+道満公園	0xwpp162tb	3g	cg
+道満医院	0vp6u0u0zg	3l	nc
+道満山	0xv8o144xm	45	l1
+道満橋	0xx0g1631r	4m	cg
+道満橋	0ywm6154vg	4m	16f
+道満橋	11f6114bqt	4m	tr
+道満河岸	0xxcb162kg	46	cg
+道満瀬公園	0xs1310b4q	3g	mg
+道満石油店落合SS	0w74c0thb9	2e	n5
+道満石油落合インターS S	0w8rp0th7h	59	n5
+道源寺	0vpdn0t6zj	40	nf
+道源寺	0xks516b5l	40	v3
+道源山信行寺	0w6cf0xtfz	40	18
+道源開作	0u55c0p98y	31	jb
+道溝自治会館	0u5qm0t91o	4b	1ds
+道澄寺	0w2b50xswe	40	13
+道瀬海岸	0udi30yxc6	4q	o
+道瀬食堂	0udud0yxi9	8	o
+道灌	0vjs90wsk8	1m	3a
+道灌	0y4su15rwk	7	cd
+道灌うどん	0y7nv15djx	1	d8
+道灌の山車	0y4bj15rb6	4b	cd
+道灌の湯	0vr9q14vnd	3m	1cq
+道灌まんじゅう	0y4sx15rwh	4a	cd
+道灌公園	0xos9160g8	3g	ur
+道灌堂	0xt9o169j9	40	u5
+道灌塚前	0x0y915cj5	31	zy
+道灌山	0xpuj16d7d	57	ve
+道灌山ベイクショップ	0xpv516d1f	1f	ve
+道灌山下	0xpp416cw3	31	ul
+道灌山下	0xppk16cwd	21	ul
+道灌山会館	0xpru16cu9	40	ul
+道灌山保育園	0xrwv161ma	49	vc
+道灌山学園2号館	0xq0v16cxt	3u	ve
+道灌山学園保育福祉専門学校	0xq0616cxd	41	ve
+道灌山幼稚園	0xpzx16cxj	49	ve
+千駄木駅 道灌山方面改札	0xpfo16cyf	3b	ul
+道灌山方面改札	0xpz916dbe	3b	ve
+道灌山治療院	0xpsg16cxq	4f	ul
+マンション道灌山管理組合法人	0xpux16d54	4b	ve
+道灌山遺跡	0xpvh16d4g	57	ve
+道灌橋	0y56215rel	4m	cd
+道灌橋之跡	0xozi160gr	3m	ur
+道灌橋公園	0xp02160hd	3g	ur
+道灌池	0sh1r0looc	46	20
+道灌濠	0xmdd16c6o	57	u6
+太田酒造 道灌蔵	0w6kn0y7db	5i	xt
+道灌蔵	0w6kg0y7cv	40	xt
+道無城	0ocwb0mdwi	3m	1fj
+道照	0uvw40rb6o	31	pj
+道照会クリニック	0vjxe0x6yr	2h	ep
+道特会館	1dfm919rn5	2a	6a
+道猿坊公園	0vkiv0ptwo	3g	oo
+さわの道玄	0w5sm0xrll	59	11
+そばきり 道玄	0yd0a12zs1	0	1am
+道玄	0xof9168c8	n	um
+HiLS道玄坂	12cci14p6j	4b	td
+コスモス道玄坂	0xkak167rz	4b	v2
+サンモール道玄坂	0xk92167rj	4b	v2
+ストークビル道玄坂	0xk5j167rc	51	v2
+ノア道玄坂	0xk72167rv	37	v2
+パストラル道玄坂	0xkac167sf	4b	v2
+モンテ道玄坂	0xk9o167tg	4b	v2
+ライオンズマンション道玄坂	0xk9h167s6	37	v2
+道玄坂	0xk8e167tx	57	v2
+道玄坂	134zq18qa4	1e	h7
+道玄坂 119	0xkj316858	x	v2
+道玄坂1丁目	0xk4x167y3	5k	v2
+WACK	0xk2l167w5	3i	v2	道玄坂43
+道玄坂SUN-Jビル	0xk97167uq	4b	v2
+道玄坂×barエスカリエ	0xk8f167yl	1o	v2
+プリメーラ道玄坂 アートギャラリー	0xk6r167vo	2g	v2
+道玄坂カフェ - 多目的レンタルスペース	0xk77167q3	1a	v2
+道玄坂クリスタル	0xka9167vb	1k	v2
+道玄坂しもやまクリニック	0xk5d167yv	2h	v2
+道玄坂スヤマ	0xk8b167vq	4b	v2
+道玄坂センタービル	0xk9y167wf	4b	v2
+ファミリーマート 道玄坂センタービル店	0xk9w167wu	2k	v2
+道玄坂なかにわ	0xk59167qv	o	v2
+道玄坂ナルセビル	0xk9r167v5	4b	v2
+サイバーエージェント	0xkiv167rv	3d	v2	道玄坂の緑の会社
+道玄坂 バル克ッ	0xk4n167vr	7	v2
+道玄坂バル 克っHanare	0xk48167px	w	v2
+道玄坂バンバン	0xkan167r8	5i	v2
+JP道玄坂ビル	0xkai167r8	4b	v2
+道玄坂フォト・スタジオ	0xk7i167qa	3y	v2
+道玄坂ふじたクリニック	0xk50167za	2h	v2
+道玄坂プラザ 仁科屋ビル	0xk4q167se	4b	v2
+道玄坂マンモス	0xiid1622i	7	tz
+道玄坂ロック	0xk8v167y1	1k	v2
+渋谷 道玄坂 ワイン+キッチン 都夢東京	0xk4b167um	w	v2
+カフェ・ド・クリエ 道玄坂上	0xk3k167pw	2c	v2
+道玄坂上	0xjx6167me	31	v2
+道玄坂上	0xk16167r8	31	v2
+道玄坂上 バス停(下り)	0xjx8167ml	3b	v2
+道玄坂上交番	0xk4q167qt	58	v2
+道玄坂上(交番前)	0xk3u167qy	31	v2
+NORTHVILLAGE道玄坂上店	0xk5m167sg	1a	v2
+やまや 道玄坂上店	0xk53167ps	5f	v2
+道玄坂下 交差点	0xkan1680c	1o	v2
+道玄坂 与謝野晶子 歌碑	0xk5f167sb	57	v2
+道玄坂乃碑	0xk5i167sa	3m	v2
+道玄坂之碑	0xk5d167se	57	v2
+道玄坂 加藤眼科	0xk9c1682z	4x	v2
+道玄坂 加藤眼科	0xkg91688t	4x	v2
+道玄坂地蔵尊	0xk5i167nr	57	v2
+エコロパーク 道玄坂坂本ビル	0xk6o167se	5k	v2
+道玄坂坂本ビル駐車場|パークダイレクト	0xk6y167sh	5k	v2
+道玄坂小路のたばこ屋 シンコウ	0xkao167vz	4a	v2
+道玄坂平賀クリニック	0xk4d1681a	2h	v2
+リフレーテ道玄坂店 Massage Spa Shibuya	0xk43167rm	50	v2
+道玄坂接骨院	137k418nom	4f	h7
+道玄坂教会	0xk82167tp	1k	v2
+道玄坂漁	0xk65167zy	1k	v2
+道玄坂 神酒所	0xk7h167t4	40	v2
+ピットデザイン道玄坂第2駐車場	0xk9y167pu	5k	v2
+パラカ道玄坂第3	0xkba167q2	5k	v2
+道玄坂第一ビル	0xk9q167sm	4b	v2
+パラカ道玄坂第二	0xk35167vj	5k	v2
+ソシアル道玄坂管理室	0xk4l167wt	3d	v2
+道玄坂糸井眼科医院	0xk5e167yv	4x	v2
+道玄坂調剤薬局	0xk9e167y8	54	v2
+タイムズ 道玄坂通	0xkbf167tm	5k	v2
+道玄坂通 dogenzaka-dori	0xkc2167ud	4b	v2
+道玄坂道供養碑	0xk5h167sb	3m	v2
+reCare道玄坂鍼灸院	0xk4j167wo	4f	v2
+ゴリラクリニック 道玄坂院	0xk62167rl	50	v2
+道玄家	0xkbs167q2	7	v2
+麺匠 道玄家	0xcrq169nj	u	ue
+道玄家蒲田東店	0xcrm169ni	n	ue
+道玄寺	0xl5l15h3g	40	u3
+道玄池	130kl15nqf	46	tg
+道玄霊園	0xmx815e86	3m	u3
+天界寺跡(歴史散歩の道 玉陵前)	0dbu70gjc6	57	xe
+道珍坊	13ai018y7e	31	h8
+道珍坊溜池	13axd18y23	46	h8
+道環	1fd7l1fwm4	4a	7w
+道生町公会堂	0yaj914wfb	3h	d1
+道生神社	0xk8f15ulc	40	vh
+道産おにぎり ほっこりや ラフィラ	1dexk19rm9	l	6a
+道産っ子	0vgx40x82d	1o	eb
+道産ピッツェリア アザリア	1df6119r3b	y	6a
+道産んこ食堂	1anzq18f59	5j	4h
+道産地鶏と本格鳥料理専門店 鳥心 札幌駅前店	1dfn219rkj	4h	6a
+道産子	0qmqx0oxdi	n	ie
+道産子	0v8w20x5bs	7	e6
+ラマナピリカ - 道産子bar	0xo6s1632n	1a	ur
+道産子プラザ	1dfy519rey	28	6a
+道産子ぷりん	1c7o819bgi	1a	7i
+道産子ラーメン	0n02o0nkeo	n	1g8
+道産子和処居酒屋 なすび	1df1619rfs	1j	6a
+道産子手作り たかさごや	1df3g19r2g	1j	6a
+道産子新宿西口店	0xmv01681b	7	um
+道産子浜乃木店	0x3q00rzkn	7	oj
+浜新・道産料理	1aocd18li7	7	4h
+寿司・道産料理 おたる亭 本店	1dfu619rdk	3	6a
+かにと道産料理 雪華亭	1df2c19rjm	4	6a
+道産木	1clwb1afte	4a	88
+ふくし道産板前料理	1ftd01bzwl	7	53
+道産板前料理ふくし	1ftbt1bzyp	7	53
+道産生鶏と海鮮 酒食処たまり	1deub19rfs	4	6a
+道産羊肉割烹ラムぴりか	1deud19rro	c	6a
+バッテラ道産酒平三	1ddc819stf	1k	6j
+道産食材×炭火焼 花花	1df0919rd3	1k	6a
+有機野菜と道産食材 レストラン パナシェ	1df2n19reo	1o	6a
+地酒と道産食材一笑丙	1dezx19rjs	1j	6a
+地酒と道産食材一笑別邸	1df1n19rop	1j	6a
+道産魚工房 貝天国 レストラン	1dhpj19p9y	4	6i
+道産麺	0yypw15wda	n	vp
+道田ガー	0depj0gn88	46	wx
+道田タバコ店	0v9iq0xak3	2w	fa
+赤ちょうちんより道田中町店	0sbfh0ouf7	o	dk
+道田呉服店	0v9it0xajd	55	fa
+道田橋	0vljh0x6gp	4m	fq
+道田理容所	0vlgc13275	50	1d2
+道田町公園	144tx16g0h	3g	ko
+道田自動車サービスセンター	0qsd10mpt5	59	y3
+道男の店みっちゃん	0xr1h16cbx	1j	u5
+アルソア道畑	0zmdk0zq0s	50	zu
+道番屋	0ywu60z2g6	1p	zg
+香りの道「登計トレイル」	0xvav14xag	45	uf
+草茂み ベースボールの 道白し	0tlk50rblz	57	qs
+道 白河工事事務所記念碑建立記	10rfj17duq	57	155
+食ぱん道 白鷺駅前店	0v6oj0x8zv	5i	e4
+食ぱん道白鷺駅前店	0v6oi0x8zv	1o	e4
+日本の道百選 ”おくのほそ道”	14ke119av6	3m	nh
+日本の道百選 天草パールライン	0qw5m0mc6q	3m	y0
+日本の道百選・寺内町	0v2ue0xfww	57	f2
+日本の道百選 新宿副都心街路	0xmpp167kp	3m	um
+日本の道百選日光いろは坂石碑	0zuqj15u9n	57	vw
+日本の道百選日光街道	0xy0416gam	57	d4
+日本の道百選 【白馬山麓の道】の碑	0ztcf1296v	57	1ai
+定禅寺通 日本の道百選石標	135ef18qdr	57	h7
+道的の板碑群	13ltr19ljc	57	hx
+焼肉 道盛	0xntr161r2	o	ur
+道目木町内会館	17bhd187va	3h	15w
+道相神社のカヤ	0wovv0xcw3	57	1d
+道相神社 本殿	0wovq0xcva	4e	1d
+道真会 グループホームはぶやま	0tnlu0r9eo	4c	qs
+道真会 幸富久荘	0tmc40r9v3	3c	qs
+KAWASAKIへの道(瞑想のための彫刻)	0vh7j0wkma	3m	36
+道知院	0w51i0xsg2	40	11
+道石配送センター	1ezuw1f565	4a	4q
+吉田松陰脱藩の道碑	0xutd16ol5	57	9v
+絹の道 碑	0xbfw15ogq	57	v6
+焼肉肉の道祇園四条	0w5we0xt0u	o	19
+道祖会館	0xnax16u9p	4b	a6
+萬福和合 道祖伸	0zv8u13ib3	4a	19y
+道祖元	0sezt0llkx	31	20
+道祖園ゴルフセンター	0usee0qwan	2l	pl
+道祖園自動車学校	0uvc00r5t4	3r	pj
+道祖土4丁目第一公園	0y0x11665j	3g	bm
+道祖土4丁目第二公園	0y0xv165tw	3g	bm
+道祖土一丁目公園	0y18a165lk	3g	bl
+道祖土上	0zaii173i0	31	vy
+道祖土下	0zar7173dz	31	vy
+道祖土二丁目	0y1i8165od	31	bm
+道祖土入口	0y0rr16616	31	bm
+道祖土入口バス停	0y0sa1660u	31	bm
+道祖土教養塾	0y11p165xw	3d	bm
+道祖土橋	0z6k516ydi	4m	vz
+道祖土池フィッシングセンター	0y181165xk	2p	bm
+道祖土神明社	0y16f165vl	40	bm
+道祖土第一公園	0y15i1661f	3g	bm
+道祖小野妹子墓	0v3qj0xk6t	3m	f0
+道祖本保育所	0vski0xa68	49	fo
+道祖本墓地	0vsa80xa87	3s	fo
+さんきゅう坂・道祖神	0x20h15gj9	57	100
+ぼけ封じ道祖神	0y0ay17ll6	57	9p
+上黒田の道祖神	0xapm127im	3e	1b0
+中の組 道祖神	13s5g1928k	57	hy
+丸山の道祖神	0x9xe1269r	3e	1b0
+入沢井の道祖神	0xf4712qrn	3m	19o
+困っている道祖神	0vhf40wkl6	3m	36
+土塔の道祖神	0y6ly16uo0	40	17q
+塩泉院の道祖神	0xezy12oef	3m	19o
+大前駅の道祖神	0ze7613pp2	57	16m
+太子堂 道祖神	0xjfa165sh	57	tz
+宮沢上小路の道祖神	0xf1f13llx	3m	kt
+松尾大神の道祖神	0wv9515jk4	57	11b
+板山の道祖神	0xzgk12rf4	3m	198
+柏久保の道祖神	0w3ie14mmb	57	1ce
+栗巾の道祖神	0xzh312r59	3m	198
+水上の道祖神	0y35d12shp	3m	198
+水色の時 道祖神	0z0yy12dga	57	19q
+池の道祖神	0vxbx14wis	3e	1cc
+浅間社・道祖神	0wv5u15gyg	40	10e
+片倉の道祖神	0y69d12sxk	3m	198
+狩宿の道祖神	0wsmr13ucv	57	1ci
+猿田彦神社 (道祖神)	0vgox0xxht	40	gb
+穂高駅入り口の道祖神	0z0sg12bry	57	19q
+粒良脇の道祖神	0x13p124zo	3e	194
+菱野区中村の道祖神	0z1s813i5f	3h	19w
+菱野区入村の道祖神	0z22513i8t	40	19w
+菱野区板沢の道祖神	0z1xu13iis	40	19w
+菱野区西久保の道祖神	0z1m013hzx	40	19w
+落合の道祖神	0z4pd14cme	57	178
+諏訪神社の道祖神	0wtvj15rk3	4e	11d
+道祖神	0w58b0ub73	3m	n9
+道祖神	0wrv0163ma	3m	110
+道祖神	0wt2j15s8k	3m	11f
+道祖神	0ww3t15r2k	40	11d
+道祖神	0wwjc14vru	40	106
+道祖神	0wwyg15dkq	3m	10e
+道祖神	0wzr615e6t	57	zy
+道祖神	0x2nw14eh8	40	l0
+道祖神	0x3ct0s1o3	57	oj
+道祖神	0x3rw15kp1	57	111
+道祖神	0x49015ko8	57	111
+道祖神	0x8py15w3x	40	10u
+道祖神	0x8zj15x21	40	10w
+道祖神	0x9ei127kf	3m	1b0
+道祖神	0x9yh1626r	3m	10p
+道祖神	0xag115bsk	3m	10g
+道祖神	0xc9812oj0	3m	19o
+道祖神	0xcyt15l1e	3m	114
+道祖神	0xjir170e9	40	9a
+道祖神	0xurb16vgn	3m	ae
+道祖神	0xv2t17thr	31	9p
+道祖神	0xv6916q0t	3m	9v
+道祖神	0xvgf18ec9	40	ac
+道祖神	0xvoe13bnv	3m	ks
+道祖神	0xw5i12rd1	3m	198
+道祖神	0xxbq15xvk	40	cf
+道祖神	0xxux1855x	31	aj
+道祖神	0xy3012hda	3m	198
+道祖神	0y03v12itq	3m	19g
+道祖神	0y5ni12jgu	3m	1al
+道祖神	0ycni12v8u	3m	1an
+道祖神	0yi7k12jw7	3m	19k
+道祖神	0yj7b12hvc	3m	19k
+道祖神	0yk4t12ijr	3m	19k
+道祖神	0you612irl	3m	1ab
+道祖神	0ypgz12jc4	3m	1ab
+道祖神	0yt8a14e3i	3m	16o
+道祖神	0yxsq12c91	3m	19q
+道祖神	0yy0u12bdx	3m	19q
+道祖神	0zm3u12wnt	40	1at
+道祖神	0zyi216259	57	vw
+道祖神	139kg18lov	31	h5
+道祖神	1743c18k3d	40	169
+餅つき道祖神	0z0rc12bzp	57	19q
+道祖神と庚申塔	0xftd16666	57	tz
+道祖神と櫻	0x10015eyo	3m	zy
+道祖神、二十三夜塔	0yxxg12bnw	3m	19q
+道祖神児童公園	0y7s9187s7	3g	18f
+道祖神前	0x0yg15unm	31	10l
+道祖神前 バス停	0x0yf15unl	31	10l
+道祖神 (塞之神)	0upfb0wqa6	57	fu
+道祖神峠	0yo1l14pn4	45	173
+道祖神峠	0yyfi17b0p	45	182
+道祖神峠	0yyno17b1l	45	185
+荷付場の道祖神(抱擁道祖神)	0zm4a13yc2	4e	172
+土塔の道祖神様	0y6lt16unz	40	17q
+道祖神火祭会場	109sm13j4e	31	1ar
+猿田彦神社(道祖神社)	0vgox0xxhv	40	gb
+道祖神社	0sjes0mmil	40	124
+道祖神社	0sjiq0mmk9	40	124
+道祖神社	0un6x0qer6	40	pi
+道祖神社	0w4e60xrk0	40	11
+道祖神社	0w5b30xrse	40	11
+道祖神社	0xgdd173r7	40	96
+道祖神社	0xknw16yqr	40	9a
+道祖神社	0xnb216u9h	40	a6
+道祖神社	0xnb716ua0	57	a6
+道祖神社	0xndd16v9p	40	a6
+道祖神社	0xsgp16jq2	4e	vf
+道祖神社	0xslz17hir	3m	9p
+道祖神社	0y9ab0zcoq	40	11m
+道祖神社	0ydia16xlm	40	17b
+道祖神社	0yvon17nzt	40	189
+道祖神社	0yyrk18307	40	17p
+道祖神社	0ze9h12ss8	40	19d
+道祖神社	12qvm175v5	40	jt
+道祖神社	13jer19h39	40	hp
+道祖神社	13kd418ptg	40	he
+道祖神社	13p31193sh	40	hf
+道祖神社	13sld18vki	40	hf
+道祖神社	13sx618z66	40	hf
+道祖神社	13t1318xld	40	hf
+道祖神社	13uhl18xea	40	hf
+道祖神社	148531933f	40	hs
+道祖神社	148eq18rdn	40	hs
+道祖神社	14mkv16mea	40	ki
+道祖神社 (堂の山)	0xknq16yri	40	9a
+齋の道祖神社(齋の杜道祖神)	135n318jhr	40	h7
+道祖神社 鳥居	13p3x193tp	40	hf
+道祖神神社	0vuqz0xhz5	40	fv
+花文字の道祖神(秋葉古道)	0y0ss12rzs	3m	198
+道祖神(秋葉古道)	0xeek12ofc	3m	19o
+道祖神(秋葉古道)	0xt8512ree	3m	198
+道祖神(秋葉古道)	0xuap12rqu	3m	198
+諏訪坂の道祖神・稲荷社	0x84115h7a	57	100
+庚申塚/道祖神/青面金剛	0xkk416yps	40	9a
+朝来市鉱石の道 - 神子畑交流館「神選」	0wo6k0vjku	51	31
+鉱石の道神子畑交流館・神選	0wo6k0vjkp	51	31
+道神町公会堂	0vnvi12mmk	3h	1cp
+道神社の椎	0zwnz10n00	57	iw
+道神社拝殿	10bak10hlt	40	iz
+道神面	0ysro12l5h	57	1ab
+道禄神碑(秋葉街道)	0x4yi12bxu	3m	1b0
+道福寺公園	0ukdt0thyd	3g	1dl
+道程	0xk0115ff8	4k	u3
+道程元標	0ys0l172zf	57	17b
+道種院	0weua16win	40	ak
+らぁめん道稲花	0wdck10ca2	n	rc
+道立オホーツク公園 多目的スポーツ広場	1ff1c1fygr	3g	7w
+道立ゆめの森公園	1eih01hhwl	3g	45
+道立伊達高等養護学校	1c5wi18rp5	4b	4b
+道立北海道帯広農業高等学校	1d18r1dom8	5m	5n
+道立北海道旭川養護学校	1f19g1bwos	3u	65
+道立図書館前	1dg9d1a32o	31	6w
+道立奥尻高等学校	1bgzk15tvc	5m	5b
+道立宗谷ふれあい公園展望台	1ifdy1amt3	3i	7t
+道立消防学校	1dihi1a4ne	31	6w
+北海道立産業共進会場	1dct719w75	2r	6j	道立産業共進会場
+道立病院	1f15a1f7o1	31	4q
+北海道立真駒内公園	1da9s19rav	3g	6c	道立真駒内公園
+道立真駒内公園	1dac719r4y	3g	6c
+道立真駒内公園	1dael19qpj	3g	6c
+道立網走家畜保健衛生所	1f1yt1f3xp	3w	4q
+道立網走農業改良普及センター	1f21h1f3xh	3w	4q
+北海きたえーる	1de3419tev	2s	6j	道立総合体育センター
+道立総合研究機構林業試験場道北支場	1h5yl1ba31	4b	43
+道立自然公園野幌森林公園	1depx1a2zb	3g	6w
+道立農業大学校	1dof21ei9p	41	69
+道立近代美術館	1df9519pwj	31	6a
+道立近代美術館 バス停	1df8y19pw5	31	6a
+道立自然公園野幌森林公園	1depx1a2zb	3g	6w	道立野幌森林公園
+道立野幌総合運動公園	1dg461a5h3	2s	6w
+レストランウッズ道立野幌総合運動公園店	1dg2z1a5e2	7	6w
+道立釧路鶴野支援学校	1dc801g2md	3u	8k
+道龍橋	0w35u148vx	4m	1cu
+買物公園の道端	1ext31bxan	3g	65
+道端モータープール	0vii20xdop	5k	ey
+道端沼	0yauy15gpd	46	co
+道端組	0yg8s0yt5f	2y	11r
+道 竹原店	0wejc14i7r	7	1d9
+道竹城	0xdog0up92	3m	1ey
+いこいの道管理事務所	0scse0ov9p	3w	dk
+歴史の道 紀州街道 山中宿	0upj50wqdb	3m	fu
+道綜警北見ビル	1f0et1f7en	4b	4q
+食加研(道総研 食品加工研究センター)	1dfss1a37x	1o	6w
+道繁	0r6sb0muik	7	yd
+道繁 良 ホメオパス - 日本ホメオパシーセンター島根安来	0x19t0sbpq	4f	oh
+道美容室	1exlv1c1dv	50	65
+コーポ道美木	0y1z3164c9	37	bl
+道美木公園	0y2ad164c9	3g	bl
+道脇建材商店	1d8ac1a27r	3d	4n
+道興大師御廟	0uxyg0xfot	57	fe
+道興建設	1d8n219q5o	4a	6c
+道興技研	1degi19q5b	4a	6a
+道芝ホーム	0v0it103me	3c	s
+道芝口	0x5i70wxit	31	1r
+山辺の道花もり	0v5dj0xz6c	1a	gp
+スナック道草	13a9717gyp	5e	js
+スペース道草	0xohf16unq	50	a6
+レストラン道草	0tonp0n12y	7	127
+菓子工房・道草	0wdvf0y2el	1h	xh
+道草	0qyt40p0fe	1b	ia
+道草	0syy70qw33	1k	qm
+道草	0tcfi0ndor	7	11z
+道草	0uqjc0ro4w	7	pp
+道草	0uunf0qq1m	7	p7
+道草	0v16e0uoat	o	1dn
+道草	0v2dj0zsf9	7	2
+道草	0v3bp0sxfu	o	n7
+道草	0w5f70y1e2	1k	xh
+道草	0w7p90y8q6	5j	xn
+道草	0wi6g10cb1	2g	r9
+道草	0wj6a10hae	1e	rb
+道草	0wxyi0thbt	7	1es
+道草	0wy8e13j5p	o	lb
+道草	0x5ns0rzel	1j	oj
+道草	0x94c12797	1a	1b0
+道草	0xnst16e6c	7	u7
+道草	0zjpo16lys	1o	vt
+道草	10dk816xjf	1k	w5
+道草	11mny14hrg	1o	tq
+道草	155sy16nnd	5e	15l
+道草アパートメント	0vfjs0x8rg	4h	eb
+道草(アロマ&リラクゼーション)|伊那谷セラピー相談室	0xxel12j83	4f	198
+道草アンジェリカ	0pjan0oheh	1k	i7
+道草(お好み焼)	0vhul0x95j	5j	ee
+道草お好み焼	0vb8m0xhqo	h	dy
+道草お好み焼き	0vbjd0xeto	h	dy
+道草カフェ アルプ	0zhhq0zpc8	1a	zu
+道草屋	0trz70wbla	1a	bc
+道草屋	134l118qv9	1a	h7
+道草市場	0e4fp0h410	o	wr
+道草庭	0xfpq16ao5	v	u8
+道草庭	0xgcn1682o	1o	u8
+道草庵	18el3183x5	5j	1c5
+道草書店	0whke150id	4k	117
+道草書房	1e0mw1iu0i	4a	6p
+道草橋	0xklh161g3	3m	tz
+道草珈琲店	0vqwz0x4hx	1b	fl
+道草酒場	0xk2o15g50	1j	u3
+夢の道草 食事処まやま	146du17i0f	8	k6
+道草食堂	0pydx0og0t	8	ik
+道蓮交通	1ck5s1admc	3d	88
+道蕎麦砂川店	0xp1415l01	0	vb
+なみき道薬局	138r818ryf	54	h5
+わ道行	0xl8n16cs9	7	u0
+道行山	10q3o14ypv	45	tv
+道表公園	0x2t217hhn	3g	a8
+哲学の道西	0w71q0xuky	5k	18
+そば道西のはなれ	0xgae16aka	0	u8
+むかし道(西久保)観光用公衆トイレ	0xuen14uch	2x	uf
+北海道はでっかい道 西新橋店	0xl1h16ca5	7	v3
+北海道はでっかい道西船橋店	0xo1i16s38	1k	a6
+食ぱん道 西葛西店	0xksd16jzw	5i	uz
+道見やすのり後援会 事務所	1dky219rtf	3o	6b
+道見堤	0ymh112ijo	46	19k
+道見歯科医院	1fan91af46	4n	7h
+聴水の道 親水橋	0tuf10t8lv	4m	ql
+道観光 デルタ	1d4k21dqhy	1k	5n
+道観山稲荷社	0xt3k169la	40	u5
+日本の道 記念碑	0t4sn0mar7	3m	138
+道設計室	0xx9015y50	4a	cf
+真宗大谷派 道證寺	0v21g0snsi	40	po
+徳源院の道誉桜	0ww2e0z4jd	57	xs
+道誠寺	0wfzo10867	40	rh
+よこやまの道 諏訪広場	0xh3v15p29	3g	uc
+北海道警察	1dfjp19r3u	58	6a	道警
+北海道警察	1dfjp19r3u	58	6a	道警察
+道谷	0wrmc0v7go	31	3n
+道谷原	0zxxa16bto	31	vw
+道谷原発電所	0zy0z16c8r	47	vw
+道谷橋前	0wrm80v7cc	31	3n
+道貫	0xh8t17ybr	31	9l
+麺屋武蔵 道貫(旧 麺屋武蔵 芝浦店)	0xjf816bit	n	v3
+道賀児童広場	12jop15f5k	3g	tf
+道賀公会堂	12jp515f58	4b	tf
+道賀生産組合	12jlz15f0o	4b	tf
+塩の道資料館	10aws12d8b	51	tn
+絹の道資料館	0xh4c15hf1	51	u3
+八王子市絹の道資料館(駐車場)	0xh4h15hff	2n	u3
+塩の道 起点碑	0vhb712zu7	3m	1d2
+道越ランプ	0v6m60t9nn	2b	mo
+道越ランプ	0v6wl0ta2p	2b	mo
+道越公園	0v6tq0t9lq	3g	mo
+道越公民館	0utx80s8h1	3h	p6
+道越南遊園	0v6l60t9qm	3g	mo
+道越漁港	0rs2m0lwof	47	22
+道越環境広場	0rs8p0lwur	2s	22
+アビイ道路	0t4cy0mb2r	51	136
+トキワ道路	0vgwz11zkm	3d	1cv
+道路サービス	0y3ik16885	47	bm
+廃神社(道路なし)	16dnu18b82	40	15q
+道路の真ん中にそびえ立つ架線柱	0vzla0xmto	57	1s
+アンパン道路の碑	1dd0e19u81	3m	6j
+道路プラント	0vnm10vrtn	3w	2l
+道路プラント倉庫	0vnmt0vrtt	4b	2l
+江東区役所 道路事務所	0xl5i16g1c	4c	v0
+道路事務所前	1bz6g196av	31	7i
+道路交通情報センター(道の駅 那須野が原博物館)	107y016stx	5c	w5
+野川サイクリング道路休憩所	0xjjn15y7i	3g	v4
+日赤前(道路側)	0vuih0rvw1	31	pf
+(千綿村)道路元標	0rxt10l9g3	57	18u
+(浦賀町)道路元標	0wohi1697z	57	110
+廣瀬村 道路元標	135ue18iej	3m	h7
+志木町の道路元標	0xxo015yqr	3m	cf
+道路元標	0py3v0ofui	57	ik
+道路元標	0ra3c0lvlv	3m	191
+道路元標	0rhso0n3qr	3m	ys
+道路元標	0vgnh0tq2y	3m	mv
+道路元標	0w2qu0vt4o	3m	2n
+道路元標	0w60o0xzww	3m	xh
+道路元標	0xuk515ol1	3m	ch
+道路元標	106nn0zyp1	3m	zp
+道路元標(浦和町)	0xzlv164hz	57	bl
+道路元標記念碑	0ui6y0wiv1	3m	au
+伊王島大橋 道路公園	0r78u0kzk2	3g	190
+池の浦 道路公園	0tod10q22x	3g	j7
+道路公園	0tqv40pyl3	3g	jj
+道路公園	0tr2i0py9r	3g	jj
+多摩区 道路公園センター	0xhn115v0f	3w	108
+多摩区役所 道路公園センター	0xhn115v0g	4c	108
+道路完成記念碑	0uqvj0x5g9	3m	al
+関東地方整備局横浜国道事務所・道路工事調整課	0x62m160nb	4c	10t
+道路工業	1du1l1bzbd	3d	5f
+道路工業	1ffw01fzzu	4b	7w
+道路工業苫小牧工事事務所	1cke61aird	47	88
+道路建設本店合材工場	1ckjt1aiw4	47	88
+道路建設記念碑前	0rb5m0m6py	31	18k
+道路悪水路改修紀念碑	0wpsq10j9s	3m	s0
+道路情報センター	0rrzf0o016	4b	za
+道の駅許田 道路情報ターミナル	0e1jr0h2wk	5c	wr
+道路情報ターミナル みちしるべ湯沢	109m014c8m	4c	tj
+道の駅 道路情報提供施設	0v8bw0xux7	2m	gu
+道路情報館	1d7dq19ir3	51	6c
+道路拡張記念碑	0x3vk0s10u	3m	oj
+道路改修碑	0uu150qlgj	3m	pe
+道路改修記念	0vfjf0xit5	3m	f9
+道路改修記念	0y1ri15d7s	3m	cj
+道路改修記念	0y2bk17x85	3m	aj
+道路改修記念碑	0umu50xc5q	57	aq
+道路改修記念碑	0uq8l0xc37	57	b4
+道路改修記念碑	0utxp0qkpr	3m	pe
+道路改修記念碑	0xeho15n0w	57	v6
+農村振興 道路改良事業記念碑	0wxsv156lq	3m	118
+道路改良記念碑	0sshu0rdbg	3m	qv
+道路改良記念碑	0wzwm153dl	3m	118
+土浦土木事務所 道路整備第一課	0yfre17941	4c	17k
+道路整備記念	0wwe4109ie	3m	rl
+道路新設記念碑	0xqgi16111	3m	vc
+キョウリツ道路施設	0x06f15xjo	4a	10q
+道路施設 (douroshisetsu )SP	0zn7u10xkz	3d	iv
+塩の道路標	0vi6212vpq	3m	1cn
+道路橋梁寄附芳名	0wwz6159nx	3m	118
+道路機材工業	0xpih16li5	4a	uz
+9-000 道路水準点	0w53x0xrla	57	11
+滝沢市役所前(道路沿い)	16apx196d6	31	ny
+道路法務行政書士事務所	0xq6i167q4	2a	vi
+道路碑	0x82g15z5m	31	10t
+道路碑前	0x82015z6f	31	10t
+道路神社	139j718q6x	40	h5
+道路竣成記念之碑	19kal17m6y	3m	1bm
+りんりん道路筑波休憩所	0yqhp171ff	2m	17b
+道路管制センター	0y5t91675b	3n	bj
+レインボーライン道路管理事務所	0xfqe0y2io	3d	11s
+道路管理事務所	1dbgy19p3g	31	6c
+神戸市 建設局 道路管理課	0vhh10wkf5	4c	36
+道路脇の地蔵群	0xyek17agv	40	9d
+道路融雪受水槽	0ys4w0ym8n	4b	11l
+道の駅しちのへ 道路・観光情報館	18ejn19cce	5c	1b9
+道路記念	0qlot0oywx	3m	ie
+道路記念	0qvz00mw20	3m	ym
+道路記念碑	0x8b70uy99	3m	2z
+道路起終点標	0oukd0mm9w	3m	1gd
+環状配石墓と道路跡	18loy18d0j	57	1c5
+道路開墾記念之碑	0w4cl0xsen	3m	11
+道路開通記念	0xn8p15f3b	3m	u3
+明治百年記念 道路開通記念碑	0ql9z0lyp0	3m	yc
+道路開通記念碑	0sqpn0rb9w	3m	qv
+道路開通記念碑	0xm5r15kiy	57	up
+道路開通記念碑など	0r0bk0ozxy	3m	ia
+道路開鑿碑	0xgcz15sgy	3m	va
+道路開鑿記念碑	0ouk10mma7	3m	1gd
+セタカムイ道路防災祈念広場	1duam18c18	57	4y
+道躰クリニック	0wtxk15wjr	2h	11f
+道躰クリニック梶原	0wuw915v2a	2h	11f
+道輝会前	0uvtp0sc34	31	p6
+道輪工業	1exum1bxuk	59	65
+道輪工業	1eyea1bxry	2e	65
+道通宮	0vdh20tyx7	40	mu
+道通宮	0vf300tifn	40	n8
+道通池	0vg3n0udau	46	n3
+道通神社	0v1hj0szhm	40	n7
+道通神社	0vfuy0tu3e	40	mv
+すーぷ道・連	0xquu16aao	7	vi
+いさりびの宿 道遊	12mfm1329m	3z	sy
+道遊の割戸	12nm4133zc	57	sy
+道遊の割戸	12o13134r6	57	sy
+道遊坑	12o1c134pl	57	sy
+お鷹の道 遊歩道 休息所	0xmx515qho	3g	u9
+厚内駐車帯(道道1038号)	1cuxl1f0wa	5k	75
+旭跨線橋(道道53号線)	1d9vl1g9ti	4m	8k
+道道川橋梁	0xerx167j0	4m	ue
+いがいせ道 道標	0vmpe0y0wy	3m	1m
+いがいせ道 道標	0vmxf0y10u	3m	1m
+いがいせ道道標	0viol0xypv	3m	gb
+つくば道道標	0yoan172cq	57	17b
+塩の道道祖神	0z0t412bzv	40	19q
+土屋建設 道道除雪センター	1he8n1b7ya	3n	5p
+道道静内入口	1c0kk1c0dl	31	5z
+地蔵院主 供養塔(道邃・善慶[小寺休夢]・善栄)	0vvha0vj5c	57	2r
+釜あげうどん 道那須ガーデンアウトレット	10d4a16ukf	1	w5
+道部	0vm2f148mw	31	1cr
+道部神社	0vm38148hr	40	1cr
+道郷餃子	0xu68168e9	13	u5
+ネッツトヨタ道都 中央店	1dfyp19o0u	59	6i
+ネッツトヨタ道都 元町店	1dgww19t9k	59	6f
+ネッツトヨタ道都 北26条店	1dhzg19rbp	59	6f
+ネッツトヨタ道都 千歳店	1cxyf1acwh	59	4r
+道都危機管理センター	1df3p19t2j	4a	6h
+星槎道都大学	1d9251a67t	3t	4n	道都大
+星槎道都大学	1d9251a67t	3t	4n	道都大学
+ネッツトヨタ道都室蘭店	1bvsp192jf	59	5e
+ネッツトヨタ道都小樽店	1drl318wva	59	5i
+ネッツ道都岩見沢	1drg81ap04	59	5l
+ネッツトヨタ道都 平岸店	1dd3u19sgh	59	6j
+ネッツトヨタ道都手稲店	1diu819jsf	59	6e
+ネッツトヨタ道都 新琴似店	1dkd219o6d	59	6b
+ネッツトヨタ道都 江別店	1djgl1a709	59	6w
+道都病院	1dh8w19t3e	4v	6f
+ネッツトヨタ道都 白石店	1desq19vbt	59	6h
+ネッツトヨタ道都空知店	1efm31az9g	59	7o
+ネッツトヨタ道都 美しが丘店	1d9cp19zwh	59	6g
+ネッツトヨタ道都 苫小牧店	1ch4y1a5ut	59	88
+ネッツトヨタ道都 豊平店	1deli19t6c	59	6j
+道都防災設備工業	1bwpm1932r	59	5e
+寄り道酒場まいど	1df3i19rjm	1j	6a
+より道酒場檜や	0uubd0qprk	1j	p7
+道里溜池	0s8cu0pbd1	46	du
+道野眼科	0w6s7107n0	4x	s3
+道野辺あおば自治会館	0xr2b16u32	3h	ae
+道野辺サイクルパーク	0xscl16uvv	4a	ae
+道野辺中央	0xsf316uv6	31	ae
+道野辺中央一丁目公園	0xsjk16uwy	3g	ae
+道野辺中央三丁目児童遊園	0xsh616url	3g	ae
+道野辺中央三丁目公園	0xsh016uqk	3g	ae
+道野辺中央三丁目第二公園	0xsbk16ufc	3g	ae
+道野辺中央四丁目公園	0xsa016umx	3g	ae
+道野辺中央市民の森	0xs2m16uva	3g	ae
+道野辺八幡宮	0xs4716upo	4e	ae
+道野辺八幡神社	0xs4u16uo8	40	ae
+道野辺 囃子水の湧水	0xs4r16vb9	46	ae
+道野辺墓地	0xrsa16ulx	3s	ae
+道野辺小学校	0xrhi16v8l	43	ae
+道野辺本町一丁目	0xs8u16v89	31	ae
+道野辺本町公園	0xsbz16v70	3g	ae
+道野辺本町第二公園	0xshk16v2s	3g	ae
+道野辺第一区自治会館	0xrxm16uua	3h	ae
+囃子水公園 (道野辺第一雨水貯留池)	0xs5216v9n	3g	ae
+道野辺診療所	0xri016udz	2h	ae
+道野辺貯留池	0xs5616vab	46	ae
+道野重機	0x2t515fdg	3d	100
+道金林こでまり医院	0z53l16jms	2h	vo
+マンガ道 金沢店	0zhoo0zp3g	4k	zu
+哲学の道、金閣寺	0w8l70xqke	4c	14
+金の道銀の道	0wzzk15pyp	28	11d
+道銀ビル別館	1df9m19rhq	4b	6a
+NPD 道銀ビル別館駐車場	1df9u19rhh	5k	6a
+道銀らいらっく食堂	1df9j19rj0	8	6a
+道銀住宅ローンプラザ千歳	1cxgr1aelb	5g	4r
+道銀前	1da5s1g9aj	31	8k
+ノルテパーク道銀琴似	1dgce19ned	5k	6i
+道銀駐車場	1f0dn1f6b3	5k	4q
+道鏡塚	0z53o16lqm	57	vo
+漬物本舗 道長	0vuxr114d9	47	sm
+多摩よこやまの道 長池公園口	0xg0v15juc	3g	u3
+多摩よこやまの道 長池公園口	0xg9015kbt	3g	v6
+湘南茅ヶ崎 道 長浜店	0wyni0yvir	7	xx
+道開修碑	0uw7o0qspp	3m	pd
+道間公園	0wmkx106ry	3g	rk
+道間公園	0xued15bxz	3g	vl
+道関そば屋	0yfbq0zd3w	0	11j
+ロッジ道院	11bqs14uu4	23	tr
+道院オートキャンプ場	11c0614un5	2s	tr
+道院高原	11bzg14ul8	4h	tr
+隠れ道陶房	0s9o90l8k7	28	25
+道陸地公会堂	0vi9k11wj4	3h	1cv
+道陸神	0xa4v164gw	3m	10z
+道陸神	0yg061771p	40	17b
+道陸神峰	137e416fi4	45	tg
+道隆寺	0ullf0thy9	40	1dl
+道隆寺	0uvgy0qthq	40	ph
+道隆寺下	0uve90qtjd	31	ph
+道隆寺跡	0o90y0nhvn	3m	1g6
+道隈公園	0t1tr0m3om	3g	13c
+道雄建設	1dbey19qv2	4a	6c
+道雅工房	0x5bv0ygel	47	xy
+柚子のあぜ道雨乞のかえる	12t9l18jlm	7	ho
+道面	0tvls0smrt	31	qp
+道面	0xel217vyc	31	9l
+道音坂児童遊園	0xqwn16ash	3g	u5
+道音寺	0tkax0rjkt	40	qq
+道音寺	0vhri0xcuy	40	ey
+道音寺	0wu0n105ay	40	s6
+道須	0u0i70y7jx	31	g1
+大阪民宿 道頓	0vfvq0x8nf	1x	eb
+道頓	13gxx19pw0	7	hx
+道頓	13ib519euk	1o	hp
+食事処 道頓	13xyd19fz3	8	hv
+ウィンズ道頓堀	0vfu00x8cy	1o	eb
+サラサホテル道頓堀	0vfx60x8oi	1v	eb
+ジョイテルホテルなんば道頓堀	0vfvu0x7w0	1v	eb
+デル・ソーレ 道頓堀	0vfun0x89g	w	eb
+ニューベイブ道頓堀	0vfqp0x89p	7	eb
+パーティー・オブ・ザ・道頓堀	0vhj10x9ae	3i	eb
+ファミリー道頓堀	0vfur0x8cs	7	eb
+ベリーホテル道頓堀	0vfsw0x8o2	1v	eb
+ロアホステル道頓堀	0vfrv0x8a7	1y	eb
+煮込酒場 道頓堀	11u1e16lha	1j	14e
+道頓堀	09awr08wkx	1k	x7
+道頓堀	0dbiy0gh7r	7	xe
+道頓堀	0t5tr0mctj	3b	138
+道頓堀	0uc9y0ongc	5j	jf
+道頓堀	0uqjr0u479	7	1dt
+道頓堀	0vb2w0tw6v	50	mw
+道頓堀	0vfui0x88e	57	eb
+道頓堀	0vi190x8ox	1o	ee
+道頓堀	0vivw11xne	7	1cv
+道頓堀	0ww6k15kq8	7	11b
+道頓堀	0x1uh15kp3	5j	111
+道頓堀	0x4y515h0w	1o	100
+道頓堀	0x9080ug69	5j	1f8
+道頓堀	0xbxw166m8	1p	10b
+道頓堀	0xzro16r78	4b	9z
+道頓堀	0yn1t17z9y	1o	18c
+道頓堀	0ytdu15unb	5j	176
+道頓堀	0zf6j187df	5j	17v
+道頓堀	0zgtl16nst	4b	vt
+道頓堀	11cdt14exb	7	tr
+道頓堀	121y317uwx	1k	15b
+道頓堀	12f8r174ef	7	ke
+道頓堀	169bg1745z	7	164
+道頓堀	16brb19ah6	1o	o0
+道頓堀	1aow018fku	1k	4h
+道頓堀	1e0ej1itpr	7	6p
+難波 道頓堀	0vg700x7zt	1o	eb
+難波 道頓堀	0vgb80x7zt	1o	eb
+タイムズ道頓堀1丁目	0vfts0x8g4	5k	eb
+シダックス道頓堀1丁目クラブカラオケ	0vfu40x8eb	1k	eb
+マツモトキヨシ 道頓堀1丁目店	0vfu00x8ah	2y	eb
+エコロパーク 道頓堀1丁目東第1駐車場	0vfto0x8q3	5k	eb
+スパーク 道頓堀2	0vfta0x7xh	5k	eb
+道頓堀2丁目商店街	0vfub0x85a	2o	eb
+道頓堀 FOREST フォレスト 道頓堀マッサージタウン	0vfug0x7zb	50	eb
+マスターズレジデンス道頓堀III	0vfuh0x8te	37	eb
+道頓堀 Zaza	0vfts0x86r	3i	eb
+道頓堀 Zaza	0vfts0x86r	3i	eb	道頓堀ZAZA Box
+道頓堀 ZAZA HOUSE	0vfui0x86i	3i	eb
+道頓堀 Zaza	0vfts0x86r	3i	eb	道頓堀ZAZA HOUSE
+道頓堀 Zaza	0vfts0x86r	3i	eb	道頓堀ZAZA POCKET’S
+道頓堀ZERO GATE	0vfto0x84e	3n	eb
+道頓堀あかい	0vfu80x8fv	1j	eb
+道頓堀あかい 北店	0vi0c0x7ut	7	ee
+道頓堀キムラ歯科クリニック	0vfuo0x7xe	4n	eb
+道頓堀 くくる	0vmj111app	7	sp
+道頓堀 くくる	0xk871687x	7	v2
+道頓堀くくる	0t4ih0makj	7	136
+道頓堀くくる	0ve3z0x959	7	eh
+道頓堀くくる	0vft60x36h	7	en
+道頓堀くくる	0vfup0x823	5j	eb
+道頓堀くくる	0vidq0x7jk	5j	ee
+道頓堀くくる	0vijr0x800	5j	ee
+道頓堀くくる	0vpbb0x3dw	7	fq
+道頓堀くくる	0vq6q0xaxh	7	e0
+道頓堀くくる	0vqhk0xach	7	e0
+道頓堀くくる	0w3fs10rhv	7	rr
+道頓堀くくる	0wtlq14nil	7	1ck
+道頓堀くくる	0wux3108g3	1p	rl
+道頓堀くくる	0x2qh15ktp	7	111
+道頓堀 くくる161店	0vg5b0x82y	7	eb
+道頓堀くくる アピタ刈谷店	0w4r110g51	7	r1
+道頓堀くくる アピタ長久手店	0wiqx10ios	7	sr
+道頓堀くくる ギャラリエアピタ知立店	0w59u10juw	7	sd
+道頓堀 くくる グランデュオ蒲田店	0xcsx169cn	7	ue
+道頓堀くくる ディラ	0xnsx1634x	7	ur
+道頓堀くくる 二子玉川 東急フードショー店	0xgo4162h1	1o	tz
+道頓堀 くくる 博多阪急店	0t4ml0mc0h	7	138
+道頓堀くくる 大阪ミナミ店	0vfo00x822	7	eb
+道頓堀くくる 奈良店	0vhvu0xtzn	7	gb
+道頓堀くくる 東京スカイツリータウン ソラマチ店	0xo7m16gqd	1o	ub
+道頓堀くくる池袋店	0xprl1691s	7	vi
+道頓堀くくる 近鉄大和西大寺駅店	0vhsl0xtse	7	gb
+道頓堀クラフトビア醸造所	0vfay0x87x	1m	eo
+道頓堀クリスタルエグゼ	0vfvf0x8w3	1v	eb
+道頓堀クリスタルホテルIi	0vg030x8tw	1v	eb
+鉄板焼 道頓堀 くり田	0xt1q17pb4	q	9p
+道頓堀グリコサイン	0vfv10x82h	57	eb
+道頓堀グリコサイン	0vfv10x82h	57	eb	道頓堀グリコネオン
+道頓堀グリコサイン	0vfv10x82h	57	eb	道頓堀グリコ看板
+道頓堀サウナ	0vfvq0x8hm	50	eb
+道頓堀さくら店	0zr3w16t1m	5j	vm
+よしもと道頓堀シアター	0vfts0x86f	3i	eb
+大阪なにわ道頓堀たこやき三ツ境	0x5eu15szn	i	10r
+大阪なにわ道頓堀たこやき 日高店	0t0tp0spil	i	1du
+道頓堀たこ八 あべのキューズモール店	0ve0x0x8vs	1o	ex
+道頓堀 たこ八 ららぽーと和泉	0uxye0x42a	7	e1
+道頓堀 たこ将軍	0vkt40xi7m	7	e2
+道頓堀 たこ将軍畳屋町店	0vg1r0x86q	7	eb
+道頓堀つぼみ	0vfti0x8eb	5j	eb
+道頓堀つりぼり	0vfus0x86j	2s	eb
+道頓堀てっぱん豊島家	0vq8p0xayf	7	e0
+道頓堀てらす	0vfuy0x89v	7	eb
+道頓堀どむす相川店	0vmp80xaml	7	e0
+道頓堀ドラゴンゲート	0vfu70x8ap	2j	eb
+BowlingLabo道頓堀ドラゴンボウル	0vfuh0x8a8	2s	eb
+トルコアイスは道頓堀のピエールロッティ	0vfu50x883	1d	eb
+道頓堀の宿今昔荘	0vfss0x8k6	1s	eb
+道頓堀の美味しい串カツ あげてんかっ!難波店	0vfrm0x8bk	7	eb
+道頓堀はり重	0vffs0x7hk	7	eo
+道頓堀ビリヤード	0vflq0x8h5	2s	eb
+道頓堀ビリヤード	0vfwl0x89k	2s	eb
+リアライズ道頓堀ビル	0vfuu0x8f1	4b	eb
+道頓堀ビル	0vfuo0x7wr	21	eb
+道頓堀ビール工場	0vftl0x82m	1m	eb
+道頓堀プラザ	0vfxy0x78m	4b	eo
+道頓堀ホテル	0vfth0x7vw	3z	eb
+道頓堀ホテル	0vre20wzt1	1v	2t
+道頓堀ホルモン 焼肉牛モツ鍋	0vfut0x81i	t	eb
+道頓堀ミュージアム並木座	0vfum0x8ex	2g	eb
+道頓堀モータープール	0vfsa0x8f4	5k	eb
+道頓堀リバーウォーク	0vfty0x8d8	46	eb
+ローソン道頓堀一丁目店	0vfu30x8mr	2n	eb
+道頓堀一宮西島店	0wu6t100qw	7	r0
+道頓堀 一明	0vfv90x85g	7	eb
+HUB 道頓堀中座くいだおれビル店	0vftn0x86g	1k	eb
+道頓堀 串本	0svhf0xtq2	5j	ap
+道頓堀 丸一屋	0vftm0x8dc	1j	eb
+道頓堀丸一屋	0vfpp0x7rx	7	eo
+道頓堀 丸亀	0umy90tjoq	1o	1dh
+道頓堀交番	0vfw50x88s	58	eb
+道頓堀 今井	0vfjh0x829	7	eb
+道頓堀今井	0vie40x7or	7	ee
+道頓堀今井	0viht0x7uz	7	ee
+道頓堀今井	0vkth0x7x2	5j	ep
+道頓堀今井あべのハルカス店	0ve2p0x91x	7	ex
+道頓堀今井 リーガロイヤルホテル店	0vhib0x706	7	ee
+道頓堀今井 上本町yufura店	0vfn20x9hw	1o	eh
+道頓堀 今井 大丸心斎橋店	0vg030x896	7	eb
+道頓堀今井本店	0vftx0x86s	7	eb
+道頓堀今井泉北タカシマヤ店	0v2jg0x94s	1o	e5
+道頓堀 入江店	0zi9w0zmnh	7	zu
+道頓堀 八戸店	17zt61a2u0	1o	1bh
+道頓堀出口	0vg5z0x8tg	2b	eb
+中央消防署 道頓堀出張所	0vfut0x82k	4r	eb
+ディアブロ道頓堀千日前店	0vfs60x88j	7	eb
+道頓堀 吉川店	0y1e816jq4	7	c1
+道頓堀 名岐店	0woqy103pt	7	s8
+道頓堀名物串揚げ 串のれん	0v2h80x2qp	7	e1
+道頓堀四街道	0xlsy177ns	1o	9f
+道頓堀 大館店	17edy183ny	1o	15w
+道頓堀 天正寺店	0zr4g10z4c	1o	iv
+道頓堀 天神町店	0xpls15si9	5j	ug
+道・頓堀太郎	0vfuu0x8cc	n	eb
+道頓堀寿司	0tftp0ybku	3	az
+道頓堀 小松島店	0u0kh0v8e3	1o	py
+道頓堀 岐阜南	0wyh70zuz6	1o	lx
+道頓堀 岐阜南	0x1k60zxr0	1o	lx
+道頓堀川	0vfwm0x7ok	46	eb
+道頓堀川 Dotonbori River	0vfv90x81o	46	eb
+道頓堀川 らんら屋	0vful0x7ws	1o	eb
+Swan 道頓堀川店	0vfvx0x8at	1k	eb
+道頓堀川水門	0vfv00x6k3	46	eo
+とんぼりリバークルーズ	0vfvm0x873	57	eb	道頓堀川遊覽船
+道頓堀川遊覽船	0vfvk0x7ze	57	eb
+道頓堀平塚真土店	0wwnn15h1q	7	10e
+一蘭 道頓堀店別館	0vftp0x88h	5j	eb
+なんば道頓堀店 帝塚山ぱん士郎	0vfup0x817	1f	eb
+ダイコクドラッグ 道頓堀御堂筋店	0vfsa0x7za	2y	eb
+ドン・キホーテ 道頓堀御堂筋店	0vfvy0x7za	28	eb
+道頓堀心斎橋ホテル	0vfvw0x8ip	1v	eb
+ゼッテリア 道頓堀戎橋店	0vfv20x82s	z	eb
+道頓堀新居浜店	0tvck0silc	7	qp
+道頓堀日立城南店	0zjqx188sf	7	17v
+道頓堀更科	0vfuu0x8en	7	eb
+BIG ECHO 道頓堀本店	0vfto0x85f	3i	eb
+ツルハドラッグ 道頓堀東店	0vfu80x8ea	2y	eb
+道頓堀橋	0vfvc0x80h	57	eb
+道頓堀橋バス停	0vfzw0x80u	31	eb
+道頓堀水戸店	0z1ja17uj7	7	17y
+道頓堀水沢店	151ht19c7e	4b	nq
+道頓堀 治兵衛	0vfuu0x7zn	1o	eb
+道頓堀法善寺ビル	0vftm0x85p	2n	eb
+道頓堀 津幡店	0zpqd0zus4	1o	zl
+道頓堀滑川店	0zwmb116va	1o	j0
+道頓堀焼マン	0vfus0x88b	1o	eb
+道頓堀盛岡本宮店	167eq19aoh	1o	o0
+道頓堀 稲生店	0vt590zhpw	7	r
+道頓堀 立川店	0xp6y15m5w	1o	vb
+道頓堀 立川店	0xq9p15mel	1o	ut
+道頓堀羽生店	0yn9a15w3n	7	d3
+道頓堀肉劇場	0vfu50x7zp	7	eb
+道頓堀 自治医大店	0z36716ivx	7	vo
+道頓堀花巻店	15l1c198il	7	o3
+道頓堀茶論 結-YUI- 茶道体験教室	0vfut0x8eu	1a	eb
+道頓堀 菅生店	0xfje15wx5	7	109
+道頓堀 裾野店	0wh5c14inx	7	1d7
+道頓堀 西川口店	0xve816ddh	1o	vj
+道頓堀 西川口店	0xw4p1691o	1o	cb
+道頓堀觀光船	0vfvk0x875	3b	eb
+道頓堀赤鬼	0vfrh0x87t	7	eb
+道頓堀赤鬼	0vibo0x7x7	7	ee
+道頓堀赤鬼 神栖店	0y2rm1892s	1o	183
+道頓堀酒場情熱ホルモン	0vfun0x81g	t	eb
+道頓堀 長良店	0x4g20zwv8	7	lx
+道頓堀 音更店	1d7ds1dqj8	7	8s
+道頓堀館林店	0ytdu15und	5j	176
+道頓堀 驚安殿堂	0vfvq0x874	4a	eb
+道頓堀 鴨島店	0u5o50usik	7	px
+道頓堀麦酒スタンド	0vfqn0x7z8	1k	eb
+道頓堀黒磯店	10dgm16zip	7	w5
+道頓堀黒船 島之内	0vg3i0x8mu	7	eb
+大阪 道頓崛	0vfuu0x84d	57	eb
+道頓崛屋	0vful0x87f	1o	eb
+麺屋 道頓 道頓堀本店	0vftz0x881	n	eb
+道頓関	0vfx10x8hd	1o	eb
+道願寺	0vfyb0xlw6	40	gt
+道顿掘	0xo7116gpc	7	ub
+道風	0wnyq10dc6	1j	s0
+道風公園	0wme210d8g	3g	s0
+道風記念館	0wmf910d94	31	s0
+道飛館焼肉店	0x9ci16a1x	o	10a
+焼肉 道食	1f0sz1f7dg	o	4q
+道食	1f0t91f7d4	o	4q
+より道食堂	0pwui0m748	8	1fg
+塩の道食堂	10lv213ecv	8	sw
+道食精肉食料品店	1f0ti1f7dn	5i	4q
+Me道館	0dbqn0gi4b	4b	xe
+辛麺屋 道 香椎店	0t9ni0mdry	n	13b
+そば道 馬車道店	0x3y01634j	0	10i
+道馬軒写真館	0vgfd0xy7q	3y	gb
+多摩よこやまの道 馬頭観音の道標と古道交差点	0xgkt15lkd	1k	uc
+森のさんぽ道駐車場	0y0zs15rfz	5k	cd
+歴史の道 高野街道	0uz1r0xdjl	3m	fe
+道鮨	0xn9i16imr	3	v0
+道鵜町	0vu8q0xjpt	31	fv
+食ぱん道鶴巻南店	0wyep15be4	1a	118
+しなそばや道麺	0u5h70v6lz	0	pz
+ヌードルダイニング 道麺	0vhe50wkgo	7	36
+より道麻生	0vflq0x7xq	7	eb
+らーめん道 黒こくや	0xqm612fqp	n	1b2
+達 かつ丼	0vd3e0w9yy	b	39
+達ずし	0xp1z16gom	3	ub
+やきとり達ちゃん	0y4n4162vo	p	bi
+やきとり達ちゃん	1225r17t7u	p	15b
+焼鳥 達ちゃん	1226k17t83	p	15b
+達ちゃん	0zyp610mab	4	iw
+達ちゃんラーメン	0so5v0mj6x	n	2b
+オレ達のカキ焼き家	0rpou0lupm	4	18y
+オレ達のカキ焼家	0rrt80lvjq	4	22
+オレ達のタコ部屋	0vkgz0x7zp	5e	ep
+達の崎	0q9040lw7s	4q	1ga
+子ども達は時を駆け抜ける	0x0u616014	3e	10q
+達まる	0xza315ex4	1k	db
+達や	0wu6b15wg4	7	11f
+達よし	0ysrt154ej	5i	cm
+達上ヶ丘	0wv9515f33	31	10e
+達上ヶ丘公園	0wvav15f3q	2n	10e
+達上ヶ丘東公園	0wv8515fj0	3g	10e
+伊東港 達丸	0w3ai14ycl	2s	1cc
+達乃珈琲堂	0z40114q4a	1b	178
+達乃珈琲堂	0z42b14ow7	1b	178
+麺や達也	0wivz107xr	n	r5
+達五郎	0yque168x9	7	17j
+ほぐしの達人	0xe641654v	50	107
+ほぐしの達人	0xkc9168f7	50	v2
+ほぐしの達人	0xkn116le7	50	uz
+ほぐしの達人	0xn9e16gsk	50	ub
+ほぐしの達人	0xo1o16ds0	50	u7
+ほぐしの達人	0xs8d16hmf	50	vj
+アクアの達人	0w4vg13icx	35	1dc
+カットの達人	0pmlw0ogyt	50	i7
+ケータイの達人	0ws4c0wecb	4d	1n
+コースターの達人	0xhqy169r8	3d	u8
+チャーハン達人	0vd2v0xg5j	12	dy
+チャーハン達人	0xm3o16hra	12	v0
+リサイクルの達人	0x9vi15j2v	38	115
+レンタカーの達人	0xb3h16b87	39	10a
+丼の達人	0xni416c8x	5j	u6
+丼の達人	1d9h71g91m	g	8k
+保険の達人	0zdw60zmol	59	zu
+味噌の達人	0sdtw0ou3r	7	dk
+国際通りの達人	0dbhq0gh5q	57	xe
+宵いの達人	0t40c0mas4	1o	136
+焼肉の達人	0wppl0zylc	o	r0
+焼肉の達人	0wqlj101bw	o	sf
+牛の達人	0xn3q167wt	5j	um
+米の達人	1ezot1c4az	5i	65
+美食の達人	0aasm0bbhg	5i	wy
+餃子の達人	0xpyw168xc	13	vi
+魚河岸の達人	0xway168du	3	cb
+鮪の達人	0vi050x92m	7	ee
+牛の達人 GINZA	0xle516d7d	4h	u0
+こりほぐし達人HiyoRelax	0vry00x1r9	50	2w
+ほぐしの達人 Luz 大森店	0xenp16a8z	50	ue
+牛の達人 Private 新宿本店	0xn6h1683l	4h	um
+牛の達人 Private 西新宿店	0xn4e167vk	4h	um
+からあげの達人×弁当 からたつ	1344y18r6f	u	h7
+達人の一品 with Sweets Park 聖蹟桜ヶ丘店	0xjmi15obo	1h	uc
+達人の一品 三国ヶ丘店	0v8ox0x7aw	4w	e6
+達人の一品 武蔵新城店	0xdx7162h5	5i	10c
+達人の一品 瀬谷店	0x5av15qru	5i	10r
+達人の一品 西日暮里店	0xq4116dow	5i	ve
+達人の一品長野店	0znls130xy	4a	1at
+達人の一品 青森十和田店	185kw19hos	4a	1bk
+達人の一品 高島店	0vh7j0tx1z	5i	mu
+こんにゃく達人の佐々木蒟蒻店	0yr38149c1	3d	16d
+食材の達人 フレッシュワン	0vea10tsr8	2u	mv
+おかずの達人 ろくべえ	0xk240yfon	5i	11o
+ほぐしの達人 上野御徒町駅前店	0xo1n16ds3	50	u7
+ほぐしの達人下高井戸駅前店	0xksf163ga	50	tz
+ほぐしの達人中目黒店	0xj5i167ze	50	v7
+ほぐしの達人 中野駅前店	0xnzc165e7	50	u1
+ほぐしの達人亀戸店	0xnab16hrm	50	v0
+ほぐしの達人仙川店	0xkgt15z5y	50	vh
+達人伝説オザワ商店	1324b18pe1	4a	h3
+味噌の達人 光吉店	0saf10ovmb	n	dk
+ほぐしの達人 八王子店	0xk3715g5q	50	u3
+ほぐしの達人 六本木店	0xknh16aii	50	v3
+ほぐしの達人 千葉駅店	0xgj11749z	50	96
+リサイクルの達人 厚木店	0x74s15i5r	38	100
+手もみの達人 吉田店	0uidj0wju8	50	au
+ほぐしの達人 吉祥寺店	0xnqn15yoa	50	uy
+ほぐしの達人国分寺店	0xncq15r3d	50	u9
+ほぐしの達人大山店	0xr7c1685p	50	uv
+ほぐしの達人大泉学園店	0xrdc15z99	50	vc
+ルートの達人 天草エリア	0tnr30rdht	1a	qs
+ルートの達人 天草エリア	0tq110reaq	1a	qs
+ほぐしの達人学芸大学店	0xhxs1671a	50	v7
+唐揚げの達人岐南店	0wywi101nj	u	lm
+電気工事の達人 岡山瀬戸内店	0vf6s0u73h	4a	n3
+ほぐしの達人巣鴨駅前店	0xpyi16b5i	50	vi
+駆除の達人 広島営業所	0uyn20r657	2y	pj
+ほぐしの達人恵比寿駅前店	0xjen168rj	50	v2
+ほぐしの達人 成増店	0xtam162t9	50	uv
+ほぐしの達人 新宿店	0xn0k167zd	50	um
+ほぐしの達人 春日部東口店	0y92w16c3h	50	ck
+達人村	0u4sc0wmh1	1o	b2
+海の達人東京事務所	0xhkl16c04	4a	u8
+ほぐしの達人松原団地東口駅前店	0xyi316fvu	50	d4
+カラオケの達人板橋店	0xqws169me	2d	u5
+ほぐしの達人 橋本店	0xfcz15gon	50	116
+ほぐしの達人武蔵小山店	0xh8g168d4	50	u8
+アクアの達人 水草と小型熱帯魚の店	0vlz111kgb	35	1cz
+ほぐしの達人池袋東口店	0xpu11696a	50	vi
+ほぐしの達人 池袋西武口店	0xpkc16911	50	vi
+ほぐしの達人津田沼駅前店	0xmpi16wwo	50	a5
+ほぐしの達人 浅草店	0xoa316ff3	50	u7
+牛の達人 浅草店	0xobd16fec	4h	u7
+牛の達人 浅草店	1ecb01dnf5	7	3x
+焼肉の達人浅草駅ビル店	0xo9k16fmz	o	u7
+ほぐしの達人 浦和店	0xzpx164mx	50	bl
+ほぐしの達人 渋谷店	0xkc7168fb	50	v2
+ほぐしの達人 溝の口店	0xfoa161dt	50	10c
+目利きの達人漁師のおだいどこ 漁祭伏見店	0w06y0xs4o	4	13
+ほぐしの達人 王子店	0xrkn16b24	50	u5
+究極の達人珈琲なかおか珈琲 広島牛田和の詩店	0uvpo0qqcl	1b	pd
+ほぐしの達人町田店	0xbe715oi0	50	v6
+ほぐしの達人矢場町店	0whvo108ja	50	r5
+牛の達人 秋葉原店	0xnil16dmd	4h	u6
+ほぐしの達人秋葉原駅前店	0xn9m16dua	50	u6
+ほぐしの達人笹塚駅前店	0xlf6165kz	50	v2
+ほぐしの達人 経堂店	0xjk91637c	50	tz
+ほぐしの達人綾瀬店	0xs8716hmk	50	vj
+ほぐしの達人練馬駅前店	0xqah164ft	50	vc
+ほぐしの達人 葛西駅前店	0xkmz16le9	50	uz
+ほぐしの達人 蒲田東口駅前店	0xcti169g6	50	ue
+牛の達人西武新宿駅前店	0xn6h1683e	7	um
+ほぐしや達人赤塚店	0xst0163t0	50	uv
+ほぐしの達人錦3丁目店	0wiim1088r	50	r5
+ほぐしの達人錦糸町北口店	0xn9e16gsk	50	ub
+唐揚げの達人 関緑ヶ丘店	0x75m1088i	u	mi
+ほぐしの達人阿佐ヶ谷店	0xnrk16349	50	ur
+ほぐしの達人青山店	0xl5n169dj	50	v3
+ほぐしの達人飯田橋店	0xne516bhy	50	u6
+ほぐしの達人高円寺店	0xnoq16436	50	ur
+ほぐしの達人鶴見駅前店	0x8kk1664w	50	10z
+ほぐしの達人 麻布十番店	0xjzv16aw1	50	v3
+達八	0vfmj0x7xx	1k	eb
+達内科	145gg191wm	2h	hs
+達原トンネル	0wued11ots	4c	1a2
+達古武オートキャンプ場	1dj3p1ghla	25	6t
+達古武オートキャンプ場	1dj511ghky	2f	6t
+達古武オートキャンプ場センタ-ハウス	1dj3n1ghl8	4b	6t
+達古武湖	1disd1ghal	46	6t
+達古袋小学校	14k1a190c3	43	nh
+達古袋小学校	14l3h191jq	43	nh
+手打ち達吉	0xnwj1633j	0	ur
+達商	146tf16jaa	1o	ko
+達善	0q76n0n2jm	7	y2
+麺屋 達 大徳店	0zk250zm1u	n	zu
+達媚橋	1etmb1fglk	4m	72
+達子八幡神社	17b4y183hg	40	15w
+達子森	17cip1835e	45	15w
+達子森公園	17caq182tb	3g	15w
+達子森公園達子森野球場	17cbe182th	2s	15w
+達子森野球場	17cal182r7	2s	15w
+達子集落会館	17bsp183ku	3h	15w
+黒豚しゃぶしゃぶ達実	0rrzx0pfjv	s	dh
+黒豚しゃぶしゃぶ達実	0t4ty0mb41	s	138
+達家	0woww10awn	7	s0
+達富亭山科支店	0w3s60xvfi	7	17
+達居森と湖畔自然公園	13lw918l8n	3g	hh
+達居森と湖畔自然公園キャンプ場	13lx518lap	2f	hh
+達居森展望台	13l5u18mep	4h	hh
+達屋	0uu0t0qo2s	1h	p7
+達屋	0visn0x7tc	7	ee
+達屋	0w6cc0xsf0	4f	12
+達屋	0xtdz16fdd	3	vj
+達屋 Taz-Ya 阪急梅田店 有機野菜・削りたて鰹節	0v7iu0xay1	7	e4
+達屋 なんば店 TAZ-YA Namba	0vfjj0x8ec	7	eb
+達屋社	0yaie12v4x	40	1am
+達川ベーカリー	0u5hl0rv0k	m	qg
+FURU達工房	0xd1c16amn	59	ue
+達巳	0wviv16muk	12	9e
+達布山	1dtt51at7e	45	3v
+達布山	1fhat1at4n	45	7h
+達布山三角点	1dtt81at7m	57	3v
+達布山展望台	1dtt31at7h	57	3v
+達布森林事務所	1fjmq1auj4	3d	5h
+達布炭鉱ホッパー跡	1fjxt1aux3	57	5h
+達布郵便局	1fjqo1auho	5d	5h
+達弘製型所	0wwrf10yss	47	m6
+達徳会館	0xb0m0vroc	3u	3l
+グランプ 達成の丘	0ro6e0my5b	2s	yq
+達成寺	0yqz30yma1	40	11l
+下水道管500km達成記念碑	0w1cb10tbn	57	rr
+進学塾 達成館	0v6c60xqh4	3a	gi
+焼肉・達摩	0vlu00vsej	o	2l
+達摩	11jnl16oe2	3b	147
+山渓禅寺 達摩堂	0vn2d0ykns	40	3
+達日汗商事	0xtfr16t45	4a	9v
+エネオス達曽部SS	15k4q19quy	2e	o7
+達曽部保育園	15k8u19r6p	49	o7
+達曽部八幡神社	15kgd19ra4	40	o7
+達曽部地区センター	15k9d19r4z	3h	o7
+達曾部郵便局	15k2q19qz4	5d	o7
+麺屋 達 杜の里店	0zgo40zs6t	n	zu
+麺屋 達 杜の里店	0zgok0zru0	n	zu
+達正	14nmh16r59	1o	ki
+達沢不動滝	11pao17c35	46	152
+達沢山	0xi1t14626	45	l6
+達沢森の石窯パン	11pc017c0o	1f	152
+達瑛会鳳胃腸病院	0v4gw0x4t9	4v	fw
+薬の達生堂	0xn1j16e9p	54	u6
+達目洞	0x1k60zxr0	4c	lx
+達相寺	0rv8f0mdx6	40	z4
+達矢整骨院	0vj690wnyt	4f	3b
+BAR 達磨	0vjzn0x11m	1k	2v
+USK達磨	0t46g0mjt0	59	13v
+いってらっしゃい達磨	0z0n314mrg	3e	178
+おかえりなさい達磨	0z0n314mrd	3e	178
+みやじま達磨	0umqf0qaxi	7	pi
+やきとり 達磨	0x41z11bj3	p	m0
+古式手打うどんそば 達磨	0x1yj10k52	1	ll
+古式手打うどんそば達磨	0x27f10jwo	1	ll
+居酒屋 達磨	169ax1748g	5e	164
+居酒屋・達磨	0pus00mqh3	1j	1ff
+炙りや達磨	1egy81hiqt	7	45
+炭火やきとり 達磨	0t3w90may6	p	136
+焼鳥専門店 達磨	0twx40o3j6	p	je
+立ち達磨	0yzqp112kp	40	mj
+達磨	0ou9n0mme2	1k	1gd
+達磨	0tcc20mbzj	1k	13b
+達磨	0udjh0q75w	o	jh
+達磨	0ujk80qxp7	7	p0
+達磨	0w4x410lu0	7	ro
+達磨	0wsnt0wf6k	5j	1n
+達磨	0xja1168oz	7	v2
+達磨	0xmp7168cm	12	um
+達磨	0xprf166u5	1k	vi
+達磨	0xve816ee7	1j	vj
+達磨	0xw45166ne	1k	cg
+達磨	0xyj115v7b	1j	c7
+達磨	0xzp916su2	7	9w
+達磨	10c9e18p9a	7	13y
+達磨	1d3rb1dlxv	7	5n
+高崎ほるもん達磨	0z6wg15bt1	o	16a
+達磨ヶ峰	0wj2y0vn1n	45	31
+達磨サウナ	0wh6n142pi	50	1cj
+達磨さん家	0yzbg15554	1o	16f
+達磨(だるま)	0w5k513j0p	1j	1da
+お達磨の桜	139jd17ihj	57	k1
+達磨や	0z4a616b7f	1k	vx
+達磨や2	0ve5k0x88z	1k	eu
+達磨ラーメン	0t2wz0mdkr	n	138
+達磨ラーメン	0vsk90v9xw	n	2q
+達磨一番	0xopi16egs	4a	u7
+達磨一食堂	15bsk1947u	8	nn
+達磨亭	0vfir0tudr	11	mv
+高崎ほるもん達磨亭	0yzgf14r06	o	178
+達磨会 東加古川病院	0vm7h0vvdw	4v	2l
+達磨円覚大師像	0wv3115x0s	3e	11f
+達磨写真館	0vu8r0z9vp	3d	1
+ラーメン達磨博	0xv5q1605e	n	cl
+達磨四季彩庵	0wf2j10sqz	7	sq
+達磨図	0w6my0xled	3e	16
+日本一の立達磨と達磨堂	0z02l112rd	57	mj
+珈琲 達磨堂	0xuai16kow	1b	vf
+達磨堂	0vu0k0xnit	4b	1c
+達磨堂	0w6mf0xsvc	4b	12
+達磨堂	0y60m16f50	4a	d9
+達磨堂	0z00614mro	40	178
+達磨堂	0z42v14xh3	1p	16g
+達磨堂仏壇店	17csu17nkb	3x	15t
+達磨堂 円福寺	0vu060xnhp	40	1c
+達磨大師	0w6c10xuix	3m	18
+達磨大師	0xp2r1660b	3e	u1
+達磨大師像	1ap6i18ml8	57	4h
+達磨大師堂	0vkev14kad	40	1cb
+達磨家	0ruki0rpwy	7	1e0
+ジンギスカン達磨家下石田店	0xjbp13rs4	r	l7
+達磨家 藤沢店	0wubs15u7l	n	11f
+達磨家藤沢店	0wvhm15rkt	7	11d
+土肥 達磨寺	0vve0147ni	40	1ce
+少林山 達磨寺	139su17hct	40	js
+法輪寺	0w6y40xpzf	40	12	達磨寺
+石垣島 達磨寺	09cun08tkr	3o	x7
+西来院	0dbrd0gjvj	40	xe	達磨寺
+達磨寺	0dbqv0gjvo	40	xe
+達磨寺	0v6zs0xqqk	40	gi
+達磨寺	0v9r40xnwx	2n	gs
+達磨寺	0v9xf0xnwu	40	gs
+達磨寺	1d7ih1a75c	40	4n
+達磨寺分院コザ中央霊園	0dlwb0gqbm	4c	x3
+達磨寺 方丈	0v9r00xny7	40	gs
+らあめん達磨屋	0y13r15t3v	n	cd
+達磨屋	0ruky0rpxe	7	1e0
+達磨屋	0ry020memy	7	12k
+達磨屋らーめん北代店	0ztbx10th5	n	iv
+達磨山	0teu60oxsl	45	dl
+達磨山	0w1xo14dnd	45	1ce
+達磨山	0w3jc14ejh	45	1cu
+達磨山	1gn2d1bati	45	43
+達磨山キャンプ場	0w3g514erh	45	1cu
+達磨山山頂	0wjcc142ap	57	1cj
+達磨工業	0x4c815xqv	2y	10j
+達磨御焚上発祥之地	0z4k914vh5	3m	16g
+達磨次郎	0xk3e15g0v	n	u3
+達磨洋酒堂	0ysqa12iom	1j	1ab
+達磨炉ばた焼	0sgm70m0g7	1k	1w
+達磨珈琲	0t3w10m8rn	1b	136
+達磨石	0w36s14kh2	40	1ce
+達磨石	0whgx16i9y	57	ad
+達磨石	0xb0a14c92	3g	kw
+達磨神田	0xmzc16d2x	5j	u6
+白幡神社	0xt3h16zne	40	a1	達磨神社
+達磨自動車工業	0xb2e15h7n	59	114
+達磨薬店	0ve840xb4j	54	er
+達磨酒場新橋2号店	0xkpx16chn	1j	v3
+達磨酒場有楽町1号店	0xlbs16cpz	1j	u6
+海の達磨 銀座店	0xl3x16cpj	7	u0
+海の達磨銀座本店	0xl1u16cvd	4	u0
+達磨音更店	1d74k1dqoy	7	8s
+ラーメン 達磨食堂	0wftp105y3	n	r6
+ほるもん達磨高崎中央銀座店	0yzy414qg3	o	178
+海の達磨 魚心	0xlbi16cpk	1j	u6
+海の達磨魚心新橋店	0xkul16ca4	4	v3
+達福	1d4ee1dq94	2o	5n
+達美	1etid1fgow	31	72
+達美55線	1euuy1fi76	31	72
+達美仮乗降場跡	1euif1fhvz	57	72
+達美会館	1eukl1fhxv	31	72
+達美建設	0w50o0tc3x	3d	n5
+達美野球場	1etvn1fh93	2s	72
+くう達者	0toxo0mqyd	1k	12s
+一戸町 奥中山地区介護予防拠点施設お達者かぁーん	1703l19hse	4c	ng
+お達者かーん	1702m19hnf	3c	ng
+お達者くらぶ小摺戸	107w011iw6	4b	it
+お達者くらぶ 戸田	0xwj7164ri	2p	cg
+熊本市お達者文化会館	0rdsr0my1t	3h	yr
+達者活性化センター	12qsm13448	3h	sy
+達者海水浴場	12qul13426	4q	sy
+くう達者鉄板処	0toer0mrtd	7	12s
+達脇ベーカリー	0wsm70wf25	5i	1n
+達菊うら	0xn3p167ui	7	um
+達観	0xj7p168uw	14	v2
+達谷歯科医院	0vjbe0wnr8	4n	3b
+達谷西光寺、達谷窟毘沙門堂、鐘楼	14nlw194w7	40	nh
+達身寺	0wkbt0w4wh	40	2h
+バイクガレージ達輪	0xz74165i2	59	bh
+達郎 Italiano E Vino	0xn2y16dej	w	u6
+達野	0vjv00wphe	1j	3a
+麺屋 達 野々市店	0zdxf0zlk8	n	zt
+達野集落開発センター	10ikx13b1q	4c	sw
+麺屋 達 高木店	0t2fr0mdbb	n	137
+達鮨	0vi210xauy	3	ef
+違いがわかる家づくり 宮本住建	0zlps0zosi	21	zu
+喰い違い虎口	0z1w61607t	57	vp
+喰い違い虎口 (伝搦手門跡)	0ydgy15ezs	57	ca
+喰い違い郭	0ys8814jnc	57	170
+山田家の喰い違い郭	0ys8d14jnb	57	170
+違う家	0xnv2169lz	n	um
+タレが違う 豊橋駅前のやきとり屋 むさし	0vn1u119cj	p	sp
+スピード違反	0s35j0kyhq	58	18j
+スピード違反	0yef81732g	58	17b
+BAR 遖 appare	0vfvu0x788	1k	eo
+遙かなるもの・横浜	0x3a21679f	2g	10i
+遙堪コミュニティセンター	0wzof0r9g1	3h	od
+遙学園	0vx7c0xlm3	3c	f6
+遙拜所	0tamg0m3s6	40	13b
+遙拝公園	0qrai0ms2n	3g	y3
+御蓋山浮雲峰 遙拝所	0vgth0xyuo	40	gb
+遙拝所	0va010xmj5	3m	fy
+遙拝所	0vk3w0wp3x	40	3a
+鳴無神社 遙拝所	0ss4t0sn67	4e	1ek
+遙拝石	0w8ny0xqyz	3e	14
+遙拝神社社務所	0qrws0mr1o	40	y3
+遙林園	0uhb90winf	4c	au
+遙照山	0v6iu0tc4f	45	mo
+遙照山	0v8hh0t66c	45	n2
+遙照山公園展望台	0v8bi0t6r6	57	n2
+遙照山温泉	0v8ed0t6b7	4s	n2
+遙照山目鑑展望台	0v8a60t6fs	57	n2
+遙照山総合公園	0v8du0t6qc	3g	n2
+遙照山総合公園グラウンド	0v8co0t6lu	2s	n2
+遙遙屋	167j519d9o	1o	o0
+遠い記憶 波動	0xxvp15z06	3e	cf
+ヌーベル遠い雲の下	10hen132pr	1a	t4
+やや遠き光となりて見ゆる湖 六十年の心を照らせ	0wgk50ymzj	3m	xv
+遠ヶ根峠	0xd11117gg	45	li
+富貴には遠し年々牡丹見る	0xolu16dl3	3m	u7
+遠ノ平山 とおのひらやま	0yeg215cw2	45	c8
+遠ノ江下公民館	0s80r0ls1s	4c	29
+遠萬ビル	0xmgt16fhi	2n	v0
+遠三本木第一公園	0xx1w16tc0	3g	9w
+名古屋鉄道	0wieu106t5	3d	r7	遠三電気鉄道
+遠上	0zrc915s0m	31	vw
+遠上回転所	0zr9515ry1	31	vw
+遠上山	14wcj17a0k	45	162
+遠上橋	0zffs15nkf	4m	16u
+遠下	0zmzt15n8l	31	vw
+遠下山	0u4y60ohrt	45	jf
+遠丸保育園	0z0h914irq	49	16n
+遠久寺	0w6dg0ytq1	40	xl
+遠久寺	0wlky0z0o0	40	xg
+遠久満神社	0yaps157oa	40	bp
+遠久谷小規模児童遊園	0s9wm0mrk8	3c	125
+遠久邑	0wg650yhfq	4a	xv
+遠久邑本店	0wgey0yi0m	5i	xv
+遠井	0u7m00wzw5	3b	b2
+遠井	0xkrc16brn	4b	v3
+遠井キャンプ場	0u7kz0wzu5	2f	b2
+遠井クリニック	0ycwe15vdj	3l	c0
+遠井保険事務所	0xmlb15xz0	3d	ty
+遠井商店	0ytb916i36	4a	187
+諸橋轍次生家・遠人村舎	11lhr14y3j	57	sv
+遠侍	0w6fl0xram	3m	12
+遠侍二の間	0w6f90xrai	57	12
+遠信商店	13qet19aii	3d	hu
+遠光寺	0xje813sqr	40	l7
+遠光寺	167wu19d2u	40	o0
+遠光寺	1863r18apr	40	1c9
+遠入トレーナーズ・ラボ	0xby916b6g	2h	ue
+遠入川橋	0yzrm1427m	4m	16n
+遠刈田	12twk186ry	25	i0
+遠刈田 Msbぴかぴかパーク0Ne	12uhe183nj	5k	i0
+遠刈田ホテルさんさ亭	12u7m183xg	1v	i0
+遠刈田レジデンス マルヨシ	12uf7183rb	3h	i0
+遠刈田中学校	12umq183zj	3a	i0
+蔵王町立 遠刈田児童館	12udj18429	49	i0
+遠刈田公園	12um01834z	3g	i0
+遠刈田公園キャンプ場	12um31836o	25	i0
+遠刈田公民館	12ui7183dd	31	i0
+遠刈田地区公民館	12uj8183g0	3h	i0
+遠刈田小学校	12sgs189xq	43	i0
+遠刈田幼稚園	12uj718363	49	i0
+遠刈田温泉	12ufl183s6	31	i0
+遠刈田温泉の窯元 元窯&花*花	12ud6183u4	2g	i0
+遠刈田温泉 まほろばの湯	12ty9183zp	50	i0
+遠刈田温泉 らーめん屋	12ui5183d4	50	i0
+遠刈田温泉七日原	12u5t182os	50	i0
+遠刈田温泉新地東裏山	12u0f1841b	50	i0
+遠刈田温泉東口	12u8w18475	31	i0
+遠刈田温泉 無料駐車場	12ugz183q8	5k	i0
+遠刈田温泉郵便局	12uhq183ia	5d	i0
+東北電力 遠刈田発電所	12teq18786	3d	i0
+遠刈田駐在所	12udg183qh	58	i0
+遠刕歯科医院	15atz1aufw	4n	oa
+遠別 みなくるビーチ	1gyyf1aovt	4q	8i
+遠別ラジオ中継局	1h0dr1apcs	3q	8i
+遠別中学校	1gzgg1aq2j	3a	8i
+遠別商工会	1gzn01apah	3d	8i
+遠別岳	16yus1a5ed	45	ni
+遠別岳	17ipq19nkf	45	nk
+遠別川河川公園	1gz3o1ape2	3g	8i
+遠別 栄館	1gzp61apwn	1v	8i
+遠別河川敷公園キャンプ場	1gz4l1aoxq	25	8i
+遠別漁業協同組合	1gzmo1aoyr	3d	8i
+遠別町役場	1gzlk1api4	4c	8i
+遠別町特別養護老人ホーム 友愛苑	1gzfc1apsb	3c	8i
+遠別町生涯学習センター	1gzmi1apam	3h	8i
+遠別町生涯学習センターマナピィ	1gzol1aprd	4c	8i
+遠別町立遠別小学校	1gzt41aptr	43	8i
+遠別町道の駅とんがりかん	1gyxy1apht	10	8i
+遠別町郷土資料館	1h0lq1apyh	51	8i
+遠別神社	1gzrc1apnh	40	8i
+遠別・西遠別森林事務所	1h04t1apzd	3d	8i
+遠別農業高校	1gzwt1apnx	5m	8i
+遠別郵便局	1gzih1apjk	5d	8i
+遠別駐在所	1gznn1apkr	58	8i
+遠勝商店	1411g19z2f	5i	ha
+遠原の里	0z5ic15u21	31	vp
+遠友学舎内トイレ	1dgz219qpl	2x	6b
+遠友館	0wb3k0xsqi	4b	18
+遠向橋	0wxiz16181	4m	10s
+遠呂島	0wfj113lfb	31	1da
+遠呂島上	0wftb13l6h	31	1da
+遠国 大田店	0xebb16cng	4a	ue
+遠坂邸	0vid80wk0x	57	36
+遠城兄弟墓所	0vkwi0x8mv	57	em
+遠城寺山	0w3b90wj2r	45	2f
+遠城謙道師之碑	0wqrb0yu8i	57	xj
+遠塚公民館	0zvi90zsk7	3h	zc
+遠塚公民館	0zvo40zsuo	3h	zc
+遠妙寺	0xpfe16aet	40	vi
+鵜飼山 遠妙寺(日蓮宗)	0xjmy13yah	40	l9
+遠妙院	0x9gx14d0u	40	kw
+遠寿院	0xnjh16u4l	40	a6
+遠尾	0uslg0ojtq	45	jm
+ウイング遠山	0xi18171ge	59	99
+クリーニング遠山	145h3191qp	2i	hs
+コーポ遠山	0xthi169iv	37	u5
+コーポ遠山	137lm193m3	37	hd
+シャルレ遠山	0xcz315iuk	4a	114
+ベルマーレ遠山	137r2193nt	37	hd
+上野洋食 遠山	0xoct16dt6	v	u7
+寝具の遠山	0xq4h15fv1	4a	v9
+手打ちそば 遠山	0xpp116dkn	0	ve
+遠山	0vtvt0vdzc	31	2r
+遠山	0xb0z14g2z	55	ld
+遠山	0xrh216fww	7	vj
+遠山	0xshb16o4k	3d	9v
+遠山	0y71q175x4	31	181
+遠山2丁目公園	137pt193gn	3g	hd
+遠山4丁目公園	1384i193cw	3g	hd
+遠山クリニック	0vn8k1198v	2h	sp
+遠山クリニック	0xn2516cde	2h	u6
+遠山クリーニング店	13tzm19jw7	2i	hv
+遠山スポーツ広場	0xqhl17ob0	2s	9p
+遠山デンキ	0xnz516abh	3y	um
+遠山ハイツ	137vo193hl	37	hd
+遠山ビル	0xupr16owk	4b	9v
+遠山ビルディング	0xlk416axo	4b	v3
+遠山ビル歯科	0xlt116ejt	4n	u0
+遠山ボート	0wqzp15y22	4h	11c
+遠山モータース	0vpm210lu7	59	sj
+遠山ローズガーデン	0vvo611cgz	4h	sm
+遠山中学校	0wuk912g4o	3a	1b0
+遠山中学校前	0xsjc17mrc	31	9p
+遠山之里	13zfc19m1n	4a	hv
+遠山八幡神社	0xllu12f4a	40	1az
+遠山公園	0w0ga0xu66	3g	13
+遠山地区避難所(遠山公民分館)	137wz193gl	4b	hd
+遠山公民館	0xsf517muf	3h	9p
+遠山公民館入口	0xsbk17msp	31	9p
+遠山内科医院	0w6bf13mhf	2h	1da
+遠山内科・循環器クリニック	0xhsz15fbe	2h	u3
+遠山内科病院	0v3ir0xftd	2h	f2
+遠山加工店	0rxoq0jfk4	5i	18s
+遠山医院	0x3pw16vyp	2h	a9
+遠山医院	11ii616p7l	2h	147
+遠山医院	12u1p15onp	3l	tg
+遠山医院	168qh176fv	2h	164
+ネオハイツ遠山南	137pm193kw	37	hd
+遠山商事	0xka6169wy	14	v3
+遠山商店アーバン店	0qsuq0mqty	7	y3
+遠山園芸	0z0yx13sl0	28	1ap
+遠山土佐守像	0wu4z12fwy	3e	1b0
+遠山地区避難所前	137v9193il	31	hd
+遠山塚	0wt8b11g7h	57	m0
+遠山天満宮	0wsnd12cyh	40	1b0
+遠山家の墓所	0wqkv129ke	3s	19p
+遠山寺	0ydfg15cqv	40	c8
+遠山寿司	13830193fi	5j	hd
+遠山小児科医院	0rfx00l45i	42	190
+遠山工務店	0xo5y164o4	4a	u1
+遠山工務店	0xpg6164sx	3d	vc
+ウイング遠山幕張店	0xl8216yea	59	9a
+遠山幼稚園	137v3193ma	49	hd
+遠山建具製作所	0szcc0t2wr	4a	1eo
+遠山建設	0wcig11nzq	4b	sk
+遠山建設	0xji315wkl	3d	vh
+遠山扇町倉庫	0u1le0nlqj	2a	j9
+遠山整体院	0vkzm0wves	4f	3j
+遠山整形外科	1excp1c04h	2h	65
+遠山整骨院	0wrjv10a4l	4f	rp
+遠山景行の墓	0wuc011aom	57	m0
+遠山木工所	11gnj14bap	4b	tr
+遠山村道路元標	0xtbz17m7u	57	9p
+遠山板金工業所	0z9z412zf7	47	19j
+遠山森林鉄道	0wweo12hh8	51	1b0
+遠山武道具	0vn390vtc8	2t	2l
+遠山武道具店	0xv7g169pa	2t	cb
+遠山歯科クリニック	0xoid16qq7	4n	a6
+遠山歯科医院	0tmzo0nb19	4v	129
+遠山歯科医院	0woyf100i6	4n	sf
+遠山歯科医院	0xo3r16y3z	4n	a6
+遠山洋服店	13lke197t2	55	hf
+遠山 熊野神社	0wvop12hci	40	1b0
+遠山物産館 くまぶし	0wu7b12fjs	38	1b0
+遠山珈琲	0xuja16xnu	1b	a1
+遠山理容	0wnwt10cbo	50	s0
+遠山理容	145yc18gck	50	hf
+遠山理容	1d2rx1do03	50	5n
+遠山甌穴	0yd6315csc	46	ca
+遠山畳店	0wciy11nsh	4b	sk
+遠山病院	0vjcz0zd0t	4v	l
+遠山病院(移転)	167v219buk	4v	o0
+遠山真学塾	0xnqx15w1o	3r	uy
+遠山第9分団	137x6193h5	4b	hd
+遠山第三跨道橋	0xkqk17t1k	4m	9y
+遠山第二公園	0w0gw0xubk	3g	13
+遠山米店	0vntb0x0kr	5i	2j
+遠山組	0xu0f16dib	4a	vj
+遠山美容室	146qy191ep	50	hs
+ウィング遠山習志野店	0xlt216x21	59	a5
+遠山胃腸科内科医院	11iht16p7v	2h	147
+遠山脳神経外科	0xz1l15tbn	2h	bq
+遠山自動車修理工場	15jsi16xlw	59	162
+遠山自動車整備工場	137j9193mu	59	hd
+遠山茶寮	13zfw19ltc	1c	hv
+遠山茶屋 Harmony	12djt171t7	1a	ke
+遠山荘一郎内科クリニック	0xvmd15x4p	3l	ci
+遠山薬品	0wi4e12anu	2y	1cw
+遠山薬局	0xsbx169yz	54	u5
+遠山藤原学校	0ww5e12h7e	3u	1b0
+遠山 覚範寺	136o218pnv	40	h7
+遠山記念館	0y9ml15s4d	51	cc
+遠山農協前	0xss317mh0	31	9p
+遠山通り	18mab17kt5	31	1b7
+遠山郵便局	0wub812fof	5d	1b0
+遠山郷	0wsds12f91	21	1b0
+遠山郷 かぐらの湯	0wu6q12fjm	4s	1b0
+遠山郷土館 和田城	0wu5l12fwo	51	1b0
+遠山郷観光協会	0wu6812fg6	3d	1b0
+遠山郷足湯	0wu6812fgl	4s	1b0
+長谷川平蔵・遠山金四郎住居跡案内板	0xmjc16gbt	57	ub
+長谷川平蔵 遠山金四郎 屋敷跡	0xmjb16gbu	3m	ub
+遠山金四郎景元の墓	0xqh516arp	57	vi
+遠山鍼灸治療院	0vqkj1287n	4f	1d3
+遠山鍼灸院	0xrhw16aab	4f	u5
+遠山鍼灸院	0xs74169x7	4f	u5
+遠山電器	0x7c211j4e	3y	li
+遠山電気商会	0scyz0p6v8	3y	dk
+遠山電気商会	0xnyo16aa1	3y	um
+遠山食堂	0vocp12k00	8	1cp
+遠山食堂	0vod012k02	4b	1cp
+遠山鮮魚	12zl615nmq	5i	tg
+遠山麻辣湯東北串焼	0uwdk0rb96	1o	pj
+遠岳キャンプ場	0v58w0omqg	2s	jp
+遠岳山	0v4u60okzm	45	jp
+遠峰珠算学院	0xy7w16sb2	4c	9w
+遠島公園	0y91v16hyl	3g	ab
+遠島宮西児童遊園	0wj9p1003q	3g	qy
+遠島山	16wsy1ae2w	45	ni
+遠島山公園	112vw10s4q	3g	zq
+遠島山公園下	113b410run	31	zq
+遠島誠一理容院 理容とおしま	18uti18xeo	50	1bp
+遠島魚菜店	18usk18x8n	2u	1bp
+遠崎	0twwh0q11y	31	jj
+遠崎一級建築士事務所	0qxfz0mu04	3d	y3
+遠崎小学校	0tx4w0q11a	43	jj
+遠崎東	0twwd0q1c8	31	jj
+ニュー遠州	0vh8611mok	59	1cz
+和風らーめん 遠州	0xbuu16983	n	ue
+居酒屋 遠州	0w16e13g5q	1j	1dc
+遠州EGG	0vijn12l06	4a	1cp
+遠州TVサービス	0vh2411vec	3d	1cv
+遠州お土産処 あおい屋	0vs0y12dou	4a	1cs
+遠州カクタス	0vfx912dgd	4a	1d3
+遠州クリエイト	0vnq911vwm	47	1cv
+遠州クリーンセンター 搬入車両待機所	0vohi11wga	5k	1cv
+浜松大衆酒場餃子の遠州 ごちもん	0viqf1202f	13	1cv
+遠州サウナ	0vixa1208r	3i	1cv
+遠州すっぽんファーム	0viap11wq4	3d	1cv
+遠州テレビサービス	0vh2411veb	3d	1cv
+遠州デンキ	0vkbc129su	3y	1d3
+遠州トラック	0veoe12q50	3d	1cp
+遠州トラック	0vept12pyu	4b	1cp
+遠州トラック	0vig1123se	4b	1cv
+遠州トラック	0vlg012d8p	47	1d6
+遠州トラック	0vmkp11vvu	59	1cv
+遠州トラック	0vn9j11woi	47	1cv
+遠州トラック	0wgq514426	3d	1cj
+遠州トラックNo.5	0vmqm11xiu	4b	1cv
+遠州トラック掛川倉庫	0vm7812iu5	4b	1cp
+遠州トラック 掛川配送センター	0vpey12nri	3d	1cp
+遠州トラック浜松No.11	0vmrd11xlj	4b	1cv
+遠州トラック都田倉庫	0vs21121mf	4b	1cx
+遠州ネット	0vg9112am5	28	1d3
+遠州の園	0vngt129kd	3c	1d3
+遠州の松っちゃん	0vikt120gn	7	1cv
+ふくろい遠州の花火会場	0vlya12ggt	44	1d6
+遠州ハム	0vi5012s5r	4b	1d4
+やきとり遠州バス通り店	0xeko162mi	p	107
+遠州パソコン寺子屋	0vqsc12dgz	3u	1cs
+遠州パーキング	0vj89120f4	5k	1cv
+遠州 みなみの湯	0veqd123xt	3d	1cv
+遠州わらやき酒場掛川北口店	0vnra12m3r	1j	1cp
+遠州一	0vjzn12eq9	1v	1d6
+遠州三河屋名古屋駅西	0wiqk106dy	7	r7
+JA遠州中央 みなみ市場	0vlm112fdh	5i	1d6
+JA遠州中央 園田支店	0vqtz12ddl	5g	1cs
+JA遠州中央天方支店	0vuc912ggp	5g	1cs
+JA遠州中央天竜営農センター	0vuz2126r9	4a	1cw
+JA遠州中央 天竜 山の市	0vuyp126qk	48	1cw
+JA遠州中央 山梨支店	0vp4w12dp7	3d	1d6
+JA遠州中央 本店園芸課	0vkja129dm	3d	1d3
+JA遠州中央 森支店	0vsaa12evo	5g	1cs
+JA遠州中央 見付どっさり市	0vkju129eo	48	1d3
+遠州中央農協	0vkw51286c	4a	1d3
+遠州中央農協ジェイエイ遠中サービス宮の市	0vroo12c6r	5i	1cs
+遠州中央農協天方支店	0vubs12gfx	5g	1cs
+遠州中央農協磐田統括本部見付支店	0vkdb12a6b	5g	1d3
+遠州中央農協 福田支店	0vh8212bm4	5g	1d3
+遠州中央農協竜山支店	0w31x127fi	5g	1cw
+遠州中央農協袋井地区営農センター	0vomn12d5h	5i	1d6
+遠州中央農業協同組合(JA遠州中央) 下阿多古支店	0vwtx124fy	5g	1cw
+遠州中央農業協同組合(JA遠州中央) 中泉支店	0vj3u129a6	5g	1d3
+遠州中央農業協同組合(JA遠州中央) 佐久間支店	0wcgz126kt	5g	1cw
+遠州中央農業協同組合(JA遠州中央) 園田支店	0vqt612dd0	5g	1cs
+遠州中央農業協同組合(JA遠州中央) 天竜支店	0vuza126sz	5g	1cw
+遠州中央農業協同組合(JA遠州中央) 山梨支店	0vp3y12dp2	5g	1d6
+遠州中央農業協同組合(JA遠州中央) 広瀬支店	0vr741297z	5g	1d3
+遠州中央農業協同組合(JA遠州中央) 於保天竜支店	0vh7p1295z	5g	1d3
+遠州中央農業協同組合(JA遠州中央) 春野支店	0w3yw12ct7	5g	1cw
+遠州中央農業協同組合(JA遠州中央) 東部支店	0vjeg12c8m	5g	1d3
+遠州中央農業協同組合(JA遠州中央) 森支店	0vsak12evj	5g	1cs
+遠州中央農業協同組合(JA遠州中央) 水窪支店	0wi4112arj	5g	1cw
+遠州中央農業協同組合(JA遠州中央) 浅羽北支店	0viwe12fjt	5g	1d6
+遠州中央農業協同組合(JA遠州中央) 浅羽支店	0vhb512fpe	5g	1d6
+遠州中央農業協同組合(JA遠州中央) 磐田北支店	0vni6129gp	5g	1d3
+遠州中央農業協同組合(JA遠州中央) 磐田南支店	0vhv6127aq	5g	1d3
+遠州中央農業協同組合(JA遠州中央) 福田支店	0vh6u12bm4	5g	1d3
+遠州中央農業協同組合(JA遠州中央) 竜川支店	0w15t126qu	5g	1cw
+遠州中央農業協同組合(JA遠州中央) 竜洋支店	0vghu125mq	5g	1d3
+遠州中央農業協同組合(JA遠州中央) 袋井南支店	0vlm112fdj	5g	1d6
+遠州中央農業協同組合(JA遠州中央) 袋井支店	0vmq512ei4	5g	1d6
+遠州中央農業協同組合(JA遠州中央) 見付支店	0vkd312a6j	5g	1d3
+遠州中央農業協同組合(JA遠州中央) 豊岡支店	0vswv128ny	5g	1d3
+遠州中央農業協同組合(JA遠州中央) 豊田北支店	0vlb61286b	5g	1d3
+遠州中央農業協同組合(JA遠州中央) 豊田支店	0vjxp127d5	5g	1d3
+JA遠州中央 農産物直売所 ふくの市	0vh8l12bl3	5i	1d3
+JA遠州中央飯田支店	0vqwy12et2	5g	1cs
+遠州丸伍園	0vig712u5i	5i	1d4
+遠州予備校	0vneg120tl	3u	1cv
+遠州信用金庫	0vqh911u7q	5g	1cx
+遠州信用金庫三ヶ日支店	0vq7v11m5e	5g	1cx
+遠州信用金庫三方原支店	0vno911z0o	3d	1cv
+遠州信用金庫中島支店	0vi0v121kc	5g	1cv
+遠州信用金庫 中川支店	0vpah11wbq	5g	1cv
+遠州信用金庫 中野町支店	0vklp1259u	5g	1cv
+遠州信用金庫 入野支店	0vi9x11xf9	5g	1cv
+遠州信用金庫 初生支店	0vnpd11yzp	5g	1cv
+遠州信用金庫初生支店旧店舗(閉鎖済み)	0vnoc11z0r	4b	1cv
+遠州信用金庫 半田支店・積志支店	0vo4a120lw	5g	1cv
+遠州信用金庫 和田支店	0vjtp122yi	5g	1cv
+遠州信用金庫新居支店	0vhu511n60	5g	1cz
+遠州信用金庫 本店営業部	0vk1y1202i	5g	1cv
+遠州信用金庫 浜北店	0vp58123tu	5g	1cx
+遠州信用金庫 湖西支店	0vjc511lqn	5g	1cz
+遠州信用金庫 積志・半田支店	0vo4h120lw	5g	1cv
+遠州信用金庫 笠井支店	0vnhq125cc	5g	1cv
+遠州信用金庫 舘山寺支店	0vms211r2r	5g	1cv
+遠州信用金庫 舘山寺支店	0vmzx11r4h	5g	1cv
+遠州信用金庫 舞阪支店	0vgwi11rgn	5g	1cv
+遠州信用金庫 萩丘支店	0vm4k12038	5g	1cv
+遠州信用金庫 葵西支店	0vnsz11xx0	5g	1cv
+遠州信用金庫 豊田支店	0vjwg12742	5g	1d3
+遠州信用金庫 赤佐支店	0vsce125c6	5g	1cx
+遠州信用金庫 都田支店	0vr0e1208c	5g	1cx
+遠州信用金庫 雄踏支店	0vih311s3r	5g	1cv
+遠州信用金庫 高丘支店	0vn4b11ykj	5g	1cv
+遠州信貴山別院	0vk181200p	40	1cv
+遠州入野御所跡	0vihq11wwc	3m	1cv
+遠州出雲	0vgtv125cb	3o	1d3
+遠州力丸鍼療所	0vj7a11xr1	4f	1cv
+遠州印刷紙器	0vh0s11vgi	3d	1cv
+セブンイレブン 遠州吉田町片岡店	0vn1x1353v	2k	1ch
+遠州商会	0vorc1280u	59	1d3
+エコワークス 遠州営業所	0vmal12dwm	4a	1d6
+遠州堂ゆべし本舗	0vppb0t6m8	5i	nf
+遠州堂書店	0vjn411zaa	4k	1cv
+JA遠州夢咲	0vi9w12s09	3d	1d4
+JA遠州夢咲 ミナクル市 大城店	0vfsp12oma	48	1cp
+JA遠州夢咲やすらぎホール 葵	0vmi912rs8	4b	1d4
+JA遠州夢咲やすらぎホール 雅	0vmiu12run	4b	1d4
+JA遠州夢咲ライスセンター	0vgf512irv	4b	1cp
+JA遠州夢咲合戸店	0ve3e12roy	4b	1cn
+JA遠州夢咲土方支店	0vinz12o7d	5g	1cp
+JA遠州夢咲 大坂支店大城融資センター	0vftd12nzq	5g	1cp
+JA遠州夢咲大東 ライスセンター	0vgje12q0f	4b	1cp
+JA遠州夢咲大須賀店	0vgmt12jyw	4b	1cp
+JA遠州夢咲小笠営農経済センター	0vi7s12s1i	36	1d4
+JA遠州夢咲 小笠支店	0vi8f12s30	3d	1d4
+JA遠州夢咲 本店	0vibh12s1p	5g	1d4
+JA遠州夢咲池新田支店	0ve1012upk	3d	1cn
+JA遠州夢咲 河城支店	0vnyy12tfy	5g	1d4
+JA遠州夢咲浜岡東支店	0vd6c12x2r	5g	1cn
+JA遠州夢咲 浜岡青果物流通センター	0vdhq12u0j	4b	1cn
+JA遠州夢咲菊川	0vmk812rs3	4b	1d4
+JA遠州夢咲菊川センター	0vmhz12rr3	31	1d4
+JA遠州夢咲菊川中央支店	0vljv12rjk	4b	1d4
+JA遠州夢咲 菊川茶直売所	0via312s01	5i	1d4
+遠州夢咲 葬祭センター	0vgpi12sxr	3s	1d4
+JA遠州夢咲資材倉庫	0vlkj12rla	4b	1d4
+遠州夢咲農協デイサービス大城	0vgl212o5c	3c	1cp
+遠州夢咲農協ミナクル市大城店	0vfsl12om9	2u	1cp
+遠州夢咲農協佐束製茶工場	0vjf712p98	4b	1cp
+遠州夢咲農協千浜支店	0vf5l12qls	5g	1cp
+遠州夢咲農協土方支店	0vinw12o79	4b	1cp
+JA遠州夢咲農協大坂支店	0vfrs12o16	5g	1cp
+遠州夢咲農協小笠支店金融	0visd12rpl	5g	1d4
+遠州夢咲農協本店営農部ミナクルふれあい菊川の里	0vlk412rkk	5i	1d4
+遠州夢咲農協河城支店	0vnz312tg5	5g	1d4
+遠州夢咲農協浜岡中央支店	0vequ12uyz	5g	1cn
+遠州夢咲農協浜岡営農経済センタ	0veps12uxi	3d	1cn
+遠州夢咲農業協同組合(JA遠州夢咲) 土方支店	0viom12o7x	5g	1cp
+遠州夢咲農業協同組合(JA遠州夢咲) 大坂支店	0vftb12nyf	5g	1cp
+遠州夢咲農業協同組合(JA遠州夢咲) 大須賀支店	0vgms12k39	5g	1cp
+遠州夢咲農業協同組合(JA遠州夢咲) 小笠支店	0viid12rnd	5g	1d4
+遠州夢咲農業協同組合(JA遠州夢咲) 池新田支店	0ve1012upo	5g	1cn
+遠州夢咲農業協同組合(JA遠州夢咲) 浜岡中央支店	0vepo12uxi	5g	1cn
+遠州夢咲農業協同組合(JA遠州夢咲) 浜岡東支店	0vd5m12x2c	5g	1cn
+遠州夢咲農業協同組合(JA遠州夢咲) 菊川中央支店	0vlij12rm3	5g	1d4
+遠州夢咲農業協同組合(JA遠州夢咲) 菊川支店	0vmk912rru	5g	1d4
+遠州夢咲農業協同組合居宅介護支援事業所	0vi9n12s0j	3c	1d4
+JA遠州夢咲青果物流通センター	0vfru12nz4	4b	1cp
+JA遠州夢咲 高松支店	0vees12tbi	5g	1cn
+浜松市犀ヶ崖資料館	0vjr011z6d	51	1cv	遠州大念佛保存会本部
+遠州大橋	0vfc5124ko	4m	1d3
+遠州家	0xgpd16bgg	5i	u8
+遠州家	0xgpe16bgi	7	u8
+遠州家	0xni0169ik	7	um
+遠州家	0yztr13hh9	7	19w
+酒場 遠州家	0xlcl16i0x	1j	v0
+くだもの遠州屋	0xtxy16nbe	5i	9v
+米屋のおむすび遠州屋	0x99a1271v	5j	1b0
+遠州屋	0vi6011zx0	5i	1cv
+遠州屋	0vir311zb5	7	1cv
+遠州屋	0vpv40xhxf	5i	fb
+遠州屋	0vvgw139j9	7	1d0
+遠州屋	0wfa314k22	1p	1ca
+遠州屋	0wfa414k1y	5i	1ca
+遠州屋	0wj8s10767	1h	rk
+遠州屋	0ww7a15fty	5i	10e
+遠州屋	0x2la161e2	7	10k
+遠州屋	0x8uq126un	l	1b0
+遠州屋	0xgm0168ye	4a	u8
+遠州屋	0xjen163ac	5i	tz
+遠州屋	0xk3g15wmi	2u	vh
+遠州屋	0xks515go6	5i	u3
+遠州屋	0xoa116c25	1k	ul
+遠州屋	0xqy710m34	2t	mg
+遠州屋	136oh18nuu	1o	h7
+遠州屋	144sh16hne	1i	ko
+魚料理 遠州屋	0xo4916f22	4	u7
+遠州屋呉服店	0xn2e16760	55	um
+遠州屋 太陽米殻	0x9941271m	4b	1b0
+遠州屋本店 高尾	0xpfg16fuw	7	u7
+遠州屋材木店	0xk5615vhv	4a	vh
+遠州屋果実店	0xtxu16nbe	5i	9v
+遠州屋染店	0we8m14k47	28	1ca
+遠州屋豆店	0xjd915d0o	5i	u3
+遠州屋質店	0xmh2169rx	38	um
+大岡山 遠州屋酒店	0xg1w166zq	1k	ue
+遠州屋酒店発祥の地	0xkau1687f	57	v2
+遠州屋鈴木質店	0xebr16ai1	38	ue
+遠州屋高砂支店	0xrah16kwr	1k	vf
+エンコース	0vh4f11xvp	47	1cv	遠州工業
+遠州工業所	0vgh511vvz	47	1cv
+エンコース 第2工場	0vh2v11xut	47	1cv	遠州工業 第2工場
+遠州広瀬荘千葉富津ファクトリー	0wm5q16q84	3k	9j
+遠州庵	0vimu11m1p	7	1cz
+遠州建総	0vipd11y83	3d	1cv
+遠州建設	0vhef11w0i	3d	1cv
+遠州志戸呂利陶窯	0vue612ttd	28	1cl
+遠州掛川鎧屋	0vnyx12m1m	28	1cp
+遠州教会第1駐車場	0vitl11zpp	5k	1cv
+遠州教会第2駐車場	0vito11zpd	5k	1cv
+遠州新居手筒花火	0vhs211nm0	57	1cz
+遠州日石	0vj7p120c8	3n	1cv
+遠州日石	0vjuq122ro	39	1cv
+エネオス遠州日石セルフ島田	0vswu12xcr	2e	1cl
+遠州日石車検センター	0vju2122rr	59	1cv
+遠州日石 車検の窓口 浜北店	0vo80121lh	59	1cx
+餃子の遠州 有楽街店	0viqe1202m	13	1cv
+遠州栄光教会	0vkqb11zgv	40	1cv
+遠州栄光教会 三方原礼拝堂	0vpi011x3z	40	1cv
+日本基督教団 遠州栄光教会住吉	0vk2211xry	4e	1cv
+遠州森の宮山・三島神社	0vsuw12fn4	3i	1cs
+JA遠州森支店	0vsb312euy	31	1cs
+遠州森町	0vswa12fo6	30	1cs
+遠州森町PA	0vs0z12dnq	32	1cs
+遠州森町PA (上り)	0vrzy12dp6	2m	1cs
+遠州森町PA(上り)、スマートIC	0vs5h12cv7	2b	1cs
+遠州森町PA (下り)	0vru412dm0	2m	1cs
+遠州森町PA(下り)、スマートIC	0vrrf12eaj	2b	1cs
+遠州森町Pa 下り フードコート	0vru912dlr	1o	1cs
+遠州森町PA	0vs0z12dnq	32	1cs	遠州森町スマートインターチェンジ
+遠州森町バスターミナル	0vsw512fo8	3b	1cs
+遠州森町PA	0vs0z12dnq	32	1cs	遠州森町パーキングエリア
+遠州森町『八幡屋茶舗』	0vte512fyv	1e	1cs
+自得院 遠州森町 吉川	0vw5212i9g	4e	1cs
+ココカラファイン 遠州森町店	0vscr12ey2	2y	1cs
+遠州森駅前	0vsdk12ezz	31	1cs
+遠州楽器制作	0vvg311pa5	4l	ry
+遠州樹脂工業	0vqnf1211q	4b	1cx
+遠州池	0yu3x17ika	46	17r
+遠州池前	0yu0m17ijt	31	17r
+遠州浜1ー丁目	0vf4s122k8	57	1cv
+遠州浜三丁目	0vewp123a8	31	1cv
+遠州浜中	0veyw122t1	31	1cv
+遠州浜南	0vepq123jl	31	1cv
+遠州浜四丁目	0vem5123qy	31	1cv
+遠州浜天然温泉八扇乃湯	0veqn123xc	50	1cv
+遠州浜幼稚園	0veu21232a	49	1cv
+遠州浜東	0veun123kp	31	1cv
+遠州濱松拉麺 しるし	0vodh120nf	n	1cv
+遠州浜松郷土料理 黒フネ	0viul1201s	5j	1cv
+遠州浜海浜公園 江之島ビーチコート	0vf79121vy	2s	1cv
+遠州浜温泉	0vemn123u9	31	1cv
+遠州浜温泉 バス停	0vexe123uv	31	1cv
+遠州浜病院	0vezi122rv	4v	1cv
+遠州浜第1公園	0veyw122h0	3g	1cv
+遠州浜第2公園	0vetm12345	3g	1cv
+遠州浜第3公園	0vesf123f6	3g	1cv
+遠州浜第4公園	0vesg123mv	3g	1cv
+遠州浜西	0vf0n122ki	31	1cv
+遠州浜露天風呂	0veq5123xp	5k	1cv
+遠州湖東果実組合	0vosz11vmn	47	1cv
+遠州湖東窯舘山寺工房	0vnem11r46	4a	1cv
+遠州灘	0vfhb12cz3	2s	1d3
+遠州灘	0vglt11kem	4q	1cz
+遠州灘大橋	0vfbx121o5	4m	1cv
+遠州灘海浜公園	0vfu51218m	2r	1cv
+遠州灘海浜公園	0vp9612h8f	3g	1cp
+遠州灘海浜公園 グラウンド	0vfbg120t8	3g	1cv
+遠州灘海浜公園グラウンド	0vfcb120cg	3g	1cv
+遠州灘海浜公園 中田島中地区	0vfj21219o	3g	1cv
+遠州灘海浜公園 中田島北地区	0vfsx121e1	3g	1cv
+セブンイレブン 遠州灘海浜公園前店	0vg0p121g3	2k	1cv
+遠州灘海浜公園大芝生広場	0vfje1212e	3g	1cv
+遠州灘海浜公園江之島ビーチコート	0vf6u121wx	4q	1cv
+遠州灘海浜公園 江之島地区	0vf8p121us	3g	1cv
+遠州灘海浜公園津波避難マウンド	0vflw1215a	45	1cv
+遠州灘海浜公園 白羽地区	0vfgv1209s	3g	1cv
+遠州灘海浜公園白羽球技場管理棟	0vfg6120dy	4b	1cv
+遠州灘海浜公園 相撲場	0vfiv1211r	2s	1cv
+遠州灘海浜公園管理事務所	0vfg6120dy	3d	1cv
+Spark!「遠州灘海浜公園(篠原地区)」	0w3mo13eg0	3g	1db
+遠州灘海浜公園駐車場	0vfgs1211z	5k	1cv
+御前崎‣遠州灘県立自然公園	0va83132db	3g	1cn
+御前崎・遠州灘県立自然公園	0va82132cd	3g	1cn
+遠州炭火居酒屋 我流	0vm4812ehg	1j	1d6
+遠州物流	0vhu112s1k	4b	1d4
+遠州田園住宅協同組合	0vhh611zxj	3d	1cv
+遠州男唄 濱松たんと	0vih0120eq	7	1cv
+遠州男唄濱松たんと本店	0visf12061	7	1cv
+遠州病院	0vj8v120ey	4v	1cv
+遠州病院前	0vj6k120cx	31	1cv
+遠州病院前バス停	0vj79120d7	31	1cv
+遠州神戸	0voxu133ne	31	1ch
+遠州米穀	0vm9a128n3	5i	1d3
+遠州米穀精米センター	0vl0112bpa	5i	1d3
+遠州 粋 N-Step	0vgez12awg	4a	1d3
+遠州精工	0vwr7127ys	4a	1cw
+遠州紙商事	0vn6n124j7	4a	1cv
+遠州紙工業	0vg3511xp6	47	1cv
+遠州紙工業 従業員指定駐車場	0vg2111xrq	5k	1cv
+遠州綿業	0vj5c120cb	55	1cv
+遠州綿紬 ぬくもり工房	0vp4z1215r	3n	1cx
+遠州織物工業協同組合 庄内繊維センター	0vjwy11plp	28	1cv
+遠州自動車技工	0vi701276m	59	1d3
+遠州茶家	0vja112r7s	2c	1d4
+遠州茶屋	0vja812r82	1c	1d4
+遠州茶道宗家	0xndy16b3r	1e	um
+遠州菓子処えびら堂	0vht612qpv	5i	1d4
+遠州菓子処たちばな	0vgee12bvd	1i	1d3
+上川路大畑線	0x3r0126fw	57	1b0	遠州街道
+遠州街道	0x0ub124uc	57	194
+遠州街道	0x18p124wt	57	194
+遠州街道	0x1nr124we	57	194
+遠州街道	0x1zp1251u	57	1b0
+遠州街道	0x24h125i2	57	194
+遠州街道	0x2ei125pt	57	1b0
+遠州街道	0x2n11260k	57	1b0
+遠州街道	0x38y1269d	57	1b0
+遠州街道	0x3yt126gd	57	1b0
+遠州街道	0x4d2126ed	57	1b0
+遠州街道	0x4nt126if	57	1b0
+遠州街道	0x4y4126q1	57	1b0
+遠州街道	0x55b12734	57	1b0
+遠州街道	0x5dh127dx	57	1b0
+遠州街道	0x5qa127mo	57	1b0
+遠州街道	0x61a127rt	57	1b0
+遠州街道	0x6bt127yp	57	1b0
+遠州街道	0x6mz12834	57	1b0
+遠州街道	0x6zm1285j	57	1b0
+遠州街道	0x7f11289q	57	1b0
+遠州街道	0x7qr128fv	57	1b0
+遠州街道	0x81t128aq	57	1b0
+遠州街道	0x8ab1280w	57	1b0
+遠州街道	0x8ms127wq	57	1b0
+遠州街道	0x8sy127ge	57	1b0
+遠州街道道標	0x4xy126no	57	1b0
+遠州・袋井整体	0vmwy12ei8	4f	1d6
+遠州製茶静岡工場	0vigj12u5p	4b	1d4
+遠州西ヶ崎駅東駐車場	0vo4y123g2	5k	1cv
+遠州西濃浜松中央サービスセンター	0vj2q120th	4a	1cv
+遠州西濃運輸	0vli6124x1	3b	1cv
+遠州西濃運輸 掛川支店	0voep12nli	3d	1cp
+ハイウェイショップ遠州豊田	0vlws128k0	4c	1d3
+遠州豊田パーキングエリア	0vlz7128kc	32	1d3	遠州豊田PA
+遠州豊田PA/スマートIC(上り)	0vlxn12893	2b	1d3
+遠州豊田PA/スマートIC(下り)	0vlzx128vw	2b	1d3
+遠州豊田PA (上り)	0vm19128ka	2m	1d3
+東名高速道路 遠州豊田pa上り線	0vm1l128ih	4c	1d3
+遠州豊田PA (下り)	0vlx1128jt	2m	1d3
+遠州豊田パーキングエリア	0vlz7128kc	32	1d3	遠州豊田スマートインターチェンジ
+遠州豊田パーキングエリア	0vlz7128kc	32	1d3
+サンクス 遠州豊田店	0vjfn1274e	4a	1d3
+スズキアリーナ遠州豊田 松本自工	0vjo1126dv	59	1d3
+遠州遼苑	0vlht12odt	3s	1cp
+遠州野川店	0xdq9161vw	7	10c
+遠州金属	0vfxp11xjf	47	1cv
+遠州鈴ヶ森刑場	0vknv12azc	40	1d3
+遠州鉄道	0vgwk11rzn	47	1cv
+遠州鉄道	0vgyg11vax	47	1cv
+遠州鉄道	0viph1200r	3d	1cv
+遠州鉄道	0vjb811row	47	1cv
+遠州鉄道 コミュニティひろば スカイテラス	0vijc120cm	2a	1cv
+遠州鉄道 ターミナル営業所	0virr120yn	3n	1cv
+遠州鉄道 ターミナル営業所松江町車庫	0virx120yc	3b	1cv
+遠州鉄道三ヶ日車庫	0vqio11lww	3b	1cx
+遠州鉄道 三方原営業所	0vnz2120ij	3d	1cv
+遠州鉄道 三方原車庫	0vnxz120i8	47	1cv
+遠州鉄道 中田島車庫	0vfpb11zgl	47	1cv
+遠州鉄道 専用駐車場	0vifd1202t	5k	1cv
+遠州鉄道整備センター駐車場	0vnw4120ej	5k	1cv
+遠州鉄道 横須賀車庫	0vgoi12k97	3b	1cp
+遠州鉄道 浜松東営業所 天竜車庫	0vvpr1271a	3b	1cw
+遠州鉄道 浜松東営業所 松江町車庫	0virx120yc	3b	1cv
+遠州鉄道浜松西営業所	0vjcq11ro4	3d	1cv
+遠州鉄道 磐田営業所	0vkwq12bhw	3b	1d3
+遠州鉄道細江営業所奥山車庫	0vtm811rrw	5k	1cx
+遠州鉄道自動車整備センター	0vnvu120he	59	1cv
+遠州鉄道 舘山寺営業所	0vmn811qoa	3b	1cv
+遠州鉄道 遠鉄自動車整備センター	0vnvy120ik	59	1cv
+遠州鉄道 鉄道営業所	0vo70123fn	3d	1cv
+遠州鉄道鉄道営業所さぎの宮駅	0vmoz12267	3d	1cv
+遠州鉄道鉄道営業所西鹿島駅	0vtkx1263d	3d	1cw
+遠州鉄道浜松西営業所	0vjcq11ro4	3d	1cv	遠州鉄道雄踏営業所
+遠州鉄道雄踏営業所	0vjct11ro1	3b	1cv
+遠州鉄道雄踏営業所湖西車庫	0vjkp11mkf	5k	1cz
+遠州鉄道 馬込川橋	0vlsw121k5	4m	1cv
+遠州鉄道	0viph1200r	3d	1cv	遠州電気鉄道
+遠州電装	0vltf124vq	4a	1cv
+遠州食べ呑み天国	0voae12msv	1k	1cp
+遠州飯田城跡	0vqd012etn	57	1cs
+遠州駅前店	0xemr162p1	7	107
+遠州麺屋めんてい	0vnem12m78	n	1cp
+遠州麺屋めんてい	0vnvs12lqn	n	1cp
+遠市 相川Ss	12n10133cf	2e	sy
+遠幌神社	1dbp01b9o1	40	56
+遠幌郵便局	1dbiv1b9av	5d	56
+遠幌駅跡	1dbea1b8w6	57	56
+遠徳商店	146js18fxk	5f	hf
+遠心亭	0x4ls14c06	q	l3
+弘法大師千百五十年 遠忌記念大平舗装工事	0vo230xzza	3m	1m
+遠志館空手道場	0xpiu15pa7	4h	ug
+遠忠商店	0xm3116ekc	48	u0
+遠忠商店	15abz17wvo	5i	15z
+遠忠食品	0xm3816ek6	5i	u0
+遠忠食品	0y0uo16fm4	47	d9
+遠慶	0xi41164or	5i	tz
+遠慶寺	0va1j0xi9q	40	fc
+遠慶寺	0wdqi0yi5s	40	xv
+遠慶寺会館	0va150xi9w	40	fc
+遠成寺	0wg7y14j5q	40	1ca
+遠成寺	1b0gl17nd3	40	4w
+遠所石材店	0x4ze0rzl0	4a	oj
+遠所遺跡	0xlw70wago	3m	x
+遠手浜海岸	0v5vq0ur12	3g	1dn
+遠敷	0x6k00xtku	31	11n
+遠敷保育園	0x6aj0xtnt	49	11n
+遠敷児童センター	0x6sq0xtp9	3c	11n
+遠敷公民館	0x6aw0xtoc	3h	11n
+遠敷神社	0vhgg0xykf	40	gb
+遠敷第一公園	0x6tu0xt4k	3g	11n
+遠敷第三公園	0x6qy0xtja	3g	11n
+遠敷第二公園	0x6se0xtbn	3g	11n
+遠敷第五公園	0x6lr0xtzg	3g	11n
+遠敷第四公園	0x6pw0xtud	3g	11n
+遠敷郵便局	0x6l60xtjs	5d	11n
+遠新田	0yn1r15jqy	31	cw
+ギャラリー遠方近方	0y09i171in	2g	9q
+遠明の里 きらり	0vnhb0uwj6	16	3m
+遠明寺	1dbmn1b9gp	40	56
+遠景寺	0vdzo0x8id	40	eu
+遠景寺	1024c10e3t	40	iz
+遠景山摠見寺	0whb20ylbq	40	xv
+1-遠望	0yars15koc	3e	co
+遠望山	1e0bu1djiv	45	3x
+遠望峰山	0vuc910vmb	45	ru
+遠望峰山	0vuco10vt7	45	ru
+遠望峰山	0vuq510vig	45	ru
+遠望峰山	0w39v10mci	45	ro
+遠望橋	0wz8x15w78	31	10l
+遠望橋 バス停	0wz8f15w7s	31	10l
+遠望 第二駐車場	0w1qx0xsn3	5k	13
+遠望館	0wayp0xrns	4b	14
+遠木山	0wps112f5n	45	1b0

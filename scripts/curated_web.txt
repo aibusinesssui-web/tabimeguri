@@ -1,0 +1,268 @@
+# 名称|公式サイト(空欄は「載せない」)。check_web.py が接続を確認した結果
+五稜郭公園|https://www.hakodate-jts-kosya.jp/park/goryokaku
+函館ハリストス正教会|https://www.orthodox-hakodate.jp/
+函館山|https://334.co.jp/
+北海道神宮|https://www.hokkaidojingu.or.jp/
+札幌市時計台|https://sapporoshi-tokeidai.jp/
+小樽運河|
+旭川市旭山動物園|https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/
+登別地獄谷|https://www.noboribetsu-spa.jp/
+摩周湖|
+ウポポイ|https://ainu-upopoy.jp/
+弘前城|https://www.hirosakipark.jp/
+三内丸山遺跡|https://sannaimaruyama.pref.aomori.jp
+青森県立美術館|https://www.aomori-museum.jp/
+奥入瀬渓流|
+酸ヶ湯温泉|https://www.sukayu.jp/
+恐山|
+中尊寺|https://www.chusonji.or.jp
+毛越寺|https://www.motsuji.or.jp/
+盛岡城跡公園|https://www.moriokashiroato.jp/
+猊鼻渓|https://www.geibikei.co.jp/
+瑞鳳殿|https://www.zuihoden.com/
+仙台城跡|https://www.sendaijyo.com
+大崎八幡宮|https://www.oosaki-hachiman.or.jp/
+瑞巌寺|https://www.zuiganji.or.jp/
+五大堂|https://www.zuiganji.or.jp
+鳴子峡|
+角館武家屋敷通り|
+秋田県立美術館|https://www.akita-museum-of-art.jp/
+乳頭温泉郷 鶴の湯|https://www.tsurunoyu.com/
+田沢湖|
+立石寺|https://www.rissyakuji.jp/
+羽黒山五重塔|https://www.dewasanzan.jp/
+銀山温泉|https://www.ginzanonsen.jp
+蔵王の御釜|https://www.zao-machi.com/31
+鶴ヶ城|https://www.tsurugajo.com/park
+大内宿|https://ouchi-juku.com/
+さざえ堂|
+偕楽園|https://ibaraki-kairakuen.jp/
+弘道館|
+笠間稲荷神社|https://www.kasama.or.jp/
+袋田の滝|https://www.daigo-kanko.jp/fukuroda-falls.html
+日光東照宮|https://www.toshogu.jp/
+日光山輪王寺|https://www.rinnoji.or.jp/
+華厳ノ滝|https://nikko-kankou.org/spot/5/
+足利学校|https://www.city.ashikaga.tochigi.jp/
+富岡製糸場|https://www.tomioka-silk.jp/tomioka-silk-mill/
+草津温泉 湯畑|https://www.kusatsu-onsen.ne.jp/
+伊香保温泉 石段街|https://www.ikaho-kankou.com/
+貫前神社|https://nukisaki.or.jp/
+川越氷川神社|https://www.kawagoehikawa.jp/
+時の鐘|
+三峯神社|https://www.mitsuminejinja.or.jp/
+鉄道博物館|https://www.railway-museum.jp/
+成田山新勝寺|https://naritasan.or.jp
+香取神宮|https://www.katori-jingu.or.jp
+国立歴史民俗博物館|https://www.rekihaku.ac.jp/
+鋸山|https://www.nihonji.jp/
+浅草寺|https://www.senso-ji.jp/
+明治神宮|https://www.meijijingu.or.jp
+東京国立博物館|https://www.tnm.jp
+国立西洋美術館|https://www.nmwa.go.jp
+国立科学博物館|https://www.kahaku.go.jp
+上野東照宮|https://www.uenotoshogu.com
+根津神社|https://www.nedujinja.or.jp
+根津美術館|https://www.nezu-muse.or.jp/
+江戸東京たてもの園|https://www.tatemonoen.jp/
+東京国立近代美術館|https://www.momat.go.jp/
+小石川後楽園|https://www.tokyo-park.or.jp/park/koishikawakorakuen/
+六義園|https://www.tokyo-park.or.jp/park/rikugien/
+浜離宮恩賜庭園|https://www.tokyo-park.or.jp/park/hama-rikyu/
+迎賓館赤坂離宮|https://www.geihinkan.go.jp/akasaka
+高尾山薬王院|https://www.takaosan.or.jp/
+柴又帝釈天|
+増上寺|https://www.zojoji.or.jp/
+鶴岡八幡宮|https://www.hachimangu.or.jp/
+高徳院|https://www.kotoku-in.jp
+長谷寺|https://www.hasedera.jp/
+円覚寺|https://www.engakuji.or.jp/
+建長寺|https://www.kenchoji.com
+報国寺|https://www.houkokuji.or.jp
+江島神社|
+箱根神社|https://hakonejinja.or.jp
+彫刻の森美術館|https://www.hakone-oam.or.jp/
+大涌谷|
+三溪園|https://www.sankeien.or.jp
+佐渡金山|https://sado-kinzan.com/
+彌彦神社|https://www.yahiko-jinjya.or.jp/
+瑞龍寺|https://www.zuiryuji.jp
+五箇山 相倉集落|
+黒部ダム|https://www.kurobe-dam.com/
+富山市ガラス美術館|https://toyama-glass-art-museum.jp/
+兼六園|https://www.pref.ishikawa.jp/siro-niwa/kenrokuen/
+金沢城公園|https://www.pref.ishikawa.jp/siro-niwa/kanazawajou/
+金沢21世紀美術館|https://www.kanazawa21.jp
+ひがし茶屋街|
+妙立寺|
+那谷寺|https://www.natadera.com
+永平寺|https://daihonzan-eiheiji.com
+丸岡城|https://kanko-sakai.com
+東尋坊|
+福井県立恐竜博物館|https://www.dinosaur.pref.fukui.jp
+一乗谷朝倉氏遺跡|
+新倉富士浅間神社|https://www.arakurafujisengen.com
+久遠寺|https://www.kuonji.jp/
+武田神社|https://www.takedajinja.or.jp/
+昇仙峡|https://www.shosenkyo-kankoukyokai.com/
+河口湖|
+善光寺|https://www.zenkoji.jp
+松本城|https://www.matsumoto-castle.jp
+旧開智学校|https://matsu-haku.com/kaichi/
+上高地 河童橋|https://www.kamikochi.or.jp
+諏訪大社 上社本宮|https://suwataisha.or.jp/
+妻籠宿|https://tsumago.jp/
+戸隠神社 奥社|https://www.togakushi-jinja.jp/
+野沢温泉 大湯|https://www.nozawaski.com
+渋温泉|https://www.shibuonsen.net
+白川郷 荻町集落|https://shirakawa-go.gr.jp
+高山陣屋|https://jinya.gifu.jp/
+古い町並|
+岐阜城|https://www.city.gifu.lg.jp
+下呂温泉|https://www.gero-gassho.jp/
+富士山本宮浅間大社|
+久能山東照宮|https://www.toshogu.or.jp/
+三保松原|https://www.shizuoka-citypromotion.jp/mihonomatsubara/
+修禅寺|https://shuzenji-temple.com/
+MOA美術館|https://www.moaart.or.jp/
+城ヶ崎海岸|https://www.itospa.com/nature_park/zyogasaki/
+熱田神宮|https://www.atsutajingu.or.jp/
+名古屋城|https://www.nagoyajo.city.nagoya.jp/
+犬山城|https://inuyama-castle.jp
+博物館明治村|https://www.meijimura.com/
+徳川美術館|https://www.tokugawa-art-museum.jp/
+豊川稲荷|https://www.toyokawainari.jp
+伊勢神宮 内宮|https://www.isejingu.or.jp/
+伊勢神宮 外宮|https://www.isejingu.or.jp/
+夫婦岩|https://futamiokitamajinja.or.jp/
+熊野古道 馬越峠|https://www.kumanokodocenter.com/kodoinfo/kodo08.html
+比叡山延暦寺|https://www.hieizan.or.jp/
+彦根城|https://hikonecastle.com/
+近江神宮|https://oumijingu.org/
+MIHO MUSEUM|https://www.miho.jp/
+白鬚神社|
+清水寺|https://www.kiyomizudera.or.jp/
+金閣寺|https://www.shokoku-ji.jp/kinkakuji/
+銀閣寺|https://www.shokoku-ji.jp/ginkakuji/
+伏見稲荷大社|https://inari.jp/
+龍安寺|
+東寺|https://www.toji.or.jp/
+三十三間堂|https://www.sanjusangendo.jp/
+二条城|https://nijo-jocastle.city.kyoto.lg.jp/
+天龍寺|https://www.tenryuji.com/
+嵐山 渡月橋|
+南禅寺|https://nanzenji.or.jp/
+三千院|https://www.sanzenin.or.jp/
+妙心寺|https://www.myoshinji.or.jp/
+下鴨神社|https://www.shimogamo-jinja.or.jp
+上賀茂神社|https://www.kamigamojinja.jp/
+京都国立博物館|https://www.kyohaku.go.jp/
+平等院|https://www.byodoin.or.jp/
+醍醐寺|https://www.daigoji.or.jp/
+高山寺|https://kosanji.com/
+天橋立|https://www.amanohashidate.jp
+大阪城天守閣|https://www.osakacastle.net/
+四天王寺|https://www.shitennoji.or.jp
+住吉大社|https://www.sumiyoshitaisha.net/
+国立民族学博物館|https://www.minpaku.ac.jp/
+仁徳天皇陵古墳|
+箕面大滝|https://www.mino-park.jp
+姫路城|https://www.city.himeji.lg.jp/castle/
+竹田城跡|https://www.city.asago.hyogo.jp/site/takeda/
+城崎温泉 一の湯|https://www.kinosaki-spa.gr.jp/
+有馬温泉 金の湯|https://arimaspa-kingin.jp/
+圓教寺|https://www.shosha.or.jp/
+風見鶏の館|
+東大寺 大仏殿|https://www.todaiji.or.jp/
+春日大社|https://www.kasugataisha.or.jp
+興福寺|https://www.kohfukuji.com/
+奈良国立博物館|https://www.narahaku.go.jp/
+法隆寺|https://www.horyuji.or.jp/
+薬師寺|https://yakushiji.or.jp/
+唐招提寺|https://toshodaiji.jp/
+長谷寺|https://www.hasedera.jp/
+室生寺|https://www.murouji.or.jp/
+吉野山|
+石舞台古墳|
+大神神社|https://oomiwa.or.jp/
+高野山 奥之院|https://www.koyasan.or.jp/
+金剛峯寺|https://www.koyasan.or.jp/
+熊野那智大社|https://www.kumanonachitaisha.or.jp
+那智の滝|https://kumanonachitaisha.or.jp/
+熊野本宮大社|https://www.hongutaisha.jp/
+白浜温泉 崎の湯|
+和歌山城|
+鳥取砂丘|
+投入堂|https://www.mitokusan.jp/
+足立美術館|https://www.adachi-museum.or.jp/
+出雲大社|https://www.izumooyashiro.or.jp/
+松江城|https://www.matsue-castle.jp/
+石見銀山 龍源寺間歩|https://www.ginzan-wm.jp/
+玉造温泉|
+後楽園|https://okayama-korakuen.jp/
+岡山城|https://okayama-castle.jp/
+倉敷美観地区|
+大原美術館|https://www.ohara.or.jp/
+備中松山城|https://www.bitchumatsuyamacastle.jp/
+厳島神社|https://www.itsukushimajinja.jp/
+原爆ドーム|
+広島平和記念資料館|https://hpmmuseum.jp/
+千光寺|https://www.senkouji.jp/
+福山城|https://fukuyamajo.jp
+錦帯橋|https://kintaikyo.iwakuni-city.net
+瑠璃光寺五重塔|https://yamaguchi-city.jp/details/aa_ruri_tou.html
+松下村塾|https://showin-jinja.or.jp/
+元乃隅神社|https://www.motonosumi.com/ja/
+秋芳洞|https://www.karusuto.com/
+大塚国際美術館|https://o-museum.or.jp/
+祖谷のかずら橋|
+鳴門の渦潮|https://www.uzunomichi.jp/
+栗林公園|https://www.my-kagawa.jp/ritsuringarden
+金刀比羅宮|https://www.konpira.or.jp/
+地中美術館|https://benesse-artsite.jp/
+善通寺|https://zentsuji.com/
+丸亀城|
+道後温泉本館|https://dogo.jp/
+松山城|https://www.matsuyamajo.jp/
+大洲城|https://www.ozucastle.jp
+宇和島城|
+高知城|https://kochipark.jp/kochijyo/
+桂浜|
+高知県立牧野植物園|https://www.makino.or.jp/
+竹林寺|
+太宰府天満宮|https://www.dazaifutenmangu.or.jp/
+九州国立博物館|https://www.kyuhaku.jp/
+宗像大社 辺津宮|https://www.munakata-taisha.or.jp/
+門司港駅|
+祐徳稲荷神社|https://www.yutokusan.jp/
+吉野ヶ里歴史公園|https://www.yoshinogari.jp/
+佐賀県立名護屋城博物館|https://saga-museum.jp/nagoya/
+グラバー園|https://glover-garden.jp/
+大浦天主堂|https://oura-church.jp/
+長崎原爆資料館|https://nabmuseum.jp/
+眼鏡橋|
+熊本城|https://kumamoto-guide.jp/kumamoto-castle/
+阿蘇神社|https://asojinja.or.jp/
+阿蘇山 中岳火口|
+黒川温泉|https://www.kurokawaonsen.or.jp/
+水前寺成趣園|https://www.suizenji.or.jp/
+高千穂峡|
+高千穂神社|https://takachiho-kanko.info/sightseeing/detail.php
+鵜戸神宮|https://www.udojingu.or.jp/
+青島神社|https://aoshima-jinja.jp/
+別府地獄めぐり 海地獄|https://www.umijigoku.co.jp/
+竹瓦温泉|https://www.city.beppu.oita.jp/sisetu/shieionsen/detail4.html
+宇佐神宮|https://www.usajinguu.com/
+臼杵石仏|https://sekibutsu.com/
+由布院 金鱗湖|
+仙巌園|https://www.senganen.jp/
+桜島 湯之平展望所|https://www.sakurajima.gr.jp/tourism/000350.html
+霧島神宮|https://kirishimajingu.or.jp/
+屋久島 白谷雲水峡|https://y-rekumori.com/
+指宿 砂むし会館 砂楽|https://ibusuki-saraku.jp/
+首里城公園|https://oki-park.jp/shurijo/
+今帰仁城跡|https://www.nakijinjoseki-osi.jp/
+沖縄美ら海水族館|https://churaumi.okinawa/
+斎場御嶽|
+識名園|
+竹富島 集落|

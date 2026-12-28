@@ -1,0 +1,2600 @@
+坂東IC	0yhc616n2k	2b	17l
+坂東IC	0yhie16mi5	2b	17l
+坂根交差点 IC	0wl6z0uq57	2b	nb
+垂水PA IC	0vejj0wcn7	2b	39
+城南スマートIC	0r7co0n0nu	2b	yr
+城南スマートIC	0r7mt0n13s	2b	yr
+城南宮北IC	0w24m0xrge	2b	13
+城南宮南IC	0w13n0xred	2b	13
+城山 IC	0suec0ml1a	2b	13h
+城山 IC	0sura0ml0n	2b	13h
+城戸 IC	0ssg30mjxx	2b	1z
+城戸IC	0ssjc0mk1e	3b	1z
+城戸IC	0t69l0moib	2b	13j
+城所IC	129tl14ydf	2b	tb
+城陽IC	0vu2i0xs3z	2b	1h
+埴生IC	0u3ma0nsib	2b	jg
+埴生IC	0u4380ns9p	2b	jg
+堀之内IC	10zcv14kjp	2b	tv
+堀之内IC	10zia14k5d	2b	tv
+堀口能見台 IC	0wwv4161yv	2b	10x
+堀口能見台IC	0wwur16298	3b	10x
+堤通 IC	0xpu316gom	2b	ub
+堤通 IC	0xqie16h00	2b	ub
+堺IC	0v3el0x778	2b	e5
+堺IC	0v3w60x77r	2b	e3
+塔野地IC	0wy7z10d7y	2b	sa
+塔野地IC	0wyla10dsz	2b	sa
+塩尻IC	0yjgs12jma	2b	19k
+塩尻IC	0yjta12jek	2b	19k
+塩尻北IC	0ynhx12hie	2b	19k
+塩尻北IC	0ynot12gzi	2b	1ab
+塩沢石打IC	10f6g14c2w	2b	t3
+塩沢石打IC	10foy14c86	2b	t3
+塩浜 IC	0xkfn16ga7	2b	v0
+境古河IC	0yk6h16ghn	2b	17n
+境古河IC	0ykak16g3p	2b	17n
+士別剣淵IC	1fqpw1c0g5	2b	53
+壬生IC	0z9um16hal	2b	vr
+壬生IC	0z9vh16hr7	2b	vr
+壬生IC	0za1y16hjt	3b	vr
+壬生野IC	0vq8c0yp2y	2b	3
+壬生野IC	0vqh30ypic	2b	3
+壱分IC	0vg6i0xni0	2b	gt
+夏海IC	0yxf5182al	2b	17p
+夏海IC	0yxto1827i	2b	17p
+夕張IC	1d4dn1b88l	2b	56
+夕張IC	1d5111b8bl	2b	56
+夕陽丘 IC	0vf140x8op	2b	eo
+外環三郷西IC	0xxxf16kba	2b	bs
+外環三郷西IC	0xykc16jax	2b	bs
+外環浦和 IC	0xy4y166em	2b	cb
+外神IC	0wpl213wcl	2b	1ci
+多久IC	0sh4s0lpbm	2b	20
+多久IC	0shbs0lpyo	2b	20
+多久原IC	0shqq0lol0	2b	20
+多古IC	0xqt217sld	2b	9g
+多寄IC	1fxmw1c31y	2b	53
+多気ヴィソンスマートIC	0uzyk0zf1z	2b	7
+多治見IC	0ww7m10ns7	2b	lq
+多治見IC	0wwar10ohg	2b	lq
+多賀城IC	137z918z6l	2b	hd
+多賀城IC	138f118yrq	2b	hd
+夜泣石交差点 IC	0vrm812sly	2b	1cl
+夢前スマートIC	0w2hs0vhwz	2b	2r
+夢前スマートIC	0w2lp0vhbw	2b	2r
+大三島IC	0ujfa0rytx	2b	qg
+大久保IC	0viy30w19n	2b	30
+大井 IC	0xgpo16cij	2b	u8
+大井IC	0w7ld0xbl1	2b	v
+大井IC	0w8410xban	2b	v
+大井南 IC	0xepj16cbi	2b	ue
+大井川焼津藤枝スマート IC	0vrdc135e9	2b	1d0
+大井松田IC	0wvrg152bk	2b	101
+大井松田IC	0ww35151ya	2b	101
+大井町 IC	0x4dm11co4	2b	m0
+大仁中央IC	0w5yy14lab	2b	1cd
+大仁中央IC	0w6jr14lgr	2b	1cd
+大仁南IC	0w5f314l27	2b	1cd
+大代IC	0vsw012ug6	2b	1cl
+大代IC	0vsxh12u2f	2b	1cl
+大伏 IC	0w73b0w440	2b	3k
+大内IC	0vl6w0yiy6	2b	3
+大内IC	0vle60yjcs	2b	3
+大内IC	15ocx1714z	2b	162
+大分IC	0sc2v0ot78	2b	dk
+大分IC	0scf80oskg	2b	dk
+大分光吉IC	0sa8m0oupy	2b	dk
+大分光吉IC	0saar0ov45	4c	dk
+大分光吉IC	0saf20ovjb	2b	dk
+大分宮河内IC	0s9yx0p34m	2b	dk
+大分宮河内IC	0sa350p2k8	2b	dk
+大分米良IC	0sadc0oy0c	2b	dk
+大分米良IC	0sapf0oxgo	2b	dk
+大分農業文化公園IC	0sriy0ohhk	2b	dp
+大分農業文化公園IC	0ss0q0ohi0	2b	dp
+大原IC	0u5m30oe6p	2b	jf
+大原IC	0u5wr0oejb	2b	jf
+大原IC	0wd5y0upxd	2b	n9
+大原IC	0wdjl0uprm	2b	n9
+大原野IC	0w2k30xjw9	2b	1a
+大和IC	13i9w18tye	2b	he
+大和IC	13in018tvp	2b	he
+大和まほろばスマートIC	0vaxl0xsam	2b	g6
+大和まほろばスマートIC	0vb8n0xt3d	2b	g6
+大和北IC	0s54v0mce2	2b	130
+大和南IC	0s4bb0mcoh	2b	130
+大垣IC	0wtt20zmcm	2b	lr
+大垣西IC	0wxoc0zjmo	2b	lr
+大垣西IC	0wy6y0zjzb	2b	lr
+大多田IC	0uqyb0r6wh	2b	pj
+大夫興野IC	12huh158ba	2b	tf
+大夫興野IC	12i0t158u5	2b	to
+大安IC	0wdgg0zgrm	2b	0
+大安IC	0wdwx0zgl2	2b	0
+大宮IC	0xeiq1795s	2b	9b
+大宮IC	0xewx178s2	2b	9b
+大宮大台IC	0utnq0z5un	2b	8
+大宮大台IC	0utyr0z63v	2b	8
+大寄IC	0vjec12xmn	2b	1d2
+大寄IC	0vjoc12xeh	2b	1d2
+大山IC	0x6630sup6	2b	1ex
+大山IC	0x6ee0sv9s	2b	1ex
+大山高原スマートIC	0wz6u0srg4	2b	1f6
+大島北IC	0udi00s07b	2b	qg
+大島南IC	0uabf0rxfi	2b	qg
+大崎 IC	0vihu117ev	2b	sp
+大崎 IC	0vj65116w1	2b	sp
+大崎IC	0oj6d0nkgw	2b	1fq
+大崎IC	0ojb60nkxo	2b	1fq
+大川中央IC	0sanb0m7qp	2b	12i
+大川東IC	0s9gx0m9dw	2b	12i
+大師 IC	0xaxc16b49	2b	10a
+大平IC	0w2b514lcf	2b	1ce
+大平山IC	0vi9o0ugnu	2b	n3
+大府IC	0w8wo10adm	4c	s3
+大府IC	0w8xr109o6	2b	s3
+大府IC	0w92p10ayx	2b	rm
+大府PA IC	0w7j610aib	2b	rm
+大府PA IC	0w7z010aoi	2b	rm
+大府東海IC	0w5cw109oo	2b	rm
+大府西IC	0w8hj10alj	2b	rm
+大曲IC	15mvt17sag	2b	15u
+大曲IC	15n1717roh	2b	15u
+大月IC	0xfv114jhd	2b	kv
+大月IC	0xgaa14ko8	2b	kv
+大朝IC	0vmo90qrmy	3b	oz
+大朝IC	0vmv50qrpb	2b	oz
+大朝IC	0vn000qr6p	2b	oz
+大木戸IC	0x98n17dc7	2b	98
+大杉IC	0x4lj10ccb	2b	mi
+大杉IC	0x4p010bkl	2b	mi
+大村IC	0rplc0ldef	2b	18m
+大村IC	0rq5h0ld7j	2b	18m
+大東鶴見IC	0virv0xf39	2b	ea
+大栄IC	0xxxw17tpv	2b	9p
+大栄IC	0xy2u17u3w	2b	9p
+大栄東伯IC	0x7u90te7z	2b	1f5
+大桑IC	0zfox0zqhw	2b	zu
+大桑IC	0zfpw0zr22	2b	zu
+大森IC	0wl7p10f18	2b	rd
+大槌IC	15imf1axiq	2b	no
+大池IC	0vo8c12jv7	2b	1cp
+大池IC	0vodo12kco	2b	1cp
+大沢IC	0vgsl12zfu	2b	1d2
+大沢IC	0vhde12z0w	2b	1d2
+大沢IC	0vtvi0wkb7	2b	38
+大沢IC	0vu740wk2w	2b	38
+大沢IC	0zrhg16cgi	2b	vw
+大沢IC	0zrty16c1r	2b	vw
+大治北IC	0wj5b101jr	2b	rn
+大治南IC	0wi8b101ly	2b	rn
+大沼公園IC	1b68k1870g	2b	6q
+大泉IC	0xs1o1609u	2b	vc
+大津IC	0rmrc0ncr4	2b	yb
+大津東IC	0rnd40nfii	2b	yb
+大洲IC	0t0dz0qz94	2b	qm
+大洲冨士IC	0sy3p0qy3u	2b	qm
+大洲冨士IC	0syf80qyee	2b	qm
+大洲北IC	0sz910qygt	2b	qm
+大洲北只IC	0swiq0qvel	2b	qm
+大洲南IC	0sxfu0qwb6	2b	qm
+大洲肱南IC	0sxjk0qweg	2b	qm
+大洲肱南IC	0sxsm0qwsi	2b	qm
+大清水 IC	0vhzj118ol	2b	sp
+大清水 IC	0vi8j117w2	2b	sp
+大滝CB IC	128jm17kyk	2b	15b
+大滝CB IC	128jz17la1	2b	15b
+大潟スマート IC	10wf413a05	2b	sw
+大牟田IC	0rww80mcms	2b	12k
+大牟田IC	0rxk00mcx7	2b	12k
+大牟田北IC	0rz7r0mcsk	2b	12k
+大牟田北IC	0rzmw0mcmx	2b	12k
+大田IC	0ugre0obwf	2b	jl
+大田IC	0uhaw0obsd	2b	jl
+大田朝山IC	0wo040qx9a	2b	of
+大田朝山IC	0woc40qxmw	2b	of
+大田静間IC	0wkne0qp3b	2b	of
+大田静間IC	0wkvh0qpj3	2b	of
+大石田村山IC	13ry917psg	2b	k9
+大石田村山IC	13soh17q4o	2b	k0
+大磯IC	0wu5d15bbf	2b	103
+大磯東 IC	0wt0j15ds5	2b	103
+大磯東IC	0wtio15f7q	2b	10e
+大磯港IC	0wt1v15e3p	2b	103
+大磯西IC	0wsmb15c1y	2b	103
+大竹IC	0uiw60q6jr	2b	p3
+大竹IC	0ujc30q6sd	2b	p3
+大網白里スマートIC	0x8pq17hyp	2b	9i
+大網白里スマートIC	0x95317i0n	2b	9i
+大船渡IC	14y3j1aiv2	2b	np
+大船渡IC	14ylf1aj6h	2b	np
+大船渡北IC	14zql1aljz	2b	np
+大船渡碁石海岸IC	14sgm1aj5s	2b	np
+大船渡碁石海岸IC	14syn1aji5	2b	np
+大蔵谷IC	0vf6i0w7og	2b	3c
+大藪IC	0wyh010k5a	2b	ll
+大藪IC	0wysy10k3i	2b	ll
+大衡IC	13kd218t8s	2b	hh
+大衡IC	13kw118tg0	2b	hh
+大谷IC	0xdbb0un30	2b	1f8
+大谷地IC	1ddrq19y7w	2b	6h
+大谷海岸IC	14bl91a6z9	2b	ht
+大谷海岸IC	14bzq1a7gm	2b	ht
+大豆島IC	0zmlu132ak	2b	1at
+大豊IC	0ti950ta84	3b	1e6
+大豊IC	0tid00t9r7	2b	1e6
+大豊IC	0tiq90ta2g	2b	1e6
+大野IC	0rxqn0on7c	2b	dv
+大野IC	0rxqz0oo56	2b	dv
+大野IC	0unak0qavy	2b	pi
+大野IC	0yakc0zdhg	2b	11m
+大野IC	0yaqg0zd5c	2b	11m
+大野原IC	0u6nf0t9fv	2b	1ds
+大野原IC	0u6nr0t9rt	3b	1ds
+大野原IC	0u7290t9vp	2b	1ds
+大野島IC	0sarx0m6x9	2b	12i
+大野島IC	0say10m6gq	2b	12i
+大野東IC	0ry140or4p	2b	dv
+大野東IC	0ry3w0orne	2b	dv
+大野神戸IC	0x27y0zmot	2b	ls
+大野神戸IC	0x2e30zn3v	2b	ls
+大針IC	0x3tr10ei9	2b	mc
+大長野IC	0z7fs0zbv9	2b	zr
+大長野IC	0z7y10zbye	2b	zr
+大門 IC	0ugo50xdl0	2b	be
+大飯高浜IC	0x42o0xc2d	2b	11w
+大飯高浜IC	0x45q0xbis	2b	11w
+大館北IC	17ijc182ej	2b	15w
+大館北IC	17is71834z	2b	15w
+大館南IC	17g0f18018	2b	15w
+大館能代空港IC	17ajl17ojj	2b	15t
+大館能代空港IC	17ajz17nq0	2b	15t
+大高IC	0w9j910ag7	2b	rj
+大鰐弘前IC	181831826w	2b	1br
+大鰐弘前IC	181lf182ce	2b	1br
+大黒 IC	0x5cf166ba	2b	10z
+天応東IC	0ulwf0qu7a	2b	p0
+天応西IC	0un1c0qth1	2b	p0
+天瀬高塚IC	0shuh0noz7	2b	do
+天瀬高塚IC	0shyc0noh1	2b	do
+天王谷IC	0vi8k0wi5f	2b	37
+天現寺 IC	0xjbx16abs	2b	v3
+天理IC	0vbv30xy6r	2b	ga
+天理IC	0vbwe0xxf4	2b	ga
+天理東IC	0vbm90xzjs	2b	ga
+天理東IC	0vbra0xz7i	2b	ga
+天神IC	0t0uz0ss1m	2b	1du
+天神IC	0t1170sshi	2b	1du
+天童IC	13cqa17ltt	2b	jx
+天童IC	13d8t17lyu	2b	jx
+天龍峡IC	0x2up126mh	2b	1b0
+天龍峡IC	0x35i12667	2b	1b0
+太子IC	0v4r90xjwn	2b	f0
+太子IC	0v51j0xjg2	2b	f0
+太宰府IC	0szog0mhuu	2b	12m
+太宰府IC	0t04h0mi0b	2b	12m
+太平寺IC	0v3qr0x6fp	2b	e9
+太田IC	0zoq70ztsq	2b	zl
+太田強戸スマートIC	0z0xi15gt2	4c	16l
+太田桐生IC	0z00q15jqg	2b	16l
+太田桐生IC	0z05l15kbr	2b	16l
+太田藪塚IC	0z1be15br0	2b	16l
+太田藪塚IC	0z1cd15b5c	2b	16l
+奈井江砂川IC	1e95h1az54	2b	7o
+奈井江砂川IC	1e9nx1az8n	2b	7o
+奥州スマートIC	14ybj199kq	2b	nq
+奥州スマートIC	14z03199lr	2b	nq
+奥白滝IC	1f5s01dg5r	2b	8j
+奥白滝IC	1f5we1dgs1	2b	8j
+女池IC	12c5t14sam	2b	t7
+女池IC	12cal14su8	2b	t7
+女満別空港IC	1f6sn1frr1	2b	58
+妙高高原IC	1052d12zrx	2b	t4
+妙高高原IC	105oc12zx9	2b	t4
+妻崎開作IC	0txd00o09l	2b	je
+姶良IC	0p4xh0mpb3	2b	1ft
+姶良IC	0p5160morr	2b	1ft
+嬉野IC	0s3jl0ldn5	2b	23
+嬉野IC	0s3y30ldqe	2b	23
+嬉野PA IC	0vbag0zaa2	2b	j
+嬉野PA IC	0vbpn0za25	2b	j
+学園前 IC	0vgyn0xrug	2b	gb
+学園南IC	0vg300w9g4	2b	39
+宇佐IC	0sx8j0o9ds	2b	dm
+宇佐IC	0sxlf0o9cw	2b	dm
+宇和島別当IC	0sbmw0qw4e	2b	qn
+宇和島北IC	0sdo50qxjo	2b	qn
+宇和島南IC	0s9z20qvxx	2b	qn
+宇和島南IC	0sam70qw3j	2b	qn
+宇和島坂下津IC	0sbqe0qwd8	2b	qn
+宇和島朝日IC	0scsa0qx0j	2b	qn
+宇地泊IC	0dfzt0gjxk	2b	wx
+宇城氷川スマートIC	0qybm0my9y	2b	ye
+宇城氷川スマートIC	0qynu0mynj	2b	ye
+宇治東IC	0vy0k0xvz2	2b	1j
+宇治西IC	0vy3l0xuew	2b	1j
+宇治西IC	0vyer0xtc9	2b	1j
+宇部IC	0tv440o53o	3b	je
+宇部IC	0twe00o420	3b	je
+宇部IC	0tzna0o6oz	31	je
+宇部東IC	0tyvf0o93m	2b	je
+宇部東IC	0tzhn0o98r	2b	je
+宇都宮IC	0zn1t16j6f	2b	vt
+宇都宮IC	0znd216jcq	2b	vt
+宇都宮IC	0znth16j93	2b	vt
+宇都宮上三川IC	0zbrs16npl	2b	vt
+宇都宮上三川IC	0zc2o16oa1	2b	vn
+守口 IC	0vmju0xdv3	2b	f1
+安代IC	173mj193t4	2b	nm
+安代IC	173n31948j	2b	nm
+安八スマートIC	0wtf00zp8z	2b	mf
+安八スマートIC	0wth90zooq	2b	mf
+安城西尾 IC	0vy6d10km2	2b	sj
+安城西尾 IC	0vym610k6u	2b	sj
+安塚IC	10qtf13iu3	2b	sw
+安富パーキングエリア IC	0w45w0vb1o	2b	2r
+安富パーキングエリア IC	0w4a70vakt	2b	2r
+安岐IC	0st8k0p0sa	2b	dj
+安岐IC	0stj20p19o	2b	dj
+安心院IC	0stid0odsu	2b	dm
+安心院IC	0stj60od67	2b	dm
+安曇野IC	0yxcc12f8k	2b	19q
+安曇野IC	0yxt412f1j	2b	19q
+安来IC	0x1ik0sfs3	2b	oh
+安来IC	0x1nf0sewm	2b	oh
+安田IC	1225h158c6	2b	tu
+安田IC	122bl157yj	2b	tu
+安行 IC	0xxkx16cft	2b	cb
+宍道IC	0wzoq0rn46	2b	oj
+宍道IC	0wztb0rnl8	2b	oj
+定留IC	0t3ws0o41q	2b	df
+定留IC	0t4fk0o4ae	2b	df
+宜野座IC	0dw3c0h31q	31	ww
+宜野座IC	0dwrj0h2o8	2b	ww
+宜野座IC	0dwsi0h39x	2b	ww
+宝塚IC	0vqe30wy5l	2b	2t
+宝塚IC	0vqof0wxkv	2b	2t
+宝来IC	0vgsg0xsm9	2b	gb
+宝来IC	0y47m15wtc	2b	bn
+宝殿IC	0vohe0wqq8	3b	3i
+宝町 IC	0xlvx16dy0	2b	u0
+室蘭IC	1bzc318yhh	2b	5e
+室蘭IC	1bzie18xqk	2b	5e
+宮前IC	0y4qb15zrs	2b	bn
+宮前IC	0y57p15zwk	2b	bn
+宮古中央IC	1621w1az6k	2b	nr
+宮古中央IC	162bj1azpr	2b	nr
+宮古北IC	164851b00w	2b	nr
+宮古北IC	164qz1b04e	2b	nr
+宮古南IC	15zv61b0xm	2b	nr
+宮古南IC	160941b0nn	2b	nr
+宮古根市IC	162ty1awy8	2b	nr
+宮古港IC	162za1b2ll	2b	nr
+宮古田鎖IC	162481ay9o	2b	nr
+宮古田鎖IC	1629h1axrb	2b	nr
+宮城川崎IC	12yba187gi	2b	hn
+宮城川崎IC	12yer186vt	2b	hn
+宮守IC	15cog19v57	2b	o7
+宮守IC	15cu819vvt	2b	o7
+宮崎IC	0pftw0ogmg	2b	i7
+宮崎西IC	0pkpm0ocj1	2b	i7
+宮崎西IC	0pl6c0oc7r	2b	i7
+宮津天橋立IC	0x8sy0wkav	2b	1l
+宮津天橋立IC	0x98b0wk7w	2b	1l
+宮浦 IC	0srw40mjec	2b	1z
+宮浦 IC	0ss620mjmq	2b	1z
+宮浦高架橋 IC	0x3zn10i1j	2b	mc
+宮田スマートIC	0th310mt3w	2b	12p
+宮脇IC	0voq812nbx	2b	1cp
+宮脇IC	0vowg12mq7	2b	1cp
+宿毛和田IC	0rr1w0rbm4	2b	1eb
+寄居折原 IC	0yj1e1530g	2b	c6
+寄居風布 IC	0yien151lt	2b	c6
+富ヶ谷 IC	0xksj1674z	2b	v2
+富加関IC	0x8l510djf	2b	mi
+富加関IC	0x8n110e4t	2b	mi
+富士IC	0wiru140vx	2b	1cj
+富士IC	0wj901416i	2b	1cj
+富士IC	0wjal140ol	2b	1cj
+富士IC	0wjbv141kk	2b	1cj
+富士吉田IC	0x669148f5	2b	kw
+富士吉田忍野スマートIC	0x43z14arx	2b	kw
+富士吉田忍野スマートIC	0x4ev14a8g	2b	kw
+富士東IC	0wguj144a0	2b	1cj
+富士東IC	0wgy5143ns	2b	1cj
+富士松 IC	0w76710gnm	2b	r1
+富山IC	0zow410w03	3b	iv
+富山IC	0zp1j10vpy	2b	iv
+富山IC	0zp9310vfk	2b	iv
+富山市栗山 IC	0zmrp10viw	2b	iv
+富山西IC	0zr2d10pv2	2b	iv
+富岡IC	0yt2y14hpb	2b	16o
+富岡IC	0yt4014i3c	2b	16o
+富岡IC	0yt6614hsb	3b	16o
+富岡IC	10qsc1357d	2b	sw
+富沢IC	0wosg13leh	2b	ku
+富沢IC	0wp2k13l49	2b	ku
+富津中央IC	0wojp16ms1	2b	9j
+富津中央IC	0wp3016mze	2b	9j
+富津竹岡IC	0wkgj16k5e	2b	9j
+富津竹岡IC	0wknm16kli	2b	9j
+富津金谷IC	0wia216i5n	2b	9j
+富津金谷IC	0wisw16i5i	2b	9j
+富浦IC	0w8js16jpc	2b	9c
+富田IC	0weo9101o9	2b	rg
+富田IC	0wflq101km	2b	r6
+富良野IC	1dzmh1byyi	2b	5f
+富良野IC	1dzwq1byob	2b	5f
+富里IC	0xqmi17j0u	2b	9k
+富里IC	0xr0h17jbl	3b	9k
+富里IC	0xr7717jkp	2b	9k
+寒川南IC	0wx1l15j38	2b	104
+寒河江IC	13cbw17hy3	2b	jy
+寒河江IC	13cpd17hie	2b	jy
+寝屋川北IC	0vnqn0xkad	2b	f3
+寝屋川南IC	0vljf0xh3l	2b	ft
+寺IC	10phe135po	2b	sw
+寺IC	10pxl135jc	2b	sw
+寺尾IC	0wces13rb5	2b	1da
+寺尾IC	0wcul13rkj	2b	1da
+寺本 IC	0w5ys105p8	2b	sc
+小伝馬町 IC	0xmpa16e4b	2b	u0
+小伝馬町三丁目 IC	0xmr416e7f	2b	u0
+小侍IC	0si630ln7y	2b	20
+小侍IC	0sig60lmpq	2b	20
+小倉IC	0vcdx0y9ai	2b	gb
+小倉IC	0vcpf0y9hj	2b	gb
+小倉南IC	0tkyv0n9rk	2b	129
+小倉南IC	0tl7o0n95y	2b	129
+小倉東IC	0tnbg0ndmb	2b	129
+小倉東IC	0tne30ne78	2b	129
+小倉東IC	0tnmc0ndtn	2b	129
+小千谷IC	113cd14916	2b	t5
+小千谷IC	113pz1490p	2b	t5
+小向 IC	1g0xp1e9m7	2b	7v
+小向 IC	1g1ci1e99u	2b	7v
+小坂IC	17jn818g1k	2b	15x
+小坂IC	17jyq18fy6	2b	15x
+小坂井御津 IC	0vpu1115fa	2b	sm
+小坂井御津 IC	0vqcf115rx	2b	sm
+小坂北IC	17nuo18doy	2b	15x
+小島江原 IC	0vw0510lyi	2b	sj
+小嵐IC	0wr0q12ecj	2b	1b0
+小幡IC	0wli910eig	2b	rd
+小新IC	12aln14phm	2b	td
+小新IC	12aoz14q3s	2b	td
+小曽根IC	11fah14gpc	2b	tr
+小曽根IC	11ftl14gtn	2b	tr
+小月IC	0u6730nmuc	2b	j9
+小月IC	0u6f40nnls	2b	j9
+小杉IC	0z6qq0zc03	2b	zi
+小杉IC	0z78g0zbui	2b	zr
+小杉IC	0zrth10lqc	2b	iw
+小松IC	0z71u0z7pr	2b	zi
+小松IC	0z7ee0z7va	2b	zi
+小松原 IC	0vhpk11d0r	2b	sp
+小松原IC	0vho111dqd	2b	sp
+小松島南IC	0twuu0va94	2b	py
+小林IC	0poja0nft4	2b	i8
+小林IC	0poyb0nfbf	2b	i8
+小樽IC	1dohg1925b	2b	5i
+小樽IC	1dosx191sk	2b	5i
+小樽塩谷IC	1dpz718ugz	2b	5i
+小樽塩谷IC	1dq0x18uxj	2b	5i
+小池高山IC	0rb6b0n5qv	2b	yj
+小池高山IC	0rbj80n5ed	2b	yj
+小泉IC	0wmb013yhm	2b	1ci
+小泉海岸IC	148wu1a3ft	2b	ht
+小浜IC	0x7ea0xslb	2b	11n
+小浜IC	0x7s40xsrs	2b	11n
+小浜西IC	0x68m0xk3s	2b	11n
+小浜西IC	0x6f10xki0	2b	11n
+小淵沢IC	0y0hp139ab	2b	ks
+小淵沢IC	0y0qe138ny	2b	ks
+小瀬IC	0vfrl0xop2	2b	gt
+小牧 IC	14hh916mkl	2b	ki
+小牧IC	0wssk108iy	2b	rp
+小牧東IC	0wukp10hkn	2b	s0
+小牧東IC	0wuz510i3b	2b	s0
+小田原IC	0wp4m153f7	2b	105
+小田原早川 IC	0wo3w150x9	2b	105
+小田原東IC	0wrex152y5	2b	105
+小田原東IC	0wrl2153cv	2b	105
+小田原西IC	0woar1506p	2b	105
+小矢部IC	0zn5m104fj	2b	ix
+小矢部IC	0zn75103t3	2b	ix
+小矢部東IC	0zond108ox	2b	ix
+小矢部東IC	0zp2n108w2	2b	ix
+小砂川IC	150y316muy	2b	15l
+小船越IC	0rijb0lhfy	2b	18y
+小菅 IC	0xr4b16hgd	2b	vf
+小諸IC	0z18313gkm	2b	19w
+小諸IC	0z19y13g2i	2b	19w
+小谷城スマートIC	0x45i0yuqw	2b	xx
+小谷城スマートIC	0x4bd0yu57	2b	xx
+小迎IC	0rybu0kw27	2b	18x
+小迎IC	0rylv0kwb1	2b	18x
+小郡IC	0u6kz0of1d	2b	jf
+小郡IC	0u6sz0ofti	2b	jf
+小郡IC	0u9xy0og3m	2b	jf
+小郡IC	0ua0y0ofmj	2b	jf
+小郡鳥栖南スマートIC	0sn9i0mld6	2b	2b
+小郡鳥栖南スマートIC	0sntk0mlbl	2b	2b
+小野IC	0tklv0v9yt	2b	qb
+小野田IC	0u1z30nyrx	2b	jg
+小野田IC	0u2340nzg1	2b	jg
+尼崎IC	0vli70x16c	2b	2v
+尼崎IC	0vljj0x1ql	2b	2v
+尾花沢IC	13vd217p25	2b	k0
+尾花沢IC	13vro17p69	2b	k0
+尾花沢北IC	13ze217nl0	2b	k0
+尾花沢北IC	13zvw17n3c	2b	k0
+尾西IC	0wtwx0zyly	2b	r0
+尾道IC	0uzxl0s8oo	2b	p6
+尾道北IC	0v3ox0s7xi	2b	p6
+尾道北IC	0v4es0s7ss	2b	p6
+尾鷲北IC	0u6mo0yota	2b	a
+尾鷲南IC	0u3480yp1m	2b	a
+居組IC	0xguw0uuk3	2b	2z
+屋嘉IC	0dtpt0gtg6	2b	xf
+山下町 IC	0x3gx1644v	2b	10i
+山中湖IC	0x2m414dky	2b	l0
+山中湖IC	0x2xg14d0g	2b	l0
+山之上IC	0x63q10itk	2b	mc
+山之上IC	0x6l910jgh	2b	mc
+山之上町佐口 IC	0x5yi10io1	2b	mc
+山代久原IC	0sjxm0l0ls	2b	1v
+山伏峠IC	0w94614sk3	2b	1d1
+山元IC	12jj318qnj	2b	hl
+山元IC	12jzv18qw2	2b	hl
+山元南スマートIC	12dmm18qbs	2b	hl
+山元南スマートIC	12e1m18q9r	2b	hl
+山口IC	0uc0m0op0d	2b	jf
+山口南IC	0u6uk0okzz	2b	jf
+山口南IC	0u7750ok89	2b	jf
+山崎IC	0w5am0v6ti	2b	2s
+山崎IC	0wnhe14ytx	2b	119
+山形上山IC	12z1a17iv3	2b	jr
+山形上山IC	12zg017iin	2b	k1
+山形中央IC	135mf17hr4	2b	k1
+山形中央IC	135yg17hx1	2b	k1
+山形北IC	1375s17nfz	2b	k1
+山形北IC	137f717mvl	2b	k1
+山形蔵王IC	133rr17p43	2b	k1
+山形蔵王IC	133vo17ofi	2b	k1
+山東IC	0wsrt0vy0b	2b	31
+山東IC	0wstu0vylo	2b	31
+山東PA IC	0wtan0vvq7	2b	31
+山東PA IC	0wtby0vuzl	2b	31
+山根IC	15ncs17u5k	2b	15u
+山武成東IC	0xgwv17of9	2b	9l
+山武成東IC	0xhb017p0e	2b	9l
+山添IC	0vgov0yddn	2b	ge
+山添IC	0vgv70ydsx	2b	gb
+山田IC	0osc70mhxz	2b	1gd
+山田IC	0osld0mi8u	2b	1gd
+山田IC	130yn18ohj	2b	hb
+山田IC	15r031b1d1	2b	ns
+山田IC	15rb31b1ul	2b	ns
+山田北IC	15vlr1azbg	2b	nr
+山田南IC	15mc51b30i	2b	ns
+山田南IC	15mss1b35l	2b	ns
+山田川IC	0vks80xuma	2b	1m
+山田川IC	0vl9c0xudr	2b	1m
+山田東IC	0wmyq107q8	2b	rk
+山田西IC	0wmo9106rb	2b	rk
+山県IC	0x8t80zyg3	2b	lv
+山県IC	0x8ut0zz2v	2b	lv
+山科 IC	0w3800xutd	2b	17
+山都中島東IC	0rac40nfsg	2b	yh
+山都中島西IC	0rb0h0ncmt	2b	yh
+山都通潤橋IC	0r7hv0nkb7	2b	yh
+山都通潤橋IC	0r7nh0njwe	2b	yh
+山陽IC	0vlft0u1u1	2b	nc
+山陽IC	0vloj0u2ft	2b	nc
+山陽姫路東IC	0vtwp0vlj3	2b	2r
+山陽姫路東IC	0vtzg0vl4i	2b	2r
+山陽姫路東IC	0vud00vl88	2b	2r
+山陽姫路西IC	0vv3b0vby3	2b	2r
+山陽姫路西IC	0vv7y0vbhg	2b	2r
+山陽自動車道西条IC	0uydf0rc9c	57	pj
+岐南IC	0wzcx0zzj9	2b	lw
+岐南IC	0wzdl0zyd5	2b	lw
+岐阜IC	0x6180zv49	2b	lx
+岐阜IC	0x66i0zubn	2b	lx
+岐阜各務原IC	0wz3k101l7	2b	lm
+岐阜各務原IC	0wzj810181	2b	lx
+岐阜羽島IC	0wt2q0zs5y	2b	me
+岡の辻IC	0twym0o7q0	2b	je
+岡屋IC	0u4ki0ocxg	2b	jf
+岡屋IC	0u4y00oddw	2b	jf
+岡山IC	0vi8j0tran	2b	mv
+岡山IC	0vif20tsl8	2b	mv
+岡山IC	0viin0trq8	2b	mv
+岡山ジャンクション IC	0vga50tm24	2b	mv
+岡山ジャンクション IC	0vgmf0tmj4	2b	mv
+岡山ジャンクション IC	0vgph0tm2f	2b	mv
+岡山総社IC	0vhl90tku0	2b	n8
+岡山総社IC	0vhx50tkfm	2b	n8
+岡崎IC	0w0ul10v7n	2b	rr
+岡崎IC	0zgl014lo0	2b	16x
+岡崎IC	0zgnt14l6s	2b	16x
+岡崎東IC	0vyyz111dm	2b	rr
+岡崎東IC	0vzec110u2	2b	rr
+岡沢 IC	0x68d1605h	2b	10j
+岡芹IC	0yzp616t29	2b	186
+岡芹IC	0yzrr16shl	2b	186
+岡見IC	0vn4x0pk9q	2b	om
+岡見IC	0vnhj0pkrw	2b	om
+岡谷IC	0ygs012nv8	2b	1a0
+岡谷IC	0yh7412noq	2b	1a0
+岩IC	0whqw15155	2b	117
+岩下交差点 IC	0zhvd147fn	2b	16s
+岩井 IC	0vl4212brc	2b	1d3
+岩井 IC	0vl8x12b72	2b	1d3
+岩井崎IC	14dlw1a7ir	2b	ht
+岩出根来IC	0umg70wsur	2b	aw
+岩出根来IC	0umi70wtcx	2b	aw
+岩国IC	0udot0q2nf	2b	jh
+岩国IC	0ue4k0q2yt	2b	jh
+岩城IC	15w14170s2	2b	162
+岩城IC	15wcz170mf	2b	162
+岩屋IC	0sjyx0lipy	2b	1y
+岩屋IC	0skbo0libg	2b	1y
+岩槻IC	0y5hg167lc	2b	bj
+岩槻IC	0y5t6167a5	2b	bj
+岩沼IC	12stl18rue	2b	hm
+岩沼IC	12tat18ruw	2b	hm
+岩泉南IC	16hn51b2on	2b	nr
+岩泉龍泉洞IC	16isv1b2b0	2b	nr
+岩泉龍泉洞IC	16j6d1b1wt	2b	nr
+岩田IC	0x3hw102qh	2b	lx
+岩美IC	0xdm80uod2	2b	1ey
+岩美IC	0xdn40uovp	2b	1ey
+岩見沢IC	1do0y1an8q	2b	5l
+岩間IC	0yw6117jl6	2b	185
+岩間IC	0ywht17k3b	2b	185
+岸和田和泉IC	0uxsi0x3rv	2b	e1
+岸和田和泉IC	0uyc20x3ml	2b	e1
+岸川IC	0znrf0zt9m	2b	zu
+岸谷生麦 IC	0x7bv16530	2b	10z
+島原IC	0rej70m6nb	2b	18p
+島原IC	0rf1y0m676	2b	18p
+島原外港IC	0rcom0m7sm	2b	18p
+島田金谷IC	0vtp312txc	2b	1cl
+島田金谷IC	0vu0412uo6	2b	1cl
+嵐山小川IC	0yfqx15efq	2b	ca
+嵐山小川IC	0yfxr15dv7	2b	ca
+川上 IC	0x2mm15wk4	2b	10l
+川上IC	0x2jc15wdg	2b	10l
+川内IC	0tkbn0rne6	2b	qq
+川内IC	0tkeh0rnxq	2b	qq
+川原子IC	140y217k8z	2b	kf
+川原畑IC	0zhdy142w7	2b	175
+川原畑IC	0zhkt143c6	2b	175
+川口中央 IC	0xz6916a6z	2b	cb
+川口東 IC	0xz5v16bv0	2b	cb
+川口西 IC	0xyma167iv	2b	cb
+川島IC	0y92315pur	2b	cc
+川島IC	0y99h15q9h	2b	cc
+川崎IC	11enx14ghy	2b	tr
+川崎IC	11f8z14gp7	2b	tr
+川平IC	0rfdn0l6s5	2b	190
+川平IC	0rfrz0l6yw	2b	190
+川津IC	0x77y0s1o6	2b	oj
+川目IC	165nt19ihg	2b	o0
+川西IC	0vwiw0x086	2b	2w
+川西IC	0vwog0wziu	2b	2w
+川越 IC	0y26315pm0	2b	cd
+川越 IC	0y2kr15pbu	2b	cd
+川辺IC	0ojj60mgxl	2b	1gd
+川辺IC	0tuy70wkd8	2b	b0
+川辺IC	0tvf20wkjs	2b	b0
+川辺石神IC	0x7rf10ktn	2b	ly
+川辺鹿塩IC	0x72m10k7d	2b	ly
+巨椋IC	0vy730xswj	2b	1j
+巨椋池IC	0vy1x0xr8g	2b	u
+巻潟東IC	120yy14lal	2b	te
+巻潟東IC	121av14ldj	2b	te
+市原IC	0x7j417286	2b	9m
+市原IC	0x7ry172ip	2b	9m
+市原鶴舞IC	0www4178xs	2b	9m
+市原鶴舞IC	0wx8u179ki	2b	9m
+市坪IC	0tlcp0rbqd	2b	qs
+市川中央IC	0xow016ot9	2b	9n
+市川中央IC	0xp8e16orj	2b	9n
+市川北IC	0xqwm16p00	2b	9n
+市川北IC	0xr9616oyi	2b	9n
+市川南 IC	0xnch16q7w	2b	9n
+市布名IC	0rgzc0ld29	2b	18y
+市来IC	0p0en0m4vw	2b	1fz
+市来IC	0p0u70m4cj	2b	1fz
+布部IC	1dx8l1bz1g	2b	5f
+帯広川西IC	1cyw81doud	2b	5n
+帯広川西IC	1cz7d1do4v	2b	5n
+帯広川西IC	1cz7w1domd	2b	5n
+帷子IC	0x0d510fw6	2b	ll
+帷子IC	0x0sz10gbh	2b	ll
+常滑IC	0vxo1104lk	2b	rt
+常磐双葉IC	11ewr18xf5	2b	14b
+常磐双葉IC	11far18xi9	2b	14b
+常磐富岡IC	118hq18xs9	2b	14h
+常磐富岡IC	118yf18xs3	2b	14h
+常総IC	0ygj716tn1	2b	17s
+常総IC	0ygmu16u6z	2b	17s
+常陸那珂港IC	0z5ph1862d	2b	17c
+常陸那珂港IC	0z5pp185ml	2b	17c
+常陸那珂港IC	0z661185xo	2b	17c
+幌延IC	1hln21at8r	2b	5p
+幌延IC	1hm3l1at0q	2b	5p
+幕張IC	0xl2716xku	2b	a5
+幕張IC	0xl2w16y53	2b	9a
+幡ヶ谷 IC	0xlox166e7	2b	v2
+平井IC	0v3xv0x6ts	2b	e9
+平井大橋 IC	0xos316jfp	2b	vf
+平原IC	0uw350s8h8	2b	p6
+平原IC	0uwi10s8s4	2b	p6
+平和IC	0w4na13cnu	2b	1db
+平和島 IC	0xdvs16bqj	2b	ue
+平塚 IC	0wxbi15djy	2b	10e
+平塚IC	0p45l0nmkl	2b	im
+平塚IC	0p4p60nml4	2b	im
+平尾IC	0w5370zh41	2b	6
+平山 IC	0xdmw178s0	2b	98
+平戸IC	0skb30koe8	2b	18j
+平泉スマートIC	14nz31990l	2b	nv
+平泉スマートIC	14obl198wt	2b	nv
+平泉前沢IC	14rlp198la	2b	nq
+平泉前沢IC	14rw919971	2b	nq
+平湯IC	0yoys11mcg	2b	ml
+平田IC	0rrrb0rgzl	2b	1eb
+平田IC	0rrty0rgeo	2b	1eb
+平田IC	0wmkw105eb	2b	rk
+幸手IC	0yfe516agx	2b	ce
+幸手IC	0yfvk16bnc	2b	ce
+幸浦 IC	0wx2s163pa	2b	10x
+幸浦 IC	0wxsa163os	2b	10x
+幸田桐山 IC	0vtkf10rj5	2b	ru
+幸田桐山 IC	0vtnl10qtm	2b	ru
+幸田芦谷 IC	0vu3810u89	2b	ru
+幸田芦谷 IC	0vu5m10ta9	2b	ru
+幸田須美 IC	0vuiw10pas	2b	sj
+幸福IC	1cqy91dnql	2b	5n
+幸福IC	1crgu1dno2	2b	5n
+広島IC	0v06c0qr6w	2b	pb
+広島北IC	0v6c50qosd	2b	pa
+広島北IC	0v6xh0qorb	2b	pa
+広島西風新都IC	0v0rf0qjxd	2b	pb
+広島西風新都IC	0v1cn0qk5s	2b	pb
+広川IC	0setx0ml2o	4c	12u
+広川IC	0u0pm0wkar	2b	ax
+広川IC	0u14t0wk3c	2b	ax
+広川南IC	0txvj0wkmp	3b	ax
+広川南IC	0ty0u0wknu	2b	ax
+広幡IC	0vxdz13647	2b	1d5
+広幡IC	0vxo1136j4	2b	1d5
+広見IC	0wjii1412d	2b	1cj
+広見IC	0wju6140zg	2b	1cj
+広野IC	10xwg18yzl	2b	14p
+広野IC	10xx318z8k	3b	14p
+広野IC	10ycp18z93	2b	14p
+庄IC	0zqmx0zuf6	2b	zl
+庄IC	0zr170zucg	2b	zl
+庄内あさひIC	13wb616j1a	2b	ko
+庄内あさひIC	13wvo16j3s	2b	ko
+庄内空港IC	14buq16g04	2b	ki
+庄内空港IC	14cda16fyr	2b	ki
+庄原IC	0vtg80rx6x	2b	pf
+庄原IC	0vtij0rwkk	2b	pf
+府中スマートIC	0xkcg15s3g	2b	uj
+庵谷 IC	0zdzu10xcc	2b	iv
+庶路IC	1dgl91fl0p	2b	8k
+庶路IC	1dgr71fkce	2b	8k
+延岡IC	0qyfk0ox31	2b	ia
+延岡南IC	0qug90p03p	2b	ia
+延岡南IC	0quz90p00b	2b	ia
+建部IC	0otif0mkx3	2b	1gd
+廿日市IC	0uqre0qedb	2b	pi
+廿日市IC	0ur9m0qekz	2b	pi
+弁天IC	12d2t14uzp	2b	t7
+引山IC	0wjtg10ftf	2b	rb
+引田IC	0uhis0uu2t	2b	1do
+引田IC	0uhty0utx6	31	1do
+弥富IC	0wf4d0zunn	2b	rv
+弥富木曽岬IC	0w8s80zwpl	2b	rv
+彦根IC	0wp1l0yw5n	2b	xj
+彦根IC	0wpui0yw4g	2b	xj
+御代IC	0vqtu0yq3k	2b	3
+御代IC	0vqxo0yqha	2b	3
+御坊IC	0tsmk0wjth	2b	ay
+御坊南IC	0trc50wji2	2b	ay
+御崎 IC	1buaa1901i	2b	5e
+御崎 IC	1bupj19014	2b	5e
+御所IC	0v0400xrej	2b	gj
+御所南IC	0uyh10xqjy	2b	gj
+御所南IC	0uz0s0xqkc	2b	gj
+御殿場IC	0ws1014lve	2b	1co
+御殿場IC	0wsfy14mit	2b	1co
+御津金野 IC	0vstb112cc	2b	sm
+御津金野 IC	0vt4b1119f	2b	sm
+御船IC	0raal0n3e8	2b	y9
+御船IC	0rajs0n3k0	3b	yj
+御船IC	0rar70n3pz	2b	yj
+徳地IC	0ufqj0p01v	2b	jf
+徳地IC	0uftp0p0gq	2b	jf
+徳山東IC	0u3op0pet4	2b	jb
+徳山東IC	0u3tj0pefh	2b	jb
+徳山西IC	0u5j30p1tm	2b	jb
+徳山西IC	0u5r40p1em	2b	jb
+徳島IC	0u81x0v8zs	2b	pz
+徳島IC	0u8270v8i0	2b	pz
+徳島沖洲IC	0u4q30v9r2	2b	pz
+徳島沖洲IC	0u5ko0vaa5	2b	pz
+徳島津田IC	0u41m0v9fo	2b	pz
+徳次郎IC	0zotr16imn	2b	vt
+徳田IC	0wzcs0zxxl	2b	lw
+徳田IC	0wzdc0zyc8	2b	lw
+徳田大津IC	10kgo10317	2b	zd
+徳田大津IC	10l06102kb	2b	zd
+徳益IC	0s6dr0mc6k	2b	130
+志和IC	0uzoe0r3dp	2b	pj
+志和IC	0uzuh0r3xn	2b	pj
+志布志IC	0om9e0nr69	2b	1fx
+志布志IC	0on170nre8	2b	1fx
+志布志有明IC	0okru0np2u	2b	1fx
+志布志有明IC	0okxb0npje	2b	1fx
+志度IC	0unvy0ufgt	2b	1dd
+志度IC	0uo5k0uey0	2b	1dd
+志津川IC	1422t19y1n	2b	ha
+志津川IC	1425i19x8m	2b	ha
+志賀IC	0wlfj0y46n	2b	xh
+志賀IC	0wls90y4pp	2b	xh
+志雄PA IC	104xo0zx1r	2b	zh
+志雄PA IC	105bf0zx67	2b	zp
+忠類IC	1ccf61dx8e	2b	5q
+忠類IC	1ccvc1dx8b	2b	5q
+忠類大樹IC	1cb641dw6a	2b	5q
+恵庭IC	1d0hi1a79u	2b	5w
+恵庭IC	1d1041a728	2b	5w
+恵那IC	0x4an11a0i	2b	m0
+恵那IC	0x4ir11aes	2b	m0
+愛別IC	1f7ns1ce28	2b	5x
+愛別IC	1f7t71cdcp	2b	5x
+愛山上川IC	1f5591clxg	2b	3z
+愛野IC	0rhfy0lrxh	2b	191
+成田IC	0xtrc17mct	2b	9p
+我孫子IC	0y14816xgd	2b	9q
+我孫子IC	0y17e16xyi	2b	9q
+戸塚PA IC	0x1y315vm2	2b	10l
+戸河内IC	0v8lo0qas4	3b	p4
+戸河内IC	0v8m80qb2k	2b	p4
+戸田南 IC	0xvac1641g	2b	cg
+戸田東IC	0xxfy164n4	2b	cg
+戸田西 IC	0xwfj162z9	2b	cg
+戸町IC	0r96l0l4rb	2b	190
+戸町IC	0r9g70l4dp	2b	190
+戸越 IC	0xh0f169ez	2b	u8
+所沢 IC	0xvjj15v76	2b	ch
+所沢 IC	0xw0a15utk	2b	ch
+扇大橋 IC	0xs9616d3q	2b	vj
+手代森IC	1651n19e3p	2b	o0
+手稲IC	1dj5219ixt	2b	6e
+手越原 IC	0w1yn13dah	2b	1dc
+打越 IC	0xisa15h7d	2b	u3
+指方IC	0s33n0kyjf	2b	18j
+掛川IC	0vn9g12mdp	2b	1cp
+掛川IC	0vn9y12n2w	2b	1cp
+摂津北IC	0vol30xcqp	2b	f8
+摂津南IC	0vnae0xd9h	2b	f8
+播磨新宮IC	0w03d0uzeo	2b	2g
+播磨新宮IC	0w0fz0uzef	2b	2g
+敦賀IC	0xixp0yhv5	2b	11o
+敦賀IC	0xjhw0yhxe	2b	11o
+敦賀南スマートIC	0xg140ye2j	2b	11o
+敦賀南スマートIC	0xg920ydl2	2b	11o
+数久田IC	0e1s40h347	2b	wr
+数久田IC	0e2360h3ig	2b	wr
+文化の森IC	0u3f70v571	2b	pz
+斐川IC	0wxsd0risn	2b	od
+新井 IC	10hrk1329c	2b	t4
+新井宿 IC	0xyp416bd4	2b	cb
+新保土ヶ谷 IC	0x3xn15xrl	2b	10j
+新保土ヶ谷 IC	0x42q15y5t	2b	10j
+新保土ヶ谷IC	0x4ea15ypy	2b	10j
+新冠IC	1byfb1bsoo	2b	60
+新千歳空港IC	1ctbz1acvz	2b	4r
+新千歳空港IC	1ctp51acrg	2b	4r
+新地IC	129fo18r3l	2b	156
+新地IC	129up18r7g	2b	156
+新城IC	0vzm411lhs	2b	ry
+新城IC	0vzpl11kwg	2b	ry
+新堀 IC	14g5216mf9	2b	ki
+新宮IC	0tcpf0y9kt	2b	az
+新宮IC	0tu810t8e6	2b	ql
+新宮北IC	0tf1f0yav3	2b	az
+新宮南IC	0tcc10y7y6	2b	az
+新富士IC	0wkjm140g8	2b	1cj
+新富士IC	0wktz1403d	2b	1cj
+新富士IC	0wkyl13zbv	2b	1cj
+新富士IC	0wkzx1411f	2b	1cj
+新富町 IC	0xl4t16dj5	2b	u0
+新居浜IC	0tuhk0sk0s	2b	qp
+新居浜IC	0tuoc0sknr	2b	qp
+新山下 IC	0x3li164i9	2b	10i
+新川IC	1dil919oog	2b	6b
+新庄IC	145r517id7	2b	k6
+新庄IC	1461l17i56	2b	k6
+新庄IC	1462j17hku	2b	k6
+新庄真室川IC	14d4217kex	2b	k6
+新庄真室川IC	14dmc17kg4	2b	k6
+新庄鮭川IC	148ka17ha4	2b	k6
+新庄鮭川IC	1492a17hrc	2b	k6
+新御殿場IC	0wucs14jn2	2b	1co
+新御殿場IC	0wuyb14jly	2b	1co
+新戸町IC	0r91h0l5k7	2b	190
+新戸町IC	0r91w0l4zl	2b	190
+新日本石油一之江ic	0xn4z16m5j	2e	uz
+新木場 IC	0xjad16hn1	2b	v0
+新木場 IC	0xjaq16i4h	2b	v0
+新木場 IC	0xjd816im0	2b	v0
+新林IC	0w4wj10jnr	2b	sd
+新桜ヶ丘 IC	0x4bq15xgv	2b	10j
+新横浜 IC	0x9691610v	2b	10p
+新横浜 IC	0x9c8160j8	2b	10p
+新津IC	125mv151t0	2b	tc
+新津IC	125xt151kh	2b	tc
+新清水IC	0wgem13owd	2b	1da
+新清水IC	0wh0613pma	2b	1da
+新温泉浜坂IC	0xgoc0v0rq	2b	2z
+新潟中央IC	12b6s14t15	2b	t7
+新潟亀田IC	12bh414vnp	2b	t7
+新潟亀田IC	12blw14w5r	2b	tb
+新潟東スマートIC	12ct514yu7	4c	ta
+新潟空港IC	12dpr14zxo	2b	ta
+新潟空港IC	12dwu150f4	2b	ta
+新潟西IC	129vr14qc4	2b	td
+新潟西IC	12b0s14r5n	2b	td
+新発田IC	12hpd15cm6	2b	tf
+新磐田スマートIC	0vrwn12aay	2b	1d3
+新磐田スマートIC	0vry9129q2	2b	1d3
+新秦野IC	0wz0j151w0	2b	118
+新空港IC	0xtc017onq	2b	9p
+新見IC	0w51n0stsw	2b	mz
+新見IC	0w5f40stf6	2b	mz
+新通IC	129gj14mxf	2b	td
+新通IC	129r114ng8	2b	td
+新郷 IC	0xwd116co6	2b	cb
+新郷 IC	0xx1d16cnz	2b	cb
+新都心 IC	0y2kz162lx	2b	bi
+新都心 IC	0y2o0163ye	2b	bi
+新都心西 IC	0y2f3161id	2b	bf
+新都心西 IC	0y2pb16262	2b	bf
+新野IC	0to220vb6x	2b	qb
+新門司IC	0tr8j0nil4	3b	12c
+新門司IC	0trc30nifg	2b	12c
+新静岡IC	0w8fg13diq	2b	1db
+新静岡IC	0w8pa13ets	2b	1db
+旗指IC	0vti212xi4	2b	1cl
+旗指IC	0vtkd12xzp	2b	1cl
+日の出IC	0xpy415bv5	2b	tw
+日の出IC	0xqeq15bta	2b	tw
+日並IC	0rilz0l271	2b	18t
+日之影深角IC	0r76o0obuc	2b	ip
+日之影深角IC	0r7d70obhe	2b	ip
+日光IC	0zvp6162q7	2b	vw
+日光IC	0zvqq1627n	2b	vw
+日出IC	0sok20oq4h	2b	dn
+日出IC	0soyp0oqle	2b	dn
+日南北郷IC	0p1m00oe34	2b	id
+日南北郷IC	0p24u0oe1h	2b	id
+日南東郷IC	0owsg0oeqb	2b	id
+日吉IC	1aqdt18kt1	2b	4h
+日吉IC	1aqom18k8h	2b	4h
+日向IC	0qkod0ownb	31	ie
+日向IC	0ql330ow7m	2b	ie
+日坂IC	0vqj112r30	2b	1cp
+日坂IC	0vqwi12rdk	2b	1cp
+日奈久IC	0qms90mn4h	2b	y3
+日奈久IC	0qn6o0mnf0	2b	y3
+日本平久能山スマートIC	0w2b713h96	2b	1dc
+日本平久能山スマートIC	0w2kr13hoa	2b	1dc
+日田IC	0sl8c0nf1w	2b	do
+日田IC	0slgp0nfo9	2b	do
+日立中央IC	0zkxr1888z	2b	17v
+日立中央IC	0zl9q188c9	2b	17v
+日立北IC	0zojo18avn	2b	17v
+日立北IC	0zotm18b2i	3b	17v
+日立北IC	0zp4q18au1	2b	17v
+日立南太田IC	0zdn1183cq	2b	17v
+日立南太田IC	0zdzs183tk	2b	17v
+日置川IC	0t3mt0x4sp	2b	b9
+日置川IC	0t3z50x4bo	2b	b9
+日野IC	0wyro15z9i	2b	10q
+日野IC	0wyyv15z31	3b	10q
+日野IC	0wz1p15yzz	2b	10q
+日野川東IC	0x1sn0snv3	2b	1f6
+日野川東IC	0x23u0soyf	2b	1f6
+日長IC	0w2wq10361	2b	sc
+日高北IC	0x7fs0vond	2b	3l
+日高厚賀IC	1c2nd1bogr	2b	60
+日高厚賀IC	1c3081bnuf	2b	60
+日高富川IC	1ca3d1b8we	2b	64
+日高富川IC	1cagn1b86d	2b	64
+日高神鍋高原IC	0x58m0vn60	2b	3l
+日高神鍋高原IC	0x5kj0vn4t	2b	3l
+日高門別IC	1c7qi1bbwd	2b	64
+早島IC	0vabs0tlqj	2b	mo
+早島IC	0vamp0tlwm	2b	mo
+早島IC	0vaup0tm6g	2b	n0
+早島IC	0vaxt0tlla	2b	mo
+早川IC	0wo2i151ow	2b	105
+早川分岐 IC	0wnw9151kh	2b	105
+早川分岐 IC	0wo6y1522f	2b	105
+早稲田 IC	0xo7h16ajz	2b	ul
+旭IC	0vvkr0qacm	2b	om
+旭IC	0vvnp0q9un	2b	om
+旭川北IC	1f34w1c0pz	2b	65
+旭川北IC	1f3hy1c1ax	2b	65
+旭川鷹栖IC	1f0kw1bu4u	2b	65
+旭川鷹栖IC	1f0yd1buqq	2b	65
+明石SA IC	0vifu0w2ag	2b	30
+春日IC	0wi740we7g	31	2h
+春日井IC	0wq4p10fcg	2b	s0
+春日井IC	0wq8g10ff9	4b	s0
+春日井IC	0wqi410f4i	2b	s0
+昭和IC	0zlv714v3q	2b	16r
+昭和IC	0zm8j14vbn	2b	16r
+昭和男鹿半島IC	16k1n170pb	2b	161
+昭和男鹿半島IC	16kmz170ub	2b	161
+昭和町IC	0rf2f0l5rg	2b	190
+昭府IC	0w5dp13dcs	2b	1db
+是友IC	0t1510std9	2b	1du
+時津IC	0rh7p0l2we	2b	18t
+普代IC	16v931awr8	2b	nw
+普代IC	16vp51awyr	2b	nw
+普代北IC	16yek1avav	2b	nw
+晴海 IC	0xjvy16efy	2b	u0
+智恵文IC	1gdsm1by31	2b	81
+智頭IC	0wrcr0uhwu	2b	1f2
+智頭IC	0wrfr0uhez	2b	1f2
+智頭南IC	0wnoj0umi9	2b	1f2
+更別IC	1cjbn1dop8	2b	44
+更別IC	1cjp61doap	2b	44
+更埴IC	0zh5512vbg	2b	19d
+更埴IC	0zh7e12ux2	2b	19d
+曽和IC	1291k14lh0	2b	td
+曽於弥五郎IC	0oubd0ni2d	2b	1g0
+月ヶ瀬IC	0vzet14kqt	2b	1ce
+月夜野IC	0zqog14s2f	2b	16w
+月夜野IC	0zqto14r7m	2b	16w
+月山IC	13jw416ung	2b	kg
+有明 IC	0xilm16feh	2b	v0
+有明 IC	0xis716ftj	2b	v0
+有明ジャンクション IC	0xhth16e0f	2b	v3
+有明ジャンクション IC	0xial16ecs	2b	v0
+有明ジャンクション IC	0xibs16ez5	2b	v0
+有明北IC	0oqrb0no16	2b	1fx
+有明北IC	0or3b0no2x	2b	1fx
+有明東IC	0oony0nqlv	2b	1fx
+有明東IC	0oox30nq2g	2b	1fx
+有松IC	0wabz10cwy	2b	rj
+有松IC	0waya10d85	2b	rj
+有漢IC	0vyey0tbjb	2b	nf
+有漢IC	0vyu30tbrx	2b	nf
+有田IC	0u54q0wkv6	2b	b2
+有田南IC	0u44l0wl0a	2b	b2
+朝倉IC	0soij0mzyn	2b	12y
+朝倉IC	0soje0mzcd	2b	12y
+朝倉IC	0w4wd104wu	2b	sc
+朝倉IC	0w5b01057l	2b	sc
+朝地IC	0rvfk0ojcy	2b	dv
+朝地IC	0rvl90ojrm	2b	dv
+朝日IC	10az411lxl	2b	iy
+朝日IC	10b8a11mfx	2b	iy
+朝日まほろばIC	135xb15ucd	2b	tg
+朝日三面IC	133js15tkg	2b	tg
+朝来IC	0wmwo0voud	2b	31
+朝来IC	0wn7k0vopm	2b	31
+朝比奈IC	0wv5e15zqo	2b	10x
+朝比奈IC	0wvke15zmj	2b	10x
+朝熊IC	0v1n90zwpz	2b	2
+朝熊IC	0v1v90zwzr	2b	2
+朝熊東IC	0v2350zxg9	2b	2
+朝熊東IC	0v28t0zxyo	2b	2
+朝田IC	0ubtq0ohp9	2b	jf
+朝田IC	0uc0g0oi1b	2b	jf
+朝里IC	1dnnb194i6	2b	5i
+朝里IC	1dnp319420	2b	5i
+木之本IC	0x7tl0yret	2b	xx
+木之本IC	0x8530yrbw	2b	xx
+木古内IC	1ai3417tu1	2b	68
+木場 IC	0xlbr16fuy	2b	v0
+木場スマートIC	0rnc00le2q	2b	18m
+木更津北IC	0wz1m16urd	2b	9s
+木更津北IC	0wzbg16v75	2b	9s
+木更津南IC	0wwfb16pbw	2b	9s
+木更津東IC	0wx3l16yls	2b	9s
+木更津東IC	0wx4a16z0y	2b	9s
+木更津金田 IC	0x2bd16ptj	2b	9s
+木更津金田IC	0x2qm16pcz	3d	9s
+木更津金田IC	0x33h16ost	2b	9s
+木津IC	0vjyi0xvyt	2b	1m
+木津IC	128q61517m	2b	tb
+木鉢IC	0ra2x0l3kp	2b	190
+末吉IC	0ow0k0nocs	2b	1g0
+末吉IC	0owmx0no9c	2b	1g0
+末吉財部IC	0p0yc0nfx7	2b	1g0
+本別IC	1dixr1eiyz	2b	69
+本別IC	1diy91ejhe	2b	69
+本吉PA IC	14ap41a5nq	2b	ht
+本吉PA IC	14b061a620	2b	ht
+本吉津谷IC	14a4k1a4qk	2b	ht
+本宮IC	11h9v17o83	2b	14s
+本宮IC	11hm817ofz	2b	14s
+本巣IC	0x4zb0zqpo	2b	m2
+本巣IC	0x56u0zr2s	2b	m2
+本巣PA IC	0x4il0zpid	2b	m2
+本巣PA IC	0x4pg0zpx6	2b	m2
+本庄児玉IC	0yr6l152wm	2b	cm
+本庄児玉IC	0yrn5152kv	2b	cm
+本村 IC	0x5cw15vgw	2b	10m
+本村 IC	0x5n215v7h	2b	10m
+本渡港IC	0qp2b0lux7	2b	yc
+本田 IC	0vgor0x6dj	2b	et
+本町 IC	0xmd816dz6	2b	u0
+本町 IC	0xmuy16duk	2b	u6
+本町三丁目 IC	0xmlr16dw3	2b	u0
+本耶馬渓IC	0stnn0nyw7	2b	df
+本荘IC	15i08170qg	2b	162
+本荘IC	15ibw1714f	2b	162
+本輪西展望所 (上り) IC	1bz6r18zqv	2b	5e
+本郷 IC	0wiv310gon	2b	rb
+本郷IC	0ux9w0rrfv	2b	ow
+本郷IC	0uxoe0rrrj	2b	ow
+札幌IC	1dgv919xi4	2b	6h
+札幌北IC	1dif519q39	2b	6b
+札幌北IC	1dimn19rxk	2b	6f
+札幌南IC	1dbg21a0bq	2b	6g
+札幌南IC	1dc9x19zuj	2b	6d
+札幌西IC	1dhoe19ksq	3b	6i
+札幌西IC	1dhul19k9t	2b	6e
+村上山辺里IC	1324215sss	2b	tg
+村上瀬波温泉IC	130pj15qe2	2b	tg
+村上瀬波温泉IC	130ws15qs8	2b	tg
+村山IC	13lkt17n6t	2b	k9
+村山IC	13m0217ndi	2b	k9
+村山名取IC	13otf17nvx	2b	k9
+村山本飯田IC	13pmi17ov2	2b	k9
+村田IC	12u6l18dxu	2b	ho
+東そのぎIC	0rxkh0la1p	2b	18u
+東そのぎIC	0rxyt0l9wn	2b	18u
+東予丹原IC	0ttla0s0oy	2b	qw
+東予丹原IC	0tu6a0s0tw	2b	qw
+東京IC	0xhvv161qp	2b	tz
+東出雲IC	0x2590s5n8	2b	oj
+東出雲IC	0x2jd0s4x2	2b	oj
+東北IC	18efa19isv	2b	1bt
+東北IC	18exu19iaf	2b	1bt
+東原IC	0ogtb0nca2	2b	1ge
+東原IC	0ohm00ncah	2b	1ge
+東名三好IC	0wdqk10nfh	2b	qz
+東名三好IC	0weay10n0z	2b	qz
+東名川崎IC	0xehl15xq2	2b	109
+東名川崎IC	0xexe15xzj	2b	109
+東和IC	15jcf19hfa	2b	o3
+東和IC	15jqr19gyg	2b	o3
+東員IC	0w9uy0zjlm	2b	i
+東員IC	0wab10zjgl	2b	i
+東垣生IC	0tm9j0r9c8	2b	qs
+東城IC	0vwo90sgfa	2b	pf
+東城IC	0vwxp0sgul	2b	pf
+東大阪北IC	0vi7p0xf3i	2b	f9
+東大阪南IC	0ve6v0xfdd	2b	dy
+東山IC	0z3bs0zb1p	2b	zi
+東山IC	0z3mu0zbi3	2b	zi
+東扇島 IC	0x79j16b9s	2b	10a
+東扇島 IC	0x87n16der	2b	10a
+東松山IC	0ycbb15jj1	2b	co
+東松山IC	0ycxb15jf4	2b	co
+東栄IC	0w8kn11zdp	2b	s1
+東栄IC	0w8rr11zqk	2b	s1
+東根IC	13g6l17lvq	2b	ka
+東根IC	13go617m2a	2b	ka
+東根北IC	13j2h17mib	2b	ka
+東根北IC	13jmm17miz	2b	ka
+東池袋 IC	0xpja169do	2b	vi
+東浜IC	0xfae0us3t	2b	1ey
+東浜IC	0xfkm0usp2	2b	1ey
+東浦 IC	0v6jr0w4cg	2b	33
+東浦IC	0v6250w3o8	2b	33
+東浦知多IC	0w39w10a12	2b	s2
+東浦知多IC	0w3ru109xc	2b	rm
+東海IC	0w91z107x7	2b	s3
+東海IC	0w98o108m2	2b	s3
+東海IC	0w9fg107cd	2b	s3
+東温スマートIC	0tjq90rkum	2b	qq
+東港IC	12hmw157t8	2b	t8
+東脊振IC	0smd90m9sb	2b	1x
+東脊振IC	0smez0maf2	2b	1x
+東萩間IC	0vljg12wcf	2b	1d2
+東部湯の丸IC	0z2z713bui	2b	1a8
+東部湯の丸IC	0z3m713bh0	2b	1a8
+東金IC	0xdff17jmb	2b	9u
+東金IC	0xdlq17ixv	2b	93
+東銀座 IC	0xlfb16dkp	2b	u0
+東長江IC	0ziyw0zrjt	2b	zu
+東長江IC	0zjkp0zrok	2b	zu
+東雲ジャンクション IC	0xig116f5z	2b	v0
+東雲ジャンクション IC	0xitn16ff5	2b	v0
+東雲ジャンクション IC	0xiv516fzz	2b	v0
+東須恵IC	0txdv0o01h	2b	je
+東領家 IC	0xufb16ce6	2b	vj
+杵築IC	0srpv0oum3	2b	dp
+杵築IC	0ss1i0ov2x	2b	dp
+杷木IC	0snkp0n6ex	2b	12y
+杷木IC	0snm40n5ob	2b	12y
+松ヶ丘IC	0xeon176ja	2b	96
+松ヶ丘IC	0xfjw176pa	2b	96
+松ヶ崎亀田IC	15sg216zst	2b	162
+松ヶ崎亀田IC	15sza16zxt	2b	162
+松井田妙義IC	0yylb148xx	2b	16n
+松井田妙義IC	0yyw4148lx	2b	16n
+松元IC	0ove40mfdt	2b	1gd
+松元IC	0ovso0met5	2b	1gd
+松原IC	0v9910xdal	2b	fa
+松尾八幡平IC	16r52192td	2b	nm
+松尾八幡平IC	16rbx192uh	3b	nm
+松尾八幡平IC	16rl4192vk	2b	nm
+松尾横芝IC	0xkdu17sku	2b	9l
+松尾横芝IC	0xkn317tc0	2b	9y
+松山IC	0otdk0noj6	2b	1fx
+松山IC	0tkbo0rdws	2b	qs
+松山IC	0tkii0reia	2b	qs
+松岡IC	0ygsj0yxpz	2b	11p
+松島北IC	13fry195n2	2b	hq
+松島北IC	13fvo19684	2b	hq
+松島大郷IC	13fhm193kh	2b	hi
+松島大郷IC	13g1h193n8	2b	hi
+松島海岸IC	13ct6192k9	2b	h8
+松島海岸IC	13d7o192v3	2b	h8
+松川IC	0xg5212bz2	2b	1aa
+松川IC	0xgke12c2s	2b	1aa
+松戸IC	0xs3116nsh	2b	9v
+松本IC	0ysc212g5w	2b	1ab
+松本IC	0ysto12g3o	2b	1ab
+松橋IC	0r3o80my4y	2b	ye
+松橋IC	0r46e0mye8	2b	ye
+松江中央IC	0x3e40rze4	2b	oj
+松江中央IC	0x3nh0s0jh	2b	oj
+松江東IC	0x40n0s1dk	2b	oj
+松江東IC	0x4470s1xg	2b	oj
+松江玉造IC	0x2ul0rxsv	2b	oj
+松江玉造IC	0x2wk0rygy	2b	oj
+松江西IC	0x2x60ryi3	2b	oj
+松江西IC	0x37p0rz24	2b	oj
+松河戸IC	0wmq210d8u	2b	s0
+松浦IC	0slwd0ktep	2b	18v
+松浦IC	0slyh0ku8y	2b	18v
+松谷東交差点 IC	0zia5146p9	2b	16s
+松阪IC	0v8np0zamc	2b	j
+板倉IC	0x8ev17eiq	2b	98
+板屋IC	0vt0x0yzij	2b	1
+板橋本町 IC	0xrm2168pa	2b	uv
+板野IC	0uc090v0ft	2b	q2
+板野IC	0uc4y0v133	2b	q2
+林IC	0wm1016388	2b	110
+林IC	0zgmo141ei	2b	175
+林IC	0zgy5141sf	2b	175
+枚方学研IC	0vqfg0xo5q	2b	fb
+枚方東IC	0vrjb0xp2j	2b	fb
+枝下 IC	0wgpd10vtg	2b	sq
+枝川 IC	0xk6k16ggm	2b	v0
+枝川IC	0t1hl0su6t	2b	1du
+枝川IC	0t1zn0sup8	2b	1eo
+柏IC	0y3b116pwt	2b	9w
+柏IC	0y3s816qln	2b	9w
+柏原IC	0v75m0xj3o	2b	fc
+柏崎IC	117dz13ufv	2b	th
+柏崎IC	117r713uvp	2b	th
+柏木IC	0sul40u4mb	2b	1dy
+柚比 IC	0sq0y0mj38	2b	2b
+柚比 IC	0sqdn0mj7s	2b	2b
+柳川東IC	0s8vn0mbt3	2b	130
+柳川西IC	0s9190mafm	2b	130
+柳田IC	108zw0zy6q	2b	zp
+柳田IC	109fd0zycp	2b	zp
+柿崎IC	110b613ey2	2b	sw
+柿崎IC	110kh13f2a	3b	sw
+柿崎IC	110mg13fgo	2b	sw
+栃木IC	0z5go168do	2b	vx
+栃木IC	0z5rp168xx	2b	vx
+栄スマートIC	11qfc14izv	4c	sv
+栗原IC	0uwt10s96t	2b	p6
+栗原IC	0uwv80sadw	2b	p6
+栗東IC	0w6t20yaqx	2b	xn
+栗東IC	0w7000ybdl	2b	xn
+栗東湖南IC	0w6t50yc7p	4c	xn
+栗東湖南IC	0w70v0ybvk	2b	xn
+栗東第二IC	0w7kn0yapm	2b	xn
+栗野IC	0plhw0myv5	2b	1g3
+栗野IC	0plql0mzkp	2b	1g3
+栗面IC	0rhsw0ljjq	2b	18y
+栗面IC	0rhyb0liye	2b	18y
+根室IC	1dz1e1irj2	2b	6p
+根本 IC	0wwzp10mc8	2b	lq
+根本 IC	0wxch10lyv	2b	lq
+桂IC	0x80v17fdh	2b	98
+桃生津山IC	13upq19m1x	2b	hx
+桃生津山IC	13v7q19m6o	2b	hv
+桃生豊里IC	13s0k19l8g	2b	hx
+桃生豊里IC	13sci19lbt	2b	hx
+桑名IC	0wa860zocz	2b	k
+桑名IC	0walx0zofc	2b	k
+桑名東IC	0wcbs0zpws	2b	k
+桑名東IC	0wcjb0zqg6	2b	k
+桑野IC	0tqsh0vcez	2b	qb
+桜井IC	0xkkv13wnt	2b	l7
+桜土浦IC	0yeob176zx	2b	17k
+桜土浦IC	0yf6m177b5	2b	17b
+桜川筑西IC	0z28i171tw	2b	17x
+桜川筑西IC	0z2et171g3	2b	17x
+桜木IC	12cqp14tx0	2b	t7
+桜木IC	12cwa14uca	2b	t7
+桶川加納IC	0yc3d15xf1	2b	cr
+桶川加納IC	0ycc315xv9	2b	cr
+桶川北本IC	0yahw15txr	2b	cr
+桶川北本IC	0yaxr15ufu	2b	cr
+梅北IC	0p1dg0nomg	2b	im
+梅北IC	0p1r00nogc	2b	im
+梅田IC	0zmgy0zt0m	2b	zu
+梅田IC	0zms00zsws	2b	zu
+森IC	1bbop183k4	2b	6q
+森IC	1bc7t1835h	2b	6q
+森山東IC	0rhnm0lr15	2b	191
+森山東IC	0rhxy0lqkt	2b	18y
+森山西IC	0ribh0loqt	2b	18y
+森掛川IC	0vrt112fzv	2b	1cs
+森掛川IC	0vs1g12gv3	2b	1cp
+植木IC	0rpqf0mxj9	2b	yq
+植木IC	0rq340mwzi	2b	yq
+植田IC	0wfhz10fpx	2b	rc
+植田IC	0wgbq10fpt	2b	rc
+椎田IC	0t83m0npba	2b	13i
+椎田南IC	0t7v30npyr	2b	13i
+楠IC	0wn4o109mb	2b	r8
+楠部IC	0v17o0zvt1	2b	2
+楠部IC	0v1a40zwb1	2b	2
+横壁交差点 IC	0zge713zr9	2b	175
+横川IC	0phui0mxt1	2b	1gc
+横川IC	0pi2y0my28	2b	1gc
+横市IC	0p5st0nni7	2b	im
+横市IC	0p65b0nnvw	2b	im
+横手IC	15blo181nj	2b	15z
+横手IC	15bml1815x	2b	15z
+横手IC	15bwz181hb	2b	15z
+横手北スマートIC	15eyd17yvk	2b	15z
+横手北スマートIC	15fcb17ynu	2b	15z
+横浜IC	196qh19kas	2b	1bw
+横浜公園 IC	0x3l916383	2b	10i
+横浜吹越IC	1914m19jlh	2b	1bw
+横浜吹越IC	191lc19jpu	2b	1bw
+横浜新道戸塚始点 IC	0x17d15v3u	2b	10l
+横浜新道戸塚終点 IC	0x18v15v78	2b	10l
+横浜港北 IC	0x9ax15zmn	2b	10w
+横浜町田IC	0x8bd15rh9	2b	v6
+横浜町田IC	0x8le15r91	3d	v6
+横浜町田IC	0x8nk15qu3	2b	v6
+横浜町田IC	0x8uc15rll	2b	v6
+横田IC	10q1t102ie	2b	zd
+横田IC	10qg21035y	2b	zd
+横芝光IC	0xl8u17xrg	31	9y
+横須賀 IC	0wqn01630t	2b	110
+横須賀IC	0w6ke1065z	2b	s3
+横須賀IC	0w6wk106gb	2b	s3
+横須賀IC	0wr00162s4	2b	110
+横須賀PA IC	0woqt163n7	2b	110
+橋本IC	0up0p0xfos	2b	b4
+橋本東IC	0uq2u0xjh4	2b	b4
+橋本東IC	0uq4g0xk3e	2b	b4
+橘IC	0wrkn15846	2b	105
+橿原北IC	0v5l80xtfd	2b	gq
+橿原高田IC	0v26r0xs64	2b	gq
+橿原高田IC	0v2kv0xs57	4c	gq
+櫃石島IC	0uwmu0tl45	2b	1dk
+歌津IC	143fc1a334	2b	ha
+歌津IC	143rk1a3mx	2b	ha
+歌津北IC	145y11a4ru	2b	ht
+歌津北IC	146fp1a4oy	2b	ht
+正力IC	0vd240r8e4	2b	p5
+正応寺 IC	0sqs20mizl	2b	2b
+武生IC	0y2ok0yq9f	2b	11u
+武生IC	0y3230yq68	2b	11u
+武石IC	0xl0h170ha	2b	9a
+武石IC	0xl4z16ztz	2b	9a
+武豊IC	0vsz2107m7	2b	s5
+武豊北 IC	0vukd1080f	2b	s5
+武豊北 IC	0vuwy1083m	2b	s5
+武雄北方IC	0sbr10ljif	2b	26
+武雄北方IC	0sca10ljge	2b	26
+武雄南IC	0s6h50lejr	2b	26
+殿町 IC	0xaoy16cxy	2b	ue
+母恋 IC	1btzt18z4v	2b	5e
+比布北IC	1f9g61c88n	2b	6v
+比布北IC	1f9tx1c7o4	2b	6v
+気仙沼中央IC	14g0s1a8na	2b	ht
+気仙沼中央IC	14gai1a974	2b	ht
+気仙沼港IC	14gso1a9jb	2b	ht
+気仙沼鹿折IC	14jiu1a9zs	2b	ht
+水上IC	0zvwm14oaz	2b	16b
+水上IC	0zwed14o0a	2b	16b
+水俣IC	0q61k0mcc3	2b	yl
+水俣IC	0q6h40mcir	2b	yl
+水土野IC	0wv6914hw1	2b	1co
+水土野IC	0wvm514hhc	2b	1co
+水島IC	0v4xd0tl3p	2b	mo
+水島IC	0v5au0tl2b	2b	mo
+水戸IC	0z3u717oz6	2b	17y
+水戸IC	0z46d17p19	2b	17y
+水戸北スマートIC	0z6k317rs1	2b	17y
+水戸北スマートIC	0z6yo17sbg	2b	17y
+水戸南IC	0yzvu17wo4	2b	17y
+水戸南IC	0z02217x0o	2b	17y
+水戸大洗IC	0z0lq180zz	2b	17y
+水戸大洗IC	0z0vp181a9	2b	17y
+水沢IC	152y2199f8	2b	nq
+水沢IC	153i4199i7	2b	nq
+氷上IC	0whp60w995	2b	2h
+氷上IC	0wi4m0w8us	2b	2h
+氷見IC	104gt10c4c	2b	iz
+氷見IC	104ti10cc4	2b	iz
+氷見北IC	1063a10db3	2b	iz
+氷見北IC	106f010dph	2b	iz
+氷見南IC	100n110c22	2b	iz
+氷見南IC	1012d10bvy	2b	iz
+永平寺IC	0yh9b0yzne	2b	11p
+永平寺IC	0yhay0z0bq	2b	11p
+永平寺参道IC	0ygsg0yytl	2b	11p
+永田 IC	0x3a5160ja	2b	10j
+永野IC	0pj1f0mp2g	2b	1gc
+永野IC	0pjeb0moot	2b	1g7
+汐入 IC	0x7v9167bg	2b	10z
+汐留 IC	0xkcf16cp4	2b	v3
+江上IC	0s1c80kya4	2b	18j
+江上IC	0s1vs0kyhx	2b	18j
+江別東IC	1dimz1aad9	2b	6w
+江別東IC	1diyu1ab1e	2b	6w
+江別西IC	1dht61a33j	2b	6w
+江別西IC	1dhz81a28w	2b	6w
+江刺田瀬IC	15cen19ltb	2b	nq
+江刺田瀬IC	15clt19l5d	2b	nq
+江北ジャンクション IC	0xs9k16d2d	2b	vj
+江府IC	0wsg60sw8z	2b	1f3
+江戸橋 IC	0xm8w16e0d	2b	u0
+江戸橋ジャンクション IC	0xlyl16eaj	2b	u0
+江戸橋ジャンクション IC	0xm6y16dxg	2b	u0
+江津IC	0w5ig0q69b	2b	ok
+江津西IC	0w3260q3b6	2b	ok
+江津西IC	0w37g0q42z	2b	ok
+江迎鹿町IC	0shmo0knbi	2b	18j
+江間IC	0w99u14k3m	2b	1cd
+江間IC	0w9uk14k4u	2b	1cd
+池上熊本駅IC	0rfmu0mv6q	2b	yt
+池尻 IC	0xjgu166lv	2b	tz
+池田IC	1dab51e81y	2b	6y
+池田IC	1dad31e8rr	2b	6y
+池田木部第一 IC	0vss20x296	2b	fd
+池田木部第二 IC	0vt0o0x28b	2b	fd
+沓掛IC	0w3la0xkdp	2b	1a
+沖縄北IC	0dnru0gr6y	2b	x3
+沖縄南IC	0dku40gour	2b	x3
+沖縄南IC	0dkzn0gpe1	2b	x3
+河内IC	0uxcn0rlbg	2b	pj
+河内IC	0uxcy0rkxe	2b	pj
+河北IC	13n3j19mlx	2b	hx
+河北IC	13nks19mhc	2b	hx
+河原IC	0wzkj0ufxp	2b	1f8
+河原IC	0x04p0ug1y	2b	1f8
+河口湖IC	0x72n148q0	3d	kw
+河口湖IC	0x76z148vy	2b	kw
+河津七滝IC	0vo7l14lx2	2b	1ct
+河津逆川IC	0vmjd14lt2	2b	1ct
+治田IC	0vimk0yg9h	2b	3
+治田IC	0vix50ygj0	2b	3
+沼津IC	0wgp114fbq	2b	1cu
+沼津IC	0wgz914fzf	2b	1cu
+沼津大平IC	0wayh14i2t	2b	1cu
+沼津岡宮IC	0wg9h14fj0	2b	1cu
+沼田IC	0zp4014vkh	2b	16w
+沼田IC	0zpi114vbi	2b	16w
+沼田IC	1f0ds1axle	2b	6z
+沼田IC	1f0h21ayju	2b	6z
+泉IC	13bki18qdb	2b	h5
+泉IC	13buu18qzn	2b	h5
+泉佐野IC	0uusn0wtsg	2b	fg
+泉南IC	0ur090wr2n	2b	fh
+泉南IC	0ur3l0wqdt	3b	fh
+泉大津大型専用PA IC	0v32u0wzeh	2b	fi
+泊東郷IC	0x8hu0tv51	2b	1f4
+泊東郷IC	0x8ji0tupy	2b	1f4
+法花IC	0u3fn0v5dy	2b	pz
+法隆寺IC	0v9p60xq9v	2b	gr
+法隆寺IC	0v9ww0xqqi	2b	gr
+波佐見有田IC	0s72h0l71h	2b	18w
+波佐見有田IC	0s7670l7ky	2b	18w
+波志江スマートIC	0z1tk154n1	2b	16f
+波野IC	0rrw50nzvq	2b	za
+洋野宿戸IC	17n4r1alsr	2b	nx
+洋野有家IC	17jza1an64	2b	ni
+洋野種市IC	17qum1aihf	2b	nx
+津IC	0vkzn0zb0f	2b	l
+津IC	0vl8y0zb8n	2b	l
+津久見IC	0s18k0pe0l	2b	dq
+津久見IC	0s1n70pdpm	2b	dq
+津名一宮IC	0uy8e0vvjy	2b	33
+津名一宮IC	0uyre0vvu0	2b	33
+津奈木IC	0q8j90mfh4	2b	yn
+津奈木IC	0q8p50mg3j	2b	yn
+津山IC	0wa3k0u4dj	2b	n1
+津山IC	0wafc0u406	2b	n1
+津島岩松IC	0s3om0qtou	2b	qn
+津島高田IC	0s5ve0qtwq	2b	qn
+津島高田IC	0s6bm0qu7c	2b	qn
+津川IC	11vk315p4e	2b	tt
+津川IC	11vra15on3	2b	tt
+津田IC	0x4q50s26z	2b	oj
+津田寒川IC	0umwq0uhsd	2b	1dd
+津田東IC	0ulil0ulu5	2b	1dd
+津田東IC	0ulke0uld9	2b	1dd
+津谷IC	145qn17970	2b	k5
+津谷IC	145s5178gc	2b	k5
+津軽石PA IC	15yyz1b0cw	2b	nr
+津軽石PA IC	15za41b0nz	2b	nr
+洲本IC	0uqiz0vsxi	2b	32
+洲本IC	0uqsy0vtbj	2b	32
+流山IC	0y11h16n8g	2b	9z
+流山IC	0y1b116nrd	2b	9z
+流通センターIC	0uapj0og3z	2b	jf
+流通センターIC	0uayz0ogi7	2b	jf
+浄法寺IC	179s419dpr	2b	nk
+浄法寺IC	17a9s19e0n	2b	nk
+浅口金光IC	0v4s70t6uv	2b	n2
+浜川崎 IC	0x8xy169af	2b	10a
+浜川崎 IC	0x92e169n9	2b	10a
+浜村鹿野温泉IC	0x7v20u40i	2b	1f8
+浜村鹿野温泉IC	0x7wl0u4jv	2b	1f8
+浜松IC	0vlqt124lk	4b	1cv
+浜松IC	0vly21247n	2b	1cv
+浜松IC	0vlyn124wy	2b	1cv
+浜松いなさIC	0vvj311t5a	2b	1cx
+浜松いなさIC	0vvjv11u0x	2b	1cx
+浜松いなさIC	0vvv411tp4	2b	1cx
+浜松いなさ北IC	0vwvl11vfl	2b	1cx
+浜松浜北IC	0vsgz126iq	3b	1cx
+浜松浜北IC	0vsjn1274g	2b	1cx
+浜松浜北IC	0vss7125z2	2b	1cx
+浜松西IC	0vn9f11vst	2b	1cv
+浜松西IC	0vnb111wga	2b	1cv
+浜玉IC	0st4d0ljd5	2b	1y
+浜玉IC	0stm90ljl8	2b	1y
+浜田IC	0vyan0pxzp	2b	om
+浜田IC	0vyho0pybq	2b	om
+浜田東IC	0vzlq0q0wq	2b	om
+浜田東IC	0w02j0q1dv	2b	om
+浜田港IC	0vvqh0pv2r	2b	om
+浜田港IC	0vw8p0pv08	2b	om
+浦和IC	0y16816ahr	2b	cb
+浦和IC	0y2lg169f4	2b	bm
+浦和北 IC	0y0kj161wh	2b	bf
+浦和南 IC	0xxj31630m	2b	cg
+浦安 IC	0xin016mi1	2b	a0
+浦安 IC	0xjx616o56	2b	a0
+浦富IC	0xe5x0upp3	2b	1ey
+浦富IC	0xedk0uq58	2b	1ey
+浦島大島IC	14hy91aa6t	2b	ht
+浦川IC	0wa531224q	2b	1cw
+浦川原IC	10rkm13fit	2b	sw
+浦幌IC	1djzp1epu5	2b	69
+浦添北IC	0dfyk0gipg	1a	x4
+浦添北IC	0dg1t0givu	2b	x4
+浦賀IC	0woru168i1	2b	110
+浦賀IC	0wp1d168sn	3b	110
+浦辺IC	0u4uz0ofb1	2b	jf
+浦辺IC	0u5fw0of86	2b	jf
+浪岡IC	18g34185us	2b	1c5
+浪岡IC	18gg5185py	2b	1c5
+浪板PA IC	15jyq1b0lh	2b	no
+浪板PA IC	15kai1b10a	2b	no
+浪江IC	11i3j18w0c	2b	150
+浪江IC	11ifq18vxg	2b	150
+浪瀬IC	0sjjy0lk8h	2b	1y
+浪瀬IC	0sjm10ljmg	2b	1y
+浮島 IC	0x94416et8	2b	10a
+浮島 IC	0x9f116f4f	2b	ue
+浮島IC	1f6wy1d7tw	2b	3z
+浮島IC	1f77p1d8m4	2b	3z
+海南IC	0ub8b0wlmv	2b	b5
+海南IC	0ubhl0wme7	2b	b5
+海南東IC	0uckq0wnci	2b	b5
+海山IC	0u9840yri9	2b	o
+海山IC	0u9hf0yrx6	2b	o
+海田東IC	0ut3u0qwhd	2b	pl
+海田西IC	0ush60qv4q	2b	pl
+海田西IC	0uslj0qvky	2b	pl
+海老名IC	0x31115j4g	2b	111
+海老名IC	0x3i615j1y	2b	111
+淀江IC	0x4nz0sss6	2b	1f6
+淀江IC	0x56t0st5n	2b	1ex
+淡路北スマートIC	0v9360w6an	2b	33
+淡路島中央スマートIC	0usu50vujx	2b	32
+淡路島中央スマートIC	0ut8q0vuow	2b	32
+淡路島南IC	0uk600vgqg	31	2o
+深川IC	1erq21bbcz	2b	78
+深川IC	1es2p1bbtj	2b	78
+深川西IC	1esr11b60d	2b	78
+深川西IC	1etbq1b5ok	2b	78
+清新町 IC	0xl1t16jlv	2b	uz
+清武IC	0pfi20ocdv	2b	i7
+清武IC	0pfzf0ocjr	2b	i7
+清武南IC	0pd8q0ocay	2b	i7
+清水IC	0w8gd13lo1	3b	1da
+清水IC	0w8hk13l6a	2b	1da
+清水IC	0w8qg13ltr	2b	1da
+清水IC	0wyxc10ecn	2b	sa
+清水いはらIC	0wajb13lwt	2b	1da
+清水いはらIC	0wavn13lhw	2b	1da
+清洲東IC	0wmew103m2	2b	s8
+清洲東IC	0wmjx1054y	2b	rk
+清洲橋 IC	0xm5q16f02	2b	u0
+清洲西IC	0wlwn102ax	2b	s8
+清滝IC	0zvmx15xoy	2b	vw
+清見寺IC	0w8xc13o32	2b	1da
+清見寺IC	0w8xz13oqr	2b	1da
+渋川伊香保IC	0zb1a14r38	2b	16x
+渋川伊香保IC	0zbhs14rh7	2b	16x
+渋川寺野IC	0w0qx11v7s	2b	1cx
+渋川西IC	0zd2r14pdq	2b	16x
+渋谷 IC	0xk1d167tu	2b	v2
+渚IC	0u2tq0od6t	2b	jf
+渚IC	0u3810odkc	2b	jf
+温品PA IC	0uwx40qu50	2b	pd
+温根沼IC	1dvuj1inmv	2b	6p
+温泉津IC	0wbju0qg6a	2b	of
+温泉津IC	0wbxd0qgp5	2b	of
+港北 IC	0x9d015zt0	2b	10p
+港北 IC	0x9sc15zw7	2b	10w
+港北PA IC	0xazs15vfp	2b	10y
+港南台 IC	0wxn41604j	2b	10s
+港南台IC	0wy9x15zkh	2b	10q
+湊町 IC	0vfqf0x7t5	2b	eo
+湯原IC	0wiaa0tgj0	2b	n5
+湯布院IC	0setl0oa0d	2b	ds
+湯布院IC	0sf5f0oabl	2b	ds
+湯殿山IC	13t2e16ona	2b	ko
+湯殿山IC	13t4616osv	3b	ko
+湯沢IC	10aft14czo	2b	tj
+湯沢IC	153f617wee	2b	160
+湯沢IC	153qp17wg6	2b	160
+湯浅IC	0u2mw0wkwp	2b	b2
+湯田IC	15dyz18gkk	2b	o5
+湯田IC	15ed018h2u	2b	o5
+湯郷温泉IC	0w4du0u9cp	2b	n9
+湯里IC	0wcq70qioc	2b	of
+湯里IC	0wdbb0qj49	2b	of
+湾岸千葉IC	0xjhr16zqf	2b	99
+湾岸市川 IC	0xmtx16rxx	2b	9n
+湾岸弥富IC	0w9a30zz9h	2b	rv
+湾岸桑名IC	0w77s0zsr3	2b	b
+湾岸桑名IC	0w7g10zte3	2b	k
+湾岸環八 IC	0xavg16fdp	2b	ue
+湾岸習志野IC	0xkpx16wlw	2b	a5
+溝口IC	0wx730stz1	2b	1er
+溝辺鹿児島空港IC	0p9b60myzl	2b	1gc
+溝辺鹿児島空港IC	0p9xp0mywy	2b	1gc
+滑川IC	0zvk8118tx	2b	j0
+滑川IC	0zvza11954	2b	j0
+滝川IC	1ei851b20i	2b	7d
+滝川IC	1eiml1b21m	2b	7d
+滝根IC	11260188fb	2b	14l
+滝沢IC	16fat1990y	2b	ny
+滝沢IC	16fwv1990a	2b	ny
+滝沢中央スマートIC	16bd0197kz	2b	ny
+滝沢中央スマートIC	16bqs197nx	2b	ny
+滝観洞IC	158en1ag9l	2b	o7
+滝野社IC	0w00u0w2by	2b	2m
+滝野社IC	0w0460w2wy	2b	2m
+潮来IC	0y5pg184jn	2b	180
+潮来行方IC	0yak517z0m	2b	18a
+潮来行方IC	0yax417ywk	2b	18a
+濁川IC	12fxs151vl	2b	t8
+濁川IC	12fy1152fs	2b	t8
+瀬名IC	0w62313hc0	2b	1db
+瀬戸IC	0qorl0lvlx	2b	yc
+瀬戸IC	0vn430u5a1	2b	mx
+瀬戸IC	0vn9f0u4hr	2b	nc
+瀬戸内IC	0veq30u71g	2b	n3
+瀬田東JCT/IC	0w2nw0y4is	2b	xh
+瀬田西IC	0w30l0y3n0	2b	xh
+瀬野東IC	0uwi10r215	2b	pc
+瀬野西IC	0uwcq0r07r	2b	pc
+灘浦IC	109cp10fz3	2b	iz
+灘浦IC	109rz10g9x	2b	iz
+焼津IC	0vw2e137sn	2b	1d0
+焼津IC	0vwgl138am	2b	1d0
+熊坂IC	0w4jw14ky3	2b	1ce
+熊山IC	0vphk0u4yg	2b	nc
+熊山IC	0vq050u55f	2b	nc
+熊本IC	0ri490n3v3	2b	ys
+熊本IC	0rijg0n3lo	2b	ys
+熊毛IC	0u2uh0pnj4	2b	jb
+熊毛IC	0u31k0po15	2b	jb
+熊野大泊IC	0tsrl0yjob	2b	m
+熊野新鹿IC	0tupf0yl7t	2b	m
+熊野新鹿IC	0tv5s0ylc5	2b	m
+熱海峠IC	0weuc14t1o	2b	1d1
+熱海峠IC	0wf9r14sx0	4c	1d1
+片倉 IC	0xhk715grw	2b	u3
+片倉IC	0txok0o7ww	2b	je
+片山津IC	0z32y0z208	2b	zg
+片山津IC	0z3fa0z2fu	2b	zg
+片田IC	11a7914diw	2b	tr
+片貝IC	0xa6b17txr	2b	90
+牛久阿見IC	0y9wo179dg	2b	181
+牛久阿見IC	0ya0z178u5	2b	181
+牛田IC	0w5k910kc0	2b	sd
+牛田IC	0w5xg10kmz	2b	sd
+牧ヶ谷IC	0w35o13bej	2b	1db
+牧ヶ谷IC	0w3fc13bmi	2b	1db
+牧瀬IC	0sj2p0llbp	2b	1y
+牧瀬IC	0sj620lkus	2b	1y
+犬丸IC	0t2ve0o3xv	2b	df
+犬丸IC	0t3e70o3yr	2b	df
+犬山IC	0wzly10ch0	2b	sa
+犬飼IC	0s0i40ox5a	2b	dv
+犬飼IC	0s0u30oxgb	2b	dv
+狩場 IC	0x3tu15yfw	2b	10j
+狩鹿野IC	0zsue0ztmi	2b	zc
+狩鹿野IC	0ztj80zsxr	2b	zc
+狭山日高IC	0y03f15j7r	2b	cx
+猪苗代磐梯高原IC	11ld71746j	2b	152
+玄岳IC	0wbzr14spy	2b	1d1
+玉井IC	0yny615ibp	2b	cw
+玉城IC	0v07q0zm2u	2b	n
+玉城IC	0v09h0zmot	2b	n
+玉城IC	0v0ce0zmdj	3b	n
+玉島IC	0v9ao0tbz7	2b	mo
+玉島IC	0v9i50tcd9	2b	mo
+玉島西IC	0v6550t90z	2b	mo
+玉川 IC	0xg3n163c8	2b	tz
+玉津IC	0vh0q0w41q	2b	3c
+玉津IC	0vh7e0w3o7	2b	3c
+玉穂中央 IC	0xg6v13qtq	2b	kq
+王子北 IC	0xrug16bmb	2b	u5
+王子南 IC	0xrgu16b66	2b	u5
+玖珂IC	0u6l50pw3c	2b	jh
+玖珂IC	0u6p70pwgv	2b	jh
+玖珠IC	0sh9a0nxw1	2b	dr
+玖珠IC	0shik0nx53	2b	dr
+琴丘森岳IC	16xia171zo	2b	15m
+琴丘森岳IC	16xw61722m	2b	15m
+琴浦東IC	0x6tl0tck5	2b	1f5
+琴浦東IC	0x6w20td3z	2b	1f5
+琴浦船上山IC	0x8m70t79e	2b	1f5
+琴浦船上山IC	0x8oy0t84y	2b	1f5
+瑞浪IC	0wxze10yai	2b	m6
+瑞浪IC	0wy4a10xtb	2b	m6
+瑞穂IC	0vrv90qkve	2b	os
+瑞穂IC	0vscf0qkrk	2b	os
+瑞穂宝木IC	0x8300u60r	2b	1f8
+甘木IC	0sq2n0mtvh	2b	12y
+甚目寺北IC	0wkqy101o1	2b	qy
+甚目寺南IC	0wk1k101kj	2b	qy
+生口島北IC	0unin0s6g1	2b	p6
+生口島南IC	0ukg40s259	2b	p6
+生駒 IC	0vige0xn4j	2b	gt
+生駒IC	0w6lz10l4m	2b	sq
+用瀬IC	0wwpi0uf9l	2b	1f8
+用瀬IC	0wwz60ufiu	2b	1f8
+用賀 IC	0xhqc162pv	2b	tz
+田の沢IC	165nl19ghi	2b	o0
+田の沢IC	165uo19gy2	2b	o0
+田上IC	0otz20mjvt	2b	1gd
+田上IC	0otzg0mjh3	2b	1gd
+田上IC	0r9ia0l7ml	2b	190
+田上IC	0r9p10l814	2b	190
+田口IC	0sz7z0o135	2b	df
+田口IC	0sz9w0o1h6	2b	df
+田村スマートIC	1186q185x1	2b	154
+田村スマートIC	118g4185od	2b	154
+田浦IC	0qi1j0mjkq	3b	y3
+田浦IC	0qi3k0mj7m	2b	y3
+田浦IC	0qieo0mjpq	2b	y3
+田老北IC	16ej61b2tv	2b	nr
+田老南IC	16aai1b2ep	2b	nr
+田老真崎海岸IC	16c9c1b2zu	2b	nr
+田辺北IC	0vslr0xrej	2b	z
+田辺北IC	0vswj0xrkz	3b	z
+田辺北IC	0vt4m0xrtl	2b	z
+田辺西IC	0vqdz0xrrx	2b	z
+田辺西IC	0vqsa0xrj1	2b	z
+田野IC	0pc2j0o7v5	2b	i7
+田野IC	0pc9u0o8db	2b	i7
+田野PA IC	0z63617q42	2b	17y
+田野畑中央IC	16p6n1axgq	2b	nz
+田野畑中央IC	16pmz1awvj	2b	nz
+田野畑北IC	16qmj1at7j	2b	nz
+田野畑南IC	16m9i1az5e	2b	nz
+田野畑南IC	16mrb1az2t	2b	nz
+田野畑思惟IC	16obf1axys	2b	nz
+田野畑思惟IC	16om21axsx	2b	nz
+由岐IC	0tivh0v95r	2b	q7
+由岐IC	0tj970v9j8	2b	q7
+由良IC	0u24a0oal7	2b	jf
+由良IC	0u2gm0oarz	2b	jf
+甲南IC	0vygp0ymua	3b	xq
+甲奴IC	0vhdm0ryls	2b	ox
+甲府南IC	0xfjj13u4q	2b	l7
+甲府南IC	0xfo613uhe	2b	l7
+甲府昭和IC	0xiyx13qcn	2b	l8
+甲賀土山IC	0vze00yv8n	2b	xq
+甲賀土山IC	0vzo90yudi	2b	xq
+留萌IC	1fb4p1ag1a	2b	7h
+留萌大和田IC	1f8v71ahog	2b	7h
+留萌幌糠IC	1f41y1amvo	2b	7h
+留萌幌糠IC	1f4hi1amq9	2b	7h
+登別室蘭IC	1c07x196is	2b	7i
+登別室蘭IC	1c0n6196ns	2b	7i
+登別東IC	1c4zg19e2u	3b	7i
+登別東IC	1c50g19diq	2b	7i
+登別東IC	1c5ax19e3x	2b	7i
+登立IC	0r0ov0mdkc	2b	y0
+登米IC	140t819kux	2b	hv
+登米IC	141ca19ky5	2b	hv
+登米東和IC	143bn19njv	2b	hv
+白子IC	0x3jz17q7c	2b	a2
+白子IC	0x3ve17q79	2b	a2
+白尾IC	0ztr10zr68	2b	zc
+白尾IC	0zue20zrgm	2b	zc
+白尾東IC	0ztup0zsa9	2b	zc
+白尾西IC	0ztxt0zrqf	2b	zc
+白山IC	0zh7o0zj7z	2b	zn
+白山IC	0zhl10zjbk	4c	zu
+白岡菖蒲IC	0ye39161pt	2b	bv
+白岡菖蒲IC	0ye9j162ck	2b	bv
+白川PA IC	0vj9t0wdon	2b	3e
+白川郷IC	0yumm107zi	2b	m8
+白川郷IC	0yv5a107v3	2b	m8
+白根IC	0xiq213lav	2b	kt
+白根IC	0xj2m13ldm	2b	kt
+白樫IC	0vjxa0yh05	2b	3
+白樫IC	0vk650yhbx	2b	3
+白河IC	10oqa177gi	2b	15e
+白河IC	10ot017863	2b	15e
+白河中央スマートIC	10qxz17civ	2b	155
+白河中央スマートIC	10r5d17bz7	2b	155
+白滝IC	1f6xi1dpfd	2b	8j
+白滝IC	1f78e1dq8v	2b	8j
+白石IC	12np4187rs	2b	hw
+白石IC	12o2a1886v	2b	hw
+白糠IC	1dgtb1fcfx	2b	7j
+白糠IC	1dgto1fd5m	2b	7j
+白老IC	1cd2d19plr	2b	7k
+白老IC	1cd8f19q08	2b	7k
+白里IC	0x6qu17rnt	2b	9i
+白須賀 IC	0vgih11is5	2b	1cz
+白須賀 IC	0vgke11jeb	2b	1cz
+白鳥IC	0y0ko105xl	2b	mg
+白鳥IC	0y0sj1067r	2b	mg
+白鳥大内IC	0ui5z0uqce	2b	1do
+白鳥大内IC	0uie70upqy	2b	1do
+白鳥西IC	0y10d103gb	2b	mg
+白鳥西IC	0y17x1042g	2b	mg
+皆野長瀞 IC	0yg9e14yto	2b	cz
+益城熊本空港IC	0repv0n4mg	2b	yz
+益城熊本空港IC	0rf7f0n4jo	2b	yz
+盛岡IC	168nn197tj	2b	o0
+盛岡IC	16967197of	2b	o0
+盛岡南IC	1642b199y3	2b	o0
+盛岡南IC	164mx199pl	2b	o0
+目黒 IC	0ximn169d1	2b	u8
+直津IC	10jm710a5e	2b	zd
+直津IC	10jy0109t1	2b	zd
+相原 IC	0xglb15gbh	2b	v6
+相原IC	0u4410oepq	2b	jf
+相原IC	0u4bv0of7t	2b	jf
+相模原IC	0xe0m15cx0	2b	116
+相模原IC	0xe5b15cjx	4c	116
+相模原IC	0xel315cgq	2b	116
+相模原愛川IC	0x9kn15hlv	2b	100
+相模原愛川IC	0x9wk15h59	2b	100
+相模湖IC	0xh58152si	2b	116
+相模湖IC	0xhgo15369	2b	116
+相模湖東IC	0xhfb15596	2b	116
+相浦中里IC	0sakj0kqgv	2b	18j
+相生IC	0vx660pxpz	2b	om
+相生IC	0vxe40py39	2b	om
+相知長部田IC	0sl7j0lhx9	2b	1y
+相良牧之原IC	0vmvu12vby	2b	1d2
+相良牧之原IC	0vn4512vxm	2b	1d2
+相馬IC	123ul18seb	2b	156
+相馬IC	123w418ssl	2b	156
+相馬IC	124ba18s2e	2b	156
+県立看護大IC	0zytb0zu5q	2b	zc
+県立看護大IC	0zz6a0zuf9	2b	zc
+真岡IC	0z8rc16sut	2b	vz
+真岡IC	0z8xj16t9f	2b	vz
+真岡IC	0z99f16sni	2b	vz
+真野IC	0wfej0y2zo	2b	xh
+真野IC	0wg2w0y33l	2b	xh
+矢吹IC	10ukf17iap	3b	157
+矢吹IC	10um717hze	2b	157
+矢吹IC	10v1q17ie6	2b	157
+矢吹中央IC	10uiv17l3k	2b	157
+矢吹中央IC	10un817lgm	2b	157
+矢巾スマートIC	161pd19adl	2b	o1
+矢本IC	13hu619f85	2b	hp
+矢本IC	13i2i19fs0	2b	hp
+矢本PA IC	13hpj19eph	2b	hp
+矢本PA IC	13hri19e6d	2b	hp
+矢板IC	0zx4e16q3v	2b	w0
+矢板IC	0zxm016q4d	2b	w0
+矢田IC	0x3lq0s37z	2b	oj
+矢田IC	0x3s20s2k1	2b	oj
+知十IC	0qsqp0maiq	2b	y0
+知覧IC	0ofxh0mio5	2b	1gd
+知覧金山水車IC	0odf20mbwm	2b	1fj
+石山IC	0w1kd0y2sz	2b	xh
+石岡小美玉スマートIC	0yrd517gmd	2b	182
+石岡小美玉スマートIC	0yrr317h53	2b	17r
+石川IC	0dsiu0gs47	31	wb
+石川IC	0dspm0gru2	2b	wb
+石川IC	0dsud0gse7	2b	wb
+石川町 IC	0x3b9163t9	2b	10i
+石巻女川IC	13k9319lqg	2b	hx
+石巻女川IC	13ko919m62	2b	hx
+石巻河南IC	13j4o19krf	2b	hx
+石巻河南IC	13jca19l2i	2b	hx
+石巻港IC	13ivh19inu	2b	hp
+石巻港IC	13ixe19jag	2b	hp
+石橋IC	0wn1815115	2b	105
+石神 IC	0x80510l7y	2b	ly
+石見三隅IC	0vpmc0pnaj	2b	om
+石見三隅IC	0vq3c0pnmi	2b	om
+石見福光IC	0wavr0qfcw	2b	of
+砺波IC	0zmn810bt7	2b	j1
+砺波IC	0zmse10cdj	2b	j1
+碇ヶ関IC	17uy01889w	2b	1bq
+碇ヶ関IC	17vgm1886g	2b	1bq
+碓氷軽井沢IC	0yx29140o9	2b	16n
+磐梯河東IC	11m4g16tal	2b	15a
+磐梯河東IC	11m8i16sp2	2b	147
+磐田IC	0vm0z129s7	2b	1d3
+磐田IC	0vm6c12adw	2b	1d3
+神崎IC	0y2b217oki	2b	9p
+神崎IC	0y2ms17oes	2b	9p
+神戸三田IC	0vw5e0wk4w	2b	2f
+神戸三田IC	0vweq0wjw8	2b	2f
+神戸北IC	0vsye0wkf8	2b	38
+神戸北IC	0vt8u0wkt1	2b	38
+神戸北IC	0vtg90wkg5	2b	38
+神戸西IC	0vk8j0wc3c	2b	3c
+神戸西IC	0vkp80wbze	2b	3c
+神林岩船港IC	12y4n15oqc	2b	tg
+神林岩船港IC	12ymy15p0d	2b	tg
+神田橋 IC	0xmjv16d7i	2b	u6
+神田橋 IC	0xmp916ctj	2b	u6
+神谷内IC	0zkg70zrki	2b	zu
+神谷内IC	0zkpl0zrcr	3b	zu
+神野口IC	0veb00ybsm	2b	ge
+神野口IC	0veim0yc44	2b	ge
+神野新田 IC	0vl3o116dw	2b	sp
+神野新田 IC	0vlrb115s7	2b	sp
+福井I.C	0yd4j0yule	4c	11r
+福井IC	0yd160yu19	2b	11r
+福井北IC	0yh7k0ywgc	2b	11r
+福住 IC	0xldj16fm0	2b	v0
+福住IC	0vb5y0y3hp	2b	ga
+福光IC	0zfhp1071k	2b	iu
+福光IC	0zfx71077c	2b	iu
+福地IC	0uuum0s708	2b	p6
+福地IC	0uv2k0s7eu	2b	p6
+福富IC	0s8xd0lv20	2b	29
+福富北IC	0sa060lw0f	2b	29
+福山東IC	0v3p00splj	4b	po
+福山東IC	0v3u50sq0l	2b	po
+福山東IC	0v3yn0spbt	2b	po
+福山西IC	0uztb0sdb5	2b	po
+福山西IC	0uzz00sdq4	2b	po
+福岡IC	0t7g30mh9k	2b	13k
+福岡IC	0t7o30mhdq	3b	13k
+福岡IC	0t7yo0mhhe	2b	123
+福岡IC	0zrns109ge	2b	j4
+福岡IC	0zrxl109sx	2b	j4
+福岡西PA IC	0t31i0m23w	2b	13c
+福島大笹生IC	125ca17qzx	2b	15b
+福島大笹生IC	125ox17r1z	2b	15b
+福島西IC	120bh17rsr	2b	15b
+福島西IC	120uh17rk3	2b	15b
+福島飯坂IC	125mq17u0v	2b	15b
+福島飯坂IC	125pj17ujn	2b	15b
+福崎IC	0w14a0vn15	2b	3g
+福崎IC	0w1ek0vndq	2b	3g
+福崎IC	0w1he0vmx7	2b	3g
+福浦IC	0wh0v1501q	2b	113
+福知山IC	0wrbs0wj6b	2b	1n
+福部IC	0xb0t0ujwk	2b	1f8
+福部IC	0xbem0ukba	2b	1f8
+秋田中央IC	169l01797o	2b	164
+秋田中央IC	169wb1796w	2b	164
+秋田北IC	16e7217448	2b	164
+秋田北IC	16el4173o2	2b	164
+秋田南IC	164rz17a8l	2b	164
+秋田南IC	1651j179wr	2b	164
+秋田空港IC	1633f17945	2b	164
+秋田空港IC	1635n179il	2b	164
+秦野中井IC	0wwhn157tn	2b	118
+秦野中井IC	0wwq2158gb	2b	118
+秩父別IC	1exeh1b46w	2b	7s
+秩父別IC	1exzt1b3za	2b	7s
+秩父小柱IC	0yev414wyc	2b	d1
+秩父蒔田IC	0yd8214vre	2b	d1
+種差海岸階上岳IC	17vbr1aan0	2b	1bh
+種差海岸階上岳IC	17vq51a9ye	2b	1bh
+稲口IC	0x51x109zv	2b	mi
+稲口IC	0x5ej109h1	2b	mi
+稲城 IC	0xjzo15tue	2b	vh
+稲城IC	0xk0n15tlf	3b	uj
+稲敷IC	0y74s17icr	2b	184
+稲敷IC	0y7h817i10	2b	184
+稲敷東IC	0y4jk17m4g	2b	184
+稲敷東IC	0y4xv17lxj	2b	184
+穂波東 IC	0t72p0mv07	2b	13w
+穂波西 IC	0t6360msob	2b	13w
+穴川IC	0xhwb175fb	2b	96
+穴川IC	0xj6i173rq	2b	97
+穴水IC	10xq5107fd	2b	zo
+穴水IC	10yao108fm	2b	zo
+空港中央 IC	0xbv916ep9	2b	ue
+空港中央 IC	0xcio16e71	2b	ue
+立山IC	0zr85114lc	2b	j2
+立山IC	0zrm3114ym	2b	j2
+立明寺 IC	0svmk0mkiv	2b	13h
+竜王IC	0w9dx0yi44	2b	xr
+竜王IC	0w9j50yiqn	2b	xr
+競馬場IC	12gbp153yy	2b	t8
+競馬場IC	12gko154jc	2b	t8
+竹尾IC	12dz114xa1	2b	ta
+竹尾IC	12e7u14xxe	2b	ta
+竹橋ジャンクション IC	0xmo416c4w	2b	u6
+竹橋ジャンクション IC	0xmq216cs2	2b	u6
+竹橋ジャンクション IC	0xn2r16c50	2b	u6
+竹田IC	0rti90ofbo	2b	dt
+竹矢IC	0x32y0s435	2b	oj
+竹矢IC	0x3lk0s3b3	2b	oj
+竹迫IC	0vx2s0pwqa	2b	om
+竹迫IC	0vx440pw1s	2b	om
+笛吹八代スマートIC	0xhb513xpe	2b	l9
+笛吹八代スマートIC	0xhlm13y4n	2b	l9
+笠之原IC	0ofjx0nc6p	2b	1ge
+笠取IC	0vyxd0xzia	2b	1j
+笠名IC	0ve4q12yq8	2b	1d2
+笠岡IC	0v5j40sy7h	2b	n7
+笠岡IC	0v5kp0syyj	2b	n7
+笠岡東IC	0v1f20szn0	2b	n7
+笠間西IC	0z152178z4	2b	185
+笠間西IC	0z1bz178ea	2b	185
+第二京阪門真IC	0vjlo0xf18	4c	ft
+第二京阪門真IC	0vjrf0xfhx	2b	ft
+笹谷IC	1320n17yrg	2b	hn
+笹谷IC	1327417y54	2b	hn
+筑北スマートIC	0z4t312l0r	2b	1ak
+筑後小郡IC	0sq4l0mph4	2b	12h
+筑後小郡IC	0sq810mowh	2b	12r
+筑穂 IC	0t5e60mpli	2b	13w
+筑紫野IC	0svh60mjv5	2b	13h
+筑紫野IC	0svx40mjog	2b	13h
+箕谷JCT/IC	0vmk70whdo	2b	38
+箕谷JCT/IC	0vmsn0whvg	2b	38
+箕面とどろみIC	0vvtw0x43k	2b	fl
+箕面とどろみIC	0vvwg0x512	2b	fl
+箱島IC	0zgu714kff	2b	16x
+箱崎 IC	0xlzs16ep6	2b	u0
+箱崎PA IC	0xm2r16ex9	2b	u0
+箱崎ジャンクション IC	0xlw316eef	2b	u0
+箱崎ジャンクション IC	0xlwk16esp	2b	u0
+箱崎ジャンクション IC	0xm9y16f5l	2b	u0
+箱根口IC	0wnyi14zjy	2b	105
+箱根口IC	0woac1502s	2b	105
+箱根峠IC	0wjl714r9q	2b	119
+築城IC	0ta4w0nlzi	2b	13i
+築館IC	143my190pb	2b	hs
+築館IC	143t0191ia	2b	hs
+築館東IC	14565194wy	2b	hs
+篠IC	0w4lh0xfzl	2b	v
+篠IC	0w4oh0xgoa	2b	v
+篠井IC	0zq2f16h9a	2b	vt
+篠崎IC	0xo2416olu	2b	9n
+米の山IC	0qsav0m9fm	2b	yc
+米出IC	101750zvjw	2b	zh
+米出IC	101lq0zvqa	2b	zh
+米原IC	0wu6y0yz9s	2b	xs
+米原IC	0wuiy0yz4e	2b	xs
+米子中IC	0x19a0skwo	2b	1f6
+米子南IC	0x1jz0smbe	2b	1f6
+米子南IC	0x1m40smt4	2b	1f6
+米子東IC	0x2690spkd	2b	1f6
+米子東IC	0x2cb0sqsi	2b	1f6
+米子西IC	0x0sc0sjvc	2b	1f6
+米子西IC	0x1300skhy	2b	1f6
+米山IC	115wa13lzn	2b	th
+米沢中央IC	12ej8175rq	2b	ke
+米沢中央IC	12f1u175nb	2b	ke
+米沢八幡原IC	12cqn177ep	2b	ke
+米沢八幡原IC	12ctm1770o	2b	ke
+米沢北IC	12hba1744i	2b	ke
+粟津IC	0z0ju0z82i	2b	zi
+粟津IC	0z11b0z908	2b	zi
+精華下狛IC	0vo0s0xt3a	2b	1p
+精華下狛IC	0vode0xt2u	2b	z
+精華学研IC	0vlj40xu79	2b	1m
+精華学研IC	0vm670xtnz	2b	1p
+糸魚川IC	10hsa1298c	2b	tn
+糸魚川IC	10hvc129ml	2b	tn
+紀の川IC	0ume40wxyd	2b	ba
+紀の川IC	0umm90wxio	2b	ba
+紀の川東IC	0umox0x0ud	2b	ba
+紀の川東IC	0umta0x1kp	2b	ba
+紀伊長島IC	0ugsz0yzwc	2b	o
+紀伊長島IC	0uh870z04i	2b	o
+紀勢大内山IC	0umpt0z48s	2b	9
+紀北PA IC	0ud4n0yve4	2b	o
+紀北PA IC	0uddq0yvo4	2b	o
+紀北かつらぎIC	0unga0x7s5	2b	al
+紀北かつらぎIC	0unok0x8fh	2b	al
+紀宝IC	0tg3s0yb03	2b	az
+紀宝鵜殿IC	0tfos0yaxf	2b	az
+紫波IC	15wp819934	2b	o2
+紫波IC	15x6j199e9	2b	o2
+紫竹山 IC	12d8p14vnb	2b	t7
+細山田IC	0oj0h0nccx	2b	1ge
+細山田IC	0ojb30ncra	2b	1ge
+細谷 IC	0vhq211f1z	2b	sp
+細谷 IC	0vhv311fm4	2b	sp
+絵堂IC	0ukyj0oc1b	3b	jl
+綾園IC	0v3za0x2r7	2b	fw
+綾部IC	0wukh0wozx	2b	1q
+綾部IC	0wuom0wpjk	2b	1q
+綾部安国寺IC	0wv380wtef	2b	1q
+綾部安国寺IC	0wvjg0wt2j	2b	1q
+緑 IC	0x02a10ftb	2b	ll
+練馬IC	0xrnd160vm	2b	vc
+美並IC	0xkal10coq	2b	mg
+美並IC	0xklr10cbl	2b	mg
+美並IC	0xkna10cq1	3b	mg
+美作IC	0w7bp0ud1c	2b	n9
+美作IC	0w7js0uciy	2b	n9
+美原IC	0v6ns0xddb	2b	fm
+美原北IC	0v6wq0xd0t	3b	fm
+美原北IC	0v7af0xd3q	2b	fm
+美原南IC	0v60w0xbvl	2b	e8
+美原東IC	0v6080xdu8	2b	fm
+美唄IC	1e02q1awvw	2b	7z
+美唄IC	1e0mz1awwj	2b	7z
+美山IC	0oy210m760	2b	1fz
+美川IC	0zdaw0zcsv	2b	zn
+美川IC	0zdms0zd43	2b	zn
+美幌IC	1f40l1fp83	2b	80
+美幌IC	1f4251fpsg	2b	80
+美幌高野IC	1f4q51fmcw	2b	80
+美浜IC	0vpl7107ko	2b	sg
+美浜IC	0vpxu107bb	2b	sg
+美深IC	1gg801by7a	2b	81
+美深IC	1ggov1bxzm	2b	81
+美深北IC	1gi4w1bvrn	2b	81
+美濃IC	0x9wx108bf	2b	md
+美濃IC	0xa67108jl	2b	md
+美濃加茂IC	0x5hi10hze	2b	mc
+美濃加茂IC	0x5rb10ibl	2b	mc
+美祢IC	0ud9b0o3eg	2b	jl
+美祢IC	0udef0o42p	2b	jl
+美祢西IC	0u8mk0nw0u	2b	jl
+美祢西IC	0u8pw0nvfi	2b	jl
+美馬IC	0u4o60u3tj	2b	q8
+美馬IC	0u4r30u48v	2b	q8
+羽曳野IC	0v5b90xfko	2b	fm
+羽曳野IC	0v5nr0xgib	2b	fm
+羽曳野東IC	0v5l60xi1y	2b	fm
+羽沢 IC	0x6v615ztg	2b	10t
+羽沢 IC	0x77k15zqq	2b	10t
+羽生IC	0ynem15zj8	2b	d3
+羽生IC	0ynxo15zeu	2b	d3
+羽鳥IC	0w3it13bo3	2b	1db
+羽鳥IC	0w3x113bvn	2b	1db
+耶馬溪山移IC	0srs10nwhk	2b	df
+耶馬溪山移IC	0srv00nvxf	2b	df
+聖籠IC	12i1l15bdh	2b	to
+聖籠IC	12icl15ax1	2b	to
+聖籠新発田IC	12hvj15c7a	2b	tf
+聖籠新発田IC	12i7615co9	2b	tf
+肥塚IC	0yn3u15kpg	2b	cw
+能代南IC	176rz16wu5	2b	167
+能代南IC	1776n16wtk	2b	167
+能代東IC	179ee1716h	2b	167
+能代東IC	179fg171sw	2b	167
+能瀬IC	0zrw70zu59	2b	zl
+能瀬IC	0zsb30zty8	2b	zc
+能生IC	10mnt12joi	2b	tn
+能生IC	10mtq12k4a	2b	tn
+能美根上スマートIC	0zal80za9x	2b	zr
+能美根上スマートIC	0zax10zakp	2b	zr
+脇町IC	0u65j0ud1j	2b	q8
+脇町IC	0u6610udl1	2b	q8
+臨海副都心 IC	0xhfk16dfd	2b	u8
+臨海副都心 IC	0xhn916drw	2b	v0
+臼杵IC	0s3490p8fs	2b	du
+臼杵IC	0s34z0p9c5	2b	du
+興津IC	0w9gb13pj9	2b	1da
+興津IC	0w9ox13puk	2b	1da
+舘山寺スマートIC	0vnzx11sjo	2b	1cv
+舘山寺スマートIC	0vo1011tc9	2b	1cv
+舞野IC	0qy6b0ovfn	2b	ia
+舞鶴大江IC	0x2rn0wlcz	2b	1r
+舞鶴東IC	0x4g90x1ns	2b	1r
+舞鶴東IC	0x50b0x2eu	2b	1r
+舞鶴西IC	0x0df0wv57	2b	1r
+舞鶴西IC	0x0ml0wvrk	2b	1r
+舟形IC	142vg17j55	2b	kf
+舟形IC	143ec17j1k	2b	kf
+舟橋JCT/IC	0zrk40zubj	2b	zl
+船堀橋 IC	0xm8916k1p	2b	uz
+船引三春IC	11di817ztu	2b	154
+船引三春IC	11dl017z8q	2b	154
+船橋IC	0xneq16sh7	2b	a6
+芝崎IC	0sser0u29i	2b	1e7
+芝浦 IC	0xiwh16c9t	2b	v3
+芦刈IC	0sbv80lw51	2b	24
+芦刈IC	0sccx0lwap	2b	24
+芦刈南IC	0sakn0lw56	2b	24
+芦刈南IC	0sb020lw7g	2b	24
+芦北IC	0qcqv0mit8	2b	z2
+芦北IC	0qd3b0miye	2b	z2
+花之木 IC	0x2vf161m6	2b	10k
+花園IC	0rick0mwc0	2b	yt
+花園IC	0yk0s159gg	2b	cu
+花園IC	0ykbu158xt	2b	cu
+花巻IC	15o3k198qm	2b	o3
+花巻IC	15onz198vg	2b	o3
+花巻南IC	15jmd197ga	2b	o3
+花巻南IC	15k4g197fz	2b	o3
+花巻空港IC	15ljj19ao7	2b	o3
+花巻空港IC	15lmw19bee	2b	o3
+花田IC	0vsl30vlbs	2b	2r
+花田IC	0vszi0vl8o	2b	2r
+花畔IC	1doth19pcy	2b	7n
+花輪IC	0xm8k16vhw	2b	a5
+花輪IC	0xmi516v0p	2b	a6
+芸濃IC	0vpz00z954	2b	l
+芸濃IC	0vqhx0z94m	2b	l
+芸西西IC	0sz9a0tjeu	2b	1el
+芽室IC	1d86x1degp	2b	86
+芽室IC	1d8gz1dduh	2b	86
+芽室帯広IC	1d56b1dj1s	2b	5n
+芽室帯広IC	1d5pq1dizl	2b	5n
+苅田北九州空港IC	0tk9e0nibk	2b	13o
+苅田北九州空港IC	0tkki0nhz3	2b	13o
+若宮IC	0tgp70mq9t	2b	12p
+若宮IC	0tgr60mqwr	2b	12p
+若柳南IC	145fo19ag5	2b	hv
+若柳南IC	145nx19a1o	2b	hv
+若柳金成IC	149yg196o9	2b	hs
+若柳金成IC	14ab91972k	2b	hs
+若狭IC	0dc1x0gft2	2b	xe
+若狭三方IC	0xdun0y3m9	2b	11t
+若狭三方IC	0xe550y43s	2b	11t
+若狭上中IC	0x8uf0y09b	2b	11t
+若狭上中IC	0x8wo0xzqt	2b	11n
+若狭美浜IC	0xggu0y8lm	2b	11s
+若狭美浜IC	0xglu0y97b	2b	11s
+若草 IC	0xgb213nqa	2b	kq
+苫小牧西IC	1ci6p1a1xm	2b	88
+苫小牧西IC	1cij41a2hk	2b	88
+茂原北IC	0x74117g1m	2b	a8
+茂原北IC	0x7b517gm6	2b	a8
+茂原長南IC	0x0df17edu	2b	af
+茂原長南IC	0x0pz17eq6	2b	af
+茂原長柄スマートIC	0x3my17edd	2b	a8
+茂原長柄スマートIC	0x45517ed0	2b	a8
+茅ヶ崎中央IC	0ww8g15k4m	2b	11b
+茅ヶ崎中央IC	0wwfy15l4d	2b	11b
+茅ヶ崎海岸IC	0wujy15j5q	2b	11b
+茅ヶ崎西IC	0wvca15jv9	2b	11b
+茅野山IC	129xp14xjx	2b	tb
+茅野山IC	12a7o14x5h	2b	tb
+茨城町東IC	0yyvs17u6p	2b	17y
+茨城町東IC	0yyw717uvi	2b	17y
+茨城町西IC	0yy5917pd1	2b	189
+茨城町西IC	0yy8f17oog	2b	189
+茨城空港北IC	0ys6i17s3r	2b	18c
+茨城空港北IC	0yslt17rpn	2b	18c
+茨木IC	0vs5i0xcfk	2b	fo
+茨木千提寺IC	0vwac0xah0	2b	fo
+草加 IC	0xyv816dvo	2b	d4
+草加 IC	0xyy516fdp	2b	d4
+草津田上IC	0w34k0y7hx	2b	xh
+草津田上IC	0w3de0y7t1	3b	xt
+草津田上IC	0w3ly0y7m0	2b	xt
+荏原 IC	0xh5a1699e	2b	u8
+荒尾IC	0w8i7107nu	2b	s3
+荒尾IC	0w8wc107uq	2b	s3
+荒島IC	0y8ho0zhf6	2b	11m
+荒島IC	0y8sm0zh07	2b	11m
+荒川胎内IC	12trn15lnm	2b	tp
+荒川胎内IC	12ua715m1s	2b	tp
+荘川IC	0ybxb10cy5	2b	ml
+荘川IC	0yc9810chb	2b	ml
+荻窪IC	0wpd2150l7	2b	105
+菅山IC	0vhq312ywk	2b	1d2
+菅山IC	0via112z0e	2b	1d2
+菊川IC	0vm3u12ruw	2b	1d4
+菊川IC	0vm6u12r6r	2b	1d4
+菊川IC	0vrif12tej	2b	1cl
+菊水IC	0rtwk0mqjo	2b	y8
+菊水IC	0rubj0mq5y	2b	y8
+菰野IC	0w73w0zcqi	2b	q
+菰野IC	0w7bq0zdbg	2b	q
+菱木IC	0v3p10x5uq	2b	e9
+萩IC	0uu9e0ofkr	2b	jm
+落合IC	0w7bp0tgya	2b	n5
+落合IC	0w7cv0tghw	2b	n5
+落部IC	1blb517pxg	2b	4f
+落部IC	1blgo17pfy	2b	4f
+葛城IC	0v2nb0xn5i	2b	gv
+葛西 IC	0xivi16lcc	2b	uz
+葛西 IC	0xj1a16l04	2b	uz
+葛西 IC	0xj7b16kib	2b	uz
+葛西ジャンクション IC	0xja916k4n	2b	uz
+蒜山IC	0wqaq0t6hu	2b	n5
+蒜山IC	0wqgc0t724	2b	n5
+蒲原東IC	0weo313wz8	2b	1da
+蒲原東IC	0wf5d13x83	2b	1cj
+蒲原西IC	0wdzn13t7n	2b	1da
+蒲江IC	0rgin0ph95	2b	dh
+蒲江IC	0rgrq0phn0	2b	dh
+蒲江波当津IC	0rb2s0peno	2b	ia
+蒲江波当津IC	0rbei0pevt	2b	ia
+蒲生スマートIC	0was60ymmi	2b	xm
+蒲生スマートIC	0wb280yn2u	2b	xm
+蒲郡 IC	0vteq10yfz	2b	sh
+蒲郡 IC	0vtro10xtu	2b	sh
+蒲郡西 IC	0vtk810w76	2b	sh
+蒲郡西 IC	0vtkd10vlh	2b	sh
+蓮代寺IC	0z2y70za8f	2b	zi
+蓮代寺IC	0z3710zako	2b	zi
+蓮野IC	12ibj159g6	2b	to
+蓮野IC	12ijr15a0k	2b	to
+蔵田交差点 IC	0qztf0on41	2b	ia
+蕃山IC	0vmjv0ujcu	2b	mp
+薩摩吉田IC	0p0kc0mn39	2b	1gd
+薩摩川内水引IC	0pe810lz71	2b	1g7
+薩摩川内都IC	0p8d00m2ic	2b	1g7
+薩摩川内都IC	0p8o60m24o	2b	1g7
+薩摩川内高江IC	0pbut0lzy7	2b	1g7
+薩摩川内高江IC	0pcfu0lzlq	2b	1g7
+薮田東IC	0vx5m135fo	2b	1d5
+薮田西IC	0vwsc134g0	2b	1d5
+藍住IC	0u9340v1fu	3b	q9
+藍住IC	0u9a70v1jp	2b	q9
+藍住IC	0u9db0v110	2b	q9
+藤井 IC	0vxex10lef	2b	ro
+藤井 IC	0vxso10l0x	2b	sj
+藤井寺IC	0v8hj0xfxv	2b	fp
+藤井寺IC	0v8t20xft6	2b	fp
+藤塚IC	0x47z15y5l	2b	10j
+藤岡IC	0yve314vov	2b	173
+藤岡IC	0yvlz14w4v	2b	173
+藤岡IC	0yvmm14vrp	3b	173
+藤曲IC	0tx8u0o22b	2b	je
+藤枝岡部IC	0vyeh134ei	2b	1d5
+藤枝岡部IC	0vze1135mz	2b	1d5
+藤沢IC	0ww8615oec	2b	11d
+蘇我IC	0xclp175xb	2b	96
+蘇我IC	0xdjk1761i	2b	96
+虫明IC	0vgpa0ufkw	2b	n3
+虻田洞爺湖IC	1ccl418ixt	2b	71
+虻田洞爺湖IC	1ccm318ihd	2b	71
+蜂屋IC	0x4hm10hge	2b	mc
+蜂屋IC	0x50o10hqo	2b	mc
+蟹江IC	0wgq00zyqq	2b	si
+蟹江IC	0wgvo0zz3c	2b	si
+蟹沢IC	17b2h17j8q	2b	15t
+蟹沢IC	17b3917jpp	2b	15t
+行方IC	0yikc17x8u	2b	18a
+行橋IC	0tegy0ngy7	2b	13p
+行橋IC	0tf570ngri	2b	13p
+衣笠IC	0wnx61654s	2b	110
+衣笠IC	0wo4e164ok	2b	110
+袋井IC	0vmq612cya	2b	1d6
+袋井IC	0vmzv12dj6	2b	1d6
+袖ヶ浦 IC	0x0vj16sba	2b	9s
+袖ヶ浦 IC	0x1j016r8v	2b	9s
+袖ヶ浦IC	0x15t16rzq	2b	a9
+袖ヶ浦IC	0x1c916rnk	2b	a9
+裾野IC	0wlz114ipb	2b	1d7
+裾野IC	0wmu014j6k	2b	1co
+西中 IC	0w4o910imv	2b	sd
+西中町IC	0tx7l0o2pr	2b	je
+西予宇和IC	0smrq0quuw	2b	qv
+西予宇和IC	0smzd0qujo	2b	qv
+西仙北スマートIC	15vot17k65	2b	15u
+西会津IC	11o6q164ja	2b	15d
+西会津IC	11ocb163j6	2b	15d
+西原IC	0de0q0glw4	2b	x4
+西原IC	0de510gm8m	2b	wx
+西原IC	0de880glhw	2b	x4
+西名目所IC	12gbk151i8	2b	t8
+西大寺IC	0vdp10u421	2b	mx
+西大寺中野IC	0vfbq0u2gl	2b	mx
+西宮IC	0vkco0wwvi	2b	3j
+西宮北IC	0vsrr0wnjb	31	3j
+西宮北IC	0vt1v0wn8x	2b	3j
+西尾IC	0x5ho0s2cy	2b	oj
+西尾IC	0x5zc0s2hf	2b	oj
+西尾東 IC	0vuzq10n06	2b	sj
+西尾東 IC	0vvaq10mg3	2b	sj
+西山IC	0rdbz0l77g	2b	190
+西山IC	10g3d1019n	2b	zk
+西山IC	11dlw13zia	2b	th
+西山IC	11dxu14008	2b	th
+西山PA IC	10g9p100zz	2b	zk
+西川IC	13hjj1787p	2b	kg
+西広瀬PA IC	0whar10v75	2b	sq
+西広瀬PA IC	0whay10usn	2b	sq
+西村IC	0vt150pqb2	2b	om
+西村IC	0vt8r0pqw3	2b	om
+西条IC	0uya10rcfl	2b	pj
+西条IC	0uycb0rbuq	2b	pj
+西根IC	16m1i197kg	2b	nm
+西根IC	16md8196zt	2b	nm
+西池袋 IC	0xp69167i0	2b	vi
+西池袋 IC	0xptq167y0	2b	vi
+西淡三原IC	0uo7i0vm12	2b	2o
+西淡三原IC	0uoes0vmf1	2b	2o
+西湘二宮IC	0ws9f15a8e	2b	zx
+西瀬戸尾道IC	0ux9b0sbzi	2b	p6
+西瀬戸尾道IC	0uxqf0sc7r	2b	p6
+西田原IC	0x4pg10bij	2b	mi
+西田原IC	0x4qn10awn	2b	mi
+西町 IC	0x3tt10fkr	2b	mc
+西町 IC	0x3zf10g4s	2b	mc
+西石切IC	0vgq00xis5	2b	f9
+西神田 IC	0xn2g16c4s	2b	u6
+西粟倉IC	0wixh0uq1i	2b	nb
+西粟倉IC	0wjas0uq2f	2b	nb
+西萩間IC	0vkby12x6r	2b	1d2
+西萩間IC	0vkpu12x1s	2b	1d2
+西藤IC	0uyue0scyi	2b	p6
+西藤IC	0uz0y0sdjq	2b	po
+西那須野塩原IC	1092w16qjc	2b	w5
+西那須野塩原IC	109e716r6l	2b	w5
+西郷IC	0vp1812ltb	2b	1cp
+西都IC	0pvf70ogot	3b	ik
+西都IC	0pvhs0ogkr	2b	ik
+西都IC	0pvsx0ogqs	2b	ik
+親不知IC	10fpo11z1t	2b	tn
+親不知IC	10fua11zo5	2b	tn
+訓子府IC	1etek1evod	2b	8b
+訓子府IC	1etop1evxz	2b	8b
+許田IC	0e0oj0h1wb	2b	wr
+誉田IC	0xb8g17cx9	2b	98
+誉田IC	0xbln17cro	2b	98
+調川IC	0smhd0kvs2	2b	18v
+調布IC	0xkat15v19	2b	vh
+調布IC	0xkbu15vdk	3b	vh
+調布IC	0xkil15vme	2b	vh
+談合坂スマートIC	0xhta14tge	2b	kp
+諏訪IC	0yanv12v53	2b	1am
+諏訪IC	0yaub12uiq	2b	1an
+諏訪南IC	0y5js131av	2b	19s
+諏訪南IC	0y5wk1311n	2b	19s
+諫早IC	0rhua0lgdp	2b	18y
+諫早IC	0riaz0lgio	2b	18y
+諸富IC	0sbho0m5sa	2b	1w
+護国寺 IC	0xot416a5f	2b	ul
+谷和原IC	0y7zw16tlx	2b	17q
+谷和原IC	0y8fr16tyb	2b	17a
+谷山IC	0op9w0mhkc	2b	1gd
+谷山IC	0opp20mhb2	2b	1gd
+谷津船橋 IC	0xlgd16vj6	2b	a5
+谷津船橋 IC	0xlv716v98	2b	a6
+谷田部IC	0yc9t1713b	2b	17b
+谷田部IC	0ycn7171op	2b	17b
+豊丘IC	0vktb10a85	2b	r4
+豊中IC	0vluu0x57e	2b	fq
+豊中IC	0vm6g0x59s	2b	fq
+豊中IC	0vmi10x5iv	2b	fq
+豊中南 IC	0vm030x568	2b	fq
+豊前IC	0t4bb0numt	2b	13q
+豊前IC	0t4j60nubw	2b	13q
+豊地IC	0w6q413fcg	2b	1db
+豊富サロベツIC	1hsg11apo1	2b	8c
+豊富サロベツIC	1ht3a1apvh	2b	8c
+豊富北IC	1i2it1am4l	2b	7t
+豊富幌加IC	1hwwx1apbe	2b	8c
+豊富幌加IC	1hxg91aoz7	2b	8c
+豊岡出石IC	0x9i60vqad	2b	3l
+豊川IC	0vsts11blb	3b	sm
+豊川IC	0vsya11bzq	2b	sm
+豊川IC	0vsz611bap	2b	sm
+豊川橋南 IC	0vmq6115gp	2b	sp
+豊川橋南 IC	0vn9d115d7	2b	sp
+豊川為当 IC	0vr781158g	2b	sm
+豊川為当 IC	0vrqp114oh	2b	sm
+豊明 IC	0w85i10gd7	2b	sn
+豊明IC	0w8nf10ffi	2b	sn
+豊栄IC	12h5s1567p	2b	t8
+豊栄IC	12hcf156t0	2b	t8
+豊栄PA IC	12hg0156zv	2b	t8
+豊栄PA IC	12hkw157hm	2b	t8
+豊栄新潟東港IC	12fna156v8	2b	t8
+豊栄新潟東港IC	12fuq157fv	2b	t8
+豊橋PA IC	0vtf911ekk	2b	sp
+豊橋東 IC	0vhqe11h81	2b	sp
+豊橋港 IC	0vk3x11731	2b	sp
+豊橋港 IC	0vkl911707	2b	sp
+豊洲 IC	0xj1116f8f	2b	v0
+豊洲 IC	0xje916eyr	2b	v0
+豊浦IC	1cfts188qt	3b	8d
+豊浦IC	1cfyg188pw	2b	8d
+豊浦IC	1cgdf1888i	2b	8d
+豊田IC	0walw10opa	2b	sq
+豊田IC	0wb8r10oip	2b	sq
+豊田勘八IC	0weig10vvz	2b	sq
+豊田勘八IC	0weys10vjz	2b	sq
+豊田南IC	0w6iy10m8v	2b	sq
+豊田南IC	0w7md10kkw	2b	sq
+豊田東 IC	0vkyj128ri	2b	1d3
+豊田東 IC	0vl3s129ap	2b	1d3
+豊田東IC	0w7mp10s01	2b	sq
+豊田東IC	0w86q10slc	2b	sq
+豊田松平IC	0wams10vwd	2b	sq
+豊田松平IC	0wb5b10w2i	2b	sq
+豊田藤岡 IC	0whny10tj3	2b	sq
+豊田藤岡 IC	0wi4r10td5	2b	sq
+豊田飯山IC	0zzu6139q9	2b	197
+豊田飯山IC	1008j139jq	2b	197
+豊見城IC	0d88t0gho0	2b	xd
+豊見城IC	0d8b20gi4s	2b	xd
+象潟IC	154wz16pbk	2b	15l
+象潟IC	155hz16pj8	2b	15l
+貝塚IC	0uua90wzhj	2b	fs
+貝塚IC	0uug80x01k	2b	fs
+貝塚IC	0xhoh175zf	2b	9b
+賀田IC	0txoq0ymzw	2b	a
+賀田IC	0ty7w0ynap	2b	a
+賀陽IC	0vqm50tbye	2b	mr
+賀陽IC	0vqt40tbj2	2b	mr
+赤川IC	1asit18iiw	2b	4h
+赤川IC	1ass718i26	2b	4h
+赤碕中山IC	0x8mk0t5no	2b	1f5
+赤碕中山IC	0x8p90t528	2b	1ex
+赤穂IC	0vny90usxb	2b	3m
+赤穂IC	0vo0d0utca	2b	3m
+越の原IC	10vy0106c8	2b	zo
+越後川口IC	1108x14e2f	2b	tr
+足利IC	0z2cx15rfp	3b	w3
+足利IC	0z2jt15rqy	2b	w3
+足利IC	0z2lg15r20	2b	w3
+足寄IC	1dqm81ei2r	2b	8h
+足寄IC	1dqz61ehy9	2b	8h
+足柄スマートIC	0wtsh14nds	4c	1co
+足立入谷 IC	0xvrp16cln	2b	vj
+身延山IC	0ww2413jqz	2b	lb
+車帰IC	0rohe0nj58	2b	za
+軽米IC	17k7y19ywu	2b	o6
+軽米IC	17kpt19z5c	2b	o6
+輪西 IC	1bvku191dc	2b	5e
+輪西 IC	1bvky191t9	2b	5e
+辰巳ジャンクション IC	0xix216g45	2b	v0
+辰巳ジャンクション IC	0xjet16gq1	2b	v0
+辻町 IC	0vi6p0xnxf	2b	gt
+追分町IC	1d2fk1arog	2b	5d

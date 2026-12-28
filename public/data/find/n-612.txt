@@ -1,0 +1,2594 @@
+サイゼリヤ	0x20a17jeu	w	a8
+サイゼリヤ	0x28e165cx	w	10i
+サイゼリヤ	0x2nz15wxl	w	10l
+サイゼリヤ	0x2s116ru0	w	a9
+サイゼリヤ	0x2x815q0l	w	102
+サイゼリヤ	0x2zc17hdo	w	a8
+サイゼリヤ	0x3l31645c	w	10i
+サイゼリヤ	0x3lm15p5a	w	102
+サイゼリヤ	0x42615kb0	w	111
+サイゼリヤ	0x4gb1603y	5j	10j
+サイゼリヤ	0x4gc163bi	w	10i
+サイゼリヤ	0x4gp0zqhh	w	m2
+サイゼリヤ	0x4uv1616c	w	10v
+サイゼリヤ	0x59h15v3c	w	10m
+サイゼリヤ	0x5pv15plg	w	102
+サイゼリヤ	0x5u315r45	w	10r
+サイゼリヤ	0x5z415msp	w	10f
+サイゼリヤ	0x61q15whn	w	10m
+サイゼリヤ	0x6ki15pwn	w	102
+サイゼリヤ	0x7hg0uhdd	w	1f8
+サイゼリヤ	0x7xn15lj7	w	10f
+サイゼリヤ	0x8cu15mij	w	10f
+サイゼリヤ	0x8m61731d	w	9m
+サイゼリヤ	0x8nb15obz	5j	102
+サイゼリヤ	0x8o9166zo	w	10z
+サイゼリヤ	0x90u15vu6	w	10u
+サイゼリヤ	0x94u168qo	w	10a
+サイゼリヤ	0x95f15voo	5j	10u
+サイゼリヤ	0x98e171pl	w	9m
+サイゼリヤ	0x9f4176u0	w	9m
+サイゼリヤ	0x9h117ji2	w	9i
+サイゼリヤ	0x9vt0ufsk	w	1f8
+サイゼリヤ	0x9ww15tvo	w	10u
+サイゼリヤ	0xa4y178gm	w	9m
+サイゼリヤ	0xae1167ne	w	10b
+サイゼリヤ	0xagz1684e	w	10a
+サイゼリヤ	0xahl15nhm	w	115
+サイゼリヤ	0xas11667h	w	10z
+サイゼリヤ	0xawm15q4c	w	v6
+サイゼリヤ	0xb0p166id	w	10z
+サイゼリヤ	0xb9h15olt	5j	v6
+サイゼリヤ	0xbf015y6v	w	10w
+サイゼリヤ	0xbka15smv	w	10y
+サイゼリヤ	0xbls163st	w	10p
+サイゼリヤ	0xbvk1698g	w	ue
+サイゼリヤ	0xbzw167c5	w	10b
+サイゼリヤ	0xc7p15yqu	w	10w
+サイゼリヤ	0xciq17ncv	w	9u
+サイゼリヤ	0xczq164kv	w	107
+サイゼリヤ	0xd3o15k1g	w	114
+サイゼリヤ	0xdyv15i3q	5j	114
+サイゼリヤ	0xe8p15ioa	w	114
+サイゼリヤ	0xe9n163i8	w	107
+サイゼリヤ	0xed815gpt	w	114
+サイゼリヤ	0xedq15r2e	w	v6
+サイゼリヤ	0xegx16441	5j	107
+サイゼリヤ	0xeli174mk	w	96
+サイゼリヤ	0xeos16a7c	w	ue
+サイゼリヤ	0xeuk15p9j	w	v6
+サイゼリヤ	0xeyj167u4	w	ue
+サイゼリヤ	0xfbb15gtr	5j	116
+サイゼリヤ	0xfhe16bi7	w	u8
+サイゼリヤ	0xfmo161kl	w	10c
+サイゼリヤ	0xg82165kw	w	v7
+サイゼリヤ	0xg9h1670l	5j	ue
+サイゼリヤ	0xgfd168fr	w	u8
+サイゼリヤ	0xgme1744v	w	96
+サイゼリヤ	0xgr615xt8	w	108
+サイゼリヤ	0xgrw15jfv	w	u3
+サイゼリヤ	0xgzv15r8a	w	va
+サイゼリヤ	0xh5015jzt	w	u3
+サイゼリヤ	0xh8i16abo	w	u8
+サイゼリヤ	0xhhb15mwv	w	uc
+サイゼリヤ	0xhk415kzt	w	u3
+サイゼリヤ	0xhwx16e2h	w	v3
+サイゼリヤ	0xi5p16f3x	5j	v0
+サイゼリヤ	0xiaa15uz0	w	108
+サイゼリヤ	0xiac160pi	w	tz
+サイゼリヤ	0xigr16mbh	w	a0
+サイゼリヤ	0xion16zxu	w	99
+サイゼリヤ	0xitv15rvi	w	va
+サイゼリヤ	0xizb163vu	w	tz
+サイゼリヤ	0xj351682m	5j	v7
+サイゼリヤ	0xj4g16apd	w	v3
+サイゼリヤ	0xjb515xkq	w	vh
+サイゼリヤ	0xjcx16my4	w	a0
+サイゼリヤ	0xjha16yj3	w	99
+サイゼリヤ	0xjj516ogl	w	a0
+サイゼリヤ	0xjl115vys	w	vh
+サイゼリヤ	0xjmm15w05	5j	vh
+サイゼリヤ	0xjof174f0	w	97
+サイゼリヤ	0xjoy15ogj	w	uc
+サイゼリヤ	0xjwp15g3j	w	u3
+サイゼリヤ	0xk1916eiy	w	u0
+サイゼリヤ	0xk1c17603	w	97
+サイゼリヤ	0xk2k168hb	w	v2
+サイゼリヤ	0xk3a15xv9	5j	vh
+サイゼリヤ	0xk3i16fn1	w	v0
+サイゼリヤ	0xk3m1749t	w	97
+サイゼリヤ	0xk3z16x84	w	99
+サイゼリヤ	0xk5h15xw7	w	vh
+サイゼリヤ	0xkac16e0h	5j	u0
+サイゼリヤ	0xkba168iu	w	v2
+サイゼリヤ	0xkgt17jw7	5j	93
+サイゼリヤ	0xkhp15ly4	w	up
+サイゼリヤ	0xkie167th	5j	v2
+サイゼリヤ	0xkjw13su3	w	l7
+サイゼリヤ	0xkon16kd2	w	uz
+サイゼリヤ	0xkry163cx	w	tz
+サイゼリヤ	0xktc16g3v	w	v0
+サイゼリヤ	0xkte16wdd	w	a5
+サイゼリヤ	0xkv913ss3	w	l7
+サイゼリヤ	0xkvh15q9w	w	uj
+サイゼリヤ	0xkw015iem	w	u3
+サイゼリヤ	0xl2x16gd2	w	v0
+サイゼリヤ	0xl3w16h52	w	v0
+サイゼリヤ	0xlbe16ays	w	v3
+サイゼリヤ	0xlh416gxu	w	v0
+サイゼリヤ	0xlo016ayd	w	u6
+サイゼリヤ	0xlsx16pyp	5j	9n
+サイゼリヤ	0xlw915dsu	w	u3
+サイゼリヤ	0xm0p16kzh	5j	uz
+サイゼリヤ	0xm2i16hrn	w	v0
+サイゼリヤ	0xm3d162qw	w	ur
+サイゼリヤ	0xm5w1684t	w	v2
+サイゼリヤ	0xm9p171xd	w	9a
+サイゼリヤ	0xma916ewz	w	u0
+サイゼリヤ	0xmcd16m31	w	uz
+サイゼリヤ	0xmdk15w4h	w	ty
+サイゼリヤ	0xmfa16yy1	w	a5
+サイゼリヤ	0xmgx167uh	w	v2
+サイゼリヤ	0xmkp167wo	5j	um
+サイゼリヤ	0xmlr16wfu	w	a5
+サイゼリヤ	0xmmt16x21	w	a5
+サイゼリヤ	0xmny16id1	w	v0
+サイゼリヤ	0xmpq16j27	w	v0
+サイゼリヤ	0xmq216uu5	w	a6
+サイゼリヤ	0xmqv16wyt	5j	a5
+サイゼリヤ	0xmsj16pjh	w	9n
+サイゼリヤ	0xmw8168d2	5j	um
+サイゼリヤ	0xmz616cwi	w	u6
+サイゼリヤ	0xn5416cn1	w	u6
+サイゼリヤ	0xn5d166um	5j	u1
+サイゼリヤ	0xn8w165p5	w	u1
+サイゼリヤ	0xnca16u5r	w	a6
+サイゼリヤ	0xnci15lum	5j	vb
+サイゼリヤ	0xnhc16b91	5j	um
+サイゼリヤ	0xni416bj9	w	u6
+サイゼリヤ	0xnlh167pl	w	um
+サイゼリヤ	0xnlz168on	w	um
+サイゼリヤ	0xnm015yrg	5j	uy
+サイゼリヤ	0xnm315zi4	w	uy
+サイゼリヤ	0xnog16u26	w	a6
+サイゼリヤ	0xnpx160gf	w	ur
+サイゼリヤ	0xnr315yq0	w	uy
+サイゼリヤ	0xnrn165de	5j	u1
+サイゼリヤ	0xnt8161v4	w	ur
+サイゼリヤ	0xnxx169d8	w	um
+サイゼリヤ	0xo1416s32	5j	a6
+サイゼリヤ	0xo1l16cqy	5j	ul
+サイゼリヤ	0xo4216qck	w	9n
+サイゼリヤ	0xo4f16c1g	w	ul
+サイゼリヤ	0xo4k16dp0	5j	u7
+サイゼリヤ	0xo5116f5u	5j	u7
+サイゼリヤ	0xoau15w14	w	uy
+サイゼリヤ	0xod1168n3	w	um
+サイゼリヤ	0xoe1168e0	5j	um
+サイゼリヤ	0xofd168gi	w	um
+サイゼリヤ	0xohp16f8t	5j	u7
+サイゼリヤ	0xoia15i0v	w	uq
+サイゼリヤ	0xojt15rxw	w	ug
+サイゼリヤ	0xotz18at0	5j	9r
+サイゼリヤ	0xouv16hg7	w	ub
+サイゼリヤ	0xoxq16tpr	w	a6
+サイゼリヤ	0xp0d15nkg	w	vb
+サイゼリヤ	0xp3x16yh7	w	a6
+サイゼリヤ	0xp8i1748w	w	92
+サイゼリヤ	0xpcz189o7	5j	9r
+サイゼリヤ	0xphk15vn5	w	vg
+サイゼリヤ	0xpqk16xlg	w	a6
+サイゼリヤ	0xpxk16lyv	w	uz
+サイゼリヤ	0xq0p16m2u	w	uz
+サイゼリヤ	0xq1n16b2n	w	vi
+サイゼリヤ	0xq2m16fsy	5j	ve
+サイゼリヤ	0xq4d16ekq	5j	ve
+サイゼリヤ	0xq4x1650a	w	vc
+サイゼリヤ	0xqah15mt9	w	ut
+サイゼリヤ	0xqah16ir9	w	vf
+サイゼリヤ	0xqjy161n3	w	vc
+サイゼリヤ	0xqnf16m5c	5j	uz
+サイゼリヤ	0xqp316ff9	w	vj
+サイゼリヤ	0xqqo16ic6	w	vf
+サイゼリヤ	0xqr315fcp	w	v9
+サイゼリヤ	0xqzh15rmv	w	uu
+サイゼリヤ	0xr7m16fz3	w	vj
+サイゼリヤ	0xr8s15zed	w	vc
+サイゼリヤ	0xr9j15w2g	w	vg
+サイゼリヤ	0xro716b4u	5j	u5
+サイゼリヤ	0xrpu16ng6	w	9v
+サイゼリヤ	0xrv51606u	w	vc
+サイゼリヤ	0xs21162ja	w	vc
+サイゼリヤ	0xs3x15v6h	w	us
+サイゼリヤ	0xs491661l	w	uv
+サイゼリヤ	0xsa416hny	w	vj
+サイゼリヤ	0xsdy16jsi	5j	vf
+サイゼリヤ	0xsm616jkk	w	vf
+サイゼリヤ	0xsof16la6	w	vf
+サイゼリヤ	0xsrl16j0b	5j	vj
+サイゼリヤ	0xst616koa	5j	vf
+サイゼリヤ	0xswl16kht	w	vf
+サイゼリヤ	0xswn16v6n	w	ae
+サイゼリヤ	0xsyx16fos	5j	vj
+サイゼリヤ	0xt6t17jcc	w	9p
+サイゼリヤ	0xtau167at	w	uv
+サイゼリヤ	0xtbj16dht	w	vj
+サイゼリヤ	0xtda17jhc	5j	9p
+サイゼリヤ	0xtf7169jh	5j	u5
+サイゼリヤ	0xtfu1696s	5j	u5
+サイゼリヤ	0xtga17hnz	5j	9p
+サイゼリヤ	0xtrg16nef	5j	9v
+サイゼリヤ	0xttd16nfj	w	9v
+サイゼリヤ	0xttl16nne	w	9v
+サイゼリヤ	0xu2v165sp	w	uv
+サイゼリヤ	0xu3r161bb	w	c3
+サイゼリヤ	0xurd16fks	w	vj
+サイゼリヤ	0xut317jsj	w	9p
+サイゼリヤ	0xvc417402	5j	9d
+サイゼリヤ	0xvdr169mq	w	cb
+サイゼリヤ	0xvnz16j8m	w	by
+サイゼリヤ	0xvo216gmy	w	vj
+サイゼリヤ	0xwby16n5g	w	9v
+サイゼリヤ	0xwc1168fe	w	cb
+サイゼリヤ	0xwd4164xe	w	cg
+サイゼリヤ	0xwrw15yaw	w	ci
+サイゼリヤ	0xwvf15yh5	w	ci
+サイゼリヤ	0xww116c2o	5j	cb
+サイゼリヤ	0xx5f16hn0	w	by
+サイゼリヤ	0xx6y164f2	w	cg
+サイゼリヤ	0xya416840	5j	cb
+サイゼリヤ	0xyeg15vob	5j	c7
+サイゼリヤ	0xyft16tq2	w	9w
+サイゼリヤ	0xyj716meb	w	bs
+サイゼリヤ	0xyoa163uj	w	bh
+サイゼリヤ	0xypp15g89	5j	db
+サイゼリヤ	0xz4s16s8v	w	9w
+サイゼリヤ	0xz6y16s87	5j	9w
+サイゼリヤ	0xzud16szk	5j	9w
+サイゼリヤ	0xzyc16stl	5j	9w
+サイゼリヤ	0y02v15skf	5j	bq
+サイゼリヤ	0y08h16thx	5j	9w
+サイゼリヤ	0y0qn16piz	w	9z
+サイゼリヤ	0y10y16hlr	w	d9
+サイゼリヤ	0y15516vox	5j	9q
+サイゼリヤ	0y16x16sq0	w	9w
+サイゼリヤ	0y23u162jd	w	bf
+サイゼリヤ	0y2ls17037	w	17i
+サイゼリヤ	0y31s16aeh	w	bj
+サイゼリヤ	0y3es15rdn	5j	cd
+サイゼリヤ	0y3fk162ap	w	bi
+サイゼリヤ	0y3z515r79	w	cd
+サイゼリヤ	0y49o17wt6	w	184
+サイゼリヤ	0y4bg16wdt	w	17i
+サイゼリヤ	0y4by16ef6	5j	d9
+サイゼリヤ	0y4gf1647j	5j	bo
+サイゼリヤ	0y4nr1612o	w	bg
+サイゼリヤ	0y4q415yut	w	bn
+サイゼリヤ	0y4v5188i9	5j	183
+サイゼリヤ	0y4vp16hfr	w	cq
+サイゼリヤ	0y4ze16j0y	4b	c1
+サイゼリヤ	0y5bb16j0n	w	c1
+サイゼリヤ	0y5bd17aud	w	18g
+サイゼリヤ	0y5en1624h	w	bg
+サイゼリヤ	0y6gs163sl	w	bo
+サイゼリヤ	0y88015y06	w	bt
+サイゼリヤ	0y8xo16c2a	w	ck
+サイゼリヤ	0y8zt16bvx	w	ck
+サイゼリヤ	0y97l16jmg	w	ab
+サイゼリヤ	0y97q164v7	5j	d5
+サイゼリヤ	0y9ln15yt1	w	bt
+サイゼリヤ	0y9na16ex8	w	ck
+サイゼリヤ	0yag415xgx	w	cr
+サイゼリヤ	0yb0l15xek	5j	cr
+サイゼリヤ	0yb9f177k2	w	181
+サイゼリヤ	0yd96175go	w	17b
+サイゼリヤ	0yfab15tcq	5j	dd
+サイゼリヤ	0yfme12ovk	w	1a0
+サイゼリヤ	0ygjd165kt	w	bv
+サイゼリヤ	0ygqp17964	w	17k
+サイゼリヤ	0ygvg0ytjn	w	11r
+サイゼリヤ	0ygvm173t6	w	17b
+サイゼリヤ	0yh0d169v7	w	ce
+サイゼリヤ	0yi1v171kp	w	17b
+サイゼリヤ	0yj0m16tpn	5j	17s
+サイゼリヤ	0yj3v160y8	w	bz
+サイゼリヤ	0ylaq15kj0	w	cw
+サイゼリヤ	0ymlg15usz	w	d3
+サイゼリヤ	0yp9516ue8	5j	17d
+サイゼリヤ	0yqmm12i8e	w	1ab
+サイゼリヤ	0ysz1151vb	w	bu
+サイゼリヤ	0yvu713kox	w	199
+サイゼリヤ	0ywob15i2j	5j	16l
+サイゼリヤ	0yxmt160tl	w	vp
+サイゼリヤ	0yy850z1b4	w	zg
+サイゼリヤ	0yygw16i6l	w	vu
+サイゼリヤ	0yzfj153jj	w	16f
+サイゼリヤ	0yzim14r49	w	178
+サイゼリヤ	0z0i415qrt	w	w3
+サイゼリヤ	0z34q17vw8	w	17y
+サイゼリヤ	0z4ti17en3	w	185
+サイゼリヤ	0z4ur134t0	w	193
+サイゼリヤ	0z51n169x3	w	vx
+サイゼリヤ	0z52c180fv	5j	17c
+サイゼリヤ	0z52t0zah0	w	zi
+サイゼリヤ	0z56d16c7s	w	vx
+サイゼリヤ	0z5be0z9tj	w	zi
+サイゼリヤ	0z5mp13551	5j	193
+サイゼリヤ	0zew317sfv	w	17t
+サイゼリヤ	0zf2p16lyz	5j	vt
+サイゼリヤ	0zf930zn5t	w	zt
+サイゼリヤ	0zh100znd6	w	zu
+サイゼリヤ	0zh8516e0g	5j	wa
+サイゼリヤ	0zhsa16n8x	w	vt
+サイゼリヤ	0zhyo0zoyu	w	zu
+サイゼリヤ	0zi700zljd	w	zu
+サイゼリヤ	0zjfc0zm6x	w	zu
+サイゼリヤ	0zjgy16o9g	w	vt
+サイゼリヤ	0zlnd18abi	5j	17v
+サイゼリヤ	0zluf12yd1	w	1at
+サイゼリヤ	0zo2y10bop	w	j1
+サイゼリヤ	0zsk710w4r	w	iv
+サイゼリヤ	0ztan0zsob	w	zc
+サイゼリヤ	0zto710z0q	w	iv
+サイゼリヤ	10bmo18sxe	w	13y
+サイゼリヤ	113sh17ng3	w	15i
+サイゼリヤ	11a1y17pw3	w	15f
+サイゼリヤ	11ajo17kyw	w	15f
+サイゼリヤ	11b6w17nab	w	15f
+サイゼリヤ	11eb014f6p	w	tr
+サイゼリヤ	11tjy14kue	w	sv
+サイゼリヤ	11tyy14l19	w	tk
+サイゼリヤ	121ws17ugh	w	15b
+サイゼリヤ	12e2914uwm	w	t7
+サイゼリヤ	12eyl173lk	w	ke
+サイゼリヤ	12ggw15dxu	w	tf
+サイゼリヤ	12h7715cux	w	tf
+サイゼリヤ	12wxa18rnk	w	hb
+サイゼリヤ	132dh17ism	w	k1
+サイゼリヤ	132hk18rie	5j	h3
+サイゼリヤ	1351418re3	w	h4
+サイゼリヤ	1355w18qgj	5j	h7
+サイゼリヤ	137pa18n01	w	h5
+サイゼリヤ	13bgs17naq	w	jx
+サイゼリヤ	13d3d18qr2	5j	hk
+サイゼリヤ	13huk17p3q	w	ka
+サイゼリヤ	15cot197hg	w	nn
+サイゼリヤ	1659v177mq	5j	164
+サイゼリヤ	169hf172o0	5j	164
+サイゼリヤ	18ksy17u9s	w	1be
+サイゼリヤ	18l0118h06	w	1c5
+サイゼリヤ	1ao0518ff2	5j	4h
+サイゼリヤ	1ar5118hpo	w	4h
+サイゼリヤ	1ck631adwx	w	88
+サイゼリヤ	1cxgo1aegu	w	4r
+サイゼリヤ	1dc5m19u8y	w	6j
+サイゼリヤ	1dcpo19zeb	w	6d
+サイゼリヤ	1ddp41a0tv	w	6d
+サイゼリヤ	1dexy19u2j	w	6h
+サイゼリヤ	1df0019rju	w	6a
+サイゼリヤ	1dg7t19swi	w	6f
+サイゼリヤ	1dgpt19mnt	w	6i
+サイゼリヤ	1dgt819vky	w	6f
+サイゼリヤ	1dgv219o28	w	6i
+サイゼリヤ	1dijn19srk	w	6f
+サイゼリヤ	1dkk719jgl	w	6e
+サイゼリヤ	1dli619qnw	w	6b
+サイゼリヤ つくば松代	0yg2i172qn	5j	17b	さいぜりや
+サイゼリヤ アクロスプラザ幸町店	135xn18szy	5j	h4	さいぜりや
+サイゼリヤ アクロスプラザ扶桑店	0wxm5109nf	5j	rx	さいぜりや
+サイゼリヤ イオンタウン古川店	13v0o18y8j	5j	hf	さいぜりや
+サイゼリヤ イオンタウン矢本店	13hon19g1h	5j	hp	さいぜりや
+サイゼリヤ イオン米沢店	12eyd173j1	5j	ke	さいぜりや
+サイゼリヤ ブルメール舞多聞	0vfek0w9iq	5j	39	さいぜりや
+サイゼリヤ 中央通り大町店	1350618qnn	5j	h7	さいぜりや
+サイゼリヤ 入間市役所前	0xxu515kac	5j	bx	サイゼリヤ
+サイゼリヤ 千葉富士見店	0xggv1748v	5j	96	さいぜりや
+サイゼリヤ 千葉道場店	0xh0q175em	5j	9b	さいぜりや
+サイゼリヤ 半田山代店	0vxa3108mz	5j	r3	さいぜりや
+サイゼリヤ 成田ユアエルム店	0xs0i17i4j	5j	9p	さいぜりや
+サイゼリヤ 枚方市役所前	0vr620xjkr	5j	fb	さいぜりや
+サイゼリヤ 河口湖インター	0x6eg149i3	5j	kw	さいぜりや
+サイゼリヤ 福生加美平店	0xr7415f5g	5j	v9	さいぜりや
+サイゼリヤ 豊川南大通店	0vrm9118ew	5j	sm	さいぜりや
+サイゼリヤ 鹿嶋チェリオ店	0y7if188v9	5j	18f	さいぜりや
+サイゼリヤ 鹿嶋宮中	0y7nj188rm	5j	18f	さいぜりや
+サイゼリヤ東習志野店 マルエツ東習志野店	0xni416zrw	5j	a6	さいぜりや
+本山駅 サイゼリヤ	0wiiw10d6e	1o	r9
+サイゼリヤ1号店 教育記念館	0xpet16oor	1o	9n
+サイゼリヤario葛西店	0xjrm16m57	1o	uz
+サイゼリヤ Asty静岡店	0w35y13erl	w	1db
+サイゼリヤ BIG STEP	0vg530x7w8	5j	eb
+サイゼリヤ JR三ノ宮駅東口	0vhwc0wkfr	5j	36
+サイゼリヤ JR奈良三条通り店	0vgur0xwsv	1o	gb
+サイゼリヤ LABI千里店	0vqx60x7kq	1o	fq
+サイゼリヤ &LOVINA	18n5w18fwr	1b	1c5
+サイゼリヤ LUCCA名谷店	0vgqi0wcj9	1o	3e
+サイゼリヤ MEGAドン・キホーテ豊橋	0vllp118ge	1o	sp
+サイゼリヤ Oh ! Me 大津テラス	0w5r40y17e	5j	xh
+サイゼリヤ Oh ! Me 大津テラス店	0w5qh0y19g	1o	xh
+サイゼリヤP	0y6h9163sx	5k	bo
+サイゼリヤ SpaghettiMariano大崎ブライトタワー	0xhdn16af8	1o	u8
+サイゼリヤ SpaghettiMariano竹橋	0xmql16ch3	1o	u6
+サイゼリヤ SpaghettiMariano芝浦	0xjjy16cf5	1o	v3
+サイゼリヤ あきる野店	0xp7j15ch7	1o	tw
+サイゼリヤ アクロスプラザ小平	0xolq15qyj	1o	ug
+サイゼリヤ アクロスプラザ幸町店	135xn18szy	5j	h4
+サイゼリヤ アクロスプラザ扶桑店	0wxm5109nf	5j	rx
+サイゼリヤ アクロスプラザ杜せきのした店	12xj918soh	1o	hb
+サイゼリヤ アクロスプラザ東神奈川店	0x81m163r8	1o	10t
+サイゼリヤ アクロスプラザ盛岡	164we19csi	1o	o0
+サイゼリヤ アトレ秋葉原2店	0xnak16dtx	1o	u6
+サイゼリヤ あびこ駅前	0vahy0x903	5j	ed
+サイゼリヤ アピタ福井大和田店	0yhx50ytu4	1o	11r
+サイゼリヤ アピタ稲沢	0wot90zy5e	5j	sf
+サイゼリヤ あべのキューズタウン	0ve340x8wa	5j	ex
+サイゼリヤ アリオ仙台泉店	139wu18r9a	1o	h5
+サイゼリヤ イオンジェームス山	0ve3k0wb81	5j	39
+サイゼリヤ イオンスタイル南砂店	0xl9k16ij9	1o	v0
+サイゼリヤ イオンスタイル大宮西口駅前店	0y3dt16210	1o	bi
+サイゼリヤ イオンスタイル大津京店	0w7a60xzq4	1o	xh
+サイゼリヤ イオンスタイル新潟黒埼	12ao614rh1	2y	td
+サイゼリヤ イオンスタイル東淀川	0vlid0xa1w	4f	em
+サイゼリヤ イオンスタイル松山	0tmlp0rdu7	4a	qs
+サイゼリヤ イオンスタイル板橋前野町	0xswt167g7	5j	uv
+サイゼリヤ イオンスタイル秋田山王	169hv172na	2y	164
+サイゼリヤ イオンスタイル豊田店	0wbg610s19	1o	sq
+サイゼリヤ イオンタウンふじみ野	0y1ao15uhi	1o	bq
+サイゼリヤ イオンタウンユーカリが丘店	0xphp176xo	1o	91
+サイゼリヤ イオンタウン古川店	13v0o18y8j	5j	hf
+サイゼリヤ イオンタウン吉川美南店	0y0as16k8x	1o	c1
+サイゼリヤ イオンタウン塩釜店	139gk1928x	1o	hc
+サイゼリヤ イオンタウン宇多津	0uo150tll7	1o	1dm
+サイゼリヤ イオンタウン弥富	0weaa0zu0b	5j	rv
+サイゼリヤ イオンタウン旭	0xosc18aob	1o	9r
+サイゼリヤ イオンタウン松阪船江	0va3h0zf37	2y	j
+サイゼリヤ イオンタウン柴田店	12pp318kjl	1o	hr
+サイゼリヤ イオンタウン矢本店	13hon19g1h	5j	hp
+サイゼリヤイオンタウン稲毛長沼	0xkk7174b1	w	97
+サイゼリヤ イオンタウン稲毛長沼店	0xkmn1749t	1o	97
+サイゼリヤ イオンタウン豊中緑丘店	0vqwy0x6ar	1o	fq
+サイゼリヤ イオンフードスタイル新松戸	0xx3d16opf	1o	9v
+サイゼリヤ イオンモールかほく	0ztku0zslo	1o	zc
+サイゼリヤ イオンモール下田	185ny19wmu	1o	1b6
+サイゼリヤ イオンモール与野店	0y24b161jc	1o	bf
+サイゼリヤ イオンモール京都五条	0w57b0xpiq	1o	16
+サイゼリヤ イオンモール伊丹昆陽	0vorz0wytz	2y	2j
+サイゼリヤ イオンモール佐久平	0yvsc13kp9	5j	199
+サイゼリヤ イオンモール則武新町	0wjc2106hh	1o	rk
+サイゼリヤ イオンモール北大路	0w8vk0xrx4	1o	14
+サイゼリヤ イオンモール名古屋みなと店	0wddg1055i	2y	rg
+サイゼリヤ イオンモール名古屋茶屋店	0wdgk102af	1o	rg
+サイゼリヤ イオンモール和歌山店	0ulix0wgxu	1o	au
+サイゼリヤ イオンモール四日市北	0w5y90zp90	5j	6
+サイゼリヤ イオンモール大和郡山店	0vejm0xvae	1o	g6
+サイゼリヤ イオンモール大日	0vm3r0xe7i	1o	f1
+サイゼリヤ イオンモール大曲	15nu617yi1	1o	15u
+サイゼリヤ イオンモール大阪ドームシティ	0vfyz0x6a4	1o	et
+サイゼリヤ イオンモール奈良登美ヶ丘店	0vk9h0xrcs	5j	gt
+サイゼリヤ イオンモール姫路リバーシティ店	0vptw0vfu1	1o	2r
+サイゼリヤ イオンモール富津店	0wuul16jen	1o	9j
+サイゼリヤ イオンモール富谷店	13d1k18qpc	1o	hk
+サイゼリヤ イオンモール小山店	0yzhh16ivp	1o	vu
+サイゼリヤ イオンモール川口店	0xy3g169xu	1o	cb
+サイゼリヤ イオンモール常滑	0vwby102bq	2y	rt
+サイゼリヤ イオンモール徳島	0u50w0v8gy	4a	pz
+サイゼリヤ イオンモール新利府 南館	139pj18y8h	1o	h8
+サイゼリヤ イオンモール新利府 南館	139x318y95	5j	h8
+サイゼリヤ イオンモール日吉津	0x3sa0sowl	1o	1f0
+サイゼリヤ イオンモール旭川西	1ezyt1buoa	1o	65
+サイゼリヤ イオンモール旭川駅前	1exmx1bx3r	1o	65
+サイゼリヤ イオンモール明和店	0v93u0zlwg	1o	f
+サイゼリヤ イオンモール木曽川	0wwap0zy96	1o	r0
+サイゼリヤ イオンモール東久留米	0xqw815uqo	1o	us
+サイゼリヤ イオンモール東員店	0wa5r0zj9g	1o	i
+サイゼリヤ イオンモール桑名店	0wavh0zpqw	1o	k
+サイゼリヤ イオンモール浜松志都呂	0vi0311tyc	1o	1cv
+サイゼリヤ イオンモール猪名川店	0vxt30wxk5	1o	34
+サイゼリヤ イオンモール甲府昭和店	0xhf113plz	1o	l5
+サイゼリヤ イオンモール盛岡	168yb197zd	1o	o0
+サイゼリヤ イオンモール石巻	13jf019kth	1o	hx
+サイゼリヤ イオンモール神戸南	0vfn80wiw5	5j	37
+サイゼリヤ イオンモール福岡伊都店	0t3m20lzec	1o	13c
+サイゼリヤ イオンモール福津	0thbp0mhry	5j	13e
+サイゼリヤ イオンモール秋田	16580177na	1o	164
+サイゼリヤ イオンモール綾川	0ujog0tuso	4a	1dr
+サイゼリヤ イオンモール鈴鹿	0vvgq0zfm5	5j	r
+サイゼリヤ イオンモール銚子店	0xobo18jxo	1o	ac
+サイゼリヤ イオンモール長久手	0wit110jng	2y	sr
+サイゼリヤ イオンモール香椎浜	0t9tt0mct2	2y	13b
+サイゼリヤ イオンモール高松	0urdp0u0jl	2y	1dt
+サイゼリヤ イオンモール鶴見緑地店	0viih0xd45	1o	ey
+サイゼリヤ イオン一関	14l8i1992w	2y	nh
+サイゼリヤ イオン三田ウッディタウン	0vybx0wjsg	5j	2f
+サイゼリヤ イオン三田ウッディタウン店	0vydk0wjuw	1o	2f
+サイゼリヤ イオン上越	10rm3134u8	5j	sw
+サイゼリヤ イオン南松本	0yqm412iap	5j	1ab
+サイゼリヤ イオン名古屋東店	0wkg810f80	2y	rb
+サイゼリヤ イオン多賀城店	136oq190r7	1o	hd
+サイゼリヤ イオン小野店	0vu9t0w0hc	1o	2u
+サイゼリヤ イオン御経塚店	0zgu90zkrr	1o	zt
+サイゼリヤ イオン御経塚店	0zgzp0zk9z	1o	zt
+サイゼリヤ イオン戸畑	0ts8e0n6yi	5j	12a
+サイゼリヤ イオン新潟東店	12f3h14ywp	1o	ta
+サイゼリヤ イオン明石	0vgnd0w0h9	5j	30
+サイゼリヤ イオン札幌麻生店	1diy719qis	5j	6b
+サイゼリヤ イオン東戸塚店	0x2lt15xd6	1o	10l
+サイゼリヤ イオン松江	0x5700s0gb	2y	oj
+サイゼリヤ イオン白根店	1230114rg2	1o	t9
+サイゼリヤ イオン相模原店	0xc3515m8u	5j	115
+サイゼリヤ イオン石巻東店	13hx719tb5	1o	hx
+サイゼリヤ イオン稲毛店	0xij9172jc	1o	97
+サイゼリヤ イオン穂波店	0t8790mvm4	1o	13w
+サイゼリヤイオン笠間店	0z4qw17el6	w	185
+サイゼリヤ イオン米沢店	12eyd173j1	5j	ke
+サイゼリヤ イオン茅ヶ崎中央	0wvc515l4a	2p	11b
+サイゼリヤ イオン赤羽北本通り店	0xt5e16aht	1o	u5
+サイゼリヤ イオン鎌取店	0xcpo178w0	1o	98
+サイゼリヤ イオン高槻	0vuh20xj2e	5j	fv
+サイゼリヤ イコアス千城台店	0xhhx179rh	1o	9b
+サイゼリヤ いこらも-る泉佐野	0uwux0wurc	5j	fg
+サイゼリヤ イズミヤ八幡	0vuo30xohe	5j	1c
+サイゼリヤ イトーヨーカドー八王子店	0xinh15cnm	1o	u3
+サイゼリヤ イトーヨーカドー大和鶴間店	0x7a615p9s	1o	102
+サイゼリヤ イトーヨーカドー横浜別所店	0x1gw15zz4	1o	10k
+サイゼリヤ イトーヨーカドー武蔵小杉駅前店	0xdta164tr	1a	107
+サイゼリヤ イトーヨーカドー湘南台店	0wzoy15ok4	1o	11d
+サイゼリヤ イトーヨーカドー石巻あけぼの店	13jgl19lfs	1o	hx
+サイゼリヤ イトーヨーカドー立場店	0x1b015smo	1o	10o
+サイゼリヤ イトーヨーカドー茅ヶ崎店	0wv0r15lbu	2p	11b
+サイゼリヤ イトーヨーカドー長野店	0zozg12zog	2y	1at
+サイゼリヤ いわき内郷店	10jmg18qwa	1o	13y
+サイゼリヤ いわき大原	10db918ryy	1o	13y
+サイゼリヤ インターヴィレッジ大曲店	1d8a81a0nf	1o	4n
+サイゼリヤ ウエストコート姪浜店	0t3z10m4hj	1o	13c
+サイゼリヤ ウニクス上里店	0yswp151zi	5j	bu
+サイゼリヤ ウニクス南古谷店	0y34k15tsz	5j	cd
+サイゼリヤ エコール・ロゼ店	0v2vd0xe4n	2y	f2
+サイゼリヤ エミオ武蔵境店	0xnkh15vx6	1o	uy
+サイゼリヤ エムズタウン幸手店	0yfr4169bm	1o	ce
+サイゼリヤ オアシス玉川駅前店	0vhef0x67p	1o	es
+サイゼリヤ お花茶屋駅前店	0xr1s16ivt	1o	vf
+サイゼリヤ カインズモール千葉NT店	0xvgy17533	5j	9d
+サイゼリヤ カナートモール松原店	0v8t30xbwf	1o	fa
+サイゼリヤ カラフルタウン岐阜店	0wxgc0zupw	1o	lx
+サイゼリヤ ガーデンパーク和歌山店	0uipb0wh8w	1o	au
+サイゼリヤ ガーデンモール木津川店	0vjsu0xwfy	1o	1m
+サイゼリヤ キャナルシティ博多店	0t4oe0mbam	y	138
+サイゼリヤ クロスコート秋津店	0xtg315s9e	1o	uu
+サイゼリヤ グリナード永山店	0xhyf15on9	1o	uc
+サイゼリヤ コピオ相模原インター店	0xexy15dmk	1o	116
+サイゼリヤ コムボックス光明池店	0v0nq0x66d	1o	e1
+サイゼリヤ さいたま原山店	0y0p11669t	1o	bm
+サイゼリヤ さいたま宮原店	0y5s2161c6	1o	bg
+サイゼリヤ さいたま新都心駅前店	0y2ex162yk	1o	bi
+サイゼリヤ さいたま西堀店	0xzvp1631z	1o	bf
+サイゼリヤ サニーサイドモール小倉	0tn930nfkw	5j	129
+サイゼリヤ サミット成城	0xi8g160qe	5j	tz
+サイゼリヤ サミット松戸新田	0xugn16p38	3v	9v
+サイゼリヤ サミット横浜岡野	0x4te16152	5j	10v
+サイゼリヤ サミット王子	0xsci16b5h	1o	u5
+サイゼリヤ サンポップマチヤ店	0xqox16ea1	1o	ve
+サイゼリヤ ザ・モールみずほ店	0xu2315h2o	1o	v5
+サイゼリヤ スマーク伊勢崎	0z0s21580v	1o	16f
+サイゼリヤ セブンパークアリオ柏	0xxpr16w6j	1o	9w
+サイゼリヤ セブンパーク天美店	0v9xp0xb84	1o	fa
+サイゼリヤ セレオ西八王子店	0xk3m15e70	1o	u3
+サイゼリヤ セントラルシティ和歌山店	0ufbj0wjj9	1o	au
+サイゼリヤ そよら上飯田	0wkyw10a8z	1o	r8
+サイゼリヤ そよら今治馬越	0u4lu0rtjv	4a	qg
+サイゼリヤ そよら入曽駅前	0xxt815n0y	1o	cx
+サイゼリヤ そよら成田ニュータウン	0xtgj17hmc	2y	9p
+サイゼリヤ そよら武蔵狭山	0xzre15ldu	1o	cx
+サイゼリヤ そよら海老江	0vi300x65j	2y	es
+サイゼリヤ そよら福井開発	0ygww0ysrm	1o	11r
+サイゼリヤ そよら金剛	0v2mu0xcen	2y	ez
+サイゼリヤ そよら長原駅前店	0vapx0xdpq	5j	ei
+サイゼリヤ タワーズイースト市川南口	0xplp16o5y	5j	9n
+サイゼリヤ ダイエー西台店	0xu351665r	1o	uv
+サイゼリヤ つくば松代	0yg2i172qn	5j	17b
+サイゼリヤ テラスウォーク一宮店	0wtc2101mx	1o	r0
+サイゼリヤテラスウォーク一宮店	0wtof101qt	w	r0
+サイゼリヤ テラッセ納屋橋店	0wib7107g2	1o	r5
+サイゼリヤ トキハわさだタウン	0s9lt0otm0	4w	dk
+サイゼリヤトーホーシネマズ岡南店	0vfga0ttb4	4i	mv
+サイゼリヤ ドンキホーテ後楽園店	0xnw316ca1	1o	ul
+サイゼリヤ ドンキホーテ綾瀬店	0x4qw15myl	1o	11a
+サイゼリヤ ナムコワンダーシティ札幌店	1dh2419m8w	1o	6i
+サイゼリヤ ニューコースト新浦安店	0xj1416pa5	1o	a0
+サイゼリヤ はるひ野店	0xh6k15q2v	2y	10d
+サイゼリヤ パピオスあかし店	0ve920w4t8	1o	30
+サイゼリヤ パピオスあかし店	0veeg0w5eo	w	30
+サイゼリヤ パワーモール前橋みなみ店	0yzz814xjk	1o	16g
+サイゼリヤ ビックカメラ千葉駅前	0xgme1744v	3y	96
+サイゼリヤ ビバシティ彦根	0wo6m0ytzb	5j	xj
+サイゼリヤ ビバモールさいたま新都心店	0y1x516324	1o	bf
+サイゼリヤビバモール寝屋川店	0vnfv0xjnu	w	f3
+サイゼリヤ ビバモール本庄店	0ytfi154j9	1o	cm
+サイゼリヤ ビビット南船橋	0xmgv16ur2	5j	a6
+サイゼリヤ ピエスタ小牧店	0wsj210ejx	1o	rp
+サイゼリヤ フィールズ南柏店	0xylf16rr0	1o	9w
+サイゼリヤ フェアモール松任店	0zeks0zj6o	1o	zn
+サイゼリヤ フォルテ八王子	0xm0h15d84	1o	u3
+サイゼリヤ フォルテ我孫子	0y16f16vr1	1o	9q
+サイゼリヤ フォルテ森永橋店	0x9og166ed	2y	10z
+サイゼリヤ フォルテ羽生	0ymnr15vdk	2y	d3
+サイゼリヤ フォルテ羽生店	0ymny15vdm	5j	d3
+サイゼリヤ フォルテ船橋	0xoze16tol	2y	a6
+サイゼリヤ フォレオ大津一里山	0w3gj0y5h1	5j	xh
+サイゼリヤ フォレオ大阪ドームシティ店	0vfw80x5xz	5j	et
+サイゼリヤ フレスポしんかな店	0v7w20x956	5j	e4
+サイゼリヤ フレスポ長田店	0vgoc0xf1x	1o	f9
+サイゼリヤ ブランチ福岡下原店	0taz40medp	1o	13b
+サイゼリヤ ブルメール舞多聞	0vfek0w9iq	5j	39
+サイゼリヤ ブルメール舞多聞店	0vfgi0w9ll	2y	39
+サイゼリヤ プレナ幕張店	0xje016ybk	1o	99
+サイゼリヤベルク	0xa0b166g6	w	10z
+サイゼリヤ ベルクフォルテ行徳店	0xlrm16q27	1o	9n
+サイゼリヤ ベルコート尾張旭店	0wlok10knz	1o	rq
+サイゼリヤ ベルファ都島	0vjfv0xabi	5j	ew
+サイゼリヤ ベルマージュ堺店	0v8t30x7r1	1o	e6
+サイゼリヤ マグスミノエ	0vbbn0x5ij	5j	ec
+サイゼリヤ マルエツ東習志野店	0xnhy16zsb	2y	a6
+サイゼリヤ マルエツ長津田駅前店	0xai815sbi	x	10u
+サイゼリヤ ミスターマックス春日SC	0sy2d0mepg	5j	12x
+サイゼリヤ ミスターマックス橋本店	0t26g0m462	1o	13c
+サイゼリヤ みずほ台店	0xxwg15wjd	1o	c7
+サイゼリヤ メガステージ白河店	10owd17a94	5j	155
+サイゼリヤ モザイクモール港北	0xc8e15yn0	1o	10w
+サイゼリヤ モリーブ守山店	0wajy0ya7z	1o	xi
+サイゼリヤ ヤオコー南流山店	0xxn116ncy	1o	9z
+サイゼリヤ ヤオコー平塚宮松町店	0wvco15h5a	1o	10e
+サイゼリヤ ヤオコー所沢有楽町店	0xukm15pxo	1o	ch
+サイゼリヤ ユニバーサルシティ和幸ビル	0vft90x390	5j	en
+サイゼリヤ ゆめタウンサンピアン	0rhsg0n2km	5j	ys
+サイゼリヤ ゆめタウンはません店	0rdi50mzmh	1o	yr
+サイゼリヤ ゆめタウン八女	0sbpx0mlu7	1o	125
+サイゼリヤ ゆめタウン出雲	0wygi0rc59	1o	od
+サイゼリヤ ゆめタウン博多	0t66m0mbbg	5j	13b
+サイゼリヤ ゆめタウン姫路店	0vt4d0vfxn	1o	2r
+サイゼリヤ ゆめモール下関店	0tz0s0ngm2	1o	j9
+サイゼリヤ ユーカリが丘店	0xon5177cg	1o	91
+サイゼリヤ ヨシヅヤ津島	0wivh0zw6a	5j	s7
+サイゼリヤ ヨークタウン北金目店	0wxrs15bxw	1o	10e
+サイゼリヤ ライフガーデン佐倉店	0xokz17c1n	5j	91
+サイゼリヤ ラスパ西大和店	0v7y10xp29	1o	g0
+サイゼリヤ ラパークいわき店	10gs518u0z	5j	13y
+サイゼリヤ ららぽーと南館1階店	0xma416umd	5j	a6
+サイゼリヤ ららぽーと柏の葉	0y2d416rfl	1o	9w
+サイゼリヤ リバーサイド千秋	11fa114cob	2y	tr
+サイゼリヤ りんくうシークル	0uvrh0ws8g	5j	fg
+サイゼリヤ りんくうシークル店	0uvtm0wsdk	1o	fg
+サイゼリヤ リンクスクエア新宿店	0xmcv168an	1o	v2
+サイゼリヤ ワンズモール	0xk1v174co	1o	97
+サイゼリヤ ヴェルサウォーク西尾店	0vuwl10kb2	1o	sj
+サイゼリヤ 万願寺店	0xl3215miz	1o	up
+サイゼリヤ 三ツ境eモール店	0x5fh15sa1	1o	10r
+サイゼリヤ 三好店	0wcqq10l4j	1o	qz
+サイゼリヤ 三宮センター街	0vhkj0wk7g	5j	36
+サイゼリヤ 三島南店	0wduk14ja2	1o	1ca
+サイゼリヤ 三島萩店	0wgv514j08	1o	1ca
+サイゼリヤ 三木福井店	0vohd0w4yc	1o	2e
+サイゼリヤ 三田慶大前店	0xjdh16bim	1o	v3
+サイゼリヤ 三郷イトーヨーカドー店	0xygf16k0i	1o	bs
+サイゼリヤ 三郷中央駅前店	0xwzt16luz	1o	bs
+サイゼリヤ 三郷店	0xyy816kd0	1o	bs
+サイゼリヤ 三雲店	0vaq90zem2	1o	j
+サイゼリヤ 三鷹駅南口店	0xnhj15xd8	1o	ty
+サイゼリヤ 上植野店	0w03z0xobu	1o	1f
+サイゼリヤ 上越モール店	10no313699	1o	sw
+サイゼリヤ 下北沢南口店	0xkeb165nv	5j	tz
+サイゼリヤ 下総中山店	0xoly16r0p	1o	a6
+サイゼリヤ 与野本町駅前店	0y17v162dx	1o	bf
+サイゼリヤ 両国駅前	0xn2y16f7p	5j	ub
+サイゼリヤ 中央通り大町店	1350618qnn	5j	h7
+サイゼリヤ 丸亀町グリーン	0uqnb0u43v	1o	1dt
+サイゼリヤ 久居インターガーデン店	0vgzc0zahp	1o	l
+サイゼリヤ 久米川駅前店	0xraq15qfy	1o	uu
+サイゼリヤ 亀戸北口店	0xn9m16hsu	1o	v0
+サイゼリヤ 二俣川店	0x5gz15uxo	w	10m
+サイゼリヤ 五反田西口店	0xhlf169vk	1o	u8
+サイゼリヤ 京急久里浜駅前店	0wn9l16899	1o	110
+サイゼリヤ 京急大森町駅前店	0xdld16ajc	1o	ue
+サイゼリヤ 京王八王子駅ビル店	0xk5z15gj1	1o	u3
+サイゼリヤ 京都一乗寺店	0w8iz0xudp	1o	18
+サイゼリヤ 京都唐橋店	0w3m40xqli	1o	15
+サイゼリヤ 京都四条烏丸店	0w5il0xs1j	1o	11
+サイゼリヤ 京都河原町通店	0w5wh0xsqp	1o	12
+サイゼリヤ 京都西院駅前店	0w5pa0xpuz	1o	16
+サイゼリヤ 今福鶴見駅前	0vifa0xclg	5j	ef
+サイゼリヤ 仙台駅西口店	134z918r23	5j	h7
+サイゼリヤ 仙川店	0xkf915z91	1o	vh
+サイゼリヤ 伊丹市役所前店	0vorn0x07l	1o	2j
+サイゼリヤ 伊勢原	0x01915cni	5j	zy
+サイゼリヤ伊勢原coma店	0wzxu15ea0	5j	zy
+サイゼリヤ 伊勢小木店	0v3dz0zul1	1o	2
+サイゼリヤ 伊勢崎カインズ店	0z0co152cr	1o	16f
+サイゼリヤ 伏見下鳥羽店	0w0qn0xqvy	1o	13
+サイゼリヤ 伏見醍醐店	0w1500xvsh	1o	13
+サイゼリヤ 佐倉西志津店	0xo33175x2	1o	91
+サイゼリヤ 佐江戸店	0x92215x85	1o	10w
+サイゼリヤ 倉敷平田	0vbr40tiw4	5j	mo
+サイゼリヤ 倉敷平田店	0vbql0tiuz	2y	mo
+サイゼリヤ 入間市役所前	0xxu515kac	5j	bx
+サイゼリヤ 八丁堀	0xlne16e4k	1o	u0
+サイゼリヤ 八千代大和田新田店	0xphx171o5	1o	92
+サイゼリヤ 八千代緑が丘店	0xpp2170ud	1o	92
+サイゼリヤ 八戸ラピア	17zg71a36d	1i	1bh
+サイゼリヤ 八王子オクトーレ店	0xk4315g6k	1o	u3
+サイゼリヤ 八王子みなみ野駅前店	0xi6i15fev	1o	u3
+サイゼリヤ 八王子めじろ台店	0xin415dwp	1o	u3
+サイゼリヤ 八王子東中野店	0xijo15lxa	1o	u3
+サイゼリヤ 八田店	0wgxe1041e	1o	r7
+サイゼリヤ 六甲アイランド店	0vhey0wq8w	1o	3a
+サイゼリヤ 六甲道駅前店	0vjbp0wnu8	1o	3b
+サイゼリヤ 兵庫川西矢問店	0vugx0x0qp	1o	2w
+サイゼリヤ 刈谷店	0w5wd10f1w	1o	r1
+サイゼリヤ 初石店	0y1p916oqz	1o	9z
+サイゼリヤ 前橋インター店	0z3bx14s5z	1o	178
+サイゼリヤ 前橋天川店	0z2qs14ym7	1o	16g
+サイゼリヤ 加古川野口店	0vm3i0vuiq	1o	2l
+サイゼリヤ 加須浜町店	0ykbe1619i	w	bz
+サイゼリヤ 北巽店	0veqr0xc87	1o	er
+サイゼリヤ 北心斎橋	0vghg0x830	5j	eb
+サイゼリヤ 北新横浜店	0x9c9161dl	1o	10p
+サイゼリヤ 北松戸店	0xvc716okv	1o	9v
+サイゼリヤ 北浦和西口店	0y0nc163sx	1o	bl
+サイゼリヤ 北赤羽駅前店	0xu1e168pl	1o	u5
+サイゼリヤ 北鴻巣店	0ygst15rro	5j	dd
+サイゼリヤ 千日前アムザ店	0vfoo0x89c	1o	eb
+サイゼリヤ 千葉あすみが丘店	0x9q017fnc	1o	98
+サイゼリヤ 千葉おゆみ野店	0xbxi178dx	5j	98
+サイゼリヤ 千葉スキップ天台店	0xi5p173y4	1o	97
+サイゼリヤ 千葉中央店	0xgdh174l2	1o	96
+サイゼリヤ 千葉出洲港店	0xfpg1743b	w	96
+サイゼリヤ 千葉加曽利店	0xh1a177kp	1o	9b
+サイゼリヤ 千葉富士見店	0xggv1748v	5j	96
+サイゼリヤ 千葉富士見店	0xgs1173vz	1o	96
+サイゼリヤ 千葉寺店	0xf7t175l8	1o	96
+サイゼリヤ 千葉道場店	0xh0q175em	5j	9b
+サイゼリヤ 千葉鵜の森店	0xdw9175za	1o	96
+サイゼリヤ 半田山代店	0vxa3108mz	5j	r3
+サイゼリヤ 南林間駅前店	0x7lf15ogh	1o	102
+サイゼリヤ 南池袋公園前店	0xpkt1694v	1o	vi
+サイゼリヤ 南流山店	0xy9o16nxd	1o	9z
+サイゼリヤ 南砂町駅前店	0xky816i48	5j	v0
+サイゼリヤ 南行徳駅前店	0xlcp16nlx	1o	9n
+サイゼリヤ 南越谷駅前通り店	0y0xq16f8j	1o	d9
+サイゼリヤ 印西牧の原店	0xvfu1788j	1o	9d
+サイゼリヤ 卸町駅北口店	1349o18ugu	1o	h6
+サイゼリヤ 厚木中町店	0x3h915ia4	5j	100
+サイゼリヤ 厚木林店	0x4xi15h27	1o	100
+サイゼリヤ 古河今泉店	0ypic16an5	1o	17j
+サイゼリヤ 台原店	136yd18qg8	1o	h7
+サイゼリヤ 吉川工場	0y4zx16j0i	w	c1
+サイゼリヤ 吉川栄店	0y1tx16k79	1o	c1
+サイゼリヤ 名古屋新栄スポルト店	0whut109oj	1o	r5
+サイゼリヤ 名古屋猪高台店	0wjf210g9w	5j	rb
+サイゼリヤ 名古屋笠寺店	0wceh10ae5	2y	ra
+サイゼリヤ 名古屋藤が丘effe店	0wjh810hfj	1o	rb
+サイゼリヤ 名古屋金屋店	0wl3n10cf7	1o	rd
+サイゼリヤ 名駅スパイラルタワーズ店	0wido106wt	1o	r7
+サイゼリヤ 吹田末広店	0vn8q0xah4	1o	e0
+サイゼリヤ 呉広店	0uivy0r1tm	1o	p0
+サイゼリヤ 和泉和気店	0v0z00x2da	1o	e1
+サイゼリヤ 品川区役所前店	0xgb216add	1o	u8
+サイゼリヤ 四日市小杉店	0w4880zlg7	1o	6
+サイゼリヤ 四日市羽津店	0w4g30znnr	1o	6
+サイゼリヤ 四条寺町店	0w5pf0xslb	1o	12
+サイゼリヤ 四条河原町駅前	0w5n60xss9	5j	11
+サイゼリヤ 四葉店	0xtms164e2	1o	uv
+サイゼリヤ四葉店	0xt2x164ni	w	uv
+サイゼリヤ 四街道南店	0xkd7178nf	1o	9f
+サイゼリヤ 四谷三丁目店	0xmgr169lg	1o	um
+サイゼリヤ 国分寺駅北口商店街店	0xnlx15r63	1o	u9
+サイゼリヤ 国立駅南口店	0xnbu15oh3	5j	ua
+サイゼリヤ 土浦田中店	0yhbw179rf	1o	17k
+サイゼリヤ 地下鉄赤塚店	0xssi163rw	w	vc
+サイゼリヤ 垂水海岸通り店	0vcqb0w8pz	w	39
+サイゼリヤ 城陽アルプラザ	0vt850xu12	5j	1h
+サイゼリヤ 埼大前店	0y031160oy	1o	bk
+サイゼリヤ 堺和田店	0v33z0x7k1	1o	e5
+サイゼリヤ 堺岩室店	0v2vt0xav7	1o	ez
+サイゼリヤ 堺深井店	0v59x0x7qo	1o	e3
+サイゼリヤ 堺筋本町	0vgw40x8dr	5j	eb
+サイゼリヤ 堺筋浪速警察署前	0veso0x8em	5j	eo
+サイゼリヤ 多治見住吉店	0wvuz10p9p	1o	lq
+サイゼリヤ 大井松田店	0wvcy150ub	1o	101
+サイゼリヤ 大和つきみ野店	0x8sh15oxa	1o	102
+サイゼリヤ 大和郡山店	0vcni0xvfv	1o	g6
+サイゼリヤ大和郡山店	0vcgn0xvga	5j	g6
+サイゼリヤ 大垣イオンタウン店	0wxpj0zn7p	1o	lr
+サイゼリヤ 大垣楽田店	0wym80zmyu	1o	lr
+サイゼリヤ 大宮西口シーノ店	0y383161tc	1o	bi
+サイゼリヤ 大府明成店	0w75310c24	1o	rm
+サイゼリヤ 大津今堅田店	0wewy0y4cf	1o	xh
+サイゼリヤ 大田原店	1057f16vx4	5j	vs
+サイゼリヤ 大船松竹S.C	0wwny15vki	5j	11f
+サイゼリヤ 大船駅前店	0wwp315v6c	1o	11f
+サイゼリヤ 大阪ガーデンシティ店	0vi640x7d4	w	ee
+サイゼリヤ 大阪南港ATC店	0vdf10x1ak	1o	ec
+サイゼリヤ 大阪樋之口店	0vixk0x9be	1o	ee
+サイゼリヤ 大須301ビル店	0whnp108gg	1o	r5
+サイゼリヤ 天満屋ハピータウン岡南店	0vare0tvoh	1o	mw
+サイゼリヤ 天白中平店	0wdzh10fhl	1o	rc
+サイゼリヤ 天神橋筋六丁目店	0viz60x8ue	1o	ee
+サイゼリヤ 太子町	0vsgr0vahy	5j	2q
+サイゼリヤ 奈良学園前店	0vhbm0xrim	1o	gb
+サイゼリヤ 奈良葛城店	0v1rp0xpyq	1o	gv
+サイゼリヤ 姫路グランフェスタ	0vs4d0vhlo	5j	2r
+サイゼリヤ 姫路市役所前店	0vr500vheg	1o	2r
+サイゼリヤ 姫路野里店	0vt4m0vj6m	1o	2r
+サイゼリヤ 宇治里尻店	0vx460xvix	1o	1j
+サイゼリヤ 宇都宮元今泉店	0zhps16oi0	1o	vt
+サイゼリヤ 安城城南店	0w1rq10lrx	5j	ro
+サイゼリヤ 富士中島店	0wi4113yz4	1o	1cj
+サイゼリヤ 富士青島店	0whh614141	5j	1cj
+サイゼリヤ 富山ファボーレ	0zppw10sxw	1o	iv
+サイゼリヤ 富山掛尾店	0zpsu10wa0	1o	iv
+サイゼリヤ 寒川店	0wwsm15khp	1o	11b
+サイゼリヤ 小倉駅前あるあるCity店	0trk90nbuz	1o	128
+サイゼリヤ 小山神鳥谷店	0yxot16exh	5j	vu
+サイゼリヤ 小田原ダイヤ街店	0wp1x152aa	1o	105
+サイゼリヤ 小田原鴨宮店	0wqzq154ji	1o	105
+サイゼリヤ 小田急マルシェ中央林間	0x8mh15obz	2y	102
+サイゼリヤ 小田急相模原駅前店	0x96n15mkd	1o	10f
+サイゼリヤ 小金井貫井南店	0xmuu15sgq	1o	ui
+サイゼリヤ 尾西開明店	0wtwd0zy3c	1o	r0
+サイゼリヤ 山形下条店	1358l17k95	1o	k1
+サイゼリヤ岐阜薮田店	0wzs90ztwf	w	lx
+サイゼリヤ 岡山富田店	0vdg80tu0y	1o	mw
+サイゼリヤ 岡山駅東口	0vfme0tu3l	5j	mv
+サイゼリヤ 岡崎井田	0w3jz10tew	5j	rr
+サイゼリヤ 岡崎日名北	0w3fj10rfp	5j	rr
+サイゼリヤ 岩槻駅東口ワッツ店	0y6pz167m1	1o	bj
+サイゼリヤ 岸和田カンカンベイサイドモール店	0v0b30wxzk	1o	f5
+サイゼリヤ 島忠ホームズ川崎大師店	0xavo16aps	1o	10a
+サイゼリヤ 島忠ホームズ新山下	0x3cu164zb	2y	10i
+サイゼリヤ 川口上青木店	0xx2k169za	1o	cb
+サイゼリヤ川口江戸袋店	0xwvv16c2n	55	cb
+サイゼリヤ 川崎長沢店	0xfre15vp2	1o	108
+サイゼリヤ 川西能勢口駅前店	0vs600x1aq	1o	2w
+サイゼリヤ 市原南国分寺台店	0x7l01746d	1o	9m
+サイゼリヤ 市原姉崎店	0x6og16yqd	1o	9m
+サイゼリヤ 市川インター店	0xoeu16pdj	1o	9n
+サイゼリヤ 市川菅野店	0xpbm16p7v	1o	9n
+サイゼリヤ 常盤平駅前店	0xvcs16rgo	1o	9v
+サイゼリヤ 幕張店	0xken16ytj	1o	9a
+サイゼリヤ 幡ヶ谷駅前店	0xlp7166bn	1o	v2
+サイゼリヤ 広島アルパーク	0ut2k0qkdy	1o	pe
+サイゼリヤ 広島アルパーク	0ut3d0qkbd	5j	pe
+サイゼリヤ 広島本通り	0uuj60qphf	5j	p7
+サイゼリヤ 府中けやき通り店	0xl7f15qzx	1o	uj
+サイゼリヤ 府中西府店	0xlf115pdg	1o	uj
+サイゼリヤ 弁天町駅前店	0vfua0x4zm	1o	eq
+サイゼリヤ 弘前さくら野	1860s17xgx	2y	1br
+サイゼリヤ 弘前ヒロロ	185b517wdi	1o	1br
+サイゼリヤ 御陵溝浦店	0w3r20xmx4	1o	1a
+サイゼリヤ 心斎橋GATE	0vfws0x82w	5j	eb
+サイゼリヤ 志木柏店	0xxc715y22	1o	cf
+サイゼリヤ 恵比寿駅東口店	0xj9a168x9	1o	v2
+サイゼリヤ 愛知東海店	0w8fo108u3	1o	s3
+サイゼリヤ 成東店	0xff217q52	5j	9l
+サイゼリヤ 成田ユアエルム店	0xs0i17i4j	5j	9p
+サイゼリヤ 成田郷部	0xu5c17iva	5j	9p
+サイゼリヤ 我孫子新田店	0y06w16vyo	1o	9q
+サイゼリヤ 戸塚平戸店	0x25c15ybt	1o	10l
+サイゼリヤ 戸田駅前店	0xwj0165nc	1o	cg
+サイゼリヤ 戸越銀座店	0xgvk169fb	5j	u8
+サイゼリヤ 所沢航空公園東店	0xuvb15r41	1o	ch
+サイゼリヤ 新大阪駅西宮原	0vkvu0x7bh	5j	ep
+サイゼリヤ 新宿区役所前店	0xmwb168d7	5j	um
+サイゼリヤ 新宿小滝橋通店	0xn83167vy	w	um
+サイゼリヤ 新宿西口エルタワー店	0xmti167vc	1o	um
+サイゼリヤ 新小岩駅前店	0xop116k8n	1o	vf
+サイゼリヤ 新川崎スクエア店	0xbvo165z5	1o	10b
+サイゼリヤ 新座栗原店	0xs5c15whn	1o	ci
+サイゼリヤ 新座駅前店	0xvcx15wz6	7	ci
+サイゼリヤ 新横浜アリーナ通り店	0x8s6161ny	1o	10p
+サイゼリヤ 新潟紫竹山	12dd814vjj	5j	t7
+サイゼリヤ 新潟近江	12d5d14shd	5j	t7
+サイゼリヤ 新潟青山店	12czm14qfx	1o	td
+サイゼリヤ 新百合ヶ丘駅北口店	0xfz515t45	1o	10d
+サイゼリヤ 新羽駅前店	0xa52161am	1o	10p
+サイゼリヤ 方南町駅前店	0xm5x164uh	1o	ur
+サイゼリヤ 日ノ出町駅前店	0x3r7162ev	1o	10i
+サイゼリヤ 日暮里東口店	0xpnn16did	1o	ve
+サイゼリヤ 日立森山店	0zexx186um	1o	17v
+サイゼリヤ 日進竹の山店	0whbl10io6	1o	rz
+サイゼリヤ 日野駅前店	0xltr15kcx	1o	up
+サイゼリヤ 明石鳥羽店	0vgh60w2la	1o	30
+サイゼリヤ 春日井松本店	0wqc810hki	1o	s0
+サイゼリヤ 春日部梅田店	0y9j316b7z	1o	ck
+サイゼリヤ 昭和橋店	0wf1l10610	5j	r6
+サイゼリヤ 昭島昭和店	0xo8815id0	1o	uq
+サイゼリヤ 月島店	0xkjp16eif	1o	u0
+サイゼリヤ 有明フロンティアビル店	0xi3z16f5s	1o	v0
+サイゼリヤ 朝霞台店	0xwbv15zey	1o	cl
+サイゼリヤ 朝霞幸町店	0xubn15zla	1o	cl
+サイゼリヤ 木更津朝日店	0wz2916qgh	1o	9s
+サイゼリヤ 本八幡北口パティオ店	0xp2v16pm2	1o	9n
+サイゼリヤ 本厚木ミロード店	0x3b415i5p	1o	100
+サイゼリヤ 本羽田店	0xbox16akl	1o	ue
+サイゼリヤ 本藤沢店	0wwra15q4q	1o	11d
+サイゼリヤ 本郷三丁目店	0xo1p16cr0	2y	ul
+サイゼリヤ 札幌駅北口店	1dg2419rie	1o	6b
+サイゼリヤ 杉並今川店	0xovt160xa	1o	ur
+サイゼリヤ 杉戸店	0ycy116ad5	1o	cn
+サイゼリヤ 東保木間店	0xuif16glb	y	vj
+サイゼリヤ 東名川崎インター店	0xeny15ygv	1o	109
+サイゼリヤ 東向島駅前	0xpcq16hbs	1o	ub
+サイゼリヤ 東大阪若江南店	0ver40xg9r	1o	f9
+サイゼリヤ 東大阪西岩田店	0vfun0xfmg	1o	f9
+サイゼリヤ 東川口店	0y09816bi1	1o	cb
+サイゼリヤ 東広島西条中央店	0uw040rb6w	1o	pj
+サイゼリヤ 東急ストア仲町台店	0xaof15zga	1o	10w
+サイゼリヤ 東新井町店	0xuv715r4f	4b	ch
+サイゼリヤ 東新小岩店	0xpb416kq8	1o	vf
+サイゼリヤ 東村山	0xs3m15qnv	5j	uu
+サイゼリヤ 東松山砂田店	0ydvd15m0y	1o	co
+サイゼリヤ 東武曳舟店	0xoo816h14	1o	ub
+サイゼリヤ 東浦和店	0xzx11688w	1o	cb
+サイゼリヤ東習志野店 マルエツ東習志野店	0xni416zrw	5j	a6
+サイゼリヤ 東陽町駅前店	10idg135rc	w	t4
+サイゼリヤ 東青梅店	0xu9315bor	5j	vl
+サイゼリヤ 松原西大塚店	0v8kh0xd7d	1o	fa
+サイゼリヤ 松戸五香店	0xunh16szf	1o	9v
+サイゼリヤ 松戸八柱店	0xug316qpg	1o	9v
+サイゼリヤ 松本中央	0ysiv12jaw	5j	1ab
+サイゼリヤ 松本平田店	0ypmu12iaf	w	1ab
+サイゼリヤ 松本駅前店	0ysbp12iah	1o	1ab
+サイゼリヤ 松阪アドバンスモール	0v6xn0ze6i	5j	j
+サイゼリヤ 板橋大山駅前店	0xr5i1687i	1o	uv
+サイゼリヤ 板橋東口店	0xqyj169oy	1o	u5
+サイゼリヤ 枚方市役所前	0vr620xjkr	5j	fb
+サイゼリヤ 柏増尾台店	0xwye16spz	1o	9w
+サイゼリヤ 栃木石橋店	0zapw16l67	1o	vo
+サイゼリヤ 栄センタービル店	0wi7z108g7	1o	r5
+サイゼリヤ根岸駅前店	0x1jf1630i	5j	10s
+サイゼリヤ 桐生相生店	0z5rs15en4	1o	16u
+サイゼリヤ 桑名	0wb9l0zr1r	5j	k
+サイゼリヤ 桜田東店	131ul17k8p	1o	k1
+サイゼリヤ 桜街道店	0xqgf15lwp	5j	ut
+サイゼリヤ 梅田センタービル	0viq30x856	1o	ee
+サイゼリヤ 楽々園	0us4f0qh4m	5j	p8
+サイゼリヤ横浜ビジネスパーク店	0x4f81604c	3g	10j
+サイゼリヤ 横浜ベイクォーター前店	0x5ja162fx	5j	10t
+サイゼリヤ 横浜上永谷駅前店	0x0cr15y7y	1o	10q
+サイゼリヤ 横浜六角橋店	0x70t162as	1o	10t
+サイゼリヤ 武蔵小杉横須賀線駅前店	0xdkt1657g	1o	107
+サイゼリヤ 武蔵小金井南口店	0xnfm15t5k	1o	ui
+サイゼリヤ 武蔵新城駅前店	0xent162ql	1o	107
+サイゼリヤ 水戸元吉田店	0z1t617vo6	1o	17y
+サイゼリヤ 水戸笠原店	0z1gn17twm	1o	17y
+サイゼリヤ 水沢あてるい	151eb19ccn	1o	nq
+サイゼリヤ 氷川台駅前店	0xra1165da	1o	vc
+サイゼリヤ 江坂ハンズ前店	0vmop0x7p3	1o	e0
+サイゼリヤ 江戸川南篠崎店	0xmsn16nyg	1o	uz
+サイゼリヤ 江戸川春江店	0xnao16ms1	3	uz
+サイゼリヤ 江戸川松本店	0xoq816llh	1o	uz
+サイゼリヤ 江田駅東店	0xcbw15wv1	1o	10y
+サイゼリヤ 池田IKEDIA	0vrmq0x273	1o	fd
+サイゼリヤ 池袋60階通り2号店	0xpqc16983	1o	vi
+サイゼリヤ 池袋芸術劇場前店	0xpph168q9	1o	vi
+サイゼリヤ 河内長野松ヶ丘店	0v17w0xchx	1o	ez
+サイゼリヤ 河口湖インター	0x6eg149i3	5j	kw
+サイゼリヤ 沼津寿店	0wef314f81	1o	1cu
+サイゼリヤ 沼津駅前店	0wdb214fab	5j	1cu
+サイゼリヤ 泉ヶ丘駅前店	0v2lt0x918	1o	e5
+サイゼリヤ 泉大津虫取店	0v2mk0x0x7	1o	fi
+サイゼリヤ 洋光台店	0wzbr160gm	1o	10s
+サイゼリヤ 津チャム店	0vkv10zdza	1o	l
+サイゼリヤ 津田沼南口店	0xmpu16wpd	1o	a5
+サイゼリヤ津駅	0vkv20zdz6	1o	l
+サイゼリヤ 津高茶屋	0vgju0zeav	5j	l
+サイゼリヤ 流山青田店	0y2tc16p46	1o	9z
+サイゼリヤ 浅草新仲見世通店	0xobx16fej	w	u7
+サイゼリヤ 浜松渡瀬店	0vioh1227t	1o	1cv
+サイゼリヤ 浦和東口店	0xzl2164wo	1o	bl
+サイゼリヤ 浦和西口店	0xzrd164kv	1o	bl
+サイゼリヤ 海老名ビナプラス店	0x49515kag	5j	111
+サイゼリヤ 清水インター店	0w7wg13lra	1o	1da
+サイゼリヤ 港北ニュータウン中央店	0xbuk15yd0	1o	10w
+サイゼリヤ 港南中学校前	0xi4116bsr	5j	v3
+サイゼリヤ 湘南台ウエストプラザ店	0wzyx15pw2	1o	11d
+サイゼリヤ 瀬谷阿久和店	0x3wb15svg	1o	10r
+サイゼリヤ瀬谷阿久和店	0x48w15sth	w	10r
+サイゼリヤ瀬谷阿久和店	0x51615yf0	w	10j
+サイゼリヤ 焼津店	0vv9c137zo	5j	1d0
+サイゼリヤ 熊本下通店	0rfle0my83	1o	yp
+サイゼリヤ 熊野前店	0xr7b16dhp	1o	ve
+サイゼリヤ 牛込柳町店	0xncv16a18	1o	um
+サイゼリヤ 狛江東野川店	0xj5u15ym1	1o	v4
+サイゼリヤ 狭山ヶ丘店	0xvsf15m7e	5j	ch
+サイゼリヤ 狭山富士見店	0xyr215mtv	1o	cx
+サイゼリヤ 猿江店	0xmdr16gm5	w	v0
+サイゼリヤ 獨協大学前駅東口	0xyjl16fuc	5j	d4
+サイゼリヤ 生麦駅前店	0x7ld165ib	1o	10z
+サイゼリヤ 田町駅東口八千代橋店	0xixr16bpx	1o	v3
+サイゼリヤ 甲府アルプス通り店	0xjpj13qy3	1o	l7
+サイゼリヤ 甲府向町店	0xjfn13w6o	1o	l7
+サイゼリヤ 町田忠生店	0xdeh15m4g	1o	v6
+サイゼリヤ 町田相原店	0xg1215fhx	1o	v6
+サイゼリヤ 町田金井	0xdk415pu5	5j	v6
+サイゼリヤ 白井市役所前店	0xufw16za4	1o	a1
+サイゼリヤ 白石ガーデンプレイス店	1de7p19v0j	1o	6h
+サイゼリヤ 百万遍店	0w7nl0xti9	1o	18
+サイゼリヤ 盛岡フェザン店	1689h19au3	1o	o0
+サイゼリヤ 目黒通り碑文谷店	0xhmm1673w	1o	v7
+サイゼリヤ 相模原田名店	0xc3q15gac	1o	114
+サイゼリヤ 相模原陽光台店	0xc6515j1t	1o	114
+サイゼリヤ 相模大野モアーズ店	0xahi15ns3	1o	115
+サイゼリヤ 石和20号店	0xj2x13x0t	1o	l9
+サイゼリヤ 石岡店	0yovp17gpi	1o	182
+サイゼリヤ 石神井公園駅前店	0xqr8160wa	1o	vc
+サイゼリヤ 磯子駅前店	0x07b161o2	1o	10s
+サイゼリヤ神奈川工場	0x3lr15p7t	47	102
+サイゼリヤ 神戸ハーバーランドセンタービル	0vglw0wjc5	5j	36
+サイゼリヤ 神戸ハーバーランドセンタービル店	0vgno0wjbw	1o	36
+サイゼリヤ 神戸伊川谷インター店	0vgfk0w6ej	1o	3c
+サイゼリヤ 神戸国際会館前	0vhm10wkj4	5j	36
+サイゼリヤ 神戸脇浜	0vicq0wlxi	5j	36
+サイゼリヤ 神戸谷上	0vn4r0wiug	5j	38
+サイゼリヤ 福井武生店	0y3dv0ymg9	5j	11u
+サイゼリヤ 福井駅前店	0yfcu0yro9	1o	11r
+サイゼリヤ 福山駅前RiM-f	0v1v70smq2	5j	po
+サイゼリヤ 福島南沢又店	1239217t74	1o	15b
+サイゼリヤ 福島矢野目店	1252917ul8	1o	15b
+サイゼリヤ福島西沢又店	1239g17t7d	3n	15b
+サイゼリヤ 福島駅東口店	121wu17utw	1o	15b
+サイゼリヤ 福生加美平店	0xr7415f5g	5j	v9
+サイゼリヤ 秋田OPA店	169fu1753n	1o	164
+サイゼリヤ 秋葉原中央通り店	0xnj716dk0	1o	u6
+サイゼリヤ 稲毛オーツーパーク店	0xjlu174e4	5j	97
+サイゼリヤ 稲毛海岸14号店	0xi5q171pt	1o	97
+サイゼリヤ 稲毛海岸駅前店	0xhxv170yi	1o	99
+サイゼリヤ 立川ビックカメラ店	0xndc15m1d	1o	vb
+サイゼリヤ 立川ビックカメラ店	0xndc15m1d	3y	vb
+サイゼリヤ第2駐車場	0y6hs163sv	5k	bo
+サイゼリヤ 笹塚駅前店	0xkn8167x9	w	v2
+サイゼリヤ 笹塚駅前店	0xley165oc	1o	v2
+サイゼリヤ 筑紫野ベレッサ店	0sth80mlem	1o	13h
+サイゼリヤ 箕面萱野店	0vs7b0x735	1o	fl
+サイゼリヤ 籠原17号店	0yojn15f1e	1o	cu
+サイゼリヤ 紙屋町本通駅前	0uumc0qp64	5j	p7
+サイゼリヤ 綱島イトーヨーカドー店	0xaqt162sx	1o	10p
+サイゼリヤ 綱島樽町店	0xafq1636a	1o	10p
+サイゼリヤ 綾瀬タウンヒルズ店	0x34j15n5m	1o	11a
+サイゼリヤ 綾瀬寺尾中店	0x4zh15msg	w	11a
+サイゼリヤ 綾瀬駅前店	0xsa416hny	2y	vj
+サイゼリヤ 緑花台店	0w9vs10cyq	1o	rj
+サイゼリヤ 練馬春日店	0xr4g163x7	1o	vc
+サイゼリヤ 舞浜イクスピアリ	0xibz16mhe	1o	a0
+サイゼリヤ 船橋海神店	0xo6016su0	1o	a6
+サイゼリヤ 船橋芝山店	0xoz116wqw	1o	a6
+サイゼリヤ 船橋金杉店	0xq3u16whu	1o	a6
+サイゼリヤ 船橋馬込店	0xqyu16v06	1o	a6
+サイゼリヤ 芦花公園店	0xkhs161gt	1o	tz
+サイゼリヤ 花小金井店	0xpru15t1w	1o	ug
+サイゼリヤ 若葉店	0y6sd15lt6	1o	c4
+サイゼリヤ 茗荷谷店	0xor216axm	1o	ul
+サイゼリヤ 茨城守谷駅前店	0y70k16ub8	5j	17q
+サイゼリヤ 茨木安威店	0vtkf0xd72	1o	fo
+サイゼリヤ 草加バイパス店	0xyxo16emi	w	d4
+サイゼリヤ 草津エイスクエア	0w7cb0y7m1	5j	xt
+サイゼリヤ 草津矢倉店	0w5ts0y6yh	1o	xt
+サイゼリヤ 荒川沖店	0ycyz178g2	1o	17k
+サイゼリヤ 蒲生四丁目店	0viax0xbfv	1o	ef
+サイゼリヤ 蒲田西口店	0xcv216999	5j	ue
+サイゼリヤ 蕨店	0xx7m1667q	1o	d6
+サイゼリヤ 薬院ビジネスガーデン店	0t4130majv	1o	136
+サイゼリヤ 藤代店	0y4fu173sw	1o	17i
+サイゼリヤ 藤沢エスタ店	0wvaw15rsx	1o	11d
+サイゼリヤ 藤沢大庭店	0wxjc15ofh	1o	11d
+サイゼリヤ 藤沢柄沢店	0wwr115ss6	1o	11d
+サイゼリヤ 藤沢羽鳥店	0wvsd15p1f	1o	11d
+サイゼリヤ 藤沢高倉店	0x1ij15qro	1o	11d
+サイゼリヤ 行徳駅前店	0xm4w16omj	5j	9n
+サイゼリヤ 袖ヶ浦蔵波台店	0x3g216vdd	1o	a9
+サイゼリヤ 西中田店	12zs118qna	1o	h3
+サイゼリヤ 西友福生店	0xqrk15ffk	5j	v9
+サイゼリヤ 西国分寺店	0xnj615q1f	w	u9
+サイゼリヤ 西宮福祉センター前店	0vkvo0ww5f	1o	3j
+サイゼリヤ 西宮高木店	0vm9u0wx50	1o	3j
+サイゼリヤ 西小山駅ビル店	0xgwh167ys	1o	u8
+サイゼリヤ 西新PLACE店	0t4220m7bv	1o	13a
+サイゼリヤ 西新井宿店	0xygc16ati	1o	cb
+サイゼリヤ 西新井西口店	0xt8816f01	1o	vj
+サイゼリヤ 西春日井豊山店	0wo3l108o2	5j	sl
+サイゼリヤ 西落合店	0xp7k166ij	1o	um
+サイゼリヤ 西葛西駅南口店	0xkm416kdi	1o	uz
+サイゼリヤ 西鉄大橋駅西口	0t25l0mckz	5j	137
+サイゼリヤ 豊中日出町	0vlq10x660	3n	fq
+サイゼリヤ 豊四季店	0y0am16qxe	1o	9w
+サイゼリヤ 豊川南大通店	0vrm9118ew	5j	sm
+サイゼリヤ 豊橋曙店	0vk6411asr	1o	sp
+サイゼリヤ 豊洲プライムスクエア店	0xjqc16fn9	1o	v0
+サイゼリヤ 豊田宮町	0wc1r10puf	5j	sq
+サイゼリヤ 豊田広川店	0wbou10tof	1o	sq
+サイゼリヤ 豊田梅坪店	0wdw510slz	1o	sq
+サイゼリヤ 越谷ツインシティ店	0y20k16eq9	1o	d9
+サイゼリヤ 越谷大里店	0y4c416efh	2y	d9
+サイゼリヤ 足利八幡店	0yznl15ofo	5j	w3
+サイゼリヤ 足立伊興店	0xupo16e7g	1o	vj
+サイゼリヤ 足立新田店	0xssy16bpt	1o	vj
+サイゼリヤ 郡山城清水店	118ts17nzg	1o	15f
+サイゼリヤ 野田愛宕店	0y6lp16kgc	1o	ab
+サイゼリヤ 金山駅北店	0wgik10806	1o	r5
+サイゼリヤ 金沢文庫店	0wvxy161i6	1o	10x
+サイゼリヤ 金沢杜の里店	0zhjm0zrd4	1o	zu
+サイゼリヤ 金沢諸江店	0zkge0zo4t	1o	zu
+サイゼリヤ 金沢駅西口	0zj690zog0	5j	zu
+サイゼリヤ 鈴鹿南江島店	0vt3z0zjzp	1o	r
+サイゼリヤ 銀座インズ店	0xlfj16d2a	5j	u0
+サイゼリヤ 銚子春日店	0xp6w18mbm	1o	ac
+サイゼリヤ 錦糸町楽天地店	0xn3y16gyr	1o	ub
+サイゼリヤ 鎌倉駅前	0wtyu15wk8	5j	11f
+サイゼリヤ 長原インター店	0vamy0xdq0	1o	ei
+サイゼリヤ 長岡インター	11duq14a7d	5j	tr
+サイゼリヤ 長津田店	0xa5215sgd	1o	10u
+サイゼリヤ 長浜店	0wydx0ywpt	1o	xx
+サイゼリヤ 長野茅野	0yag812vw7	5j	1am
+サイゼリヤ 長野西尾張部店	0zoj9131w5	1o	1at
+サイゼリヤ 長野駅前店	0zobf12zen	1o	1at
+サイゼリヤ 門真四宮店	0vko70xgzw	1o	ft
+サイゼリヤ 阪急ディオス北千里	0vrgq0x8q5	5j	e0
+サイゼリヤ 阪急上新庄駅前店	0vm1c0xaki	1a	em
+サイゼリヤ 阪急六甲駅北口店	0vjtg0wngt	1o	3b
+サイゼリヤ 阪急岡町駅店	0vol20x57u	1o	fq
+サイゼリヤ 阪急桂駅西口店	0w3ul0xnkl	1o	1a
+サイゼリヤ 阪急高槻市駅前	0vtqy0xhby	5j	fv
+サイゼリヤ 阪神尼崎駅北口店	0vjsc0x1md	1o	2v
+サイゼリヤ 阿佐ヶ谷駅南口	0xnny16365	1o	ur
+サイゼリヤ 青物横丁店	0xgie16bc2	1o	u8
+サイゼリヤ 静岡下川原店	0w08e13ede	1o	1dc
+サイゼリヤ 静岡千代田店	0w5oj13g68	1o	1db
+サイゼリヤ 香椎フェスティバルガーデン	0t9if0mdf6	5j	13b
+サイゼリヤ 香椎フェスティバルガーデン店	0t9ij0mdcs	1k	13b
+サイゼリヤ 香里園駅前店	0voql0xi1w	1o	f3
+サイゼリヤ駐車場	0wz1z16qfu	5k	9s
+サイゼリヤ駐車場	0xu8m15bp2	5k	vl
+サイゼリヤ 駒沢大学駅東口店	0xi9m1653t	1o	tz
+サイゼリヤ 高円寺駅南口	0xnor1643z	1o	ur
+サイゼリヤ 高塚新田店	0xrug16qba	1o	9v
+サイゼリヤ 高尾駅南口店	0xiwp15bzi	1o	u3
+サイゼリヤ 高岡城東店	0zw9l10i2r	1o	j4
+サイゼリヤ 高崎高関店	0yzzc14s84	1o	178
+サイゼリヤ 高槻西冠店	0vskl0xhcu	1o	fv
+サイゼリヤ 高田馬場南諏訪通り店	0xo57168dg	1o	um
+サイゼリヤ 高石羽衣店	0v5hf0x39l	1o	fw
+サイゼリヤ鶴ヶ峰南口店	0x60u15wfh	5j	10m
+サイゼリヤ 鶴ヶ島駅前店	0y5fm15mkt	1o	cd
+サイゼリヤ 鶴見西口店	0x8o71666i	1o	10z
+サイゼリヤ 鹿嶋チェリオ店	0y7if188v9	5j	18f
+サイゼリヤ 鹿嶋宮中	0y7nj188rm	5j	18f
+サイゼリヤ 黒崎コムシティ店	0tpye0n2nf	1o	127
+サイゼン	0uud90qpci	3d	p7
+メモリアル さいぜん	137s5192yz	4a	hd
+西善寺前	0uyzx0qvi1	31	pd	さいぜんじまえ
+さいぜん内科循環器科クリニック	1dd5h19ssw	2h	6j	さいぜんないかじゅんかんきくりにっく
+西善坊前	0vqtm0rleu	31	ox	さいぜんぼうまえ
+さいぜん内科循環器科クリニック	1dd5h19ssw	2h	6j
+焼肉サイゼン 桜木町野毛店	0x3vm162ix	o	10i
+サイソ	0xmvr169pk	4a	um
+差塩PA (上り) IC	10tfy18ep3	2b	13y	さいそぱーきんぐえりあ
+差塩PA (下り) IC	10t3e18ez0	2b	13y	さいそぱーきんぐえりあ
+佐井村立牛滝小中学校	19mq618lb0	3a	1b8	さいそんりつ うしたきしょうちゅうがっこう
+西蔵寺	0vpca1166r	40	sm	さいぞうじ
+美容室サイゾー	0xe7n1758h	50	96
+へあーさろん さいた	0xawl15mxo	1a	115
+在宅介護支援事業所サイタ	0t12o0sxrf	4b	1eo
+サイタカフェ	0wiw410amp	1a	rf
+財田黒川郵便局	0uag70tlyo	5d	1dg	さいた くろかわ ゆうびんきょく
+イタリアンレストラン さいたけ	0xo9q16bla	w	ul
+サイタジェイピー	0xkjj1683q	4c	v2
+サイタスポーツ	0xnmp181w8	2t	95
+サイタスポーツ千葉蘇我店	0xeir1750z	2t	96
+居酒家 さいたどう	0xoig1689z	7	um
+居酒家 さいたどう 高田馬場店	0xocf168t7	1j	um
+財田西簡易郵便局	0u9mi0tftf	5d	1dg	さいたにし かんいゆうびんきょく
+さいたにや	0t2220szdw	1b	1eo
+さいたにや	0wiul108ap	7	r5
+さいたにや	0wr8g13kic	1k	ku
+サイタニヤ	0z9ou181ka	1a	17w
+さいたにや 泉店	0wixa108tb	7	rf
+サイタブリアバー	0xkd3169kz	1k	v3
+KTM さいたま	0xzhz162fr	2t	bk
+TRIサイタマ	0y72x15zfs	4a	bt
+ドナルド・マクドナルド・ハウス さいたま	0y25r162ta	3c	bf
+パンダスタジオ さいたま	0y463161yh	4b	bi
+ピアノ パワーセンター さいたま	0y4r9161gn	3i	bg
+ロペライオ さいたま	0xvqz16468	4a	cg
+さいたま120年記念花時計	0xzih1644t	57	bl
+さいたまIT・WEB専門学校	0y3ap162p0	41	bi
+さいたまNpoセンター	0xzqw164tt	3o	bl
+さいたまR&Dセンター	0y6a51619h	2n	bg
+さいたまスーパーアリーナ	0y2gn162qh	57	bf	さいたまアリーナ
+デイリーヤマザキ さいたまアリーナ前店	0y29s162hh	2k	bf
+埼玉医大	0y5vp15dq5	31	ct	さいたまいだい
+ダスキンレントオール さいたまイベントセンター	0y3yc168k6	4a	bj
+三井住友銀行 さいたまエリア	0y37x162gw	5g	bi
+さいたまかがやきの里	0y3ly166p1	4b	bo
+日々輝学園高等学校 さいたまキャンパス	0y388162gy	5m	bi
+日本薬科大学 さいたまキャンパス	0y9w4161og	3t	bw
+さいたまクリニック	0y31615pvq	2h	cd
+さいたまグロリアチャペル	0y6l6163sn	4e	bo
+さいたまケアコミュニティそよ風	0y10n165nm	3c	bl
+ゼッテリア さいたまけやきひろば店	0y2ca162qd	z	bf
+さいたまけん	0y77r169hr	21	ck
+埼玉県営大宮公園球場	0y476162xj	2r	bi	さいたま けんえい おおみやこうえん やきゅうじょう
+埼玉縣護國神社	0y4d1162hz	40	bi	さいたまけんごこくじんじゃ
+さいたまけん さやまし メルシ•ハイム	0xzjn15jn3	21	cx
+埼玉県庁	0xzjb1644p	4c	bl	さいたまけんちょう
+埼玉県戸田艇庫第二艇庫	0xvaf16614	4b	cg	さいたまけんとだていこだいにていこ
+さいたまけんりつそうかにしこうとうがつこう	0xyrz16ds7	5m	d4
+埼玉県立飯能高等学校(南校舎)	0xxy815ffi	3u	db	さいたまけんりつはんのうこうとうがっこう（みなみこうしゃ）
+埼玉県立与野高等学校	0y1ls161q1	5m	bf	さいたまけんりつよのこうとうがっこう
+埼玉県立歴史と民族の博物館	0y4hx162ns	51	bi	さいたま けんりつ れきし と みんぞく の はくぶつかん
+スタジオマリオ さいたま/コクーンシティさいたま新都心店	0y2ld1632n	2y	bi
+さいたまこども矯正歯科	0xzql164nc	4n	bl
+さいたまスーパーアリーナ	0y2gn162qh	57	bf	さいたまコミュニティアリーナ
+さいたまコープ	0y1y31648y	2u	bl
+さいたまコープ コーププラザ大宮	0y5vh160yx	5i	bg
+さいたまコープ コーププラザ川越	0y3nr15rkn	5i	cd
+さいたまコープコーププラザ春日部	0y8sz16byc	5i	ck
+さいたまコープ コーププラザ浦和	0xysu165f5	5i	bh
+さいたまコープコープ北越谷	0y3pq16f0b	5i	d9
+さいたまコープ みずほ台	0xyj515wpt	5i	c7
+さいたまコープミニコープ櫛引	0y4fj160rw	5i	bg
+さいたまゴルフクラブ	0y47m15dxa	2l	cj
+Audi さいたまサービスワークショップ	0xzxa162pn	59	bk
+さいたましあわせの里	0y9oe1692h	3o	ck
+ローソン さいたまシティハイツ三橋店	0y43q15z60	2n	bn
+さいたま市民医療センター	0y1gg16077	4v	bn	さいたましみんいりょうセンター
+タカラスタンダード さいたまショールーム	0y3ma15zuj	3d	bn
+光岡自動車 さいたまショールーム	0y5tb160dq	59	bt
+サイタマジハンサービス	0y2l9165cb	59	bm
+さいたまスカッシュスタジアム エスキューブ	0y5j4160yj	2s	bg
+さいたまスタジアム	0xytn165nz	2r	bh
+さいたまスタジアム	0xzf5166s5	2r	bh
+ガモウ さいたまスタジオ	0y2mc162sv	4a	bi
+さいたまスーパーアリーナ	0y2gn162qh	57	bf
+ゴールドジム さいたまスーパーアリーナ	0y2dn162sx	27	bf
+さいたま赤十字病院	0y27z162rt	4v	bf	さいたませきじゅうじびょういん
+さいたまセレモニーホール児玉	0ypuf150ir	4a	cm
+さいたまセレモニーホール深谷	0yo8515dn7	3d	cu
+さいたまセレモニー本部・事務	0yt4g153c7	3d	cm
+バーンリペア さいたまセンター	0xy8n163kr	59	bh
+さいたまセントラルクリニック	0y2ud163lh	2h	bi
+さいたまそうぎ社連盟	0y7yu167mr	2y	bj
+カメラのキタムラ さいたま/そごう大宮店	0y37u1621m	3y	bi
+東京スカイツリー	0xo7116glr	57	ub	さいたまタワー
+さいたまちとせ保育園	0y2j3162dq	49	bf
+さいたまつきの森クリニック	0y6iq16biq	2h	ck
+さいたまデンタルランド	0y6q8167ou	4n	bj
+さいたまドッグラン桃月園	0y3hb15x3q	3k	bn
+さいたまハウジングパーク	0y271161cc	3g	bf
+さいたまはーと(さいたま市自転車まちづくり推進課)	0xzwa163vd	52	bl
+ニッポンレンタカー さいたまバン・トラックセンター	0y2xp163az	39	bi
+サイタマパック	0ym7y15aoj	4a	cu
+医療生協 さいたまふじみ野ケアセンター	0y0n215tsl	2h	bq
+さいたまほのかクリニック	0y5mn165kg	2h	bo
+さいたまほのかクリニック	0y5qw1663b	2h	bo
+さいたまホームズ	0y4t3163z9	3d	bo
+さいたまマック	0y344165bo	4c	bo
+さいたまメディカルタウン	0y2tm163ly	5k	bi
+さいたまメディカルタウン よつば調剤薬局	0y2u0163lu	54	bi
+さいたまメモリアルパーク	0y2q715yw6	3s	bn
+さいたまメンタルクリニック	0y5wn1610h	2h	bg
+クリーニング さいたまや	0x3hx162fi	2i	10i
+町のかじや さいたまや	0x2401607r	36	10k
+さいたまや 川越店	0y3sv15r7c	7	cd
+みそだれやきとり さいたまや 東松山駅前店	0ydas15l36	p	co
+サイタマヤ洋品店	0xnjc16c3z	55	u6
+さいたまや酒店	0y6lu16jvi	1v	ab
+さいたまユースサポートネット	0y5qa164ca	3d	bo
+埼玉りそな銀行 和光市店	0xu6q1618y	5g	c3	さいたまりそなぎんこう
+さいたまりそな銀行 蓮田支店	0y950164cg	5g	d5
+さいたまリバーフロンティア	0yg2915p89	2l	dd
+さいたまロイヤルの園	0y09815zzs	3c	bk
+さいたまロックセキュリティ	0y3e3162m1	4a	bi
+ナチュラルローソン さいたま一の宮通り店	0y3kk162kg	2k	bi
+ビッグ・エー さいたま七里店	0y57r165gn	5i	bo
+西松屋 さいたま七里店	0y59b165gc	55	bo
+見福丼丸 さいたま七里店	0y5dq165el	g	bo
+セブンイレブン さいたま三室店	0y1ip166bs	2n	bm
+セブンイレブン さいたま三橋3丁目店	0y2nl160qp	2n	bi
+ローソン さいたま三橋五丁目店	0y3y615zt5	2n	bn
+ローソン さいたま三橋六丁目店	0y4an15zvv	2n	bn
+ローソン さいたま三橋四丁目店	0y26h160ny	2n	bf
+ウエルシア さいたま三橋店	0y2v3160vs	54	bi
+ビッグボーイ さいたま三橋店	0y3f1160fk	z	bi
+夢庵 さいたま三橋店	0y3ht1603x	7	bi
+業務スーパー さいたま三橋店	0y3ej160e9	2u	bi
+セブンイレブン さいたま三橋総合公園前店	0y3zv1606y	2n	bn
+ローソン さいたま上大久保店	0y0gt1613g	2k	bk
+ミニストップ さいたま上小店	0y2n41615j	2k	bi
+さいたま上峰3丁目	0y10g161yc	5k	bf
+ローソン さいたま上木崎二丁目店	0y1zk1639v	2k	bf
+セブンイレブン さいたま上落合3丁目店	0y24v1626b	2n	bf
+さいたま上落合8丁目	0y2ov1622k	5k	bf
+さいたま上落合8丁目第2	0y2tq16271	5k	bf
+さいたま上落合9丁目	0y31d1620d	5k	bi
+セブンイレブン さいたま上落合9丁目店	0y2t4162de	2n	bi
+ローソン さいたま上落合八丁目店	0y2x61620g	2n	bf
+デイリーヤマザキ さいたま上落合店	0y2a6162h6	2n	bf
+ビッグ・エー さいたま上落合店	0y2341626w	2u	bf
+セブンイレブン さいたま下大久保店	0xzxj160ft	2n	bk
+セブンイレブン さいたま下町3丁目店	0y373162ks	2n	bi
+さいたま下落合2丁目	0y1ld162su	5k	bf
+さいたま下落合2丁目第2	0y1kf16316	5k	bf
+さいたま下落合4丁目第2	0y1wk162d2	5k	bf
+さいたま下落合6丁目第2	0y1fz162la	5k	bf
+さいたま下落合7丁目	0y1h3162tt	5k	bf
+さいたま下落合7丁目第2	0y1bf162kp	5k	bf
+さいたま下落合第2	0y1ll163hm	5k	bl
+西松屋 さいたま与野店	0y291161na	55	bf
+さいたま与野整形外科医院	0y1jz1630p	2h	bf
+笑顔道 さいたま与野整骨院	0y1o6162sq	4f	bf
+さいたま中央クリニック	0y2ty162a1	2h	bf
+さいたま中央フットケア整体院	0y0pg162ge	4f	bf
+岡田電気産業 さいたま中央営業所	0y1ob161fv	4a	bf
+でんきち さいたま中央店	0y1h4162w9	3y	bf
+ネクステージ さいたま中央店	0y0p5161v1	59	bf
+丸亀製麺 さいたま中央店	0y0ib162v6	7	bf
+島忠ホームズ さいたま中央店	0y2s91624k	36	bf
+さいたま中央第2与野本町東2丁目	0y1c41627q	2n	bf
+さいたま中央郵便局	0xyq11646p	5d	bh
+セブンイレブン さいたま中尾バイパス店	0y0v2166j2	2k	bm
+セブンイレブン さいたま中尾バイパス店	0y11b166v5	2n	bm
+セブンイレブン さいたま中尾店	0y0oa167dk	2n	bm
+ファミリーマート さいたま中尾店	0y0fy166w5	2n	bm
+チケパ さいたま中尾第1	0y0su166ya	5k	bm
+セブンイレブン さいたま中尾緑島店	0y0at166yy	2n	bm
+セブンイレブン さいたま中尾駒前店	0y13f166es	2k	bm
+セブンイレブン さいたま中川店	0y32p164wq	2n	bo
+デイリーヤマザキ さいたま中浦和店	0xz2516314	2k	bh
+ファミリーマート さいたま中浦和店	0xyya162st	2k	bk
+ファミリーマート さいたま中浦和店	0xzb81636d	2k	bh
+ファミリーマート さいたま丸ケ崎南店	0y76q164kb	2n	bo
+ファミリーマート さいたま丸ヶ崎店	0y7e1164li	2n	bo
+やない さいたま事業所 エコヤナイ&Y's Homes	0y85l1659y	3d	d5
+ファミリーマート さいたま二ツ宮店	0y27315yo4	2k	bn
+ファミリーマート さいたま二ツ宮店	0y2js15ym3	2k	bn
+セブンイレブン さいたま五関店	0y0t3160a3	2k	bk
+セイコーマート さいたま今羽店	0y6k51620j	2k	bg
+セブンイレブン さいたま今羽町店	0y6yo16250	2n	bt
+セブンイレブン さいたま今羽町東店	0y6rd161py	2k	bg
+さいたま住宅生活協同組合	0xzty16494	4a	bl
+ファミリーマート さいたま佐知川店	0y33f15zcy	2k	bn
+さいたま保護観察所	0xzfk1646j	4c	bl
+ビッグ・エー さいたま元町店	0y0nf1642l	5i	bl
+ローソン さいたま八王子三丁目店	0y1kn161d1	2n	bf
+さいたま公安調査事務所	0xze41646h	4c	bl
+さいたま共済会館	0xzg6164bj	2a	bl
+サイクルベースあさひ さいたま円正寺店	0xyw9167f7	2t	cb
+セブンイレブン さいたま円阿弥2丁目店	0y1tt16193	2n	bf
+ファミリーマート さいたま円阿弥六丁目店	0y25m16136	2k	bf
+さいたま別所4丁目	0xzkj163p7	5k	bl
+ローソン さいたま別所七丁目店	0xyp7163rp	2k	bh
+さいたま別所町	0y7bn160cw	5k	bt
+ビッグ・エー さいたま別所町店	0y78y16002	5i	bg
+ファミリーマート さいたま別所町店	0y7fm15zyv	2k	bg
+さいたま労働基準監督署	0y2cf162uw	4c	bf
+さいたま動物病院	0y5k2163wz	3k	bo
+さいたま動物病院	0y621163rv	3k	bo
+さいたま北区整骨院	0y62o162gw	4f	bg
+flexdream さいたま北店	0y6bo16f7h	59	d9
+カーグラスジェイピー さいたま北店	0y5wr160if	59	bg
+ジャパンミート さいたま北店	0y6h9161k3	5i	bg
+黒田青果 さいたま北店	0y6h9161k4	5i	bg
+レオニダス さいたま北浦和店	0y0o6163sk	1h	bl
+セブンイレブン さいたま北袋町2丁目店	0y2g3163lt	2n	bi
+ローソン さいたま北袋町二丁目店	0y216163sb	2n	bl
+自治医科大学付属 さいたま医療センター	0y3df163tr	4v	bo
+シトロエン さいたま南	0xwym163kb	59	cg
+かつや さいたま南与野店	0y0jn162wv	7	bf
+ベルク さいたま南与野店	0y0gh162jj	2n	bf
+セブンイレブン さいたま南中丸店	0y3qy164gu	2n	bo
+ローソン さいたま南中丸店	0y3vt164nw	2k	bo
+セブンイレブン さいたま南中野北店	0y40j1656r	2k	bo
+シャトレーゼ さいたま南中野店	0y3ko164pa	1h	bo
+買取大吉 さいたま南中野店	0y3ja164m3	38	bo
+ウエルシア さいたま南中野店(保険調剤窓口)	0y3lw1656r	2y	bo
+埼玉土建 さいたま南支部 中央区センター	0y1jd161wk	4b	bf
+ローソン さいたま南本町一丁目店	0xyov165l1	2n	bh
+セブンイレブン さいたま原山1丁目店	0y048165vl	2n	bm
+ファミリーマート さいたま原山二丁目店	0y0zm166c8	2k	bm
+ローソン さいたま原山四丁目店	0y0ih166gu	2n	bm
+ウエルシア さいたま原山店(保険調剤窓口)	0y08a1661f	2y	bm
+さいたま口腔リハビリテーション歯科クリニック	0y2tx163lu	4n	bi
+GFC さいたま吉見店	0ye8t15mrc	3d	co
+ジョイフル さいたま吉野店	0y756160h6	8	bg
+ドラッグストアコスモス さいたま吉野町店	0y6oc161cj	2y	bg
+さいたま商工会議所会館	0xzfi16414	4b	bh
+さいたま商工会議所 大宮支所	0y396161uz	3o	bi
+さいたま商工会議所岩槻支所	0y6qo167nq	3d	bj
+さいたま商工会議所岩槻支所	0y6vf16811	3o	bj
+さいたま商工会議所 総務本部	0xzfj1640w	4c	bh
+アクティ さいたま営業所	0y26t161eq	35	bf
+カクイチ さいたま営業所	0y78g160sx	4a	bg
+ソーゴー さいたま営業所	0y6l71668k	3d	bo
+ティーロジエクスプレス さいたま営業所	0yc0q1601a	3d	cr
+ニップコーポレーション さいたま営業所	0y1yz162ag	3d	bf
+フォーエバーリビングプロダクツジャパン さいたま営業所	0y355161qp	5i	bi
+ミルボン さいたま営業所	0y3kr162bm	3v	bi
+ライト さいたま営業所	0y3yg162zy	4b	bi
+佐川急便 さいたま営業所	0y4yb16033	3b	bg
+豊栄厨房 さいたま営業所	0y27v161wi	1o	bf
+セブンイレブン さいたま土呂2丁目店	0y58x16337	2k	bg
+スターバックス さいたま土呂店	0y57516314	2c	bg
+さいたま土呂町第2	0y5m9162jx	5k	bg
+デイパーク さいたま土手町第1	0y41s162dv	5k	bi
+さいたま地方裁判所	0xzf91643f	56	bl	さいたま地家裁
+さいたま地方裁判所	0xzf91643f	56	bl	さいたま地方・家庭裁判所
+さいたま地方検察庁久喜区検察庁	0yfcq166i5	3w	bv
+さいたま地方検察庁厚生会	0xzfj16469	4c	bl
+さいたま地方検察庁大宮区検察庁	0y4c7162gz	4c	bi
+さいたま地方検察庁川口区検察庁	0xw0d169pi	3w	cb
+さいたま地方検察庁川越支部・川越区検察庁・飯能区検察庁	0y4za15rir	4c	cd
+さいたま地方検察庁所沢区検察庁	0xv9815qk0	3w	ch
+さいたま地方検察庁 熊谷支部	0ylx415jo7	4c	cw
+さいたま地方検察庁秩父区検察庁	0y9u914w76	3w	d1
+さいたま地方検察庁秩父支部	0y9u214w76	3w	d1
+さいたま地方検察庁飯能区検察庁	0xzes15fgl	3w	db
+さいたま地方法務局	0y1qs162e9	4c	bf
+東京法務局	0xmxk16c9b	3w	u6	さいたま地方法務局
+さいたま地方法務局上尾出張所	0y9qd15ztz	3w	bt
+さいたま地方法務局久喜支局	0yfun1653e	4c	bv
+さいたま地方法務局北埼出張所	0yl2015xgn	3d	bz
+さいたま地方法務局坂戸出張所	0y77615l2e	56	c4
+さいたま地方法務局川口出張所	0xw0g169pz	3w	cb
+さいたま地方法務局川越支局	0y3jy15q1t	4c	cd
+さいたま地方法務局志木出張所	0xxn915yis	3w	cf
+さいたま地方法務局 所沢支局	0xvaf15qhq	3w	ch
+さいたま地方法務局 春日部出張所	0y8lg16beq	4c	ck
+さいたま地方法務局春日部出張所	0y9bk16d4k	3w	ck
+さいたま地方法務局本庄出張所	0yryr1546r	3w	cm
+さいたま地方法務局 東松山支局	0ye1k15kvt	3w	co
+さいたま地方法務局熊谷支局	0ylgq15kba	4c	cw
+さいたま地方法務局秩父支局	0yay114wcd	3w	d1
+さいたま地方法務局草加出張所	0xzcv16gan	4c	d4
+さいたま地方法務局越谷支局	0y2ka16gcx	4c	d9
+さいたま地方法務局飯能出張所	0xzf115fgr	4c	db
+さいたま地方法務局鴻巣出張所	0yfmz15u8c	4c	dd
+さいたま地方裁判所	0xzf91643f	56	bl
+さいたま地方裁判所さいたま検察審査会	0xzf71643h	56	bl
+さいたま地方裁判所さいたま簡易裁判所	0xzfc1643e	56	bl
+さいたま地方裁判所久喜簡易裁判所	0yfck166h0	56	bv
+さいたま地方裁判所 川越支部	0y4z715rj7	56	cd
+さいたま地方裁判所川越検察審査会	0y50715rj6	56	cd
+さいたま地方裁判所川越簡易裁判所	0y50615rjk	56	cd
+さいたま地方裁判所本庄簡易裁判所	0ys0f154nm	56	cm
+さいたま地方裁判所秩父支部	0y9tx14w7p	56	d1
+さいたま地方裁判所秩父簡易裁判所	0y9u014w7g	56	d1
+さいたま地方裁判所越谷支部	0y2lj16gbu	56	d9
+さいたま地方裁判所越谷簡易裁判所	0y2lh16gbt	56	d9
+さいたま地方裁判所	0xzf91643f	56	bl	さいたま地裁
+セブンイレブン さいたま堀の内3丁目店	0y3rm162zh	2n	bi
+ローソン さいたま堀崎店	0y5m3164lt	2n	bo
+さいたま堀崎町	0y5wb164b3	5k	bo
+ファミリーマート さいたま堀崎町店	0y5w6164qu	2n	bo
+セブンイレブン さいたま大久保小学校前店	0y0mj16086	2k	bk
+セブンイレブン さいたま大久保店	0y0gn1610w	2n	bk
+ローソン さいたま大和田一丁目店	0y4pf16410	2n	bo
+ローソン さいたま大和田二丁目店	0y54i16434	2n	bo
+スターバックス さいたま大和田店	0y4ob164n5	1b	bo
+ファミリーマート さいたま大和田店	0y5b6163wx	2n	bo
+ファミリーマート さいたま大和田町二丁目店	0y56g1646p	2n	bo
+さいたま大和田駅前	0y55216491	5k	bo
+さいたま大学サッカー場	0xzqo160wz	2s	bk
+スタジオマリオ さいたま/大宮マルイ店	0y3h7161xz	2y	bi
+楊國福 さいたま大宮店	0y3a9162cl	n	bi
+さいたま大宮美顔	0y4yt160hd	50	bg
+セブンイレブン さいたま大宮自衛隊前店	0y4bn160rq	2k	bg
+セブンイレブン さいたま大宮駅東店(大宮駅近辺)	0y3bg162fk	2n	bi
+セブンイレブン さいたま大成町2丁目店	0y3qm161i4	2n	bi
+セブンイレブン さいたま大成町3丁目店	0y4am161cj	2n	bi
+ローソン さいたま大成町二丁目店	0y3zk161hd	2n	bi
+ファミリーマート さいたま大成町四丁目店	0y53v161fg	2n	bg
+セブンイレブン さいたま大戸3丁目店	0xzyl1637d	2n	bf
+さいたま大戸4丁目	0y0gc163ik	5k	bf
+さいたま大戸5丁目	0y0iu163e5	5k	bl
+セブンイレブン さいたま大戸6丁目店	0y0il162xe	2n	bf
+ワークマン さいたま大戸店	0y08m163jo	4a	bf
+セブンイレブン さいたま大牧店	0y0xo168bd	2n	bm
+ウエルシア さいたま大谷口店	0xzey167kw	2y	bh
+セブンイレブン さいたま大谷口店	0xzvs166zr	2n	bh
+徳樹庵 さいたま大谷口店	0xzq11677u	7	bh
+ファミリーマート さいたま大谷口明花店	0xzeb167lu	2n	bh
+セブンイレブン さいたま大谷場店	0xz6x1665y	2n	bh
+ファミリーマート さいたま大門上店	0y1ps16agh	2k	bm
+ファミリーマート さいたま大門上店	0y1u316a78	2k	bm
+ローソン さいたま大門店	0y1kn16a12	2n	bm
+セブンイレブン さいたま大門町1丁目店(大宮駅近辺)	0y3fm162e2	2n	bi
+セブンイレブン さいたま大間木店	0xzqe168q8	2k	cb
+PP さいたま大間木第1	0y0rj167t7	5k	bm
+ファミリーマート さいたま太田窪店	0xz94166ia	2k	bh
+丸亀製麺 さいたま太田窪店	0xzfw166h5	7	bh
+セブンイレブン さいたま奈良町北店	0y6se160dd	2n	bg
+ミニストップ さいたま奈良町店	0y6he160do	2k	bg
+さいたま宇宙劇場ミュージアムショップ スピカ	0y3g51620e	28	bi
+ローソン さいたま宝来店	0y4hm15x9v	2n	bn
+FamilyMart さいたま宮前町店	0y4ts16029	2k	bn
+ソフトバンクショップ さいたま宮原	0y5eb1625q	4d	bg
+セブンイレブン さいたま宮原1丁目西店	0y5gt161yh	2n	bg
+エニタイムフィットネス さいたま宮原店	0y5vd16176	2p	bg
+ベルク さいたま宮原店	0y5oi16285	5i	bg
+徳樹庵 さいたま宮原店	0y6tl160nv	7	bg
+さいたま宮原町2丁目第2	0y5qz161rz	5k	bg
+さいたま宮原町2丁目第3	0y625161e1	5k	bg
+さいたま宮原町3丁目第5	0y60y1615j	5k	bg
+ローソン さいたま宮原町一丁目店	0y5l3161k3	2n	bg
+ファミリーマート さいたま宮原町三丁目店	0y5uc1611b	2k	bg
+チケパ さいたま宮原町第2	0y5z5161h8	5k	bg
+FamilyMart さいたま宮原駅	0y5xx1615c	2k	bg
+デイリーヤマザキ さいたま宮原駅東口店	0y5zi1615w	2k	bg
+ファミリーマート さいたま宮原駅東口店	0y5xw16158	2n	bg
+さいたま宮町3丁目	0y3sd162gj	5k	bi
+さいたま家庭裁判所	0xzfb1643h	56	bl
+さいたま家庭裁判所久喜出張所	0yfdc166h0	56	bv
+裁判所 さいたま家庭裁判所家事部調停係	0xzf81643p	56	bl
+さいたま家庭裁判所川越支部	0y50715rj3	56	cd
+さいたま家庭裁判所熊谷支部	0ylwo15jsg	56	cw
+さいたま家庭裁判所秩父支部	0y9tv14w7x	56	d1
+さいたま家庭裁判所越谷支部	0y2li16gbw	56	d9
+さいたま家庭裁判所 飯能出張所	0xzeo15fht	56	db
+さいたま家庭裁判所飯能出張所・飯能簡易裁判所	0xzdr15fhg	56	db
+さいたま家庭裁判所	0xzfb1643h	56	bl	さいたま家裁
+さいたま少年鑑別所	0xzdf16434	3w	bh
+さいたま屋神保町2号店	0xn8s16cgr	7	u6
+Chocozap さいたま山久保	0y0k11627y	2p	bf
+ガスト さいたま山崎店	0y22616590	1o	bm
+セブンイレブン さいたま山崎店	0y26l165da	2n	bm
+ローソン さいたま岩槻上野四丁目店	0y8me167r2	2n	bj
+ファミリーマート さいたま岩槻城町店	0y6gy168o4	2n	bj
+ローソン さいたま岩槻大口店	0y6ec16bh8	2n	ck
+西松屋 さいたま岩槻店	0y77e169cu	55	ck
+さいたま岩槻病院	0y8un168yz	4v	bj
+ミニストップ さいたま岩槻諏訪店	0y814168h1	2k	bj
+さいたま岸町3丁目	0xz5s164n8	5k	bl
+ローソン さいたま岸町四丁目	0xzhi164my	2k	bl
+セブンイレブン さいたま島小学校前店	0y6451650a	2k	bo
+ファミリーマート さいたま島根店	0y0y51607e	2k	bk
+さいたま川の博物館	0yjho156zu	51	cu
+光徳寺 (さいたま市)	0y4bv1673a	40	bo
+土手町 (さいたま市)	0y45q16294	57	bi
+大原 (さいたま市)	0y275164fl	57	bl
+大原 (さいたま市)	0y2gh163z6	57	bi
+神明 (さいたま市)	0xyw51652i	57	bl
+蓮昌寺 (さいたま市)	0y0ni1658r	40	bl
+錦町 (さいたま市)	0y3bq1629q	57	bi
+関口酒店@さいたま市	0y0va16133	4a	bk
+高砂 (さいたま市)	0xzkj164k1	57	bl
+さいたま市あいぱれっと	0y21j1646o	4c	bl
+さいたま市アーカイブズセンター	0y5e01613t	4c	bg
+さいたま市グリーンライフ猿花キャンプ場	0y44o165co	2f	bo
+さいたま市 コミュニティセンターいわつき	0y6h5167f7	3h	bj
+さいたま市コミュニティバス	0y3g81683c	31	bm
+さいたま市シルバー人材センター	0y1i01625m	3d	bf
+さいたま市シルバー人材センター	0y34n162ke	3d	bi
+さいたま市シルバー人材センター	0y425161zq	4c	bi
+さいたま市シルバー人材センター	0y6mf16865	3d	bj
+さいたま市シルバー人材センター 与野事務所	0y1hy1625n	4c	bf
+スロットアール6 さいたま市のスロ専です	0y26q16bh9	1k	bj
+さいたま市の不動産情報、東浦和、エーライン、賃貸・売買・管理	0y03b168ho	3d	bm
+さいたま市の美容室・美容院:ダン・ラブニール	0y67w161vm	50	bg
+さいたま市の解体業者 雷光(解体工事)	0y345160l1	3d	bi
+さいたま市はるの園	0y7bb1653u	4b	bo
+さいたま市ふれあい広場第13号	0y5hi165yv	3g	bo
+さいたま市みずき園	0y05w162xd	3c	bf
+さいたま市りすの家	0y0a61647c	3g	bl
+さいたま市りすの家	0y5ds163i4	3g	bg
+さいたま市七里支所	0y5dt165xo	4c	bo
+セブンイレブン さいたま市三室	0y1id166bx	2k	bm
+さいたま市三橋総合公園	0y3sv1603o	3g	bn
+さいたま市三橋老人憩いの家	0y32k160nm	3c	bi
+さいたま市上木崎歩道橋	0y1wf163vb	4m	bl
+さいたま市不用品回収 ホワイトロック	0y0vo161pm	3d	bf
+さいたま市与野休日急患診療所	0y1ms161w3	2h	bf
+さいたま市与野医師会事務所	0y1qn1623y	2h	bf
+さいたま市与野文化財資料室	0y1is162ec	51	bf
+さいたま市与野本町デイサービスセンター	0y1q216220	3c	bf
+さいたま市与野消防団上落合分団	0y2mm162c9	4r	bf
+さいたま市与野災害対策庫	0y14t1629p	4b	bf
+八王子公園 さいたま市中央区	0y1cb160zm	3g	bk
+さいたま市中央区上落合	0xzxs161gx	4a	bk
+さいたま市 中央区保健センター	0y1ms162gs	4c	bf
+さいたま市中央区岩崎石油	0y0s8161wo	2e	bf
+さいたま市中央区役所	0y1ly162e3	4c	bf
+さいたま市中央図書館	0xzob164wc	3p	bl
+さいたま市中央消防署	0y1wr16281	4r	bf
+さいたま市保健所	0y0t21627u	3w	bf
+さいたま市保健所 食品衛生課	0y0su1626v	2h	bf
+さいたま市健康福祉センター西楽園	0y5dd15wrq	3c	bt
+さいたま市児童養護施設カルテット	0xzn0160f7	3d	bk
+さいたま市六日町山の家	10kvf14hh8	1v	t3
+さいたま市 別所公民館	0xyyg163pn	3w	bh
+さいたま市動物愛護ふれあいセンター	0xzmp160ri	3w	bk
+さいたま市動物愛護ふれあいセンター	0xzyr164ap	4c	bl
+さいたま市北区クオーレ歯科・矯正歯科クリニック	0y65c160xu	4n	bg
+さいたま市北区の脱毛エステサロン 龍のスミカ	0y6ar162g9	50	bg
+さいたま市北区宮原三丁目自治会館	0y5vl1619b	3h	bg
+さいたま市北区役所	0y5a8161wo	4c	bg
+さいたま市北区役所保健センター	0y5ab161x5	4c	bg
+さいたま市 北区役所 宮原支所	0y5zr1613b	4c	bg
+さいたま市北区障害者生活支援センター	0y5rv161t9	3c	bg
+さいたま市北浦和駅市民の窓口	0y0qd163w9	4c	bl
+さいたま市北消防署	0y6i31616t	4r	bg
+さいたま市北部建設事務所	0y3cc162lo	4c	bi
+さいたま市区画整理支援課	0y1l8162tj	3w	bf
+さいたま市南区	0xzdj163pl	21	bh
+さいたま市南区円正寺	0xz9j167qh	40	bh
+さいたま市南区大谷口	0xzkh167cq	21	bh
+さいたま市南区役所1	0xymv163tx	2n	bh
+さいたま市南区役所2	0xynf163v1	2n	bh
+さいたま市南区役所谷田支所	0xzqx1667d	4c	bh
+さいたま市南区文蔵四丁目	0xxzs165qe	21	d6
+さいたま市南区鹿手袋4-3-4	0xymc1662f	2s	bh
+さいたま市南区鹿手袋4-3-4	0y0a61647c	2s	bl
+さいたま市南消防署	0xy7b1655o	4r	bh
+さいたま市南消防署東浦和出張所	0xzeh167i9	4r	bh
+NACK5スタジアム大宮	0y43o162xf	2r	bi	さいたま市営大宮公園サッカー場
+市営大宮球場	0y4kw163h5	2s	bi	さいたま市営大宮球場
+さいたま市営大宮駅東口大門町自転車駐車場	0y3e1162lt	5k	bi
+さいたま市営桜木駐車場	0y3m1161rb	5k	bi
+さいたま市営浦和北公園	0y0a61647c	3g	bl
+さいたま市営浦和北公園	0y0aa163kh	3g	bf
+浦和市営球場	0y0j1164um	2r	bl	さいたま市営浦和球場
+さいたま市営霊園思い出の里	0y47v166kw	3d	bo
+さいたま市図書館 与野図書館西分館	0y1gy161hy	3p	bf
+さいたま市国際交流センター	0xzog164wb	3h	bl
+さいたま市園芸植物園	0y1i11696h	3g	bm
+さいたま市在宅介護支援センターハートランド武蔵浦和	0xyyu163l3	3c	bh
+さいたま市大原サッカー場	0weug10bet	2s	ri
+さいたま市大原サッカー場	0y2g4163yr	2s	bi
+さいたま市大原テニス場	0y22q164bp	2s	bl
+市営大宮球場	0y4kw163h5	2s	bi	さいたま市大和田公園野球場
+さいたま市大宮ふれあい福祉センター	0y426161zr	4b	bi
+NACK5スタジアム大宮	0y43o162xf	2r	bi	さいたま市大宮公園サッカー場
+さいたま市大宮区	0y2zd162lb	4n	bi
+さいたま市大宮武道館専用駐車場	0y5j6164l9	5k	bo
+さいたま市大宮消防団北部分団	0y4l6162to	4r	bi
+さいたま市大宮消防団片柳分団	0y3lm1655u	4r	bo
+さいたま市大宮消防署氷川参道出張所	0y2yj162qq	4r	bi
+さいたま市大宮災害対策庫	0y5vb162p8	4b	bg
+市営大宮球場	0y4kw163h5	2s	bi	さいたま市大宮球場
+さいたま市大宮盆栽美術館	0y52q162wh	51	bg
+さいたま市大宮駅支所	0y3e41622t	4c	bi
+さいたま市大崎むつみの里	0y1iy1699r	3c	bm
+さいたま市大崎公園	0y31v168hf	3g	bm
+さいたま市大砂土ふれあいの里	0y5r9162dc	3w	bg
+さいたま市天沼老人憩いの家	0y3bx16372	3c	bi
+さいたま市子ども家庭総合センター	0y1qu163qy	3w	bl
+さいたま市子育て支援センター	0y1j5162dy	3h	bf
+さいたま市子育て支援センターうらわ	0xziv164rz	49	bl
+さいたま市子育て支援センターきた	0y64z160ys	3o	bg
+さいたま市子育て支援センターみぬま	0y4z51648o	3h	bo
+さいたま市子育て支援センターよの	0y1is162ed	3o	bf
+さいたま市宇宙劇場	0y3ha1620e	51	bi
+さいたま市宮原支所	0y5yz1613v	4c	bg
+さいたま市宮原老人憩いの家	0y6hq16170	3c	bg
+さいたま市岩槻人形博物館	0y6rx16823	51	bj
+さいたま市岩槻人形博物館	0y7oo167rq	51	bj
+ふくふく-さいたま市岩槻区	0y6dm167j5	1a	bj
+仲町 (さいたま市岩槻区)	0y6e5168en	57	bj
+さいたま市岩槻区 久伊豆神社	0y694168ko	57	bj
+さいたま市岩槻区 久伊豆神社	0y7fh168pe	57	bj
+さいたま市岩槻区役所 東岩槻支所	0y7na169af	4c	ck
+さいたま市岩槻区裏慈恩寺	0xqyp16cmw	40	ve
+さいたま市岩槻区西町	0y6ul16791	21	bj
+さいたま市岩槻文化公園体育館	0y5bo164y7	2r	bo
+さいたま市岩槻文化公園体育館	0y683169rr	2r	bj
+さいたま市岩槻本丸公民館	0y72g168hi	3h	bj
+さいたま市岩槻消防署	0y75t166rd	4r	bj
+さいたま市岩槻消防署城南出張所	0y63x16851	4r	bj
+公園(さいたま市市営住宅)	0y6r51630k	3g	bo
+さいたま市市民活動サポートセンター	0xznx164wc	3w	bl
+さいたま市広域拠点備蓄倉庫	0y65v161ut	4b	bg
+さいたま市役所	0xzw1163v8	4c	bl
+さいたま市役所	0y0ns166tc	4c	bm
+さいたま市役所さんのすぐ横!キックボクシング&ボディメイク Sun Gym	0y3hx162nh	2p	bi
+さいたま市役所七里コミュニティセンター	0y4h016633	4c	bo
+さいたま市役所三橋プール	0y4ji15z7d	34	bn
+さいたま市役所下落合コミュニティセンター	0y1od1636f	3h	bf
+さいたま市役所下落合プール	0y1oi162fj	34	bf
+さいたま市役所与野休日急患診療所	0y1qh1623p	2h	bf
+さいたま市役所与野本町コミュニティセンター	0y1l01626b	3h	bf
+さいたま市役所与野西北放課後児童クラブ	0y1w7160ym	4c	bf
+さいたま市役所中尾放課後児童クラブ	0y0fv166oj	4c	bm
+さいたま市役所保健福祉局保健部動物愛護ふれあいセンター	0xzmp160rc	3k	bk
+さいたま市役所保健福祉局保健部食肉衛生検査所	0y2mx162fv	4c	bf
+埼玉縣信用金庫 さいたま市役所出張所	0xzvb163xp	5g	bl
+さいたま市役所 別館	0xzx6163v1	4c	bl
+さいたま市役所北区役所区民生活部日進支所	0y4qh160t5	4c	bg
+さいたま市役所北教育相談室	0y5f11613a	4c	bg
+さいたま市役所南浦和コミュニティセンター	0xzcf165x8	4c	bh
+さいたま市役所原山放課後児童クラブ	0y0d81661g	4c	bm
+さいたま市役所善前放課後児童クラブ	0xz8o166zb	4c	bh
+さいたま市役所土合放課後児童クラブ	0xzob162dr	4c	bk
+さいたま市役所土器の館	0y423162ud	4c	bi
+さいたま市役所城南放課後児童クラブ	0y5lv1691h	4c	bj
+さいたま市役所堀崎公園	0y5kt164jv	4c	bo
+さいたま市役所大久保放課後児童クラブ	0y0px16087	4c	bk
+さいたま市役所大宮体育館	0y4mf163sx	2s	bo
+さいたま市役所大砂土放課後児童クラブ	0y5r6162d8	4c	bg
+さいたま市役所大谷場放課後児童クラブ	0xz52165nz	4c	bh
+さいたま市役所天沼児童センター	0y3bw1636z	3d	bi
+さいたま市役所 子ども未来局 総合療育センター ひまわり学園	0y4gr15zku	3d	bn
+さいたま市役所宮原コミュニティセンター	0y7d4160eu	4c	bt
+さいたま市役所 宮原児童センター	0y6hs1616x	4c	bg
+さいたま市役所岩槻在宅介護支援センター	0y6p9167mn	4c	bj
+さいたま市役所岩槻放課後児童クラブ	0y6xb167yu	4c	bj
+さいたま市役所岩槻郷土資料館	0y6d4167jt	51	bj
+さいたま市役所常盤放課後児童クラブ	0y0ge163so	4c	bl
+ボンドール さいたま市役所店	0xzw0163uq	1f	bl
+さいたま市役所建設局下水道部下水処理センター	0y2wz1641u	4c	bo
+さいたま市役所建設局下水道部南下新井汚水処理場	0y4sr16a6s	4c	bj
+さいたま市役所心身障害者地域デイケア施設第1やまぶき	0y8x7167j5	4c	bj
+さいたま市役所恭慶館	0y0hl163sb	4c	bl
+さいたま市役所教育委員会生涯学習部与野図書館	0y1p9162ev	43	bf
+さいたま市役所教育委員会生涯学習部中央図書館	0xznr164wl	3p	bl
+さいたま市役所教育委員会生涯学習部大宮図書館	0y3q4162r6	3p	bi
+さいたま市役所 教育委員会 生涯学習部 東浦和図書館	0y0o8166ym	3p	bm
+さいたま市役所教育委員会生涯学習部生涯学習総合センター大宮北公民館	0y3qf162jw	3d	bi
+さいたま市役所教育委員会生涯学習部馬宮図書館	0y39315y8m	3p	bn
+さいたま市役所文化センター	0xyhq1658y	4c	bh
+さいたま市役所文蔵放課後児童クラブ	0xy2b165pq	4c	d6
+さいたま市役所新開放課後児童クラブ	0xz2h161qw	4c	bk
+さいたま市役所春野老人憩いの家	0y75b165ld	4c	bo
+さいたま市役所木崎放課後児童クラブ	0y1i4164hi	4c	bl
+さいたま市役所本庁舎	0xzvt163xo	2n	bl
+さいたま市役所 本館	0xzw2163ur	4c	bl
+さいたま市役所柏崎放課後児童クラブ	0y5g016868	4c	bj
+さいたま市役所植水支所	0y2dp15zpq	4c	bn
+さいたま市役所植水放課後児童クラブ	0y2dg15zqm	4c	bn
+さいたま市役所 水といこいの広場・白幡	0xy61164cu	4c	bh
+さいたま市役所水とふれあいの広場・上峰	0y123161fl	4c	bf
+さいたま市役所浦和別所放課後児童クラブ	0xz3l163wo	4c	bh
+さいたま市役所浦和区役所健康福祉部保健センター	0xzv6163r9	4c	bl
+さいたま市役所 消防庁舎別館	0xzxz163vi	4c	bl
+さいたま市役所環境局施設部粗大ごみ受付センター	0y1m6162d5	4c	bf
+さいたま市役所環境局資源循環推進部大崎清掃事務所	0y1ct168zd	4c	bm
+さいたま市役所社会福祉・教育施設五反田会館	0y4gu164m0	4c	bo
+さいたま市役所神田放課後児童クラブ	0y0xk160xe	4c	bk
+さいたま市役所 第二別館	0xzxx163tn	4c	bl
+さいたま市役所老人福祉センター いこい荘	0y1pj162eg	4c	bf
+さいたま市役所 老人福祉センター 寿楽荘	0y006160mm	4c	bk
+さいたま市役所老人福祉センター槻寿苑	0y4a11692a	4c	bj
+さいたま市役所西与野コミュニティホール	0y1h4161hz	3h	bf
+さいたま市役所 西会議棟	0xzv5163rx	4b	bl
+さいたま市役所西部文化センター	0y47f15zpy	3h	bn
+さいたま市役所見沼区役所区民生活部片柳支所	0y3lr165t8	4c	bo
+さいたま市役所辻放課後児童クラブ	0xxp2164uf	4c	cg
+さいたま市役所鈴谷放課後児童クラブ	0y0n1162qq	4c	bf
+さいたま市役所高砂放課後児童クラブ	0xzhy164px	4c	bl
+さいたま市思い出の里市営霊園	0y45z166dc	3s	bo
+さいたま市放課後児童クラブ	0y5rw163wd	3h	bo
+さいたま市教育委員会	0xzxx163to	3d	bl
+さいたま市教育研究所	0xzb81648a	2n	bl
+さいたま市・整体エコードー	0y6sg163jl	4f	bo
+さいたま市文化センター	0xyh716595	3i	bh
+さいたま市文化会館	0xzul162k0	3i	bk
+さいたま市 新車 中古車 ナカジマ大宮店	0y2mq160p2	59	bi
+さいたま市日進支所	0y4mr16123	4c	bg
+さいたま市日進職業センター	0y5oj160xq	3c	bg
+さいたま市本郷老人憩いの家	0y6du162df	3c	bg
+さいたま市杉の子園	0y07a162ws	3c	bf
+さいたま市東大宮放課後児童クラブ	0y6gk163us	3h	bo
+さいたま市桜区	0xz5a162ch	4c	bk
+さいたま市桜区 こども英語教室 アルク Kiddy CAT 英語教室 GENKids	0xz7y161sf	41	bk
+さいたま市桜区のヘアーサロン フレンズ	0xz8y162qd	50	bk
+さいたま市桜区 一心館 接骨院・合気道	0xz13162nu	4f	bk
+さいたま市桜区土合支所	0xz5a162gy	4c	bk
+さいたま市桜区役所	0xzz7161nk	4c	bk
+さいたま市桜区役所大久保支所	0y0jw1606g	4c	bk
+さいたま市桜区神田ドラックストアセイムス	0y0uj160xi	43	bk
+さいたま市桜区道場	0xzlq161gb	1o	bk
+さいたま市 桜木図書館	0y3a2161ru	3p	bi
+さいたま市桜消防署 大久保消防署	0y0cf16043	4r	bk
+さいたま市桜環境センター	0xyia161qh	4s	bk
+さいたま市桜環境センター 余熱体験施設	0xyl9161p7	50	bk
+さいたま市植水老人憩いの家	0y2dm15zqn	3c	bn
+さいたま市母子生活支援施設けやき荘	0y1am163mc	3c	bl
+さいたま市民ギャラリー	0xzuv163ws	2g	bl
+さいたま市民会館いわつき	0y6s4168r1	3h	bj
+さいたま市民会館うらわ	0xzsm164by	2a	bl
+さいたま市民医療センター	0y1gg16077	4v	bn
+さいたま市民医療センター入口	0y1l1160a9	31	bn
+さいたま市水道局	0xzzg163m1	3w	bl
+さいたま市水道局北部水道営業所	0y4ru162li	3w	bg
+さいたま市水道局南部水道営業所	0y19g163v2	4c	bl
+さいたま市水道局針ヶ谷庁舎	0y19j163ut	3w	bl
+さいたま市水道総合センター	0y53k161vi	4b	bg
+さいたま市浦和シルバーワークプラザ	0xyhm1663q	3d	bh
+さいたま市浦和休日急患診療所	0xzvc163r5	2h	bl
+さいたま市浦和北公園	0y0h4163pk	3g	bl
+さいたま市浦和区役所	0xzvd163va	4c	bl
+さいたま市浦和区役所浦和駅市民の窓口	0xzon164q1	4c	bl
+さいたま市浦和区東岸町	0xzc21654s	21	bl
+さいたま市浦和商店会連合会	0xzfg1640n	3o	bh
+さいたま市浦和消防署 木崎出張所	0y1h8164ii	4r	bl
+浦和市営球場	0y0j1164um	2r	bl	さいたま市浦和球場
+さいたま市浦和西体育館	0xznx160gr	2s	bk
+さいたま市浦和西部まちづくり事務局	0xz0z163ff	3w	bh
+さいたま市浦和駅市民の窓口	0xzr8164q7	4c	bl
+浦和駒場スタジアム	0y0ng165fm	2r	bm	さいたま市浦和駒場スタジアム
+さいたま市消防団七里分団	0y4y3166af	4r	bo
+さいたま市消防団三室第1分団	0y1m8166v8	4r	bm
+さいたま市消防団三室第2分団	0y1be165wn	4r	bm
+さいたま市消防団三橋分団	0y32j160o5	4r	bi
+さいたま市消防団上木崎分団	0y1ry163np	4r	bl
+さいたま市消防団下落合分団	0y1f8162vi	4r	bf
+さいたま市消防団中央分団	0y34p162ko	4r	bi
+さいたま市消防団仲町分団	0xzuw164ee	4r	bl
+さいたま市消防団別所分団	0xz5y163xu	4r	bh
+さいたま市消防団北浦和分団	0y114163sm	4r	bl
+さいたま市消防団土合第1分団	0xzi4162f1	4r	bk
+さいたま市消防団土合第3分団	0xzwz161m4	4r	bk
+さいたま市消防団土合第三分団詰所	0xzxd161lx	4r	bk
+さいたま市消防団大久保第2分団	0y07m160yf	4r	bk
+さいたま市消防団大成分団	0y49w161nq	4r	bi
+さいたま市消防団大戸分団	0y07j1639k	4r	bf
+さいたま市消防団大砂土分団	0y69d162d0	4r	bg
+さいたま市消防団大砂土東分団	0y4vx163y0	4r	bo
+さいたま市消防団大谷場分団	0xz1m165tm	4r	bh
+さいたま市消防団宮原分団	0y64n16165	4r	bg
+さいたま市消防団宮町分団	0y3p9162jx	4r	bi
+さいたま市消防団尾間木第1分団	0y0q816711	4r	bm
+さいたま市消防団岩槻第2分団	0y77t167wj	4r	bj
+さいたま市消防団岩槻第3分団	0y6n3168er	4r	bj
+さいたま市消防団岸町分団	0xzdi164mh	4r	bl
+さいたま市消防団常盤分団	0y0831644b	4r	bl
+さいたま市消防団慈恩寺第1分団	0y94h168qv	4r	bj
+さいたま市消防団慈恩寺第2分団	0y8i716872	4r	bj
+さいたま市消防団指扇分団	0y4t715y4t	4r	bn
+さいたま市消防団日進分団	0y4z5160r9	4r	bg
+さいたま市消防団春岡分団	0y6py165fo	4r	bo
+さいたま市消防団本太分団	0y0bn164zf	4r	bl
+さいたま市消防団本町分団	0y1rm161k4	4r	bf
+さいたま市消防団東大宮分団	0y6gb16472	4r	bo
+さいたま市消防団東部分団	0y3io162zt	4r	bi
+さいたま市消防団桜木分団	0y2u9161uj	4r	bi
+さいたま市消防団植水分団	0y2b615zu5	4r	bn
+さいたま市消防団片柳分団第2倉庫	0y37c16715	4r	bo
+さいたま市消防団白幡分団	0xytd164fg	4r	bh
+さいたま市消防団美園第1分団	0y2y3168ef	4r	bm
+さいたま市消防団美園第2分団	0y2hi168x8	4r	bm
+さいたま市消防団美園第3分団	0y1od16acc	4r	bm
+さいたま市消防団西分団	0y1ip16163	4r	bf
+さいたま市消防団 西浦和分団	0xxvu163e3	4r	bh
+さいたま市消防団谷田第1分団	0y05u165qg	4r	bm
+さいたま市消防団谷田第2分団	0y01e166tn	4r	bh
+さいたま市消防団馬宮分団	0y36915y8s	4r	bn
+さいたま市消防局	0xzx5163wx	4r	bl
+さいたま市消防局 みぬま消防署	0y36a1672z	4r	bo
+さいたま市消防局中央消防署	0y1k7162dn	4r	bf
+さいたま市消防局北消防署	0y6ih1616l	4r	bg
+さいたま市消防局北消防署植竹出張所	0y55j161w1	4r	bg
+さいたま市消防局 南消防署	0xy771655n	4r	bh
+さいたま市消防局南消防署東浦和出張所	0xze9167ik	4r	bh
+さいたま市消防局大宮消防署	0y3el1640c	4r	bo
+さいたま市消防局大宮消防署大成出張所	0y3m6161jf	4r	bi
+さいたま市消防局岩槻消防署	0y75t166rc	4r	bj
+さいたま市消防局岩槻消防署上野出張所	0y8jq167qv	4r	bj
+さいたま市消防局岩槻消防署笹久保出張所	0y41u16991	4r	bj
+さいたま市消防局岩槻第1分団	0y6m8167s6	4r	bj
+さいたま市消防局桜消防署	0xz0u162l4	4r	bk
+さいたま市消防局桜消防署大久保出張所	0y0cg16046	4r	bk
+さいたま市消防局桜消防署西浦和出張所	0xy4q162el	4r	bh
+さいたま市消防局浦和消防署	0xzwr163x7	4r	bl
+さいたま市消防局浦和消防署日の出出張所	0xzbk1655f	4r	bl
+さいたま市消防局浦和消防署木崎出張所	0y1h5164ih	4r	bl
+さいたま市消防局緑消防署	0y0p4166v3	4r	bm
+さいたま市消防局緑消防署	0y0v1167ku	4r	bm
+さいたま市消防局西消防署	0y54815yur	4r	bn
+さいたま市消防局西消防署西遊馬出張所	0y34k15ygq	4r	bn
+さいたま市消防局見沼消防署	0y76h1652v	4r	bo
+さいたま市消防局見沼消防署蓮沼出張所	0y4sc164tt	4r	bo
+さいたま市消防本部	0y0a61647c	4r	bl
+さいたま市消防署 氷川参道出張所	0y2yb162qs	4r	bi
+さいたま市片柳図書館	0y3m0166tl	3p	bo
+さいたま市片柳支所・片柳公民館	0y3l3165tb	4c	bo
+さいたま市片柳老人憩いの家	0y387165c2	3c	bo
+さいたま市生涯学習総合センター	0y39l161sh	3h	bi
+さいたま市産業創造財団	0y1lt162kg	3o	bf
+さいたま市産業振興会館	0y5ee1611o	4c	bg
+さいたま市産業文化センター	0y1m8162js	3w	bf
+さいたま市産業文化センターホール	0y1ld162jj	4h	bf
+さいたま市男女共同参画推進センター	0y39j161sg	3h	bi
+さいたま市療育センターさくら草	0xygi162ru	3c	bk
+さいたま市社会福祉協議会	0y0mj163nd	3o	bl
+さいたま市移動図書館 鹿手袋会館	0xyni163cm	3p	bh
+さいたま市立さくら草特別支援学校	0y25k16649	3u	bm
+さいたま市立つばさ小学校	0y5ez16154	43	bg
+さいたま市立七里中学校	0y4yu166lg	3a	bo
+さいたま市立七里公民館	0y4y8166bw	4c	bo
+さいたま市立七里図書館	0y4gt1663a	3p	bo
+さいたま市立七里小学校	0y54y1668k	43	bo
+さいたま市立三室中学校	0y1uy166uo	3a	bm
+さいたま市立三室小学校	0y1l6166o4	43	bm
+さいたま市立三橋中学校	0y377160jc	3a	bi
+さいたま市立三橋児童センター	0y32k160nt	3c	bi
+さいたま市立三橋小学校	0y34x160pl	43	bi
+さいたま市立 三橋西保育園	0y3uo15z9m	49	bn
+さいたま市立上大久保中学校	0y0pi161l7	3a	bf
+さいたま市立上小保育園	0y2um1617u	49	bi
+さいたま市立上小小学校	0y2lb161na	43	bi
+さいたま市立上木崎公民館	0y1vb163ve	4c	bl
+さいたま市立上木崎小学校	0y1we163mk	43	bl
+さいたま市立 上落合保育園	0y220162dm	49	bf
+さいたま市立上落合小学校	0y2dm162d4	43	bf
+さいたま市立上里小学校	0y7vy168ff	43	bj
+さいたま市立下落合小学校	0xvue16bbk	43	cb
+さいたま市立下落合小学校	0y21q162sf	43	bf
+さいたま市立与野八幡小学校	0y2471621v	43	bf
+さいたま市立与野南中学校	0y06c1630n	3a	bf
+さいたま市立与野南図書館	0y0ak162yz	3p	bf
+さいたま市立与野南小学校	0y0a416323	43	bf
+さいたま市立与野図書館	0y1po162fn	3p	bf
+さいたま市立与野図書館西分館	0y1h1161hv	3p	bf
+さいたま市立与野本町保育園地域子育て支援センター	0y27a161y5	49	bf
+さいたま市立与野本町児童センター	0y243161ws	3h	bf
+さいたま市立与野本町公民館	0y1gv161ud	3h	bf
+さいたま市立与野本町小学校	0y1kl1624g	43	bf
+さいたま市立与野本町老人憩いの家	0y23i161x1	3c	bf
+さいたま市立与野東中学校	0y1x6162um	3a	bf
+さいたま市立与野西中学校	0y14616279	3a	bf
+さいたま市立与野西北小学校	0y1wl160z6	43	bf
+さいたま市立中尾小学校	0y0f6166pi	43	bm
+さいたま市立中島小学校	0y05w1627r	43	bk
+さいたま市立仲本小学校	0xzv616529	43	bl
+さいたま市立仲町公民館	0xzve1646z	4c	bl
+さいたま市立仲町公民館	0y0a61647c	57	bl
+さいたま市立仲町小学校	0y026163hu	43	bf
+さいたま市立八王子中学校	0y16716100	3a	bk
+さいたま市立内谷中学校	0xxvk16412	3a	cg
+さいたま市立北図書館	0y5ay161xj	3p	bg
+さいたま市立北浦和図書館	0y0wq163xe	3p	bl
+さいたま市立北浦和小学校	0y12j1643g	43	bl
+さいたま市立南浦和中学校	0xxt9164r3	3a	bh
+さいたま市立南浦和保育園	0xy89165dp	49	bh
+さいたま市立南浦和公民館	0xzc7165x0	4c	bh
+さいたま市立南浦和図書館	0xyi5165a0	3p	bh
+さいたま市立南浦和小学校	0xymu164th	43	bh
+さいたま市立博物館	0y3q4162sc	51	bi
+さいたま市立原山中学校	0y0au165il	3a	bm
+さいたま市立原山中学校校舎	0y094165ia	4b	bm
+さいたま市立原山公民館	0y0nf165n0	4c	bm
+さいたま市立原山小学校	0y08a165sb	43	bm
+さいたま市立向原児童センター	0y1f1162s7	3h	bf
+さいたま市立向小学校	0xzkv167re	43	bh
+さいたま市立善前小学校	0xza6166zb	43	bh
+さいたま市立土合中学校	0xzss1624b	3a	bk
+さいたま市立土合小学校	0xzkx162fz	43	bk
+さいたま市立土呂中学校	0y5uq1639z	3a	bo
+さいたま市立土屋中学校	0y3r615y5o	3a	bn
+さいたま市立城北中学校	0y7vq16782	3a	bj
+さいたま市立城北小学校	0y7md167kv	43	bj
+さいたま市立城南中学校	0y3z816a4o	3a	bj
+さいたま市立城南小学校	0y5kv1691k	43	bj
+さいたま市立大久保中学校	0y0bt1605t	3a	bk
+さいたま市立大久保小学校	0y0oz1607v	43	bk
+さいたま市立大久保東小学校	0y0mo160lt	43	bk
+さいたま市立大原中学校	0y2bm16432	3a	bl
+さいたま市立大宮中部公民館	0y38t162ku	3h	bi
+さいたま市立大宮八幡中学校	0y4b7164gs	3a	bo
+さいたま市立大宮別所小学校	0y73b1605b	43	bg
+さいたま市立大宮北中学校	0y4ia162um	3a	bi
+さいたま市立大宮北小学校	0y3qs162hd	43	bi
+さいたま市立大宮北高等学校	0y6c6160ex	5m	bg	さいたま市立大宮北高校
+さいたま市立大宮北高等学校	0y6c6160ex	5m	bg
+さいたま市立大宮南中学校	0y2qw1639x	3a	bi
+さいたま市立大宮南公民館	0y2q41633s	3h	bi
+さいたま市立大宮南小学校	0y2vr162yk	43	bi
+さいたま市立大宮図書館	0y300162po	3p	bi
+さいたま市立大宮国際中等教育学校	0y2j01608e	3u	bi
+さいたま市立大宮小学校	0y3ct162o1	43	bi
+さいたま市立大宮東中学校	0y3ic16336	3a	bi
+さいたま市立大宮東図書館	0y5i4164s1	3p	bo
+さいたま市立大宮東小学校	0y3wx1633g	43	bi
+さいたま市立大宮西中学校	0y4di15zkm	3a	bn
+さいたま市立大宮西小学校	0y35k15zn2	43	bn
+さいたま市立大宮西部図書館	0y4cm1612s	3p	bg
+さいたま市立大宮西部図書館三橋分館	0y47i15zq9	3p	bn
+さいたま市立大宮国際中等教育学校	0y2j01608e	3u	bi	さいたま市立大宮西高校
+さいたま市立大宮国際中等教育学校	0y2j01608e	3u	bi	さいたま市立大宮西高等学校
+さいたま市立大成中学校	0y3uw161bc	3a	bi
+さいたま市立大成小学校	0y3yp161fe	43	bi
+さいたま市立大戸児童センター	0y0bf16311	3h	bf
+さいたま市立大戸小学校	0y0pd1634g	43	bf
+さいたま市立大東小学校	0y1jo165c0	43	bl
+さいたま市立大牧小学校	0y0ra168lb	43	bm
+さいたま市立大砂土中学校	0y5qy163sb	3a	bo
+さいたま市立大砂土保育園地域子育てセンター	0y5l6162ix	3d	bg
+さいたま市立大砂土公民館	0y5uz162o4	2n	bg
+さいたま市立大砂土小学校	0y5q8162gv	43	bg
+さいたま市立大砂土東小学校	0y5q0163yj	43	bo
+さいたま市立大谷中学校	0y4so165ij	3a	bo
+さいたま市立大谷口中学校	0y00i166ql	3a	bh
+さいたま市立大谷口小学校	0xzxr166r6	43	bh
+さいたま市立大谷場小学校	0xz71165n2	43	bh
+さいたま市立大谷場東小学校	0xz9216642	43	bh
+さいたま市立大谷場東小学校/大谷場中学校	0xzan1663s	3a	bh
+さいたま市立大谷小学校	0y4hy165fb	43	bo
+さいたま市立大門小学校	0y1da16anz	43	cb
+さいたま市立天沼保育園	0y2ra163e2	49	bi
+さいたま市立天沼児童センター	0y3c61637c	3c	bi
+さいたま市立太田小学校	0y6jr168dt	43	bj
+さいたま市立学校給食センター	0y29u161fk	4b	bf
+さいたま市立宮前中学校	0y55f1607g	3a	bg
+さいたま市立宮前小学校	0y4o515zyc	43	bn
+さいたま市立宮原中学校	0y6v1160s8	3a	bg
+さいたま市立宮原児童センター	0y6hm1616j	3h	bg
+さいたま市立宮原公民館	0y6h31617a	4c	bg
+さいたま市立宮原図書館	0y7dc160f6	3p	bt
+さいたま市立宮原小学校	0y6n8160uz	43	bg
+さいたま市立尾間木中学校	0y0hj167xw	3a	bm
+さいたま市立尾間木小学校	0y0fm167tl	43	bm
+さいたま市立岩槻中学校	0y6my168ax	3a	bj
+さいたま市立岩槻図書館	0y6n5167vi	3p	bj
+さいたま市立岩槻城址公民館	0y6uh168vz	3i	bj
+さいたま市立岩槻小学校	0y6y1167zj	43	bj
+さいたま市立岩槻東部図書館	0y7md169b3	3p	ck
+さいたま市立岩槻駅東口図書館	0y6r0167la	3p	bj
+さいたま市立岸中学校	0xz00165do	3a	bh
+さいたま市立岸町保育園	0xza5164bs	49	bl
+さいたま市立岸町公民館	0xz65164jl	2n	bl
+さいたま市立岸町小学校	0xk5k15gfr	43	u3
+さいたま市立島小学校	0y6gb164cp	43	bo
+さいたま市立川通中学校	0y6je16aiy	3a	ck
+さいたま市立川通小学校	0y62k16agm	43	bj
+さいたま市立常盤中学校	0y155163e6	3a	bl
+さいたま市立常盤保育園	0y0k016477	49	bl
+さいたま市立常盤北小学校	0y18m163cu	43	bl
+さいたま市立常盤小学校	0y0fh163pq	43	bl
+さいたま市立徳力小学校	0y8ke169ca	43	bj
+さいたま市立慈恩寺中学校	0y9e6168gr	3a	bj
+さいたま市立慈恩寺小学校	0y94n168ov	43	bj
+さいたま市立指扇中学校	0y4yg15ykr	3a	bn
+さいたま市立 指扇公民館	0y4sq15yrr	3h	bn
+さいたま市立指扇北小学校	0y5f015y6q	43	bn
+さいたま市立指扇小学校	0y4l715y9x	43	bn
+さいたま市立教育研究所	0xzaj1647v	4b	bl
+さいたま市立文蔵児童センター	0xy2e165qd	3c	d6
+さいたま市立 文蔵公民館	0xy28165p8	3h	d6
+さいたま市立文蔵小学校	0xxtx1661h	43	d6
+さいたま市立新和小学校	0y3nx16alb	43	bj
+さいたま市立新開小学校	0xz18161rb	43	bk
+さいたま市立日進中学校	0y4ic1612x	3a	bg
+さいたま市立日進保育園地域子育て支援センター	0y55a16126	49	bg
+さいたま市立日進公民館	0y4ym160oe	3h	bg
+さいたま市立日進北小学校	0y5ok160nq	43	bg
+さいたま市立日進小学校	0y4s7160xl	43	bg
+さいたま市立春岡小学校	0y6np1654u	43	bo
+さいたま市立春里中学校	0y60c165bq	3a	bo
+さいたま市立春野中学校	0y77g1657s	3a	bo
+さいたま市立春野児童センター	0y75b165lv	3c	bo
+さいたま市立春野図書館	0y7eq16519	3p	bo
+さいたま市立春野小学校	0y78a165kh	43	bo
+さいたま市立春野老人憩いの家	0y75f165kt	3c	bo
+さいたま市立木崎中学校	0y18y16533	3a	bl
+さいたま市立木崎小学校	0y1ip164ez	43	bl
+さいたま市立本太中学校	0y0sg164w6	3a	bl
+さいたま市立本太小学校	0y07d164rn	43	bl
+さいたま市立本郷児童センター	0y6dj162d4	3c	bg
+さいたま市立東仲町保育園	0xzt8164zf	49	bl
+さいたま市立東大成小学校	0y4r6161sy	43	bg
+さいたま市立東宮下小学校	0y4tg166dc	43	bo
+さいたま市立東岩槻小学校	0y893168rx	43	bj
+さいたま市立東浦和中学校	0y0wi166ti	3a	bm
+さいたま市立東浦和図書館	0y0o8166z0	3p	bm
+さいたま市立柏崎小学校	0y5fa1686k	43	bj
+さいたま市立柏陽中学校	0y5kn168cw	3a	bj
+さいたま市立栄和公民館	0xzo4161db	4c	bk
+さいたま市立栄和小学校	0xzvp161pi	43	bk
+さいたま市立栄小学校	0y3e715yzs	43	bn
+さいたま市立桜山中学校	0y8fg168wu	3a	bj
+さいたま市立桜木中学校	0y386161n4	3a	bi
+さいたま市立桜木中学校	0y3jg164e7	3a	bo
+さいたま市立桜木図書館	0y39u161sl	3p	bi
+さいたま市立桜木小学校	0y33s161no	43	bi
+さいたま市立植水中学校	0y1tx15z34	3a	bn
+さいたま市立植水児童センター	0y2de15zqh	3h	bn
+さいたま市立植水小学校	0y2dz15zxa	43	bi
+さいたま市立植竹中学校	0y5go162ge	3a	bg
+さいたま市立植竹児童センター	0y4yt162ij	3c	bg
+さいたま市立植竹公民館	0y4yv162iz	3p	bg
+さいたま市立植竹小学校	0y54z162df	43	bg
+さいたま市立武蔵浦和図書館	0xyma163us	3p	bh
+さいたま市立河合小学校	0y80w165w6	43	bj
+さいたま市立沼影小学校	0xy51163xf	43	bh
+さいたま市立泰平中学校	0y6mw162g5	3a	bo
+さいたま市立泰平保育園	0y6lb163kb	49	bo
+さいたま市立泰平小学校	0y6p3162dr	43	bo
+さいたま市立浦和中学校	0y0n9164re	3a	bl
+さいたま市立浦和中学校・高等学校	0y0lu164rz	5m	bl	さいたま市立浦和中学校
+さいたま市立浦和中学校・高等学校	0y0lu164rz	5m	bl
+さいたま市立浦和別所児童センター	0xz3j163wm	3c	bh
+さいたま市立浦和別所小学校	0xyxo1642d	43	bh
+さいたま市立浦和南公民館	0xz0516522	3o	bl
+さいたま市立浦和南高等学校	0xxm6164rk	5m	cg
+さいたま市立浦和博物館	0y24b166bz	51	bm
+さいたま市立浦和大里小学校	0xyma163q9	43	bh
+さいたま市立浦和駒場体育館	0y0pz16555	2s	bl
+さいたま市立浦和中学校・高等学校	0y0lu164rz	5m	bl	さいたま市立浦和高等学校
+さいたま市立海老沼小学校	0y3h5164zz	43	bo
+さいたま市立漫画会館	0y4tw162st	51	bg
+さいたま市立片柳中学校	0y3cu16624	3a	bo
+さいたま市立片柳児童センター	0y380165c6	3c	bo
+さいたま市立片柳図書館	0y3ki166v6	3p	bo
+さいたま市立片柳小学校	0y3o0165sn	43	bo
+さいたま市立田島中学校	0xy3916231	3a	bh
+さいたま市立田島小学校	0xy171625e	43	bh
+さいたま市立病院	0y24p166dh	31	bm
+さいたま市立白幡中学校	0xyyq164g3	3a	bl
+さいたま市立神田小学校	0y0x6160xh	43	bk
+さいたま市立第二東中学校	0y3j8163wl	3a	bo
+さいたま市立美園中学校	0y29j1691t	3a	bm
+さいたま市立美園北小学校	0y28b16a08	43	bm
+さいたま市立美園北小学校	0y2xu169uc	43	bm
+さいたま市立美園南中学校	0y1r016aw0	3a	bm
+さいたま市立美園図書館	0y2gy16a6i	3p	bm
+さいたま市立美園小学校	0y24e16arj	43	bm
+さいたま市立美幸保育園	0y7hz167cy	49	bj
+さいたま市立芝原小学校	0y1fz167ex	43	bm
+さいたま市立芝川小学校	0y38s163uo	43	bo
+さいたま市立蓮沼小学校	0y5i416527	43	bo
+さいたま市立西原中学校	0y741166mm	3a	bj
+さいたま市立西原小学校	0y6xn166sj	43	bj
+さいたま市立西浦和小学校	0xy3h162ob	43	bh
+さいたま市立西町保育園	0y6y81670v	49	bj
+さいたま市立見沼小学校	0y6lb162v8	43	bo
+さいたま市立諏訪保育園	0y86h168rg	49	bj
+さいたま市立谷田公民館	0xzvo166al	4c	bh
+さいたま市立谷田小学校	0xzg8166dy	43	bh
+さいたま市立辻南小学校	0xxkl165cx	43	d6
+さいたま市立辻小学校	0xxo9164ve	43	cg
+さいたま市立道祖土小学校	0y0x2165nq	43	bm
+さいたま市立野田小学校	0y2vu168cr	43	bm
+さいたま市立針ヶ谷小学校	0y1f91644n	43	bl
+さいたま市立鈴谷小学校	0y0lt162s8	43	bf
+さいたま市立領家保育園	0y1ht1644s	49	bl
+さいたま市立領家公民館	0y1gv164gw	3h	bl
+さいたま市立馬宮中学校	0y2qx15ysa	3a	bn
+さいたま市立馬宮児童センター	0y38g15y97	3h	bn
+さいたま市立馬宮図書館	0y39915y81	3p	bn
+さいたま市立馬宮東小学校	0y34f15y56	43	bn
+さいたま市立馬宮西小学校	0y1rr15x7y	43	bn
+さいたま市立高砂小学校	0xzh1164q3	43	bl
+さいたま市立高等看護学院	0y27q166f2	41	bm
+さいたま市管工事業協同組合	0y1va162br	3n	bf
+さいたま市総合療育センターひまわり学園	0y4gg15zjr	3c	bn
+さいたま市緑区	0y0a61647c	21	bl
+さいたま市緑区	0y1lh16bdm	21	cb
+さいたま市緑区	0y1x3168ib	21	bm
+Kansai さいたま市緑区大門店	0xk6h16bez	1o	v3
+さいたま市緑区障害者生活支援センター	0y0wc1689a	3c	bm
+さいたま市 緑消防署	0y0v9167l7	4r	bm
+さいたま市緑消防署美園出張所	0y20f169av	4r	bm
+さいたま市老人福祉センターあずま荘	0y3jj162t2	3c	bi
+さいたま市老人福祉センターいこい荘	0y1ph162ed	3c	bf
+さいたま市老人福祉センターしもか荘	0y4tr160pp	3c	bg
+さいたま市老人福祉センター和楽荘	0y238166br	3c	bm
+さいたま市老人福祉センター寿楽荘	0xzzy160m8	3c	bk
+ゆーぱるひざこ	0y4w61671r	3c	bo	さいたま市老人福祉センター東楽園
+さいたま市老人福祉センター馬宮荘	0y38m15y9e	3c	bn
+さいたま市職員研修センター	0y5j3164qw	3w	bo
+佐藤健康堂整骨院 , さいたま市 , 自力整体	0y0a61647c	4f	bl
+さいたま市自然療法温活サロン&スクールほゆのり	0xwpw16kdd	50	by
+さいたま市若者自立支援ルーム	0xyx0165rp	4b	bh
+さいたま市若者自立支援ルーム	0y3cs161wv	3w	bi
+さいたま市荒川総合運動公園	0y16615z37	3g	bk
+さいたま市荒川運動公園	0y01s1642n	3g	bl
+さいたま市西与野在宅介護支援センター	0y0yh16341	3c	bf
+さいたま市西区内野本郷693-1花一遊サロン	0y5o61603h	50	bt
+さいたま市西区内野本郷自治会館	0y5gs15zt0	3g	bn
+さいたま市西区大字佐知川	0y33f15ysn	21	bn
+さいたま市西区安藤接骨院	0y37m15zhj	4f	bn
+さいたま市西区役所	0y4so15yry	4c	bn
+さいたま市西区役所 三橋支所	0y47o15zqk	4c	bn
+さいたま市西区障害者生活支援センター	0y4oo15xkg	4c	bn
+さいたま市西大宮サッカー場	0y5ai15yl0	2s	bn
+さいたま市西消防署 西遊馬出張所	0y34l15ygj	4r	bn
+さいたま市西部図書館	0y38u1654i	3p	bo
+さいたま市西部文化センター	0y47j15zq5	4b	bn
+さいたま市西部環境センター	0y5gz15wpw	4c	bt
+さいたま市見沼グリーンセンター	0y5bs163ae	4b	bg
+さいたま市見沼区島町西部土地区画整理事務所	0y6j9164a4	4c	bo
+さいたま市見沼区役所東大宮支所	0y6nr16385	4c	bo
+さいたま市見沼区春岡支所	0y6rt165bd	4c	bo
+さいたま市見沼区東大宮	0y6vi1648z	21	bo
+さいたま市見沼消防署	0y36016738	4r	bo
+さいたま市見沼消防署東大宮出張所	0y6on1638p	4r	bo
+さいたま市記念総合体育館	0xzel1611u	2s	bk
+さいたま市諏訪入第2墓地	0y07o165zy	3s	bm
+さいたま市議会 無所属議員室	0xzw1163v2	4c	bl
+さいたま市議会議員事務所	0y1o4163e6	4b	bl
+さいたま市農業者トレーニングセンター	0y1j116931	3t	bm
+さいたま市都市局 都市計画部都市交通課車両対策事務所	0y6g2162nd	3w	bo
+さいたま市鈴谷公民館	0y0ux1627l	3h	bf
+さいたま市防災センターヘリポート	0y3fq163zq	4z	bo
+さいたま市障害者福祉施設春光園けやき	0y6r1166il	3c	bj
+さいたま市障害者総合支援センター	0y0vn1627u	3w	bf
+さいたま市障害者総合支援センター	0y37s164w1	4c	bo
+さいたま市青少年宇宙科学館	0y0pv165bu	51	bl
+さいたま市青山苑	0y2wy168xn	3s	bm
+さいたま市食肉中央卸売市場と畜場	0y2ph162gl	47	bi
+さいたま市食肉衛生検査所	0y2mv162fx	3w	bf
+さいたま市馬宮コミュニティセンター	0y39115y8m	3w	bn
+さいたま市馬宮支所	0y34x15ya0	4c	bn
+浦和駒場スタジアム	0y0ng165fm	2r	bm	さいたま市駒場スタジアム
+さいたま市高鼻コミュニティセンター	0y3sg163js	3h	bi
+さいたま市 高齢者生きがい活動センター	0y4zc1626t	3o	bg
+さいたま常盤2丁目	0y048164ax	5k	bl
+さいたま常盤9丁目	0y0mo163lo	5k	bl
+チケパ さいたま常盤第1	0y0e91649l	5k	bl
+さいたま幸せ相続相談センター	0y3gk161y0	3d	bi
+アクアステージ21 さいたま店	0y7cc164kf	35	bo
+オフィスバスターズ さいたま店	0y7e4160wk	4a	bg
+クライミングジム・ゼロ さいたま店	0y9s2162uc	2p	bw
+パシフィカダイビングセンター さいたま店	0y3kn162a1	4a	bi
+ブイマックス さいたま店	0y6wj160y3	4a	bg
+大問屋 さいたま店	0y0pr166nf	3d	bm
+華雅苑 さいたま店	0y5ze162m5	3d	bg
+さいたま建設	0xzgv16266	3d	bk
+さいたま拘置支所	0xzdf1646h	4h	bl
+ローソン さいたま指扇	0y46x15xs4	2k	bn
+セブンイレブン さいたま指扇東店	0y40c15y9q	2k	bn
+造幣局 さいたま支局	0y2dt163gs	4c	bi
+Ginza さいたま支店	0y48q161h1	4a	bi
+エンゼルフーズ さいたま支店	0xz3316267	3c	bk
+トーソー さいたま支店	0y3wg1627j	4a	bi
+常陽銀行 さいたま支店	0y37x162gn	5g	bi
+栗原医療器械店 さいたま支店	0y6vn163vb	4a	bo
+横浜三矢商亊 さいたま支店	0xzw91609n	4a	bk
+野村證券 さいたま支店	0y3f5162l3	3d	bi
+高瀬物産 さいたま支店	0y0cg161z2	5i	bk
+ヤナセ さいたま支店パーツ	0y0m4161x9	59	bf
+日本政策金融公庫 さいたま支店中小企業事業	0y3k3162c6	5g	bi
+Tento さいたま教室	0xyv1165w1	3t	bh
+さいたま教育学院	0y1dy160p1	3u	bk
+さいたま教育文化研究所	0xzoc1646z	3o	bl
+さいたま整形外科クリニック	0y3ao162ev	2h	bi
+さいたま文学館	0ya9n15xaz	51	cr
+セブンイレブン さいたま文蔵3丁目店	0xyck1664b	2n	cb
+セブンイレブン さいたま文蔵4丁目店	0xy67165v2	2n	bh
+セブンイレブン さいたま文蔵5丁目店	0xxol1669w	2n	d6
+さいたま新中里2丁目	0y0q0162y2	5k	bf
+ミニストップ さいたま新中里4丁目店	0y1bb162wr	2k	bf
+さいたま新中里4丁目第2	0y13s1633b	5k	bf
+さいたま新中里5丁目	0y0x21639z	5k	bf
+デイリーヤマザキ さいたま新中里店	0y18y162of	2k	bf
+ビッグ・エー さいたま新中里店	0y0mc16371	5i	bf
+ファミリーマート さいたま新中里店	0y0vr162w1	2k	bf
+さいたま新堀ギター音楽院	0y3ef162n5	41	bi
+さいたま新常盤ビル付近歩道橋下	0y0901640q	2n	bl
+Ricetto さいたま新都心	0y1yi163ae	50	bl
+Volkswagen さいたま新都心	0y2ou1631y	59	bi
+au Style さいたま新都心	0y2g31634n	3y	bi
+auショップ さいたま新都心	0y2h016362	3y	bi
+さいたま新都心	0y2ds162si	31	bf
+まどか さいたま新都心	0y2ck162e6	3c	bf
+テスラ さいたま新都心	0y2if16330	59	bi
+ヒョンチャンプルコギ さいたま新都心	0y285162rr	14	bf
+モンスーンカフェ さいたま新都心	0y2l71632t	1a	bi
+さいたま新都心A	0y2u8163h9	37	bi
+さいたま新都心B	0y2u0163he	37	bi
+さいたま新都心iD整形外科	0y2tq163lw	2h	bi
+さいたま新都心アティラ歯科ビバホーム医院	0y1x51631l	4n	bf
+さいたま新都心 アートステージ(さいたま新都心駅東口中山道商店会)	0y2dt1630q	4h	bi
+さいたま新都心おとなこども歯科・矯正歯科	0y22q162ku	4n	bf
+モミアンドトイズ さいたま新都心けやきひろば店	0y2ds162r1	7	bf
+ローソン さいたま新都心けやき広場店	0y2am162q8	2k	bf
+トレファクスタイル さいたま新都心コクーンシティ店	0y2hk162xw	55	bi
+海鮮食堂魚盛 さいたま新都心コクーンシティ店	0y2g81634u	4	bi
+織部 さいたま新都心コクーン店	0y2k516325	4a	bi
+さいたま新都心ジャガークリニック	0y28s162n3	2h	bf
+さいたま新都心デンタルクリニック	0y2dz162yu	4n	bi
+さいたま新都心バスターミナル	0y2bc1639d	30	bi
+さいたま新都心バスターミナル1	0y2c3163ad	2n	bi
+さいたま新都心バスターミナル2	0y2aa163bx	2n	bi
+さいたま新都心ビル	0y2tl1626e	3n	bf
+さいたま新都心ファッションモール	0y29c1634w	55	bi
+さいたま新都心まちびらき記念碑	0y2bl162lp	3m	bf
+さいたま新都心ミタス歯科	0y1y6163b5	4n	bl
+さいたま新都心公園	0y2c5163dk	3g	bi
+さいたま新都心公園管理事務所	0y2c7163cd	4b	bi
+さいたま新都心合同庁舎2号館	0y261162zb	4c	bi	さいたま新都心合同庁舎
+さいたま新都心合同庁舎2号館	0y261162zb	4c	bi	さいたま新都心合同庁舎1号館
+さいたま新都心合同庁舎2号館	0y261162zb	4c	bi
+さいたま新都心合同庁舎内郵便局	0y28x162wy	5d	bf
+さいたま新都心合同庁舎厚生棟	0y23a162y1	4c	bf
+さいたま新都心営業所	0y2j8163gl	2a	bi
+Gap さいたま新都心店	0y2gc1634c	55	bi
+Moriofromlondon さいたま新都心店	0y2hs1636g	2p	bi
+SOYON さいたま新都心店	0y2331636h	50	bf
+b3Labo さいたま新都心店	0y2lc1633q	55	bi
+まるし さいたま新都心店	0y2b21631f	1j	bi
+アジアティーク さいたま新都心店	0y2ck162qu	18	bf
+エッグスンシングス さいたま新都心店	0y2l71632t	1f	bi
+オリックスレンタカー さいたま新都心店	0y2d1162gf	39	bf
+カフェデリツィア さいたま新都心店	0y2gu1635j	1a	bi
+キャラポート さいたま新都心店	0y2et1630t	2j	bi
+キャンドゥセレクト さいたま新都心店	0y2dc162to	2w	bf
+ジャンプショップ さいたま新都心店	0y2hz1632q	28	bi
+スーパービバホーム さいたま新都心店	0y1w01632b	36	bf
+ダタール さいたま新都心店	0y2rv162o7	17	bi
+ナンクルナイサきばいやんせー さいたま新都心店	0y2c9162rc	7	bf
+バイタミンスタンド さいたま新都心店	0y26c162zj	1p	bi
+パーツクラブ さいたま新都心店	0y2ln16320	4a	bi
+パーフェクトスーツファクトリー さいたま新都心店	0y2fi1633b	55	bi
+ボンラスパイユ さいたま新都心店	0y2gu1634n	1o	bi
+ポールライト さいたま新都心店	0y263162zu	n	bi
+モダンパスタ さいたま新都心店	0y2cf162qq	w	bf
+但馬屋 さいたま新都心店	0y2je1632d	4h	bi
+博多華味鳥 さいたま新都心店	0y2df162u4	12	bf
+和食処銀蔵 さいたま新都心店	0y2f3162y0	7	bi
+団欒炎 さいたま新都心店	0y29d162nv	1j	bf
+源ちゃん さいたま新都心店	0y2do162u7	7	bf
+熱烈中華食堂日高屋 さいたま新都心店	0xoil16e2m	8	u7
+石川亭 さいたま新都心店	0y2de162sm	1o	bf
+鍛冶屋文蔵 さいたま新都心店	0y2cj162q4	1j	bf
+青蓮 さいたま新都心店	0y2br162pn	5j	bf
+青蓮 さいたま新都心店	0y2cq162s5	12	bf
+鳥光國 さいたま新都心店	0y2dt162tq	7	bf
+鳥貴族 さいたま新都心店	0y2d11633p	7	bi
+鳥開総本家 さいたま新都心店	0y2jl162yr	1o	bi
+日本海庄や さいたま新都心東口	0y2dj162zk	7	bi
+トヨタレンタカー さいたま新都心東口店	0y2lv162t3	39	bi
+さいたま新都心東広場	0y2l71639w	2n	bi
+さいたま新都心税理士法人 河合事務所	0y27v162o7	3d	bf
+さいたま新都心第3	0y1yg162vs	5k	bf
+さいたま新都心第4	0y29y162m1	5k	bf
+さいたま新都心第5	0y28b162lr	5k	bf
+さいたま新都心観光案内所	0y2dk162x5	3d	bf
+さいたま新都心郵便局	0y1zs1633n	5d	bf
+さいたま新都心 風凛	0y2du162t4	3	bf
+さいたま新都心駅バス停	0y2eb162y6	31	bi
+タイムズ さいたま新都心駅前	0y1y41631k	5k	bf
+ヨドバシカメラ さいたま新都心駅前店	0y2i3162ze	3y	bi
+ローソン さいたま新都心駅前店	0y2c91631o	2n	bi
+アパホテル さいたま新都心駅北	0y2rw162nq	1v	bi
+さいたま新都心駅東口	0y2b41632q	5k	bi
+さいたま新都心駅東口	0y2ef162z4	2n	bi
+さいたま新都心駅東口バスターミナル	0y2fk162zy	3b	bi
+新時代 さいたま新都心駅東口店	0y2bu1630t	7	bi
+さいたま新都心駅東口第3	0y2nk162rz	5k	bi
+さいたま新都心駅東口自転車等駐車場	0y2eb16379	5k	bi
+さいたま新都心駅西口	0y2c6162sl	31	bf
+さいたま新都心駅西口バスターミナル	0y2bv162sz	3b	bf
+さいたま新開橋クリニック	0y4sk15zxc	2h	bn
+てんてけてん さいたま日進店	0y4qo161a5	1k	bg
+志宝薬局 さいたま日進店	0y5qc160gl	54	bg
+眼鏡市場 さいたま日進店	0y4qn160zx	4y	bg
+西松屋 さいたま日進店	0y5r6160ku	55	bg
+さいたま日進町3丁目第2	0y5yp160v0	5k	bg
+ファミリーマート さいたま日進町二丁目店	0y55p160h3	2n	bg
+チケパ さいたま日進町第1	0y5xp160od	5k	bg
+チケパ さいたま日進町第2	0y5s8160qf	5k	bg
+チケパ さいたま日進町第3	0y50i160x6	5k	bg
+ローソン さいたま春岡一丁目店	0y637165a5	2n	bo
+セブンイレブン さいたま春岡店	0y74o16496	2n	bo
+さいたま春日部市場	0ya5416cjp	48	ck
+ドラッグセイムス さいたま曲本店	0xxxy1630r	2n	bh
+GaWa さいたま本店	0y6ow162s0	3n	bo
+さいたま本町東2丁目第2	0y1ek1621a	5k	bf
+さいたま本町東5丁目	0y1xw1622n	5k	bf
+ファミリーマート さいたま本町東二丁目店	0y1iu162ch	2k	bf
+さいたま本町西2丁目	0y1o0161wh	5k	bf
+ファミリーマート さいたま本町西店	0y1t2161tm	2k	bf
+マツモトキヨシ さいたま本郷町店	0y6fb161yp	2y	bg
+さいたま東営業所	0y3ny167ox	31	bo
+セブンイレブン さいたま東大宮6丁目店	0y6qg163yn	2n	bo
+セブンイレブン さいたま東大宮7丁目店	0y62t163qv	2n	bo
+からやま さいたま東大宮店	0y63h163py	u	bo
+スタジオマリオ さいたま・東大宮店	0y6jy163t9	3d	bo
+吉野家 さいたま東大宮店	0y704162sz	1o	bt
+牛角 さいたま東大宮店	0y6jf163a1	7	bo
+さいたま東大成町1丁目第2	0y4kr16239	5k	bg
+さいたま東大成町1丁目第3	0y4mj1622a	5k	bg
+さいたま東大成町1丁目第4	0y46t161zo	5k	bi
+さいたま東大成町2丁目第2	0y4ye161z2	5k	bg
+さいたま東大成町2丁目第3	0y4uv16202	5k	bg
+さいたま東大成町2丁目第4	0y4x4161zg	5k	bg
+ローソン さいたま東大成町一丁目店	0y4k016245	2n	bg
+ローソン・スリーエフ さいたま東宮下店	0y56a166gq	2n	bo
+ローソン さいたま東岩槻二丁目店	0y7x3168oh	2n	bj
+マツモトキヨシ さいたま東新井店	0y3nk165ny	2y	bo
+ローソン さいたま東浦和七丁目店	0y0sj1684h	2n	bm
+ローソン さいたま東浦和二丁目店	0xzt11680b	2n	cb
+ビッグ・エー さいたま東浦和店	0y04m168bv	2u	bm
+ローソン さいたま東門前南店	0y58j165so	2n	bo
+ローソン さいたま東高砂町店	0xzj5164w9	2n	bl
+セブンイレブン さいたま松木2丁目店	0y1nh1670h	2n	bm
+さいたま柔整専門学校	0y1dp163n0	41	bl
+さいたま栄和6丁目	0xzp4161d7	5k	bk
+さいたま栄和6丁目第2	0xzul161ab	5k	bk
+ファミリーマート さいたま栄和五丁目店	0y070161ii	2k	bk
+セブンイレブン さいたま根岸1丁目店	0xygm16540	2k	bh
+マツモトキヨシ さいたま根岸店	0xyh51652l	2y	bh
+さいたま桃月園キャンプ場	0y3id15x3n	25	bn
+セブンイレブン さいたま桜木町2丁目店	0y3bd161vn	2k	bi
+ファミリーマート さいたま桜木町店	0y32t16214	2k	bi
+ローソン さいたま桜道場一丁目店	0xzm3161l6	2k	bk
+さいたま梨花カントリークラブ	0y9vx1596j	2l	bp
+ローソン さいたま植竹町一丁目店	0y4z2162a4	2n	bg
+ベルク さいたま櫛引店	0y457160z0	2u	bg
+マツモトキヨシドラッグストア さいたま櫛引店	0y3lc1613u	2y	bi
+マツモトキヨシドラッグストア さいたま櫛引店	0y439160t2	2y	bg
+建デポプロ さいたま櫛引店	0y4d4160xs	36	bg
+ベルク さいたま櫛引店 第二駐車場	0y4271610i	5k	bi
+さいたま櫛引町1丁目	0y3xr160wy	5k	bi
+セブンイレブン さいたま櫛引町1丁目南店	0y3op160ti	2n	bi
+セブンイレブン さいたま櫛引町1丁目南店	0y3yz1612f	2k	bi
+さいたま櫛引町2丁目	0y47d16102	5k	bg
+さいたま櫛引町2丁目第2	0y4le160uh	5k	bg
+FamilyMart さいたま櫛引町二丁目店	0y4aw16152	2k	bg
+ファミリーマート さいたま櫛引町二丁目店	0y4az1615n	2n	bi
+さいたま歯科 口腔外科クリニック	0xypu162fa	4n	bk
+さいたま水族館	0ynxh1606b	4o	d3
+ユナイテッド・シネマ 浦和	0xzn0164xt	4i	bl	さいたま浦和8953ビル
+ローソン さいたま浦和常盤店	0y06f164bx	2n	bl
+ゴルフパートナー さいたま浦和店-閉店	0xzq3163zm	2t	bl
+ローソン さいたま浦和美園尾ケ崎店	0y36416a9u	2k	bj
+ローソン さいたま浦和美園尾ケ崎店	0y6p4167m2	2k	bj
+ローソン さいたま浦和美園店	0y2h216ajj	2n	bm
+ローソン さいたま深作	0y6nd164x1	2k	bo
+オフハウス さいたま深作店	0y5t61641n	38	bo
+ローソン さいたま深作店	0y6nl164wp	2n	bo
+ローソン さいたま清河寺店	0y59k15yti	2k	bn
+さいたま清河寺温泉	0y5gb15yyc	4s	bn
+セブンイレブン さいたま田島7丁目店	0xy37162bf	2k	bh
+ファミリーマート さいたま田島九丁目店	0xyl51625t	2n	bk
+ビッグ・エー さいたま田島店	0xynq162x9	5i	bk
+さいたま田島第2	0xyzq162q4	2n	bk
+セブンイレブン さいたま町谷1丁目店	0xzop16226	2n	bk
+ローソン さいたま町谷一丁目店	0xzus16202	2n	bk
+ファミリーマート さいたま町谷四丁目店	0xzb4161mj	2k	bk
+ローソン・スリーエフ さいたま白幡5丁目店	0xyda16468	2k	bh
+ローソン さいたま白幡三丁目店	0xyjl164gt	2n	bh
+ローソン さいたま白幡四丁目店	0xy8t164hs	2n	bh
+ファミリーマート さいたま白幡店	0xyu2164ns	2k	bl
+さいたま白鍬	0y1gf160ta	5k	bk
+ファミリーマート さいたま盆栽町店	0y54c162jv	2k	bg
+さいたま看護専門学校	0y16t1666u	41	bm
+さいたま県済生会川口総合救急病院	0xvvc168c1	2h	cb
+さいたま県税事務所	0y0u0163hg	4c	bl
+埼玉県浦和合同庁舎	0y0tb163fh	4c	bl	さいたま県税事務所
+さいたま研修センター	0y0e7163ui	4b	bl
+さいたま神田	0y0s51611l	5k	bk
+ファミリーマート さいたま神田店	0y0t2160vl	2n	bk
+さいたま福祉用具相談所	0y16x1655n	4a	bl
+さいたま税理士法人	0xzy4163yk	3d	bl
+さいたま立大谷口中学校	0xzz616787	3a	bh
+さいたま立大谷口中学校	0y0la1650h	3a	bl
+さいたま第2法務総合庁舎	0y1qg162eh	3w	bf
+田辺三菱製薬 さいたま第二営業所	0y4zr161hy	3l	bg
+さいたま地方裁判所	0xzf91643f	56	bl	さいたま簡易裁判所
+さいたま簡易裁判所	0xzfa1643w	56	bl
+真如苑 さいたま精舎	0y05t162hq	40	bf
+さいたま緑の森博物館	0xu2v15jon	51	bx
+創価学会 さいたま緑文化会館	0y0ki1660y	40	bm
+かいえん さいたま老人ホーム紹介センター	0xywy165xj	3c	bh
+さいたま聖地霊園	0y34u168u0	3s	bm
+さいたま聖地霊園専用駐車場	0y35h168xv	5k	bm
+さいたま肉の会プレミアム 浦和店	0xzpo164ly	o	bl
+さいたま胃腸クリニック	0y33q16269	2h	bi
+さいたま胃腸内視鏡と肝臓のクリニック和光市駅前院 糖尿病・内分泌・生活習慣病内科	0xu601619o	2h	c3
+さいたま脳外科クリニック	0y5qr1627g	2h	bg
+ローソン さいたま膝子店	0y4me166s5	2n	bo
+日本通運 さいたま航空支店 岩槻貨物センター	0y7ev1668n	3b	bj
+セブンイレブン さいたま芝原店	0y17p16761	2n	bm
+ビッグ・エー さいたま芝原店	0y12s167o0	5i	bm
+さいたま若葉園	0y302166ne	3s	bo
+さいたま葬祭	0xv5k15xv0	3d	ci
+セブンイレブン さいたま蓮沼店	0y5gi164zc	2k	bo
+ファミリーマート さいたま蓮沼店	0y4oj164x6	2n	bo
+さいたま蕎麦打ち倶楽部	0y2d1162zu	0	bi
+さいたま薬局	0y2501669x	54	bm
+カーチス さいたま西	0y4bc15zub	59	bn
+ファミリーマート さいたま西堀五丁目店	0xzgg1629s	2n	bk
+ローソン さいたま西堀五丁目店	0xzgx162fa	2n	bk
+スシロー さいたま西堀店	0xzwn1631s	1o	bf
+ビッグ・エー さいたま西堀店	0xzuf162vv	5i	bf
+ファミリーマート さいたま西堀店	0xza2162p8	2n	bk
+セブンイレブン さいたま西大宮3丁目店	0y58r15yx3	2k	bn
+さいたま西大宮胃腸・肛門内視鏡クリニック	0y51q15yrp	2h	bn
+セブンイレブン さいたま西遊馬店	0y40h15xkx	2k	bn
+ローソン さいたま西遊馬店	0y34r15yis	2n	bn
+さいたま見沼 IC	0y2gm1654c	2b	bm
+ゴルフパートナー さいたま見沼店	0y4d3164a7	2t	bo
+ファミリーマート さいたま見沼店	0y3la16604	2k	bo
+町田商店 さいたま見沼店	0y4az164as	n	bo
+こぱんはうすさくら さいたま見沼教室	0y6t8165yv	3h	bo
+さいたま記念病院	0y4x7166d2	4v	bo
+さいたま訪問診療所	0y0mz163up	2h	bl
+さいたま調剤センター薬局	0y347164ts	54	bo
+さいたま調剤センター薬局	0y3hy1649j	54	bo
+さいたま赤十字病院	0y27z162rt	4v	bf
+さいたま赤十字病院看護専門学校	0y2tl16216	3l	bf
+さいたま車両ベース	0xxzw166kv	4b	cb	さいたま車両センター
+さいたま車両ベース	0xxzw166kv	4b	cb
+さいたま農業協同組合(JAさいたま) さいたま西支店	0y36d15y77	5g	bn
+さいたま農業協同組合(JAさいたま) 七里支店	0y5eb165xm	5g	bo
+さいたま農業協同組合(JAさいたま) 三室支店	0y1nx166ch	5g	bm
+さいたま農業協同組合(JAさいたま) 三橋支店	0y31x160nu	5g	bi
+さいたま農業協同組合(JAさいたま) 上尾支店	0y8sk15zs5	5g	bt
+さいたま農業協同組合(JAさいたま) 上平支店	0ya7u15zct	5g	bt
+さいたま農業協同組合(JAさいたま) 与野支店	0y1fg1620n	5g	bf
+さいたま農業協同組合(JAさいたま) 伊奈支店	0yais1622w	5g	bw
+さいたま農業協同組合(JAさいたま) 六辻支店	0xyjw164u7	5g	bh
+さいたま農業協同組合(JAさいたま) 北本支店	0yci415uhr	5g	c0
+さいたま農業協同組合(JAさいたま) 原市支店	0y846162d7	5g	bt
+さいたま農業協同組合(JAさいたま) 吹上支店	0yiw415py1	5g	dd
+さいたま農業協同組合(JAさいたま) 土合支店	0xzk2162d4	5g	bk
+さいたま農業協同組合(JAさいたま) 大久保支店	0y0l51607r	5g	bk
+さいたま農業協同組合(JAさいたま) 大宮東支店	0y3ma165gd	5g	bo
+さいたま農業協同組合(JAさいたま) 大砂土支店	0y5rx162x8	5g	bg
+さいたま農業協同組合(JAさいたま) 安行支店	0xynh16dd5	5g	cb
+さいたま農業協同組合(JAさいたま) 宮原支店	0y6kj160vp	5g	bg
+さいたま農業協同組合(JAさいたま) 尾間木支店	0y0ny167ld	5g	bm
+さいたま農業協同組合(JAさいたま) 常光支店	0yefk15we5	5g	dd
+さいたま農業協同組合(JAさいたま) 戸塚支店	0y0ae16by9	5g	cb
+さいたま農業協同組合(JAさいたま) 戸田公園支店	0xw15166ax	5g	cg
+さいたま農業協同組合(JAさいたま) 戸田支店	0xwfu16491	5g	cg
+さいたま農業協同組合(JAさいたま) 指扇支店	0y4qq15ye2	5g	bn
+さいたま農業協同組合(JAさいたま) 新田支店	0xz9216fkx	5g	d4
+さいたま農業協同組合(JAさいたま) 新郷支店	0xx2j16cw4	5g	cb
+さいたま農業協同組合(JAさいたま) 日進支店	0y4tb160v8	5g	bg
+さいたま農業協同組合(JAさいたま) 春岡支店	0y6sy165j4	5g	bo
+さいたま農業協同組合(JAさいたま) 木崎支店	0y1j5164lh	5g	bl
+さいたま農業協同組合(JAさいたま) 本店	0y6p9163bj	5g	bo
+さいたま農業協同組合(JAさいたま) 桶川支店	0ya6515w3c	5g	cr
+さいたま農業協同組合(JAさいたま) 神根支店	0xyx316a14	5g	cb
+さいたま農業協同組合(JAさいたま) 箕田支店	0ygjv15rad	5g	dd
+さいたま農業協同組合(JAさいたま) 美園支店	0y1k016aln	5g	bm
+さいたま農業協同組合(JAさいたま) 芝支店	0xy72167ve	5g	cb
+さいたま農業協同組合(JAさいたま) 草加支店	0xx5n16g21	5g	d4
+さいたま農業協同組合(JAさいたま) 蕨支店	0xx1m166bw	5g	d6
+さいたま農業協同組合(JAさいたま) 西上尾支店	0y8o215x5z	5g	bt
+さいたま農業協同組合(JAさいたま) 西浦和支店	0xxyb163fg	5g	bh
+さいたま農業協同組合(JAさいたま) 谷塚支店	0xwdz16fiz	5g	d4
+さいたま農業協同組合(JAさいたま) 谷田支店	0xzh3166g1	5g	bh
+さいたま農業協同組合(JAさいたま) 青木支店	0xws6169do	5g	cb
+さいたま農業協同組合(JAさいたま) 鳩ヶ谷支店	0xxjx16aya	5g	cb
+さいたま農業協同組合(JAさいたま) 鴻巣支店	0yfbo15tu2	5g	dd
+さいたま農業協同組合 伊奈支店	0yain1622w	5g	bw
+セブンイレブン さいたま辻1丁目店	0xy1h16581	2n	bh
+さいたま辻5丁目	0xxnr164yz	5k	cg
+セブンイレブン さいたま辻7丁目店	0xxqs165fp	2n	d6
+ローソン さいたま辻五丁目店	0xxqc164wn	2n	bh
+ファミリーマート さいたま辻八丁目店	0xxdl1654x	2k	cg
+さいたま車両ベース	0xxzw166kv	4b	cb	さいたま運転区
+ファミリーマート さいたま道場店	0xzfz161al	2k	bk
+ビッグ・エー さいたま道祖土店	0y19u165xd	2u	bm
+さいたま都市まちづくり協議会	0xykd162ow	4c	bk
+サイタマ酒販	0ykpf15n1f	3d	cw
+サイタマ酒販川口支店	0xwkf169qg	5i	cb
+さいたま鈴谷3丁目	0y0h4162er	5k	bf
+さいたま鈴谷3丁目第2	0y0bb162cq	5k	bf
+さいたま鈴谷4丁目	0y0ok162bj	5k	bf
+ローソン さいたま鈴谷三丁目店	0y0k7162cb	2n	bf
+ファミリーマート さいたま鈴谷四丁目店	0y0to1621d	2k	bf
+ホワイトデンタルクリニック さいたま院	0y2bt162v4	4n	bf
+さいたま静脈瘤クリニック	0xvbd169kk	2h	cb
+ローソン さいたま領家七丁目店	0y1na163xq	2n	bl
+さいたま食肉市場	0y2ps162h1	48	bi
+ローソン さいたま高木店	0y4s815yaf	2n	bn
+セブンイレブン さいたま鹿手袋店	0xylh16360	2n	bh
+サイタメ サイタメ園芸亀田店	12b7u14xsu	28	tb
+サイタメ園芸 亀田店	12b7w14xsw	4b	tb
+財田郵便局	0u9iz0tj9f	5d	1dg	さいた ゆうびんきょく
+讃岐直送うどん さいた川	0xkuz16kfk	1	uz
+さいた川うどん	0xkwf16kfy	46	uz
+サイタ工業 東北支社	135da18t8u	3d	h4
+さいた接骨院	0u9ip0tfy8	4f	1dg
+さいた整形外科クリニック	0syra0mftg	2h	12x
+さいた整形外科リハビリテーションクリニック	0vg3d0w5qv	2h	3c
+さいた歯科クリニック	0xkq816939	4n	v3
+さいた眼科	0vk4o0wxio	4x	3j
+さいた脳神経:糖尿病クリニック	0xbrt15vlz	2h	10y
+さいた脳神経・糖尿病クリニック	0xbs415vmb	2h	10y
+さいた薬局	15eau181sx	54	15z
+さいた薬局よこて町店	15eat181sx	54	15z
+さいた薬局本店	15ehc182w7	54	15z
