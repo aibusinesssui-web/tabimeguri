@@ -1,0 +1,174 @@
+"""バスの時刻表(GTFS)を、経路をさがしやすい小さな形にまとめる。
+
+使い方: python build_bus.py <作業フォルダー> [出力先]
+作業フォルダーの feeds.json は fetch_bus.py が作る。出力は次の3種類。
+- feeds.json  会社ごとの名前、許諾、取得日、有効な期間
+- t/<緯度>_<経度>.json  約10km四方ごとのバス停と、そこを通る便のまとまりの番号
+- p/<番号>.json  便のまとまり(同じ順に停まる便)の停留所、時刻、線、運賃
+標準ライブラリーだけで動く。
+"""
+import csv, datetime as dt, io, json, math, os, pathlib, re, shutil, sys, unicodedata, zipfile
+from collections import defaultdict
+
+HERE = pathlib.Path(__file__).resolve().parent; SPAN = 130; ROOM = 45_000
+nfkc = lambda s: re.sub(r'\s+', ' ', unicodedata.normalize('NFKC', s or '')).strip()
+day = lambda s: dt.date(int(s[:4]), int(s[4:6]), int(s[6:8]))
+def minute(s):
+    m = re.fullmatch(r'\s*(\d{1,2}):(\d\d)(?::\d\d)?\s*', s or ''); return int(m[1]) * 60 + int(m[2]) if m else None
+def metres(a, b): return math.hypot((a[0] - b[0]) * 111_320 * math.cos(math.radians((a[1] + b[1]) / 2)), (a[1] - b[1]) * 110_950)
+def pack(pts):
+    """座標を折れ線の文字列にする。src/lib/rail.ts の pack と同じ形"""
+    out = []; y = x = 0
+    def put(n):
+        v = -n * 2 - 1 if n < 0 else n * 2
+        while v >= 32: out.append(chr(v % 32 + 32 + 63)); v //= 32
+        out.append(chr(v + 63))
+    for lon, lat in pts: b, a = round(lat * 1e5), round(lon * 1e5); put(b - y); put(a - x); y, x = b, a
+    return ''.join(out)
+def thin(p, keep, eps=0.00012):
+    """見た目の変わらない点を間引く。keep の番号は必ず残す"""
+    ok = set(keep) | {0, len(p) - 1}; mark = sorted(ok); todo = list(zip(mark, mark[1:]))
+    while todo:
+        a, b = todo.pop(); (ax, ay), (bx, by) = p[a], p[b]; dx, dy = bx - ax, by - ay; q = dx * dx + dy * dy; far = 0; at = 0
+        for i in range(a + 1, b):
+            x, y = p[i]; k = max(0, min(1, ((x - ax) * dx + (y - ay) * dy) / q)) if q else 0; d = math.hypot(x - ax - k * dx, y - ay - k * dy)
+            if d > far: far, at = d, i
+        if far > eps: ok.add(at); todo += [(a, at), (at, b)]
+    return sorted(ok)
+
+class Feed:
+    def __init__(self, path):
+        z = zipfile.ZipFile(path); self.f = {os.path.basename(n): (z, n) for n in z.namelist() if n.endswith('.txt')}
+    def rows(self, name):
+        if name not in self.f: return
+        z, n = self.f[name]
+        with z.open(n) as h:
+            for r in csv.DictReader(io.TextIOWrapper(h, 'utf-8-sig', newline='')): yield {k: (v or '').strip() for k, v in r.items() if k and isinstance(v, (str, type(None)))}
+
+WEEK = ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday']
+def calendars(feed, base, first, last):
+    """運行する日を、base から SPAN 日ぶんの 0/1 の列にする。first〜last の外は運休とみる"""
+    on = defaultdict(lambda: [0] * SPAN); lo = max(0, (first - base).days) if first else 0; hi = min(SPAN - 1, (last - base).days) if last else SPAN - 1
+    for r in feed.rows('calendar.txt'):
+        a, b = max(lo, (day(r['start_date']) - base).days), min(hi, (day(r['end_date']) - base).days); l = on[r['service_id']]
+        for i in range(a, b + 1):
+            if r.get(WEEK[(base + dt.timedelta(i)).weekday()]) == '1': l[i] = 1
+    for r in feed.rows('calendar_dates.txt'):
+        i = (day(r['date']) - base).days
+        if lo <= i <= hi: on[r['service_id']][i] = 1 if r['exception_type'] == '1' else 0
+    return {k: ''.join(map(str, v)) for k, v in on.items() if any(v)}
+
+class Fares:
+    """区間ごとの大人の運賃。路線が決まっている額を先に、なければ区間だけの額を使う"""
+    def __init__(self, feed):
+        price = {}
+        for r in feed.rows('fare_attributes.txt'):
+            try: price[r['fare_id']] = round(float(r['price']))
+            except ValueError: pass
+        self.od = {}; self.flat = {}; used = False
+        for r in feed.rows('fare_rules.txt'):
+            y = price.get(r['fare_id']); used = True
+            if y is None: continue
+            ro, a, b = r.get('route_id', ''), r.get('origin_id', ''), r.get('destination_id', '')
+            if a and b: self.od[(ro, a, b)] = max(y, self.od.get((ro, a, b), 0))
+            elif not a and not b and not r.get('contains_id'): self.flat[ro] = max(y, self.flat.get(ro, 0))
+        if not used and len(set(price.values())) == 1: self.flat[''] = next(iter(price.values()))
+    def of(self, route, a, b):
+        for ro in (route, ''):
+            y = self.od.get((ro, a, b))
+            if y is not None: return y
+        return self.flat.get(route, self.flat.get(''))
+    def table(self, route, zones):
+        """1つの額ならその数。違うときは、額の一覧と、乗る所・降りる所の組を順に並べた文字列"""
+        l = [self.of(route, zones[i], zones[j]) for i in range(len(zones)) for j in range(i + 1, len(zones))]; v = sorted({x for x in l if x is not None})
+        if not v: return None
+        if len(v) == 1 and None not in l: return v[0]
+        if len(v) > 5000: return None
+        n = {x: chr(35 + i if 35 + i < 92 else 36 + i) for i, x in enumerate(v)}; n[None] = ' '; return [v, ''.join(n[x] for x in l)]
+
+def clean_stop(s): return re.sub(r'\s*[((]?(\d+番)?(のりば|乗り場|乗場)[))]?$|[①-⑳]$', '', unicodedata.normalize('NFKC', re.sub('[①-⑳]', '', s))).strip()
+def line_name(r, agency):
+    short, long = nfkc(r.get('route_short_name')), nfkc(r.get('route_long_name')); name = short or long
+    if short and long and short not in long and re.fullmatch(r'[\w\-・]{1,6}', short): return f'{short} {long}' if len(long) < 14 else short if len(short) > 2 else f'{agency} {short}'
+    return f'{agency} {name}'.strip() if len(name) < 5 else name
+
+def shape_of(shapes, sid, pos):
+    """停留所を線の上に順に置く。線がないとき、停留所から離れているときは、停留所どうしを結ぶ"""
+    p = shapes.get(sid)
+    if p and len(p) > 1:
+        at = []; i = 0; ok = True
+        for n, s in enumerate(pos):
+            best = min(range(i, len(p)), key=lambda k: metres(p[k], s) + (k - i) * .5) if i < len(p) else len(p) - 1
+            if metres(p[best], s) > 250: ok = False; break
+            at.append(best); i = best
+        if ok and at[-1] > at[0]:
+            q = p[at[0]:at[-1] + 1]; k = thin(q, [a - at[0] for a in at]); where = {a: i for i, a in enumerate(k)}
+            return pack([q[i] for i in k]), [where[a - at[0]] for a in at]
+    return None
+
+def build(work, out):
+    work = pathlib.Path(work); out = pathlib.Path(out); meta = json.loads((work / 'feeds.json').read_text(encoding='utf-8')); base = dt.date.fromisoformat(meta['date']) - dt.timedelta(1)
+    stations = defaultdict(list)
+    for n, lon, lat in rail_stations(): stations[(int(lat * 100), int(lon * 100))].append((n, lon, lat))
+    def station(p, name):
+        """すぐそばの駅。「長崎駅前」のように駅の名前が入っているバス停は、少し離れていてもその駅とみる"""
+        la, lo = int(p[1] * 100), int(p[0] * 100); l = [(metres(p, (s[1], s[2])), s) for a in (-1, 0, 1) for b in (-1, 0, 1) for s in stations.get((la + a, lo + b), [])]; l = [x for x in l if x[0] <= (600 if x[1][0] + '駅' in name else 220)]
+        return min(l, key=lambda x: x[0] - (1000 if x[1][0] + '駅' in name else 0))[1] if l else None
+    if out.exists(): shutil.rmtree(out)
+    (out / 't').mkdir(parents=True); (out / 'p').mkdir(); feeds = []; tiles = defaultdict(dict); files = 0; box = []; size = 0; total = [0, 0]
+    def flush():
+        nonlocal box, size, files
+        if box: (out / f'p/{files}.json').write_text(json.dumps({'d': base.isoformat(), 'p': box}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8'); files += 1; box = []; size = 0
+    for m in meta['feeds']:
+        fd = Feed(work / m['file']); cal = calendars(fd, base, *(dt.date.fromisoformat(m[k]) if m.get(k) else None for k in ('from', 'to')))
+        if not cal: print('  期間外', m['name'], m['file']); continue
+        agency = {r.get('agency_id', ''): re.sub(r'(株式|有限|合同)会社|一般社団法人|NPO法人', '', nfkc(r['agency_name'])).strip() for r in fd.rows('agency.txt')}; one = next(iter(agency.values()))
+        stops = {r['stop_id']: r for r in fd.rows('stops.txt')}; routes = {r['route_id']: r for r in fd.rows('routes.txt')}; fares = Fares(fd); shapes = defaultdict(list)
+        for r in fd.rows('shapes.txt'): shapes[r['shape_id']].append((int(r['shape_pt_sequence']), (float(r['shape_pt_lon']), float(r['shape_pt_lat']))))
+        shapes = {k: [x for _, x in sorted(v)] for k, v in shapes.items()}; times = defaultdict(list)
+        for r in fd.rows('stop_times.txt'):
+            t = minute(r.get('departure_time') or r.get('arrival_time')); a = minute(r.get('arrival_time') or r.get('departure_time'))
+            if t is None or r['stop_id'] not in stops: continue
+            times[r['trip_id']].append((int(r['stop_sequence']), r['stop_id'], a, t, r.get('pickup_type', '0') or '0', r.get('drop_off_type', '0') or '0', nfkc(r.get('stop_headsign'))))
+        freq = defaultdict(list)
+        for r in fd.rows('frequencies.txt'): freq[r['trip_id']].append((minute(r['start_time']), minute(r['end_time']), max(60, int(r['headway_secs']))))
+        groups = {}
+        for t in fd.rows('trips.txt'):
+            if t['service_id'] not in cal or t['route_id'] not in routes or len(times.get(t['trip_id'], [])) < 2: continue
+            l = sorted(times[t['trip_id']]); head = nfkc(t.get('trip_headsign')) or l[0][6] or clean_stop(stops[l[-1][1]]['stop_name'])
+            # 0=乗り降りできる 1=降りるだけ 2=乗るだけ 3=予約がいる
+            flag = ''.join('3' if '2' in (x[4], x[5]) or '3' == x[4] else '1' if x[4] == '1' and i < len(l) - 1 else '2' if x[5] == '1' and i else '0' for i, x in enumerate(l))
+            key = (t['route_id'], head, t.get('shape_id', ''), tuple(x[1] for x in l), flag); g = groups.setdefault(key, []); s0 = l[0][3]
+            prof = tuple(x[3] - s0 for x in l[:-1]) + (l[-1][2] - s0,)
+            if any(b < a for a, b in zip(prof, prof[1:])): continue
+            for s in [s0] if t['trip_id'] not in freq else [x // 60 for a, b, h in freq[t['trip_id']] for x in range(a * 60, b * 60, h)]: g.append((s, prof, t['service_id']))
+        i = len(feeds); feeds.append({'n': nfkc(m['name']), 'o': nfkc(m['org']), 'l': m['license'], 'u': m['url'], 'a': m['at'], 'e': max((base + dt.timedelta(len(v.rstrip('0')) - 1)).isoformat() for v in cal.values())})
+        for (rid, head, sid, ids, flag), trips in sorted(groups.items(), key=lambda x: str(x[0])):
+            if not trips: continue
+            r = routes[rid]; ag = agency.get(r.get('agency_id', ''), one); pos = [(round(float(stops[s]['stop_lon']), 5), round(float(stops[s]['stop_lat']), 5)) for s in ids]
+            profs = sorted({t[1] for t in trips}); svcs = sorted({cal[t[2]] for t in trips}); names = [clean_stop(stops[s]['stop_name']) for s in ids]; pole = [nfkc(stops[s].get('platform_code')) for s in ids]
+            color = r.get('route_color', '').lower(); g = shape_of(shapes, sid, pos); ft = fares.table(rid, [stops[s].get('zone_id') or s for s in ids]); q = []
+            for k, p in enumerate(pos):
+                s = station(p, names[k])
+                if s and (not q or q[-1][1] != s[0]): q.append([k, s[0], s[1], s[2]])
+            o = {'i': i, 'r': line_name(r, ag), 'g': ag, 'h': clean_stop(head), 'n': names, 'x': pack(pos), 'o': [list(p) for p in profs], 's': svcs, 't': sorted([t[0], profs.index(t[1]), svcs.index(cal[t[2]])] for t in trips)}
+            if re.fullmatch('[0-9a-f]{6}', color) and color not in ('ffffff', '000000'): o['c'] = color
+            if set(flag) != {'0'}: o['b'] = flag
+            if m.get('book'): o['k'] = 1
+            if any(pole): o['m'] = pole
+            if g: o['l'], o['j'] = g
+            if ft is not None: o['f'] = ft
+            if q: o['q'] = q
+            t = len(json.dumps(o, ensure_ascii=False).encode())
+            if size and size + t > ROOM: flush()
+            pid = files * 1000 + len(box); box.append(o); size += t; total[0] += len(trips); total[1] += 1
+            for k, (p, n) in enumerate(zip(pos, names)): tiles[(math.floor(p[1] * 10), math.floor(p[0] * 10))].setdefault((n, *p), []).extend((pid, k))
+    flush()
+    for (y, x), l in tiles.items(): (out / f't/{y}_{x}.json').write_text(json.dumps([[n, a, b, v] for (n, a, b), v in sorted(l.items())], ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    (out / 'feeds.json').write_text(json.dumps({'at': meta['date'], 'cells': sorted(f'{y}_{x}' for y, x in tiles), 'feeds': feeds}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    n = sum(f.stat().st_size for f in out.rglob('*.json')); print(f'会社や路線網 {len(feeds)} 便 {total[0]} まとまり {total[1]} バス停 {sum(map(len, tiles.values()))} 区画 {len(tiles)} 便のファイル {files} 合計 {n // 1024}KB 最大の区画 {max(f.stat().st_size for f in (out / "t").iterdir()) // 1024}KB')
+
+def rail_stations():
+    d = json.loads((HERE.parent / 'public/data/stations.json').read_text(encoding='utf-8'))
+    return [(n, x / 1e5, y / 1e5) for n, y, x in zip(d['n'], d['y'], d['x']) if not re.search('のりば|港|ターミナル|=', n)]
+if __name__ == '__main__': build(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else HERE.parent / 'public/data/bus')

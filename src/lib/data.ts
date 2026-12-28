@@ -35,6 +35,19 @@ export function safeUrl(u: string | undefined): string | undefined {
 /** データを作り直しても変わりにくいID。約100m単位の位置と名前から作る */
 export const openId = (name: string, lat: number, lon: number) => `o:${name}@${lat.toFixed(3)},${lon.toFixed(3)}`;
 
+/** 開いてすぐは、見えている範囲のぶんだけを先に読む。0.2度四方に分けたファイルは、ビルドのときに spots.json から作る */
+export const CELL = 5;
+export function cellsOf(b: { south: number; north: number; west: number; east: number }, most = 9): string[] {
+  const out: string[] = []; for (let y = Math.floor(b.south * CELL); y <= Math.floor(b.north * CELL); y++) for (let x = Math.floor(b.west * CELL); x <= Math.floor(b.east * CELL); x++) { out.push(`${y}_${x}`); if (out.length > most) return []; } return out;
+}
+const near = new Map<string, Promise<RawSpots | null>>(); let head: Promise<RawCurated> | null = null;
+/** 全国ぶんが届くまでのつなぎ。見どころと、見えている範囲の場所だけが入っている */
+export async function loadNear(cells: string[]): Promise<Dataset> {
+  for (const c of cells) if (!near.has(c)) near.set(c, fetch(`${import.meta.env.BASE_URL}data/near/${c}.json`).then((r) => (r.ok && /json/.test(r.headers.get('content-type') ?? '') ? (r.json() as Promise<RawSpots>) : null)).catch(() => { near.delete(c); return null; }));
+  head ??= getJson<RawCurated>('curated.json').catch((e) => { head = null; throw e; });
+  const [cur, ...raws] = await Promise.all([head, ...near.values()]); const all = raws.flatMap((r) => (r ? buildDataset(r, { ...cur, spots: [] }).spots : [])); const d = buildDataset({ version: '', muni: [], n: [], y: [], x: [], g: [], m: [], f: [], c: [], w: {} }, cur); return { ...d, spots: [...d.spots, ...all] };
+}
+
 export function buildDataset(raw: RawSpots, cur: RawCurated): Dataset {
   const genreOf = new Map(cur.genres.map((g) => [g.id, g]));
   const groupOf = (id: string): GroupId => genreOf.get(id)?.group ?? 'historic';

@@ -22,6 +22,15 @@ async function exportFile(json: string) {
   setTimeout(() => URL.revokeObjectURL(a.href), 10_000);
 }
 
+/** 時刻表を公開しているバスの会社や市町村。開いたときだけ読む */
+function BusFeeds() {
+  const [l, setL] = useState<{ at: string; feeds: { n: string; o: string; l: string }[] } | null | undefined>(undefined);
+  const load = () => { if (l === undefined) void fetch('/data/bus/feeds.json').then((r) => (r.ok ? r.json() : null)).then(setL, () => setL(null)); };
+  return <details className="feeds" onToggle={(e) => { if (e.currentTarget.open) load(); }}><summary>会社や市町村の一覧</summary>
+    {l === null ? <p>一覧を読み込めませんでした。</p> : l ? <><p>{l.at.replaceAll('-', '.')}に取得</p><ul>{[...new Map(l.feeds.map((f) => [`${f.n}${f.o}`, f])).values()].map((f) => <li key={f.n + f.o}>{f.n}({f.o}、{f.l})</li>)}</ul></> : <p>読み込み中</p>}
+  </details>;
+}
+
 export function Settings({ ds, offered, onUsed, me, locating, onLocate, onOwn, onMap }: { ds: Dataset; offered: string; onUsed: () => void; me: LatLon | null; locating: boolean; onLocate: (then: (p: LatLon) => void) => void; onOwn: (o: Own, check?: boolean | Level) => void; onMap: (k: OwnKind) => void }) {
   const syncing = !!useSync().code;
   const st = useStore(); const input = useRef<HTMLInputElement>(null);
@@ -77,6 +86,7 @@ export function Settings({ ds, offered, onUsed, me, locating, onLocate, onOwn, o
         <li><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap contributors</a> 地図、駅、自然物、店、営業時間、支払い方法(ODbL)</li>
         <li><a href="https://openfreemap.org" target="_blank" rel="noreferrer">OpenFreeMap</a> 地図の配信</li>
         <li><a href="https://transitous.org/sources/" target="_blank" rel="noreferrer">Transitous</a> 電車とバスの時刻表、経路。調べるときに、出発地と目的地の位置を送ります(自宅などは約100mの範囲にぼかします)</li>
+        <li><a href="https://gtfs-data.jp/" target="_blank" rel="noreferrer">GTFSデータリポジトリ</a> 上に入っていないバスの時刻表と運賃を加工<BusFeeds /></li>
         <li><a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html" target="_blank" rel="noreferrer">国土数値情報(鉄道データ)</a>(国土交通省)を加工 鉄道の路線名、駅の間の距離(CC BY 4.0)</li>
         <li><a href="https://github.com/Subara3/manabi-no-unchin" target="_blank" rel="noreferrer">まなびの運賃</a>(Subara3、CC BY 4.0)を加工 私鉄や地下鉄の運賃表。<a href="https://www.swa785.net/pub/mars/" target="_blank" rel="noreferrer">MARS for Windows</a>(SWA) JRの営業キロ。運賃はこれらをもとに計算した目安です</li>
         <li><a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noreferrer">国土地理院</a> 航空写真、住所の検索</li>

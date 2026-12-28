@@ -36,6 +36,9 @@ const feature = (s: Pick<Spot, 'id' | 'name' | 'lon' | 'lat' | 'pop'> & { group:
 });
 const collection = (s: Parameters<typeof feature>[0][]): GeoJSON.FeatureCollection => ({ type: 'FeatureCollection', features: s.map(feature) });
 
+/** 地図の部品は、名前の漢字を全部作り終えるまで印も出さない。開いてすぐは印だけの層(quick)を出し、名前つきのピンが出たら引っ込める */
+const NAMED = ['cur', 'open', 'open-local', 'open-dot']; const QUICK = ['quick-cur', 'quick'];
+
 /** ピンの画像。記号は GROUP_PATH と共通。fill は面、ink は記号とふちの色 */
 function badge(color: string, path: string, size: number, shape: 'dot' | 'pin', o: { fill?: string; ink?: string; ring?: string } = {}): ImageData {
   const r = 3; const pad = 3; const w = size + pad * 2; const h = shape === 'pin' ? size * 1.26 + pad * 2 : w;
@@ -97,7 +100,7 @@ function decorate(map: MlMap, dark: boolean) {
   const photo = !!map.getSource('photo');
   const text = { 'text-color': photo || dark ? '#ffffff' : '#222b28', 'text-halo-color': photo || dark ? 'rgba(8,16,20,.85)' : 'rgba(255,255,255,.95)', 'text-halo-width': 1.6 };
   const gj = (tolerance = 0) => ({ type: 'geojson' as const, data: EMPTY, tolerance, buffer: 64, maxzoom: 15 });
-  map.addSource('circle', gj()); map.addSource('open', gj()); map.addSource('cur', gj()); map.addSource('marks', gj()); map.addSource('eat', gj()); map.addSource('own', gj()); map.addSource('sel', gj()); map.addSource('route', gj()); map.addSource('route-line', gj()); map.addSource('via', gj());
+  map.addSource('circle', gj()); map.addSource('quick', gj()); map.addSource('open', gj()); map.addSource('cur', gj()); map.addSource('marks', gj()); map.addSource('eat', gj()); map.addSource('own', gj()); map.addSource('sel', gj()); map.addSource('route', gj()); map.addSource('route-line', gj()); map.addSource('via', gj());
   const color = ['match', ['get', 'g'], ...GROUPS.flatMap((g) => [g.id, GROUP_COLOR[g.id]]), '#666'];
   const label = (from: number, size: number) => ({
     'text-field': ['step', ['zoom'], '', from, ['get', 'n']], 'text-font': ['Noto Sans Bold'], 'text-size': size, 'text-max-width': 8,
@@ -123,6 +126,8 @@ function decorate(map: MlMap, dark: boolean) {
     // 食事や宿を探しているときの店。重なるものは小さな点にして、拡大すると印と名前になる
     { id: 'eat-dot', type: 'circle', source: 'eat', paint: { 'circle-color': ['match', ['get', 'g'], ...SHOPS.flatMap((k) => [k.id, SHOP_COLOR[k.id]]), '#666'], 'circle-radius': ['interpolate', ['linear'], ['zoom'], 10, 2, 16, 4], 'circle-stroke-color': photo || dark ? '#0b1418' : '#ffffff', 'circle-stroke-width': 1 } },
     { id: 'eat', type: 'symbol', source: 'eat', layout: { 'icon-image': ['concat', 'e-', ['get', 'g']], 'icon-padding': ['interpolate', ['linear'], ['zoom'], 12, 14, 15, 5, 17, 1], 'symbol-sort-key': ['get', 'k'], ...label(14, 11.5) }, paint: text },
+    { id: 'quick', type: 'symbol', source: 'quick', minzoom: 11.5, filter: ['all', ['!', ['has', 'l']], ['>', ['get', 'k'], -10]], layout: { 'icon-image': ['concat', 's-', ['get', 'g']], 'icon-padding': ['interpolate', ['linear'], ['zoom'], 12, 18, 14.5, 9, 17, 1], 'symbol-sort-key': ['get', 'k'] } },
+    { id: 'quick-cur', type: 'symbol', source: 'quick', filter: ['<=', ['get', 'k'], -10], layout: { 'icon-image': ['concat', 'l-', ['get', 'g']], 'icon-size': ['interpolate', ['linear'], ['zoom'], 5, 0.66, 9, 1], 'icon-padding': 1, 'symbol-sort-key': ['get', 'k'] } },
     { id: 'open-dot', type: 'circle', source: 'open', minzoom: 14.5, paint: {
       'circle-color': color, 'circle-radius': ['interpolate', ['linear'], ['zoom'], 8, ['case', ['has', 'l'], 0.8, 1.3], 13, ['case', ['has', 'l'], 1.3, 2.2], 16, ['case', ['has', 'l'], 2.6, 3.6]], 'circle-opacity': ['interpolate', ['linear'], ['zoom'], 8, ['case', ['has', 'l'], 0.25, 0.5], 13, ['case', ['has', 'l'], 0.4, 0.7], 15, ['case', ['has', 'l'], 0.6, 0.9]],
       'circle-stroke-color': photo || dark ? '#0b1418' : '#ffffff', 'circle-stroke-width': ['interpolate', ['linear'], ['zoom'], 10, 0, 12, 1] } },
@@ -168,6 +173,7 @@ export function MapView(props: Props) {
   const mapRef = useRef<MlMap | null>(null);
   const cb = useRef(props); cb.current = props;
   const [ready, setReady] = useState(0); // スタイルを読み直すたびに増える
+  const [full, setFull] = useState(false); // 名前つきのピンを出してよいか
   const [error, setError] = useState(false);
 
   useEffect(() => {
@@ -208,13 +214,30 @@ export function MapView(props: Props) {
     report.current = view;
     // 地名は漢字を1文字ずつ用意するので時間がかかる。地図の絵を先に出し、地名はそのあとで重ねる
     const loaded = (then: () => void) => { const f = () => { if (map.getSource('omt') && map.isSourceLoaded('omt')) { map.off('sourcedata', f); then(); } }; map.on('sourcedata', f); f(); };
+    // 名前つきのピンに替える前に、いま見えている印だけに絞り、重なりの判定から外して固定する。替わるあいだに印が消えたり増えたりするのを防ぐ
+    let settling = false; const settle = () => {
+      if (settling || !mapRef.current) return; settling = true; const l = QUICK.filter((x) => map.getLayer(x));
+      for (const x of l) map.setFilter(x, ['in', ['get', 'i'], ['literal', [...new Set(map.queryRenderedFeatures({ layers: [x] }).map((f) => String(f.properties.i)))]]]);
+      let n = 0; const fix = () => {
+        if (!mapRef.current) return; if (n++ < 60 && !map.isSourceLoaded('quick')) { setTimeout(fix, 50); return; }
+        for (const x of l) if (map.getLayer(x)) { map.setLayoutProperty(x, 'icon-overlap', 'always'); map.setLayoutProperty(x, 'icon-ignore-placement', true); } setFull(true);
+      }; map.once('render', () => setTimeout(fix, 30)); map.triggerRepaint();
+    };
     const stage = () => loaded(() => { map.once('render', () => requestAnimationFrame(() => { if (!mapRef.current || !map.getLayer('t-city')) return;
-      for (const l of map.getStyle().layers) if (l.id.startsWith('t-')) map.setLayoutProperty(l.id, 'visibility', 'visible');
-      markDrawn();
-      setNamed((n) => n + 1); map.once('render', () => requestAnimationFrame(() => { if (mapRef.current) loaded(() => { map.once('render', () => setTimeout(markShown, 30)); map.triggerRepaint(); }); }));
+      markDrawn(); const since = performance.now();
+      const names = () => {
+        if (!mapRef.current || !map.getLayer('t-city')) return;
+        // ピンの印が出るまで少し待つ。地名を作り始めると、そのあいだ印を出せなくなる
+        if (performance.now() - since < 900 && !(pinned.current && map.isSourceLoaded('quick'))) { setTimeout(names, 40); return; }
+        requestAnimationFrame(() => { if (!mapRef.current || !map.getLayer('t-city')) return;
+          for (const l of map.getStyle().layers) if (l.id.startsWith('t-')) map.setLayoutProperty(l.id, 'visibility', 'visible');
+          setNamed((n) => n + 1); map.once('render', () => requestAnimationFrame(() => { if (mapRef.current) loaded(() => { map.once('render', () => setTimeout(() => { markShown(); settle(); }, 30)); map.triggerRepaint(); }); }));
+        });
+      };
+      names();
     })); map.triggerRepaint(); });
     let last2 = 0; map.on('move', () => { const n = performance.now(); if (n - last2 > 160) { last2 = n; cover(); } });
-    map.on('style.load', () => { decorate(map, cb.current.dark); setReady((n) => n + 1); stage(); });
+    let spare = 0; map.on('style.load', () => { decorate(map, cb.current.dark); setReady((n) => n + 1); setFull(false); settling = false; stage(); clearTimeout(spare); spare = window.setTimeout(() => settle(), 8000); /* 圏外で地図の絵が届かないときも、ピンの名前は出す */ });
     map.on('moveend', () => { view(); const c = map.getCenter(); try { localStorage.setItem(VIEW, JSON.stringify({ c: [c.lng, c.lat], z: map.getZoom(), t: Date.now() })); } catch { /* 次に開いたとき全国から始まるだけ */ } }); map.once('load', () => {
       view();
     });
@@ -222,7 +245,7 @@ export function MapView(props: Props) {
     let asked = false; const credit = el.querySelector('.maplibregl-ctrl-attrib'); credit?.addEventListener('click', () => { asked = true; }, true);
     const tuck = () => { if (!asked && credit?.classList.contains('maplibregl-compact-show')) { credit.classList.remove('maplibregl-compact-show'); credit.removeAttribute('open'); } };
     const watch = credit && new MutationObserver(tuck); if (credit) watch!.observe(credit, { attributes: true, attributeFilter: ['class', 'open'] }); tuck();
-    const LAYERS = ['marks', 'cur', 'open', 'open-local', 'open-dot'];
+    const LAYERS = ['marks', 'cur', 'open', 'open-local', 'open-dot', ...QUICK];
     const at = (pt: maplibregl.Point, r: number) => {
       const layers = LAYERS.filter((l) => map.getLayer(l));
       const f = map.queryRenderedFeatures([[pt.x - r, pt.y - r], [pt.x + r, pt.y + r]], { layers });
@@ -275,15 +298,26 @@ export function MapView(props: Props) {
     if (!late.size) map.once('idle', () => { for (const [k, v] of late) (map.getSource(k) as GeoJSONSource | undefined)?.setData(v); late.clear(); });
     late.set(id, d);
   };
+  // 中身が同じなら渡し直さない。渡すたびに全部のピンを並べ直すことになる
+  const pinned = useRef(false); const sent = useRef<Record<string, string>>({});
+  const setPins = (id: string, l: Spot[]) => { const k = `${ready}|${l.map((s) => s.id).sort().join()}`; if (sent.current[id] === k) return; sent.current[id] = k; setData(id, collection(l)); if (id === 'quick' && l.length) pinned.current = true; };
+  const show = (l: string[], on: boolean) => { for (const x of l) if (mapRef.current?.getLayer(x)) mapRef.current.setLayoutProperty(x, 'visibility', on ? 'visible' : 'none'); };
+  useEffect(() => { if (ready) show(NAMED, full && spots.length > 0); }, [ready, spots, full]);
+  useEffect(() => {
+    const map = mapRef.current; if (!ready || !map || !full) return; let t = 0; const since = performance.now();
+    // 名前つきのピンが出そろってから、印だけの層を片づける
+    const clear = () => { if (performance.now() - since < 6000 && !(map.isSourceLoaded('cur') && map.isSourceLoaded('open'))) { t = window.setTimeout(clear, 120); return; } t = window.setTimeout(() => setPins('quick', []), 700); }; t = window.setTimeout(clear, 200);
+    return () => clearTimeout(t);
+  }, [ready, full]);
   useEffect(() => {
     if (!ready) return;
-    setData('cur', collection(spots.filter((s) => s.pop > 0 && !marks[s.id]?.want && !marks[s.id]?.been)));
-    for (const l of ['cur', 'open', 'open-local', 'open-dot']) mapRef.current?.setLayoutProperty(l, 'visibility', spots.length ? 'visible' : 'none');
+    setPins('cur', spots.filter((s) => s.pop > 0 && !marks[s.id]?.want && !marks[s.id]?.been));
   }, [ready, spots, marks]);
   useEffect(() => {
     if (!ready) return; const a = area;
-    setData('open', a ? collection(spots.filter((s) => s.pop === 0 && s.lon > a.west && s.lon < a.east && s.lat > a.south && s.lat < a.north && !marks[s.id]?.want && !marks[s.id]?.been)) : EMPTY);
-  }, [ready, spots, marks, area]);
+    const inside = a ? spots.filter((s) => s.lon > a.west && s.lon < a.east && s.lat > a.south && s.lat < a.north && !marks[s.id]?.want && !marks[s.id]?.been) : [];
+    setPins('open', inside.filter((s) => s.pop === 0)); if (!full) setPins('quick', inside);
+  }, [ready, spots, marks, area, full]);
   useEffect(() => {
     if (!ready) return;
     const m = Object.values(marks).filter((x) => x.want || x.been);
@@ -317,7 +351,7 @@ export function MapView(props: Props) {
   useEffect(() => {
     const map = mapRef.current; if (!ready || !map) return; map.setLayoutProperty('shop', 'visibility', shops && map.getLayoutProperty('t-city', 'visibility') === 'visible' ? 'visible' : 'none');
     // 何も絞り込んでいないときは、拡大するまでピンを出さない。有名な場所、ほかの場所と店の順に出る
-    map.setLayerZoomRange('cur', quiet ? 14.3 : 0, 24); map.setLayerZoomRange('open', quiet ? 14.9 : 11.5, 24); map.setLayerZoomRange('open-dot', quiet ? 16 : 8, 24);
+    for (const l of ['cur', 'quick-cur']) map.setLayerZoomRange(l, quiet ? 14.3 : 0, 24); for (const l of ['open', 'quick']) map.setLayerZoomRange(l, quiet ? 14.9 : 11.5, 24); map.setLayerZoomRange('open-dot', quiet ? 16 : 8, 24);
     report.current();
   }, [ready, named, shops, quiet]);
   useEffect(() => {

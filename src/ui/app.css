@@ -356,3 +356,4 @@ button:not(.row,.stop,.leg,.pick,.gap),.act,.link-btn,.modes>a,.nav .seg a{trans
 .app.typing .count{display:none}
 /* 位置合わせの2つのボタンは、横に並べて1段に収める */
 .fix-at{display:flex;gap:8px;margin-bottom:14px}.fix-at>button{flex:1;justify-content:center;white-space:nowrap}
+.feeds summary{min-height:44px;display:flex;align-items:center;color:var(--key);font-weight:600;cursor:pointer}.feeds p{margin:0 0 6px}.feeds ul{margin:0;padding-left:1.2em;display:grid;gap:4px}

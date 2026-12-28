@@ -1,5 +1,5 @@
 import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
-import { loadDataset, loadStations, type Dataset } from '../lib/data';
+import { cellsOf, loadDataset, loadNear, loadStations, type Dataset } from '../lib/data';
 import { mapDrawn, mapShown } from '../lib/shown';
 import { activeCount, EMPTY_FILTER, filterSpots, sortSpots, withinView, type Filter, type SortKey } from '../lib/filter';
 import { distanceKm } from '../lib/geo';
@@ -93,12 +93,18 @@ export function App() {
   useEffect(() => { document.documentElement.dataset.theme = dark ? 'dark' : 'light'; document.querySelectorAll<HTMLMetaElement>('meta[name=theme-color]').forEach((m) => { m.content = dark ? '#1c1c1e' : '#f2f2f4'; }); }, [dark]);
 
   const [ds, setDs] = useState<Dataset | null>(null);
+  const [early, setEarly] = useState<Dataset | null>(null); // 全国ぶんが届くまで、見えている範囲だけを先に出す
+  const [view, setView] = useState<View | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
   const boot = useCallback(() => {
     setLoadError(null);
     mapDrawn.then(() => loadDataset(mapShown)).then((d) => { reconcileWith(d.spots); setDs(d); }).catch((e: unknown) => setLoadError(e instanceof Error ? e.message : '読み込みに失敗しました'));
   }, []);
   useEffect(boot, [boot]);
+  // 圏外などで読めなくても、全国ぶんを待つだけでよいので何も出さない
+  const cells = useMemo(() => (ds || !view || view.zoom < 11 ? '' : cellsOf(view.bounds).join()), [!!ds, view]);
+  useEffect(() => { if (ds || !view) return; let live = true; loadNear(cells ? cells.split(',') : []).then((d) => { if (live) setEarly(d); }).catch(() => undefined); return () => { live = false; }; }, [!!ds, !view, cells]);
+  useEffect(() => { if (ds) setEarly(null); }, [ds]);
 
   const [f, setF] = useState<Filter>(EMPTY_FILTER);
   const [showFilters, setShowFilters] = useState(false);
@@ -108,7 +114,6 @@ export function App() {
   const [sort, setSort] = useState<SortKey>('renown');
   const [limit, setLimit] = useState(PAGE);
   const [snap, setSnap] = useState<Snap>('peek');
-  const [view, setView] = useState<View | null>(null);
   const [selId, setSelId] = useState<string | null>(null);
   const [trail, setTrail] = useState<string[]>([]);
   const [shop, setShopNow] = useState<Shop | null>(null);
@@ -183,12 +188,13 @@ export function App() {
   const filterOrigin = q.radiusKm === null ? null : q.origin === 'center' ? anchor : here;
   const unlocated = f.radiusKm !== null && !origin;
   const marks = st.marks;
+  const src = ds ?? early;
   const filtered = useMemo(() => {
-    if (!ds) return [];
+    if (!src) return [];
     // 現在地が決まる前に「距離内」を空振りさせない
     const eff = q.radiusKm !== null && !filterOrigin ? { ...q, radiusKm: null } : q;
-    return filterSpots(ds.spots, eff, { origin: filterOrigin, been: (id) => !!marks[id]?.been, hidden: (id) => !!marks[id]?.hide });
-  }, [ds, q, filterOrigin, marks]);
+    return filterSpots(src.spots, eff, { origin: filterOrigin, been: (id) => !!marks[id]?.been, hidden: (id) => !!marks[id]?.hide });
+  }, [src, q, filterOrigin, marks]);
   // 絞り込み中は、保存した場所の旗も条件に合うものだけを地図に出す
   const shownMarks = useMemo(() => {
     if (!q.text.trim() && !q.groups.length && !activeCount(q)) return marks;
@@ -211,7 +217,7 @@ export function App() {
   const found3 = useFound(lone ? word : '', askAt?.center ?? null, ds, stations); const hits = found3.hits; const searching = !!word && lone;
 
   const homes = useAddress(eat ? '' : q.text);
-  const byId = useMemo(() => new Map(ds?.spots.map((s) => [s.id, s]) ?? []), [ds]);
+  const byId = useMemo(() => new Map(src?.spots.map((s) => [s.id, s]) ?? []), [src]);
   const selected = useMemo<Spot | null>(() => {
     if (!selId) return null;
     const s = byId.get(selId); if (s) return s;
@@ -326,7 +332,8 @@ export function App() {
     const a = pointOf(day!.stops[i]!); const b = pointOf(s); if (!a || !b) return []; const km = distanceKm(a, b); const mode = realMode(s.leg, km);
     return [{ a, b, way: mode === 'transit' ? s.leg.way : undefined, rides: s.leg.rides, want: mode === 'transit' || km < 0.02 ? null : { from: a, to: b, mode, toll: s.leg.toll } as Want }];
   }) : []), [onTrip, day?.stops]);
-  const wants = useMemo(() => (navWants && nav ? [navWants[roadMode], ...(nav.go ? [] : [navWants[roadMode === 'car' ? 'walk' : 'car']])] : legs.flatMap((l) => (l.want ? [l.want] : []))) , [navWants, nav?.mode, legs]);
+  const rough = useMemo<Want[]>(() => trainTrip?.legs.flatMap((l) => (l.walk && l.rough && distanceKm(l.from, l.to) > 0.03 ? [{ from: l.from, to: l.to, mode: 'walk' as const }] : [])) ?? [], [trainTrip?.id]);
+  const wants = useMemo(() => (navWants && nav ? [...rough, navWants[roadMode], ...(nav.go ? [] : [navWants[roadMode === 'car' ? 'walk' : 'car']])] : legs.flatMap((l) => (l.want ? [l.want] : []))) , [navWants, nav?.mode, legs, rough]);
   const answer = useRoads(wants); const navAnswer = navWant ? answer(navWant) : undefined;
   // 案内。現在地を追って地図も動かす。指で動かしたら追うのをやめ、現在地のボタンで戻る
   const [follow, setFollow] = useState(true); const going = !!nav?.go;
@@ -340,7 +347,7 @@ export function App() {
   const parts = useMemo<RoutePart[]>(() => {
     const draw = (w: Want, line: [number, number][]): RoutePart => ({ kind: w.mode, line: [[w.from.lon, w.from.lat], ...line, [w.to.lon, w.to.lat]] });
     if (guide) return guide.arrived ? [] : [{ kind: roadMode, line: guide.rest }];
-    if (trainTrip) return trainTrip.legs.map((l, i) => l.walk ? { kind: 'step', line: [...(i === 0 && nav?.from ? [[nav.from.lon, nav.from.lat] as [number, number]] : []), ...l.path, ...(i === trainTrip.legs.length - 1 && nav?.to ? [[nav.to.lon, nav.to.lat] as [number, number]] : [])] } : { kind: 'rail', line: l.path, color: l.color });
+    if (trainTrip) return trainTrip.legs.map((l, i) => l.walk ? { kind: 'step', line: l.rough ? [l.path[0]!, ...(typeof answer({ from: l.from, to: l.to, mode: 'walk' }) === 'object' ? (answer({ from: l.from, to: l.to, mode: 'walk' }) as { line: [number, number][] }).line : []), l.path.at(-1)!] : [...(i === 0 && nav?.from ? [[nav.from.lon, nav.from.lat] as [number, number]] : []), ...l.path, ...(i === trainTrip.legs.length - 1 && nav?.to ? [[nav.to.lon, nav.to.lat] as [number, number]] : [])] } : { kind: 'rail', line: l.path, color: l.color });
     if (navView && !navWant) return []; if (navWant) return typeof navAnswer === 'object' ? [draw(navWant, navAnswer.line)] : [];
     return legs.flatMap(({ a, b, want: w, way }) => {
       const l = way?.map((x) => ({ c: x.c, line: unpack(x.p, 5) })).filter((x) => x.line.length > 1) ?? []; const [p0, p1] = [l[0]?.line[0], l.at(-1)?.line.at(-1)];
@@ -434,10 +441,10 @@ export function App() {
     label = ownSaved ? ownName(own) : 'ピンを立てた場所'; page = `own:${own.id}`; const id = own.id;
     header = <div className="bar card"><OwnHead own={own} saved={!!ownSaved} me={me} /><button className="round" aria-label="閉じる" onClick={() => closeAll()}><IconClose size={18} /></button></div>;
     body = <OwnCard key={id} own={own} saved={!!ownSaved} moving={moving} placed={placed} onHere={() => locate((m) => { changeOwn(id, { lat: m.lat, lon: m.lon, ...(own.addr && distanceKm(own, m) < 0.3 ? {} : { addr: undefined }) }); flyTo(m, { zoom: 18.4 }); })} locating={locating} onMoving={(v) => { setMoving(v); setPlaced(null); }} onChange={(p) => changeOwn(id, p)} onGo={goTrip} onGone={(o) => { closeAll(); actions.removeOwn(o.id); setGone(o); }} />;
-  } else if (selected && ds) {
+  } else if (selected && src) {
     label = selected.name; page = `spot:${selected.id}`;
-    header = <div className="bar card">{trail.length > 0 && <button className="icon" aria-label="前の場所に戻る" onClick={back}><IconBack /></button>}<SpotHead spot={selected} genre={ds.genreOf.get(selected.genre)?.label ?? ''} me={me} /><button className="round" aria-label="閉じる" onClick={() => closeAll(true)}><IconClose size={18} /></button></div>;
-    body = <Detail key={selected.id} spot={selected} ds={ds} spots={ds.spots} marks={marks} mark={marks[selected.id]} onOpen={open} onGo={goTrip} onEat={(what) => { lookFor(what); setTimeout(() => flyTo(selected, { zoom: what === 'food' ? 15.5 : 13.5 }), 0); }} />;
+    header = <div className="bar card">{trail.length > 0 && <button className="icon" aria-label="前の場所に戻る" onClick={back}><IconBack /></button>}<SpotHead spot={selected} genre={src.genreOf.get(selected.genre)?.label ?? ''} me={me} /><button className="round" aria-label="閉じる" onClick={() => closeAll(true)}><IconClose size={18} /></button></div>;
+    body = <Detail key={selected.id} spot={selected} ds={src} spots={src.spots} marks={marks} mark={marks[selected.id]} onOpen={open} onGo={goTrip} onEat={(what) => { lookFor(what); setTimeout(() => flyTo(selected, { zoom: what === 'food' ? 15.5 : 13.5 }), 0); }} />;
   } else if (tab === 'trip' && sug && ds) {
     label = 'おすすめの巡り方'; page = sug.list ? `suggest:${sug.at}` : 'suggest';
     header = <div className="bar"><button className="icon" aria-label={sug.list ? '条件に戻る' : '旅程に戻る'} onClick={() => { if (sug.list) updateSug((s) => ({ ...s, list: null })); else { setSug(null); if (!wide) setSnap(tripSel ? 'half' : 'full'); } }}><IconBack /></button><h1>おすすめの巡り方</h1></div>;

@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useState, useSyncExternalStore } from 'react';
 import { distanceKm } from './geo';
+import { busJoined, busOnly, merged, span } from './bus';
 import { loadFares, type Fare, type FareRide } from './fare';
 import { addDays, type Leg } from './trip';
 import type { LatLon } from './types';
@@ -9,6 +10,7 @@ export interface RailStop extends LatLon { name: string; t: number }
 export interface RailLeg {
   walk: boolean; from: RailStop; to: RailStop; line: string; /** 種別や列車名 */ sub: string; head: string; color: string; icon: 'train' | 'bus' | 'ferry' | 'walk';
   /** 特急料金など、乗車券のほかにお金がかかる */ paid: boolean; agency: string; /** 新幹線 */ fast: boolean; mid: RailStop[]; path: [number, number][]; metres: number;
+  /** 時刻表に書かれた運賃。分からなければ null */ yen?: number | null; /** 時刻表の出どころ */ src?: string; /** 前もって予約がいる */ book?: boolean; /** 歩く道を調べていない。両端を結んだだけの線 */ rough?: boolean;
 }
 export interface RailTrip { id: string; dep: number; arr: number; changes: number; walk: number; paid: boolean; legs: RailLeg[] }
 export interface RailAsk { from: LatLon; to: LatLon; at: number; by: 'dep' | 'arr'; /** 新幹線・特急を使わない */ local: boolean; kmh: number; /** 自宅などの場所は、番地までは送らない */ blur?: { from?: boolean; to?: boolean } }
@@ -152,7 +154,7 @@ export function sortTrips(trips: readonly RailTrip[], by: RailSort, fares: Reado
   const long = (t: RailTrip) => minutes(t.dep, t.arr); const key: Record<RailSort, (t: RailTrip) => number[]> = { dep: (t) => [t.dep], fast: (t) => [long(t), t.changes], cheap: (t) => [priceOf(t, fares), long(t)], few: (t) => [t.changes, long(t)], walk: (t) => [t.walk, long(t)] };
   return [...trips].sort((a, b) => { const x = key[by](a); const y = key[by](b); return x[0]! - y[0]! || (x[1] ?? 0) - (y[1] ?? 0) || a.dep - b.dep; });
 }
-const rideOf = (l: RailLeg): FareRide => ({ stops: [l.from, ...l.mid, l.to], agency: l.agency, shinkansen: l.fast, train: l.icon === 'train' });
+const rideOf = (l: RailLeg): FareRide => ({ stops: [l.from, ...l.mid, l.to], agency: l.agency, shinkansen: l.fast, train: l.icon === 'train', ...(l.yen ? { yen: l.yen } : {}) });
 const fares = new Map<string, Fare>(); const NONE: RailTrip[] = [];
 /** 便ごとの運賃。表を読み込めないうちは空 */
 export function useFares(trips: readonly RailTrip[] = NONE): ReadonlyMap<string, Fare> {
@@ -219,7 +221,13 @@ function settle(a: RailAsk, k: string, got: Got, dir?: 'prev' | 'next') {
 const tidyMore = (a: RailTrip[], b: RailTrip[]) => { const ids = new Set(a.map((t) => t.id)); return [...a, ...b.filter((t) => !ids.has(t.id))].sort((x, y) => x.dep - y.dep || x.arr - y.arr); };
 async function look(a: RailAsk, dir?: 'prev' | 'next') {
   const k = keyOf(a); if (busy.has(k)) return; const was = known.get(k); const page = dir && typeof was === 'object' ? was[dir] : undefined; if (dir && !page) return;
-  busy.add(k); emit(); const got = await call(a, page, typeof was === 'object' ? was.wide : undefined); busy.delete(k); settle(a, k, got, dir); emit();
+  busy.add(k); emit(); const [t0, t1] = span(a); const [rail, own] = await Promise.all([call(a, page, typeof was === 'object' ? was.wide : undefined), dir ? [] : busOnly(a, t0, t1)]); const got = await addBus(a, rail, own, !!dir); busy.delete(k); settle(a, k, got, dir); emit();
+}
+/** 時刻表に入っていないバスの便を足す。先の時刻を調べたときは、その時間のぶんだけ */
+async function addBus(a: RailAsk, got: Got, own: RailTrip[], page: boolean): Promise<Got> {
+  if (typeof got === 'string') return got === 'out' && own.length ? { plan: {}, trips: tidy(own), wide: 0 } : got; const { trips } = got;
+  if (page) { if (!trips.length) return got; own = await busOnly({ ...a, by: 'dep' }, trips[0]!.dep, trips.at(-1)!.dep); }
+  const more = await busJoined(a, trips, page ? null : async (x) => { const r = await call(x); return typeof r === 'string' ? [] : r.trips; }).catch(() => []); return own.length || more.length ? { ...got, trips: tidy(merged(trips, [...own, ...more])) } : got;
 }
 export interface RailState { answer: RailAnswer | RailFail | undefined; busy: boolean; more: (dir: 'prev' | 'next') => void; again: () => void }
 /** 同じ区間を少しあとの時刻で開き直したときは、もう調べてある便で足りれば、それを使う */

@@ -8,7 +8,7 @@ interface Extra { l?: string[]; b?: [number, number][]; s?: [string, string]; y?
 export interface FareData { c: Record<string, number[]>; n: string[]; o: string[]; l: string[]; /** 駅名の番号, 経度, 緯度(千分の一度), 会社 */ s: number[]; /** 駅, 駅, 0.1km, JRは会社と線の種類・ほかは路線 */ e: [number, number, number, number | string][]; t: Record<string, { t: Table[]; x?: Extra[] }> }
 interface Edge { to: number; km: number; k: number | string }
 export interface FareStop extends LatLon { name: string }
-export interface FareRide { stops: FareStop[]; agency: string; /** 新幹線 */ shinkansen: boolean; train: boolean }
+export interface FareRide { stops: FareStop[]; agency: string; /** 新幹線 */ shinkansen: boolean; train: boolean; /** 時刻表に書かれた額 */ yen?: number }
 /** yen は分かった分の合計。miss が true なら、運賃の分からない乗り物を含む */
 export interface Fare { yen: number; miss: boolean }
 
@@ -96,6 +96,7 @@ export class FareBook {
   fare(rides: FareRide[]): Fare {
     let yen = 0; let miss = false; let run: [number, Edge][] = []; const close = () => { if (!run.length) return; const y = this.op(run[0]![0]) === 0 ? this.jr(run) : this.other(run); if (y === null) miss = true; else yen += y; run = []; };
     for (const r of rides) {
+      if (r.yen) { close(); yen += r.yen; continue; }
       const t = r.train ? this.track(r) : null; if (!t) { close(); miss = true; continue; }
       for (const s of t) { const last = run.at(-1); if (last && (this.op(last[0]) !== this.op(s[0]) || last[1].to !== s[0])) close(); run.push(s); }
     }

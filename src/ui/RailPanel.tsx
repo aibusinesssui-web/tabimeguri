@@ -47,9 +47,9 @@ function Steps({ t, start, goal, open, setOpen }: { t: RailTrip; start: string; 
       const same = prev && !prev.walk && prev.to.name === l.from.name; const wait = prev ? minutes(prev.to.t, l.from.t) : 0; const nextRides = next && !next.walk;
       return <li key={i} className="ride" style={{ '--c': l.color } as React.CSSProperties}><time>{hm(l.from.t)}</time><i aria-hidden /><div>
         <b>{l.from.name}</b>{(wait >= 5 || same) && <small>{wait}分待つ</small>}
-        <p className="rail-line"><Badge l={l} />{l.sub && <span>{l.sub}</span>}{l.paid && <em>別料金</em>}</p>
+        <p className="rail-line"><Badge l={l} />{l.sub && <span>{l.sub}</span>}{l.paid && <em>別料金</em>}{l.book && <em>要予約</em>}</p>
         {l.head && <p>{toward(l)}</p>}
-        {l.mid.length ? <button className="rail-via" aria-expanded={open} onClick={() => setOpen(!open)}><span>途中の{l.mid.length}駅{open ? 'を閉じる' : 'を見る'}</span><small>{minutes(l.from.t, l.to.t)}分</small></button> : <p>次の駅で降りる({minutes(l.from.t, l.to.t)}分)</p>}
+        {l.mid.length ? <button className="rail-via" aria-expanded={open} onClick={() => setOpen(!open)}><span>途中の{l.mid.length}{l.icon === 'bus' ? 'か所' : '駅'}{open ? 'を閉じる' : 'を見る'}</span><small>{minutes(l.from.t, l.to.t)}分</small></button> : <p>次{l.icon === 'bus' ? '' : 'の駅'}で降りる({minutes(l.from.t, l.to.t)}分)</p>}
         {open && l.mid.length > 0 && <ul className="rail-mid">{l.mid.map((m, j) => <li key={j}><time>{hm(m.t)}</time>{m.name}</li>)}</ul>}
         {!(nextRides && next.from.name === l.to.name) && <p className="rail-off"><time>{hm(l.to.t)}</time><b>{l.to.name}</b></p>}
       </div></li>; })}
@@ -83,13 +83,19 @@ export function RailList({ state, when, trip, fares, sort, onSort, onStep, onPic
         {on && <><Steps t={t} start={start} goal={goal} open={via} setOpen={setVia} />
           <div className="rail-pager"><button disabled={state.busy || stuck(state, t, 'prev')} onClick={() => onStep('prev')}><IconBack size={18} />前の便</button><button disabled={state.busy || stuck(state, t, 'next')} onClick={() => onStep('next')}>次の便<IconBack size={18} /></button></div>
           {onUse && <button className="solid wide-btn" onClick={() => onUse(t)}>{useLabel}</button>}
-          <FareLink t={t} /></>}
+          <FareLink t={t} /><BusCredit t={t} /></>}
       </li>; })}</ul>
     {timed && more('next')}
     {tools}
     {guess && <p className="hint">運賃は大人1人の片道きっぷの目安です。乗り継ぎの割引や定期券は入っていません。</p>}
-    {trip && trip.walk >= 25 && <p className="hint">歩く時間が長い経路です。京都市バスなど、この時刻表に入っていないバスもあるので、下のGoogleの経路も見比べてください。</p>}
+    {trip && trip.walk >= 25 && <p className="hint">歩く時間が長い経路です。京都市バスなど、まだ時刻表に入っていないバスもあるので、下のGoogleの経路も見比べてください。</p>}
   </div>;
+}
+/** 予約のいるバスの注意と、時刻表の出どころ。正しさの保証がないことも書く */
+function BusCredit({ t }: { t: RailTrip }) {
+  const src = [...new Set(t.legs.flatMap((l) => (l.src ? [l.src] : [])))]; if (!src.length) return null;
+  return <>{t.legs.some((l) => l.book) && <p className="notice flat">要予約のバスを含みます。乗る前に、運行する会社や市町村の案内で予約の方法を確かめてください。</p>}
+    <p className="hint">バスの時刻は{src.join('、')}の公開データを加工したものです。臨時の変更などで、実際と違うことがあります。</p></>;
 }
 /** 目安の運賃と特急料金を、同じ駅と時刻で確かめられるようにする */
 function FareLink({ t }: { t: RailTrip }) {

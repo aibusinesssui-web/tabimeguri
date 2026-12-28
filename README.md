@@ -24,6 +24,7 @@ npm run dev
 - サーバー側の処理は、ホットペッパーへの取り次ぎ(`functions/api/hotpepper.js`)、公式サイトの取り次ぎ(`functions/api/site.js`)、同期の預かり(`functions/api/sync.js`)だけです(Cloudflare Pages Functions)。`npm run dev` では動きません。
 - 電車とバスの経路は、公開の時刻表を集めた [Transitous](https://transitous.org/sources/) に問い合わせます(`src/lib/rail.ts`)。非商用で、コードを公開しているアプリだけが使えます。路線名のない便には、国土数値情報から作った `public/data/lines.json` で名前を付けます。旅程には、選んだ便を取り込むか、乗換案内の結果を貼り付けるか、手で入力します。入れていない区間は距離からの目安です。
 - 運賃は、時刻表には入っていないため、`src/lib/fare.ts` が JR の営業キロと各社の運賃表(`public/data/fares.json`、`scripts/build_fares.py` で作成)から計算します。大人のきっぷの額の目安で、特急料金、バス、一部のケーブルカーは含みません。
+- Transitous に入っていないバスは、[GTFSデータリポジトリ](https://gtfs-data.jp/)で公開されている時刻表を `scripts/fetch_bus.py` と `scripts/build_bus.py` で小さくまとめ(`public/data/bus/`)、`functions/api/bus.js` が頼まれた区間の便だけを返します。アプリ側の `src/lib/bus.ts` が電車の便とつなぎます。`scripts/check_bus.py` で元のデータと突き合わせてから入れます。
 - 駅の画面の発車時刻も Transitous から取ります。遅れと運休は入りません。
 - 経路とストリートビューは Google Maps Embed API(無料)でアプリ内に開きます。設定画面でAPIキーを入れるまでは、Google マップを別に開きます。
 - 圏外で開くための処理は `src/sw.js`(ビルドのときにファイルの一覧を入れて `sw.js` として出力)。旅程ごとの保存は `src/lib/offline.ts`。開発中(`npm run dev`)は動きません。

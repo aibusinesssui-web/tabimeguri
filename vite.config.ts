@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { readFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { defineConfig, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 
@@ -14,5 +14,18 @@ const offline = (): Plugin => ({
     this.emitFile({ type: 'asset', fileName: 'fonts.json', source: JSON.stringify(fonts) });
   },
 });
+/** 開いてすぐピンを出せるように、場所のデータを0.2度四方の小さなファイルにも分けておく(src/lib/data.ts の loadNear が読む) */
+const near = (): Plugin => ({
+  name: 'near', apply: 'build',
+  writeBundle(o) {
+    const dir = `${o.dir}/data/near`; mkdirSync(dir, { recursive: true });
+    const d = JSON.parse(readFileSync(new URL('./public/data/spots.json', import.meta.url), 'utf8')); const by = new Map<string, number[]>();
+    for (let i = 0; i < d.n.length; i++) { const k = `${Math.floor(d.y[i] / 2e4)}_${Math.floor(d.x[i] / 2e4)}`; const l = by.get(k); if (l) l.push(i); else by.set(k, [i]); }
+    for (const [k, l] of by) {
+      const muni = [...new Set(l.map((i) => d.m[i]))]; const pick = (o?: Record<string, string>) => Object.fromEntries(l.flatMap((i, j) => (o?.[i] ? [[j, o[i]]] : []))); const col = (f: string) => l.map((i) => d[f][i]);
+      writeFileSync(`${dir}/${k}.json`, JSON.stringify({ version: '', muni: muni.map((m) => d.muni[m]), n: col('n'), y: col('y'), x: col('x'), g: col('g'), m: l.map((i) => muni.indexOf(d.m[i])), f: col('f'), c: col('c'), w: pick(d.w), l: l.map((i) => d.l?.[i] ?? '0').join(''), p: pick(d.p) }));
+    }
+  },
+});
 // 相対パスにしておくと、GitHub Pages のようなサブフォルダでもそのまま動く
-export default defineConfig({ base: './', plugins: [react(), offline()], build: { target: 'es2022', chunkSizeWarningLimit: 1200 } });
+export default defineConfig({ base: './', plugins: [react(), offline(), near()], build: { target: 'es2022', chunkSizeWarningLimit: 1200 } });
