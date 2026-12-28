@@ -1,4 +1,4 @@
-import { initialState, type Mark, type Own, type Show, type Signal, type State } from './store';
+import { initialState, type Car, type Mark, type Own, type Show, type Signal, type State } from './store';
 import { uid, type Day, type Trip } from './trip';
 
 /** 書く順番が違っても同じ中身なら同じ文字列にする */
@@ -68,9 +68,9 @@ export function undoTrip(after: Trip | undefined, before: Trip, now: Trip | unde
 }
 const shows = (base: readonly Show[], mine: readonly Show[], theirs: readonly Show[]) => union(base, mine, theirs, (x) => x.id).map((x) => { const f = (l: readonly Show[]) => l.find((y) => y.id === x.id); return pick(f(base), f(mine), f(theirs), (a) => a) ?? x; });
 
-/** 前の版の端末は自宅やピンを知らず、送る記録に入れてこない。そのときは何も変えていないものとして扱う */
-const owns = (base: State, mine: State, theirs: State): Own[] | undefined => {
-  if (!mine.own || !theirs.own) return mine.own ?? theirs.own; const b = base.own ?? []; const m = mine.own; const t = theirs.own; const f = (l: readonly Own[], id: string) => l.find((x) => x.id === id);
+/** 前の版の端末は自宅やピン、号車の覚え書きを知らず、送る記録に入れてこない。そのときは何も変えていないものとして扱う */
+const dated = <T extends { id: string; t: number }>(base: readonly T[] | undefined, m: T[] | undefined, t: T[] | undefined): T[] | undefined => {
+  if (!m || !t) return m ?? t; const b = base ?? []; const f = (l: readonly T[], id: string) => l.find((x) => x.id === id);
   return union(b, m, t, (x) => x.id).map((x) => pick(f(b, x.id), f(m, x.id), f(t, x.id), (p, q) => (!p || !q ? p ?? q : p.t > q.t || (p.t === q.t && key(p) < key(q)) ? p : q)) ?? x);
 };
 
@@ -79,11 +79,11 @@ export function merge(before: State | null, mine: State, theirs: State): State {
   const base = before ?? initialState(); const marks: Record<string, Mark> = {};
   for (const id of new Set([...Object.keys(mine.marks), ...Object.keys(theirs.marks)])) { const m = mark(base.marks[id], mine.marks[id], theirs.marks[id]); if (m) marks[id] = m; }
   return {
-    v: 1, marks, trips: trips(base.trips, mine.trips, theirs.trips), shows: shows(base.shows, mine.shows, theirs.shows), own: owns(base, mine, theirs),
+    v: 1, marks, trips: trips(base.trips, mine.trips, theirs.trips), shows: shows(base.shows, mine.shows, theirs.shows), own: dated<Own>(base.own, mine.own, theirs.own), cars: dated<Car>(base.cars, mine.cars, theirs.cars),
     signals: union<Signal>(base.signals, mine.signals, theirs.signals, (s) => `${s.t}${s.k}${s.id}`).sort((a, b) => a.t - b.t).slice(-3000),
     settings: { ...mine.settings, pace: pick(base.settings.pace, mine.settings.pace, theirs.settings.pace, (a) => a), learn: pick(base.settings.learn, mine.settings.learn, theirs.settings.learn, () => false) },
   };
 }
 const byId = (a: { id: string }, b: { id: string }) => (a.id < b.id ? -1 : 1);
 /** 送る中身。端末ごとの設定は含めない。並び順の違いだけで送り合いが続かないよう、順番もそろえる */
-export const shared = (s: State): State => ({ ...s, trips: [...s.trips].sort(byId), shows: [...s.shows].sort(byId), ...(s.own ? { own: [...s.own].sort(byId) } : {}), signals: [...s.signals].sort((a, b) => a.t - b.t || (key(a) < key(b) ? -1 : 1)), settings: { ...s.settings, base: 'map', theme: 'auto' } });
+export const shared = (s: State): State => ({ ...s, trips: [...s.trips].sort(byId), shows: [...s.shows].sort(byId), ...(s.own ? { own: [...s.own].sort(byId) } : {}), ...(s.cars ? { cars: [...s.cars].sort(byId) } : {}), signals: [...s.signals].sort((a, b) => a.t - b.t || (key(a) < key(b) ? -1 : 1)), settings: { ...s.settings, base: 'map', theme: 'auto' } });

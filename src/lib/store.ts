@@ -15,15 +15,17 @@ export interface Mark { spot: SpotCopy; want?: number; been?: string[]; hide?: n
 export interface Show { id: string; spot: SpotCopy; title: string; from: string; to: string; url?: string }
 /** 自宅などの住所や、地図に自分で立てたピン。住所はこの端末と、同期でつないだ端末にだけ残る */
 export interface Own { id: string; kind: OwnKind; name: string; lat: number; lon: number; addr?: string; note?: string; t: number }
+/** 乗り換えに楽だった号車の覚え書き。via は、降りる駅までに通った駅(近いものが後ろ)、dir は1つ前の駅からの方角(度)、next は次に乗る路線(駅を出るときは空) */
+export interface Car { id: string; line: string; at: string; lat: number; lon: number; dir: number; via: string[]; next: string; text: string; t: number }
 /** 好みの学習に使う行動の記録。端末の中だけに保存する */
 export type SignalKind = 'view' | 'want' | 'unwant' | 'been' | 'hide' | 'site';
 export interface Signal { t: number; k: SignalKind; id: string; g: string }
 export interface Settings { base: 'map' | 'photo'; theme: 'auto' | 'light' | 'dark'; learn: boolean; pace: Pace }
-export interface State { v: 1; marks: Record<string, Mark>; signals: Signal[]; trips: Trip[]; shows: Show[]; settings: Settings; /** 前の版の端末から届いた記録には無い。無いことと、全部消したことを区別する */ own?: Own[] }
+export interface State { v: 1; marks: Record<string, Mark>; signals: Signal[]; trips: Trip[]; shows: Show[]; settings: Settings; /** 前の版の端末から届いた記録には無い。無いことと、全部消したことを区別する */ own?: Own[]; /** own と同じく、前の版の記録には無い */ cars?: Car[] }
 
 const KEY = 'tabimeguri:v1';
 const MAX_SIGNALS = 3000;
-export const initialState = (): State => ({ v: 1, marks: {}, signals: [], trips: [], shows: [], own: [], settings: { base: 'map', theme: 'auto', learn: true, pace: 'normal' } });
+export const initialState = (): State => ({ v: 1, marks: {}, signals: [], trips: [], shows: [], own: [], cars: [], settings: { base: 'map', theme: 'auto', learn: true, pace: 'normal' } });
 
 const isObj = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x);
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
@@ -59,6 +61,10 @@ export function parseState(input: unknown): State | null {
   out.own = Array.isArray(input.own) ? (input.own as unknown[]).flatMap((x): Own[] => {
     if (!isObj(x) || typeof x.id !== 'string' || !isOwnKind(x.kind) || typeof x.name !== 'string' || !Number.isFinite(x.lat) || !Number.isFinite(x.lon) || Math.abs(x.lat as number) > 90 || Math.abs(x.lon as number) > 180) return [];
     return [{ id: x.id, kind: x.kind, name: x.name.slice(0, 60), lat: x.lat as number, lon: x.lon as number, t: typeof x.t === 'number' ? x.t : 0, ...(typeof x.addr === 'string' && x.addr ? { addr: x.addr.slice(0, 200) } : {}), ...(typeof x.note === 'string' && x.note ? { note: x.note.slice(0, 2000) } : {}) }];
+  }) : undefined;
+  out.cars = Array.isArray(input.cars) ? (input.cars as unknown[]).flatMap((x): Car[] => {
+    if (!isObj(x) || typeof x.id !== 'string' || typeof x.line !== 'string' || typeof x.at !== 'string' || typeof x.next !== 'string' || typeof x.text !== 'string' || !x.text || !Number.isFinite(x.lat) || !Number.isFinite(x.lon) || !Number.isFinite(x.dir) || !Array.isArray(x.via)) return [];
+    return [{ id: x.id, line: x.line.slice(0, 60), at: x.at.slice(0, 60), lat: x.lat as number, lon: x.lon as number, dir: x.dir as number, via: (x.via as unknown[]).filter((v): v is string => typeof v === 'string').slice(-8), next: x.next.slice(0, 60), text: x.text.slice(0, 60), t: typeof x.t === 'number' ? x.t : 0 }];
   }) : undefined;
   if (isObj(input.settings)) {
     const s = input.settings;
@@ -166,6 +172,7 @@ export const actions = {
   /** 自宅などの住所やピンを残す。同じものがあれば置き換える */
   putOwn(o: Own) { const l = state.own ?? []; set({ ...state, own: l.some((x) => x.id === o.id) ? l.map((x) => (x.id === o.id ? o : x)) : [...l, o] }); },
   removeOwn: (id: string) => set({ ...state, own: (state.own ?? []).filter((x) => x.id !== id) }),
+  setCars: (cars: Car[]) => set({ ...state, cars }),
   toggleHide(spot: SpotCopy) {
     const on = !state.marks[spot.id]?.hide;
     patch(spot, on ? { hide: Date.now(), want: undefined } : { hide: undefined }, on ? 'hide' : undefined);
@@ -188,7 +195,7 @@ export const actions = {
   },
   clearLearning: () => set({ ...state, signals: [] }),
   /** 端末に保存できたかどうかを返す */
-  restore: (s: State): boolean => { set({ ...s, own: s.own ?? state.own }); return !saveFailed; },
+  restore: (s: State): boolean => { set({ ...s, own: s.own ?? state.own, cars: s.cars ?? state.cars }); return !saveFailed; },
 };
 
 export const spotStop = (s: SpotCopy): Stop => ({ id: uid(), name: s.name, lat: s.lat, lon: s.lon, spot: copy(s), stay: s.stay, leg: { mode: 'auto' } });

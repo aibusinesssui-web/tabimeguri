@@ -72,7 +72,7 @@ export function Settings({ ds, offered, onUsed, me, locating, onLocate, onOwn, o
       </section>
       <section className="card-box">
       <h3>バックアップ</h3>
-      <p className="hint">保存した{marks.toLocaleString('ja-JP')}か所の記録と{st.trips.length}件の旅程、自宅やピンは、{syncing ? 'つないだ端末のそれぞれにあります。念のための控えとして書き出せます。' : 'この端末のブラウザの中にあります。機種変更や、ブラウザのデータ削除に備えてときどき書き出してください。'}{!!st.own?.length && 'ファイルには自宅などの位置も入るので、人には渡さないでください。'}</p>
+      <p className="hint">保存した{marks.toLocaleString('ja-JP')}か所の記録と{st.trips.length}件の旅程、自宅やピン、号車のメモは、{syncing ? 'つないだ端末のそれぞれにあります。念のための控えとして書き出せます。' : 'この端末のブラウザの中にあります。機種変更や、ブラウザのデータ削除に備えてときどき書き出してください。'}{!!st.own?.length && 'ファイルには自宅などの位置も入るので、人には渡さないでください。'}</p>
       <div className="btns"><button className="solid" onClick={() => void exportFile(JSON.stringify(st))}>書き出す</button><button className="ghost" onClick={() => input.current?.click()}>読み込む</button></div>
       <input ref={input} id="restore" type="file" accept="application/json,.json" hidden onChange={(e) => { void pick(e.target.files?.[0]); e.target.value = ''; }} />
       {pending && <div className="confirm" role="alert"><p>いまの記録{marks}か所と旅程{st.trips.length}件を、ファイルの記録{Object.keys(pending.marks).length}か所と旅程{pending.trips.length}件に置き換えます。{pending.own && `自宅やピンも、ファイルの${pending.own.length}件に置き換わります。`}{syncing && '同期している端末の記録も、同じ内容に置き換わります。この端末だけに読み込むときは、先に同期をやめてください。'}</p><div className="btns"><button className="solid" onClick={() => { const ok = actions.restore(pending); setPending(null); setMsg(ok ? '読み込みました。' : ''); }}>置き換える</button><button className="ghost" onClick={() => setPending(null)}>やめる</button></div></div>}
@@ -90,6 +90,7 @@ export function Settings({ ds, offered, onUsed, me, locating, onLocate, onOwn, o
         <li><a href="https://gtfs-data.jp/" target="_blank" rel="noreferrer">GTFSデータリポジトリ</a>と、バス会社や市町村、都道府県が公開しているデータ 上に入っていないバスの時刻表と運賃を加工。探すのに<a href="https://github.com/transitland/transitland-atlas" target="_blank" rel="noreferrer">Transitland</a>の一覧(CC BY 4.0)を使用<BusFeeds /></li>
         <li><a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html" target="_blank" rel="noreferrer">国土数値情報(鉄道データ)</a>(国土交通省)を加工 鉄道の路線名、駅の間の距離(CC BY 4.0)</li>
         <li><a href="https://github.com/Subara3/manabi-no-unchin" target="_blank" rel="noreferrer">まなびの運賃</a>(Subara3、CC BY 4.0)を加工 私鉄や地下鉄の運賃表。<a href="https://www.swa785.net/pub/mars/" target="_blank" rel="noreferrer">MARS for Windows</a>(SWA) JRの営業キロ。運賃はこれらをもとに計算した目安です</li>
+        <li><a href="https://ja.wikipedia.org/" target="_blank" rel="noreferrer">ウィキペディア</a>の各駅の記事を加工 ふだん使われている番線の一覧(<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>)。加工した一覧も同じ条件で使えます</li>
         <li><a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noreferrer">国土地理院</a> 航空写真、住所の検索</li>
         <li><a href="https://github.com/geolonia/japanese-addresses-v2" target="_blank" rel="noreferrer">Geolonia 住所データ</a> 番号までの住所の位置(アドレス・ベース・レジストリ(デジタル庁)をもとに株式会社Geoloniaが作成、CC BY 4.0)</li>
         <li><a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noreferrer">Terrain Tiles</a> 山の起伏(<a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noreferrer">もとの標高データ</a>)</li>

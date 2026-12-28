@@ -1,9 +1,13 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { Fare } from '../lib/fare';
 import { atMinute, beside, bestOf, dayOf, edgeOf, fromField, hm, inkOn, inTime, minutes, sortTrips, tagsOf, toField, useNow, type RailAnswer, type RailFail, type RailLeg, type RailSort, type RailState, type RailTrip } from '../lib/rail';
+import { carKey, carWhen, findCar, writeCar, type CarKey } from '../lib/cars';
+import { platformsFor } from '../lib/platform';
+import { actions, useStore } from '../lib/store';
 import { formatDistance } from '../lib/geo';
 import { yahooTransit } from '../lib/transit';
 import { duration, yen } from '../lib/trip';
+import { PLAIN } from './plain';
 import { IconBack, IconBus, IconShip, IconOut, IconTrain, IconWalk } from './icons';
 
 export interface RailWhen { at: number; by: 'dep' | 'arr'; /** どう選んだか */ kind: 'now' | 'time' | 'first' | 'last' }
@@ -37,18 +41,34 @@ export function RailHead({ state, trip, fares, onStep }: { state: RailState; tri
 const Badge = ({ l }: { l: RailLeg }) => <span className="rail-badge" style={{ background: l.color, color: inkOn(l.color) }}>{l.icon === 'bus' ? <IconBus size={14} /> : l.icon === 'ferry' ? <IconShip size={14} /> : <IconTrain size={14} />}{l.line}</span>;
 const toward = (l: RailLeg) => (l.head ? (/(回り|方面|行|ゆき)$/.test(l.head) ? l.head : `${l.head}行き`) : '');
 
-function Steps({ t, start, goal, open, setOpen }: { t: RailTrip; start: string; goal: string; /** 途中の駅を開いているか。便を変えても開いたままにする */ open: boolean; setOpen: (v: boolean) => void }) {
+/** ふだんの番線。分からない所は null */
+function usePlatforms(t: RailTrip | undefined): readonly (string | null)[] {
+  const [got, setGot] = useState<{ id: string; l: (string | null)[] } | null>(null);
+  useEffect(() => { if (!t) return; let on = true; void platformsFor(t.legs).then((l) => on && setGot({ id: t.id, l })); return () => { on = false; }; }, [t]);
+  return got && got.id === t?.id ? got.l : [];
+}
+/** 乗り換えに楽だった号車。自分で書き残したものを、次に同じ乗り換えをするときに出す */
+function CarNote({ k }: { k: CarKey }) {
+  const cars = useStore().cars; const c = findCar(cars, k); const [text, setText] = useState<string | null>(null); const save = (s: string) => { actions.setCars(writeCar(cars, k, s)); setText(null); };
+  if (text === null) return c ? <button className="car-note" onClick={() => setText(c.text)}><span className="sr">号車のメモ: </span><b>{c.text}</b><small>{carWhen(k)}</small></button> : <button className="link car-add" onClick={() => setText('')}>楽だった号車を書き残す</button>;
+  return <form className="car-form" onSubmit={(e) => { e.preventDefault(); save(text); }}>
+    <label><span>{carWhen(k)}に楽な号車</span><input {...PLAIN} autoFocus value={text} maxLength={60} placeholder="例: 6号車のいちばん後ろのドア" onChange={(e) => setText(e.target.value)} /></label>
+    <div><button type="submit" className="solid" disabled={!text.trim()}>保存</button><button type="button" className="link" onClick={() => setText(null)}>やめる</button>{c && <button type="button" className="link" onClick={() => save('')}>消す</button>}</div>
+  </form>;
+}
+
+function Steps({ t, bans, start, goal, open, setOpen }: { t: RailTrip; bans: readonly (string | null)[]; start: string; goal: string; /** 途中の駅を開いているか。便を変えても開いたままにする */ open: boolean; setOpen: (v: boolean) => void }) {
   return <ol className="rail-steps">
     {t.legs.map((l, i) => { const prev = t.legs[i - 1]; const next = t.legs[i + 1];
       if (l.walk) {
         const min = minutes(l.from.t, l.to.t); const inside = !!prev && !!next; if (inside && !min) return null;
         return <li key={i} className="walk"><time>{prev ? '' : hm(l.from.t)}</time><i aria-hidden /><div>{!prev && <b>{start}</b>}<p><IconWalk size={17} />{inside && prev.to.name === next.from.name ? `乗り換え ${min}分` : `歩く ${min}分${l.metres >= 50 ? `(${formatDistance(l.metres / 1000)})` : ''}`}</p></div></li>;
       }
-      const same = prev && !prev.walk && prev.to.name === l.from.name; const wait = prev ? minutes(prev.to.t, l.from.t) : 0; const nextRides = next && !next.walk;
+      const same = prev && !prev.walk && prev.to.name === l.from.name; const wait = prev ? minutes(prev.to.t, l.from.t) : 0; const nextRides = next && !next.walk; const key = carKey(t.legs, i);
       return <li key={i} className="ride" style={{ '--c': l.color } as React.CSSProperties}><time>{hm(l.from.t)}</time><i aria-hidden /><div>
-        <b>{l.from.name}</b>{(wait >= 5 || same) && <small>{wait}分待つ</small>}
+        <b>{l.from.name}</b>{bans[i] && <span className="rail-ban">{bans[i]}番線</span>}{(wait >= 5 || same) && <small>{wait}分待つ</small>}
         <p className="rail-line"><Badge l={l} />{l.sub && <span>{l.sub}</span>}{l.paid && <em>別料金</em>}{l.book && <em>要予約</em>}</p>
-        {l.head && <p>{toward(l)}</p>}
+        {l.head && <p>{toward(l)}</p>}{key && <CarNote k={key} />}
         {l.mid.length ? <button className="rail-via" aria-expanded={open} onClick={() => setOpen(!open)}><span>途中の{l.mid.length}{l.icon !== 'train' ? 'か所' : '駅'}{open ? 'を閉じる' : 'を見る'}</span><small>{minutes(l.from.t, l.to.t)}分</small></button> : <p>次{l.icon === 'train' ? 'の駅' : ''}で降りる({minutes(l.from.t, l.to.t)}分)</p>}
         {open && l.mid.length > 0 && <ul className="rail-mid">{l.mid.map((m, j) => <li key={j}><time>{hm(m.t)}</time>{m.name}</li>)}</ul>}
         {!(nextRides && next.from.name === l.to.name) && <p className="rail-off"><time>{hm(l.to.t)}</time><b>{l.to.name}</b></p>}
@@ -61,7 +81,7 @@ const WHY: Record<RailFail, string> = { net: '時刻を調べられませんで�
 const SORTS: [RailSort, string][] = [['dep', '時刻順'], ['fast', '最短'], ['cheap', '最安'], ['few', '乗換少'], ['walk', '徒歩少']];
 /** 便の一覧。選んだ便は、その場で乗り換えの順に開く */
 export function RailList({ state, when, trip, fares, sort, onSort, onStep, onPick, start, goal, tools, onUse, useLabel }: { state: RailState; when: { by: 'dep' | 'arr'; at: number }; trip: RailTrip | undefined; fares: Fares; sort: RailSort; onSort: (s: RailSort) => void; onStep: (dir: 'prev' | 'next') => void; onPick: (id: string) => void; start: string; goal: string; tools: React.ReactNode; onUse?: (t: RailTrip) => void; useLabel?: string }) {
-  const now = useNow(); const a = state.answer; const trips = typeof a === 'object' ? a.trips : []; const tags = useMemo(() => tagsOf(trips), [a]); const [shut, setShut] = useState(false); const [via, setVia] = useState(false);
+  const now = useNow(); const a = state.answer; const trips = typeof a === 'object' ? a.trips : []; const tags = useMemo(() => tagsOf(trips), [a]); const [shut, setShut] = useState(false); const [via, setVia] = useState(false); const bans = usePlatforms(shut ? undefined : trip);
   const shown = useMemo(() => (sort === 'dep' ? trips : sortTrips(inTime(trips, when.by, when.at), sort, fares)), [a, sort, fares, when.by, when.at]); useEffect(() => setShut(false), [trip?.id]);
   if (!a) return <div className="rail-box">{tools}<div className="rail-wait" role="status"><span className="sr">時刻を調べています</span>{[0, 1, 2].map((i) => <i key={i} aria-hidden />)}</div></div>;
   if (typeof a !== 'object') return <div className="rail-box">{tools}<div className="notice" role="status"><p>{WHY[a]}</p>{(a === 'net' || a === 'busy') && <button className="solid" onClick={state.again}>もう一度調べる</button>}</div></div>;
@@ -80,10 +100,10 @@ export function RailList({ state, when, trip, fares, sort, onSort, onStep, onPic
           <span className="rail-lines">{r.map((l, j) => <Badge key={j} l={l} />)}</span>
           <small>{cost && <b>{cost}{t.paid ? '+特急料金など' : ''}</b>}{[r[0]!.from.t < now ? '出発済み' : '', changes(t), t.walk ? `歩き${t.walk}分` : '', t.paid && !cost ? '別料金あり' : ''].filter(Boolean).join('、')}{tags.has(t.id) && <em>{tags.get(t.id)}</em>}</small>
         </button>
-        {on && <><Steps t={t} start={start} goal={goal} open={via} setOpen={setVia} />
+        {on && <><Steps t={t} bans={bans} start={start} goal={goal} open={via} setOpen={setVia} />
           <div className="rail-pager"><button disabled={state.busy || stuck(state, t, 'prev')} onClick={() => onStep('prev')}><IconBack size={18} />前の便</button><button disabled={state.busy || stuck(state, t, 'next')} onClick={() => onStep('next')}>次の便<IconBack size={18} /></button></div>
           {onUse && <button className="solid wide-btn" onClick={() => onUse(t)}>{useLabel}</button>}
-          <FareLink t={t} /><BusCredit t={t} /></>}
+          <FareLink t={t} /><BusCredit t={t} />{bans.some(Boolean) && <PlatformCredit />}</>}
       </li>; })}</ul>
     {timed && more('next')}
     {tools}
@@ -97,6 +117,7 @@ function BusCredit({ t }: { t: RailTrip }) {
   return <>{t.legs.some((l) => l.book) && <p className="notice flat">要予約の便を含みます。乗る前に、運行する会社や市町村の案内で予約の方法を確かめてください。</p>}
     <p className="hint">時刻は{src.join('、')}の公開データを加工したものです。臨時の変更などで、実際と違うことがあります。</p></>;
 }
+const PlatformCredit = () => <p className="hint">番線は、ふだん使われているものです。変わることがあるので、乗る日の駅の案内で確かめてください。<a href="https://ja.wikipedia.org/" target="_blank" rel="noreferrer">ウィキペディア</a>の各駅の記事をもとにしています(<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>)。</p>;
 /** 目安の運賃と特急料金を、同じ駅と時刻で確かめられるようにする */
 function FareLink({ t }: { t: RailTrip }) {
   const r = t.legs.filter((l) => !l.walk && l.icon === 'train'); const a = r[0]; const b = r.at(-1); if (!a || !b) return null; const date = dayOf(a.from.t);

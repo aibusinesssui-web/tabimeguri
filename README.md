@@ -24,6 +24,8 @@ npm run dev
 - サーバー側の処理は、ホットペッパーへの取り次ぎ(`functions/api/hotpepper.js`)、公式サイトの取り次ぎ(`functions/api/site.js`)、同期の預かり(`functions/api/sync.js`)だけです(Cloudflare Pages Functions)。`npm run dev` では動きません。
 - 電車とバスの経路は、公開の時刻表を集めた [Transitous](https://transitous.org/sources/) に問い合わせます(`src/lib/rail.ts`)。非商用で、コードを公開しているアプリだけが使えます。路線名のない便には、国土数値情報から作った `public/data/lines.json` で名前を付けます。旅程には、選んだ便を取り込むか、乗換案内の結果を貼り付けるか、手で入力します。入れていない区間は距離からの目安です。
 - 運賃は、時刻表には入っていないため、`src/lib/fare.ts` が JR の営業キロと各社の運賃表(`public/data/fares.json`、`scripts/build_fares.py` で作成)から計算します。大人のきっぷの額の目安で、特急料金、バス、一部のケーブルカーは含みません。
+- 番線は時刻表に入っていないため、日本語版ウィキペディアの各駅の記事にある「のりば」の表から、路線と向きごとにふだん使われる番線を取り出しています(`public/data/platforms.json`、約6,100駅。`scripts/fetch_platforms.py` で記事を取り、`scripts/build_platforms.py` で作成)。どの便に当てはまるかは `src/lib/platform.ts` が決め、はっきりしないときは出しません。その日の変更は反映されません
+- 号車のメモ(`src/lib/cars.ts`)は、自分で書き残したものを、同じ路線・同じ向き・同じ乗り換えのときに出します。端末に保存し、同期とバックアップに含みます
 - Transitous に入っていないバスと船は、[GTFSデータリポジトリ](https://gtfs-data.jp/)と、会社や都道府県のページ(`scripts/bus_sources.json`。場所を探すのに [Transitland Atlas](https://github.com/transitland/transitland-atlas) を使用)で公開されている時刻表を `scripts/fetch_bus.py` と `scripts/build_bus.py` で小さくまとめ(`public/data/bus/`)、`functions/api/bus.js` が頼まれた区間の便だけを返します。アプリ側の `src/lib/bus.ts` が電車の便とつなぎます。`scripts/check_bus.py` で元のデータと突き合わせてから入れます。会社ごとの使用条件は `public/data/bus/feeds.json` にあり、CC BY-SA 2.1 JP のもの(鳥取県の公開分)を加工した部分は、同じ CC BY-SA 2.1 JP で使えます。
 - 駅の画面の発車時刻も Transitous から取ります。遅れと運休は入りません。
 - 経路とストリートビューは Google Maps Embed API(無料)でアプリ内に開きます。設定画面でAPIキーを入れるまでは、Google マップを別に開きます。
@@ -73,4 +75,5 @@ python scripts/check_data.py <前の public/data>   # 大きく崩れていな�
 
 - プログラムは MIT License です([LICENSE](LICENSE))。
 - `public/data/` のデータには、もとのデータの条件がそれぞれ適用されます。おもな出どころは Overture Maps Foundation と OpenStreetMap contributors(ODbL)、国土数値情報(鉄道データ、国土交通省、CC BY 4.0、加工して作成)、運賃は[まなびの運賃](https://github.com/Subara3/manabi-no-unchin)(Subara3、CC BY 4.0、加工して作成)と [MARS for Windows](https://www.swa785.net/pub/mars/)(SWA)の営業キロです。全部の一覧はアプリの設定画面の「出典」にあります。
+- `public/data/platforms.json`(番線の一覧)は、[ウィキペディア](https://ja.wikipedia.org/)の各駅の記事を加工したもので、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja) で使えます。加工したものを配るときも、同じ条件になります
 - 連絡は、このリポジトリの Issues へお願いします。

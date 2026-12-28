@@ -12,7 +12,7 @@ export interface FareRide { stops: FareStop[]; agency: string; /** 新幹線 */ 
 /** yen は分かった分の合計。miss が true なら、運賃の分からない乗り物を含む */
 export interface Fare { yen: number; miss: boolean }
 
-export const plainName = (s: string) => s.normalize('NFKC').replace(/ /g, '').replace(/^\(.+?\)|\(.*?\)$/g, '').replace(/ヶ/g, 'ケ').replace(/ヵ/g, 'カ');
+export const plainName = (s: string) => s.normalize('NFKC').replace(/ /g, '').replace(/^\(.+?\)|\(.*?\)$/g, '').replace(/ヶ/g, 'ケ').replace(/ヵ/g, 'カ').replace(/^なんば$/, '難波');
 const up10 = (x: number) => Math.ceil(x / 10 - 1e-6) * 10; const near10 = (x: number) => Math.round(x / 10 + 1e-6) * 10;
 
 // ───────── JR
@@ -77,6 +77,10 @@ export class FareBook {
       }
     }
     if (!best.has(b)) return null; const steps: [number, Edge][] = []; for (let v = b; v !== a;) { const p = prev.get(v)!; steps.unshift(p); v = p[0]; } return { km: best.get(b)!, steps };
+  }
+  /** 次に止まる駅へ向かうとき、線路の上ではじめに通る隣の駅。快速が飛ばす駅も数える */
+  firstStep(from: FareStop, to: FareStop, fast: boolean): string[] {
+    const out = new Set<string>(); for (const a of this.at(from)) for (const b of this.at(to)) { if (this.op(a) !== this.op(b) || a === b) continue; const p = this.op(a) === 0 ? this.path(a, b, fast ? 'fast' : 'slow') : this.path(a, b, 'all', 4000); if (p?.steps[0]) out.add(this.name(p.steps[0][1].to)); } return [...out];
   }
   /** 乗る駅から降りる駅まで、どの会社の線路をどうたどるか */
   private track(r: FareRide): [number, Edge][] | null {

@@ -62,9 +62,11 @@ def mars(path, geo, chiho):
     """JR。駅の並びと営業キロ(0.1km単位)"""
     with zipfile.ZipFile(path) as z: rd = lambda n, e: z.read(f'MARSWin/{n}').decode(e, 'replace'); names = dict(re.findall(r'^\s*(\d+)\t([^\t\r\n]+)', nfk_keep(rd('lines.txt', 'cp932')), re.M)); rows = [r.split(',') for r in rd('mars_sd.csv', 'utf-8').splitlines()]
     by = collections.defaultdict(list)
+    head = set()  # 路線名の見出しは、その路線の最初の1行だけ。函館線の函館のように、同じ名前の始発駅がそのあとに来る
     for r in rows:
         l = names.get(r[0]); n = r[2].strip() if len(r) > 2 else ''
-        if l and n and not (r[1] == '0' and nfkc(n).rstrip('123') == nfkc(l).rstrip('123')) and nfkc(l) not in {nfkc(x) for x in NOT_JR}: by[l].append((int(r[1]), clean(n)))
+        if l and n and l not in head and r[1] == '0' and nfkc(n).rstrip('123') == nfkc(l).rstrip('123'): head.add(l); continue
+        if l and n and nfkc(l) not in {nfkc(x) for x in NOT_JR}: by[l].append((int(r[1]), clean(n)))
     # 位置は国のデータから。同じ名前が複数あるときは、隣の駅に近いものを選ぶ
     where = collections.defaultdict(list)
     for o, (node, _) in geo.items():
