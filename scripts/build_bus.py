@@ -164,38 +164,55 @@ def convert(m):
         out.append((o, pos, len(json.dumps(o, ensure_ascii=False).encode()), len(trips)))
     return max((base + dt.timedelta(len(v.rstrip('0')) - 1)).isoformat() for v in cal.values()), out
 
-def build(work, out):
-    work = pathlib.Path(work); out = pathlib.Path(out); meta = json.loads((work / 'feeds.json').read_text(encoding='utf-8')); base = dt.date.fromisoformat(meta['date']) - dt.timedelta(1)
-    if out.exists(): shutil.rmtree(out)
-    (out / 't').mkdir(parents=True); (out / 'p').mkdir(); feeds = []; tiles = defaultdict(dict); files = 0; box = []; books = []; places = []; size = 0; total = [0, 0]
+FEED0, BOOK0 = 1000, 5000  # 公開しない路線の、会社と時刻表のファイルの番号の始まり(functions/_lib/bus.js の overlay が重ねる)
+def gather(metas, made, feed0=0, book0=0):
+    """時刻表を、小さなファイルに分けるまとまりにする"""
+    feeds = []; tiles = defaultdict(dict); books = [[]]; places = []; size = 0; trips = 0
     def flush():
-        nonlocal box, size, files
-        if box: books.append(box); files += 1; box = []; size = 0
-    big = sorted(meta['feeds'], key=lambda m: -(work / m['file']).stat().st_size)  # 大きいものから始めると、終わりがそろう
-    with ProcessPoolExecutor(initializer=setup, initargs=(str(work), base.isoformat())) as e: made = {m['file']: e.submit(convert, m) for m in big}; made = {k: v.result() for k, v in made.items()}
-    for m in meta['feeds']:
+        nonlocal size
+        if books[-1]: books.append([]); size = 0
+    for m in metas:
         if not made[m['file']]: print('  期間外', m['name'], m['file']); continue
         end, l = made[m['file']]
         if feeds and feeds[-1]['n'] == nfkc(m['name']): flush()  # 期間の違う版は、同じファイルに混ぜない
         i = len(feeds); feeds.append({'n': nfkc(m['name']), 'o': nfkc(m['org']), 'l': m['license'], 'u': m['url'], 'a': m['at'], **({'b': m['by']} if m.get('by') else {}), **({'h': m['hand']} if 'hand' in m else {}), **({'x': 1} if m.get('changed') else {}), 'e': end})
-        for o, pos, t, n in l:
-            o['i'] = i; size and size + t > ROOM and flush(); pid = files * 1000 + len(box); box.append(o); size += t; total[0] += n; total[1] += 1; places.append((o, pos))
+        for o, pos, s, n in l:
+            o['i'] = feed0 + i; size and size + s > ROOM and flush(); pid = (book0 + len(books) - 1) * 1000 + len(books[-1]); books[-1].append(o); size += s; trips += n; places.append((o, pos))
             for k, (p, name) in enumerate(zip(pos, o['n'])): tiles[(math.floor(p[1] * 10), math.floor(p[0] * 10))].setdefault((name, *p), []).extend((pid, k))
-    flush(); spot = {(n, p) for o, pos in places if 'h' in feeds[o['i']] for n, p in zip(o['n'], pos)}
-    # 桟橋からロープウェイの駅までのように、離れていても歩いて乗り継ぐ所。[lon, lat, lon, lat, 分]
-    walks = [[*p, *q, w] for m in meta['feeds'] for a, b, w in m.get('walk', []) for n, p in sorted(spot) if n == clean_stop(a) for k, q in sorted(spot) if k == clean_stop(b)]
-    far = link(places, walks)
-    for k, b in enumerate(books): (out / f'p/{k}.json').write_text(json.dumps({'d': base.isoformat(), 'p': b}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-    for (y, x), l in tiles.items(): (out / f't/{y}_{x}.json').write_text(json.dumps([[n, a, b, v] for (n, a, b), v in sorted(l.items())], ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    return feeds, [b for b in books if b], places, tiles, trips
+def extras(feeds, books, places, feed0=0, book0=0):
+    """一覧に書いておくもの。ほかの交通で来る駅、ロープウェイなどの番号、時刻表ごとの動く日の幅"""
+    ids = [(book0 + k) * 1000 + i for k, b in enumerate(books) for i in range(len(b))]; hand = [(pid, o, pos) for pid, (o, pos) in zip(ids, places) if 'h' in feeds[o['i'] - feed0]]
     # ケーブルカーなどの、ほかの交通で来る駅。少し遠くても歩いて使えるよう、バス停の区画とは別に書いておく
-    hill = [[k * 1000 + i, *q] for k, b in enumerate(books) for i, o in enumerate(b) if o.get('w') in ('cable', 'rope') and 'h' in feeds[o['i']] for q in ([x[0], x[2], x[3]] for x in o.get('q', []))]
+    hill = [[pid, x[0], x[2], x[3]] for pid, o, _ in hand if o.get('w') in ('cable', 'rope') for x in o.get('q', [])]
     # 船で渡った先の桟橋も、遠くまで歩いて使う
-    hill += [[pid, k, *p] for pid, (o, pos) in zip([k * 1000 + i for k, b in enumerate(books) for i in range(len(b))], places) if o.get('w') == 'ferry' and 'h' in feeds[o['i']] for k, p in enumerate(pos) if k not in [x[0] for x in o.get('q', [])]]
-    rise = [k * 1000 + i for k, b in enumerate(books) for i, o in enumerate(b) if o.get('w') in ('cable', 'rope')]; hills(out, places, feeds)
-    (out / 'feeds.json').write_text(json.dumps({'at': meta['date'], 'd': base.isoformat(), 'hill': hill, 'rise': rise, **({'walks': walks} if walks else {}), 'days': [[min(x.find('1') for x in v), max(x.rfind('1') for x in v)] for v in ([x for o in b for x in o['s'] if '1' in x] for b in books)], 'cells': sorted(f'{y}_{x}' for y, x in tiles), 'feeds': feeds}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-    n = sum(f.stat().st_size for f in out.rglob('*.json')); print(f'バスを1回乗り継いで駅と行き来できるまとまり {far}'); print(f'会社や路線網 {len(feeds)} 便 {total[0]} まとまり {total[1]} バス停 {sum(map(len, tiles.values()))} 区画 {len(tiles)} 便のファイル {files} 合計 {n // 1024}KB 最大の区画 {max(f.stat().st_size for f in (out / "t").iterdir()) // 1024}KB')
+    hill += [[pid, k, *p] for pid, o, pos in hand if o.get('w') == 'ferry' for k, p in enumerate(pos) if k not in [x[0] for x in o.get('q', [])]]
+    rise = [pid for pid, (o, _) in zip(ids, places) if o.get('w') in ('cable', 'rope')]
+    return hill, rise, [[min(x.find('1') for x in v), max(x.rfind('1') for x in v)] for v in ([x for o in b for x in o['s'] if '1' in x] for b in books)]
+def on_foot(metas, spot):
+    """桟橋からロープウェイの駅までのように、離れていても歩いて乗り継ぐ所。[lon, lat, lon, lat, 分]"""
+    return [[*p, *q, w] for m in metas for a, b, w in m.get('walk', []) for n, p in spot if n == clean_stop(a) for k, q in spot if k == clean_stop(b)]
+def build(work, out):
+    work = pathlib.Path(work); out = pathlib.Path(out); meta = json.loads((work / 'feeds.json').read_text(encoding='utf-8')); base = dt.date.fromisoformat(meta['date']) - dt.timedelta(1)
+    if out.exists(): shutil.rmtree(out)
+    (out / 't').mkdir(parents=True); (out / 'p').mkdir(); dump = lambda x: json.dumps(x, ensure_ascii=False, separators=(',', ':')); stops = lambda tiles: {f'{y}_{x}': [[n, a, b, v] for (n, a, b), v in sorted(l.items())] for (y, x), l in tiles.items()}
+    big = sorted(meta['feeds'], key=lambda m: -(work / m['file']).stat().st_size)  # 大きいものから始めると、終わりがそろう
+    with ProcessPoolExecutor(initializer=setup, initargs=(str(work), base.isoformat())) as e: made = {m['file']: e.submit(convert, m) for m in big}; made = {k: v.result() for k, v in made.items()}
+    open_ = [m for m in meta['feeds'] if not m.get('closed')]; shut = [m for m in meta['feeds'] if m.get('closed')]
+    feeds, books, places, tiles, trips = gather(open_, made); hidden = gather(shut, made, FEED0, BOOK0)
+    named = lambda fs, ps, f0: {(n, p) for o, pos in ps if 'h' in fs[o['i'] - f0] for n, p in zip(o['n'], pos)}; spot = named(feeds, places, 0); every = spot | named(hidden[0], hidden[2], FEED0)
+    walks = on_foot(open_, sorted(spot)); far = link(places, walks)
+    for k, b in enumerate(books): (out / f'p/{k}.json').write_text(dump({'d': base.isoformat(), 'p': b}), encoding='utf-8')
+    for k, l in stops(tiles).items(): (out / f't/{k}.json').write_text(dump(l), encoding='utf-8')
+    hill, rise, days = extras(feeds, books, places); hills(out, [x for x in places if 'h' in feeds[x[0]['i']]] + hidden[2])
+    (out / 'feeds.json').write_text(dump({'at': meta['date'], 'd': base.isoformat(), 'hill': hill, 'rise': rise, **({'walks': walks} if walks else {}), 'days': days, 'cells': sorted(f'{y}_{x}' for y, x in tiles), 'feeds': feeds}), encoding='utf-8')
+    if shut:
+        fs, bs, ps, ts, n = hidden; foot = on_foot(shut, sorted(every)); link(places + ps, walks + foot, {id(o) for o, _ in ps}); hill, rise, days = extras(fs, bs, ps, FEED0, BOOK0)
+        box = {'d': base.isoformat(), 'hill': hill, 'rise': rise, 'walks': foot, 'days': {BOOK0 + k: v for k, v in enumerate(days)}, 'feeds': {FEED0 + k: v for k, v in enumerate(fs)}, 't': stops(ts), 'p': {BOOK0 + k: {'d': base.isoformat(), 'p': b} for k, b in enumerate(bs)}}
+        d = HERE.parent / 'functions/_closed'; d.mkdir(exist_ok=True); s = dump(box); (d / 'bus.js').write_text('// scripts/build_bus.py が closed/ から作る。公開用のリポジトリには入れない\nexport default ' + s + ';\n', encoding='utf-8'); print(f'公開しない路線 {len(fs)} 便 {n} {len(s.encode()) // 1024}KB')
+    n = sum(f.stat().st_size for f in out.rglob('*.json')); print(f'バスを1回乗り継いで駅と行き来できるまとまり {far}'); print(f'会社や路線網 {len(feeds)} 便 {trips} まとまり {len(places)} バス停 {sum(map(len, tiles.values()))} 区画 {len(tiles)} 便のファイル {len(books)} 合計 {n // 1024}KB 最大の区画 {max(f.stat().st_size for f in (out / "t").iterdir()) // 1024}KB')
 
-def link(places, walks=()):
+def link(places, walks=(), only=None):
     """バス1本では駅と行き来できない停留所のために、ほかのバスを1本はさむと行き来できる駅を書いておく。v = [向き(0=駅から来る 1=駅へ行く), 乗り換える停留所, 駅名, lon, lat, 駅との所要分]"""
     legs = defaultdict(list)
     for a, b, c, d, w in walks: legs[(a, b)].append(((c, d), w)); legs[(c, d)].append(((a, b), w))
@@ -215,6 +232,7 @@ def link(places, walks=()):
             if b[k] != '2' and any(h < k and b[h] != '1' for h in hs): near.add((0, p, o['n'][k]))
             if b[k] != '1' and any(h > k and b[h] != '2' for h in hs): near.add((1, p, o['n'][k]))
     for o, pos in places:
+        if only is not None and id(o) not in only: continue
         b = flags(o); sv = tuple(o['s']); last = len(pos) - 1; hill = o.get('w') in ('cable', 'rope')  # ケーブルカーなどは、ふもとの駅へ歩いて行けるときも、バスで行く方法を書いておく。バス停からは300mまで歩く(bus.js の RISE と同じ)
         for side in (0, 1):
             lone = [k for k, p in enumerate(pos) if (hill or (side, p, o['n'][k]) not in near) and b[k] != ('2' if side == 0 else '1')]
@@ -237,11 +255,11 @@ def link(places, walks=()):
     return count
 
 COMMON = {'山麓', '山頂', '中腹', '温泉', '府中', '公園前', '久遠寺', '奥之院', '宮脇', '東雲口'}
-def hills(out, places, feeds):
+def hills(out, places):
     """手入力のケーブルカーなどの駅を、検索で出せるように書いておく(形は stations.json と同じ)。同じ名前の駅が近くにあるものは入れない"""
     d = json.loads((HERE.parent / 'public/data/stations.json').read_text(encoding='utf-8')); all = [(n, x / 1e5, y / 1e5, p, k) for n, y, x, p, k in zip(d['n'], d['y'], d['x'], d['p'], d['k'])]; got = {}
     for o, pos in places:
-        if o.get('w') not in ('train', 'cable', 'rope') or 'h' not in feeds[o['i']]: continue
+        if o.get('w') not in ('train', 'cable', 'rope'): continue
         line = re.sub(r'\(.*?\)$', '', o['r'])
         for n, p in zip(o['n'], pos):
             bare = re.sub('駅$', '', n); name = f'{line} {bare}' if bare in COMMON else bare

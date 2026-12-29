@@ -121,9 +121,15 @@ def missing(line):
     try: r = urllib.request.Request(line['url'], headers={'User-Agent': 'Mozilla/5.0 (compatible; data-build/1.0)'}); raw = urllib.request.urlopen(r, timeout=25).read().decode('utf-8', 'replace')
     except Exception as e: print('  公式ページが開けない', line['name'], str(e)[:60]); return None
     t = plain(raw) + plain(re.sub(r'<[^>]*>', '', raw)); return [s for s in line['see'] if plain(s) not in t]
+def known():
+    """手入力の路線。転載を断っている所の分は、公開していない closed/ にだけあり、なければ飛ばす"""
+    out = []
+    for p, closed in ((HERE / 'rail_hand.json', False), (HERE.parent / 'closed/rail_hand.json', True)):
+        if p.exists(): out += [{**l, 'closed': 1} if closed else l for l in json.loads(p.read_text(encoding='utf-8'))['lines']]
+    return out
 def add(work, today, look=True):
     """作業フォルダーへ書き、feeds.json に足す行を返す"""
-    work = pathlib.Path(work); lines = json.loads((HERE / 'rail_hand.json').read_text(encoding='utf-8'))['lines']; p = HERE / 'rail_hand_paths.json'; paths = json.loads(p.read_text(encoding='utf-8')) if p.exists() else {}; out = []
+    work = pathlib.Path(work); lines = known(); p = HERE / 'rail_hand_paths.json'; paths = json.loads(p.read_text(encoding='utf-8')) if p.exists() else {}; out = []
     pages = {l['url']: l for l in lines}
     with ThreadPoolExecutor(6) as e: gone = dict(zip(pages, e.map(missing, pages.values()))) if look else {}
     for l in lines:
@@ -131,7 +137,7 @@ def add(work, today, look=True):
         g = gone.get(l['url']) or []
         if g: print('::warning::公式ページが変わったようです', l['name'], g, l['url'])
         name = f'zhand__{l["id"]}.zip'; write(l, work / name, bool(g), paths)
-        out.append({'file': name, 'name': l['name'], 'org': l['org'], 'license': LICENSE, 'url': l['url'], 'at': l['at'], 'to': l.get('to', LAST), 'hand': (f'時刻表はなく、{l["every"]}に出ます。出ている時刻は目安です。' if l.get('every', '').endswith('おき') else '時刻表はなく、動いている間はいつでも乗れます。出ている時刻は目安です。' if l.get('every') else '') + l.get('note', ''), **({'walk': l['walk']} if 'walk' in l else {}), **({} if l['kind'] in ('bus', 'ferry') else {'gate': [s[0] for s in l['stops'] if len(s) > 3]}), **({'changed': 1} if g else {})})
+        out.append({'file': name, 'name': l['name'], 'org': l['org'], 'license': LICENSE, 'url': l['url'], 'at': l['at'], 'to': l.get('to', LAST), 'hand': (f'時刻表はなく、{l["every"]}に出ます。出ている時刻は目安です。' if l.get('every', '').endswith('おき') else '時刻表はなく、動いている間はいつでも乗れます。出ている時刻は目安です。' if l.get('every') else '') + l.get('note', ''), **({'walk': l['walk']} if 'walk' in l else {}), **({'closed': 1} if l.get('closed') else {}), **({} if l['kind'] in ('bus', 'ferry') else {'gate': [s[0] for s in l['stops'] if len(s) > 3]}), **({'changed': 1} if g else {})})
     print(f'手入力の時刻表 {len(out)}'); return out
 if __name__ == '__main__':
     w = pathlib.Path(sys.argv[1]); f = w / 'feeds.json'; d = json.loads(f.read_text(encoding='utf-8')); d['feeds'] = [x for x in d['feeds'] if 'hand' not in x] + add(w, d['date'], 'check' in sys.argv[2:]); f.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding='utf-8')

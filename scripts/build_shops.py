@@ -46,7 +46,7 @@ def clean(s):
     s=re.sub(r"\s*[\(\[][A-Za-z0-9 ,.'&/āīūēōĀĪŪĒŌ-]*[\)\]]\s*$",'',s) if JA.search(s) else s
     s=re.sub(r'^【[^】]*】|【[^】]*】$|[★☆♪♡♥◎●■◆]+','',s); return re.sub(r'\s+',' ',s).strip(' 、。・/|')
 norm=lambda s: re.sub(r"[\s・·,、。「」『』()\[\]【】〈〉《》\-‐～~'’.&＆!！]",'',unicodedata.normalize('NFKC',s).lower()).replace('ヶ','ケ')
-SITE=re.compile(r'tabelog|gnavi|hotpepper|locoplace|savorjapan|picbear|ekiten|retty|jalan\.net|travel\.rakuten|booking\.com|agoda|tripadvisor|airbnb|hitosara|navitime|mapion|goo\.ne\.jp|itp\.ne\.jp|google\.|foursquare|yelp|twitter|x\.com|ikyu|expedia|trivago')
+SITE=re.compile(r'hakone-tozanbus\.co\.jp|tabelog|gnavi|hotpepper|locoplace|savorjapan|picbear|ekiten|retty|jalan\.net|travel\.rakuten|booking\.com|agoda|tripadvisor|airbnb|hitosara|navitime|mapion|goo\.ne\.jp|itp\.ne\.jp|google\.|foursquare|yelp|twitter|x\.com|ikyu|expedia|trivago')
 def tel(v):
     d=re.sub(r'\D','',unicodedata.normalize('NFKC',v or '')); d='0'+d[2:].lstrip('0') if d.startswith('81') else d
     return d if re.fullmatch(r'0\d{9,10}',d) else None

@@ -6,8 +6,12 @@
 import csv, datetime as D, io, json, pathlib, random, sys, zipfile
 csv.field_size_limit(10**9); work = pathlib.Path(sys.argv[1]); new = pathlib.Path('public/data/bus'); old = pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else None
 bad = []; meta = json.loads((new / 'feeds.json').read_text()); src = json.loads((work / 'feeds.json').read_text())
-if len(meta['feeds']) != len(src['feeds']): bad.append(f"路線網の数が違う {len(meta['feeds'])} / {len(src['feeds'])}")
-pats = [(p, json.loads(p.read_text())) for p in sorted((new / 'p').glob('*.json'), key=lambda x: int(x.stem))]
+hid = pathlib.Path('functions/_closed/bus.js'); shut = json.loads(hid.read_text().split('export default ', 1)[1].rstrip(';\n')) if hid.exists() else {'feeds': {}, 'p': {}}  # 公開しない路線。番号は1000から
+wide = [f for f in src['feeds'] if not f.get('closed')]; kept = [f for f in src['feeds'] if f.get('closed')]; at = {f['file']: i for i, f in enumerate(wide)} | {f['file']: 1000 + i for i, f in enumerate(kept)}
+if (len(meta['feeds']), len(shut['feeds'])) != (len(wide), len(kept)): bad.append(f"路線網の数が違う {len(meta['feeds'])}+{len(shut['feeds'])} / {len(wide)}+{len(kept)}")
+for f in kept:  # 公開する側に混ざっていないか
+    if any(x['n'] == f['name'] for x in meta['feeds']) or any(f['name'] == x['name'] for x in json.loads(pathlib.Path('scripts/rail_hand.json').read_text())['lines']): bad.append(f"公開しない路線が、公開する側に入っている {f['name']}")
+pats = [(p, json.loads(p.read_text())) for p in sorted((new / 'p').glob('*.json'), key=lambda x: int(x.stem))] + [(hid, d) for d in shut['p'].values()]
 def fare(p, i, j):
     f = p.get('f'); n = len(p['n'])
     if f is None: return None
@@ -25,7 +29,7 @@ def table(z, name):
     if name not in z.namelist(): return []
     return csv.DictReader(io.StringIO(z.read(name).decode('utf-8-sig')))
 def mins(t): h, m, _ = t.split(':'); return int(h) * 60 + int(m)
-for i, f in enumerate(src['feeds']):
+for i, f in ((at[f['file']], f) for f in src['feeds']):
     z = zipfile.ZipFile(work / f['file']); stops = {r['stop_id']: r for r in table(z, 'stops.txt')}; tr = {r['trip_id']: r for r in table(z, 'trips.txt')}
     pick = set(rnd.sample(sorted(tr), min(25, len(tr)))); st = {}
     for r in table(z, 'stop_times.txt'):

@@ -1,4 +1,5 @@
 import { distanceKm } from './geo';
+import { pass } from './keys';
 import { ownHubs, ownRuns } from './lines';
 import { getState } from './store';
 import { minutes, unpack, type RailAsk, type RailLeg, type RailStop, type RailTrip } from './rail';
@@ -12,7 +13,11 @@ const MIN = 60_000; const HOUR = 60 * MIN; /** 乗り換えに見ておく時間
 
 const spot = (p: LatLon, blur?: boolean) => `${p.lat.toFixed(blur ? 3 : 5)},${p.lon.toFixed(blur ? 3 : 5)}`;
 async function ask<T>(q: Record<string, string | number>): Promise<T | null> {
-  try { const r = await fetch(`/api/bus?${new URLSearchParams(Object.entries(q).map(([k, v]) => [k, String(v)]))}`, { signal: AbortSignal.timeout(9000), credentials: 'omit' }); return r.ok && /json/.test(r.headers.get('content-type') ?? '') ? ((await r.json()) as T) : null; } catch { return null; }
+  try { const r = await fetch(`/api/bus?${new URLSearchParams(Object.entries(q).map(([k, v]) => [k, String(v)]))}`, { signal: AbortSignal.timeout(9000), credentials: 'omit', ...(pass.get() ? { headers: { 'x-pass': pass.get()! } } : {}) }); return r.ok && /json/.test(r.headers.get('content-type') ?? '') ? ((await r.json()) as T) : null; } catch { return null; }
+}
+/** 合言葉が合っているかを確かめ、見られるようになる路線の名前を返す。違うときは null */
+export async function openLines(p: string): Promise<string[] | null> {
+  const r = await fetch('/api/bus?open=1', { headers: { 'x-pass': p }, signal: AbortSignal.timeout(9000), credentials: 'omit' }); if (r.status === 403) return null; const d = r.ok ? ((await r.json()) as { lines?: string[] }) : {}; if (!d.lines) throw new Error('net'); return d.lines;
 }
 const walkLeg = (from: RailStop, to: RailStop, metres: number): RailLeg => ({ walk: true, from, to, line: '', sub: '', head: '', color: '', icon: 'walk', paid: false, agency: '', fast: false, mid: [], path: [[from.lon, from.lat], [to.lon, to.lat]], metres, rough: true });
 /** 前後の歩きが付いた、バス1本か2本の便 */

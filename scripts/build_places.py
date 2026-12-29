@@ -48,7 +48,7 @@ OSKEY={'shop':'店','office':'会社','craft':'店','healthcare':'医療施設'}
 def tel(v):
     d=re.sub(r'\D','',unicodedata.normalize('NFKC',(v or '').split(';')[0])); d='0'+d[2:].lstrip('0') if d.startswith('81') else d
     return d if re.fullmatch(r'0\d{9,10}',d) else None
-SITE=re.compile(r'tabelog|gnavi|hotpepper|locoplace|ekiten|jalan\.net|rakuten|booking\.com|agoda|tripadvisor|navitime|mapion|goo\.ne\.jp|itp\.ne\.jp|google\.|foursquare|yelp|twitter|x\.com|facebook|instagram|ameblo|youtube|wikipedia|mynavi|homes\.co|suumo')
+SITE=re.compile(r'hakone-tozanbus\.co\.jp|tabelog|gnavi|hotpepper|locoplace|ekiten|jalan\.net|rakuten|booking\.com|agoda|tripadvisor|navitime|mapion|goo\.ne\.jp|itp\.ne\.jp|google\.|foursquare|yelp|twitter|x\.com|facebook|instagram|ameblo|youtube|wikipedia|mynavi|homes\.co|suumo')
 def site(l):
     s=next((w for w in l if w.startswith('http') and not SITE.search(w)),None); s=s and re.sub(r'[?#].*$','',s); return s if s and len(s)<90 else None
 # 種類がはっきりしない登録は、確かなものだけを採る

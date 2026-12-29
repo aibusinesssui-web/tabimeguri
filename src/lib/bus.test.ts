@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 // @ts-expect-error 配信元で動くJavaScript
-import { direct, hubs, linked, pack } from '../../functions/_lib/bus.js';
+import { direct, hubs, linked, overlay, pack } from '../../functions/_lib/bus.js';
 // @ts-expect-error 配信元で動くJavaScript
 import { onRequestGet } from '../../functions/api/bus.js';
 import { busJoined, merged, onward, runsOf, tripOf, withAccess, withEgress, type BusAnswer } from './bus';
@@ -162,6 +162,15 @@ it('桟橋からロープウェイの駅まで、離れていても決まった�
   expect((await direct(get, { from: at(35.02), to: at(35.05), t0: T('10:00'), t1: T('12:00') })).ways[0].wa).toBe(26);
   // 島の中の駅は、電車で行ける駅として勧めず、手前の港の駅を出す
   expect((await hubs(get, { at: at(35.05), side: 'to', t0: T('09:00'), t1: T('12:00') })).map((h: { name: string }) => h.name)).toEqual(['港口']);
+});
+
+it('公開していない路線は、番号をずらして重ね、ふだんの便と乗り継げる', async () => {
+  const one = (i: number, r: string, a: number, b: number, t: number, w?: string) => ({ i, r, g: '会社', h: '先', ...(w ? { w } : {}), n: ['前', '先'], x: pack([[135, a], [135, b]]), o: [[0, 10]], s: ['0001000'], t: [[t, 0, 0]], f: 100 });
+  const D: Record<string, unknown> = { 'feeds.json': { at: '2027-01-04', d: '2027-01-03', cells: ['350_1350'], days: [[3, 3]], feeds: [{ n: 'バス', o: '', l: '', u: '', a: '2027-01-04', e: '' }] }, 't/350_1350.json': [['前', 135, 35, [0, 0]], ['先', 135, 35.03, [0, 1]]], 'p/0.json': { d: '2027-01-03', p: [one(0, 'ふもとバス', 35, 35.03, 600)] } };
+  // 1日あとの版の上に重ねても、動く日がずれない
+  const shut = { d: '2027-01-02', hill: [], rise: [5000000], walks: [], days: { 5000: [4, 4] }, feeds: { 1000: { n: '山ロープ', o: '', l: '', u: '', a: '2027-01-04', e: '', h: '' } }, t: { '350_1350': [['ふもと', 135, 35.03, [5000000, 0]], ['山', 135, 35.06, [5000000, 1]]] }, p: { 5000: { d: '2027-01-02', p: [{ ...one(1000, '山ロープ', 35.03, 35.06, 620, 'rope'), s: ['0000100'] }] } } };
+  const load = async (p: string) => D[p] ?? null; const q = { from: at(35), to: at(35.06), t0: T('09:30'), t1: T('12:00') };
+  expect((await linked(load, q)).joins).toHaveLength(0); const d = await linked(overlay(load, shut), q); expect(d.joins).toHaveLength(1); expect(d.feeds.map((f: { n: string }) => f.n)).toEqual(['バス', '山ロープ']);
 });
 
 it('ケーブルカーなどの乗り場へは、まず15分まで歩く便で探す', () => {
