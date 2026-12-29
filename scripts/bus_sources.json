@@ -1847,5 +1847,13 @@
   "license": "CC BY 4.0",
   "url": "https://www.town.nachikatsuura.wakayama.jp/info/619",
   "file": "https://www.town.nachikatsuura.wakayama.jp/div/sangyo/dload/Nachikatsuura_gtfsjp_20261001.zip"
+ },
+ {
+  "id": "f-橋本市",
+  "name": "橋本市コミュニティバス",
+  "org": "橋本市",
+  "license": "CC BY 2.1 JP",
+  "url": "https://www.city.hashimoto.lg.jp/kurashi_tetsuduki/koukyoukoutsuu/15879.html",
+  "file": "https://www.city.hashimoto.lg.jp/material/files/group/72/hashimoto_gtfsjp.zip"
  }
 ]

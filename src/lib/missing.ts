@@ -19,11 +19,12 @@ export function lineName(l: string): string { const n = /^(?:第?)([\dA-Z]{1,4}(
 interface Near { op: string; name: string; km: number; lat: number; lon: number; lines: string[] }
 const around = (d: readonly NoBus[], p: LatLon): Near[] => d.flatMap((c) => c.s.flatMap(([name, x, y, o, l]) => { const km = distanceKm(p, { lon: x / 1e4, lat: y / 1e4 }); return km <= REACH ? [{ op: c.o[o]!, name, km, lat: y / 1e4, lon: x / 1e4, lines: l.map((i) => c.l[i]![1]).filter((x) => !ODD.test(x)) }] : []; })).sort((a, b) => a.km - b.km);
 
+/** 「(株)」や「〜市のバス」の付き方をそろえた会社の名前 */ const plain = (o: string) => o.normalize('NFKC').replace(/\((?:株|有)\)/g, '').replace(/のバス$/, '');
 const spot = (n: Near) => ({ name: n.name, lat: n.lat, lon: n.lon });
 /** 出発地と目的地の両方の近くを通る系統があれば、それ。なければ、いまの結果が物足りないときだけ、目的地か出発地の近くの停留所 */
 export function missingBus(a: readonly NoBus[], b: readonly NoBus[], from: LatLon, to: LatLon, trips: readonly RailTrip[], /** 時刻表をすべて載せてある会社。停留所のデータに古い系統が残っていても、案内しない */ full: readonly string[] = []): Missing | null {
   const km = distanceKm(from, to); if (km < 0.8 || trips.some((t) => t.legs?.some((l) => l.mine))) return null; const walk = Math.min(Infinity, ...trips.map((t) => t.walk));
-  const done = (n: Near) => full.includes(n.op) || full.includes(n.op.replace(/\((株|有)\)/g, '')); const s = around(a, from).filter((n) => !done(n)); const g = around(b, to).filter((n) => !done(n));
+  const all = new Set(full.map(plain)); const done = (n: Near) => all.has(plain(n.op)); const s = around(a, from).filter((n) => !done(n)); const g = around(b, to).filter((n) => !done(n));
   // 見つかった便がもう通っている停留所なら、載っていないのではなく、もともと少し歩く場所
   const used = (n: LatLon) => trips.some((t) => t.legs?.some((l) => !l.walk && [l.from, l.to].some((p) => distanceKm(p, n) < 0.2))); const rides = (p: LatLon, q: LatLon) => trips.some((t) => t.legs?.some((l) => !l.walk && distanceKm(l.from, p) < 0.2 && distanceKm(l.to, q) < 0.2));
   if (!trips.some((t) => !t.changes && t.walk <= 12)) {

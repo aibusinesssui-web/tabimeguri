@@ -175,7 +175,7 @@ def gather(metas, made, feed0=0, book0=0):
         if not made[m['file']]: print('  期間外', m['name'], m['file']); continue
         end, l = made[m['file']]
         if feeds and feeds[-1]['n'] == nfkc(m['name']): flush()  # 期間の違う版は、同じファイルに混ぜない
-        i = len(feeds); feeds.append({'n': nfkc(m['name']), 'o': nfkc(m['org']), 'l': m['license'], 'u': m['url'], 'a': m['at'], **({'b': m['by']} if m.get('by') else {}), **({'h': m['hand']} if 'hand' in m else {}), **({'x': 1} if m.get('changed') else {}), **({'f': 1} if m.get('full') else {}), 'e': end})
+        i = len(feeds); feeds.append({'n': nfkc(m['name']), 'o': nfkc(m['org']), 'l': m['license'], 'u': m['url'], 'a': m['at'], **({'b': m['by']} if m.get('by') else {}), **({'h': m['hand']} if 'hand' in m else {}), **({'x': 1} if m.get('changed') else {}), **({'f': m['full']} if m.get('full') else {}), 'e': end})
         for o, pos, s, n in l:
             o['i'] = feed0 + i; size and size + s > ROOM and flush(); pid = (book0 + len(books) - 1) * 1000 + len(books[-1]); books[-1].append(o); size += s; trips += n; places.append((o, pos))
             for k, (p, name) in enumerate(zip(pos, o['n'])): tiles[(math.floor(p[1] * 10), math.floor(p[0] * 10))].setdefault((name, *p), []).extend((pid, k))
