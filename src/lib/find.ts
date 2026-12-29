@@ -24,11 +24,15 @@ export const readKey = (s: string) => findKey(s).normalize('NFD').replace(/[\u30
 const kindAt = (idx: FindIndex, i: number): { label: string; kind: ShopKind; group?: string; w: number } => { const [label, g, w] = idx.kinds[i] ?? ['施設', '@etc', 1]; return g.startsWith('@') ? { label, kind: g.slice(1) as ShopKind, w: w ?? 1 } : { label, kind: kindOf(g), group: g, w: 1 }; };
 const idOf = (name: string, lat: number, lon: number) => `p:${name}@${lat.toFixed(4)},${lon.toFixed(4)}`;
 
+/** 空港の地点は敷地の真ん中(滑走路のそば)にあることが多い。駅のある空港は、旅客ターミナルの駅の位置にする(stations.json と同じ座標) */
+const TERMINAL: Record<string, [number, number]> = { 関西国際空港: [34.43579, 135.24354], 新千歳空港: [42.78781, 141.68088], 福岡空港: [33.59732, 130.44819], 那覇空港: [26.20649, 127.65221], 大阪国際空港: [34.79138, 135.44201], 神戸空港: [34.63727, 135.2291], 宮崎空港: [31.87246, 131.44016], 仙台空港: [38.13716, 140.92901], 仙台国際空港: [38.13716, 140.92901] };
+const seat = (name: string, label: string, lat: number, lon: number) => { const t = label === '空港' ? TERMINAL[name] : undefined; return t && distanceKm({ lat, lon }, { lat: t[0], lon: t[1] }) < 4 ? { lat: t[0], lon: t[1] } : { lat, lon }; };
+
 /** 一覧の1行。名前、位置(36進)、種類、市区町村、当てはまった別の呼び名 */
 export function readLine(l: string, idx: FindIndex): Found | null {
   const [name, at, k, m, alias] = l.split('\t'); if (!name || !at || !k) return null;
   const lat = 20 + parseInt(at.slice(0, 5), 36) / 1e5; const lon = 120 + parseInt(at.slice(5), 36) / 1e5; const d = kindAt(idx, parseInt(k, 36)); if (!(lat > 20 && lon > 120)) return null;
-  return { id: idOf(name, lat, lon), name, lat, lon, kind: d.kind, label: d.label, ...(d.group ? { group: d.group } : {}), area: idx.muni[parseInt(m ?? '', 36)] ?? '', fame: d.w * 0.06, ...(alias ? { also: [alias] } : {}) };
+  return { id: idOf(name, lat, lon), name, ...seat(name, d.label, lat, lon), kind: d.kind, label: d.label, ...(d.group ? { group: d.group } : {}), area: idx.muni[parseInt(m ?? '', 36)] ?? '', fame: d.w * 0.06, ...(alias ? { also: [alias] } : {}) };
 }
 /** 見出しで始まる場所が入っているファイル */
 export function chunksFor(key: string, idx: Pick<FindIndex, 'cuts' | 'many'>): string[] {
@@ -62,14 +66,14 @@ export function tilesNear(p: LatLon, km: number, tiles: readonly string[]): stri
   return out.sort((a, b) => a[0] - b[0]).map((o) => o[1]);
 }
 interface RawPlaces { o: [number, number]; n: string[]; y: number[]; x: number[]; k: number[]; w: Record<string, string>; t: Record<string, string> }
-const tile = (t: string, idx: FindIndex) => keep(`t-${t}`, async () => { const j = await json<RawPlaces>(`t-${t}.json`, idx.version); return j.n.map((name, i): Found => { const lat = (j.o[0] + j.y[i]!) / 1e5; const lon = (j.o[1] + j.x[i]!) / 1e5; const d = kindAt(idx, j.k[i]!); return { id: idOf(name, lat, lon), name, lat, lon, kind: d.kind, label: d.label, web: safeUrl(j.w[i]), tel: j.t[i], fame: d.w * 0.06 }; }); });
+const tile = (t: string, idx: FindIndex) => keep(`t-${t}`, async () => { const j = await json<RawPlaces>(`t-${t}.json`, idx.version); return j.n.map((name, i): Found => { const lat = (j.o[0] + j.y[i]!) / 1e5; const lon = (j.o[1] + j.x[i]!) / 1e5; const d = kindAt(idx, j.k[i]!); return { id: idOf(name, lat, lon), name, ...seat(name, d.label, lat, lon), kind: d.kind, label: d.label, web: safeUrl(j.w[i]), tel: j.t[i], fame: d.w * 0.06 }; }); });
 /** まわりの場所(飲食店と宿を除く)。混んだ所では、読む量が増えすぎない範囲までにする */
 export async function placesNear(p: LatLon, km: number, max = 9): Promise<Found[]> { const idx = await loadFind(); return (await Promise.all(tilesNear(p, km, idx.tiles).slice(0, max).map((t) => tile(t, idx)))).flat(); }
 
 export const loadFamous = once(async () => {
   const idx = await loadFind(); const j = await json<RawFamous>('famous.json', idx.version); const kind = new Map(idx.kinds.map((_, i) => { const d = kindAt(idx, i); return [d.label, d] as const; }));
   return j.n.map((name, i): Found => { const lat = j.y[i]! / 1e5; const lon = j.x[i]! / 1e5; const label = j.kinds[j.k[i]!]!; const d = kind.get(label); const sp = j.i[i]!;
-    return { id: idOf(name, lat, lon), name, lat, lon, kind: d?.kind ?? 'etc', label, ...(d?.group ? { group: d.group } : {}), area: idx.muni[j.m[i]!] ?? '', fame: 0.15 + (j.s[i]! / 99) * 0.85, also: j.a[i], ...(j.r[i] ? { read: j.r[i] } : {}), ...(sp !== -1 ? { spot: sp } : {}) }; });
+    return { id: idOf(name, lat, lon), name, ...seat(name, label, lat, lon), kind: d?.kind ?? 'etc', label, ...(d?.group ? { group: d.group } : {}), area: idx.muni[j.m[i]!] ?? '', fame: 0.15 + (j.s[i]! / 99) * 0.85, also: j.a[i], ...(j.r[i] ? { read: j.r[i] } : {}), ...(sp !== -1 ? { spot: sp } : {}) }; });
 });
 
 /** 種類の言葉。ふだんの言い方も受ける */

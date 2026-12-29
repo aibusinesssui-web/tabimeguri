@@ -5,6 +5,7 @@ import { onRequestGet } from '../../functions/api/addr/[[path]].js';
 import { likeAddress, numberOf } from './address';
 import { buildDataset } from './data';
 import { bareWord, byName, chunksFor, findKey, loadFamous, loadFind, match, placesNear, rank, readKey, sortOf, tilesNear, type Found } from './find';
+import { distanceKm } from './geo';
 import { mergeHits, readAsk } from './search';
 import type { Station } from './types';
 
@@ -23,6 +24,11 @@ beforeAll(async () => {
 });
 
 describe('名前で探す', () => {
+  it('駅のある空港は、滑走路の真ん中でなく、旅客ターミナルの駅を指す', async () => {
+    for (const [n, st] of [['関西国際空港', '関西空港'], ['新千歳空港', '新千歳空港'], ['福岡空港', '福岡空港'], ['那覇空港', '那覇空港'], ['大阪国際空港', '大阪空港'], ['神戸空港', '神戸空港'], ['宮崎空港', '宮崎空港'], ['仙台空港', '仙台空港']] as const) {
+      const s = stations.find((x) => x.name === st)!; const h = (await look(n))[0]!; expect([n, h.name.startsWith(n), distanceKm(h, s) < 0.1]).toEqual([n, true, true]);
+    }
+  });
   it('「本願寺」で、京都の西本願寺と東本願寺が先に出る', async () => { const n = await names('本願寺', TOKYO); expect(n.slice(0, 4)).toContain('西本願寺'); expect(n.slice(0, 4)).toContain('東本願寺'); });
   it('近くに同じ名前の見どころがあれば、遠くの有名なほうより先に出す', async () => { for (const [at, max] of [[{ lat: 34.513, lon: 135.8466 }, 10], [{ lat: 35.3192, lon: 139.5467 }, 5]] as const) { const h = (await look('長谷寺', at))[0]!; expect(h.name).toContain('長谷寺'); expect(h.km!).toBeLessThan(max); } expect((await look('長谷寺', TOKYO))[0]!.name).toContain('長谷寺'); });
   it('お寺の中の建物が、お寺そのものより先に出ない', async () => { for (const [t, own] of [['東本願寺', '東本願寺'], ['西本願寺', '西本願寺'], ['知恩院', '知恩院'], ['東福寺', '東福寺']] as const) for (const at of [TOKYO, KYOTO]) expect((await look(t, at))[0]!.name, t).toBe(own); const top = (await look('本願寺', KYOTO)).filter((x) => x.main).map((x) => x.name); expect(top.filter((x) => /^東本願寺 /.test(x))).toEqual([]); });
