@@ -61,4 +61,10 @@ keep=[i for i in range(N) if i not in why]
 new={k:j for j,k in enumerate(keep)}
 for k in 'nyxgmfc': S[k]=[S[k][i] for i in keep]
 S['w']={str(new[int(i)]):u for i,u in S['w'].items() if int(i) in new}
+# 事務所などの位置に付いていたものを、乗り場へ移す。名前が同じで3km以内のものだけ
+for l in open(HERE+'/spot_places.txt',encoding='utf8'):
+    if not l.strip() or l[0]=='#': continue
+    n,la,lo,*_=l.rstrip('\n').split('|'); y,x=round(float(la)*1e5),round(float(lo)*1e5)
+    for i,m in enumerate(S['n']):
+        if m==n and abs(S['y'][i]-y)<2700 and abs(S['x'][i]-x)<3300: S['y'][i],S['x'][i]=y,x
 json.dump(S,open(F,'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))

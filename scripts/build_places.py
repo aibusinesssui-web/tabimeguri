@@ -104,8 +104,12 @@ def osm(f):
         names=[a for a in (clean(a) for a in alt.split(';')) if usable(a) and a!=n]+([yomi] if yomi and KANA.search(yomi) and len(yomi)<=40 else [])
         R.append((n,float(y),float(x),k,3,site([web]),tel(ph),';'.join(names[:4])))
     return R,why
+PLACE={}   # 位置の補正。{名称: (緯度, 経度, 別の場所を指すので外す呼び名)}
+for l in open(os.path.dirname(os.path.abspath(__file__))+'/spot_places.txt',encoding='utf8'):
+    if l.strip() and l[0]!='#': _n,_a,_b,_,_d=l.rstrip('\n').split('|'); PLACE[_n]=(float(_a),float(_b),_d.split(','))
+def moved(r): p=PLACE.get(r[0]); return (r[0],p[0],p[1],*r[3:]) if p and abs(r[1]-p[0])<.027 and abs(r[2]-p[1])<.033 else r
 def dedupe(R):   # 同じ名前で近いものをまとめる。先にあるもの(OpenStreetMap)を残し、電話とサイトだけ引き継ぐ
-    at=defaultdict(list); keep=[]
+    at=defaultdict(list); keep=[]; R[:]=[moved(r) for r in R]
     R.sort(key=lambda r:(-r[4],r[0],r[1],r[2]))
     for r in R:
         n=fold(r[0]); far=KIND[r[3]][1]>1 or r[3] in ('バス停','学校','小学校','中学校'); km=.45 if far else .15; cy,cx=int(r[1]*200),int(r[2]*160); hit=None
@@ -232,7 +236,7 @@ if __name__=='__main__':
         if NO.search(n) and c[2]>2: continue
         key=(c[2],c[3]) if c[2]!=4 else (4,n)
         if key in used: continue
-        used.add(key); nm=c[4]+'駅' if c[2]==2 else n if c[2]==4 else c[4]; extra=[a for a in dict.fromkeys([n]+al) if fold(a)!=fold(nm)][:7]
+        used.add(key); nm=c[4]+'駅' if c[2]==2 else n if c[2]==4 else c[4]; extra=[a for a in dict.fromkeys([n]+al) if fold(a)!=fold(nm) and a not in PLACE.get(nm,(0,0,()))[2]][:7]
         if c[2]==3: boost[c[3]]=(v,extra)
         k='駅' if c[2]==2 else '地名' if c[2]==4 else ROWS[c[3]][3] if c[2]==3 else ''
         if k in('会社','工場','団体','施設','建物'): v=min(45,round(v*.6))

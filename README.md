@@ -67,6 +67,7 @@ python scripts/check_data.py <前の public/data>   # 大きく崩れていな�
 
 - `scripts/curated.txt` 厳選スポット(説明、滞在時間の目安)
 - `scripts/overrides.txt` 位置の補正
+- `scripts/spot_places.txt` 厳選の一覧にない見どころの、位置の補正
 - `scripts/drop.txt` 違う場所に登録された有名な場所の一覧
 - `scripts/curated_web.txt` 公式サイト。`python scripts/check_web.py` で接続を確認できます
 
