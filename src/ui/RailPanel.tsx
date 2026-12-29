@@ -115,12 +115,12 @@ export function RailList({ state, when, trip, fares, sort, onSort, onStep, onPic
 }
 const OwnCredit = () => <p className="hint">「自分で登録」の便は、登録した時刻のとおりに出しています。年末年始やダイヤの改正では変わることがあるので、乗る前に公式の案内で確かめてください。</p>;
 /** 公式ページを見て入れた時刻表。確かめた日と、運休などの注意を書く */
-const HandCredit = ({ h }: { h: NonNullable<RailLeg['hand']> }) => <p className={h.changed ? 'notice flat' : 'hint'}>{h.changed ? `${h.name}は、公式の時刻表が変わったようです。乗る前に確かめてください。` : `${h.name}の時刻と運賃は、${h.at.replaceAll('-', '.')}に公式サイトで確かめたものです。`}{h.note || '天候や点検で運休することがあります。'}<a href={h.url} target="_blank" rel="noreferrer">公式の時刻表</a></p>;
+const HandCredit = ({ h, yen }: { h: NonNullable<RailLeg['hand']>; /** 運賃も載せてある */ yen: boolean }) => <p className={h.changed ? 'notice flat' : 'hint'}>{h.changed ? `${h.name}は、公式の時刻表が変わったようです。乗る前に確かめてください。` : `${h.name}の${yen ? '時刻と運賃' : '時刻'}は、${h.at.replaceAll('-', '.')}に公式サイトで確かめたものです。`}{h.note || '天候や点検で運休することがあります。'}<a href={h.url} target="_blank" rel="noreferrer">公式の時刻表</a></p>;
 /** 予約のいるバスの注意と、時刻表の出どころ。正しさの保証がないことも書く */
 function BusCredit({ t }: { t: RailTrip }) {
   const src = [...new Set(t.legs.flatMap((l) => (l.src && !l.hand ? [l.src] : [])))]; const hand = [...new Map(t.legs.flatMap((l) => (l.hand ? [[l.hand.name, l.hand] as const] : []))).values()]; const mine = t.legs.some((l) => l.mine); if (!src.length && !hand.length) return mine ? <OwnCredit /> : null;
   return <>{t.legs.some((l) => l.book) && <p className="notice flat">要予約の便を含みます。乗る前に、運行する会社や市町村の案内で予約の方法を確かめてください。</p>}
-    {hand.map((h) => <HandCredit key={h.name} h={h} />)}{src.length > 0 && <p className="hint">{hand.length ? 'ほかの' : ''}時刻は{src.join('、')}の公開データを加工したものです。臨時の変更などで、実際と違うことがあります。</p>}{mine && <OwnCredit />}</>;
+    {hand.map((h) => <HandCredit key={h.name} h={h} yen={t.legs.some((l) => l.hand?.name === h.name && l.yen != null)} />)}{src.length > 0 && <p className="hint">{hand.length ? 'ほかの' : ''}時刻は{src.join('、')}の公開データを加工したものです。臨時の変更などで、実際と違うことがあります。</p>}{mine && <OwnCredit />}</>;
 }
 const PlatformCredit = () => <p className="hint">番線は、ふだん使われているものです。変わることがあるので、乗る日の駅の案内で確かめてください。<a href="https://ja.wikipedia.org/" target="_blank" rel="noreferrer">ウィキペディア</a>の各駅の記事をもとにしています(<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>)。</p>;
 /** 目安の運賃と特急料金を、同じ駅と時刻で確かめられるようにする */

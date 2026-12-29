@@ -28,11 +28,26 @@ def get(url, tries=4, wait=60):
             if n == tries - 1: raise
         time.sleep(2 ** n)
 
+def mend(b):
+    """決まりから外れているために経路検索に読まれていないデータを整える。中の表が .csv になっているものと、
+    運行日の表の終わりが前の年度のままのもの(新しい年度の祝日などが書いてあり、続けて使うつもりだと分かるときだけ)"""
+    z = zipfile.ZipFile(io.BytesIO(b)); t = {re.sub(r'\.csv$', '.txt', n.split('/')[-1]): z.read(n) for n in z.namelist() if not n.endswith('/')}
+    rows = lambda n: list(csv.DictReader(io.StringIO(t[n].decode('utf-8-sig')))) if n in t else []
+    info = (rows('feed_info.txt') or [{}])[0]; a, e = info.get('feed_start_date') or '', info.get('feed_end_date') or ''; cal = rows('calendar.txt')
+    if a and e and cal and all(r['end_date'] < a for r in cal) and any(a <= r['date'] <= e for r in rows('calendar_dates.txt')):
+        for r in cal: r['end_date'] = e
+        f = io.StringIO(); w = csv.DictWriter(f, cal[0], lineterminator='\n'); w.writeheader(); w.writerows(cal); t['calendar.txt'] = f.getvalue().encode()
+    f = io.BytesIO()
+    with zipfile.ZipFile(f, 'w', zipfile.ZIP_DEFLATED) as o:
+        for n in sorted(t): o.writestr(zipfile.ZipInfo(n, (2020, 1, 1, 0, 0, 0)), t[n], zipfile.ZIP_DEFLATED)
+    return f.getvalue()
+
 def shared(work, today):
     """GTFSデータリポジトリにあって、Transitous にないもの"""
     known = {s.get('mdb-id', '') for s in json.loads(get(KNOWN))['sources']}; feeds = json.loads(get(f'{REPO}/feeds'))['body']
     if len(known) < 300 or len(feeds) < 300: raise SystemExit(f'一覧が短すぎます {len(known)} {len(feeds)}')
-    miss = [f for f in feeds if f"jbda-{f['organization_id']}-{f['feed_id']}" not in known and not f['feed_is_discontinued'] and f['feed_license'] in FREE and (f['latest_feed_end_date'] or '') >= today]
+    gaps = set(json.loads((HERE / 'transitous_gaps.json').read_text(encoding='utf-8')))  # 一覧にはあるのに、経路検索に停留所が1つも入っていないもの
+    miss = [f for f in feeds if (f"jbda-{f['organization_id']}-{f['feed_id']}" not in known or f"{f['organization_id']}~{f['feed_id']}" in gaps) and not f['feed_is_discontinued'] and f['feed_license'] in FREE and (f['latest_feed_end_date'] or '') >= today]
     def one(f):
         o, n = f['organization_id'], f['feed_id']; d = json.loads(get(f'{REPO}/organizations/{o}/feeds/{n}'))['body']
         l = sorted((x for x in d['gtfs_files'] if (x['rid'] == 'current' or x['rid'].startswith('next')) and x['to_date'] >= today), key=lambda x: (x['from_date'], x['rid'])); out = []
@@ -40,7 +55,7 @@ def shared(work, today):
             end = x['to_date']
             if i + 1 < len(l): end = min(end, (dt.date.fromisoformat(l[i + 1]['from_date']) - dt.timedelta(1)).isoformat())
             if end < max(today, x['from_date']): continue
-            name = re.sub(r'[^\w\-]', '_', f'{o}__{n}__{x["rid"]}') + '.zip'; (work / name).write_bytes(get(x['gtfs_url']))
+            name = re.sub(r'[^\w\-]', '_', f'{o}__{n}__{x["rid"]}') + '.zip'; b = get(x['gtfs_url']); (work / name).write_bytes(mend(b) if f'{o}~{n}' in gaps else b)
             out.append({'file': name, 'name': f['feed_name'], 'org': f['organization_name'], 'license': f['feed_license'], 'url': u if re.match('https?://', u := f.get('organization_web_url') or '') else 'https://gtfs-data.jp/', 'at': today, 'from': x['from_date'], 'to': end, **({'book': 1} if 'デマンド' in f['feed_name'] else {})})
         return out
     with ThreadPoolExecutor(3) as e: got = [x for l in e.map(one, miss) for x in l]

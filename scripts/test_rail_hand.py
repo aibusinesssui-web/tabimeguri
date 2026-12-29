@@ -30,4 +30,13 @@ with tempfile.TemporaryDirectory() as t:
 with tempfile.TemporaryDirectory() as t:
     p = pathlib.Path(t); l = L['oyama']; R.write(l, p / 'a.zip'); R.write(l, p / 'b.zip'); assert (p / 'a.zip').read_bytes() == (p / 'b.zip').read_bytes()
     R.write(l, p / 'c.zip', True); assert (p / 'a.zip').read_bytes() != (p / 'c.zip').read_bytes(); assert '1' in zipfile.ZipFile(p / 'a.zip').read('calendar_dates.txt').decode()
+# 決まりから外れたデータを整える。.csv は .txt に、前の年度のままの運行日は、新しい年度の日が書いてあるときだけ延ばす
+import io, fetch_bus as F
+def pack(**t):
+    b = io.BytesIO()
+    with zipfile.ZipFile(b, 'w') as z: [z.writestr(k.replace('__', '.'), v) for k, v in t.items()]
+    return {n: zipfile.ZipFile(io.BytesIO(x)).read(n).decode() for x in [F.mend(b.getvalue())] for n in zipfile.ZipFile(io.BytesIO(x)).namelist()}
+info = 'feed_start_date,feed_end_date\n20260401,20270331\n'; cal = 'service_id,start_date,end_date\na,20250401,20260331\n'; day = 'service_id,date,exception_type\na,{},2\n'
+assert pack(stops__csv='x', feed_info__txt=info).keys() == {'stops.txt', 'feed_info.txt'}
+assert '20270331' in pack(feed_info__txt=info, calendar__txt=cal, calendar_dates__txt=day.format('20260503'))['calendar.txt'] and pack(feed_info__txt=info, calendar__txt=cal, calendar_dates__txt=day.format('20250503'))['calendar.txt'] == cal
 print('問題なし')
