@@ -72,7 +72,7 @@ export function Settings({ ds, offered, onUsed, me, locating, onLocate, onOwn, o
       </section>
       <section className="card-box">
       <h3>バックアップ</h3>
-      <p className="hint">保存した{marks.toLocaleString('ja-JP')}か所の記録と{st.trips.length}件の旅程、自宅やピン、号車のメモは、{syncing ? 'つないだ端末のそれぞれにあります。念のための控えとして書き出せます。' : 'この端末のブラウザの中にあります。機種変更や、ブラウザのデータ削除に備えてときどき書き出してください。'}{!!st.own?.length && 'ファイルには自宅などの位置も入るので、人には渡さないでください。'}</p>
+      <p className="hint">保存した{marks.toLocaleString('ja-JP')}か所の記録と{st.trips.length}件の旅程、自宅やピン、号車のメモ、登録した路線は、{syncing ? 'つないだ端末のそれぞれにあります。念のための控えとして書き出せます。' : 'この端末のブラウザの中にあります。機種変更や、ブラウザのデータ削除に備えてときどき書き出してください。'}{!!(st.own?.length || st.lines?.length) && 'ファイルには自宅などの位置や、よく使う路線も入るので、人には渡さないでください。'}</p>
       <div className="btns"><button className="solid" onClick={() => void exportFile(JSON.stringify(st))}>書き出す</button><button className="ghost" onClick={() => input.current?.click()}>読み込む</button></div>
       <input ref={input} id="restore" type="file" accept="application/json,.json" hidden onChange={(e) => { void pick(e.target.files?.[0]); e.target.value = ''; }} />
       {pending && <div className="confirm" role="alert"><p>いまの記録{marks}か所と旅程{st.trips.length}件を、ファイルの記録{Object.keys(pending.marks).length}か所と旅程{pending.trips.length}件に置き換えます。{pending.own && `自宅やピンも、ファイルの${pending.own.length}件に置き換わります。`}{syncing && '同期している端末の記録も、同じ内容に置き換わります。この端末だけに読み込むときは、先に同期をやめてください。'}</p><div className="btns"><button className="solid" onClick={() => { const ok = actions.restore(pending); setPending(null); setMsg(ok ? '読み込みました。' : ''); }}>置き換える</button><button className="ghost" onClick={() => setPending(null)}>やめる</button></div></div>}

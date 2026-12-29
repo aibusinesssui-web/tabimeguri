@@ -9,6 +9,7 @@ import { placedAt, type Level } from '../lib/address';
 import { INN_GROUPS, loadIndex, plainName, useAddress, useLoad, type What } from '../lib/places';
 import type { Hit } from '../lib/search';
 import { isShopKind, type Shop } from '../lib/shops';
+import { useLineForm } from '../lib/lines';
 import { minutesOf, showNav, useNavView, useRoads, type Want } from '../lib/nav';
 import type { Move } from '../lib/road';
 import { localFirst, minutes, unpack, useFares, useRailSorted, type RailAsk } from '../lib/rail';
@@ -29,6 +30,7 @@ import { GroupIcon, IconBack, IconClose, IconFilter, IconFlag, IconFold, IconGea
 import { MapView, START, type Chosen, type Fly, type Me, type RoutePart, type RouteStop, type Via, type View } from './MapView';
 import { pickTrip as pickRail, RailHead, useStep } from './RailPanel';
 import { located, NavPanel, RailNav, RouteBar, RouteHead, RoutePicker, startNav, type NavState } from './NavPanel';
+import { LineForm } from './LineForm';
 import { MyList, type ListTab } from './MyList';
 import { Settings } from './Settings';
 import { PEEK, PEEK_MAP, Sheet, snapHeight, type Snap } from './Sheet';
@@ -213,7 +215,8 @@ export function App() {
   const [askAt, setAskAt] = useState<View | null>(null); useEffect(() => { if (!word) setAskAt(null); else if (!askAt) setAskAt(view); }, [word, view, askAt]);
   const navView = navOpen;
   const [stations, setStations] = useState<Station[]>([]);
-  useEffect(() => { if ((f.text || chipsOpen || tab === 'trip' || navView) && !stations.length) loadStations().then(setStations).catch(() => undefined); }, [f.text, tab, navView, stations.length]);
+  const lining = !!useLineForm();
+  useEffect(() => { if ((f.text || chipsOpen || tab === 'trip' || navView || lining) && !stations.length) loadStations().then(setStations).catch(() => undefined); }, [f.text, tab, navView, lining, stations.length]);
   const found3 = useFound(lone ? word : '', askAt?.center ?? null, ds, stations); const hits = found3.hits; const searching = !!word && lone;
 
   const homes = useAddress(eat ? '' : q.text);
@@ -511,6 +514,7 @@ export function App() {
       {wide ? <aside className="side"><div className="side-top">{routeBar ?? <>{search}{tab === 'map' && chips}</>}</div><Sheet snap="full" onSnap={setSnap} wide vh={vh} peek={PEEK} label={label} page={page} header={header}>{body}</Sheet></aside>
         : <Sheet snap={full ? 'full' : snap} onSnap={(s) => { if (full) (document.activeElement as HTMLElement | null)?.blur(); setSnap(s); }} wide={false} vh={sheetVh} peek={peek} label={label} page={page} header={header}>{body}</Sheet>}
       <GooglePanel photo={st.settings.base === 'photo'} me={me} locating={locating} onLocate={() => locate()} />
+      {ds && <LineForm ds={ds} stations={stations} me={me} />}
       <StampMoment onBook={() => { setListTab('been'); go('list'); }} />
       <nav className="tabs" aria-label="メニュー">
         <button aria-current={tab === 'map' ? 'page' : undefined} onClick={() => go('map')}><IconMap />地図</button>

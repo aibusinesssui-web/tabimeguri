@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useState, useSyncExternalStore } from 
 import { distanceKm } from './geo';
 import { busJoined, busOnly, merged, span } from './bus';
 import { loadFares, type Fare, type FareRide } from './fare';
+import { getState, useStore } from './store';
 import { addDays, type Leg } from './trip';
 import type { LatLon } from './types';
 
@@ -10,7 +11,7 @@ export interface RailStop extends LatLon { name: string; t: number }
 export interface RailLeg {
   walk: boolean; from: RailStop; to: RailStop; line: string; /** 種別や列車名 */ sub: string; head: string; color: string; icon: 'train' | 'bus' | 'ferry' | 'walk';
   /** 特急料金など、乗車券のほかにお金がかかる */ paid: boolean; agency: string; /** 新幹線 */ fast: boolean; mid: RailStop[]; path: [number, number][]; metres: number;
-  /** 時刻表に書かれた運賃。分からなければ null */ yen?: number | null; /** 時刻表の出どころ */ src?: string; /** 前もって予約がいる */ book?: boolean; /** 歩く道を調べていない。両端を結んだだけの線 */ rough?: boolean;
+  /** 時刻表に書かれた運賃。分からなければ null */ yen?: number | null; /** 時刻表の出どころ */ src?: string; /** 自分で登録した路線の番号 */ mine?: string; /** 前もって予約がいる */ book?: boolean; /** 歩く道を調べていない。両端を結んだだけの線 */ rough?: boolean;
 }
 export interface RailTrip { id: string; dep: number; arr: number; changes: number; walk: number; paid: boolean; legs: RailLeg[] }
 export interface RailAsk { from: LatLon; to: LatLon; at: number; by: 'dep' | 'arr'; /** 新幹線・特急を使わない */ local: boolean; kmh: number; /** 自宅などの場所は、番地までは送らない */ blur?: { from?: boolean; to?: boolean } }
@@ -189,7 +190,8 @@ export function railUrl(a: RailAsk, page?: string, reach = REACH[0]!): string {
 
 // ───────── 取ってきて、覚えておく
 const KEY = 'tabimeguri:rail'; const ROOM = 350_000; const place = (a: RailAsk) => `${spot(a.from)}|${spot(a.to)}`;
-const keyOf = (a: RailAsk) => `${place(a)}|${Math.floor(a.at / MIN)}|${a.by}|${a.local ? 1 : 0}|${a.kmh}`;
+/** 登録した路線を直したら、調べ直す */ const mark = () => (getState().lines ?? []).map((l) => `|${l.id}${l.t}`).join('');
+const keyOf = (a: RailAsk) => `${place(a)}|${Math.floor(a.at / MIN)}|${a.by}|${a.local ? 1 : 0}|${a.kmh}${mark()}`;
 type Known = RailAnswer | RailFail; const known = new Map<string, Known>(); const busy = new Set<string>();
 let version = 0; const subs = new Set<() => void>(); const emit = () => { version++; subs.forEach((f) => f()); }; const subscribe = (f: () => void) => { subs.add(f); return () => { subs.delete(f); }; };
 type Saved = [string, RailTrip[]]; const good = (t: RailTrip) => Array.isArray(t?.legs) && t.legs.every((l) => Array.isArray(l.path) && Array.isArray(l.mid) && l.mid.every((m) => Number.isFinite(m?.lat)) && typeof l.agency === 'string' && Number.isFinite(l.from?.t)) && Number.isFinite(t.dep + t.arr);
@@ -232,7 +234,7 @@ async function addBus(a: RailAsk, got: Got, own: RailTrip[], page: boolean): Pro
 export interface RailState { answer: RailAnswer | RailFail | undefined; busy: boolean; more: (dir: 'prev' | 'next') => void; again: () => void }
 /** 同じ区間を少しあとの時刻で開き直したときは、もう調べてある便で足りれば、それを使う */
 function reuse(a: RailAsk): boolean {
-  if (a.by !== 'dep') return false; const head = `${place(a)}|`; const tail = `|dep|${a.local ? 1 : 0}|${a.kmh}`;
+  if (a.by !== 'dep') return false; const head = `${place(a)}|`; const tail = `|dep|${a.local ? 1 : 0}|${a.kmh}${mark()}`;
   for (const [k, v] of known) {
     if (typeof v !== 'object' || v.old || !k.startsWith(head) || !k.endsWith(tail)) continue; const from = Number(k.slice(head.length, -tail.length)) * MIN; if (!(from <= a.at && a.at - from < 3 * 3_600_000)) continue;
     if (v.trips.filter((t) => t.dep >= a.at).length >= 4) { known.set(keyOf(a), v); return true; }
@@ -240,7 +242,7 @@ function reuse(a: RailAsk): boolean {
   return false;
 }
 export function useRail(ask: RailAsk | null): RailState {
-  useSyncExternalStore(subscribe, () => version); const k = ask ? keyOf(ask) : '';
+  useSyncExternalStore(subscribe, () => version); useStore(); const k = ask ? keyOf(ask) : '';
   useEffect(() => { if (ask && !known.has(k)) { if (reuse(ask)) emit(); else void look(ask); } }, [k]);
   const more = useCallback((dir: 'prev' | 'next') => { if (ask) void look(ask, dir); }, [k]); const again = useCallback(() => { if (ask) { known.delete(k); void look(ask); } }, [k]);
   return { answer: k ? known.get(k) : undefined, busy: busy.has(k), more, again };

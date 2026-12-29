@@ -17,15 +17,17 @@ export interface Show { id: string; spot: SpotCopy; title: string; from: string;
 export interface Own { id: string; kind: OwnKind; name: string; lat: number; lon: number; addr?: string; note?: string; t: number }
 /** 乗り換えに楽だった号車の覚え書き。via は、降りる駅までに通った駅(近いものが後ろ)、dir は1つ前の駅からの方角(度)、next は次に乗る路線(駅を出るときは空) */
 export interface Car { id: string; line: string; at: string; lat: number; lon: number; dir: number; via: string[]; next: string; text: string; t: number }
+/** 自分で時刻を登録した路線。min は、はじめの停留所からの分。days は走る日(1=日曜…64=土曜、128=祝日)、deps ははじめの停留所を出る時刻(0時からの分) */
+export interface OwnLine { id: string; name: string; op?: string; kind: 'bus' | 'train' | 'ferry'; stops: { name: string; lat: number; lon: number; min: number }[]; runs: { days: number; deps: number[] }[]; /** 終点までの運賃 */ yen?: number; /** どこまで乗っても同じ額 */ flat?: boolean; /** 走る期間 */ from?: string; to?: string; note?: string; t: number }
 /** 好みの学習に使う行動の記録。端末の中だけに保存する */
 export type SignalKind = 'view' | 'want' | 'unwant' | 'been' | 'hide' | 'site';
 export interface Signal { t: number; k: SignalKind; id: string; g: string }
 export interface Settings { base: 'map' | 'photo'; theme: 'auto' | 'light' | 'dark'; learn: boolean; pace: Pace }
-export interface State { v: 1; marks: Record<string, Mark>; signals: Signal[]; trips: Trip[]; shows: Show[]; settings: Settings; /** 前の版の端末から届いた記録には無い。無いことと、全部消したことを区別する */ own?: Own[]; /** own と同じく、前の版の記録には無い */ cars?: Car[] }
+export interface State { v: 1; marks: Record<string, Mark>; signals: Signal[]; trips: Trip[]; shows: Show[]; settings: Settings; /** 前の版の端末から届いた記録には無い。無いことと、全部消したことを区別する */ own?: Own[]; /** own と同じく、前の版の記録には無い */ cars?: Car[]; /** これも同じ */ lines?: OwnLine[] }
 
 const KEY = 'tabimeguri:v1';
 const MAX_SIGNALS = 3000;
-export const initialState = (): State => ({ v: 1, marks: {}, signals: [], trips: [], shows: [], own: [], cars: [], settings: { base: 'map', theme: 'auto', learn: true, pace: 'normal' } });
+export const initialState = (): State => ({ v: 1, marks: {}, signals: [], trips: [], shows: [], own: [], cars: [], lines: [], settings: { base: 'map', theme: 'auto', learn: true, pace: 'normal' } });
 
 const isObj = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x);
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
@@ -65,6 +67,13 @@ export function parseState(input: unknown): State | null {
   out.cars = Array.isArray(input.cars) ? (input.cars as unknown[]).flatMap((x): Car[] => {
     if (!isObj(x) || typeof x.id !== 'string' || typeof x.line !== 'string' || typeof x.at !== 'string' || typeof x.next !== 'string' || typeof x.text !== 'string' || !x.text || !Number.isFinite(x.lat) || !Number.isFinite(x.lon) || !Number.isFinite(x.dir) || !Array.isArray(x.via)) return [];
     return [{ id: x.id, line: x.line.slice(0, 60), at: x.at.slice(0, 60), lat: x.lat as number, lon: x.lon as number, dir: x.dir as number, via: (x.via as unknown[]).filter((v): v is string => typeof v === 'string').slice(-8), next: x.next.slice(0, 60), text: x.text.slice(0, 60), t: typeof x.t === 'number' ? x.t : 0 }];
+  }) : undefined;
+  out.lines = Array.isArray(input.lines) ? (input.lines as unknown[]).flatMap((x): OwnLine[] => {
+    if (!isObj(x) || typeof x.id !== 'string' || typeof x.name !== 'string' || !x.name || !Array.isArray(x.stops) || !Array.isArray(x.runs)) return []; const int = (n: unknown, max: number): n is number => Number.isInteger(n) && (n as number) >= 0 && (n as number) <= max;
+    const stops = (x.stops as unknown[]).flatMap((s) => (isObj(s) && typeof s.name === 'string' && Number.isFinite(s.lat) && Number.isFinite(s.lon) && Math.abs(s.lat as number) <= 90 && Math.abs(s.lon as number) <= 180 && int(s.min, 2880) ? [{ name: s.name.slice(0, 60), lat: s.lat as number, lon: s.lon as number, min: s.min }] : [])).slice(0, 80);
+    const runs = (x.runs as unknown[]).flatMap((r) => (isObj(r) && int(r.days, 255) && Array.isArray(r.deps) ? [{ days: r.days, deps: (r.deps as unknown[]).filter((d): d is number => int(d, 1679)).slice(0, 400) }] : [])).filter((r) => r.days && r.deps.length).slice(0, 12);
+    if (stops.length < 2 || !runs.length || stops[0]!.min !== 0 || stops.some((s, i) => i > 0 && s.min <= stops[i - 1]!.min)) return []; const day = (k: 'from' | 'to') => (typeof x[k] === 'string' && DATE.test(x[k]) ? { [k]: x[k] } : {});
+    return [{ id: x.id, name: x.name.slice(0, 60), kind: x.kind === 'train' || x.kind === 'ferry' ? x.kind : 'bus', stops, runs, t: typeof x.t === 'number' ? x.t : 0, ...(typeof x.op === 'string' && x.op ? { op: x.op.slice(0, 60) } : {}), ...(int(x.yen, 999_999) ? { yen: x.yen } : {}), ...(x.flat === true ? { flat: true } : {}), ...day('from'), ...day('to'), ...(typeof x.note === 'string' && x.note ? { note: x.note.slice(0, 500) } : {}) }];
   }) : undefined;
   if (isObj(input.settings)) {
     const s = input.settings;
@@ -172,6 +181,8 @@ export const actions = {
   /** 自宅などの住所やピンを残す。同じものがあれば置き換える */
   putOwn(o: Own) { const l = state.own ?? []; set({ ...state, own: l.some((x) => x.id === o.id) ? l.map((x) => (x.id === o.id ? o : x)) : [...l, o] }); },
   removeOwn: (id: string) => set({ ...state, own: (state.own ?? []).filter((x) => x.id !== id) }),
+  putLine(o: OwnLine) { const l = state.lines ?? []; set({ ...state, lines: l.some((x) => x.id === o.id) ? l.map((x) => (x.id === o.id ? o : x)) : [...l, o] }); },
+  removeLine: (id: string) => set({ ...state, lines: (state.lines ?? []).filter((x) => x.id !== id) }),
   setCars: (cars: Car[]) => set({ ...state, cars }),
   toggleHide(spot: SpotCopy) {
     const on = !state.marks[spot.id]?.hide;
@@ -195,7 +206,7 @@ export const actions = {
   },
   clearLearning: () => set({ ...state, signals: [] }),
   /** 端末に保存できたかどうかを返す */
-  restore: (s: State): boolean => { set({ ...s, own: s.own ?? state.own, cars: s.cars ?? state.cars }); return !saveFailed; },
+  restore: (s: State): boolean => { set({ ...s, own: s.own ?? state.own, cars: s.cars ?? state.cars, lines: s.lines ?? state.lines }); return !saveFailed; },
 };
 
 export const spotStop = (s: SpotCopy): Stop => ({ id: uid(), name: s.name, lat: s.lat, lon: s.lon, spot: copy(s), stay: s.stay, leg: { mode: 'auto' } });

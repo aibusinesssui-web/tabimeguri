@@ -1,4 +1,6 @@
 import { distanceKm } from './geo';
+import { ownHubs, ownRuns } from './lines';
+import { getState } from './store';
 import { minutes, unpack, type RailAsk, type RailLeg, type RailStop, type RailTrip } from './rail';
 import type { LatLon } from './types';
 
@@ -31,7 +33,7 @@ export function runsOf(d: BusAnswer, from: RailStop | (LatLon & { name: string }
 }
 /** 途中の長さのない歩きを除き、乗り換え回数などを数え直す */
 export function tripOf(legs: RailLeg[]): RailTrip {
-  const r = legs.filter((l) => !l.walk); return { id: r.map((l) => `${l.from.t}${l.from.name}${l.to.name}`).join('|'), dep: legs[0]!.from.t, arr: legs.at(-1)!.to.t, changes: r.length - 1, walk: legs.reduce((n, l) => n + (l.walk ? minutes(l.from.t, l.to.t) : 0), 0), paid: r.some((l) => l.paid), legs };
+  const r = legs.filter((l) => !l.walk); return { id: r.map((l) => `${l.from.t}${l.from.name}${l.to.name}${l.mine ? `=${l.yen ?? ''}` : ''}`).join('|'), dep: legs[0]!.from.t, arr: legs.at(-1)!.to.t, changes: r.length - 1, walk: legs.reduce((n, l) => n + (l.walk ? minutes(l.from.t, l.to.t) : 0), 0), paid: r.some((l) => l.paid), legs };
 }
 const firstRide = (t: RailTrip) => t.legs.findIndex((l) => !l.walk); const lastRide = (t: RailTrip) => t.legs.findLastIndex((l) => !l.walk);
 /** 最後に長く歩く便の、駅から先をバスに替える */
@@ -52,7 +54,7 @@ function groups(trips: RailTrip[], end: 'from' | 'to'): { s: RailStop; l: RailTr
 }
 const START = { name: 'START' }; const END = { name: 'END' };
 async function between(a: RailAsk, from: LatLon & { name: string }, to: LatLon & { name: string }, t0: number, t1: number, by: 'dep' | 'arr', blur: { from?: boolean; to?: boolean } = {}, far = true, via = true): Promise<BusRun[]> {
-  const d = await ask<BusAnswer>({ from: spot(from, blur.from), to: spot(to, blur.to), t0, t1, by, kmh: a.kmh, ...(far ? { far: 1 } : {}), ...(via ? { via: 1 } : {}) }); return d ? runsOf(d, from, to) : [];
+  const d = await ask<BusAnswer>({ from: spot(from, blur.from), to: spot(to, blur.to), t0, t1, by, kmh: a.kmh, ...(far ? { far: 1 } : {}), ...(via ? { via: 1 } : {}) }); return [...(d ? runsOf(d, from, to) : []), ...ownRuns(getState().lines ?? [], from, to, t0, t1, by, a.kmh)];
 }
 async function join(a: RailAsk, trips: RailTrip[], end: 'from' | 'to'): Promise<RailTrip[]> {
   const out = await Promise.all(groups(trips, end).map(async ({ s, l }) => {
@@ -69,9 +71,9 @@ export function sameBus(a: RailLeg, b: RailLeg): boolean {
 }
 /** 両方の時刻表にある便は1つにする。もとの便を残し、路線名と運賃を足りないぶんだけ補う */
 export function merged(trips: RailTrip[], own: RailTrip[]): RailTrip[] {
-  const mine = own.flatMap((t) => t.legs.filter((l) => l.src)); const twin = new Set<RailLeg>();
-  const out = trips.map((t) => { let hit = false; const legs = t.legs.map((l) => { const m = l.src ? undefined : mine.find((x) => sameBus(x, l)); if (!m) return l; hit = true; for (const x of mine) if (sameBus(x, l)) twin.add(x); const whole = m.from.name === l.from.name && m.to.name === l.to.name; return { ...l, line: m.line, head: l.head || m.head, color: m.color, src: m.src, ...(m.book ? { book: true } : {}), ...(whole && typeof m.yen === 'number' ? { yen: m.yen } : {}) }; }); return hit ? { ...t, legs } : t; });
-  return [...out, ...own.filter((t) => !t.legs.every((l) => !l.src || twin.has(l)))];
+  const mine = own.flatMap((t) => t.legs.filter((l) => l.src || l.mine)); const twin = new Set<RailLeg>();
+  const out = trips.map((t) => { let hit = false; const legs = t.legs.map((l) => { const m = l.src ? undefined : mine.find((x) => sameBus(x, l)); if (!m) return l; hit = true; for (const x of mine) if (sameBus(x, l)) twin.add(x); const whole = m.from.name === l.from.name && m.to.name === l.to.name; return { ...l, line: m.line, head: l.head || m.head, color: m.color, ...(m.src ? { src: m.src } : {}), ...(m.book ? { book: true } : {}), ...(whole && typeof m.yen === 'number' ? { yen: m.yen } : {}) }; }); return hit ? { ...t, legs } : t; });
+  return [...out, ...own.filter((t) => !t.legs.every((l) => !(l.src || l.mine) || twin.has(l)))];
 }
 /** バスだけで行ける便。2本の乗り継ぎまで */
 export const busOnly = (a: RailAsk, t0: number, t1: number) => between(a, { ...a.from, ...START }, { ...a.to, ...END }, t0, t1, a.by, a.blur, false).then((l) => l.map((r) => tripOf(r.legs)));
@@ -83,7 +85,7 @@ export async function busJoined(a: RailAsk, trips: RailTrip[], plan: ((x: RailAs
   const long = (end: 'from' | 'to') => !trips.length || trips.every((t) => { const w = end === 'to' ? t.legs.at(-1)! : t.legs[0]!; return w.walk && minutes(w.from.t, w.to.t) >= LONG; });
   for (const side of ['to', 'from'] as const) {
     if (!long(side)) continue; const here = side === 'to' ? a.to : a.from; const there = side === 'to' ? a.from : a.to; const [t0, t1] = span(a); const d = await ask<{ hubs: Hub[] }>({ at: spot(here, a.blur?.[side]), side, t0, t1, kmh: a.kmh, far: 1 });
-    const used = trips.map((t) => (side === 'to' ? t.legs[lastRide(t)]!.to : t.legs[firstRide(t)]!.from)); const h = d?.hubs.find((x) => distanceKm(x, there) > 1.2 && distanceKm(x, there) < distanceKm(here, there) * 1.6 + 5 && !used.some((s) => distanceKm(s, x) < 0.8)); if (!h) continue;
+    const used = trips.map((t) => (side === 'to' ? t.legs[lastRide(t)]!.to : t.legs[firstRide(t)]!.from)); const h = [...ownHubs(getState().lines ?? [], here, side, t0, t1, a.kmh), ...(d?.hubs ?? [])].find((x) => distanceKm(x, there) > 1.2 && distanceKm(x, there) < distanceKm(here, there) * 1.6 + 5 && !used.some((s) => distanceKm(s, x) < 0.8)); if (!h) continue;
     // 駅からのバスに間に合うよう、乗っている時間のぶんだけ基準の時刻をずらす
     const shift = (h.ride + h.walk + 8) * MIN; const at = side === 'to' ? (a.by === 'arr' ? a.at - shift : a.at) : a.by === 'dep' ? a.at + shift : a.at; const l = (await plan({ ...a, at, [side]: { lat: h.lat, lon: h.lon }, blur: { ...a.blur, [side]: false } })).filter((t) => distanceKm(side === 'to' ? t.legs[lastRide(t)]!.to : t.legs[firstRide(t)]!.from, h) < 1); if (!l.length) continue;
     const s: LatLon & { name: string } = side === 'to' ? l[0]!.legs[lastRide(l[0]!)]!.to : l[0]!.legs[firstRide(l[0]!)]!.from; const ts = l.map((t) => (side === 'to' ? t.legs[lastRide(t)]!.to.t : t.legs[firstRide(t)]!.from.t));

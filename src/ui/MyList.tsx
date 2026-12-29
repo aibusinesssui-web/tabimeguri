@@ -10,12 +10,13 @@ import { today, useStore, type Mark, type Own, type Show } from '../lib/store';
 import { dateLabel } from '../lib/trip';
 import type { LatLon, Spot } from '../lib/types';
 import { ShowList, watchable, type Placed } from './Shows';
+import { LineList } from './LineForm';
 import { OwnPlaces } from './Own';
 import { SpotRow } from './SpotRow';
 import { Japan, Stamp } from './Stamp';
 
 export type ListTab = 'want' | 'been' | 'own' | 'show' | 'hide';
-const TABS: [ListTab, string][] = [['want', '行きたい'], ['been', '行った'], ['own', 'ピン'], ['show', '催し'], ['hide', '興味なし']];
+const TABS: [ListTab, string][] = [['want', '行きたい'], ['been', '行った'], ['own', '登録'], ['show', '催し'], ['hide', '興味なし']];
 const EMPTY: Record<ListTab, string> = {
   want: '地図で気になる場所を開き、「行きたい」を押すとここに並びます。',
   been: '訪れた場所で「行った」を押すと、日付とひとことが残ります。旅程からは、1日分をまとめて記録できます。',
@@ -65,12 +66,12 @@ function Showing({ marks, shows, byId, spots, onOpen }: { marks: Record<string, 
 }
 
 export function MyList({ marks, shows, ds, byId, me, tab, setTab, news, onOpen, ...o }: { locating: boolean; onLocate: (then: (p: LatLon) => void) => void; onOwn: (o: Own, check?: boolean | Level) => void; onMap: (k: OwnKind) => void; marks: Record<string, Mark>; shows: Show[]; ds: Dataset; byId: ReadonlyMap<string, Spot>; me: LatLon | null; tab: ListTab; setTab: (t: ListTab) => void; news: boolean; onOpen: (id: string) => void }) {
-  const { own = [] } = useStore(); const [near, setNear] = useState(false); const all = Object.values(marks); const n = (t: ListTab) => (t === 'show' ? 0 : t === 'own' ? own.length : all.filter((m) => m[t]).length); const genre = (m: Mark) => ds.genreOf.get(m.spot.genre)?.label ?? m.spot.genre;
+  const { own = [], lines = [] } = useStore(); const [near, setNear] = useState(false); const all = Object.values(marks); const n = (t: ListTab) => (t === 'show' ? 0 : t === 'own' ? own.length + lines.length : all.filter((m) => m[t]).length); const genre = (m: Mark) => ds.genreOf.get(m.spot.genre)?.label ?? m.spot.genre;
   const list = useMemo(() => (tab === 'show' || tab === 'own' ? [] : Object.values(marks).filter((m) => m[tab]).sort((a, b) => (near && me ? distanceKm(me, a.spot) - distanceKm(me, b.spot) : tab === 'been' ? 0 : (b[tab] as number) - (a[tab] as number)))), [marks, tab, near, me]);
   return (
     <div className="mylist">
       <div className="seg wrap" role="group" aria-label="リストの種類">{TABS.map(([k, l]) => <button key={k} aria-pressed={tab === k} onClick={() => setTab(k)}>{l}{k === 'show' ? news && <i className="dot" aria-label="新しい催しがあります" /> : n(k) > 0 && <small>{n(k)}</small>}</button>)}</div>
-      {tab === 'show' ? <Showing marks={marks} shows={shows} byId={byId} spots={ds.spots} onOpen={onOpen} /> : tab === 'own' ? <OwnPlaces me={me} locating={o.locating} onLocate={o.onLocate} onOpen={o.onOwn} onMap={o.onMap} /> : list.length === 0 ? <p className="empty">{EMPTY[tab]}</p> : <>
+      {tab === 'show' ? <Showing marks={marks} shows={shows} byId={byId} spots={ds.spots} onOpen={onOpen} /> : tab === 'own' ? <><OwnPlaces me={me} locating={o.locating} onLocate={o.onLocate} onOpen={o.onOwn} onMap={o.onMap} /><LineList me={me} /></> : list.length === 0 ? <p className="empty">{EMPTY[tab]}</p> : <>
         {me && tab !== 'been' && <label className="switch small"><input id="sort-near" type="checkbox" checked={near} onChange={(e) => setNear(e.target.checked)} /><span>近い順に並べる</span></label>}
         {tab === 'been' ? <Been marks={marks} shows={shows} genre={genre} onOpen={onOpen} /> : <ul className="rows">{list.map((m) => <SpotRow key={m.spot.id} spot={m.spot} genre={genre(m)} from={me} onOpen={onOpen}
           extra={m.note || undefined} />)}</ul>}
