@@ -14,7 +14,7 @@ export interface RailLeg {
   /** 時刻表に書かれた運賃。分からなければ null */ yen?: number | null; /** 時刻表の出どころ */ src?: string; /** 公式ページを見て手で入れた時刻表 */ hand?: { name: string; at: string; url: string; note: string; /** 公式ページの内容が変わったらしい */ changed?: boolean }; /** 自分で登録した路線の番号 */ mine?: string; /** 前もって予約がいる */ book?: boolean; /** 歩く道を調べていない。両端を結んだだけの線 */ rough?: boolean;
 }
 export interface RailTrip { id: string; dep: number; arr: number; changes: number; walk: number; paid: boolean; legs: RailLeg[] }
-export interface RailAsk { from: LatLon; to: LatLon; at: number; by: 'dep' | 'arr'; /** 新幹線・特急を使わない */ local: boolean; kmh: number; /** 自宅などの場所は、番地までは送らない */ blur?: { from?: boolean; to?: boolean } }
+export interface RailAsk { from: LatLon; to: LatLon; at: number; by: 'dep' | 'arr'; /** 新幹線・特急を使わない */ local: boolean; kmh: number; /** 自宅などの場所は、番地までは送らない */ blur?: { from?: boolean; to?: boolean }; /** ケーブルカーなどの乗り場へつなぐ側。長く歩く案に押されて、すぐ近くまで行く便が隠れないよう、まず15分までで探す */ near?: 'from' | 'to' }
 export type RailFail = 'net' | 'none' | 'out' | /** 問い合わせが多すぎて断られた */ 'busy';
 export interface RailAnswer { trips: RailTrip[]; prev?: string; next?: string; /** つながらず、前に調べた結果を出している */ old?: boolean; /** 特急を使わない便がなかった */ onlyPaid?: boolean; /** 近くに駅がなく、歩く範囲を何段階広げて探したか */ wide?: number }
 
@@ -182,9 +182,9 @@ export const localFirst = (a: LatLon, b: LatLon) => distanceKm(a, b) < 50;
 const GROUND = 'TRAM,SUBWAY,FERRY,BUS,COACH,REGIONAL_RAIL,REGIONAL_FAST_RAIL,SUBURBAN,LONG_DISTANCE,FUNICULAR,AERIAL_LIFT,OTHER';
 const spot = (p: LatLon, blur?: boolean) => `${p.lat.toFixed(blur ? 3 : 4)},${p.lon.toFixed(blur ? 3 : 4)}`;
 /** 駅やバス停まで歩く上限(秒)。広げるほど、乗り換えを減らす代わりに長く歩く案が前に出るので、まず25分までで探し、なければ広げる */
-const REACH = [1500, 2700];
+const REACH = [1500, 2700]; const NEAR = 900;
 export function railUrl(a: RailAsk, page?: string, reach = REACH[0]!): string {
-  const q = new URLSearchParams({ fromPlace: spot(a.from, a.blur?.from), toPlace: spot(a.to, a.blur?.to), time: new Date(a.at).toISOString().slice(0, 19) + 'Z', numItineraries: '8', language: 'ja', pedestrianSpeed: (a.kmh / 3.6).toFixed(2), maxPreTransitTime: String(reach), maxPostTransitTime: String(reach) });
+  const q = new URLSearchParams({ fromPlace: spot(a.from, a.blur?.from), toPlace: spot(a.to, a.blur?.to), time: new Date(a.at).toISOString().slice(0, 19) + 'Z', numItineraries: '8', language: 'ja', pedestrianSpeed: (a.kmh / 3.6).toFixed(2), maxPreTransitTime: String(a.near === 'from' && reach === REACH[0] ? NEAR : reach), maxPostTransitTime: String(a.near === 'to' && reach === REACH[0] ? NEAR : reach) });
   if (a.by === 'arr') q.set('arriveBy', 'true'); if (a.local) q.set('transitModes', GROUND); if (page) q.set('pageCursor', page); return `${API}?${q}`;
 }
 

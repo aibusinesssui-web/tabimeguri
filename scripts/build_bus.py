@@ -186,7 +186,8 @@ def build(work, out):
     for (y, x), l in tiles.items(): (out / f't/{y}_{x}.json').write_text(json.dumps([[n, a, b, v] for (n, a, b), v in sorted(l.items())], ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     # ケーブルカーなどの、ほかの交通で来る駅。少し遠くても歩いて使えるよう、バス停の区画とは別に書いておく
     hill = [[k * 1000 + i, *q] for k, b in enumerate(books) for i, o in enumerate(b) if o.get('w') in ('cable', 'rope') and 'h' in feeds[o['i']] for q in ([x[0], x[2], x[3]] for x in o.get('q', []))]
-    (out / 'feeds.json').write_text(json.dumps({'at': meta['date'], 'd': base.isoformat(), 'hill': hill, 'days': [[min(x.find('1') for x in v), max(x.rfind('1') for x in v)] for v in ([x for o in b for x in o['s'] if '1' in x] for b in books)], 'cells': sorted(f'{y}_{x}' for y, x in tiles), 'feeds': feeds}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    rise = [k * 1000 + i for k, b in enumerate(books) for i, o in enumerate(b) if o.get('w') in ('cable', 'rope')]; hills(out, places, feeds)
+    (out / 'feeds.json').write_text(json.dumps({'at': meta['date'], 'd': base.isoformat(), 'hill': hill, 'rise': rise, 'days': [[min(x.find('1') for x in v), max(x.rfind('1') for x in v)] for v in ([x for o in b for x in o['s'] if '1' in x] for b in books)], 'cells': sorted(f'{y}_{x}' for y, x in tiles), 'feeds': feeds}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     n = sum(f.stat().st_size for f in out.rglob('*.json')); print(f'バスを1回乗り継いで駅と行き来できるまとまり {far}'); print(f'会社や路線網 {len(feeds)} 便 {total[0]} まとまり {total[1]} バス停 {sum(map(len, tiles.values()))} 区画 {len(tiles)} 便のファイル {files} 合計 {n // 1024}KB 最大の区画 {max(f.stat().st_size for f in (out / "t").iterdir()) // 1024}KB')
 
 def link(places):
@@ -207,9 +208,9 @@ def link(places):
             if b[k] != '2' and any(h < k and b[h] != '1' for h in hs): near.add((0, p, o['n'][k]))
             if b[k] != '1' and any(h > k and b[h] != '2' for h in hs): near.add((1, p, o['n'][k]))
     for o, pos in places:
-        b = flags(o); sv = tuple(o['s']); last = len(pos) - 1
+        b = flags(o); sv = tuple(o['s']); last = len(pos) - 1; hill = o.get('w') in ('cable', 'rope')  # ケーブルカーなどは、ふもとの駅へ歩いて行けるときも、バスで行く方法を書いておく。バス停からは300mまで歩く(bus.js の RISE と同じ)
         for side in (0, 1):
-            lone = [k for k, p in enumerate(pos) if (side, p, o['n'][k]) not in near and b[k] != ('2' if side == 0 else '1')]
+            lone = [k for k, p in enumerate(pos) if (hill or (side, p, o['n'][k]) not in near) and b[k] != ('2' if side == 0 else '1')]
             if not lone: continue
             # 0: 駅から来てここで乗り継ぎ、先へ行く 1: ここまで来て乗り継ぎ、駅へ行く
             best = {}
@@ -218,7 +219,7 @@ def link(places):
                 y, x = key(pos[k]); reach = sum(d > k if side == 0 else d < k for d in lone)
                 for c in (c for i in (-1, 0, 1) for j in (-1, 0, 1) for c in grid.get((y + i, x + j), ())):
                     (q, cb, co, cs, ct, co_), m, s = c
-                    if co_ is o or cb[m] == ('2' if side == 0 else '1') or metres(pos[k], s) > 200 or not meet(sv, cs): continue
+                    if co_ is o or hill and co_['r'] == o['r'] or cb[m] == ('2' if side == 0 else '1') or metres(pos[k], s) > (300 if hill else 200) or not meet(sv, cs): continue
                     for h, name, lon, lat in q:
                         if (h >= m or cb[h] == '1') if side == 0 else (h <= m or cb[h] == '2'): continue
                         ride = abs(co[m] - co[h]); e = best.setdefault(name, [(0, 0), None, 0]); e[2] += ct
@@ -227,6 +228,19 @@ def link(places):
             if l: o.setdefault('v', []).extend(e[1] for e in l)
         count += 'v' in o
     return count
+
+COMMON = {'山麓', '山頂', '中腹', '温泉', '府中', '公園前', '久遠寺', '奥之院', '宮脇', '東雲口'}
+def hills(out, places, feeds):
+    """手入力のケーブルカーなどの駅を、検索で出せるように書いておく(形は stations.json と同じ)。同じ名前の駅が近くにあるものは入れない"""
+    d = json.loads((HERE.parent / 'public/data/stations.json').read_text(encoding='utf-8')); all = [(n, x / 1e5, y / 1e5, p, k) for n, y, x, p, k in zip(d['n'], d['y'], d['x'], d['p'], d['k'])]; got = {}
+    for o, pos in places:
+        if o.get('w') not in ('train', 'cable', 'rope') or 'h' not in feeds[o['i']]: continue
+        line = re.sub(r'\(.*?\)$', '', o['r'])
+        for n, p in zip(o['n'], pos):
+            bare = re.sub('駅$', '', n); name = f'{line} {bare}' if bare in COMMON else bare
+            if name in got or any(re.sub('駅$', '', s[0]) == bare and not s[4] and metres(p, s[1:3]) < 1500 for s in all): continue
+            got[name] = (*p, min(all, key=lambda s: metres(p, s[1:3]))[3])
+    l = sorted(got.items()); (out / 'hills.json').write_text(json.dumps({'n': [n for n, _ in l], 'y': [round(v[1] * 1e5) for _, v in l], 'x': [round(v[0] * 1e5) for _, v in l], 'p': [v[2] for _, v in l], 'k': [0] * len(l)}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 
 def rail_stations():
     d = json.loads((HERE.parent / 'public/data/stations.json').read_text(encoding='utf-8'))

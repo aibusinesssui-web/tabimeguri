@@ -79,8 +79,8 @@ export async function loadDataset(hold?: Promise<void>): Promise<Dataset> {
 
 let stations: Promise<Station[]> | null = null;
 export function loadStations(): Promise<Station[]> {
-  stations ??= getJson<RawStations>('stations.json')
-    .then((r) => r.n.map((name, i) => ({ name: name.replace(/^name=/, ''), lat: r.y[i]! / 1e5, lon: r.x[i]! / 1e5, pref: PREFS[r.p[i]!] ?? '', ferry: r.k[i] === 1 })))
+  stations ??= Promise.all([getJson<RawStations>('stations.json'), /* 公式の時刻表から足した、ケーブルカーやロープウェイの駅 */ getJson<RawStations>('bus/hills.json').catch(() => null)])
+    .then((l) => l.flatMap((r) => (r ?? { n: [], y: [], x: [], p: [], k: [] }).n.map((name, i) => ({ name: name.replace(/^name=/, ''), lat: r!.y[i]! / 1e5, lon: r!.x[i]! / 1e5, pref: PREFS[r!.p[i]!] ?? '', ferry: r!.k[i] === 1 }))))
     .catch((e) => { stations = null; throw e; });
   return stations;
 }

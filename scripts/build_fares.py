@@ -132,9 +132,15 @@ def tables(root):
 MEITETSU_C = {'豊川線', '三河線', '広見線', '尾西線', '竹鼻線', '知多新線', '羽島線'}
 def rate(o, l): return 1 if o != '名古屋鉄道' or l == '名古屋本線' else 1.25 if l in MEITETSU_C else 1.15
 
+# まなびの運賃にないケーブルカー。箱根登山ケーブルカーは、公式の旅客運賃表(2022年10月1日改定)から。乗る駅の数で決まる
+CABLE = {'小田急箱根': ('鋼索線', '強羅 公園下 公園上 中強羅 上強羅 早雲山'.split(), [90, 170, 250, 340, 430])}
+def cables(tab):
+    for o, (line, st, y) in CABLE.items():
+        if o in tab: tab[o]['t'].append({'l': [line], 'p': [[a, b, y[j - i - 1]] for i, a in enumerate(st) for j, b in enumerate(st) if i < j]})
+
 def main():
     geo = n02(sys.argv[1]); root = pathlib.Path(sys.argv[3]); chiho = set(json.loads((root / 'fares/jr_chiho_lines.json').read_text(encoding='utf-8')))
-    node, edges = mars(sys.argv[2], geo, chiho); tab = tables(root); nodes = []; links = []; ops = ['JR']
+    node, edges = mars(sys.argv[2], geo, chiho); tab = tables(root); cables(tab); nodes = []; links = []; ops = ['JR']
     for n, m, _ in node: nodes.append([n, m, 0])
     links = [[a, b, k, c + ('s' if s else 'c' if l else 'z' if z else '')] for a, b, k, c, l, s, z in edges]; lines = {}
     for o, (nd, ed) in sorted(geo.items()):

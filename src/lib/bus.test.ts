@@ -5,7 +5,7 @@ import { direct, hubs, linked, pack } from '../../functions/_lib/bus.js';
 import { onRequestGet } from '../../functions/api/bus.js';
 import { busJoined, merged, onward, runsOf, tripOf, withAccess, withEgress, type BusAnswer } from './bus';
 import { FareBook } from './fare';
-import type { RailAsk, RailLeg, RailTrip } from './rail';
+import { railUrl, type RailAsk, type RailLeg, type RailTrip } from './rail';
 
 const T = (h: string, d = '2027-01-06') => Date.parse(`${d}T${h}:00+09:00`);
 // 駅前(35.00,135.00)、橋(35.01)、山(35.05)、寺(35.10)。寺では乗れず、駅前では降りられない
@@ -101,6 +101,24 @@ describe('電車とバスをつなぐ', () => {
   });
 });
 
+describe('ふもとの駅とバス停', () => {
+  // バス停「ふもと口」と、245m 離れたロープウェイのふもとの駅
+  const far = (w?: string): Record<string, unknown> => ({
+    'feeds.json': { at: '2027-01-05', d: '2027-01-05', days: [[1, 2]], cells: ['350_1350'], rise: w ? [1] : [], feeds: [{ n: '町バス', o: '町', a: '2027-01-04' }] },
+    't/350_1350.json': [['町', 135, 35, [0, 0]], ['ふもと口', 135, 35.05, [0, 1]], ['ふもと', 135, 35.0522, [1, 0]], ['山頂', 135, 35.07, [1, 1]]],
+    'p/0.json': { d: '2027-01-05', p: [{ i: 0, r: '町線', g: '町', h: 'ふもと口', n: ['町', 'ふもと口'], x: pack([[135, 35], [135, 35.05]]), o: [[0, 20]], s: ['0110000'], t: [[600, 0, 0]] }, { i: 0, r: '山の線', g: '山', h: '山頂', ...(w ? { w } : {}), n: ['ふもと', '山頂'], x: pack([[135, 35.0522], [135, 35.07]]), o: [[0, 7]], s: ['0110000'], t: [[640, 0, 0]] }] },
+  });
+  it('ケーブルカーとロープウェイだけは、300mまで歩いて乗り継ぐ', async () => {
+    const go = (w?: string) => linked(async (p: string) => far(w)[p] ?? null, { from: at(35), to: at(35.07), t0: T('09:00'), t1: T('12:00') });
+    expect((await go('rope')).joins).toHaveLength(1); expect((await go()).joins).toHaveLength(0);
+  });
+  it('上がってすぐ下りるだけの便は出さない', async () => {
+    const d = (w?: string): Record<string, unknown> => ({ 'feeds.json': { at: '2027-01-05', d: '2027-01-05', days: [[1, 2]], cells: ['350_1350'], rise: [0, 1], feeds: [{ n: '山', o: '山', a: '2027-01-04' }] }, 't/350_1350.json': [['ふもと', 135, 35, [0, 0, 1, 1]], ['山頂', 135, 35.03, [0, 1, 1, 0]]],
+      'p/0.json': { d: '2027-01-05', p: [['ふもと', '山頂'], ['山頂', 'ふもと']].map((n, i) => ({ i: 0, r: '山の線', g: '山', h: n[1], ...(w ? { w } : {}), n, x: pack(i ? [[135, 35.03], [135, 35]] : [[135, 35], [135, 35.03]]), o: [[0, 7]], s: ['0110000'], t: [[600 + i * 15, 0, 0]] })) } });
+    expect((await linked(async (p: string) => d('rope')[p] ?? null, { from: at(34.998), to: at(35.001), t0: T('09:00'), t1: T('12:00') })).joins).toHaveLength(0);
+  });
+});
+
 describe('ケーブルカーとロープウェイ', () => {
   // ふもと - 中の駅 =(2分で接続)= 中の駅 - 山頂。平地なら歩いてもすぐの短さ
   const D: Record<string, unknown> = {
@@ -127,4 +145,9 @@ describe('ケーブルカーとロープウェイ', () => {
   });
   it('ふもとの駅へは、バス停より遠くからでも歩く', async () => { const far = { ...q, to: at(35.007), reach: 1000 }; expect((await direct(get, { ...far, from: at(34.988) })).ways[0].ma).toBeGreaterThan(1500); expect((await direct(get, { ...far, from: at(34.982) })).trips).toHaveLength(0); });
   it('山の上の駅は、電車で行ける駅として勧めない', async () => { expect((await hubs(get, { at: at(35.007), side: 'to', t0: q.t0, t1: q.t1, reach: 1500 })).map((h: { name: string }) => h.name)).toEqual(['ふもと']); });
+});
+
+it('ケーブルカーなどの乗り場へは、まず15分まで歩く便で探す', () => {
+  const a: RailAsk = { from: at(35), to: at(35.1), at: T('09:00'), by: 'dep', local: false, kmh: 4.8, near: 'to' }; const q = (r?: number) => { const u = new URL(railUrl(a, undefined, r)).searchParams; return [u.get('maxPreTransitTime'), u.get('maxPostTransitTime')]; };
+  expect(q()).toEqual(['1500', '900']); expect(q(2700)).toEqual(['2700', '2700']);
 });

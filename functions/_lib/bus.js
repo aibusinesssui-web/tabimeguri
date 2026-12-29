@@ -66,7 +66,7 @@ export async function direct(load, { from, to, t0, t1, by = 'dep', kmh = 4.8, re
   return { ways: keep.map((w) => ({ ...ways[w], i: feeds.indexOf(ways[w].i) })), trips: trips.map((t) => [keep.indexOf(t.w), t.l[0], t.l.map((m) => Math.round((m - t.l[0]) / MIN))]), feeds: feeds.map((i) => credit(meta.feeds[i])) };
 }
 /** 乗り継ぎに見ておく時間と、いちばん長く待つ時間(分)、乗り換えで歩く距離(m)、開く時刻表のファイルの数の上限 */
-const CHANGE = 3; const WAIT = 60; const HOP = 200; const BOOKS = 14;
+const CHANGE = 3; const WAIT = 60; const HOP = 200; /** ふもとの駅とバス停のあいだは、少し長く歩く */ const RISE = 300; const BOOKS = 14;
 const gy = (lat) => Math.round(lat / 0.002); const gx = (lon) => Math.round(lon / 0.0025);
 /** 出発地と目的地のあいだの区画。遠いときは、まっすぐ結んだ線に近い順に12個まで */
 function strip(cells, a, b) {
@@ -85,8 +85,9 @@ export async function linked(load, { from, to, t0, t1, by = 'dep', kmh = 4.8, re
     let u = null; let v = null; for (let i = 0; i < refs.length; i += 2) { const id = refs[i]; const k = refs[i + 1]; const f = first.get(id); if (f !== undefined && k > f) (u ??= []).push(id, k, k - f); const e = last.get(id); if (e !== undefined && k < e) (v ??= []).push(id, k, e - k); }
     if (u) A.push({ lon, lat, refs: u, busy: refs.length, to: [] }); if (v) { const s = { lon, lat, refs: v }; const k = `${gy(lat)}_${gx(lon)}`; const g = B.get(k); if (g) g.push(s); else B.set(k, [s]); }
   }
+  const rise = new Set(meta.rise ?? []); const climbs = (s) => s.refs.some((id, i) => i % 3 === 0 && rise.has(id));
   const books = (s) => { if (s.f) return s.f; s.f = new Map(); for (let i = 0; i < s.refs.length; i += 3) { const f = Math.floor(s.refs[i] / 1000); if (s.refs[i + 2] < (s.f.get(f) ?? 1e9)) s.f.set(f, s.refs[i + 2]); } return s.f; }; const pairs = new Map();
-  for (const s of A) for (let y = -1; y < 2; y++) for (let x = -1; x < 2; x++) for (const e of B.get(`${gy(s.lat) + y}_${gx(s.lon) + x}`) ?? []) { const m = metres(s, e); if (m > HOP) continue; s.to.push([e, m]); for (const [f, n] of books(s)) for (const [g, o] of books(e)) { const k = f * 10_000 + g; const w = n + o + m / 60; if (w < (pairs.get(k) ?? 1e9)) pairs.set(k, w); } }
+  for (const s of A) for (let y = -1; y < 2; y++) for (let x = -1; x < 2; x++) for (const e of B.get(`${gy(s.lat) + y}_${gx(s.lon) + x}`) ?? []) { const m = metres(s, e); if (m > HOP && !(m <= RISE && (climbs(s) || climbs(e)))) continue; s.to.push([e, m]); for (const [f, n] of books(s)) for (const [g, o] of books(e)) { const k = f * 10_000 + g; const w = n + o + m / 60; if (w < (pairs.get(k) ?? 1e9)) pairs.set(k, w); } }
   if (!pairs.size) return none; const open = new Set(); for (const [k] of [...pairs].sort((x, y) => x[1] - y[1])) { const f = Math.floor(k / 10_000); const g = k % 10_000; if (open.size + Number(!open.has(f)) + Number(f !== g && !open.has(g)) > BOOKS) continue; open.add(f); open.add(g); }
   const P = await patterns(load, [...new Set([...a.keys(), ...b.keys()])].filter((id) => open.has(Math.floor(id / 1000)))); const far = 4 * 60 * MIN; const dep = by === 'dep'; const kept = new Map();
   const list = (id, p) => { let l = kept.get(id); if (!l) { l = [...runs(p, 0, t0 - far, t1 + far)]; kept.set(id, l); } return l; };
@@ -100,6 +101,7 @@ export async function linked(load, { from, to, t0, t1, by = 'dep', kmh = 4.8, re
       const u = entry(oneSide, ...x); const start = sign * u.goal; if (start < t0 || start > t1) return; const after = (wait) => { let lo = 0; let hi = l.length; while (lo < hi) { const c = (lo + hi) >> 1; if (l[c].t < u.t + wait) lo = c + 1; else hi = c; } return l[lo]?.best ?? l[lo]; };
       // 同じ会社のケーブルカーどうしは、2分で乗り継げるように組まれている(皿倉山など)
       const close = hill(u.p) && m < 60 ? after(2 * MIN) : undefined; const v = close && hill(close.p) && close.p.g === u.p.g ? close : after(gap); if (!v) return; if (v.t - u.t > WAIT * MIN + gap || v.id === u.id) return;
+      const [e1, e2] = dep ? [u, v] : [v, u]; if (hill(e1.p) && e1.p.r === e2.p.r && e1.p.n.includes(e2.p.n[e2.g[0]])) return; // 上がってすぐ下りるだけの便は出さない
       const rank = v.goal / MIN + (hop + u.w + v.w) / 10 - Math.min(s.busy, 60) / 1000; const name = `${u.id}|${u.r.zero}`; const g = trips.get(name); if (!g || rank < g.rank) trips.set(name, { rank, u, v, m, hop });
     }); };
   for (const s of A) for (const [e, m] of s.to) meet(s, e, m);
@@ -117,7 +119,7 @@ export async function hubs(load, { at, side, t0, t1, kmh = 4.8, reach = 1000 }) 
     const ks = l.get(id).filter(([k, m]) => (side === 'to' ? canLeave(p, k) : canRide(p, k)) && onFoot(p, k, m)); if (!ks.length) continue; const [k, m] = ks.reduce((x, y) => (y[1] < x[1] ? y : x)); let n = 0; for (const _ of runs(p, k, t0, t1)) n++; if (!n) continue;
     const z = side === 'to' ? 0 : p.n.length - 1; if (z !== k) { const [lon, lat] = unpack(p.x)[z]; const h = tips.get(p.n[z]); if (h) h.n += n; else tips.set(p.n[z], { name: p.n[z], lat, lon, n, ride: Math.abs(p.o[0][k] - p.o[0][z]), walk: walkMin(m, kmh) }); }
     for (const [e, i, name, lon, lat, ride] of p.v ?? []) if (e === (side === 'to' ? 0 : 1) && (side === 'to' ? i < k : i > k)) { const key = `${name}${lat.toFixed(1)}`; if (!out.has(key)) out.set(key, { name, lat, lon, n: n / 4, ride: ride + Math.abs(p.o[0][k] - p.o[0][i]) + 10, walk: walkMin(m, kmh) }); }
-    for (const [i, name, lon, lat] of p.q ?? []) { if (side === 'to' ? i >= k || !canRide(p, i) : i <= k || !canLeave(p, i)) continue; const ride = Math.abs(p.o[0][k] - p.o[0][i]); const key = `${name}${lat.toFixed(1)}`; const h = out.get(key); if (h) { h.n += n; h.ride = Math.min(h.ride, ride); } else out.set(key, { name, lat, lon, n, ride, walk: walkMin(m, kmh), ...(hill(p) ? { by: p.r } : {}) }); }
+    for (const [i, name, lon, lat] of p.q ?? []) { if (side === 'to' ? i >= k || !canRide(p, i) : i <= k || !canLeave(p, i)) continue; const ride = Math.abs(p.o[0][k] - p.o[0][i]); const key = `${name}${lat.toFixed(1)}`; const h = out.get(key); if (h) { h.n += n; h.ride = Math.min(h.ride, ride); if (hill(p)) h.by ??= p.r; } else out.set(key, { name, lat, lon, n, ride, walk: walkMin(m, kmh), ...(hill(p) ? { by: p.r } : {}) }); }
   }
   // 港や山の上のように駅とつながらないときは、反対側の端の停留所や港を代わりにする
   return [...(out.size ? out : tips).values()].sort((x, y) => y.n - x.n || x.ride - y.ride).slice(0, 6);

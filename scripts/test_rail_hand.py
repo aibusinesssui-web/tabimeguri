@@ -14,6 +14,18 @@ assert got('sarakura', '2027-01-05') is None and got('sarakura', '2027-01-06') =
 assert got('yakuri', '2027-02-01')[1] == '5:00' and got('yakuri', '2027-02-02', 'down')[2] == '17:15'
 assert got('kurama', '2027-07-01', 'down') is None and got('kurama', '2027-07-01')
 assert got('kurobe', '2027-04-15') is None and got('kurobe', '2027-05-10')[0] == 11 and got('kurobe', '2027-05-11')[0] == 10 and got('kurobe', '2027-07-19')[0] == 11
+R1 = lambda on, d, **k: R.matches({'on': on, **k}, D(d))
+assert [d for d in range(1, 32) if R1('01-01~12-31', f'2027-01-{d:02}', days='2,4木')] == [14, 28] and not R1('01-01~12-31', '2027-09-23', days='2,4木')  # 第2・第4。祝日は当てはまらない
+assert R1('12-31 2027-01-02~2027-01-03', '2027-01-03') and not R1('12-31 2027-01-02~2027-01-03', '2027-01-01')
+assert got('kinosaki', '2026-12-31')[2] == '16:50' and got('kinosaki', '2027-01-14') is None and got('kinosaki', '2027-01-15')[0] == 23 and got('kinosaki', '2027-01-17')[0] == 24  # 12:30の便は日曜と祝日だけ
+assert got('yahikoyama', '2027-01-05') is None and got('yahikoyama', '2026-12-31')[2] == '14:40' and got('komagatake', '2027-01-27') is None and got('komagatake', '2027-02-05') == (8, '9:05', '16:05') and got('komagatake', '2027-08-12') == (23, '6:00', '17:00')
+def hak(day, side): l = L['hakone']; r = next(r for r in l['rules'] if R.matches(r, D(day))); return {(x[0][0], x[-1][0]) for x in R.runs(l, r, side)}
+assert hak('2027-01-20', 'up') == {(0, 1)} and hak('2027-01-20', 'down') == {(1, 0)} and hak('2027-03-01', 'up') == {(0, 3), (0, 2), (0, 1)}  # 工事の間は大涌谷まで
+with tempfile.TemporaryDirectory() as t:
+    def read(id, name): p = pathlib.Path(t) / 'x.zip'; R.write(L[id], p); return zipfile.ZipFile(p).read(name).decode()
+    assert '約1分おき' in read('hakone', 'routes.txt') and read('hakone', 'fare_attributes.txt').count(',2000,') == 12
+    assert read('kankakei', 'routes.txt').count('寒霞渓') == 3 and {x.split(',')[1] for x in read('kankakei', 'fare_attributes.txt').split()[1:]} == {'1200', '1300', '1500'}
+    assert not read('usuzan', 'fare_attributes.txt').split()[1:]  # 片道の券がない所は運賃を出さない
 with tempfile.TemporaryDirectory() as t:
     p = pathlib.Path(t); l = L['oyama']; R.write(l, p / 'a.zip'); R.write(l, p / 'b.zip'); assert (p / 'a.zip').read_bytes() == (p / 'b.zip').read_bytes()
     R.write(l, p / 'c.zip', True); assert (p / 'a.zip').read_bytes() != (p / 'c.zip').read_bytes(); assert '1' in zipfile.ZipFile(p / 'a.zip').read('calendar_dates.txt').decode()

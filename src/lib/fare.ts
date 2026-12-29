@@ -98,7 +98,7 @@ export class FareBook {
     return out.length ? out : null;
   }
   fare(rides: FareRide[]): Fare {
-    let yen = 0; let miss = false; let run: [number, Edge][] = []; const close = () => { if (!run.length) return; const y = this.op(run[0]![0]) === 0 ? this.jr(run) : this.other(run); if (y === null) miss = true; else yen += y; run = []; };
+    let yen = 0; let miss = false; let run: [number, Edge][] = []; const close = () => { if (!run.length) return; const y = this.op(run[0]![0]) === 0 ? this.jr(run) : this.other(run); if (y === null) miss = true; else yen += y; if (this.part) miss = true; this.part = false; run = []; };
     for (const r of rides) {
       if (r.yen !== undefined) { close(); yen += r.yen; continue; }
       const t = r.train ? this.track(r) : null; if (!t) { close(); miss = true; continue; }
@@ -134,12 +134,14 @@ export class FareBook {
     const on = run.map(([v, e]) => [this.name(v), this.name(e.to)]); const has = (x: string, z: string) => on.some(([p, q]) => (p === x && q === z) || (p === z && q === x));
     if (has('日根野', 'りんくうタウン') && has('りんくうタウン', '関西空港')) y += 220; else for (const [x, z, n] of ADD) if (has(x, z)) y += n; return y;
   }
+  /** 額の分からない線が混ざっていた */ private part = false;
   private other(run: [number, Edge][]): number | null {
     const op = this.d.o[this.op(run[0]![0])]!; const T = this.d.t[op]; if (!T) return null; const from = run[0]![0]; const to = run.at(-1)![1].to; if (from === to) return 0; const line = (e: Edge) => this.d.l[e.k as number]!;
     // 同じ会社でも、路面電車やケーブルカーのように別の運賃になる線は分けて足す
-    const pick = (e: Edge) => T.t.find((t) => t.l.includes(line(e))) ?? T.t.find((t) => !t.l.length) ?? T.t[0]!; const parts: { t: Table; run: [number, Edge][] }[] = []; for (const s of run) { const t = pick(s[1]); const p = parts.at(-1); if (p?.t === t) p.run.push(s); else parts.push({ t, run: [s] }); }
+    const pick = (e: Edge) => T.t.find((t) => t.l.includes(line(e))) ?? (/鋼索線$/.test(line(e)) ? undefined : T.t.find((t) => !t.l.length) ?? T.t[0]!); const parts: { t: Table | undefined; run: [number, Edge][] }[] = []; for (const s of run) { const t = pick(s[1]); const p = parts.at(-1); if (p && p.t === t) p.run.push(s); else parts.push({ t, run: [s] }); }
     let sum = 0;
     for (const { t, run: r } of parts) {
+      if (!t) { this.part = true; continue; }
       const a = r[0]![0]; const b = r.at(-1)![1].to; const A = this.d.s[a * 4]!; const B = this.d.s[b * 4]!; let y: number | undefined; const p = t.p ?? []; for (let i = 0; i < p.length; i += 3) if ((p[i] === A && p[i + 1] === B) || (p[i] === B && p[i + 1] === A)) { y = p[i + 2]; break; }
       if (y === undefined && t.b) { const short = this.path(a, b); const km = Math.min(short?.km ?? Infinity, r.reduce((s, [, e]) => s + e.km, 0)) * NEAR / 10; y = (t.b.find(([to2]) => to2 === null || km <= to2 + 0.04) ?? t.b.at(-1))?.[1]; } if (y === undefined) return null; sum += y;
     }
