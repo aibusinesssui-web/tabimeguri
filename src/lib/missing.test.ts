@@ -10,6 +10,7 @@ describe('載っていないバスの案内', () => {
   it('両端の近くを同じ系統が通れば、乗る所と降りる所を出す', () => expect(find([trip(10, 2)])).toMatchObject({ op: '甲バス', line: '5系統', on: '駅前', off: '山門' }));
   it('乗り換えも長い歩きもない便があれば出さない。近すぎるときも出さない', () => { expect(find([trip(5, 0), trip(30, 1)])).toBeNull(); expect(missingBus([d], [d], A, { lat: 35.003, lon: 135 }, [])).toBeNull(); });
   it('時刻表をすべて載せた会社の、古い系統は案内しない', () => { expect(missingBus([d], [d], A, B, [trip(10, 2)], ['甲バス'])).toBeNull(); expect(missingBus([d], [d], A, B, [trip(20, 1)], ['甲バス'])).toMatchObject({ op: '乙市のバス', off: '役場' }); });
+  it('会社の一部の系統だけ載せたときは、その系統だけ案内しない', () => { const f = (...x: string[]) => missingBus([d], [d], A, B, [trip(10, 2)], x); expect(f('甲バス(株)|5')).toBeNull(); expect(f('甲バス(株)|7')).toMatchObject({ op: '甲バス', line: '5系統' }); expect(f('乙市|5')).toMatchObject({ op: '甲バス' }); });
   it('国のデータの名前(市の名前だけ、(株)付き)でも、案内の「〜のバス」と同じ会社とみなす', () => { expect(missingBus([d], [d], A, B, [trip(20, 1)], ['甲バス(株)', '乙市'])).toBeNull(); });
   it('国のデータの会社名に(株)が付いていても、同じ会社とみなす', () => { const k: typeof d = { ...d, o: d.o.map((o) => (o === '甲バス' ? '甲バス(株)' : o)) }; expect(missingBus([k], [k], A, B, [trip(10, 2)])).toMatchObject({ op: '甲バス(株)' }); expect(missingBus([k], [k], A, B, [trip(10, 2)], ['甲バス'])).toBeNull(); });
   it('会社か系統が違うときは、便がないか長く歩くときだけ、目的地の停留所を出す', () => { const x = { ...d, s: d.s.slice(0, 1).concat(d.s.slice(2)) }; expect(find([trip(8, 1)], x)).toBeNull(); for (const t of [[], [trip(20, 1)]]) expect(find(t, x)).toMatchObject({ op: '乙市のバス', off: '役場', line: '' }); });
