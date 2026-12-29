@@ -64,6 +64,8 @@ export function mergeHits(a: Ask, src: { ds: Dataset; famous: readonly Found[]; 
     for (const n of [...(h.spot ? h.spot.alias ?? [] : []), ...((h.place as Found | undefined)?.also ?? []), ...(h.via ? [h.via] : [])]) { const q = findKey(n); const l = aka.get(q); if (l) l.push(h); else aka.set(q, [h]); } }
   // 場所を添えたときは、そのまわりにあるものだけにする
   if (a.at) { const l = out.filter((h) => (h.km ?? 0) < (/駅$/.test(a.at!.name) ? 12 : 60)); if (l.length) out.splice(0, out.length, ...l); }
+  // 近くのよく知られた見どころは、遠くにある同じ名前のものより先にする(桜井で「長谷寺」と打ったら、鎌倉ではなく桜井の長谷寺)
+  for (const h of out) if (h.spot?.pop && h.km !== null && h.km < 40) { const k = findKey(h.name); for (const o of out) if (o !== h && (o.km ?? 0) > 80 && o.score >= h.score && findKey(o.name) === k) h.score = o.score + 0.01; }
   out.sort((p, q) => q.score - p.score); const l = out.slice(0, limit); let n = 0;
   return l.map((h, i) => { const main = (h.main || i < 2) && n < 8; if (main) n++; return { ...h, main }; });
 }

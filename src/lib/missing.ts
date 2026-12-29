@@ -24,12 +24,16 @@ const spot = (n: Near) => ({ name: n.name, lat: n.lat, lon: n.lon });
 export function missingBus(a: readonly NoBus[], b: readonly NoBus[], from: LatLon, to: LatLon, trips: readonly RailTrip[], /** 時刻表をすべて載せてある会社。停留所のデータに古い系統が残っていても、案内しない */ full: readonly string[] = []): Missing | null {
   const km = distanceKm(from, to); if (km < 0.8 || trips.some((t) => t.legs?.some((l) => l.mine))) return null; const walk = Math.min(Infinity, ...trips.map((t) => t.walk));
   const s = around(a, from).filter((n) => !full.includes(n.op)); const g = around(b, to).filter((n) => !full.includes(n.op));
+  // 見つかった便がもう通っている停留所なら、載っていないのではなく、もともと少し歩く場所
+  const used = (n: LatLon) => trips.some((t) => t.legs?.some((l) => !l.walk && [l.from, l.to].some((p) => distanceKm(p, n) < 0.2))); const rides = (p: LatLon, q: LatLon) => trips.some((t) => t.legs?.some((l) => !l.walk && distanceKm(l.from, p) < 0.2 && distanceKm(l.to, q) < 0.2));
   if (!trips.some((t) => !t.changes && t.walk <= 12)) {
-    let best: (Missing & { sum: number }) | null = null;
-    for (const p of s) for (const q of g) if (p.op === q.op && p.name !== q.name && p.km + q.km < (best?.sum ?? Infinity)) { const line = p.lines.find((l) => q.lines.includes(l)); if (line !== undefined) best = { op: p.op, line: lineName(line), on: p.name, off: q.name, at: [spot(p), spot(q)], far: 0, sum: p.km + q.km }; }
+    const had = new Set(s.flatMap((p) => g.flatMap((q) => (p.op === q.op && rides(p, q) ? p.lines.filter((l) => q.lines.includes(l)).map((l) => `${p.op} ${l}`) : [])))); let best: (Missing & { sum: number }) | null = null;
+    for (const p of s) for (const q of g) if (p.op === q.op && p.name !== q.name && p.km + q.km < (best?.sum ?? Infinity)) { const line = p.lines.find((l) => q.lines.includes(l)); if (line !== undefined && !had.has(`${p.op} ${line}`)) best = { op: p.op, line: lineName(line), on: p.name, off: q.name, at: [spot(p), spot(q)], far: 0, sum: p.km + q.km }; }
     if (best) { const { sum: _, ...m } = best; return m; }
   }
-  if (walk < 12) return null; const by = g[0] && g[0].km <= NEAR ? g[0] : null; const m = by ?? (s[0] && s[0].km <= NEAR ? s[0] : null); return m ? { op: m.op, line: '', ...(by ? { off: m.name } : { on: m.name }), at: [spot(m)], far: Math.max(10, Math.round(m.km * 100) * 10) } : null;
+  if (walk < 12) return null;
+  const by = g[0] && g[0].km <= NEAR ? g[0] : null; const m = by ?? (s[0] && s[0].km <= NEAR ? s[0] : null); if (m && used(m)) return null;
+  return m ? { op: m.op, line: '', ...(by ? { off: m.name } : { on: m.name }), at: [spot(m)], far: Math.max(10, Math.round(m.km * 100) * 10) } : null;
 }
 
 const got = new Map<string, Promise<NoBus | null>>();

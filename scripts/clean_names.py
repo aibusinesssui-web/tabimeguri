@@ -12,6 +12,8 @@ WORD=[('迴轉壽司','回転寿司'),('鐵板燒','鉄板焼'),('燒肉','焼�
 INN=re.compile('酒店|飯店|饭店|(?<!迎)賓館|宾馆|渡假|度假|公寓|套房|套間|旅舍|旅店|旅馆|车站|車站|機場|海灘|沙灘|溫|沖繩|別墅|青年旅|客栈|住宿|之家|希爾頓|喜來登|萬豪|的家|环球|環球|旅途|包棟|广州|日本[,,]|橫|[戶產鄉姬]')
 SHOP=re.compile('機場|车站|車站|飯糰|專賣|冰淇淋|牛排|螃蟹|購物|^大江戶溫泉$|^神戶港$|食 放題|服務區|日本[,,]|福冈县|美食广场|餐廳|星巴克|的店|东三国站|标茶站|^曰本|^日本神戶三宮$|^日本沖繩|吃到飽|麥當勞|^沖繩(美國村|浦添市|座喜味城跡)$|^水戶市|神戶站|沙勞|炸豬排')
 KEEP=re.compile('御所別墅|百貨店')
+# 元のデータで、遠く離れた所に置かれているもの(名前、緯度と経度の10万倍)。正しい場所のものは別にある
+WRONG={('十津川温泉 ホテル昴',3451449,13583419)}
 def tidy(n):
     for x,y in WORD: n=n.replace(x,y)
     return n.translate(FIX)
@@ -20,7 +22,7 @@ def shops():
     for f in sorted(glob.glob(D+'/shops/[fi]-*.json')):
         p=os.path.basename(f)[0]; j=read(f); keep=[]; names=[tidy(n) for n in j['n']]; ren+=[(a,b) for a,b in zip(j['n'],names) if a!=b]
         for i,(a,n) in enumerate(zip(j['n'],names)):
-            bad=not KANA.search(a) and not KEEP.search(a) and bool((INN if p=='i' else SHOP).search(a))
+            bad=not KANA.search(a) and not KEEP.search(a) and bool((INN if p=='i' else SHOP).search(a)) or (a,j['o'][0]+j['y'][i],j['o'][1]+j['x'][i]) in WRONG
             if bad: gone[p].append(a)
             else: keep.append(i)
         count[p=='i']+=len(keep)

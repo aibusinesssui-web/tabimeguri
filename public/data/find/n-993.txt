@@ -1195,7 +1195,6 @@ Mariannegelホテル日航関西空港	0uyhv0wouu	50	fg
 ホテル昭和	0xj1o13qyu	1v	l5
 ホテル昭明館	0wf1e14je7	1v	1ca
 ホテル昴	0wmip14jxj	1v	1co
-十津川温泉 ホテル昴	0v3y10xxrv	1w	gp
 十津川温泉ホテル昴	0tvic0xrhn	1w	g4
 ホテル昴 バス停	0tvju0xrio	1v	g4
 ホテル時之栖	0wnje14kae	3z	1co
