@@ -6,7 +6,7 @@ import type { LatLon } from './types';
 
 /** 経路検索(Transitous)に入っていないバス。自分のサーバーに頼まれた区間の便だけを聞き、電車の便とつなぐ */
 export interface BusWay { /** feeds の番号 */ i: number; r: string; g: string; h: string; c?: string; /** 予約がいる */ k?: number; /** バスでないとき */ w?: 'ferry' | 'train' | 'cable' | 'rope'; y: number | null; n: string[]; x: string; p: string; /** 乗る所までと、降りてからの歩き(分、m) */ wa: number; wb: number; ma: number; mb: number; /** のりばの番号 */ m?: string }
-export interface BusAnswer { ways: BusWay[]; trips: [number, number, number[]][]; /** 2本の乗り継ぎ。[1本目, 出る時刻, 所要分, 2本目, 出る時刻, 所要分, 乗り換えの歩き(m)] */ joins?: [number, number, number[], number, number, number[], number][]; feeds: { n: string; o: string; a: string; b?: string; /** 手で入れた時刻表の注意書き、公式ページ、ページが変わった印 */ h?: string; u?: string; x?: number }[] }
+export interface BusAnswer { ways: BusWay[]; trips: [number, number, number[]][]; /** 2本の乗り継ぎ。[1本目, 出る時刻, 所要分, 2本目, 出る時刻, 所要分, 乗り換えの歩き(m), 歩く分が決まっているときはその分] */ joins?: [number, number, number[], number, number, number[], number, number?][]; feeds: { n: string; o: string; a: string; b?: string; /** 手で入れた時刻表の注意書き、公式ページ、ページが変わった印 */ h?: string; u?: string; x?: number }[] }
 export interface Hub extends LatLon { name: string; n: number; ride: number; walk: number; /** ケーブルカーやロープウェイの乗り場なら、その路線 */ by?: string }
 const MIN = 60_000; const HOUR = 60 * MIN; /** 乗り換えに見ておく時間 */ const CHANGE = 3; /** これより長く歩くなら、バスがないか調べる(分) */ const LONG = 12;
 
@@ -25,10 +25,10 @@ function rideOf(d: BusAnswer, w: number, t0: number, o: number[]): RailLeg | nul
 export function runsOf(d: BusAnswer, from: RailStop | (LatLon & { name: string }), to: LatLon & { name: string }): BusRun[] {
   const wrap = (rides: RailLeg[], a: BusWay, z: BusWay): BusRun => { const s = rides[0]!.from; const e = rides.at(-1)!.to; const dep = s.t - a.wa * MIN; const arr = e.t + z.wb * MIN; return { dep, arr, legs: [walkLeg({ ...from, t: dep }, { ...s }, a.ma), ...rides, walkLeg({ ...e }, { ...to, t: arr }, z.mb)] }; };
   const one = d.trips.flatMap(([w, t, o]) => { const l = rideOf(d, w, t, o); return l ? [wrap([l], d.ways[w]!, d.ways[w]!)] : []; });
-  const two = (d.joins ?? []).flatMap(([w, t, o, v, u, q, m]) => {
+  const two = (d.joins ?? []).flatMap(([w, t, o, v, u, q, m, hop]) => {
     const a = rideOf(d, w, t, o); const b = rideOf(d, v, u, q); if (!a || !b) return [];
     // 同じ停留所で乗り換えるときは、歩きを書かない
-    return [wrap(m < 30 ? [a, b] : [a, walkLeg({ ...a.to }, { ...b.from, t: Math.min(b.from.t, a.to.t + Math.max(1, Math.ceil(m / 80)) * MIN) }, m), b], d.ways[w]!, d.ways[v]!)];
+    return [wrap(m < 30 ? [a, b] : [a, walkLeg({ ...a.to }, { ...b.from, t: Math.min(b.from.t, a.to.t + Math.max(1, hop ?? Math.ceil(m / 80)) * MIN) }, m), b], d.ways[w]!, d.ways[v]!)];
   }); return [...one, ...two];
 }
 /** 途中の長さのない歩きを除き、乗り換え回数などを数え直す */

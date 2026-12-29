@@ -181,17 +181,24 @@ def build(work, out):
         for o, pos, t, n in l:
             o['i'] = i; size and size + t > ROOM and flush(); pid = files * 1000 + len(box); box.append(o); size += t; total[0] += n; total[1] += 1; places.append((o, pos))
             for k, (p, name) in enumerate(zip(pos, o['n'])): tiles[(math.floor(p[1] * 10), math.floor(p[0] * 10))].setdefault((name, *p), []).extend((pid, k))
-    flush(); far = link(places)
+    flush(); spot = {(n, p) for o, pos in places if 'h' in feeds[o['i']] for n, p in zip(o['n'], pos)}
+    # 桟橋からロープウェイの駅までのように、離れていても歩いて乗り継ぐ所。[lon, lat, lon, lat, 分]
+    walks = [[*p, *q, w] for m in meta['feeds'] for a, b, w in m.get('walk', []) for n, p in sorted(spot) if n == clean_stop(a) for k, q in sorted(spot) if k == clean_stop(b)]
+    far = link(places, walks)
     for k, b in enumerate(books): (out / f'p/{k}.json').write_text(json.dumps({'d': base.isoformat(), 'p': b}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     for (y, x), l in tiles.items(): (out / f't/{y}_{x}.json').write_text(json.dumps([[n, a, b, v] for (n, a, b), v in sorted(l.items())], ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     # ケーブルカーなどの、ほかの交通で来る駅。少し遠くても歩いて使えるよう、バス停の区画とは別に書いておく
     hill = [[k * 1000 + i, *q] for k, b in enumerate(books) for i, o in enumerate(b) if o.get('w') in ('cable', 'rope') and 'h' in feeds[o['i']] for q in ([x[0], x[2], x[3]] for x in o.get('q', []))]
+    # 船で渡った先の桟橋も、遠くまで歩いて使う
+    hill += [[pid, k, *p] for pid, (o, pos) in zip([k * 1000 + i for k, b in enumerate(books) for i in range(len(b))], places) if o.get('w') == 'ferry' and 'h' in feeds[o['i']] for k, p in enumerate(pos) if k not in [x[0] for x in o.get('q', [])]]
     rise = [k * 1000 + i for k, b in enumerate(books) for i, o in enumerate(b) if o.get('w') in ('cable', 'rope')]; hills(out, places, feeds)
-    (out / 'feeds.json').write_text(json.dumps({'at': meta['date'], 'd': base.isoformat(), 'hill': hill, 'rise': rise, 'days': [[min(x.find('1') for x in v), max(x.rfind('1') for x in v)] for v in ([x for o in b for x in o['s'] if '1' in x] for b in books)], 'cells': sorted(f'{y}_{x}' for y, x in tiles), 'feeds': feeds}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    (out / 'feeds.json').write_text(json.dumps({'at': meta['date'], 'd': base.isoformat(), 'hill': hill, 'rise': rise, **({'walks': walks} if walks else {}), 'days': [[min(x.find('1') for x in v), max(x.rfind('1') for x in v)] for v in ([x for o in b for x in o['s'] if '1' in x] for b in books)], 'cells': sorted(f'{y}_{x}' for y, x in tiles), 'feeds': feeds}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     n = sum(f.stat().st_size for f in out.rglob('*.json')); print(f'バスを1回乗り継いで駅と行き来できるまとまり {far}'); print(f'会社や路線網 {len(feeds)} 便 {total[0]} まとまり {total[1]} バス停 {sum(map(len, tiles.values()))} 区画 {len(tiles)} 便のファイル {files} 合計 {n // 1024}KB 最大の区画 {max(f.stat().st_size for f in (out / "t").iterdir()) // 1024}KB')
 
-def link(places):
+def link(places, walks=()):
     """バス1本では駅と行き来できない停留所のために、ほかのバスを1本はさむと行き来できる駅を書いておく。v = [向き(0=駅から来る 1=駅へ行く), 乗り換える停留所, 駅名, lon, lat, 駅との所要分]"""
+    legs = defaultdict(list)
+    for a, b, c, d, w in walks: legs[(a, b)].append(((c, d), w)); legs[(c, d)].append(((a, b), w))
     grid = defaultdict(list); key = lambda p: (round(p[1] / .002), round(p[0] / .0025)); count = 0; near = set(); days = {}
     def flags(o): return o.get('b') or '0' * len(o['n'])
     def meet(a, b):
@@ -216,13 +223,13 @@ def link(places):
             best = {}
             for k in (range(0, max(lone)) if side == 0 else range(min(lone) + 1, last + 1)):
                 if b[k] == ('1' if side == 0 else '2'): continue
-                y, x = key(pos[k]); reach = sum(d > k if side == 0 else d < k for d in lone)
-                for c in (c for i in (-1, 0, 1) for j in (-1, 0, 1) for c in grid.get((y + i, x + j), ())):
+                reach = sum(d > k if side == 0 else d < k for d in lone); by = [(c, 0) for y, x in [key(pos[k])] for i in (-1, 0, 1) for j in (-1, 0, 1) for c in grid.get((y + i, x + j), ())] + [(c, w) for t, w in legs.get(tuple(pos[k]), ()) for c in grid.get(key(t), ()) if c[2] == t]
+                for c, foot in by:
                     (q, cb, co, cs, ct, co_), m, s = c
-                    if co_ is o or hill and co_['r'] == o['r'] or cb[m] == ('2' if side == 0 else '1') or metres(pos[k], s) > (300 if hill else 200) or not meet(sv, cs): continue
+                    if co_ is o or hill and co_['r'] == o['r'] or cb[m] == ('2' if side == 0 else '1') or not foot and metres(pos[k], s) > (300 if hill else 200) or not meet(sv, cs): continue
                     for h, name, lon, lat in q:
                         if (h >= m or cb[h] == '1') if side == 0 else (h <= m or cb[h] == '2'): continue
-                        ride = abs(co[m] - co[h]); e = best.setdefault(name, [(0, 0), None, 0]); e[2] += ct
+                        ride = abs(co[m] - co[h]) + foot; e = best.setdefault(name, [(0, 0), None, 0]); e[2] += ct
                         if (reach, -ride) > e[0] or not e[1]: e[0] = (reach, -ride); e[1] = [side, k, name, lon, lat, ride]
             l = sorted(best.values(), key=lambda e: (-e[0][0], -e[2]))[:3]
             if l: o.setdefault('v', []).extend(e[1] for e in l)

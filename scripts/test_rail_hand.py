@@ -21,6 +21,9 @@ assert got('kinosaki', '2026-12-31')[2] == '16:50' and got('kinosaki', '2027-01-
 assert got('yahikoyama', '2027-01-05') is None and got('yahikoyama', '2026-12-31')[2] == '14:40' and got('komagatake', '2027-01-27') is None and got('komagatake', '2027-02-05') == (8, '9:05', '16:05') and got('komagatake', '2027-08-12') == (23, '6:00', '17:00')
 def hak(day, side): l = L['hakone']; r = next(r for r in l['rules'] if R.matches(r, D(day))); return {(x[0][0], x[-1][0]) for x in R.runs(l, r, side)}
 assert hak('2027-01-20', 'up') == {(0, 1)} and hak('2027-01-20', 'down') == {(1, 0)} and hak('2027-03-01', 'up') == {(0, 3), (0, 2), (0, 1)}  # 工事の間は大涌谷まで
+def sea(day, side): l = L['matsudai']; r = next(r for r in l['rules'] if R.matches(r, D(day))); return [f'{x[0][1] // 60}:{x[0][1] % 60:02}' for x in R.runs(l, r, side)]
+assert (len(sea('2027-01-08', 'up')), len(sea('2027-01-08', 'down')), len(sea('2027-01-01', 'up')), len(sea('2027-01-03', 'down'))) == (50, 50, 104, 69)
+assert sea('2026-12-31', 'up')[-7:] == ['20:00', '20:35', '22:45', '23:00', '23:15', '23:30', '23:45'] and sea('2027-01-01', 'down')[0] == '0:00' and sea('2027-01-04', 'down')[-1] == '20:15'  # 大みそかは夜中も動く
 with tempfile.TemporaryDirectory() as t:
     def read(id, name): p = pathlib.Path(t) / 'x.zip'; R.write(L[id], p); return zipfile.ZipFile(p).read(name).decode()
     assert '約1分おき' in read('hakone', 'routes.txt') and read('hakone', 'fare_attributes.txt').count(',2000,') == 12

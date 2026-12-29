@@ -1,10 +1,11 @@
-"""公開データのない鉄道の時刻表(rail_hand.json)を、バスと同じ GTFS の形にして作業フォルダーへ足す。
+"""公開データのない鉄道や船の時刻表(rail_hand.json)を、バスと同じ GTFS の形にして作業フォルダーへ足す。
 
 使い方: python scripts/rail_hand.py <作業フォルダー> [check]   (fetch_bus.py が feeds.json を作った最後に呼ぶ)
 rail_hand.json の書き方:
 - stops  [駅名, 経度, 緯度, 1なら「ほかの交通で来る駅」]。上り(up)はこの順、下り(down)は逆の順。min は駅の間の分、back は逆向きが違うとき
 - yen    大人の片道。数字なら一律、{"0-1": 円} なら stops の番号の組(逆向きがなければ同じ額)。往復券だけの所は書かない
          日によって違うときは [{"on": …, "yen": …}, …]。rules と同じく、はじめに合ったものを使う
+- walk   離れていても歩いて乗り継ぐ所。[["宮島桟橋", "紅葉谷", 26]] は、公式の案内で26分。2つめはほかの路線の駅でもよく、船でしか行けない駅とみる
 - every  時刻表がなく、次々に出る所。"約1分おき" のように書くと、路線の名前に付ける。時刻は10分ごとなどの目安を入れておく
 - rules  上から順に見て、はじめに日付と曜日が合ったものを使う。off は運休、both は両方向が同じ時刻
   on     "03-01~11-30"(毎年)、"2027-02-24~2027-03-05"、"2027-01-01"、"*-01"(毎月1日)。空白で区切って、いくつも並べられる
@@ -18,7 +19,7 @@ import csv, datetime as dt, html, io, json, pathlib, re, sys, unicodedata, urlli
 from concurrent.futures import ThreadPoolExecutor
 
 HERE = pathlib.Path(__file__).resolve().parent; LAST = '2027-12-28'  # 次の年末年始の特別な時刻は、まだ決まっていない
-KIND = {'bus': '3', 'train': '2', 'rope': '6', 'cable': '7'}; WEEK = '月火水木金土日'; LICENSE = '公式サイトで確かめて入力'
+KIND = {'bus': '3', 'train': '2', 'rope': '6', 'cable': '7', 'ferry': '4'}; WEEK = '月火水木金土日'; LICENSE = '公式サイトで確かめて入力'
 
 def _equinox(y, a): return int(a + 0.242194 * (y - 1980) - (y - 1980) // 4)
 def _own(d):
@@ -130,7 +131,7 @@ def add(work, today, look=True):
         g = gone.get(l['url']) or []
         if g: print('::warning::公式ページが変わったようです', l['name'], g, l['url'])
         name = f'zhand__{l["id"]}.zip'; write(l, work / name, bool(g), paths)
-        out.append({'file': name, 'name': l['name'], 'org': l['org'], 'license': LICENSE, 'url': l['url'], 'at': l['at'], 'to': l.get('to', LAST), 'hand': (f'時刻表はなく、{l["every"]}に出ます。出ている時刻は目安です。' if l.get('every', '').endswith('おき') else '時刻表はなく、動いている間はいつでも乗れます。出ている時刻は目安です。' if l.get('every') else '') + l.get('note', ''), **({} if l['kind'] == 'bus' else {'gate': [s[0] for s in l['stops'] if len(s) > 3]}), **({'changed': 1} if g else {})})
+        out.append({'file': name, 'name': l['name'], 'org': l['org'], 'license': LICENSE, 'url': l['url'], 'at': l['at'], 'to': l.get('to', LAST), 'hand': (f'時刻表はなく、{l["every"]}に出ます。出ている時刻は目安です。' if l.get('every', '').endswith('おき') else '時刻表はなく、動いている間はいつでも乗れます。出ている時刻は目安です。' if l.get('every') else '') + l.get('note', ''), **({'walk': l['walk']} if 'walk' in l else {}), **({} if l['kind'] in ('bus', 'ferry') else {'gate': [s[0] for s in l['stops'] if len(s) > 3]}), **({'changed': 1} if g else {})})
     print(f'手入力の時刻表 {len(out)}'); return out
 if __name__ == '__main__':
     w = pathlib.Path(sys.argv[1]); f = w / 'feeds.json'; d = json.loads(f.read_text(encoding='utf-8')); d['feeds'] = [x for x in d['feeds'] if 'hand' not in x] + add(w, d['date'], 'check' in sys.argv[2:]); f.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding='utf-8')

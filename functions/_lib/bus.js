@@ -15,6 +15,12 @@ export function pack(p) {
 /** 道は直線より長い。1分あたりに歩く長さで割って、切り上げる */
 const walkMin = (m, kmh) => Math.ceil((m * 1.3) / ((kmh * 1000) / 60));
 
+/** かかる分が決まっている歩き(桟橋とロープウェイの駅など)。a と b がその両端の近くなら、公式の案内の分を返す */
+const known = (meta, a, b, room = 5) => { const at = (s, lon, lat, r) => metres(s, { lon, lat }) < r; return meta.walks?.find(([x, y, z, w]) => (at(b, x, y, 5) && at(a, z, w, room)) || (at(b, z, w, 5) && at(a, x, y, room)))?.[4]; };
+const paced = (min, kmh) => Math.ceil((min * 4.8) / kmh);
+/** 出発地(目的地)から停留所 k までの歩く分 */
+const footMin = (meta, spot, p, k, m, kmh) => { if (meta.walks && (p.w === 'ferry' || hill(p))) { const [lon, lat] = unpack(p.x)[k]; const w = known(meta, spot, { lon, lat }, 150); if (w) return paced(w, kmh); } return walkMin(m, kmh); };
+
 /** 近くのバス停を通る便のまとまり。番号ごとに [何番目の停留所, 直線の距離] の一覧 */
 async function near(load, p, reach, meta, t0, t1) {
   const cells = new Set(meta.cells); const base = Date.parse(`${meta.d}T00:00:00Z`) - JST; const lo = Math.floor((t0 - base) / DAY) - 1; const hi = Math.floor((t1 - base) / DAY); const live = (id) => { const w = meta.days[Math.floor(id / 1000)]; return w && w[0] <= hi && w[1] >= lo; };
@@ -54,7 +60,7 @@ export async function direct(load, { from, to, t0, t1, by = 'dep', kmh = 4.8, re
   const meta = await load('feeds.json'); if (!meta) return { ways: [], trips: [] }; const [a, b] = await Promise.all([near(load, from, reach, meta, t0, t1), near(load, to, reach, meta, t0, t1)]);
   const low = (l) => Math.min(...l.map((x) => x[1])); const both = [...a.keys()].filter((k) => b.has(k)).map((k) => [k, low(a.get(k)) + low(b.get(k))]).sort((x, y) => x[1] - y[1]).slice(0, MOST).map((x) => x[0]); const got = await patterns(load, both); const ways = []; let trips = [];
   for (const [id, p] of got) {
-    const g = pair(p, a.get(id), b.get(id)); if (!g) continue; const wa = walkMin(g.a, kmh); const wb = walkMin(g.b, kmh); const w = ways.length; let used = false;
+    const g = pair(p, a.get(id), b.get(id)); if (!g) continue; const wa = footMin(meta, from, p, g.i, g.a, kmh); const wb = footMin(meta, to, p, g.j, g.b, kmh); const w = ways.length; let used = false;
     // 歩いても5分ほどしか変わらない区間は出さない。山では、歩く長さが減るなら出す
     if (hill(p) ? g.a + g.b >= metres(from, to) : wa + wb + p.o[0][g.j] - p.o[0][g.i] + 5 >= walkMin(metres(from, to), kmh)) continue;
     for (const r of by === 'dep' ? runs(p, g.i, t0 + wa * MIN, t1 + wa * MIN) : runs(p, g.j, t0 - wb * MIN, t1 - wb * MIN)) { used = true; const l = r.o.slice(g.i, g.j + 1).map((m) => r.zero + m * MIN); trips.push({ w, l, dep: l[0] - wa * MIN, arr: l.at(-1) + wb * MIN, walk: wa + wb }); }
@@ -87,29 +93,31 @@ export async function linked(load, { from, to, t0, t1, by = 'dep', kmh = 4.8, re
   }
   const rise = new Set(meta.rise ?? []); const climbs = (s) => s.refs.some((id, i) => i % 3 === 0 && rise.has(id));
   const books = (s) => { if (s.f) return s.f; s.f = new Map(); for (let i = 0; i < s.refs.length; i += 3) { const f = Math.floor(s.refs[i] / 1000); if (s.refs[i + 2] < (s.f.get(f) ?? 1e9)) s.f.set(f, s.refs[i + 2]); } return s.f; }; const pairs = new Map();
-  for (const s of A) for (let y = -1; y < 2; y++) for (let x = -1; x < 2; x++) for (const e of B.get(`${gy(s.lat) + y}_${gx(s.lon) + x}`) ?? []) { const m = metres(s, e); if (m > HOP && !(m <= RISE && (climbs(s) || climbs(e)))) continue; s.to.push([e, m]); for (const [f, n] of books(s)) for (const [g, o] of books(e)) { const k = f * 10_000 + g; const w = n + o + m / 60; if (w < (pairs.get(k) ?? 1e9)) pairs.set(k, w); } }
+  const tie = (s, e, m, fixed) => { s.to.push([e, m, fixed]); for (const [f, n] of books(s)) for (const [g, o] of books(e)) { const k = f * 10_000 + g; const w = n + o + m / 60; if (w < (pairs.get(k) ?? 1e9)) pairs.set(k, w); } };
+  for (const s of A) for (let y = -1; y < 2; y++) for (let x = -1; x < 2; x++) for (const e of B.get(`${gy(s.lat) + y}_${gx(s.lon) + x}`) ?? []) { const m = metres(s, e); if (m > HOP && !(m <= RISE && (climbs(s) || climbs(e)))) continue; tie(s, e, m); }
+  if (meta.walks) for (const s of A) for (const l of B.values()) for (const e of l) { const w = known(meta, s, e); if (w) tie(s, e, metres(s, e), w); }
   if (!pairs.size) return none; const open = new Set(); for (const [k] of [...pairs].sort((x, y) => x[1] - y[1])) { const f = Math.floor(k / 10_000); const g = k % 10_000; if (open.size + Number(!open.has(f)) + Number(f !== g && !open.has(g)) > BOOKS) continue; open.add(f); open.add(g); }
   const P = await patterns(load, [...new Set([...a.keys(), ...b.keys()])].filter((id) => open.has(Math.floor(id / 1000)))); const far = 4 * 60 * MIN; const dep = by === 'dep'; const kept = new Map();
   const list = (id, p) => { let l = kept.get(id); if (!l) { l = [...runs(p, 0, t0 - far, t1 + far)]; kept.set(id, l); } return l; };
   // 停留所ごとに、そこで乗る(降りる)便を時刻の順に並べる。着く時刻で調べるときは、時間の向きを逆にして同じ計算をする
   const sign = dep ? 1 : -1; const board = new Map(); const trips = new Map();
   const visit = (s, side, each) => { for (let i = 0; i < s.refs.length; i += 3) { const id = s.refs[i]; const k = s.refs[i + 1]; const p = P.get(id); if (!p || (side === 'A' ? !canLeave(p, k) : !canRide(p, k))) continue; const g = side === 'A' ? pick(a.get(id), (n, m) => n < k && canRide(p, n) && onFoot(p, n, m)) : pick(b.get(id), (n, m) => n > k && canLeave(p, n) && onFoot(p, n, m)); if (g) for (const r of list(id, p)) each(id, p, k, g, r); } };
-  const entry = (side, id, p, k, g, r) => { const w = walkMin(g[1], kmh); const end = r.zero + (r.o[g[0]] + (side === 'A' ? -w : w)) * MIN; return { t: sign * (r.zero + r.o[k] * MIN), goal: sign * end, id, p, k, g, r, w }; };
+  const entry = (side, id, p, k, g, r) => { const w = footMin(meta, side === 'A' ? from : to, p, g[0], g[1], kmh); const end = r.zero + (r.o[g[0]] + (side === 'A' ? -w : w)) * MIN; return { t: sign * (r.zero + r.o[k] * MIN), goal: sign * end, id, p, k, g, r, w }; };
   const second = (s, side) => { let l = board.get(s); if (l) return l; l = []; visit(s, side, (...x) => l.push(entry(side, ...x))); l.sort((x, y) => x.t - y.t); for (let i = l.length - 2; i >= 0; i--) { const n = l[i + 1].best ?? l[i + 1]; l[i].best = l[i].goal < n.goal || (l[i].goal === n.goal && l[i].t >= n.t) ? l[i] : n; } board.set(s, l); return l; };
-  const meet = (s, e, m) => { const [one, oneSide, two, twoSide] = dep ? [s, 'A', e, 'B'] : [e, 'B', s, 'A']; const l = second(two, twoSide); if (!l.length) return; const hop = walkMin(m, kmh); const gap = (hop + CHANGE) * MIN;
+  const meet = (s, e, m, fixed) => { const [one, oneSide, two, twoSide] = dep ? [s, 'A', e, 'B'] : [e, 'B', s, 'A']; const l = second(two, twoSide); if (!l.length) return; const hop = fixed ? paced(fixed, kmh) : walkMin(m, kmh); const gap = (hop + CHANGE) * MIN;
     visit(one, oneSide, (...x) => {
       const u = entry(oneSide, ...x); const start = sign * u.goal; if (start < t0 || start > t1) return; const after = (wait) => { let lo = 0; let hi = l.length; while (lo < hi) { const c = (lo + hi) >> 1; if (l[c].t < u.t + wait) lo = c + 1; else hi = c; } return l[lo]?.best ?? l[lo]; };
       // 同じ会社のケーブルカーどうしは、2分で乗り継げるように組まれている(皿倉山など)
       const close = hill(u.p) && m < 60 ? after(2 * MIN) : undefined; const v = close && hill(close.p) && close.p.g === u.p.g ? close : after(gap); if (!v) return; if (v.t - u.t > WAIT * MIN + gap || v.id === u.id) return;
       const [e1, e2] = dep ? [u, v] : [v, u]; if (hill(e1.p) && e1.p.r === e2.p.r && e1.p.n.includes(e2.p.n[e2.g[0]])) return; // 上がってすぐ下りるだけの便は出さない
-      const rank = v.goal / MIN + (hop + u.w + v.w) / 10 - Math.min(s.busy, 60) / 1000; const name = `${u.id}|${u.r.zero}`; const g = trips.get(name); if (!g || rank < g.rank) trips.set(name, { rank, u, v, m, hop });
+      const rank = v.goal / MIN + (hop + u.w + v.w) / 10 - Math.min(s.busy, 60) / 1000; const name = `${u.id}|${u.r.zero}`; const g = trips.get(name); if (!g || rank < g.rank) trips.set(name, { rank, u, v, m, hop, fixed });
     }); };
-  for (const s of A) for (const [e, m] of s.to) meet(s, e, m);
-  const all = walkMin(metres(from, to), kmh); let got = [...trips.values()].map(({ u, v, m, hop }) => { const [x, y] = dep ? [u, v] : [v, u]; return { x, y, m, dep: 0, arr: 0, walk: x.w + y.w + hop }; });
+  for (const s of A) for (const [e, m, w] of s.to) meet(s, e, m, w);
+  const all = walkMin(metres(from, to), kmh); let got = [...trips.values()].map(({ u, v, m, hop, fixed }) => { const [x, y] = dep ? [u, v] : [v, u]; return { x, y, m, hop: fixed && hop, dep: 0, arr: 0, walk: x.w + y.w + hop }; });
   for (const g of got) { g.dep = g.x.r.zero + (g.x.r.o[g.x.g[0]] - g.x.w) * MIN; g.arr = g.y.r.zero + (g.y.r.o[g.y.g[0]] + g.y.w) * MIN; } got = got.filter((g) => hill(g.x.p) || hill(g.y.p) || g.arr - g.dep < all * MIN);
   got.sort((x, y) => y.dep - x.dep || x.arr - y.arr || x.walk - y.walk); const fine = []; for (const g of got) if (!fine.some((y) => y.arr <= g.arr && y.walk <= g.walk + 5)) fine.push(g); fine.reverse(); got = dep ? fine.slice(0, most) : fine.slice(-most);
   const ways = []; const index = new Map(); const put = (id, p, i, j, walk) => { const k = `${id}|${i}|${j}|${walk.wa}|${walk.wb}`; let n = index.get(k); if (n === undefined) { n = ways.length; index.set(k, n); ways.push(wayOf(p, i, j, walk)); } return n; }; const cut = (r, i, j) => [r.zero + r.o[i] * MIN, r.o.slice(i, j + 1).map((m) => m - r.o[i])];
-  const joins = got.map(({ x, y, m }) => [put(x.id, x.p, x.g[0], x.k, { wa: x.w, wb: 0, ma: Math.round(x.g[1] * 1.3), mb: 0 }), ...cut(x.r, x.g[0], x.k), put(y.id, y.p, y.k, y.g[0], { wa: 0, wb: y.w, ma: 0, mb: Math.round(y.g[1] * 1.3) }), ...cut(y.r, y.k, y.g[0]), Math.round(m * 1.3)]);
+  const joins = got.map(({ x, y, m, hop }) => [put(x.id, x.p, x.g[0], x.k, { wa: x.w, wb: 0, ma: Math.round(x.g[1] * 1.3), mb: 0 }), ...cut(x.r, x.g[0], x.k), put(y.id, y.p, y.k, y.g[0], { wa: 0, wb: y.w, ma: 0, mb: Math.round(y.g[1] * 1.3) }), ...cut(y.r, y.k, y.g[0]), Math.round(m * 1.3), ...(hop ? [hop] : [])]);
   const feeds = [...new Set(ways.map((w) => w.i))]; return { ways: ways.map((w) => ({ ...w, i: feeds.indexOf(w.i) })), joins, feeds: feeds.map((i) => credit(meta.feeds[i])) };
 }
 /** その場所へ(その場所から)バスで行き来できる駅。便の多い順で、バスを乗り継ぐ駅は後ろにする */
@@ -119,7 +127,7 @@ export async function hubs(load, { at, side, t0, t1, kmh = 4.8, reach = 1000 }) 
     const ks = l.get(id).filter(([k, m]) => (side === 'to' ? canLeave(p, k) : canRide(p, k)) && onFoot(p, k, m)); if (!ks.length) continue; const [k, m] = ks.reduce((x, y) => (y[1] < x[1] ? y : x)); let n = 0; for (const _ of runs(p, k, t0, t1)) n++; if (!n) continue;
     const z = side === 'to' ? 0 : p.n.length - 1; if (z !== k) { const [lon, lat] = unpack(p.x)[z]; const h = tips.get(p.n[z]); if (h) h.n += n; else tips.set(p.n[z], { name: p.n[z], lat, lon, n, ride: Math.abs(p.o[0][k] - p.o[0][z]), walk: walkMin(m, kmh) }); }
     for (const [e, i, name, lon, lat, ride] of p.v ?? []) if (e === (side === 'to' ? 0 : 1) && (side === 'to' ? i < k : i > k)) { const key = `${name}${lat.toFixed(1)}`; if (!out.has(key)) out.set(key, { name, lat, lon, n: n / 4, ride: ride + Math.abs(p.o[0][k] - p.o[0][i]) + 10, walk: walkMin(m, kmh) }); }
-    for (const [i, name, lon, lat] of p.q ?? []) { if (side === 'to' ? i >= k || !canRide(p, i) : i <= k || !canLeave(p, i)) continue; const ride = Math.abs(p.o[0][k] - p.o[0][i]); const key = `${name}${lat.toFixed(1)}`; const h = out.get(key); if (h) { h.n += n; h.ride = Math.min(h.ride, ride); if (hill(p)) h.by ??= p.r; } else out.set(key, { name, lat, lon, n, ride, walk: walkMin(m, kmh), ...(hill(p) ? { by: p.r } : {}) }); }
+    for (const [i, name, lon, lat] of p.q ?? []) { if (meta.walks?.some(([, , x, y]) => x === lon && y === lat)) continue; /* 船で渡った先の駅へは、電車では来られない */ if (side === 'to' ? i >= k || !canRide(p, i) : i <= k || !canLeave(p, i)) continue; const ride = Math.abs(p.o[0][k] - p.o[0][i]); const key = `${name}${lat.toFixed(1)}`; const h = out.get(key); if (h) { h.n += n; h.ride = Math.min(h.ride, ride); if (hill(p)) h.by ??= p.r; } else out.set(key, { name, lat, lon, n, ride, walk: walkMin(m, kmh), ...(hill(p) ? { by: p.r } : {}) }); }
   }
   // 港や山の上のように駅とつながらないときは、反対側の端の停留所や港を代わりにする
   return [...(out.size ? out : tips).values()].sort((x, y) => y.n - x.n || x.ride - y.ride).slice(0, 6);

@@ -147,6 +147,23 @@ describe('ケーブルカーとロープウェイ', () => {
   it('山の上の駅は、電車で行ける駅として勧めない', async () => { expect((await hubs(get, { at: at(35.007), side: 'to', t0: q.t0, t1: q.t1, reach: 1500 })).map((h: { name: string }) => h.name)).toEqual(['ふもと']); });
 });
 
+it('桟橋からロープウェイの駅まで、離れていても決まった分だけ歩いて乗り継ぐ', async () => {
+  const D: Record<string, unknown> = {
+    'feeds.json': { at: '2027-01-04', d: '2027-01-03', cells: ['350_1350'], walks: [[135, 35.02, 135, 35.03, 26]], rise: [1], hill: [[1, 0, 135, 35.03], [0, 1, 135, 35.02]], days: [[3, 3]], feeds: [{ n: '船と山', o: '船と山', l: '', u: '', a: '2027-01-04', e: '2027-01-05', h: '' }] },
+    't/350_1350.json': [['港', 135, 35, [0, 0]], ['島の桟橋', 135, 35.02, [0, 1]], ['谷', 135, 35.03, [1, 0]], ['獅子', 135, 35.05, [1, 1]]],
+    'p/0.json': { d: '2027-01-03', p: [
+      { i: 0, r: '島の船', g: '船', h: '島の桟橋', w: 'ferry', n: ['港', '島の桟橋'], x: pack([[135, 35], [135, 35.02]]), o: [[0, 10]], s: ['0001000'], t: [[600, 0, 0]], f: 200, q: [[0, '港口', 135, 35]] },
+      { i: 0, r: '島ロープ', g: '山', h: '獅子', w: 'rope', n: ['谷', '獅子'], x: pack([[135, 35.03], [135, 35.05]]), o: [[0, 5]], s: ['0001000'], t: [[635, 0, 0], [640, 0, 0]], f: 1100, q: [[0, '谷', 135, 35.03]], v: [[0, 0, '港口', 135, 35, 36]] },
+    ] },
+  };
+  const get = async (p: string) => D[p] ?? null; const d = await linked(get, { from: at(35), to: at(35.05), t0: T('09:50'), t1: T('12:00') });
+  expect(d.joins).toHaveLength(1); expect([d.joins[0][4], d.joins[0][7]]).toEqual([T('10:40'), 26]); // 10:10に着いて26分歩き、3分の余裕を見る
+  const [r] = runsOf({ ...d, trips: [] }, { ...at(35), name: 'START' }, { ...at(35.05), name: 'END' }); const walk = tripOf(r!.legs).legs.find((l) => l.walk && l.from.name === '島の桟橋')!; expect(walk.to.t - walk.from.t).toBe(26 * 60_000);
+  expect((await direct(get, { from: at(35.02), to: at(35.05), t0: T('10:00'), t1: T('12:00') })).ways[0].wa).toBe(26);
+  // 島の中の駅は、電車で行ける駅として勧めず、手前の港の駅を出す
+  expect((await hubs(get, { at: at(35.05), side: 'to', t0: T('09:00'), t1: T('12:00') })).map((h: { name: string }) => h.name)).toEqual(['港口']);
+});
+
 it('ケーブルカーなどの乗り場へは、まず15分まで歩く便で探す', () => {
   const a: RailAsk = { from: at(35), to: at(35.1), at: T('09:00'), by: 'dep', local: false, kmh: 4.8, near: 'to' }; const q = (r?: number) => { const u = new URL(railUrl(a, undefined, r)).searchParams; return [u.get('maxPreTransitTime'), u.get('maxPostTransitTime')]; };
   expect(q()).toEqual(['1500', '900']); expect(q(2700)).toEqual(['2700', '2700']);
