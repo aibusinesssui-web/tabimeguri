@@ -1,5 +1,7 @@
 import { useEffect, useState } from 'react';
+import { openLines } from './bus';
 import { distanceKm } from './geo';
+import { pass } from './keys';
 import type { RailState, RailTrip } from './rail';
 import type { LatLon } from './types';
 
@@ -19,9 +21,9 @@ const around = (d: readonly NoBus[], p: LatLon): Near[] => d.flatMap((c) => c.s.
 
 const spot = (n: Near) => ({ name: n.name, lat: n.lat, lon: n.lon });
 /** 出発地と目的地の両方の近くを通る系統があれば、それ。なければ、いまの結果が物足りないときだけ、目的地か出発地の近くの停留所 */
-export function missingBus(a: readonly NoBus[], b: readonly NoBus[], from: LatLon, to: LatLon, trips: readonly RailTrip[]): Missing | null {
+export function missingBus(a: readonly NoBus[], b: readonly NoBus[], from: LatLon, to: LatLon, trips: readonly RailTrip[], /** 時刻表をすべて載せてある会社。停留所のデータに古い系統が残っていても、案内しない */ full: readonly string[] = []): Missing | null {
   const km = distanceKm(from, to); if (km < 0.8 || trips.some((t) => t.legs?.some((l) => l.mine))) return null; const walk = Math.min(Infinity, ...trips.map((t) => t.walk));
-  const s = around(a, from); const g = around(b, to);
+  const s = around(a, from).filter((n) => !full.includes(n.op)); const g = around(b, to).filter((n) => !full.includes(n.op));
   if (!trips.some((t) => !t.changes && t.walk <= 12)) {
     let best: (Missing & { sum: number }) | null = null;
     for (const p of s) for (const q of g) if (p.op === q.op && p.name !== q.name && p.km + q.km < (best?.sum ?? Infinity)) { const line = p.lines.find((l) => q.lines.includes(l)); if (line !== undefined) best = { op: p.op, line: lineName(line), on: p.name, off: q.name, at: [spot(p), spot(q)], far: 0, sum: p.km + q.km }; }
@@ -34,9 +36,12 @@ const got = new Map<string, Promise<NoBus | null>>();
 /** 停留所のない区画はファイルがない。通信できなかったときだけ、次にもう一度読む */
 const cell = (k: string) => { let p = got.get(k); if (!p) { p = fetch(`/data/nobus/${k}.json`).then((r) => (r.ok && /json/.test(r.headers.get('content-type') ?? '') ? (r.json() as Promise<NoBus>) : null)).catch(() => { got.delete(k); return null; }); got.set(k, p); } return p; };
 const cells = async (p: LatLon) => (await Promise.all(cellsAt(p).map(cell))).filter((x) => x !== null);
+/** 合言葉で開いた路線の名前。案内を出しそうなときにだけ、1回聞く */
+let opened: [string, Promise<string[]>] | undefined;
+const openNames = (): Promise<string[]> => { const w = pass.get(); if (!w) return Promise.resolve([]); if (opened?.[0] !== w) opened = [w, openLines(w).then((l) => l ?? []).catch(() => { opened = undefined; return []; })]; return opened[1]; };
 export function useMissing(from: LatLon | null, to: LatLon | null, answer: RailState['answer']): Missing | null {
   const [m, set] = useState<Missing | null>(null); const key = from && to ? [from.lat, from.lon, to.lat, to.lon].join() : '';
-  useEffect(() => { let on = true; set(null); if (!from || !to || !answer || answer === 'net' || answer === 'busy') return; void Promise.all([cells(from), cells(to)]).then(([a, b]) => { if (on) set(missingBus(a, b, from, to, typeof answer === 'object' ? answer.trips : [])); }); return () => { on = false; }; }, [key, answer]);
+  useEffect(() => { let on = true; set(null); if (!from || !to || !answer || answer === 'net' || answer === 'busy') return; void (async () => { const [a, b] = await Promise.all([cells(from), cells(to)]); const find = (full?: string[]) => missingBus(a, b, from, to, typeof answer === 'object' ? answer.trips : [], full); const x = find() && find(await openNames()); if (on) set(x); })(); return () => { on = false; }; }, [key, answer]);
   return m;
 }
 /** 名前で停留所を探す。まわり約40kmまで。同じ名前が近くに並ぶものは1つにする */

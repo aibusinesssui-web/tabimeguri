@@ -138,6 +138,8 @@ def add(work, today, look=True):
         if g: print('::warning::公式ページが変わったようです', l['name'], g, l['url'])
         name = f'zhand__{l["id"]}.zip'; write(l, work / name, bool(g), paths)
         out.append({'file': name, 'name': l['name'], 'org': l['org'], 'license': LICENSE, 'url': l['url'], 'at': l['at'], 'to': l.get('to', LAST), 'hand': (f'時刻表はなく、{l["every"]}に出ます。出ている時刻は目安です。' if l.get('every', '').endswith('おき') else '時刻表はなく、動いている間はいつでも乗れます。出ている時刻は目安です。' if l.get('every') else '') + l.get('note', ''), **({'walk': l['walk']} if 'walk' in l else {}), **({'closed': 1} if l.get('closed') else {}), **({} if l['kind'] in ('bus', 'ferry') else {'gate': [s[0] for s in l['stops'] if len(s) > 3]}), **({'changed': 1} if g else {})})
+    more = HERE.parent / 'closed/feeds.py'  # 公開していない側に、ほかの時刻表があれば足す
+    if more.exists(): sys.path.insert(0, str(more.parent)); out += __import__('feeds').add(work, today, look)
     print(f'手入力の時刻表 {len(out)}'); return out
 if __name__ == '__main__':
     w = pathlib.Path(sys.argv[1]); f = w / 'feeds.json'; d = json.loads(f.read_text(encoding='utf-8')); d['feeds'] = [x for x in d['feeds'] if 'hand' not in x] + add(w, d['date'], 'check' in sys.argv[2:]); f.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding='utf-8')

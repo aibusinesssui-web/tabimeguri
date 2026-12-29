@@ -9,6 +9,7 @@ const trip = (walk: number, changes: number) => ({ walk, changes }) as RailTrip;
 describe('載っていないバスの案内', () => {
   it('両端の近くを同じ系統が通れば、乗る所と降りる所を出す', () => expect(find([trip(10, 2)])).toMatchObject({ op: '甲バス', line: '5系統', on: '駅前', off: '山門' }));
   it('乗り換えも長い歩きもない便があれば出さない。近すぎるときも出さない', () => { expect(find([trip(5, 0), trip(30, 1)])).toBeNull(); expect(missingBus([d], [d], A, { lat: 35.003, lon: 135 }, [])).toBeNull(); });
+  it('時刻表をすべて載せた会社の、古い系統は案内しない', () => { expect(missingBus([d], [d], A, B, [trip(10, 2)], ['甲バス'])).toBeNull(); expect(missingBus([d], [d], A, B, [trip(20, 1)], ['甲バス'])).toMatchObject({ op: '乙市のバス', off: '役場' }); });
   it('会社か系統が違うときは、便がないか長く歩くときだけ、目的地の停留所を出す', () => { const x = { ...d, s: d.s.slice(0, 1).concat(d.s.slice(2)) }; expect(find([trip(8, 1)], x)).toBeNull(); for (const t of [[], [trip(20, 1)]]) expect(find(t, x)).toMatchObject({ op: '乙市のバス', off: '役場', line: '' }); });
   it('系統の名前を短くし、深夜や高速のバスは案内しない', () => { expect(['202号系統循環系統(均一区間)', '5', '東山線(平日)', '第二桜山公園循環系統経由駅前行き'].map(lineName)).toEqual(['202系統', '5系統', '東山線', '第二桜山公園循環系統経由駅前行き'.slice(0, 18)]); expect(find([trip(10, 2)], { ...d, l: [[0, '深夜5'], [0, '7'], [1, '5']] })).toBeNull(); });
   it('区画の端では、隣も読む', () => { expect(cellsAt({ lat: 35.1, lon: 135.1 })).toEqual(['140_540']); expect(cellsAt({ lat: 35.005, lon: 135.1 })).toEqual(['139_540', '140_540']); });
