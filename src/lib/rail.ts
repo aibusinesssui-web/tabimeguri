@@ -229,7 +229,7 @@ async function look(a: RailAsk, dir?: 'prev' | 'next') {
 async function addBus(a: RailAsk, got: Got, own: RailTrip[], page: boolean): Promise<Got> {
   if (typeof got === 'string') return got === 'out' && own.length ? { plan: {}, trips: tidy(own), wide: 0 } : got; const { trips } = got;
   if (page) { if (!trips.length) return got; own = await busOnly({ ...a, by: 'dep' }, trips[0]!.dep, trips.at(-1)!.dep); }
-  const more = await busJoined(a, trips, page ? null : async (x) => { const r = await call(x); return typeof r === 'string' ? [] : r.trips; }).catch(() => []); return own.length || more.length ? { ...got, trips: tidy(merged(trips, [...own, ...more])) } : got;
+  const more = await busJoined(a, trips, page ? null : async (x) => { const r = await call(x); return typeof r === 'string' ? [] : r.trips; }).catch(() => []); if (!trips.length && !own.length && !more.length && !page) own = await busOnly(a, ...span(a), true); return own.length || more.length ? { ...got, trips: tidy(merged(trips, [...own, ...more])) } : got;
 }
 export interface RailState { answer: RailAnswer | RailFail | undefined; busy: boolean; more: (dir: 'prev' | 'next') => void; again: () => void }
 /** 同じ区間を少しあとの時刻で開き直したときは、もう調べてある便で足りれば、それを使う */

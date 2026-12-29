@@ -15,10 +15,11 @@ const spot = (p: LatLon, blur?: boolean) => `${p.lat.toFixed(blur ? 3 : 5)},${p.
 async function ask<T>(q: Record<string, string | number>): Promise<T | null> {
   try { const r = await fetch(`/api/bus?${new URLSearchParams(Object.entries(q).map(([k, v]) => [k, String(v)]))}`, { signal: AbortSignal.timeout(9000), credentials: 'omit', ...(pass.get() ? { headers: { 'x-pass': pass.get()! } } : {}) }); return r.ok && /json/.test(r.headers.get('content-type') ?? '') ? ((await r.json()) as T) : null; } catch { return null; }
 }
-/** 合言葉が合っているかを確かめ、見られるようになる路線の名前を返す。違うときは null */
-export async function openLines(p: string): Promise<string[] | null> {
-  const r = await fetch('/api/bus?open=1', { headers: { 'x-pass': p }, signal: AbortSignal.timeout(9000), credentials: 'omit' }); if (r.status === 403) return null; const d = r.ok ? ((await r.json()) as { lines?: string[] }) : {}; if (!d.lines) throw new Error('net'); return d.lines;
+/** 合言葉が合っているかを確かめ、見られるようになる路線の名前と、時刻表をすべて載せてある会社を返す。違うときは null */
+export async function openAll(p: string): Promise<{ lines: string[]; full: string[] } | null> {
+  const r = await fetch('/api/bus?open=1', { headers: { 'x-pass': p }, signal: AbortSignal.timeout(9000), credentials: 'omit' }); if (r.status === 403) return null; const d = r.ok ? ((await r.json()) as { lines?: string[]; full?: string[] }) : {}; if (!d.lines) throw new Error('net'); return { lines: d.lines, full: d.full ?? [] };
 }
+export const openLines = async (p: string): Promise<string[] | null> => (await openAll(p))?.lines ?? null;
 const walkLeg = (from: RailStop, to: RailStop, metres: number): RailLeg => ({ walk: true, from, to, line: '', sub: '', head: '', color: '', icon: 'walk', paid: false, agency: '', fast: false, mid: [], path: [[from.lon, from.lat], [to.lon, to.lat]], metres, rough: true });
 /** 前後の歩きが付いた、バス1本か2本の便 */
 export interface BusRun { dep: number; arr: number; legs: RailLeg[] }
@@ -63,8 +64,9 @@ function groups(trips: RailTrip[], end: 'from' | 'to'): { s: RailStop; l: RailTr
   for (const t of trips) { const w = end === 'to' ? t.legs.at(-1)! : t.legs[0]!; if (!w.walk || minutes(w.from.t, w.to.t) < LONG) continue; const s = end === 'to' ? t.legs[lastRide(t)]!.to : t.legs[firstRide(t)]!.from; const k = spot(s, true); const g = by.get(k); if (g) g.l.push(t); else by.set(k, { s, l: [t] }); }
   return [...by.values()].sort((a, b) => b.l.length - a.l.length).slice(0, 3);
 }
-const START = { name: 'START' }; const END = { name: 'END' };
+const DAY = 26 * HOUR; const START = { name: 'START' }; const END = { name: 'END' };
 async function between(a: RailAsk, from: LatLon & { name: string }, to: LatLon & { name: string }, t0: number, t1: number, by: 'dep' | 'arr', blur: { from?: boolean; to?: boolean } = {}, far = true, via = true): Promise<BusRun[]> {
+  if (t1 - t0 > DAY) [t0, t1] = by === 'dep' ? [t0, t0 + DAY] : [t1 - DAY, t1]; // サーバーが受け付ける幅まで
   const d = await ask<BusAnswer>({ from: spot(from, blur.from), to: spot(to, blur.to), t0, t1, by, kmh: a.kmh, ...(far ? { far: 1 } : {}), ...(via ? { via: 1 } : {}) }); return [...(d ? runsOf(d, from, to) : []), ...ownRuns(getState().lines ?? [], from, to, t0, t1, by, a.kmh)];
 }
 async function join(a: RailAsk, trips: RailTrip[], end: 'from' | 'to'): Promise<RailTrip[]> {
@@ -87,7 +89,7 @@ export function merged(trips: RailTrip[], own: RailTrip[]): RailTrip[] {
   return [...out, ...own.filter((t) => !t.legs.every((l) => !(l.src || l.mine) || twin.has(l)))];
 }
 /** バスだけで行ける便。2本の乗り継ぎまで */
-export const busOnly = (a: RailAsk, t0: number, t1: number) => between(a, { ...a.from, ...START }, { ...a.to, ...END }, t0, t1, a.by, a.blur, false).then((l) => l.map((r) => tripOf(r.legs)));
+export const busOnly = (a: RailAsk, t0: number, t1: number, /** ほかに便がないとき、少し遠い停留所まで歩く */ far = false) => between(a, { ...a.from, ...START }, { ...a.to, ...END }, t0, t1, a.by, a.blur, far).then((l) => l.map((r) => tripOf(r.legs)));
 /** その場所へ上がる(その場所から下りる)ケーブルカーやロープウェイの、ふもとの乗り場 */
 export async function hillGate(p: LatLon, side: 'from' | 'to', t0: number, t1: number, kmh: number, blur?: boolean): Promise<Hub | null> { return (await ask<{ hubs: Hub[] }>({ at: spot(p, blur), side, t0, t1, kmh, far: 1 }))?.hubs.find((h) => h.by) ?? null; }
 /** 頼まれた時刻から見て、バスを調べておく時間の幅 */

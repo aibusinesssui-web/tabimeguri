@@ -3,7 +3,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { direct, hubs, linked, overlay, pack } from '../../functions/_lib/bus.js';
 // @ts-expect-error 配信元で動くJavaScript
 import { onRequestGet } from '../../functions/api/bus.js';
-import { busJoined, merged, onward, runsOf, tripOf, withAccess, withEgress, type BusAnswer } from './bus';
+import { busJoined, busOnly, merged, onward, runsOf, tripOf, withAccess, withEgress, type BusAnswer } from './bus';
 import { FareBook } from './fare';
 import { railUrl, type RailAsk, type RailLeg, type RailTrip } from './rail';
 
@@ -162,6 +162,23 @@ it('桟橋からロープウェイの駅まで、離れていても決まった�
   expect((await direct(get, { from: at(35.02), to: at(35.05), t0: T('10:00'), t1: T('12:00') })).ways[0].wa).toBe(26);
   // 島の中の駅は、電車で行ける駅として勧めず、手前の港の駅を出す
   expect((await hubs(get, { at: at(35.05), side: 'to', t0: T('09:00'), t1: T('12:00') })).map((h: { name: string }) => h.name)).toEqual(['港口']);
+});
+
+it('ロープウェイの乗り場まで歩けても遠いときは、乗り場へ行くバスも調べる', async () => {
+  const one = (r: string, a: number, b: number, t: number[], w?: string) => ({ i: w ? 1 : 0, r, g: '会社', h: '先', ...(w ? { w } : {}), n: ['前', '先'], x: pack([[135, a], [135, b]]), o: [[0, 5]], s: ['0001000'], t: t.map((x) => [x, 0, 0]), f: 100 });
+  const D: Record<string, unknown> = { 'feeds.json': { at: '2027-01-04', d: '2027-01-03', cells: ['350_1350'], days: [[3, 3]], rise: [1], hill: [[1, 0, 135, 35.0131]], feeds: [{ n: 'バス', o: '', l: '', u: '', a: '2027-01-04', e: '' }, { n: '山ロープ', o: '', l: '', u: '', a: '2027-01-04', e: '', h: '' }] }, 't/350_1350.json': [['駅', 135, 35, [0, 0]], ['乗り場', 135, 35.013, [0, 1]], ['ふもと', 135, 35.0131, [1, 0]], ['山', 135, 35.04, [1, 1]]], 'p/0.json': { d: '2027-01-03', p: [one('ふもとバス', 35, 35.013, [570, 630]), one('山ロープ', 35.0131, 35.04, [580, 595, 610, 625, 640, 655, 670, 685], 'rope')].map((p, k) => (k ? { ...p, q: [[0, '駅', 135, 35]] } : p)) } };
+  vi.resetModules();
+  // @ts-expect-error 配信元で動くJavaScript
+  const { onRequestGet: fresh } = await import('../../functions/api/bus.js'); // 前の試験で読んだファイルを覚えているため
+  const r = await fresh({ env: { ASSETS: { fetch: async (x: URL) => { const j = D[x.pathname.replace('/data/bus/', '')]; return new Response(j ? JSON.stringify(j) : '', { status: j ? 200 : 404, headers: { 'content-type': 'application/json' } }); } } }, request: new Request(`http://far.example/api/bus?from=35,135&to=35.04,135&via=1&t0=${T('09:00')}&t1=${T('12:00')}`) } as never);
+  const d = await r.json() as BusAnswer; expect(d.trips.length).toBeGreaterThanOrEqual(6); expect(d.ways[d.trips[0]![0]]!.wa).toBeGreaterThan(15); expect(d.joins!.length).toBeGreaterThan(0); expect(d.ways[d.joins![0]![0]]!.r).toBe('ふもとバス');
+});
+
+it('調べる幅が長すぎるときは、サーバーが受け付ける26時間までにする', async () => {
+  const seen: number[][] = []; vi.stubGlobal('fetch', async (u: string) => { const q = new URL(u, 'http://x').searchParams; seen.push([Number(q.get('t0')), Number(q.get('t1'))]); return Response.json({ ways: [], trips: [], feeds: [] }); });
+  const a: RailAsk = { from: at(35), to: at(35.1), at: T('09:00'), by: 'dep', local: false, kmh: 4.8 }; const day = 26 * 3_600_000;
+  await busOnly(a, T('09:00'), T('09:00') + 2 * day); await busOnly({ ...a, by: 'arr' }, T('09:00') - 2 * day, T('09:00')); vi.unstubAllGlobals();
+  expect(seen).toEqual([[T('09:00'), T('09:00') + day], [T('09:00') - day, T('09:00')]]);
 });
 
 it('公開していない路線は、番号をずらして重ね、ふだんの便と乗り継げる', async () => {

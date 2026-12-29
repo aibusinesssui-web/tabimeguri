@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { openLines } from './bus';
+import { openAll } from './bus';
 import { distanceKm } from './geo';
 import { pass } from './keys';
 import type { RailState, RailTrip } from './rail';
@@ -23,7 +23,7 @@ const spot = (n: Near) => ({ name: n.name, lat: n.lat, lon: n.lon });
 /** 出発地と目的地の両方の近くを通る系統があれば、それ。なければ、いまの結果が物足りないときだけ、目的地か出発地の近くの停留所 */
 export function missingBus(a: readonly NoBus[], b: readonly NoBus[], from: LatLon, to: LatLon, trips: readonly RailTrip[], /** 時刻表をすべて載せてある会社。停留所のデータに古い系統が残っていても、案内しない */ full: readonly string[] = []): Missing | null {
   const km = distanceKm(from, to); if (km < 0.8 || trips.some((t) => t.legs?.some((l) => l.mine))) return null; const walk = Math.min(Infinity, ...trips.map((t) => t.walk));
-  const s = around(a, from).filter((n) => !full.includes(n.op)); const g = around(b, to).filter((n) => !full.includes(n.op));
+  const done = (n: Near) => full.includes(n.op) || full.includes(n.op.replace(/\((株|有)\)/g, '')); const s = around(a, from).filter((n) => !done(n)); const g = around(b, to).filter((n) => !done(n));
   // 見つかった便がもう通っている停留所なら、載っていないのではなく、もともと少し歩く場所
   const used = (n: LatLon) => trips.some((t) => t.legs?.some((l) => !l.walk && [l.from, l.to].some((p) => distanceKm(p, n) < 0.2))); const rides = (p: LatLon, q: LatLon) => trips.some((t) => t.legs?.some((l) => !l.walk && distanceKm(l.from, p) < 0.2 && distanceKm(l.to, q) < 0.2));
   if (!trips.some((t) => !t.changes && t.walk <= 12)) {
@@ -42,7 +42,7 @@ const cell = (k: string) => { let p = got.get(k); if (!p) { p = fetch(`/data/nob
 const cells = async (p: LatLon) => (await Promise.all(cellsAt(p).map(cell))).filter((x) => x !== null);
 /** 合言葉で開いた路線の名前。案内を出しそうなときにだけ、1回聞く */
 let opened: [string, Promise<string[]>] | undefined;
-const openNames = (): Promise<string[]> => { const w = pass.get(); if (!w) return Promise.resolve([]); if (opened?.[0] !== w) opened = [w, openLines(w).then((l) => l ?? []).catch(() => { opened = undefined; return []; })]; return opened[1]; };
+const openNames = (): Promise<string[]> => { const w = pass.get(); if (!w) return Promise.resolve([]); if (opened?.[0] !== w) opened = [w, openAll(w).then((l) => (l ? [...l.lines, ...l.full] : [])).catch(() => { opened = undefined; return []; })]; return opened[1]; };
 export function useMissing(from: LatLon | null, to: LatLon | null, answer: RailState['answer']): Missing | null {
   const [m, set] = useState<Missing | null>(null); const key = from && to ? [from.lat, from.lon, to.lat, to.lon].join() : '';
   useEffect(() => { let on = true; set(null); if (!from || !to || !answer || answer === 'net' || answer === 'busy') return; void (async () => { const [a, b] = await Promise.all([cells(from), cells(to)]); const find = (full?: string[]) => missingBus(a, b, from, to, typeof answer === 'object' ? answer.trips : [], full); const x = find() && find(await openNames()); if (on) set(x); })(); return () => { on = false; }; }, [key, answer]);
