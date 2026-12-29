@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { createElement, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { Fare } from '../lib/fare';
 import { atMinute, beside, bestOf, dayOf, edgeOf, fromField, hm, inkOn, inTime, minutes, sortTrips, tagsOf, toField, useNow, type RailAnswer, type RailFail, type RailLeg, type RailSort, type RailState, type RailTrip } from '../lib/rail';
 import { carKey, carWhen, findCar, writeCar, type CarKey } from '../lib/cars';
@@ -9,7 +9,7 @@ import { yahooTransit } from '../lib/transit';
 import { duration, yen } from '../lib/trip';
 import { LineEdit } from './LineForm';
 import { PLAIN } from './plain';
-import { IconBack, IconBus, IconShip, IconOut, IconTrain, IconWalk } from './icons';
+import { IconBack, IconBus, IconCable, IconOut, IconRope, IconShip, IconTrain, IconWalk } from './icons';
 
 export interface RailWhen { at: number; by: 'dep' | 'arr'; /** どう選んだか */ kind: 'now' | 'time' | 'first' | 'last' }
 export const nowWhen = (): RailWhen => ({ at: Math.floor(Date.now() / 60_000) * 60_000, by: 'dep', kind: 'now' });
@@ -39,7 +39,8 @@ export function RailHead({ state, trip, fares, onStep }: { state: RailState; tri
   return <div className="rail-head">{button('prev')}<div aria-live="polite"><h1>{hm(trip.dep)} → {hm(trip.arr)}</h1><p><b>{duration(minutes(trip.dep, trip.arr))}</b>{soon && <span>あと{left}分</span>}{cost && <span>{cost.replace('(一部不明)', '')}</span>}<span>{changes(trip)}</span></p></div>{button('next')}</div>;
 }
 
-const Badge = ({ l }: { l: RailLeg }) => <span className="rail-badge" style={{ background: l.color, color: inkOn(l.color) }}>{l.icon === 'bus' ? <IconBus size={14} /> : l.icon === 'ferry' ? <IconShip size={14} /> : <IconTrain size={14} />}{l.line}</span>;
+const KIND = { bus: IconBus, ferry: IconShip, cable: IconCable, rope: IconRope, train: IconTrain, walk: IconWalk };
+const Badge = ({ l }: { l: RailLeg }) => <span className="rail-badge" style={{ background: l.color, color: inkOn(l.color) }}>{createElement(KIND[l.icon], { size: 14 })}{l.line}</span>;
 const toward = (l: RailLeg) => (l.head ? (/(回り|方面|行|ゆき)$/.test(l.head) ? l.head : `${l.head}行き`) : '');
 
 /** ふだんの番線。分からない所は null */
@@ -62,7 +63,7 @@ function Steps({ t, bans, start, goal, open, setOpen }: { t: RailTrip; bans: rea
   return <ol className="rail-steps">
     {t.legs.map((l, i) => { const prev = t.legs[i - 1]; const next = t.legs[i + 1];
       if (l.walk) {
-        const min = minutes(l.from.t, l.to.t); const inside = !!prev && !!next; if (inside && !min) return null;
+        const min = minutes(l.from.t, l.to.t); const inside = !!prev && !!next; if (!min && (inside || (!prev && next && l.metres < 30))) return null;
         return <li key={i} className="walk"><time>{prev ? '' : hm(l.from.t)}</time><i aria-hidden /><div>{!prev && <b>{start}</b>}<p><IconWalk size={17} />{inside && prev.to.name === next.from.name ? `乗り換え ${min}分` : `歩く ${min}分${l.metres >= 50 ? `(${formatDistance(l.metres / 1000)})` : ''}`}</p></div></li>;
       }
       const same = prev && !prev.walk && prev.to.name === l.from.name; const wait = prev ? minutes(prev.to.t, l.from.t) : 0; const nextRides = next && !next.walk; const key = carKey(t.legs, i);
@@ -70,7 +71,7 @@ function Steps({ t, bans, start, goal, open, setOpen }: { t: RailTrip; bans: rea
         <b>{l.from.name}</b>{bans[i] && <span className="rail-ban">{bans[i]}番線</span>}{(wait >= 5 || same) && <small>{wait}分待つ</small>}
         <p className="rail-line"><Badge l={l} />{l.sub && <span>{l.sub}</span>}{l.paid && <em>別料金</em>}{l.book && <em>要予約</em>}{l.mine && <em>自分で登録</em>}</p>{l.mine && <LineEdit id={l.mine} />}
         {l.head && <p>{toward(l)}</p>}{key && <CarNote k={key} />}
-        {l.mid.length ? <button className="rail-via" aria-expanded={open} onClick={() => setOpen(!open)}><span>途中の{l.mid.length}{l.icon !== 'train' ? 'か所' : '駅'}{open ? 'を閉じる' : 'を見る'}</span><small>{minutes(l.from.t, l.to.t)}分</small></button> : <p>次{l.icon === 'train' ? 'の駅' : ''}で降りる({minutes(l.from.t, l.to.t)}分)</p>}
+        {l.mid.length ? <button className="rail-via" aria-expanded={open} onClick={() => setOpen(!open)}><span>途中の{l.mid.length}{l.icon === 'bus' || l.icon === 'ferry' ? 'か所' : '駅'}{open ? 'を閉じる' : 'を見る'}</span><small>{minutes(l.from.t, l.to.t)}分</small></button> : <p>次{l.icon === 'bus' || l.icon === 'ferry' ? '' : 'の駅'}で降りる({minutes(l.from.t, l.to.t)}分)</p>}
         {open && l.mid.length > 0 && <ul className="rail-mid">{l.mid.map((m, j) => <li key={j}><time>{hm(m.t)}</time>{m.name}</li>)}</ul>}
         {!(nextRides && next.from.name === l.to.name) && <p className="rail-off"><time>{hm(l.to.t)}</time><b>{l.to.name}</b></p>}
       </div></li>; })}
@@ -113,11 +114,13 @@ export function RailList({ state, when, trip, fares, sort, onSort, onStep, onPic
   </div>;
 }
 const OwnCredit = () => <p className="hint">「自分で登録」の便は、登録した時刻のとおりに出しています。年末年始やダイヤの改正では変わることがあるので、乗る前に公式の案内で確かめてください。</p>;
+/** 公式ページを見て入れた時刻表。確かめた日と、運休などの注意を書く */
+const HandCredit = ({ h }: { h: NonNullable<RailLeg['hand']> }) => <p className={h.changed ? 'notice flat' : 'hint'}>{h.changed ? `${h.name}は、公式の時刻表が変わったようです。乗る前に確かめてください。` : `${h.name}の時刻と運賃は、${h.at.replaceAll('-', '.')}に公式サイトで確かめたものです。`}{h.note || '天候や点検で運休することがあります。'}<a href={h.url} target="_blank" rel="noreferrer">公式の時刻表</a></p>;
 /** 予約のいるバスの注意と、時刻表の出どころ。正しさの保証がないことも書く */
 function BusCredit({ t }: { t: RailTrip }) {
-  const src = [...new Set(t.legs.flatMap((l) => (l.src ? [l.src] : [])))]; const mine = t.legs.some((l) => l.mine); if (!src.length) return mine ? <OwnCredit /> : null;
+  const src = [...new Set(t.legs.flatMap((l) => (l.src && !l.hand ? [l.src] : [])))]; const hand = [...new Map(t.legs.flatMap((l) => (l.hand ? [[l.hand.name, l.hand] as const] : []))).values()]; const mine = t.legs.some((l) => l.mine); if (!src.length && !hand.length) return mine ? <OwnCredit /> : null;
   return <>{t.legs.some((l) => l.book) && <p className="notice flat">要予約の便を含みます。乗る前に、運行する会社や市町村の案内で予約の方法を確かめてください。</p>}
-    <p className="hint">時刻は{src.join('、')}の公開データを加工したものです。臨時の変更などで、実際と違うことがあります。</p>{mine && <OwnCredit />}</>;
+    {hand.map((h) => <HandCredit key={h.name} h={h} />)}{src.length > 0 && <p className="hint">{hand.length ? 'ほかの' : ''}時刻は{src.join('、')}の公開データを加工したものです。臨時の変更などで、実際と違うことがあります。</p>}{mine && <OwnCredit />}</>;
 }
 const PlatformCredit = () => <p className="hint">番線は、ふだん使われているものです。変わることがあるので、乗る日の駅の案内で確かめてください。<a href="https://ja.wikipedia.org/" target="_blank" rel="noreferrer">ウィキペディア</a>の各駅の記事をもとにしています(<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>)。</p>;
 /** 目安の運賃と特急料金を、同じ駅と時刻で確かめられるようにする */

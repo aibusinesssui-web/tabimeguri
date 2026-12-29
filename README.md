@@ -27,6 +27,7 @@ npm run dev
 - 番線は時刻表に入っていないため、日本語版ウィキペディアの各駅の記事にある「のりば」の表から、路線と向きごとにふだん使われる番線を取り出しています(`public/data/platforms.json`、約6,100駅。`scripts/fetch_platforms.py` で記事を取り、`scripts/build_platforms.py` で作成)。どの便に当てはまるかは `src/lib/platform.ts` が決め、はっきりしないときは出しません。その日の変更は反映されません
 - 号車のメモ(`src/lib/cars.ts`)は、自分で書き残したものを、同じ路線・同じ向き・同じ乗り換えのときに出します。端末に保存し、同期とバックアップに含みます
 - 自分で登録した路線(`src/lib/lines.ts`、`src/ui/LineForm.tsx`)は、停留所・時刻・曜日・運賃を端末に保存し、直通の便としても、電車やほかのバスとの乗り継ぎにも使います。同期とバックアップに含みます。外のサービスには送りません
+- 公開データのないケーブルカーやロープウェイなど17路線は、各社の公式ページで確かめた時刻と運賃を `scripts/rail_hand.json` に手で入れています。`scripts/rail_hand.py` が日ごとの運行に直してバスと同じ検索に加え、毎週、公式ページが変わっていないかを見ます(決まりの確認は `python scripts/test_rail_hand.py`)。便には確かめた日と公式ページへのリンクを付けます
 - まだ時刻表を載せていないバスは、国土数値情報のバス停留所データ(2022年、541の会社や市町村、約15万3千か所)から `public/data/nobus/` を作り(`scripts/build_nobus.py`)、同じ系統が出発地と目的地の近くを通るときなどに、便の一覧の上で知らせます(`src/lib/missing.ts`)。バスの時刻表を足したら作り直します
 - Transitous に入っていないバスと船は、[GTFSデータリポジトリ](https://gtfs-data.jp/)と、会社や都道府県のページ(`scripts/bus_sources.json`。場所を探すのに [Transitland Atlas](https://github.com/transitland/transitland-atlas) を使用)で公開されている時刻表を `scripts/fetch_bus.py` と `scripts/build_bus.py` で小さくまとめ(`public/data/bus/`)、`functions/api/bus.js` が頼まれた区間の便だけを返します。アプリ側の `src/lib/bus.ts` が電車の便とつなぎます。`scripts/check_bus.py` で元のデータと突き合わせてから入れます。会社ごとの使用条件は `public/data/bus/feeds.json` にあり、CC BY-SA 2.1 JP のもの(鳥取県の公開分)を加工した部分は、同じ CC BY-SA 2.1 JP で使えます。
 - 駅の画面の発車時刻も Transitous から取ります。遅れと運休は入りません。

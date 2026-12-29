@@ -149,10 +149,11 @@ def convert(m):
         profs = sorted({t[1] for t in trips}); svcs = sorted({cal[t[2]] for t in trips}); names = [clean_stop(stops[s]['stop_name']) for s in ids]; pole = [nfkc(stops[s].get('platform_code')) for s in ids]
         color = r.get('route_color', '').lower(); g = shape_of(shapes, sid, pos); ft = fares.table(rid, [stops[s].get('zone_id') or s for s in ids]); q = []
         for k, p in enumerate(pos):
-            s = station(p, names[k])
+            # 手入力の路線は、ほかの交通で来る駅が決まっている。山の上の駅を「電車で行ける駅」にしない
+            s = ((names[k], *p) if stops[ids[k]]['stop_name'] in m['gate'] else None) if 'gate' in m else station(p, names[k])
             if s and (not q or q[-1][1] != s[0]): q.append([k, s[0], s[1], s[2]])
         o = {'i': 0, 'r': line_name(r, ag), 'g': ag, 'h': clean_stop(head), 'n': names, 'x': pack(pos), 'o': [list(p) for p in profs], 's': svcs, 't': sorted([t[0], profs.index(t[1]), svcs.index(cal[t[2]])] for t in trips)}
-        if (w := {'4': 'ferry', '1000': 'ferry', '1200': 'ferry', '0': 'train', '1': 'train', '2': 'train'}.get(r.get('route_type'))): o['w'] = w
+        if (w := {'4': 'ferry', '1000': 'ferry', '1200': 'ferry', '0': 'train', '1': 'train', '2': 'train', '5': 'cable', '7': 'cable', '1400': 'cable', '6': 'rope', '1300': 'rope'}.get(r.get('route_type'))): o['w'] = w
         if re.fullmatch('[0-9a-f]{6}', color) and color not in ('ffffff', '000000'): o['c'] = color
         if set(flag) != {'0'}: o['b'] = flag
         if m.get('book'): o['k'] = 1
@@ -176,14 +177,16 @@ def build(work, out):
         if not made[m['file']]: print('  期間外', m['name'], m['file']); continue
         end, l = made[m['file']]
         if feeds and feeds[-1]['n'] == nfkc(m['name']): flush()  # 期間の違う版は、同じファイルに混ぜない
-        i = len(feeds); feeds.append({'n': nfkc(m['name']), 'o': nfkc(m['org']), 'l': m['license'], 'u': m['url'], 'a': m['at'], **({'b': m['by']} if m.get('by') else {}), 'e': end})
+        i = len(feeds); feeds.append({'n': nfkc(m['name']), 'o': nfkc(m['org']), 'l': m['license'], 'u': m['url'], 'a': m['at'], **({'b': m['by']} if m.get('by') else {}), **({'h': m['hand']} if 'hand' in m else {}), **({'x': 1} if m.get('changed') else {}), 'e': end})
         for o, pos, t, n in l:
             o['i'] = i; size and size + t > ROOM and flush(); pid = files * 1000 + len(box); box.append(o); size += t; total[0] += n; total[1] += 1; places.append((o, pos))
             for k, (p, name) in enumerate(zip(pos, o['n'])): tiles[(math.floor(p[1] * 10), math.floor(p[0] * 10))].setdefault((name, *p), []).extend((pid, k))
     flush(); far = link(places)
     for k, b in enumerate(books): (out / f'p/{k}.json').write_text(json.dumps({'d': base.isoformat(), 'p': b}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     for (y, x), l in tiles.items(): (out / f't/{y}_{x}.json').write_text(json.dumps([[n, a, b, v] for (n, a, b), v in sorted(l.items())], ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-    (out / 'feeds.json').write_text(json.dumps({'at': meta['date'], 'd': base.isoformat(), 'days': [[min(x.find('1') for x in v), max(x.rfind('1') for x in v)] for v in ([x for o in b for x in o['s'] if '1' in x] for b in books)], 'cells': sorted(f'{y}_{x}' for y, x in tiles), 'feeds': feeds}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    # ケーブルカーなどの、ほかの交通で来る駅。少し遠くても歩いて使えるよう、バス停の区画とは別に書いておく
+    hill = [[k * 1000 + i, *q] for k, b in enumerate(books) for i, o in enumerate(b) if o.get('w') in ('cable', 'rope') and 'h' in feeds[o['i']] for q in ([x[0], x[2], x[3]] for x in o.get('q', []))]
+    (out / 'feeds.json').write_text(json.dumps({'at': meta['date'], 'd': base.isoformat(), 'hill': hill, 'days': [[min(x.find('1') for x in v), max(x.rfind('1') for x in v)] for v in ([x for o in b for x in o['s'] if '1' in x] for b in books)], 'cells': sorted(f'{y}_{x}' for y, x in tiles), 'feeds': feeds}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     n = sum(f.stat().st_size for f in out.rglob('*.json')); print(f'バスを1回乗り継いで駅と行き来できるまとまり {far}'); print(f'会社や路線網 {len(feeds)} 便 {total[0]} まとまり {total[1]} バス停 {sum(map(len, tiles.values()))} 区画 {len(tiles)} 便のファイル {files} 合計 {n // 1024}KB 最大の区画 {max(f.stat().st_size for f in (out / "t").iterdir()) // 1024}KB')
 
 def link(places):

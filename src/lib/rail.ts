@@ -9,9 +9,9 @@ import type { LatLon } from './types';
 /** 電車・バスの時刻つきの経路。Transitous(公開の時刻表を集めた無料の経路検索)に聞く。時刻はすべてミリ秒で持ち、日本時間で出す */
 export interface RailStop extends LatLon { name: string; t: number }
 export interface RailLeg {
-  walk: boolean; from: RailStop; to: RailStop; line: string; /** 種別や列車名 */ sub: string; head: string; color: string; icon: 'train' | 'bus' | 'ferry' | 'walk';
+  walk: boolean; from: RailStop; to: RailStop; line: string; /** 種別や列車名 */ sub: string; head: string; color: string; icon: 'train' | 'bus' | 'ferry' | 'cable' | 'rope' | 'walk';
   /** 特急料金など、乗車券のほかにお金がかかる */ paid: boolean; agency: string; /** 新幹線 */ fast: boolean; mid: RailStop[]; path: [number, number][]; metres: number;
-  /** 時刻表に書かれた運賃。分からなければ null */ yen?: number | null; /** 時刻表の出どころ */ src?: string; /** 自分で登録した路線の番号 */ mine?: string; /** 前もって予約がいる */ book?: boolean; /** 歩く道を調べていない。両端を結んだだけの線 */ rough?: boolean;
+  /** 時刻表に書かれた運賃。分からなければ null */ yen?: number | null; /** 時刻表の出どころ */ src?: string; /** 公式ページを見て手で入れた時刻表 */ hand?: { name: string; at: string; url: string; note: string; /** 公式ページの内容が変わったらしい */ changed?: boolean }; /** 自分で登録した路線の番号 */ mine?: string; /** 前もって予約がいる */ book?: boolean; /** 歩く道を調べていない。両端を結んだだけの線 */ rough?: boolean;
 }
 export interface RailTrip { id: string; dep: number; arr: number; changes: number; walk: number; paid: boolean; legs: RailLeg[] }
 export interface RailAsk { from: LatLon; to: LatLon; at: number; by: 'dep' | 'arr'; /** 新幹線・特急を使わない */ local: boolean; kmh: number; /** 自宅などの場所は、番地までは送らない */ blur?: { from?: boolean; to?: boolean } }

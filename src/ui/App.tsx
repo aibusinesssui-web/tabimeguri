@@ -435,7 +435,7 @@ export function App() {
   if (navView && nav && ds && !over) {
     label = nav.toName ? `${nav.toName}への経路` : '経路をさがす'; page = `nav:${nav.edit ?? nav.toName}`;
     header = going ? <GuideHead g={guide} onEnd={endGuide} /> : byRail && !nav.edit ? <RailHead state={rail} trip={trainTrip} fares={railFares} onStep={stepRail} /> : <RouteHead s={nav} answer={navAnswer} kmh={kmh} onGo={startGuide} />;
-    body = nav.edit ? <RoutePicker s={nav} set={editNav} ds={ds} stations={stations} marks={marks} me={me} center={view?.center ?? null} locating={locating} onLocate={locate} /> : byRail ? <RailNav s={nav} set={editNav} state={rail} trip={trainTrip} fares={railFares} onStep={stepRail} /> : <NavPanel s={nav} set={editNav} want={navWant} answer={navAnswer} me={me} />;
+    body = nav.edit ? <RoutePicker s={nav} set={editNav} ds={ds} stations={stations} marks={marks} me={me} center={view?.center ?? null} locating={locating} onLocate={locate} /> : byRail ? <RailNav s={nav} set={editNav} ask={railAsk} state={rail} trip={trainTrip} fares={railFares} onStep={stepRail} /> : <NavPanel s={nav} set={editNav} want={navWant} answer={navAnswer} me={me} />;
   } else if (shop) {
     label = shop.name; page = `spot:${shop.id}`;
     header = <div className="bar card"><ShopHead shop={shop} me={me} /><button className="round" aria-label={over ? '経路に戻る' : '閉じる'} onClick={() => (over ? closeOver() : closeAll())}><IconClose size={18} /></button></div>;

@@ -87,7 +87,7 @@ export function Settings({ ds, offered, onUsed, me, locating, onLocate, onOwn, o
         <li><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap contributors</a> 地図、駅、自然物、店、営業時間、支払い方法(ODbL)</li>
         <li><a href="https://openfreemap.org" target="_blank" rel="noreferrer">OpenFreeMap</a> 地図の配信</li>
         <li><a href="https://transitous.org/sources/" target="_blank" rel="noreferrer">Transitous</a> 電車とバスの時刻表、経路。調べるときに、出発地と目的地の位置を送ります(自宅などは約100mの範囲にぼかします)</li>
-        <li><a href="https://gtfs-data.jp/" target="_blank" rel="noreferrer">GTFSデータリポジトリ</a>と、バス会社や市町村、都道府県が公開しているデータ 上に入っていないバスの時刻表と運賃を加工。探すのに<a href="https://github.com/transitland/transitland-atlas" target="_blank" rel="noreferrer">Transitland</a>の一覧(CC BY 4.0)を使用<BusFeeds /></li>
+        <li><a href="https://gtfs-data.jp/" target="_blank" rel="noreferrer">GTFSデータリポジトリ</a>と、バス会社や市町村、都道府県が公開しているデータ 上に入っていないバスの時刻表と運賃を加工。探すのに<a href="https://github.com/transitland/transitland-atlas" target="_blank" rel="noreferrer">Transitland</a>の一覧(CC BY 4.0)を使用。公開データのないケーブルカーなどは、各社の公式サイトで確かめて入力<BusFeeds /></li>
         <li><a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html" target="_blank" rel="noreferrer">国土数値情報(鉄道データ)</a>(国土交通省)を加工 鉄道の路線名、駅の間の距離(CC BY 4.0)</li>
         <li><a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P11-2022.html" target="_blank" rel="noreferrer">国土数値情報(バス停留所データ、2022年)</a>(国土交通省)を加工 まだ時刻表を載せていないバスの案内(CC BY 4.0)</li>
         <li><a href="https://github.com/Subara3/manabi-no-unchin" target="_blank" rel="noreferrer">まなびの運賃</a>(Subara3、CC BY 4.0)を加工 私鉄や地下鉄の運賃表。<a href="https://www.swa785.net/pub/mars/" target="_blank" rel="noreferrer">MARS for Windows</a>(SWA) JRの営業キロ。運賃はこれらをもとに計算した目安です</li>

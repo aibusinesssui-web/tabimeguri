@@ -1,13 +1,15 @@
 """経路検索のもとになる Transitous に入っていないバスと船の時刻表を集める。
 
 使い方: python fetch_bus.py <作業フォルダー> [控えのフォルダー]
-もとは2つ。
+もとは3つ。
 - GTFSデータリポジトリ(gtfs-data.jp)  Transitous の一覧にないものをすべて
 - 会社や都道府県がそれぞれのページで公開しているもの  scripts/bus_sources.json に書いた分。ファイルの場所は Transitland の一覧の最新版を使う
+- 公開データのないケーブルカーなど  scripts/rail_hand.json に手で入れた時刻表。rail_hand.py が同じ形にする
 今使われている版と、これから切り替わる版の両方を取り、切り替わりの日で使い分けられるように feeds.json へ書く。
 控えのフォルダーを渡すと、取れなかった配布元の分は前に取ったファイルを使う
 """
 import csv, datetime as dt, io, json, pathlib, re, sys, time, urllib.error, urllib.parse, urllib.request, zipfile
+import rail_hand
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 
@@ -97,5 +99,6 @@ def scattered(work, today, keep):
 def main():
     work = pathlib.Path(sys.argv[1]); work.mkdir(parents=True, exist_ok=True); today = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=9)).date().isoformat()
     with ThreadPoolExecutor(2) as e: a = e.submit(shared, work, today); b = e.submit(scattered, work, today, pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else None); got = a.result() + b.result()
+    got += rail_hand.add(work, today)
     (work / 'feeds.json').write_text(json.dumps({'date': today, 'feeds': got}, ensure_ascii=False, indent=1), encoding='utf-8')
 if __name__ == '__main__': main()

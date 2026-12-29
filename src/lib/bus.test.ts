@@ -3,7 +3,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { direct, hubs, linked, pack } from '../../functions/_lib/bus.js';
 // @ts-expect-error 配信元で動くJavaScript
 import { onRequestGet } from '../../functions/api/bus.js';
-import { busJoined, merged, runsOf, tripOf, withAccess, withEgress, type BusAnswer } from './bus';
+import { busJoined, merged, onward, runsOf, tripOf, withAccess, withEgress, type BusAnswer } from './bus';
 import { FareBook } from './fare';
 import type { RailAsk, RailLeg, RailTrip } from './rail';
 
@@ -99,4 +99,32 @@ describe('電車とバスをつなぐ', () => {
     const a: RailAsk = { from: at(34.8), to: at(35.1), at: T('09:00'), by: 'dep', local: false, kmh: 4.8 }; let n = 0; const got = await busJoined(a, [], async (x) => { n++; expect(x.to).toMatchObject({ lat: 35, lon: 135 }); return [train('09:40', 119)]; });
     expect(n).toBe(1); expect(got.map((t) => [t.dep, t.arr])).toEqual([[T('09:10'), T('10:40')]]);
   });
+});
+
+describe('ケーブルカーとロープウェイ', () => {
+  // ふもと - 中の駅 =(2分で接続)= 中の駅 - 山頂。平地なら歩いてもすぐの短さ
+  const D: Record<string, unknown> = {
+    'feeds.json': { at: '2027-01-05', d: '2027-01-05', days: [[1, 2]], cells: ['350_1350'], hill: [[0, 0, 135, 35]], feeds: [{ n: '山ケーブル', o: '山の会社', a: '2027-01-04', h: '火曜は運休です。', u: 'https://example.jp/t' }] },
+    't/350_1350.json': [['ふもと', 135, 35, [0, 0]], ['中の駅', 135, 35.007, [0, 1, 1, 0]], ['山頂', 135, 35.014, [1, 1]]],
+    'p/0.json': { d: '2027-01-05', p: [
+      { i: 0, r: '山ケーブル', g: '山の会社', h: '中の駅', w: 'cable', n: ['ふもと', '中の駅'], x: pack([[135, 35], [135, 35.007]]), o: [[0, 6]], s: ['0110000'], t: [[600, 0, 0], [620, 0, 0]], f: 430, q: [[0, 'ふもと', 135, 35]] },
+      { i: 0, r: '山ロープ', g: '山の会社', h: '山頂', w: 'rope', n: ['中の駅', '山頂'], x: pack([[135, 35.007], [135, 35.014]]), o: [[0, 3]], s: ['0110000'], t: [[608, 0, 0], [628, 0, 0]], f: 210 },
+    ] },
+  };
+  const get = async (p: string) => D[p] ?? null; const q = { from: at(35), to: at(35.014), t0: T('09:50'), t1: T('10:30'), reach: 1500 };
+  it('歩いてもすぐに見える短い区間でも出し、出どころに公式ページと注意を付ける', async () => {
+    const r = await direct(get, { ...q, to: at(35.007) }); expect(r.trips).toHaveLength(2); expect(r.feeds[0]).toMatchObject({ h: '火曜は運休です。', u: 'https://example.jp/t' }); const leg = runsOf(r, { name: 'A', ...at(35) }, { name: 'B', ...at(35.007) })[0]!.legs[1]!; expect(leg.icon).toBe('cable'); expect(leg.hand).toEqual({ name: '山ケーブル', at: '2027-01-04', url: 'https://example.jp/t', note: '火曜は運休です。' });
+  });
+  it('途中の駅から山頂まで長く歩かせず、2分の接続で乗り継ぐ', async () => {
+    expect((await direct(get, q)).trips).toHaveLength(0); const r = await linked(get, q); expect(r.joins.map((j: number[]) => [j[1], j[4]])).toEqual([[T('10:00'), T('10:08')], [T('10:20'), T('10:28')]]);
+  });
+  it('駅からふもとまで長く歩く便にも、行きと帰りでつなぐ', async () => {
+    const S = (name: string, lat: number, t: string) => ({ name, ...at(lat), t: T(t) }); const L = (walk: boolean, a: ReturnType<typeof S>, b: ReturnType<typeof S>): RailLeg => ({ walk, from: a, to: b, line: walk ? '' : '本線', sub: '', head: '', color: '', icon: walk ? 'walk' : 'train', paid: false, agency: '', fast: false, mid: [], path: [], metres: walk ? 1500 : 0 });
+    const up = runsOf(await direct(get, { ...q, to: at(35.007) }), { name: 'START', ...at(35) }, { name: 'END', ...at(35.007) }); const go = onward(tripOf([L(false, S('町', 34.9, '09:20'), S('駅', 34.986, '09:35')), L(true, S('駅', 34.986, '09:35'), S('END', 35, '09:58'))]), up, 'to')!;
+    expect(go.legs.map((l) => `${l.from.name}${l.walk ? '~' : '-'}${l.to.name}`)).toEqual(['町-駅', '駅~ふもと', 'ふもと-中の駅']); expect(go.arr).toBe(T('10:06')); expect(go.walk).toBe(23);
+    const down = [{ ...up[0]!, dep: T('10:00'), arr: T('10:06') }]; const back = onward(tripOf([L(true, S('START', 35, '10:10'), S('駅', 34.986, '10:33')), L(false, S('駅', 34.986, '10:40'), S('町', 34.9, '10:55'))]), down, 'from')!; expect(back.dep).toBe(T('10:00')); expect(back.legs.map((l) => l.walk)).toEqual([false, true, false]);
+    expect(onward(tripOf([L(false, S('町', 34.9, '10:20'), S('駅', 34.986, '10:35')), L(true, S('駅', 34.986, '10:35'), S('END', 35, '10:58'))]), up, 'to')).toBeNull();
+  });
+  it('ふもとの駅へは、バス停より遠くからでも歩く', async () => { const far = { ...q, to: at(35.007), reach: 1000 }; expect((await direct(get, { ...far, from: at(34.988) })).ways[0].ma).toBeGreaterThan(1500); expect((await direct(get, { ...far, from: at(34.982) })).trips).toHaveLength(0); });
+  it('山の上の駅は、電車で行ける駅として勧めない', async () => { expect((await hubs(get, { at: at(35.007), side: 'to', t0: q.t0, t1: q.t1, reach: 1500 })).map((h: { name: string }) => h.name)).toEqual(['ふもと']); });
 });
