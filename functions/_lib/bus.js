@@ -46,7 +46,7 @@ async function patterns(load, ids) {
 }
 const canRide = (p, i) => !p.b || p.b[i] !== '1'; const canLeave = (p, i) => !p.b || p.b[i] !== '2';
 /** ケーブルカーとロープウェイ。まわりは急な山道なので、平地と同じ速さでは歩けない */
-const hill = (p) => p.w === 'cable' || p.w === 'rope'; const CLIMB = 600;
+const hill = (p) => p.w === 'cable' || p.w === 'rope' || p.u === 1; const CLIMB = 600;
 /** 山の途中の駅からは、遠くまで歩かせない。ほかの交通で来る駅(q)はふつうに歩ける */
 const onFoot = (p, k, m) => !hill(p) || m <= CLIMB || !!p.q?.some((x) => x[0] === k);
 /** 乗る停留所と降りる停留所を、歩く長さの合計が短いように選ぶ */

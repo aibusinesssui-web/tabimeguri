@@ -154,6 +154,7 @@ def convert(m):
             if s and (not q or q[-1][1] != s[0]): q.append([k, s[0], s[1], s[2]])
         o = {'i': 0, 'r': line_name(r, ag), 'g': ag, 'h': clean_stop(head), 'n': names, 'x': pack(pos), 'o': [list(p) for p in profs], 's': svcs, 't': sorted([t[0], profs.index(t[1]), svcs.index(cal[t[2]])] for t in trips)}
         if (w := {'4': 'ferry', '1000': 'ferry', '1200': 'ferry', '0': 'train', '1': 'train', '2': 'train', '5': 'cable', '7': 'cable', '1400': 'cable', '6': 'rope', '1300': 'rope'}.get(r.get('route_type'))): o['w'] = w
+        if r.get('route_type') == '714': o['u'] = 1   # ロープウェイなどの代わりに走るバス。山を上がるので、歩ける近さでも出す
         if re.fullmatch('[0-9a-f]{6}', color) and color not in ('ffffff', '000000'): o['c'] = color
         if set(flag) != {'0'}: o['b'] = flag
         if m.get('book'): o['k'] = 1
@@ -187,7 +188,7 @@ def extras(feeds, books, places, feed0=0, book0=0):
     hill = [[pid, x[0], x[2], x[3]] for pid, o, _ in hand if o.get('w') in ('cable', 'rope') for x in o.get('q', [])]
     # 船で渡った先の桟橋も、遠くまで歩いて使う
     hill += [[pid, k, *p] for pid, o, pos in hand if o.get('w') == 'ferry' for k, p in enumerate(pos) if k not in [x[0] for x in o.get('q', [])]]
-    rise = [pid for pid, (o, _) in zip(ids, places) if o.get('w') in ('cable', 'rope')]
+    rise = [pid for pid, (o, _) in zip(ids, places) if o.get('w') in ('cable', 'rope') or o.get('u')]
     return hill, rise, [[min(x.find('1') for x in v), max(x.rfind('1') for x in v)] for v in ([x for o in b for x in o['s'] if '1' in x] for b in books)]
 def on_foot(metas, spot):
     """桟橋からロープウェイの駅までのように、離れていても歩いて乗り継ぐ所。[lon, lat, lon, lat, 分]"""
