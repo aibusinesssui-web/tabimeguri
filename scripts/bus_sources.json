@@ -1804,5 +1804,48 @@
   "license": "CC BY 4.0",
   "url": "https://www.kotsu.city.sendai.jp/bus/index.html",
   "file": "https://api-public.odpt.org/api/v4/files/odpt/SendaiMunicipal/bus_realtime_information.zip?date=current"
+ },
+ {
+  "id": "hoda-40e699d6",
+  "name": "あつまバス",
+  "org": "あつまバス",
+  "license": "CC BY 4.0",
+  "url": "https://www.atsumabus.com/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/40e699d6-03c7-4191-b328-5e9c13841ab2/download/atsuma_bus.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "hoda-120a024f",
+  "name": "白老町コミュニティバス",
+  "org": "白老町",
+  "license": "CC BY 4.0",
+  "url": "http://www.town.shiraoi.hokkaido.jp/docs/2013012100055/",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/120a024f-c2b5-4183-aa90-802398e010fd/download/shiraoicho_com.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "hoda-edc6b615",
+  "name": "おびうん観光",
+  "org": "おびうん観光",
+  "license": "CC BY 4.0",
+  "url": "http://www.obiun.co.jp/bus/index.html",
+  "file": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/edc6b615-7308-4bd0-bfe4-6b3a510f9fc0/download/obiun-kanko.zip",
+  "by": "ジョルダン作成"
+ },
+ {
+  "id": "f-和歌山バス那賀",
+  "name": "和歌山バス那賀",
+  "org": "和歌山バス那賀",
+  "license": "CC BY 4.0",
+  "url": "https://wakayamabusnaga.com/",
+  "file": "https://loc.bus-vision.jp/gtfs_v2/wakayamabusnaga/gtfsFeed"
+ },
+ {
+  "id": "f-那智勝浦町",
+  "name": "那智勝浦町営バス",
+  "org": "那智勝浦町",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.nachikatsuura.wakayama.jp/info/619",
+  "file": "https://www.town.nachikatsuura.wakayama.jp/div/sangyo/dload/Nachikatsuura_gtfsjp_20261001.zip"
  }
 ]

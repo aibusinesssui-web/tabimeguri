@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { tripLink } from './share';
 import { parseTrips } from './trip';
-import { atMinute, beside, bestOf, dayOf, edgeOf, fromField, hm, inkOn, lineFinder, pack, railUrl, readBoard, readPlan, sortTrips, tagsOf, toField, toMove, trainName, unpack, type Lines, type RawLeg, type RawPlan } from './rail';
+import { atMinute, beside, bestOf, dayOf, edgeOf, fromField, hm, inkOn, lineFinder, noDetour, pack, railUrl, readBoard, readPlan, sortTrips, tagsOf, toField, toMove, trainName, unpack, type Lines, type RawLeg, type RawPlan } from './rail';
 
 const find = lineFinder(JSON.parse(readFileSync('public/data/lines.json', 'utf8')) as Lines);
 const T = (h: string) => new Date(Date.parse(`2027-01-12T${h}:00+09:00`)).toISOString();
@@ -75,4 +75,8 @@ describe('駅の発車案内', () => {
     const x = (h: string, to: { name: string; lat: number; lon: number }, more = {}) => ({ place: { ...P.京都, departure: T(h) }, tripTo: to, mode: 'REGIONAL_RAIL', headsign: to.name, agencyName: 'JR', routeType: 106, routeShortName: '1', ...more });
     const b = readBoard({ stopTimes: [x('10:30', P.奈良), x('10:05', P.奈良), x('10:01', P.京都), x('10:02', P.大阪, { cancelled: true }), x('10:20', P.大阪)] }, find); expect(b.map((r) => [r.head, r.times.length])).toEqual([['奈良', 2], ['大阪', 1]]); expect(hm(b[0]!.times[0]!)).toBe('10:05'); expect(readBoard({}, null)).toEqual([]);
   });
+});
+it('歩ける近さなのに、遠くへ行って戻ってくる便は出さない', () => {
+  const t = (id: string, min: number) => ({ id, dep: atMinute('2027-01-20', 600), arr: atMinute('2027-01-20', 600 + min), changes: 0, walk: 5, paid: false, legs: [] }); const l = [t('a', 20), t('b', 334), t('c', 58)]; const go = (km: number) => noDetour(l, { from: { lat: 33.6, lon: 135.94 }, to: { lat: 33.6 + km / 111, lon: 135.94 }, kmh: 4.8 }).map((x) => x.id);
+  expect(go(1.5)).toEqual(['a', 'c']); expect(go(12)).toEqual(['a', 'b', 'c']); // 遠いときは、時間がかかる便も手がかりとして残す
 });

@@ -188,6 +188,7 @@ it('公開していない路線は、番号をずらして重ね、ふだんの�
   const shut = { d: '2027-01-02', hill: [], rise: [5000000], walks: [], days: { 5000: [4, 4] }, feeds: { 1000: { n: '山ロープ', o: '', l: '', u: '', a: '2027-01-04', e: '', h: '' } }, t: { '350_1350': [['ふもと', 135, 35.03, [5000000, 0]], ['山', 135, 35.06, [5000000, 1]]] }, p: { 5000: { d: '2027-01-02', p: [{ ...one(1000, '山ロープ', 35.03, 35.06, 620, 'rope'), s: ['0000100'] }] } } };
   const load = async (p: string) => D[p] ?? null; const q = { from: at(35), to: at(35.06), t0: T('09:30'), t1: T('12:00') };
   expect((await linked(load, q)).joins).toHaveLength(0); const d = await linked(overlay(load, shut), q); expect(d.joins).toHaveLength(1); expect(d.feeds.map((f: { n: string }) => f.n)).toEqual(['バス', '山ロープ']);
+  const text = (o: object) => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, JSON.stringify(v)])); expect(await linked(overlay(load, { ...shut, t: text(shut.t), p: text(shut.p) }), q)).toEqual(d); // 区画ごとに文字のまま入っていても同じ
 });
 
 it('ケーブルカーなどの乗り場へは、まず15分まで歩く便で探す', () => {

@@ -202,12 +202,16 @@ function keep(a: RailAsk, trips: RailTrip[]) {
   try { localStorage.setItem(KEY, `[${out.join(',')}]`); } catch { try { localStorage.removeItem(KEY); } catch { /* 保存できない環境 */ } }
 }
 let finder: Promise<Finder | null> | null = null;
+/** 歩いて1時間半までの近さなのに、歩く3倍を超える時間がかかる便(遠くまで行って戻ってくるもの)は外す */
+export function noDetour(trips: RailTrip[], a: Pick<RailAsk, 'from' | 'to' | 'kmh'>): RailTrip[] {
+  const foot = ((distanceKm(a.from, a.to) * 1.3) / a.kmh) * 60 * MIN; return foot > 90 * MIN ? trips : trips.filter((t) => t.arr - t.dep <= Math.max(60 * MIN, foot * 3));
+}
 const loadFinder = () => (finder ??= fetch('/data/lines.json').then((r) => { if (!r.ok) throw new Error(); return r.json() as Promise<Lines>; }).then(lineFinder).catch(() => { finder = null; return null; }));
 type Got = { plan: RawPlan; trips: RailTrip[]; wide: number } | RailFail;
 async function call(a: RailAsk, page?: string, wide = 0): Promise<Got> {
   try {
     const find = loadFinder(); const r = await fetch(railUrl(a, page, REACH[wide]), { signal: AbortSignal.timeout(25_000), credentials: 'omit' }); if (r.status === 429 || r.status === 503) return 'busy'; const plan = (await r.json()) as RawPlan;
-    if (!r.ok) return /outside of loaded timetable/.test(plan.error ?? '') ? 'out' : 'net'; const trips = readPlan(plan, await find); return trips.length || page || wide === REACH.length - 1 ? { plan, trips, wide } : await call(a, undefined, wide + 1);
+    if (!r.ok) return /outside of loaded timetable/.test(plan.error ?? '') ? 'out' : 'net'; const trips = noDetour(readPlan(plan, await find), a); return trips.length || page || wide === REACH.length - 1 ? { plan, trips, wide } : await call(a, undefined, wide + 1);
   } catch { return 'net'; }
 }
 function settle(a: RailAsk, k: string, got: Got, dir?: 'prev' | 'next') {

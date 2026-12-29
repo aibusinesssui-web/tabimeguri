@@ -7,6 +7,7 @@ import csv, datetime as D, io, json, pathlib, random, sys, zipfile
 csv.field_size_limit(10**9); work = pathlib.Path(sys.argv[1]); new = pathlib.Path('public/data/bus'); old = pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else None
 bad = []; meta = json.loads((new / 'feeds.json').read_text()); src = json.loads((work / 'feeds.json').read_text())
 hid = pathlib.Path('functions/_closed/bus.js'); shut = json.loads(hid.read_text().split('export default ', 1)[1].rstrip(';\n')) if hid.exists() else {'feeds': {}, 'p': {}}  # 公開しない路線。番号は1000から
+for k in ('t', 'p'): shut[k] = {a: json.loads(b) if isinstance(b, str) else b for a, b in shut.get(k, {}).items()}
 wide = [f for f in src['feeds'] if not f.get('closed')]; kept = [f for f in src['feeds'] if f.get('closed')]; at = {f['file']: i for i, f in enumerate(wide)} | {f['file']: 1000 + i for i, f in enumerate(kept)}
 if (len(meta['feeds']), len(shut['feeds'])) != (len(wide), len(kept)): bad.append(f"路線網の数が違う {len(meta['feeds'])}+{len(shut['feeds'])} / {len(wide)}+{len(kept)}")
 for f in kept:  # 公開する側に混ざっていないか

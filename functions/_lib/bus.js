@@ -28,7 +28,8 @@ export function overlay(load, c) {
     for (const [k, [a, b]] of Object.entries(c.days)) days[k] = [a - late, b - late]; for (const [k, f] of Object.entries(c.feeds)) feeds[k] = f;
     return { ...m, days, feeds, hill: [...(m.hill ?? []), ...c.hill], rise: [...(m.rise ?? []), ...c.rise], walks: [...(m.walks ?? []), ...c.walks], cells: [...new Set([...m.cells, ...Object.keys(c.t)])] };
   };
-  return async (path) => { if (path === 'feeds.json') return (all ??= list()); const [, kind, k] = /^(\w)\/(.+)\.json$/.exec(path); if (kind === 'p') return c.p[k] ?? load(path); const own = c.t[k]; const l = await load(path); return own ? [...(l ?? []), ...own] : l; };
+  const read = new Map(); const open = (kind, k) => { const v = c[kind][k]; if (typeof v !== 'string') return v; const at = kind + k; if (!read.has(at)) read.set(at, JSON.parse(v)); return read.get(at); }; // 中身は文字のまま持っていて、要る区画だけを開く
+  return async (path) => { if (path === 'feeds.json') return (all ??= list()); const [, kind, k] = /^(\w)\/(.+)\.json$/.exec(path); if (kind === 'p') return open('p', k) ?? load(path); const own = open('t', k); const l = await load(path); return own ? [...(l ?? []), ...own] : l; };
 }
 /** 近くのバス停を通る便のまとまり。番号ごとに [何番目の停留所, 直線の距離] の一覧 */
 async function near(load, p, reach, meta, t0, t1) {
