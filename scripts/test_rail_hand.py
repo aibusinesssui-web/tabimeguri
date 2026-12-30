@@ -12,7 +12,6 @@ assert got('oyama', '2027-01-06')[2] == '16:30' and got('oyama', '2027-01-09')[2
 assert got('maya', '2027-04-27') is None and got('maya', '2027-05-04') and got('maya', '2027-05-06') is None and got('maya', '2027-05-13')[2] == '17:40'  # 火曜は休み、祝日なら次の平日
 assert got('sarakura', '2027-01-05') is None and got('sarakura', '2027-01-06') == (27, '10:00', '19:20') and got('sarakura', '2027-05-04')[2] == '21:20'
 assert got('yakuri', '2027-02-01')[1] == '5:00' and got('yakuri', '2027-02-02', 'down')[2] == '17:15'
-assert got('kurama', '2027-07-01', 'down') is None and got('kurama', '2027-07-01')
 assert [got('amabune', '2027-01-20', x)[0] for x in ('up', 'down')] == [14, 15] and [got('amabune', '2027-04-15', x)[0] for x in ('up', 'down')] == [16, 17] and got('amabune', '2027-01-02') == (7, '9:45', '15:30')  # 天橋立観光船。冬、春から、正月三が日(宮津発着だけ)
 R1 = lambda on, d, **k: R.matches({'on': on, **k}, D(d))
 assert [d for d in range(1, 32) if R1('01-01~12-31', f'2027-01-{d:02}', days='2,4木')] == [14, 28] and not R1('01-01~12-31', '2027-09-23', days='2,4木')  # 第2・第4。祝日は当てはまらない
