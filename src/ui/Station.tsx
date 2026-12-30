@@ -6,7 +6,7 @@ import { actions, shopCopy, spotStop, type Mark } from '../lib/store';
 import { AddToTrip } from './AddToTrip';
 import { IconFlag, IconOut, IconPlan, IconRoute, IconTrain } from './icons';
 
-const toward = (h: string) => (/(回り|方面|行|ゆき)$/.test(h) ? h : `${h}行き`);
+const toward = (h: string) => (/(回り|方面|行き?|ゆき)$/.test(h) ? h : `${h}行き`);
 /** 駅の画面。ここからの経路とここまでの経路、これから出る電車、通っている路線 */
 export function StationCard({ shop, mark, onGo }: { shop: Shop; mark?: Mark; onGo: (trip: string, day: string) => void }) {
   const [list, setList] = useState<Board[] | 'net' | null>(null); const [lines, setLines] = useState<string[]>([]); const [plan, setPlan] = useState(false); const [all, setAll] = useState(false); const [turn, setTurn] = useState(0); const now = useNow(); const copy = shopCopy(shop); const p = { lat: shop.lat, lon: shop.lon };

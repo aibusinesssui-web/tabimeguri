@@ -41,7 +41,7 @@ export function RailHead({ state, trip, fares, onStep }: { state: RailState; tri
 
 const KIND = { bus: IconBus, ferry: IconShip, cable: IconCable, rope: IconRope, train: IconTrain, walk: IconWalk };
 const Badge = ({ l }: { l: RailLeg }) => <span className="rail-badge" style={{ background: l.color, color: inkOn(l.color) }}>{createElement(KIND[l.icon], { size: 14 })}{l.line}</span>;
-const toward = (l: RailLeg) => (l.head ? (/(回り|方面|行|ゆき)$/.test(l.head) ? l.head : `${l.head}行き`) : '');
+const toward = (l: RailLeg) => (l.head ? (/(回り|方面|行き?|ゆき)$/.test(l.head) ? l.head : `${l.head}行き`) : '');
 
 /** ふだんの番線。分からない所は null */
 function usePlatforms(t: RailTrip | undefined): readonly (string | null)[] {
