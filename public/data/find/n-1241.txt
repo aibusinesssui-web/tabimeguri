@@ -1711,7 +1711,6 @@ Avnir二番館	134h118tuk	37	h6
 シャルマンフジ二色の浜	0uxlf0wwb8	4b	fs
 フィッシングマックス 二色の浜	0uxwu0wvmf	2t	fs
 ボートセンター二色の浜	0uxo20wv8y	59	fs
-二色の浜	0ux360wxzt	3g	fs
 フラワリータウン二色の浜A棟	0uy640wvnr	37	fs
 フラワリータウン二色の浜B棟	0uy600wvom	37	fs
 フラワリータウン二色の浜C棟	0uy780wvou	37	fs

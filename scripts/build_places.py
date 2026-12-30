@@ -10,6 +10,7 @@ from collections import Counter,defaultdict
 from multiprocessing import Pool
 import numpy as np, pyarrow.parquet as pq
 from scipy.spatial import cKDTree
+from drop_places import bad
 from names import JA,KANA,KM,clean,usable,fold,fame,PREF
 D,O,F=[a for a in sys.argv[1:] if a[0]!='-'][:3]; HERE=os.path.dirname(os.path.abspath(__file__)); PUB=HERE+'/../public/data'; OUT=PUB+'/find'
 T0=time.time(); log=lambda *a: print(f'[{time.time()-T0:5.1f}s]',*a,flush=True)
@@ -109,7 +110,7 @@ for l in open(os.path.dirname(os.path.abspath(__file__))+'/spot_places.txt',enco
     if l.strip() and l[0]!='#': _n,_a,_b,_,_d=l.rstrip('\n').split('|'); PLACE[_n]=(float(_a),float(_b),_d.split(','))
 def moved(r): p=PLACE.get(r[0]); return (r[0],p[0],p[1],*r[3:]) if p and abs(r[1]-p[0])<.027 and abs(r[2]-p[1])<.033 else r
 def dedupe(R):   # 同じ名前で近いものをまとめる。先にあるもの(OpenStreetMap)を残し、電話とサイトだけ引き継ぐ
-    at=defaultdict(list); keep=[]; R[:]=[moved(r) for r in R]
+    at=defaultdict(list); keep=[]; R[:]=[moved(r) for r in R if not bad(r[0],r[1],r[2])]
     R.sort(key=lambda r:(-r[4],r[0],r[1],r[2]))
     for r in R:
         n=fold(r[0]); far=KIND[r[3]][1]>1 or r[3] in ('バス停','学校','小学校','中学校'); km=.45 if far else .15; cy,cx=int(r[1]*200),int(r[2]*160); hit=None

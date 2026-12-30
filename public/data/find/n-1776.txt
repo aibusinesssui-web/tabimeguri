@@ -362,7 +362,6 @@ NFS松川 契約駐車場	0dbpy0gi5v	5k	xe
 松川渓谷	16l3u18uvk	57	nm
 松川渓谷に佇む宿 信州山田温泉 山田館	0zqaf13hnw	1t	1b3
 松川渓谷温泉滝の湯 しあわせの森	0zpgf13jzi	50	1b3
-松川温泉	16nh719ae4	4s	nm
 松川温泉(岩手県)	16lem18ujb	50	nm
 松川温泉(岩手県)	16lji18uwy	50	nm
 松川温泉 峡雲荘	16gdq19ajo	50	ny
