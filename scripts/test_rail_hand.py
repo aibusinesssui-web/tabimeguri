@@ -39,4 +39,17 @@ def pack(**t):
 info = 'feed_start_date,feed_end_date\n20260401,20270331\n'; cal = 'service_id,start_date,end_date\na,20250401,20260331\n'; day = 'service_id,date,exception_type\na,{},2\n'
 assert pack(stops__csv='x', feed_info__txt=info).keys() == {'stops.txt', 'feed_info.txt'}
 assert '20270331' in pack(feed_info__txt=info, calendar__txt=cal, calendar_dates__txt=day.format('20260503'))['calendar.txt'] and pack(feed_info__txt=info, calendar__txt=cal, calendar_dates__txt=day.format('20250503'))['calendar.txt'] == cal
+# 公式の案内と食い違う公開データの直し(fetch_bus.tune)。祝日は日祝の便、年始は運休、外すと決めた便は消える
+import csv, fetch_bus as B, io
+def pack(**t):
+    f = io.BytesIO()
+    with zipfile.ZipFile(f, 'w') as o: [o.writestr(k + '.txt', v) for k, v in t.items()]
+    return f.getvalue()
+Z = pack(trips='route_id,service_id,trip_id\nA,1_平日,a\nA,1_日祝,b\nB,1_平日,c\n', calendar_dates='service_id,date,exception_type\n1_平日,20261231,2\n')
+def ex(s): z = zipfile.ZipFile(io.BytesIO(B.tune(Z, {'name': '試し', **s}, '2026-12-30'))); return {(r['service_id'], r['date']): r['exception_type'] for r in csv.DictReader(io.StringIO(z.read('calendar_dates.txt').decode()))}, z.read('trips.txt').decode()
+e, t = ex({'holiday': {'平日': '日祝'}, 'off': '12-31~01-02', 'drop': '^B '})
+assert e['1_平日', '20270111'] == '2' and e['1_日祝', '20270111'] == '1' and e['1_日祝', '20270101'] == '2' and ('1_日祝', '20270103') not in e and e['1_日祝', '20261231'] == '2' and t.count('\n') == 3 and ',c' not in t
+for bad in ({'holiday': {'平日': '休日'}}, {'holiday': {'土曜': None}}, {'drop': '.'}):
+    try: ex(bad); raise SystemExit('気づけない直しがある')
+    except ValueError: pass
 print('問題なし')

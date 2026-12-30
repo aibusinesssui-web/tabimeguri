@@ -2069,5 +2069,265 @@
   "license": "CC BY 4.0",
   "url": "https://miyagi.dataeye.jp/datasets/1100",
   "file": "https://miyagi.dataeye.jp/resource_download/32881"
+ },
+ {
+  "id": "f-hirobus~jp",
+  "name": "広島バス",
+  "org": "広島バス",
+  "license": "CC0 1.0",
+  "url": "https://www.hirobus.co.jp/",
+  "file": "https://ajt-mobusta-gtfs.mcapps.jp/static/9/current_data.zip"
+ },
+ {
+  "id": "hiroshima-foble",
+  "name": "フォーブル",
+  "org": "フォーブル",
+  "license": "CC0 1.0",
+  "url": "https://www.bus-kyo.or.jp/gtfs-open-data",
+  "file": "https://ajt-mobusta-gtfs.mcapps.jp/static/14/current_data.zip",
+  "holiday": {
+   "平日": "日祝"
+  }
+ },
+ {
+  "id": "f-city~kure~jp",
+  "name": "呉市生活バス",
+  "org": "呉市",
+  "license": "CC0 1.0",
+  "url": "https://www.bus-kyo.or.jp/gtfs-open-data",
+  "file": "https://ajt-mobusta-gtfs.mcapps.jp/static/18/current_data.zip"
+ },
+ {
+  "id": "f-朝日交通~阿戸熊野線~阿戸線",
+  "name": "朝日交通 阿戸熊野線",
+  "org": "朝日交通",
+  "license": "CC0 1.0",
+  "url": "https://www.bus-kyo.or.jp/gtfs-open-data",
+  "file": "https://ajt-mobusta-gtfs.mcapps.jp/static/54/current_data.zip",
+  "holiday": {
+   "平日": "日祝"
+  }
+ },
+ {
+  "id": "f-machidacity~alllines~jp",
+  "name": "町田市のコミュニティバス",
+  "org": "町田市",
+  "license": "CC0 1.0",
+  "url": "https://www.city.machida.tokyo.jp/",
+  "file": "https://api-public.odpt.org/api/v4/files/odpt/MachidaCity/AllLines.zip?date=current"
+ },
+ {
+  "id": "f-春日部市コミュニティバス",
+  "name": "春日部市 春バス",
+  "org": "春日部市",
+  "license": "CC BY 4.0",
+  "url": "https://opendata.pref.saitama.lg.jp/",
+  "file": "https://opendata.pref.saitama.lg.jp/resource_download/6515"
+ },
+ {
+  "id": "f-gtfs~abibus~other~root~jp",
+  "name": "あびバス",
+  "org": "我孫子市",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.abiko.chiba.jp/shisei/opendata/GTFS-JP.html",
+  "file": "https://www.city.abiko.chiba.jp/shisei/opendata/GTFS-JP.files/gtfs_Abibus_other_root.zip"
+ },
+ {
+  "id": "f-gtfs~abibus~nedo~root~jp",
+  "name": "あびバス 根戸ルート",
+  "org": "我孫子市",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.abiko.chiba.jp/shisei/opendata/GTFS-JP.html",
+  "file": "https://www.city.abiko.chiba.jp/shisei/opendata/GTFS-JP.files/gtfs_Abibus_nedo_root.zip"
+ },
+ {
+  "id": "f-gtfs~aibus~jp",
+  "name": "我孫子市 アイバス",
+  "org": "我孫子市",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.abiko.chiba.jp/shisei/opendata/GTFS-JP.html",
+  "file": "https://www.city.abiko.chiba.jp/shisei/opendata/GTFS-JP.files/gtfs_Aibus.zip"
+ },
+ {
+  "id": "f-eiheiji~bus~jp",
+  "name": "永平寺町コミュニティバス",
+  "org": "永平寺町",
+  "license": "CC BY 4.0",
+  "url": "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/gtfs_jp.html",
+  "file": "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/gtfs_jp_d/fil/eiheiji_bus.zip"
+ },
+ {
+  "id": "f-mihama~bus~jp",
+  "name": "福井県美浜町コミュニティバス",
+  "org": "美浜町",
+  "license": "CC BY 4.0",
+  "url": "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/gtfs_jp.html",
+  "file": "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/gtfs_jp_d/fil/mihama_bus.zip"
+ },
+ {
+  "id": "niigata-kubus",
+  "name": "新潟市 区バス",
+  "org": "新潟市",
+  "license": "CC BY 2.1 JP",
+  "url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-kankou/od-busgtfsjp.html",
+  "file": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-kankou/od-busgtfsjp.files/20261005_kubus-niigatacity-niigata-jp.zip",
+  "page": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-kankou/od-busgtfsjp.html",
+  "match": "[^\"]*/\\d{8}_kubus-niigatacity-niigata-jp\\.zip"
+ },
+ {
+  "id": "niigata-bus",
+  "name": "新潟市 住民バス・北区冬の臨時便",
+  "org": "新潟市",
+  "license": "CC BY 2.1 JP",
+  "url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-kankou/od-busgtfsjp.html",
+  "file": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-kankou/od-busgtfsjp.files/20261201_bus-niigatacity-niigata-jp.zip",
+  "page": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-kankou/od-busgtfsjp.html",
+  "match": "[^\"]*/\\d{8}_bus-niigatacity-niigata-jp\\.zip"
+ },
+ {
+  "id": "tahara",
+  "name": "田原市コミュニティバス ぐるりんバス",
+  "org": "田原市",
+  "license": "CC BY 4.0",
+  "url": "https://opendata-east-mikawa.jp/",
+  "file": "https://opendata-east-mikawa.jp/sites/default/files/resources/%E7%94%B0%E5%8E%9F%E5%B8%82%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%83%90%E3%82%B9GTFS%E3%83%87%E3%83%BC%E3%82%BF%EF%BC%882026%E5%B9%B44%E6%9C%881%E6%97%A5%E3%81%8B%E3%82%89%EF%BC%89_0.zip"
+ },
+ {
+  "id": "tsubata",
+  "name": "津幡町営バス",
+  "org": "津幡町",
+  "license": "CC BY 4.0",
+  "url": "https://www.town.tsubata.lg.jp/page/1397.html",
+  "file": "https://catalog-data.city.kanazawa.ishikawa.jp/dataset/8cd7f0dc-aab0-4bf4-a09d-c1d79faf4512/resource/9565f9b7-3bf7-4937-bee5-789d2aa4bf8a/download/gtfs-jp_tsubata.zip",
+  "off": "01-01~01-02",
+  "drop": "九折線|系統9999"
+ },
+ {
+  "id": "hikari",
+  "name": "光市のバス(ひかりぐるりんバス・光市営バス)",
+  "org": "光市",
+  "license": "CC BY 4.0",
+  "url": "https://yamaguchi-opendata.jp/ckan/dataset/352101_kotsu001",
+  "file": "https://yamaguchi-opendata.jp/ckan/dataset/db885818-b1bd-4848-986f-45119e8acb31/resource/69f536aa-4a3f-452d-baed-18e43cddda39/download/hikari_gtf_20261126.zip"
+ },
+ {
+  "id": "daito-junglia",
+  "name": "ジャングリア エクスプレス(沖東交通)",
+  "org": "沖東交通グループ",
+  "license": "CC BY 4.0",
+  "url": "https://www.ottop.org/",
+  "file": "https://api3.ottop.org/download/gtfs/ooXuXei4op7y/8290002032402"
+ },
+ {
+  "id": "chatan-liner",
+  "name": "北谷アドベンチャーハイウェイバス・北谷首里ライナー",
+  "org": "沖縄県",
+  "license": "CC BY 4.0",
+  "url": "https://www.ottop.org/",
+  "file": "https://api3.ottop.org/download/gtfs/ooXuXei4op7y/1000020470007_1"
+ },
+ {
+  "id": "kagoshimacity-bus",
+  "name": "鹿児島市営バス",
+  "org": "鹿児島市交通局",
+  "license": "CC BY 4.0",
+  "url": "https://www.kotsu-city-kagoshima.jp/",
+  "file": "https://data.bodik.jp/dataset/a8d9d4cd-ee6d-4d79-98fe-6d37f046c537/resource/7e52d8fb-9a25-44ca-ad88-1f32bfb3d8b6/download/bus-kagoshimacity-kagoshima-jp-1.zip",
+  "page": "https://data.bodik.jp/api/3/action/package_show?id=a8d9d4cd-ee6d-4d79-98fe-6d37f046c537",
+  "match": "https://data\\.bodik\\.jp/[^\"]*/resource/7e52d8fb-9a25-44ca-ad88-1f32bfb3d8b6/download/[^\"]+\\.zip"
+ },
+ {
+  "id": "kurume-kitano",
+  "name": "久留米市 よりみちバス北野",
+  "org": "久留米市",
+  "license": "CC BY 4.0",
+  "url": "https://data.bodik.jp/dataset/402036_0001000_00004",
+  "file": "https://data.bodik.jp/dataset/64e6655e-52f8-4bd0-9ca7-2a33085e3d42/resource/894d891e-a3d6-4b95-ad96-b27728cd7897/download/kitano_r8.10.zip",
+  "page": "https://data.bodik.jp/api/3/action/package_show?id=64e6655e-52f8-4bd0-9ca7-2a33085e3d42",
+  "match": "https://data\\.bodik\\.jp/[^\"]*/resource/894d891e-a3d6-4b95-ad96-b27728cd7897/download/[^\"]+\\.zip"
+ },
+ {
+  "id": "kurume-jojima",
+  "name": "久留米市 よりみちバス城島",
+  "org": "久留米市",
+  "license": "CC BY 4.0",
+  "url": "https://data.bodik.jp/dataset/402036_0001000_00004",
+  "file": "https://data.bodik.jp/dataset/64e6655e-52f8-4bd0-9ca7-2a33085e3d42/resource/65f5ac3a-f952-4d9b-9db5-99c0890fbd00/download/jyojima_r8.10.zip",
+  "page": "https://data.bodik.jp/api/3/action/package_show?id=64e6655e-52f8-4bd0-9ca7-2a33085e3d42",
+  "match": "https://data\\.bodik\\.jp/[^\"]*/resource/65f5ac3a-f952-4d9b-9db5-99c0890fbd00/download/[^\"]+\\.zip"
+ },
+ {
+  "id": "okagaki",
+  "name": "岡垣町コミュニティバス",
+  "org": "岡垣町",
+  "license": "CC BY 4.0",
+  "url": "https://data.bodik.jp/dataset/403831_rosen_jikoku_r071001",
+  "file": "https://data.bodik.jp/dataset/9958a118-d383-4d00-8812-1d1efa527dc8/resource/64acdcd5-4833-4b0b-927d-83e0e21ef52f/download/gtfs-okagaki2025v1.zip",
+  "page": "https://data.bodik.jp/api/3/action/package_show?id=9958a118-d383-4d00-8812-1d1efa527dc8",
+  "match": "https://data\\.bodik\\.jp/[^\"]*/resource/64acdcd5-4833-4b0b-927d-83e0e21ef52f/download/[^\"]+\\.zip"
+ },
+ {
+  "id": "okazaki",
+  "name": "岡崎市のコミュニティバス",
+  "org": "岡崎市",
+  "license": "CC BY 4.0",
+  "url": "https://data.bodik.jp/dataset/232025_gtfs",
+  "file": "https://data.bodik.jp/dataset/841d7eb3-82db-45d2-9497-7409cf7bf63d/resource/53b81773-a28b-4ab4-8253-80095f19bb5d/download/gtfsjp3.zip",
+  "page": "https://data.bodik.jp/api/3/action/package_show?id=841d7eb3-82db-45d2-9497-7409cf7bf63d",
+  "match": "https://data\\.bodik\\.jp/[^\"]*/resource/53b81773-a28b-4ab4-8253-80095f19bb5d/download/[^\"]+\\.zip"
+ },
+ {
+  "id": "ikoma",
+  "name": "生駒市 たけまる号",
+  "org": "生駒市",
+  "license": "CC BY 4.0",
+  "url": "https://data.bodik.jp/dataset/292095_1714108666",
+  "file": "https://data.bodik.jp/dataset/f305e5a9-a0ee-4d71-8313-2cf7e25bc483/resource/bb299b6f-5560-417d-b183-6d11c0a55726/download/ikoma20260314.zip",
+  "page": "https://data.bodik.jp/api/3/action/package_show?id=f305e5a9-a0ee-4d71-8313-2cf7e25bc483",
+  "match": "https://data\\.bodik\\.jp/[^\"]*/resource/bb299b6f-5560-417d-b183-6d11c0a55726/download/[^\"]+\\.zip",
+  "holiday": {
+   "": null
+  },
+  "off": "12-29~01-03"
+ },
+ {
+  "id": "tsuno",
+  "name": "都農町コミュニティバス",
+  "org": "都農町",
+  "license": "CC BY 4.0",
+  "url": "https://data.bodik.jp/dataset/454061_",
+  "file": "https://data.bodik.jp/dataset/130b7f5f-d6e0-493d-a6cf-dae8184a65e5/resource/1a6ce57f-2a61-4a15-aae4-06264ea58128/download/gtfs_r81013.zip",
+  "page": "https://data.bodik.jp/api/3/action/package_show?id=130b7f5f-d6e0-493d-a6cf-dae8184a65e5",
+  "match": "https://data\\.bodik\\.jp/[^\"]*/resource/1a6ce57f-2a61-4a15-aae4-06264ea58128/download/[^\"]+\\.zip"
+ },
+ {
+  "id": "miyawaka-iizuka",
+  "name": "宮若・飯塚線コミュニティバス",
+  "org": "宮若市、飯塚市",
+  "license": "CC BY 4.0",
+  "url": "https://data.bodik.jp/dataset/402052_27",
+  "file": "https://data.bodik.jp/dataset/341b6046-0030-4a78-a54d-87b1a1335563/resource/4820885f-ba67-4e44-ae3f-976155006119/download/miyawaka-iizuka.zip",
+  "page": "https://data.bodik.jp/api/3/action/package_show?id=341b6046-0030-4a78-a54d-87b1a1335563",
+  "match": "https://data\\.bodik\\.jp/[^\"]*/resource/4820885f-ba67-4e44-ae3f-976155006119/download/[^\"]+\\.zip"
+ },
+ {
+  "id": "fukuoka-tosen",
+  "name": "福岡市営渡船",
+  "org": "福岡市",
+  "license": "CC BY 4.0",
+  "url": "https://data.bodik.jp/dataset/401307_shieitosen2025",
+  "file": "https://data.bodik.jp/dataset/9938b52c-e54c-4d92-9975-a98c5f60e727/resource/499f5b3d-093e-4c32-9636-2b91b227e6c2/download/data.zip",
+  "page": "https://data.bodik.jp/api/3/action/package_show?id=9938b52c-e54c-4d92-9975-a98c5f60e727",
+  "match": "https://data\\.bodik\\.jp/[^\"]*/resource/499f5b3d-093e-4c32-9636-2b91b227e6c2/download/[^\"]+\\.zip"
+ },
+ {
+  "id": "oita-highway-kamenoi",
+  "name": "亀の井バスなどの高速バス",
+  "org": "亀の井バス、西鉄バス、日田バス",
+  "license": "CC BY 4.0",
+  "url": "https://kamenoibus.com/",
+  "file": "https://data.bodik.jp/dataset/4e332c7a-3ac9-4c7a-a4b0-f78665e635da/resource/be2e8be4-44d1-4a85-aea6-78c8147f41c5/download/gtfs10_highway03kamenoi.zip",
+  "page": "https://data.bodik.jp/api/3/action/package_show?id=4e332c7a-3ac9-4c7a-a4b0-f78665e635da",
+  "match": "https://data\\.bodik\\.jp/[^\"]*/resource/be2e8be4-44d1-4a85-aea6-78c8147f41c5/download/[^\"]+\\.zip"
  }
 ]

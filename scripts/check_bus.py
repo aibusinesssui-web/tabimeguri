@@ -8,6 +8,19 @@ csv.field_size_limit(10**9); work = pathlib.Path(sys.argv[1]); new = pathlib.Pat
 bad = []; meta = json.loads((new / 'feeds.json').read_text()); src = json.loads((work / 'feeds.json').read_text())
 hid = pathlib.Path('functions/_closed/bus.js'); shut = json.loads(hid.read_text().split('export default ', 1)[1].rstrip(';\n')) if hid.exists() else {'feeds': {}, 'p': {}}  # 公開しない路線。番号は1000から
 for k in ('t', 'p'): shut[k] = {a: json.loads(b) if isinstance(b, str) else b for a, b in shut.get(k, {}).items()}
+def rows(z, name):
+    """表を読む。フォルダーに入れて固めてある所もあるので、名前は最後の部分だけで探す"""
+    p = next((n for n in z.namelist() if n.split('/')[-1] == name), None); return list(csv.DictReader(io.StringIO(z.read(p).decode('utf-8-sig')))) if p else []
+def over(f):
+    """これから先に運行日が1日もない版。アプリには入らないので、番号からも外す"""
+    z = zipfile.ZipFile(work / f['file']); base = D.date.fromisoformat(src['date']) - D.timedelta(1); ex = {}
+    for r in rows(z, 'calendar_dates.txt'): ex[r['service_id'], r['date']] = r['exception_type']
+    days = [d for k in range(SPAN) if f.get('from', '') <= (d := base + D.timedelta(k)).isoformat() <= f.get('to', '2099-12-31')]
+    if any(e == '1' and D.date(int(d[:4]), int(d[4:6]), int(d[6:])) in days for (s, d), e in ex.items()): return False
+    return not any(c['start_date'] <= (k := d.strftime('%Y%m%d')) <= c['end_date'] and c[WEEK[d.weekday()]] == '1' and ex.get((c['service_id'], k)) != '2' for c in rows(z, 'calendar.txt') for d in days)
+WEEK = 'monday tuesday wednesday thursday friday saturday sunday'.split(); SPAN = len(next(iter(json.loads(next(iter(sorted((new / 'p').glob('*.json')))).read_text())['p']))['s'][0])
+if len(meta['feeds']) + len(shut['feeds']) != len(src['feeds']):
+    gone = [f for f in src['feeds'] if over(f)]; print('走る日の終わった版', [f['name'] for f in gone]); src['feeds'] = [f for f in src['feeds'] if f not in gone]
 wide = [f for f in src['feeds'] if not f.get('closed')]; kept = [f for f in src['feeds'] if f.get('closed')]; at = {f['file']: i for i, f in enumerate(wide)} | {f['file']: 1000 + i for i, f in enumerate(kept)}
 if (len(meta['feeds']), len(shut['feeds'])) != (len(wide), len(kept)): bad.append(f"路線網の数が違う {len(meta['feeds'])}+{len(shut['feeds'])} / {len(wide)}+{len(kept)}")
 for f in kept:  # 公開する側に混ざっていないか
@@ -18,20 +31,19 @@ def fare(p, i, j):
     if f is None: return None
     if not isinstance(f, list): return f
     c = ord(f[1][i * (2 * n - i - 1) // 2 + j - i - 1]); return None if c == 32 else f[0][c - 36 if c > 92 else c - 35]
-by = {}; trips = 0
+by = {}; near = {}; trips = 0
 for path, d in pats:
     base = D.date.fromisoformat(d['d'])
     for p in d['p']:
         trips += len(p['t']); n = len(p['n'])
         if any(len(o) != n for o in p['o']) or any(len(s) < 60 for s in p['s']): bad.append(f'{path.name} 長さが合わない {p["r"]}')
-        for s, o, v in p['t']: by.setdefault((p['i'], tuple(p['n']), tuple(s + m for m in p['o'][o])), []).append((p, p['s'][v], base))
+        for s, o, v in p['t']: k = (p['i'], tuple(p['n']), tuple(s + m for m in p['o'][o])); by.setdefault(k, []).append((p, p['s'][v], base)); near.setdefault((p['i'], n, k[2][0]), []).append((k[2], (p, p['s'][v], base)))
 rnd = random.Random(7); seen = same = priced = 0
-def table(z, name):
-    if name not in z.namelist(): return []
-    return csv.DictReader(io.StringIO(z.read(name).decode('utf-8-sig')))
+table = rows
 def mins(t): h, m, _ = t.split(':'); return int(h) * 60 + int(m)
 for i, f in ((at[f['file']], f) for f in src['feeds']):
     z = zipfile.ZipFile(work / f['file']); stops = {r['stop_id']: r for r in table(z, 'stops.txt')}; tr = {r['trip_id']: r for r in table(z, 'trips.txt')}
+    if not tr: bad.append(f"{f['name']} の便の表が読めない")
     pick = set(rnd.sample(sorted(tr), min(25, len(tr)))); st = {}
     for r in table(z, 'stop_times.txt'):
         if r['trip_id'] in pick: st.setdefault(r['trip_id'], []).append(r)
@@ -48,7 +60,7 @@ for i, f in ((at[f['file']], f) for f in src['feeds']):
         lo, hi = D.date.fromisoformat(f.get('from', '2000-01-01')), D.date.fromisoformat(f.get('to', '2099-12-31')); today = D.date.fromisoformat(meta['at']); days = [today + D.timedelta(k) for k in range(90)]; run = [d for d in days if lo <= d <= hi and on(d)]
         if not run: continue
         seen += 1; names = tuple(stops[r['stop_id']]['stop_name'].strip() for r in l); times = tuple(mins(r['departure_time'] or r['arrival_time']) for r in l[:-1]) + (mins(l[-1]['arrival_time'] or l[-1]['departure_time']),)
-        hit = [x for (fi, nm, tm), v in by.items() if fi == i and len(nm) == len(names) and tm[0] == times[0] for x in v if all(abs(a - b) <= 1 for a, b in zip(tm, times))] if (i, names, times) not in by else by[(i, names, times)]
+        hit = [x for tm, x in near.get((i, len(names), times[0]), []) if all(abs(a - b) <= 1 for a, b in zip(tm, times))] if (i, names, times) not in by else by[(i, names, times)]
         # 同じ時刻に出る別の路線と取り違えないよう、停留所の名前がいちばん合う便だけを残す(アプリの名前は「9番のりば」などを省いている)
         like = lambda x: sum(unicodedata.normalize('NFKC', q).startswith(z) for z, q in zip(x[0]['n'], names)); hit = [x for x in hit if like(x) == max(map(like, hit))]
         ok = [x for x in hit if all(x[1][(d - x[2]).days:(d - x[2]).days + 1] == '1' for d in run)]

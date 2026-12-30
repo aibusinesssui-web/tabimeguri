@@ -8,7 +8,7 @@
 今使われている版と、これから切り替わる版の両方を取り、切り替わりの日で使い分けられるように feeds.json へ書く。
 控えのフォルダーを渡すと、取れなかった配布元の分は前に取ったファイルを使う
 """
-import csv, datetime as dt, io, json, pathlib, re, sys, time, urllib.error, urllib.parse, urllib.request, zipfile
+import csv, datetime as dt, io, json, pathlib, re, ssl, subprocess, sys, time, urllib.error, urllib.parse, urllib.request, zipfile
 import rail_hand
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
@@ -24,7 +24,10 @@ def get(url, tries=4, wait=60):
         try: return urllib.request.urlopen(urllib.request.Request(urllib.parse.quote(url, safe=':/?&=%#~+,;@()'), headers=UA), timeout=wait).read()
         except urllib.error.HTTPError as e:
             if e.code < 500 or n == tries - 1: raise
-        except OSError:
+        except OSError as e:
+            if isinstance(getattr(e, 'reason', e), ssl.SSLError) and 'CERTIFICATE' not in str(e):  # 古い暗号しか話せない配布元。証明書は curl でも確かめる
+                r = subprocess.run(['curl', '-fsSL', '-m', str(wait), '-A', UA['User-Agent'], '--', url], capture_output=True)
+                if r.returncode == 0: return r.stdout
             if n == tries - 1: raise
         time.sleep(2 ** n)
 
@@ -37,6 +40,30 @@ def mend(b):
     if a and e and cal and all(r['end_date'] < a for r in cal) and any(a <= r['date'] <= e for r in rows('calendar_dates.txt')):
         for r in cal: r['end_date'] = e
         f = io.StringIO(); w = csv.DictWriter(f, cal[0], lineterminator='\n'); w.writeheader(); w.writerows(cal); t['calendar.txt'] = f.getvalue().encode()
+    f = io.BytesIO()
+    with zipfile.ZipFile(f, 'w', zipfile.ZIP_DEFLATED) as o:
+        for n in sorted(t): o.writestr(zipfile.ZipInfo(n, (2020, 1, 1, 0, 0, 0)), t[n], zipfile.ZIP_DEFLATED)
+    return f.getvalue()
+
+def tune(b, s, today):
+    """公式の案内と食い違う所を直す(bus_sources.json の holiday / off / drop)。
+    holiday: 祝日に走らせない運行日と、代わりに走らせる運行日({"平日": "日祝"}。名前の一部で探し、"" は全部、null は代わりなし)
+    off: 全部の便が休む期間("12-29~01-03")。drop: 路線か便の名前に当てはまる便を外す(正規表現)"""
+    z = zipfile.ZipFile(io.BytesIO(b)); t = {n.split('/')[-1]: z.read(n) for n in z.namelist() if not n.endswith('/')}
+    rows = lambda n: list(csv.DictReader(io.StringIO(t[n].decode('utf-8-sig')))) if n in t else []
+    trips = rows('trips.txt'); keep = [r for r in trips if not s.get('drop') or not re.search(s['drop'], f"{r['route_id']} {r['trip_id']}")]; use = sorted({r['service_id'] for r in keep})
+    if not keep: raise ValueError(f"{s['name']} の便がなくなる")
+    ex = {(r['service_id'], r['date']): r['exception_type'] for r in rows('calendar_dates.txt')}; a, e = (s.get('off') or '~').split('~')
+    for i in range(-1, 400):
+        d = dt.date.fromisoformat(today) + dt.timedelta(i); k = d.strftime('%Y%m%d'); md = f'{d:%m-%d}'
+        for out, put in (s.get('holiday') or {}).items() if rail_hand.holiday(d) else ():
+            went = [x for x in use if out in x]; come = [x for x in use if put and put in x]
+            if not went or put and not come: raise ValueError(f"{s['name']} の運行日の名前が変わった {use}")
+            ex.update({(x, k): '2' for x in went}); ex.update({(x, k): '1' for x in come})
+        if a and (md >= a or md <= e if a > e else a <= md <= e): ex.update({(x, k): '2' for x in use})
+    def table(l):
+        f = io.StringIO(); w = csv.DictWriter(f, l[0], lineterminator='\n', extrasaction='ignore'); w.writeheader(); w.writerows(l); return f.getvalue().encode()
+    t['trips.txt'] = table(keep); t['calendar_dates.txt'] = table([{'service_id': x, 'date': k, 'exception_type': v} for (x, k), v in sorted(ex.items())]) if ex else b'service_id,date,exception_type\n'
     f = io.BytesIO()
     with zipfile.ZipFile(f, 'w', zipfile.ZIP_DEFLATED) as o:
         for n in sorted(t): o.writestr(zipfile.ZipInfo(n, (2020, 1, 1, 0, 0, 0)), t[n], zipfile.ZIP_DEFLATED)
@@ -64,6 +91,8 @@ def shared(work, today):
 def scattered(work, today, keep):
     """会社や都道府県のページで公開されているもの。同じ配布元へは1つずつ順に取りに行く"""
     want = json.loads((HERE / 'bus_sources.json').read_text(encoding='utf-8')); live = {}
+    mine = HERE.parent / 'closed/gtfs.json'  # 使ってよい範囲がはっきり書かれていないもの。公開しない側にだけある
+    if mine.exists(): want += [{**s, 'closed': 1} for s in json.loads(mine.read_text(encoding='utf-8'))]
     for a in ATLAS:
         for f in json.loads(get(a))['feeds']: live[f['id']] = (f.get('urls') or {}).get('static_current')
     hosts = defaultdict(list); note = {}
@@ -76,7 +105,7 @@ def scattered(work, today, keep):
         try: pages[u] = get(u, 2, 40).decode('utf-8', 'replace').replace('&amp;', '&')
         except Exception as e: print('  ページが開けない', u, str(e)[:60])
     for s in want:
-        if s.get('page') and (l := sorted({urllib.parse.urljoin(s['page'], x) for x in re.findall(s['match'], pages[s['page']])}, key=lambda x: x.split('/')[-1])): live[s['id']] = l[-1]
+        if s.get('page') and (l := sorted({urllib.parse.urljoin(s['page'], x) for x in re.findall(s['match'], pages[s['page']])}, key=lambda x: [int(n) for n in re.findall(r'\d+', x.split('/')[-1])])): live[s['id']] = l[-1]
     for s in want: s['at_url'] = live.get(s['id']) or s['file']; hosts[urllib.parse.urlparse(s['at_url']).netloc].append(s)
     def read(z, n):
         m = [x for x in z.namelist() if x.split('/')[-1] == n]; return list(csv.DictReader(io.StringIO(z.read(m[0]).decode('utf-8-sig')))) if m else []
@@ -93,8 +122,12 @@ def scattered(work, today, keep):
                 if not keep or not (keep / name).exists(): print('  取れない', s['name'], why); continue
                 b = (keep / name).read_bytes(); info = (read(zipfile.ZipFile(io.BytesIO(b)), 'feed_info.txt') or [{}])[0]; at = note.get(name, today); print('  控えを使う', s['name'], at, why)
             elif keep: (keep / name).write_bytes(b); note[name] = today
+            if any(n.endswith('.csv') for n in zipfile.ZipFile(io.BytesIO(b)).namelist()): b = mend(b)
+            if s.keys() & {'holiday', 'off', 'drop'}:
+                try: b = tune(b, s, today)
+                except Exception as e: print('  直しが当てはまらないので載せない', s['name'], str(e)[:120]); continue
             iso = lambda v: f'{v[:4]}-{v[4:6]}-{v[6:8]}' if re.fullmatch(r'20\d{6}', v := (v or '').strip()) else None
-            row = {'name': s['name'], 'org': s['org'], 'license': s['license'], 'url': s['url'], 'at': at, **({'by': s['by']} if s.get('by') else {})}; end = iso(info.get('feed_end_date')); later = None
+            row = {'name': s['name'], 'org': s['org'], 'license': s['license'], 'url': s['url'], 'at': at, **({'by': s['by']} if s.get('by') else {}), **({'closed': 1} if s.get('closed') else {})}; end = iso(info.get('feed_version' if info.get('feed_start_date') == 'ja' else 'feed_end_date')); later = None  # 見出しから言語の列が抜け、1つずつずれている所がある
             # 公共交通オープンデータセンターは、次に切り替わる版を date=next で配っている。始まる日からはそちらを使う
             if s['at_url'].endswith('date=current') and at == today and not why:
                 try:
