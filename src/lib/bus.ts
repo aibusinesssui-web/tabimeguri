@@ -82,10 +82,12 @@ export function sameBus(a: RailLeg, b: RailLeg): boolean {
   if (a.icon !== b.icon || a.walk || a.to.t < b.from.t - MIN || b.to.t < a.from.t - MIN) return false; const l = stopsOf(b); let n = 0;
   for (const s of stopsOf(a)) if (l.some((x) => Math.abs(x.t - s.t) <= MIN && distanceKm(x, s) < 0.25) && ++n > 1) return true; return false;
 }
+/** 同じ停留所か。「宮古」と「宮古駅前」のように、名前の書き方だけが違うこともある */
+const sameStop = (a: RailStop, b: RailStop) => a.name === b.name || (Math.abs(a.t - b.t) <= MIN && distanceKm(a, b) < 0.25);
 /** 両方の時刻表にある便は1つにする。もとの便を残し、路線名と運賃を足りないぶんだけ補う */
 export function merged(trips: RailTrip[], own: RailTrip[]): RailTrip[] {
   const mine = own.flatMap((t) => t.legs.filter((l) => l.src || l.mine)); const twin = new Set<RailLeg>();
-  const out = trips.map((t) => { let hit = false; const legs = t.legs.map((l) => { const m = l.src ? undefined : mine.find((x) => sameBus(x, l)); if (!m) return l; hit = true; for (const x of mine) if (sameBus(x, l)) twin.add(x); const whole = m.from.name === l.from.name && m.to.name === l.to.name; return { ...l, line: m.line, head: l.head || m.head, color: m.color, ...(m.src ? { src: m.src } : {}), ...(m.book ? { book: true } : {}), ...(whole && typeof m.yen === 'number' ? { yen: m.yen } : {}) }; }); return hit ? { ...t, legs } : t; });
+  const out = trips.map((t) => { let hit = false; const legs = t.legs.map((l) => { const m = l.src ? undefined : mine.find((x) => sameBus(x, l)); if (!m) return l; hit = true; for (const x of mine) if (sameBus(x, l)) twin.add(x); const whole = sameStop(m.from, l.from) && sameStop(m.to, l.to); return { ...l, line: m.line, head: l.head || m.head, color: m.color, ...(m.src ? { src: m.src } : {}), ...(m.hand ? { hand: m.hand } : {}), ...(m.book ? { book: true } : {}), ...(whole && typeof m.yen === 'number' ? { yen: m.yen } : {}) }; }); return hit ? { ...t, legs } : t; });
   return [...out, ...own.filter((t) => !t.legs.every((l) => !(l.src || l.mine) || twin.has(l)))];
 }
 /** バスだけで行ける便。2本の乗り継ぎまで */

@@ -85,6 +85,9 @@ describe('電車とバスをつなぐ', () => {
     const own = runsOf(await answer(35, 35.1, '09:30', '12:00'), { ...at(35), name: 'START' }, { ...at(35.1), name: 'END' }).map((r) => tripOf(r.legs)); expect(own).toHaveLength(2);
     const l: RailLeg = { ...leg(false, stop('駅前', 35, T('10:00')), stop('寺', 35.1, T('10:40'))), icon: 'bus', line: '山の町' }; const got = merged([tripOf([l])], own);
     expect(got.map((t) => t.legs.find((x) => !x.walk)!.line)).toEqual(['山線', '予約便']); expect(got[0]!.legs[0]).toMatchObject({ yen: 500, head: '寺' });
+    // 停留所の書き方だけが違っても運賃を補い、公式ページで確かめた印も残す
+    const hand = { name: '手入れ', at: '2026-01-05', url: '', note: '' }; const mine = own.map((x) => ({ ...x, legs: x.legs.map((y) => (y.src ? { ...y, hand } : y)) }));
+    expect(merged([tripOf([{ ...l, from: stop('駅', 35, T('10:00')), to: stop('寺前', 35.1, T('10:40')) }])], mine)[0]!.legs[0]).toMatchObject({ yen: 500, hand });
     // 同じ時刻に同じ停留所から出る別の便は、そのまま残す
     expect(merged([tripOf([{ ...l, to: stop('海', 34.9, T('10:40')) }])], own)).toHaveLength(3);
   });
