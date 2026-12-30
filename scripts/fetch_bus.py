@@ -13,7 +13,7 @@ import rail_hand
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 
-UA = {'User-Agent': 'data-build/1.0'}; REPO = 'https://api.gtfs-data.jp/v2'; HERE = pathlib.Path(__file__).resolve().parent
+UA = {'User-Agent': 'data-build/1.0', 'Accept': '*/*'}; REPO = 'https://api.gtfs-data.jp/v2'; HERE = pathlib.Path(__file__).resolve().parent
 KNOWN = 'https://raw.githubusercontent.com/public-transport/transitous/main/feeds/jp.json'
 ATLAS = [f'https://raw.githubusercontent.com/transitland/transitland-atlas/main/feeds/{n}.dmfr.json' for n in ('tshimada291.github.com', 'odpt-gtfs')]
 # 複製や加工、配布が認められている許諾だけを使う
@@ -35,6 +35,7 @@ def mend(b):
     """決まりから外れているために経路検索に読まれていないデータを整える。中の表が .csv になっているものと、
     運行日の表の終わりが前の年度のままのもの(新しい年度の祝日などが書いてあり、続けて使うつもりだと分かるときだけ)"""
     z = zipfile.ZipFile(io.BytesIO(b)); t = {re.sub(r'\.csv$', '.txt', n.split('/')[-1]): z.read(n) for n in z.namelist() if not n.endswith('/')}
+    if 'stop_times.txt' in t: t['stop_times.txt'] = re.sub(rb'(\d:\d\d)::(\d\d)', rb'\1:\2', t['stop_times.txt'])   # 「8:50::00」のような書き損じ(野沢温泉ライナー)
     rows = lambda n: list(csv.DictReader(io.StringIO(t[n].decode('utf-8-sig')))) if n in t else []
     info = (rows('feed_info.txt') or [{}])[0]; a, e = info.get('feed_start_date') or '', info.get('feed_end_date') or ''; cal = rows('calendar.txt')
     if a and e and cal and all(r['end_date'] < a for r in cal) and any(a <= r['date'] <= e for r in rows('calendar_dates.txt')):
@@ -127,17 +128,25 @@ def scattered(work, today, keep):
                 try: b = tune(b, s, today)
                 except Exception as e: print('  直しが当てはまらないので載せない', s['name'], str(e)[:120]); continue
             iso = lambda v: f'{v[:4]}-{v[4:6]}-{v[6:8]}' if re.fullmatch(r'20\d{6}', v := (v or '').strip()) else None
-            row = {'name': s['name'], 'org': s['org'], 'license': s['license'], 'url': s['url'], 'at': at, **({'by': s['by']} if s.get('by') else {}), **({'closed': 1} if s.get('closed') else {})}; end = iso(info.get('feed_version' if info.get('feed_start_date') == 'ja' else 'feed_end_date')); later = None  # 見出しから言語の列が抜け、1つずつずれている所がある
+            row = {'name': s['name'], 'org': s['org'], 'license': s['license'], 'url': s['url'], 'at': at, **({'by': s['by']} if s.get('by') else {}), **({'closed': 1} if s.get('closed') else {})}; end = iso(info.get('feed_version' if info.get('feed_start_date') == 'ja' else 'feed_end_date')); later = []  # 見出しから言語の列が抜け、1つずつずれている所がある
             # 公共交通オープンデータセンターは、次に切り替わる版を date=next で配っている。始まる日からはそちらを使う
+            # 年末年始のように次の版が短いときは、その翌日から始まる版(date=20270104 など)も続けて取る
             if s['at_url'].endswith('date=current') and at == today and not why:
+                day = 'next'
                 try:
-                    c = get(s['at_url'][:-7] + 'next', 1, 30); f = (read(zipfile.ZipFile(io.BytesIO(c)), 'feed_info.txt') or [{}])[0]; a, e = iso(f.get('feed_start_date')), iso(f.get('feed_end_date'))
-                    if a and a > today and c != b:
-                        later = {'file': name[:-4] + '__next.zip', **row, 'from': a, **({'to': e} if e else {})}; (work / later['file']).write_bytes(c); end = min(end or a, (dt.date.fromisoformat(a) - dt.timedelta(1)).isoformat())
+                    for n in range(4):
+                        c = get(s['at_url'][:-7] + day, 1, 30); f = (read(zipfile.ZipFile(io.BytesIO(c)), 'feed_info.txt') or [{}])[0]; a, e = iso(f.get('feed_start_date')), iso(f.get('feed_end_date'))
+                        if not a or a <= (later[-1]['from'] if later else today) or c == b: break
+                        x = {'file': f"{name[:-4]}__next{n + 1 if n else ''}.zip", **row, 'from': a, **({'to': e} if e else {})}; (work / x['file']).write_bytes(c); before = (dt.date.fromisoformat(a) - dt.timedelta(1)).isoformat()
+                        if later: later[-1]['to'] = min(later[-1].get('to', before), before)
+                        else: end = min(end or a, before)
+                        later.append(x)
+                        if not e or e > (dt.date.fromisoformat(today) + dt.timedelta(60)).isoformat(): break
+                        day = (dt.date.fromisoformat(e) + dt.timedelta(1)).strftime('%Y%m%d'); time.sleep(.2)
                 except Exception: pass  # 次の版はないことの方が多い
             if end and end < today: print('  期限切れ', s['name'], end)
             else: (work / name).write_bytes(b); out.append({'file': name, **row, **({'to': end} if end else {})})
-            if later: out.append(later)
+            out += later
             time.sleep(.2)
         return out
     with ThreadPoolExecutor(12) as e: got = {x['file']: x for l in e.map(one, sorted(hosts, key=lambda h: -len(hosts[h]))) for x in l}

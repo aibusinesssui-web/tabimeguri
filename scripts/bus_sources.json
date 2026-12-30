@@ -2329,5 +2329,46 @@
   "file": "https://data.bodik.jp/dataset/4e332c7a-3ac9-4c7a-a4b0-f78665e635da/resource/be2e8be4-44d1-4a85-aea6-78c8147f41c5/download/gtfs10_highway03kamenoi.zip",
   "page": "https://data.bodik.jp/api/3/action/package_show?id=4e332c7a-3ac9-4c7a-a4b0-f78665e635da",
   "match": "https://data\\.bodik\\.jp/[^\"]*/resource/be2e8be4-44d1-4a85-aea6-78c8147f41c5/download/[^\"]+\\.zip"
+ },
+ {
+  "id": "komaki-komakuru",
+  "name": "小牧市 こまき巡回バス「こまくる」",
+  "org": "小牧市",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/toshiseibi/2/opendata/17331.html",
+  "file": "https://www.city.komaki.aichi.jp/material/files/group/88/gtfs20260401part1.zip",
+  "page": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/toshiseibi/2/opendata/17331.html",
+  "match": "[^\"']*/gtfs\\d+part\\d+\\.zip"
+ },
+ {
+  "id": "fukuroi-jishu",
+  "name": "袋井市 自主運行バス",
+  "org": "袋井市",
+  "license": "CC BY",
+  "url": "https://www.city.fukuroi.shizuoka.jp/soshiki/2/2/bus/1553644434284.html",
+  "file": "https://www.city.fukuroi.shizuoka.jp/material/files/group/8/20260313_GTFSJP3.zip",
+  "page": "https://www.city.fukuroi.shizuoka.jp/soshiki/2/2/bus/1553644434284.html",
+  "match": "[^\"']*GTFSJP\\d*\\.zip",
+  "off": "12-29~01-03"
+ },
+ {
+  "id": "kiyosu-ashigaru",
+  "name": "清須市 きよすあしがるバス",
+  "org": "清須市",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.kiyosu.aichi.jp/kurashi_joho/seikatsu_kankyo/community-bus/ashigaru_bus/GTFS-JP.html",
+  "file": "https://www.city.kiyosu.aichi.jp/kurashi_joho/seikatsu_kankyo/community-bus/ashigaru_bus/GTFS-JP.files/GTFS_JP20260507.zip",
+  "page": "https://www.city.kiyosu.aichi.jp/kurashi_joho/seikatsu_kankyo/community-bus/ashigaru_bus/GTFS-JP.html",
+  "match": "[^\"']*GTFS_JP\\d+\\.zip"
+ },
+ {
+  "id": "inazawa-community",
+  "name": "稲沢市 コミュニティバス",
+  "org": "稲沢市",
+  "license": "CC BY 4.0",
+  "url": "https://www.city.inazawa.aichi.jp/0000004849.html",
+  "file": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000004/4849/R8.4_GTFS.zip",
+  "page": "https://www.city.inazawa.aichi.jp/0000004849.html",
+  "match": "[^\"']*GTFS\\.zip"
  }
 ]
