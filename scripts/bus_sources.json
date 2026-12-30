@@ -2045,5 +2045,29 @@
   "by": "OTTOP公開",
   "page": "https://www.ottop.org/gtfs-opendata",
   "match": "https://api3\\.ottop\\.org/download/gtfs/\\w+/5000020473154\\b"
+ },
+ {
+  "id": "miyagi-ishinomaki",
+  "name": "石巻市の住民バス",
+  "org": "石巻市",
+  "license": "CC BY 4.0",
+  "url": "https://miyagi.dataeye.jp/datasets/231",
+  "file": "https://miyagi.dataeye.jp/resource_download/32660"
+ },
+ {
+  "id": "miyagi-tomiya",
+  "name": "富谷市民バス",
+  "org": "富谷市",
+  "license": "CC BY 4.0",
+  "url": "https://miyagi.dataeye.jp/datasets/1099",
+  "file": "https://miyagi.dataeye.jp/resource_download/32585"
+ },
+ {
+  "id": "miyagi-taiwa",
+  "name": "大和町民バス(宮床線)",
+  "org": "大和町",
+  "license": "CC BY 4.0",
+  "url": "https://miyagi.dataeye.jp/datasets/1100",
+  "file": "https://miyagi.dataeye.jp/resource_download/32881"
  }
 ]
