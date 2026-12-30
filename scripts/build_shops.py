@@ -3,6 +3,7 @@
 import sys,os,re,json,bisect,math,shutil,time,unicodedata
 from collections import Counter,defaultdict
 from multiprocessing import Pool
+from drop_places import bad
 import numpy as np, pyarrow as pa, pyarrow.parquet as pq, pyarrow.compute as pc
 D=sys.argv[1]; HERE=os.path.dirname(os.path.abspath(__file__)); OUT=HERE+'/../public/data/shops'; ZOOM={'f':12,'i':9}
 T0=time.time(); log=lambda *a: print(f'[{time.time()-T0:5.1f}s]',*a,flush=True)
@@ -138,6 +139,7 @@ C=[chain(r) for r in keep]; log('チェーン',sum(C),len(CH));
 
 tiles=defaultdict(list)
 for r,c in zip(keep,C):
+    if bad(r[0],r[1],r[2]): continue   # 位置の誤りが分かっているもの
     k='i' if r[8] else 'f'; N=2**ZOOM[k]; x=int((r[2]+180)/360*N); y=int((1-math.asinh(math.tan(math.radians(r[1])))/math.pi)/2*N); tiles[(k,x,y)].append((r,c))
 shutil.rmtree(OUT,ignore_errors=True); os.makedirs(OUT); size=[]
 jd=lambda o,p: open(p,'w',encoding='utf8').write(json.dumps(o,ensure_ascii=False,separators=(',',':')))

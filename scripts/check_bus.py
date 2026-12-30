@@ -3,7 +3,7 @@
 使い方: python scripts/check_bus.py <作業フォルダー> [前の public/data/bus]
 元のデータは build_bus.py とは別の読み方で数え、同じ思い違いをしないようにしている
 """
-import csv, datetime as D, io, json, pathlib, random, sys, zipfile
+import csv, datetime as D, io, json, pathlib, random, sys, unicodedata, zipfile
 csv.field_size_limit(10**9); work = pathlib.Path(sys.argv[1]); new = pathlib.Path('public/data/bus'); old = pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else None
 bad = []; meta = json.loads((new / 'feeds.json').read_text()); src = json.loads((work / 'feeds.json').read_text())
 hid = pathlib.Path('functions/_closed/bus.js'); shut = json.loads(hid.read_text().split('export default ', 1)[1].rstrip(';\n')) if hid.exists() else {'feeds': {}, 'p': {}}  # 公開しない路線。番号は1000から
@@ -49,6 +49,8 @@ for i, f in ((at[f['file']], f) for f in src['feeds']):
         if not run: continue
         seen += 1; names = tuple(stops[r['stop_id']]['stop_name'].strip() for r in l); times = tuple(mins(r['departure_time'] or r['arrival_time']) for r in l[:-1]) + (mins(l[-1]['arrival_time'] or l[-1]['departure_time']),)
         hit = [x for (fi, nm, tm), v in by.items() if fi == i and len(nm) == len(names) and tm[0] == times[0] for x in v if all(abs(a - b) <= 1 for a, b in zip(tm, times))] if (i, names, times) not in by else by[(i, names, times)]
+        # 同じ時刻に出る別の路線と取り違えないよう、停留所の名前がいちばん合う便だけを残す(アプリの名前は「9番のりば」などを省いている)
+        like = lambda x: sum(unicodedata.normalize('NFKC', q).startswith(z) for z, q in zip(x[0]['n'], names)); hit = [x for x in hit if like(x) == max(map(like, hit))]
         ok = [x for x in hit if all(x[1][(d - x[2]).days:(d - x[2]).days + 1] == '1' for d in run)]
         if not ok: bad.append(f"{f['name']} の便 {t} が見つからない {names[0]} {times[0]}分 {'日が違う' if hit else ''}"); continue
         same += 1; a, b = sorted(rnd.sample(range(len(l)), 2)); A, B = stops[l[a]['stop_id']].get('zone_id') or '', stops[l[b]['stop_id']].get('zone_id') or ''; want = rules.get((tr[t]['route_id'], A, B)) or rules.get(('', A, B)) or rules.get((tr[t]['route_id'], '', ''))
