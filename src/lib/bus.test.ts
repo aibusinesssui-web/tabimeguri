@@ -174,6 +174,20 @@ it('ロープウェイの乗り場まで歩けても遠いときは、乗り場�
   const d = await r.json() as BusAnswer; expect(d.trips.length).toBeGreaterThanOrEqual(6); expect(d.ways[d.trips[0]![0]]!.wa).toBeGreaterThan(15); expect(d.joins!.length).toBeGreaterThan(0); expect(d.ways[d.joins![0]![0]]!.r).toBe('ふもとバス');
 });
 
+it('調べる時間の幅より後に出る直通のほうが楽な乗り継ぎは、出さない', async () => {
+  const one = (r: string, n: string[], a: number, b: number, t: number, ride: number) => ({ i: 0, r, g: '会社', h: n[1], n, x: pack([[135, a], [135, b]]), o: [[0, ride]], s: ['0001000'], t: [[t, 0, 0]], f: 100 });
+  const go = async (straight: boolean) => {
+    const p = [one('手前線', ['駅', '中'], 35, 35.03, 630, 10), one('先線', ['中', '海'], 35.03, 35.08, 680, 12), ...(straight ? [one('直通', ['駅', '海'], 35, 35.08, 670, 22)] : [])];
+    const D: Record<string, unknown> = { 'feeds.json': { at: '2027-01-04', d: '2027-01-03', cells: ['350_1350'], days: [[3, 3]], feeds: [{ n: 'バス', o: '', l: '', u: '', a: '2027-01-04', e: '' }] }, 't/350_1350.json': [['駅', 135, 35, straight ? [0, 0, 2, 0] : [0, 0]], ['中', 135, 35.03, [0, 1, 1, 0]], ['海', 135, 35.08, straight ? [1, 1, 2, 1] : [1, 1]]], 'p/0.json': { d: '2027-01-03', p } };
+    vi.resetModules();
+    // @ts-expect-error 配信元で動くJavaScript
+    const { onRequestGet: fresh } = await import('../../functions/api/bus.js');
+    const r = await fresh({ env: { ASSETS: { fetch: async (x: URL) => { const j = D[x.pathname.replace('/data/bus/', '')]; return new Response(j ? JSON.stringify(j) : '', { status: j ? 200 : 404, headers: { 'content-type': 'application/json' } }); } } }, request: new Request(`http://late${straight}.example/api/bus?from=35,135&to=35.08,135&via=1&t0=${T('09:30')}&t1=${T('11:00')}`) } as never);
+    return await r.json() as BusAnswer;
+  };
+  expect((await go(false)).joins).toHaveLength(1); const d = await go(true); expect(d.trips).toHaveLength(0); expect(d.joins).toHaveLength(0);
+});
+
 it('調べる幅が長すぎるときは、サーバーが受け付ける26時間までにする', async () => {
   const seen: number[][] = []; vi.stubGlobal('fetch', async (u: string) => { const q = new URL(u, 'http://x').searchParams; seen.push([Number(q.get('t0')), Number(q.get('t1'))]); return Response.json({ ways: [], trips: [], feeds: [] }); });
   const a: RailAsk = { from: at(35), to: at(35.1), at: T('09:00'), by: 'dep', local: false, kmh: 4.8 }; const day = 26 * 3_600_000;

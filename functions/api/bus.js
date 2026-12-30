@@ -24,7 +24,9 @@ export async function onRequestGet({ env, request }) {
   if (!(t0 > 0 && t1 >= t0 && t1 - t0 <= 26 * 3_600_000) || !(at || (from && to))) return say({ error: 'bad' }, 400);
   const by = q.get('by') === 'arr' ? 'arr' : 'dep'; const via = q.get('via') === '1';
   // 直通が少ないか、直通だと長く歩くとき(ロープウェイの乗り場まで駅から歩くなど)だけ、2本の乗り継ぎも調べる
-  const both = async (load) => { const o = { from, to, t0, t1, kmh, reach, by }; const d = await direct(load, o); return via && d.trips.filter(([w]) => d.ways[w].wa + d.ways[w].wb < 15).length < 6 ? [d, useful(await linked(load, o), d)] : [d]; };
+  const both = async (load) => { const o = { from, to, t0, t1, kmh, reach, by }; const d = await direct(load, o); if (!via || d.trips.filter(([w]) => d.ways[w].wa + d.ways[w].wb < 15).length >= 6) return [d]; const l = useful(await linked(load, o), d);
+    // 時間の幅より後に出る直通のほうが楽な乗り継ぎ(乗り換えで長く待つものなど)も外す
+    const late = by === 'dep' ? Math.max(0, ...l.joins.map((x) => x[4])) : 0; return [d, late > t1 ? useful(l, await direct(load, { ...o, t0: t1, t1: late })) : l]; };
   const each = await Promise.all(ROOTS.map((r) => { const plain = loader(env, u, r); const load = more && r === ROOTS[0] ? overlay(plain, more) : plain; return at ? hubs(load, { at, side: q.get('side') === 'from' ? 'from' : 'to', t0, t1, kmh, reach }) : both(load); }));
   if (at) return say({ hubs: each.flat().sort((x, y) => y.n - x.n).slice(0, 6) });
   const out = { ways: [], trips: [], joins: [], feeds: [] }; for (const e of each.flat()) { const w = out.ways.length; const f = out.feeds.length; out.ways.push(...e.ways.map((x) => ({ ...x, i: x.i + f }))); out.trips.push(...(e.trips ?? []).map(([i, ...r]) => [i + w, ...r])); out.joins.push(...(e.joins ?? []).map(([i, t, o, j, ...r]) => [i + w, t, o, j + w, ...r])); out.feeds.push(...(e.feeds ?? [])); }
