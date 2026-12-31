@@ -52,4 +52,13 @@ assert e['1_平日', '20270111'] == '2' and e['1_日祝', '20270111'] == '1' and
 for bad in ({'holiday': {'平日': '休日'}}, {'holiday': {'土曜': None}}, {'drop': '.'}):
     try: ex(bad); raise SystemExit('気づけない直しがある')
     except ValueError: pass
+# 配布元の運行日の書き間違い。止め忘れた通常の便を止め、急に消えた日曜の便は前の版で補う
+import feed_guard as G
+def feed(*l): return G.packed({k.replace('__', '.'): v.encode() for k, v in {'trips__txt': 'route_id,service_id,trip_id\n' + ''.join(f'A,{s},{s}{i}\n' for s, n, _ in l for i in range(n)), 'stop_times__txt': 'trip_id,departure_time,stop_id,stop_sequence\n' + ''.join(f'{s}{i},09:00:00,x,1\n' for s, n, _ in l for i in range(n)), 'calendar__txt': 'service_id,' + ','.join(G.WEEK) + ',start_date,end_date\n' + ''.join(f"{s},{','.join(w)},{(a or ['20261201', '20270630'])[0]},{(a or ['20261201', '20270630'])[1]}\n" for s, _, (w, a) in l), 'routes__txt': 'route_id,route_long_name\nA,試し\n', 'stops__txt': 'stop_id,stop_name\nx,駅\n'}.items()})
+def count(b, d): t = G.tables(b); n = G.trips(t); return sum(n[s] for s in G.running(t, [D(d)])[d.replace('-', '')])
+W, H, Y = ('平日', 60, ('1111110', None)), ('日祝', 40, ('0000001', None)), ('年末年始', 25, ('1111111', ('20261231', '20270103'))); days = G.span('2026-12-31', '2027-02-11')
+assert G.piled(feed(W, H, Y), days) == ['20261231', '20270101', '20270102']; b, n = G.halt(feed(W, H, Y), days[:4], '^(平日|日祝)$'); assert n == 220 and [count(b, d) for d in ('2026-12-31', '2027-01-03', '2027-01-04', '2027-01-10')] == [25, 25, 60, 40] and not G.piled(b, days)
+assert G.halt(feed(W, H), days[:4], '^(平日|日祝)$')[1] == 0  # ほかに走る便がなければ止めない
+gone = G.lost(feed(W, Y), feed(W, H), days); assert gone == ['20270110', '20270117', '20270124', '20270131', '20270207']; c = G.splice(feed(W, Y), feed(W, H), gone); assert [count(c, d) for d in ('2027-01-03', '2027-01-04', '2027-01-10', '2027-02-14')] == [25, 60, 40, 0] and len(G.rows(G.tables(c), 'stop_times.txt')) == 125
+assert not G.lost(feed(W, H), feed(W, H), days) and not G.lost(feed(('平日', 30, ('1111110', None))), feed(W, H), days)  # 変わりがないときと、全体に減ったときは、新しい版のまま
 print('問題なし')

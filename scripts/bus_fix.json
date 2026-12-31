@@ -1,0 +1,8 @@
+[
+ {"file": "^web__f-hirobus~jp\\.zip$", "days": "2026-12-31~2027-01-03", "stop": "^1[12]_", "why": "4日間は年末年始特別ダイヤ。通常の便を止める指定が抜けている https://www.hirobus.co.jp/26-27syogatsu/"},
+ {"file": "^web__f-hirobus~jp\\.zip$", "days": "2026-12-31~2026-12-31", "stop": "^13_日祝", "why": "西風みなとラインは元日から https://www.hirobus.co.jp/26-27syogatsu/"},
+ {"file": "^web__f-geiyo~jp\\.zip$", "days": "2026-12-31~2027-01-03", "stop": "^5_", "why": "4日間は特別ダイヤ。志和循環線、河内〜甲山線、西河内線などは運休 https://www.geiyo.co.jp/news_detail.html?id=512"},
+ {"file": "^web__f-etajima~jp\\.zip$", "days": "2026-12-31~2027-01-03", "stop": "^(平日|土日)_", "why": "4日間は年末年始ダイヤ https://etajimabus.jp/"},
+ {"file": "^keneibus__nagasaki-kenei-bus__", "days": "2026-12-31~2027-01-03", "stop": "^(平日|土曜|日祝|木以外|木のみ)$", "why": "4日間は年末年始特別ダイヤ https://www.keneibus.jp/news/2001.html"},
+ {"file": "^web__fukuoka-tosen\\.zip$", "days": "2027-01-01~2027-01-01", "stop": "^志賀島航路平日ダイヤ$", "why": "志賀島航路は1月3日まで年末・年始ダイヤ https://www.city.fukuoka.lg.jp/kowan/kyakusen/shisei/oshirase.html"}
+]

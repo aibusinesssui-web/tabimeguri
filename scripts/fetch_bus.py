@@ -9,7 +9,7 @@
 控えのフォルダーを渡すと、取れなかった配布元の分は前に取ったファイルを使う
 """
 import csv, datetime as dt, io, json, pathlib, re, ssl, subprocess, sys, time, urllib.error, urllib.parse, urllib.request, zipfile
-import rail_hand
+import feed_guard, rail_hand
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 
@@ -120,8 +120,10 @@ def scattered(work, today, keep):
                 except Exception as e: why = str(e)[:60]
             if why:
                 down += 'timed out' in why or 'refused' in why or 'reset' in why
-                if not keep or not (keep / name).exists(): print('  取れない', s['name'], why); continue
-                b = (keep / name).read_bytes(); info = (read(zipfile.ZipFile(io.BytesIO(b)), 'feed_info.txt') or [{}])[0]; at = note.get(name, today); print('  控えを使う', s['name'], at, why)
+                had = next((p for p in (keep and keep / name, feed_guard.KEPT / name) if p and p.exists()), None)  # kept/ は、自動の更新では開けない配布元の分
+                if not had: print('  取れない', s['name'], why); continue
+                if had.parent == feed_guard.KEPT: note.setdefault(name, json.loads((had.parent / 'dates.json').read_text())[name])
+                b = had.read_bytes(); info = (read(zipfile.ZipFile(io.BytesIO(b)), 'feed_info.txt') or [{}])[0]; at = note.get(name, today); print('  控えを使う', s['name'], at, why)
             elif keep: (keep / name).write_bytes(b); note[name] = today
             if any(n.endswith('.csv') for n in zipfile.ZipFile(io.BytesIO(b)).namelist()): b = mend(b)
             if s.keys() & {'holiday', 'off', 'drop'}:
@@ -156,6 +158,7 @@ def scattered(work, today, keep):
 def main():
     work = pathlib.Path(sys.argv[1]); work.mkdir(parents=True, exist_ok=True); today = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=9)).date().isoformat()
     with ThreadPoolExecutor(2) as e: a = e.submit(shared, work, today); b = e.submit(scattered, work, today, pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else None); got = a.result() + b.result()
+    feed_guard.guard(work, got, today, pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else None)
     got += rail_hand.add(work, today)
     (work / 'feeds.json').write_text(json.dumps({'date': today, 'feeds': got}, ensure_ascii=False, indent=1), encoding='utf-8')
 if __name__ == '__main__': main()
