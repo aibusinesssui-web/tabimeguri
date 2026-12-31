@@ -100,13 +100,13 @@ def scattered(work, today, keep):
     if keep:
         keep.mkdir(parents=True, exist_ok=True)
         if (keep / 'dates.json').exists(): note = json.loads((keep / 'dates.json').read_text(encoding='utf-8'))
-    # 改正のたびにファイル名の変わる所は、ページから最新のものを見つける
+    # 改正のたびにファイル名の変わる所は、ページから最新のものを見つける(dated は、置き場所の年月で新しさを比べる所)
     pages = {u: '' for u in {s['page'] for s in want if s.get('page')}}
     for u in pages:
         try: pages[u] = get(u, 2, 40).decode('utf-8', 'replace').replace('&amp;', '&')
         except Exception as e: print('  ページが開けない', u, str(e)[:60])
     for s in want:
-        if s.get('page') and (l := sorted({urllib.parse.urljoin(s['page'], x) for x in re.findall(s['match'], pages[s['page']])}, key=lambda x: [int(n) for n in re.findall(r'\d+', x.split('/')[-1])])): live[s['id']] = l[-1]
+        if s.get('page') and (l := sorted({urllib.parse.urljoin(s['page'], x) for x in re.findall(s['match'], pages[s['page']])}, key=lambda x: [int(n) for n in re.findall(r'\d+', x if s.get('dated') else x.split('/')[-1])])): live[s['id']] = l[-1]
     for s in want: s['at_url'] = live.get(s['id']) or s['file']; hosts[urllib.parse.urlparse(s['at_url']).netloc].append(s)
     def read(z, n):
         m = [x for x in z.namelist() if x.split('/')[-1] == n]; return list(csv.DictReader(io.StringIO(z.read(m[0]).decode('utf-8-sig')))) if m else []
