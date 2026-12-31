@@ -1,5 +1,6 @@
 """集めた時刻表のうち、配布元の運行日の書き間違いを直す。fetch_bus.py の最後に呼ぶ。
-1. bus_fix.json にある期間と運行日を止める。会社の案内で確かめたものだけを書く。期間を過ぎれば何もしない
+1. bus_fix.json にある期間だけ、運行日を止める・代わりに走らせる・全便休みにする。会社の案内で確かめたものだけを書く。期間を過ぎれば何もしない
+   {file: ファイル名, days: "2027-12-31~2028-01-03", stop: 止める運行日(正規表現), run: 代わりに走らせる運行日(正規表現), off: true なら stop に当てはまる便を全部休みにする, why: 案内のURL}
 2. 前の版にあった曜日の便が急に消えたとき(日曜だけ全部ない、など)は、その日だけ前の版を使う。35日続いたら、本当の変更とみて新しい版に従う
 前の版は、控えのフォルダーの good/ と、このフォルダーの kept/ にある"""
 import csv, datetime as dt, io, json, pathlib, re, sys, zipfile
@@ -29,12 +30,13 @@ def trips(t):
     n = {}
     for r in rows(t, 'trips.txt'): n[r['service_id']] = n.get(r['service_id'], 0) + 1
     return n
-def halt(b, days, stop):
-    """days の間、名前が stop に当てはまる運行日を止める。ほかに走る便がない日は触らない"""
+def halt(b, days, stop, run=None, off=False):
+    """days の間、名前が stop に当てはまる運行日を止め、run に当てはまるものを走らせる。ほかに走る便がない日は、off でなければ触らない"""
     t = tables(b); n = trips(t); ex = {(r['service_id'], r['date']): r['exception_type'] for r in rows(t, 'calendar_dates.txt')}; done = 0
     for k, on in running(t, days).items():
-        out = {s for s in on if re.search(stop, s) and n.get(s)}
-        if out and any(n.get(s) for s in on - out): ex.update({(s, k): '2' for s in out}); done += sum(n[s] for s in out)
+        come = {s for s in n if run and re.search(run, s)}; out = {s for s in on if re.search(stop, s) and n.get(s)} - come
+        if run and not come: raise ValueError(f'走らせる運行日がない {run}')
+        if out and (off or any(n.get(s) for s in (on | come) - out)): ex.update({(s, k): '2' for s in out}); ex.update({(s, k): '1' for s in come - on}); done += sum(n[s] for s in out)
     if done: t['calendar_dates.txt'] = table([{'service_id': s, 'date': k, 'exception_type': v} for (s, k), v in sorted(ex.items())])
     return (packed(t) if done else b), done
 def quiet(d): return (d.month, d.day) >= (12, 29) or (d.month, d.day) <= (1, 3) or (8, 11) <= (d.month, d.day) <= (8, 16)  # 特別な時刻になる時期は、便が減っていてもおかしくない
@@ -68,9 +70,9 @@ def splice(new, old, gone):
 def one(job):
     p, name, days, stops, old = job; b = raw = p.read_bytes(); said = []
     for f in stops:
-        try: b, n = halt(b, span(*f['days'].split('~')), f['stop'])
+        try: b, n = halt(b, span(*f['days'].split('~')), f['stop'], f.get('run'), f.get('off'))
         except Exception as e: said.append(f'  運行日を直せない {name} {str(e)[:80]}'); continue
-        if n: said.append(f"  運行日を直した {name} {f['days']} 重なり{n}便")
+        if n: said.append(f"  運行日を直した {name} {f['days']} 止めた便{n}")
     gone = []
     if old and (o := old.read_bytes()) != raw:
         try:

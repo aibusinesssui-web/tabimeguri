@@ -59,6 +59,7 @@ def count(b, d): t = G.tables(b); n = G.trips(t); return sum(n[s] for s in G.run
 W, H, Y = ('平日', 60, ('1111110', None)), ('日祝', 40, ('0000001', None)), ('年末年始', 25, ('1111111', ('20261231', '20270103'))); days = G.span('2026-12-31', '2027-02-11')
 assert G.piled(feed(W, H, Y), days) == ['20261231', '20270101', '20270102']; b, n = G.halt(feed(W, H, Y), days[:4], '^(平日|日祝)$'); assert n == 220 and [count(b, d) for d in ('2026-12-31', '2027-01-03', '2027-01-04', '2027-01-10')] == [25, 25, 60, 40] and not G.piled(b, days)
 assert G.halt(feed(W, H), days[:4], '^(平日|日祝)$')[1] == 0  # ほかに走る便がなければ止めない
+b, n = G.halt(feed(W, H), days[:4], '.', '^日祝$'); assert [count(b, d) for d in ('2026-12-31', '2027-01-03', '2027-01-04')] == [40, 40, 60]; assert count(G.halt(feed(W, H), days[:2], '.', off=True)[0], '2027-01-01') == 0  # 日祝の便で走る、全便運休
 gone = G.lost(feed(W, Y), feed(W, H), days); assert gone == ['20270110', '20270117', '20270124', '20270131', '20270207']; c = G.splice(feed(W, Y), feed(W, H), gone); assert [count(c, d) for d in ('2027-01-03', '2027-01-04', '2027-01-10', '2027-02-14')] == [25, 60, 40, 0] and len(G.rows(G.tables(c), 'stop_times.txt')) == 125
 assert not G.lost(feed(W, H), feed(W, H), days) and not G.lost(feed(('平日', 30, ('1111110', None))), feed(W, H), days)  # 変わりがないときと、全体に減ったときは、新しい版のまま
 print('問題なし')
