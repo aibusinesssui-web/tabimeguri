@@ -21,15 +21,15 @@ const paced = (min, kmh) => Math.ceil((min * 4.8) / kmh);
 /** 出発地(目的地)から停留所 k までの歩く分 */
 const footMin = (meta, spot, p, k, m, kmh) => { if (meta.walks && (p.w === 'ferry' || hill(p))) { const [lon, lat] = unpack(p.x)[k]; const w = known(meta, spot, { lon, lat }, 150); if (w) return paced(w, kmh); } return walkMin(m, kmh); };
 
-/** 公開していない路線(c)を、ふだんの時刻表に重ねて読む。番号は build_bus.py の FEED0、BOOK0 から始まるので、ぶつからない */
+/** 公開していない路線(c)を、ふだんの時刻表に重ねて読む。中身は c.read(種類, 番号) で要る分だけ開く。番号は build_bus.py の FEED0、BOOK0 から始まるので、ぶつからない */
 export function overlay(load, c) {
   let all; const list = async () => {
     const m = await load('feeds.json'); if (!m) return null; const late = Math.round((Date.parse(m.d) - Date.parse(c.d)) / DAY); const days = [...m.days]; const feeds = [...m.feeds]; // 作った日が違うときは、日の数え始めをそろえる
     for (const [k, [a, b]] of Object.entries(c.days)) days[k] = [a - late, b - late]; for (const [k, f] of Object.entries(c.feeds)) feeds[k] = f;
-    return { ...m, days, feeds, hill: [...(m.hill ?? []), ...c.hill], rise: [...(m.rise ?? []), ...c.rise], walks: [...(m.walks ?? []), ...c.walks], cells: [...new Set([...m.cells, ...Object.keys(c.t)])] };
+    return { ...m, days, feeds, hill: [...(m.hill ?? []), ...c.hill], rise: [...(m.rise ?? []), ...c.rise], walks: [...(m.walks ?? []), ...c.walks], cells: [...new Set([...m.cells, ...c.cells])] };
   };
-  const read = new Map(); const open = (kind, k) => { const v = c[kind][k]; if (typeof v !== 'string') return v; const at = kind + k; if (!read.has(at)) read.set(at, JSON.parse(v)); return read.get(at); }; // 中身は文字のまま持っていて、要る区画だけを開く
-  return async (path) => { if (path === 'feeds.json') return (all ??= list()); const [, kind, k] = /^(\w)\/(.+)\.json$/.exec(path); if (kind === 'p') return open('p', k) ?? load(path); const own = open('t', k); const l = await load(path); return own ? [...(l ?? []), ...own] : l; };
+  const mine = new Set(c.cells);
+  return async (path) => { if (path === 'feeds.json') return (all ??= list()); const [, kind, k] = /^(\w)\/(.+)\.json$/.exec(path); if (kind === 'p') return c.days[k] ? c.read('p', k) : load(path); const [own, l] = await Promise.all([mine.has(k) ? c.read('t', k) : null, load(path)]); return own ? [...(l ?? []), ...own] : l; };
 }
 /** 近くのバス停を通る便のまとまり。番号ごとに [何番目の停留所, 直線の距離] の一覧 */
 async function near(load, p, reach, meta, t0, t1) {

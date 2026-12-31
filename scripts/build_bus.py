@@ -209,8 +209,9 @@ def build(work, out):
     (out / 'feeds.json').write_text(dump({'at': meta['date'], 'd': base.isoformat(), 'hill': hill, 'rise': rise, **({'walks': walks} if walks else {}), 'days': days, 'cells': sorted(f'{y}_{x}' for y, x in tiles), 'feeds': feeds}), encoding='utf-8')
     if shut:
         fs, bs, ps, ts, n = hidden; foot = on_foot(shut, sorted(every)); link(places + ps, walks + foot, {id(o) for o, _ in ps}); hill, rise, days = extras(fs, bs, ps, FEED0, BOOK0)
-        box = {'d': base.isoformat(), 'hill': hill, 'rise': rise, 'walks': foot, 'days': {BOOK0 + k: v for k, v in enumerate(days)}, 'feeds': {FEED0 + k: v for k, v in enumerate(fs)}, 't': {k: dump(v) for k, v in stops(ts).items()}, 'p': {BOOK0 + k: dump({'d': base.isoformat(), 'p': b}) for k, b in enumerate(bs)}}  # 区画と会社ごとに文字のまま入れておき、調べるときに要る分だけを開く
-        d = HERE.parent / 'functions/_closed'; d.mkdir(exist_ok=True); s = dump(box); (d / 'bus.js').write_text('// scripts/build_bus.py が closed/ から作る。公開用のリポジトリには入れない\nexport default ' + s + ';\n', encoding='utf-8'); print(f'公開しない路線 {len(fs)} 便 {n} {len(s.encode()) // 1024}KB')
+        box = {'d': base.isoformat(), 'hill': hill, 'rise': rise, 'walks': foot, 'days': {BOOK0 + k: v for k, v in enumerate(days)}, 'feeds': {FEED0 + k: v for k, v in enumerate(fs)}, 'cells': sorted(stops(ts))}  # 目次。区画と便は、暗号にして別に分けて置く
+        sys.path.insert(0, str(HERE.parent / 'closed')); import seal; many, size = seal.put(stops(ts), {BOOK0 + k: {'d': base.isoformat(), 'p': b} for k, b in enumerate(bs)})
+        s = dump(box); (HERE.parent / 'functions/_closed/bus.js').write_text('// scripts/build_bus.py が closed/ から作る目次。公開用のリポジトリには入れない\nexport default ' + s + ';\n', encoding='utf-8'); print(f'公開しない路線 {len(fs)} 便 {n} 目次 {len(s.encode()) // 1024}KB 暗号にしたファイル {many} 合計 {size // 1024}KB')
     n = sum(f.stat().st_size for f in out.rglob('*.json')); print(f'バスを1回乗り継いで駅と行き来できるまとまり {far}'); print(f'会社や路線網 {len(feeds)} 便 {trips} まとまり {len(places)} バス停 {sum(map(len, tiles.values()))} 区画 {len(tiles)} 便のファイル {len(books)} 合計 {n // 1024}KB 最大の区画 {max(f.stat().st_size for f in (out / "t").iterdir()) // 1024}KB')
 
 def link(places, walks=(), only=None):

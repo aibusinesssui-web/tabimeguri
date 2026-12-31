@@ -7,7 +7,7 @@ import csv, datetime as D, io, json, pathlib, random, sys, unicodedata, zipfile
 csv.field_size_limit(10**9); work = pathlib.Path(sys.argv[1]); new = pathlib.Path('public/data/bus'); old = pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else None
 bad = []; meta = json.loads((new / 'feeds.json').read_text()); src = json.loads((work / 'feeds.json').read_text())
 hid = pathlib.Path('functions/_closed/bus.js'); shut = json.loads(hid.read_text().split('export default ', 1)[1].rstrip(';\n')) if hid.exists() else {'feeds': {}, 'p': {}}  # 公開しない路線。番号は1000から
-for k in ('t', 'p'): shut[k] = {a: json.loads(b) if isinstance(b, str) else b for a, b in shut.get(k, {}).items()}
+if hid.exists(): sys.path.insert(0, 'closed'); import seal; shut = seal.everything(shut)   # 暗号にして分けて置いたものを、全部開いて確かめる
 def rows(z, name):
     """表を読む。フォルダーに入れて固めてある所もあるので、名前は最後の部分だけで探す"""
     p = next((n for n in z.namelist() if n.split('/')[-1] == name), None); return list(csv.DictReader(io.StringIO(z.read(p).decode('utf-8-sig')))) if p else []

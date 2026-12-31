@@ -3,6 +3,8 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { direct, hubs, linked, overlay, pack } from '../../functions/_lib/bus.js';
 // @ts-expect-error 配信元で動くJavaScript
 import { onRequestGet } from '../../functions/api/bus.js';
+// @ts-expect-error 配信元で動くJavaScript
+import { chest } from '../../functions/_lib/shut.js';
 import { busJoined, busOnly, merged, onward, runsOf, tripOf, withAccess, withEgress, type BusAnswer } from './bus';
 import { FareBook } from './fare';
 import { railUrl, type RailAsk, type RailLeg, type RailTrip } from './rail';
@@ -202,10 +204,24 @@ it('公開していない路線は、番号をずらして重ね、ふだんの�
   const one = (i: number, r: string, a: number, b: number, t: number, w?: string) => ({ i, r, g: '会社', h: '先', ...(w ? { w } : {}), n: ['前', '先'], x: pack([[135, a], [135, b]]), o: [[0, 10]], s: ['0001000'], t: [[t, 0, 0]], f: 100 });
   const D: Record<string, unknown> = { 'feeds.json': { at: '2027-01-04', d: '2027-01-03', cells: ['350_1350'], days: [[3, 3]], feeds: [{ n: 'バス', o: '', l: '', u: '', a: '2027-01-04', e: '' }] }, 't/350_1350.json': [['前', 135, 35, [0, 0]], ['先', 135, 35.03, [0, 1]]], 'p/0.json': { d: '2027-01-03', p: [one(0, 'ふもとバス', 35, 35.03, 600)] } };
   // 1日あとの版の上に重ねても、動く日がずれない
-  const shut = { d: '2027-01-02', hill: [], rise: [5000000], walks: [], days: { 5000: [4, 4] }, feeds: { 1000: { n: '山ロープ', o: '', l: '', u: '', a: '2027-01-04', e: '', h: '' } }, t: { '350_1350': [['ふもと', 135, 35.03, [5000000, 0]], ['山', 135, 35.06, [5000000, 1]]] }, p: { 5000: { d: '2027-01-02', p: [{ ...one(1000, '山ロープ', 35.03, 35.06, 620, 'rope'), s: ['0000100'] }] } } };
+  const own = { d: '2027-01-02', hill: [], rise: [5000000], walks: [], days: { 5000: [4, 4] }, feeds: { 1000: { n: '山ロープ', o: '', l: '', u: '', a: '2027-01-04', e: '', h: '' } }, t: { '350_1350': [['ふもと', 135, 35.03, [5000000, 0]], ['山', 135, 35.06, [5000000, 1]]] }, p: { 5000: { d: '2027-01-02', p: [{ ...one(1000, '山ロープ', 35.03, 35.06, 620, 'rope'), s: ['0000100'] }] } } as Record<string, object> };
+  const shut = { ...own, cells: ['350_1350'], read: async (k: 't' | 'p', i: string) => own[k][i as '350_1350'] ?? null };
   const load = async (p: string) => D[p] ?? null; const q = { from: at(35), to: at(35.06), t0: T('09:30'), t1: T('12:00') };
   expect((await linked(load, q)).joins).toHaveLength(0); const d = await linked(overlay(load, shut), q); expect(d.joins).toHaveLength(1); expect(d.feeds.map((f: { n: string }) => f.n)).toEqual(['バス', '山ロープ']);
-  const text = (o: object) => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, JSON.stringify(v)])); expect(await linked(overlay(load, { ...shut, t: text(shut.t), p: text(shut.p) }), q)).toEqual(d); // 区画ごとに文字のまま入っていても同じ
+});
+
+it('暗号にして分けて置いた時刻表は、鍵と名前がそろったときだけ開く', async () => {
+  const raw = Uint8Array.from({ length: 64 }, (_, i) => i); const key = btoa(String.fromCharCode(...raw)); const text = new TextEncoder(); const files: Record<string, ArrayBuffer> = {}; let asked = 0;
+  const put = async (at: string, v: object) => {
+    const z = await new Response(new Blob([JSON.stringify(v)]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer(); const iv = raw.slice(0, 12);
+    const c = await crypto.subtle.encrypt({ name: 'AES-GCM', iv, additionalData: text.encode(at) }, await crypto.subtle.importKey('raw', raw.slice(0, 32), 'AES-GCM', false, ['encrypt']), z);
+    const h = await crypto.subtle.sign('HMAC', await crypto.subtle.importKey('raw', raw.slice(32), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']), text.encode(`name\0${at}`));
+    const n = `${[...new Uint8Array(h)].slice(0, 16).map((x) => x.toString(16).padStart(2, '0')).join('')}.bin`; files[n] = await new Blob([iv, c]).arrayBuffer(); return n;
+  };
+  const a = await put('t/175_675', { '350_1350': [['駅', 135, 35, [5000000, 0]]] }); const b = await put('p/5000', { p: [1] }); const get = async (n: string) => { asked++; return files[n] ?? null; };
+  const read = chest(key, get); expect(await read('t', '350_1350')).toEqual([['駅', 135, 35, [5000000, 0]]]); expect(await read('t', '351_1351')).toBeNull(); expect(asked).toBe(1); expect(await read('p', '5000')).toEqual({ p: [1] }); expect(await read('p', '5001')).toBeNull();
+  const other = chest(btoa(String.fromCharCode(...raw.map((x) => x ^ 1))), async () => files[a]); expect(await other('t', '350_1350')).toBeNull(); // 鍵が違えば開かない
+  const mixed = chest(key, async () => files[b]); expect(await mixed('t', '350_1350')).toBeNull(); // 中身の入れかわりにも気づく
 });
 
 it('ケーブルカーなどの乗り場へは、まず15分まで歩く便で探す', () => {
