@@ -2370,5 +2370,20 @@
   "file": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000004/4849/R8.4_GTFS.zip",
   "page": "https://www.city.inazawa.aichi.jp/0000004849.html",
   "match": "[^\"']*GTFS\\.zip"
+ },
+ {
+  "id": "matsue-ichibata",
+  "name": "松江市営バス・一畑バス",
+  "org": "松江市交通局・一畑バス",
+  "license": "自由に利用可(松江市交通局)",
+  "url": "https://matsue-bus.jp/opendata",
+  "file": "https://matsuekk.rgr.jp/wp-content/uploads/2026/10/GTFS1101-2.zip",
+  "page": "https://matsue-bus.jp/opendata",
+  "match": "[^\"']*/uploads/\\d{4}/\\d\\d/GTFS\\d{4}(?:-\\d+)?\\.zip",
+  "dated": 1,
+  "holiday": {
+   "_1": "_2"
+  },
+  "off": "12-30~01-03"
  }
 ]
