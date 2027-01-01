@@ -47,6 +47,8 @@ async function patterns(load, ids) {
 const canRide = (p, i) => !p.b || p.b[i] !== '1'; const canLeave = (p, i) => !p.b || p.b[i] !== '2';
 /** ケーブルカーとロープウェイ。まわりは急な山道なので、平地と同じ速さでは歩けない */
 const hill = (p) => p.w === 'cable' || p.w === 'rope' || p.u === 1; const CLIMB = 600;
+/** 船で渡る川や港は、まっすぐ測ると近くても歩いては渡れない。山と同じく、歩く時間とは比べない */
+const apart = (p) => hill(p) || p.w === 'ferry';
 /** 山の途中の駅からは、遠くまで歩かせない。ほかの交通で来る駅(q)はふつうに歩ける */
 const onFoot = (p, k, m) => !hill(p) || m <= CLIMB || !!p.q?.some((x) => x[0] === k);
 /** 乗る停留所と降りる停留所を、歩く長さの合計が短いように選ぶ */
@@ -71,8 +73,8 @@ export async function direct(load, { from, to, t0, t1, by = 'dep', kmh = 4.8, re
   const low = (l) => Math.min(...l.map((x) => x[1])); const both = [...a.keys()].filter((k) => b.has(k)).map((k) => [k, low(a.get(k)) + low(b.get(k))]).sort((x, y) => x[1] - y[1]).slice(0, MOST).map((x) => x[0]); const got = await patterns(load, both); const ways = []; let trips = [];
   for (const [id, p] of got) {
     const g = pair(p, a.get(id), b.get(id)); if (!g) continue; const wa = footMin(meta, from, p, g.i, g.a, kmh); const wb = footMin(meta, to, p, g.j, g.b, kmh); const w = ways.length; let used = false;
-    // 歩いても5分ほどしか変わらない区間は出さない。山では、歩く長さが減るなら出す
-    if (hill(p) ? g.a + g.b >= metres(from, to) : wa + wb + p.o[0][g.j] - p.o[0][g.i] + 5 >= walkMin(metres(from, to), kmh)) continue;
+    // 歩いても5分ほどしか変わらない区間は出さない。山と船では、歩く長さが減るなら出す
+    if (apart(p) ? g.a + g.b >= metres(from, to) : wa + wb + p.o[0][g.j] - p.o[0][g.i] + 5 >= walkMin(metres(from, to), kmh)) continue;
     for (const r of by === 'dep' ? runs(p, g.i, t0 + wa * MIN, t1 + wa * MIN) : runs(p, g.j, t0 - wb * MIN, t1 - wb * MIN)) { used = true; const l = r.o.slice(g.i, g.j + 1).map((m) => r.zero + m * MIN); trips.push({ w, l, dep: l[0] - wa * MIN, arr: l.at(-1) + wb * MIN, walk: wa + wb }); }
     if (!used) continue; ways.push(wayOf(p, g.i, g.j, { wa, wb, ma: Math.round(g.a * 1.3), mb: Math.round(g.b * 1.3) }));
   }
@@ -124,7 +126,7 @@ export async function linked(load, { from, to, t0, t1, by = 'dep', kmh = 4.8, re
     }); };
   for (const s of A) for (const [e, m, w] of s.to) meet(s, e, m, w);
   const all = walkMin(metres(from, to), kmh); let got = [...trips.values()].map(({ u, v, m, hop, fixed }) => { const [x, y] = dep ? [u, v] : [v, u]; return { x, y, m, hop: fixed && hop, dep: 0, arr: 0, walk: x.w + y.w + hop }; });
-  for (const g of got) { g.dep = g.x.r.zero + (g.x.r.o[g.x.g[0]] - g.x.w) * MIN; g.arr = g.y.r.zero + (g.y.r.o[g.y.g[0]] + g.y.w) * MIN; } got = got.filter((g) => hill(g.x.p) || hill(g.y.p) || g.arr - g.dep < all * MIN);
+  for (const g of got) { g.dep = g.x.r.zero + (g.x.r.o[g.x.g[0]] - g.x.w) * MIN; g.arr = g.y.r.zero + (g.y.r.o[g.y.g[0]] + g.y.w) * MIN; } got = got.filter((g) => apart(g.x.p) || apart(g.y.p) || g.arr - g.dep < all * MIN);
   got.sort((x, y) => y.dep - x.dep || x.arr - y.arr || x.walk - y.walk); const fine = []; for (const g of got) if (!fine.some((y) => y.arr <= g.arr && y.walk <= g.walk + 5)) fine.push(g); fine.reverse(); got = dep ? fine.slice(0, most) : fine.slice(-most);
   const ways = []; const index = new Map(); const put = (id, p, i, j, walk) => { const k = `${id}|${i}|${j}|${walk.wa}|${walk.wb}`; let n = index.get(k); if (n === undefined) { n = ways.length; index.set(k, n); ways.push(wayOf(p, i, j, walk)); } return n; }; const cut = (r, i, j) => [r.zero + r.o[i] * MIN, r.o.slice(i, j + 1).map((m) => m - r.o[i])];
   const joins = got.map(({ x, y, m, hop }) => [put(x.id, x.p, x.g[0], x.k, { wa: x.w, wb: 0, ma: Math.round(x.g[1] * 1.3), mb: 0 }), ...cut(x.r, x.g[0], x.k), put(y.id, y.p, y.k, y.g[0], { wa: 0, wb: y.w, ma: 0, mb: Math.round(y.g[1] * 1.3) }), ...cut(y.r, y.k, y.g[0]), Math.round(m * 1.3), ...(hop ? [hop] : [])]);

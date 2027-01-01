@@ -124,6 +124,13 @@ describe('ふもとの駅とバス停', () => {
   });
 });
 
+it('川や港を渡る船は、まっすぐ測ると近くても出す。同じ岸で少し動くだけの所では出さない', async () => {
+  const D = (w?: string): Record<string, unknown> => ({ 'feeds.json': { at: '2027-01-05', d: '2027-01-05', days: [[1, 2]], cells: ['350_1350'], feeds: [{ n: '渡船', o: '市', a: '2027-01-04' }] }, 't/350_1350.json': [['西の渡し場', 135, 35, [0, 0]], ['東の渡し場', 135, 35.004, [0, 1]]],
+    'p/0.json': { d: '2027-01-05', p: [{ i: 0, r: '渡船', g: '市', h: '東の渡し場', ...(w ? { w } : {}), n: ['西の渡し場', '東の渡し場'], x: pack([[135, 35], [135, 35.004]]), o: [[0, 3]], s: ['0110000'], t: [[600, 0, 0]], f: 0 }] } });
+  const ask = async (w: string | undefined, to: number) => { const d = D(w); return (await direct(async (p: string) => d[p] ?? null, { from: at(35), to: at(to), t0: T('09:50'), t1: T('10:30') })).trips.length; };
+  expect([await ask('ferry', 35.004), await ask(undefined, 35.004), await ask('ferry', 35.0015)]).toEqual([1, 0, 0]);
+});
+
 describe('ケーブルカーとロープウェイ', () => {
   // ふもと - 中の駅 =(2分で接続)= 中の駅 - 山頂。平地なら歩いてもすぐの短さ
   const D: Record<string, unknown> = {
