@@ -62,4 +62,19 @@ assert G.halt(feed(W, H), days[:4], '^(平日|日祝)$')[1] == 0  # ほかに走
 b, n = G.halt(feed(W, H), days[:4], '.', '^日祝$'); assert [count(b, d) for d in ('2026-12-31', '2027-01-03', '2027-01-04')] == [40, 40, 60]; assert count(G.halt(feed(W, H), days[:2], '.', off=True)[0], '2027-01-01') == 0  # 日祝の便で走る、全便運休
 gone = G.lost(feed(W, Y), feed(W, H), days); assert gone == ['20270110', '20270117', '20270124', '20270131', '20270207']; c = G.splice(feed(W, Y), feed(W, H), gone); assert [count(c, d) for d in ('2027-01-03', '2027-01-04', '2027-01-10', '2027-02-14')] == [25, 60, 40, 0] and len(G.rows(G.tables(c), 'stop_times.txt')) == 125
 assert not G.lost(feed(W, H), feed(W, H), days) and not G.lost(feed(('平日', 30, ('1111110', None))), feed(W, H), days)  # 変わりがないときと、全体に減ったときは、新しい版のまま
+# 版ごとの期間。年末だけの版が終わったら元の版に戻し、次の版が始まったら切り替える
+V = lambda r, a, b: {'rid': r, 'from_date': a, 'to_date': b, 'stop_url': 's', 'gtfs_url': 'g'}; span = lambda l, d: [(x['rid'], a, e) for x, a, e in F.spans(l, d)]
+Y = [V('current', '2026-06-12', '2027-03-31'), V('next_1', '2026-12-12', '2026-12-30')]
+assert span(Y, '2026-12-20') == [('next_1', '2026-12-20', '2026-12-30'), ('current', '2026-12-31', '2027-03-31')] and span(Y, '2027-01-02') == [('current', '2027-01-02', '2027-03-31')] and span(Y, '2027-04-01') == []
+assert span([V('current', '2026-04-01', '2027-03-31'), V('next_1', '2027-02-01', '2028-01-01')], '2027-01-02') == [('current', '2027-01-02', '2027-01-31'), ('next_1', '2027-02-01', '2028-01-01')]
+# 経路検索に便が出てこないデータの見分け。自分のファイルに便がある週に、そのデータの便が出てこないときだけ足す
+import json
+Q = pack(calendar='service_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start_date,end_date\na,1,1,1,1,1,0,0,20260401,20270331\n', trips='route_id,service_id,trip_id\nA,a,t\n', stop_times='trip_id,stop_id,stop_sequence\nt,x,1\n', stops='stop_id,stop_lat,stop_lon\nx,35,139\ny,36,139\n')
+assert F.runs(Q, '2027-01-04', '2027-01-04') == {'x': (1, '35', '139')} and F.runs(Q, '2027-01-02', '2027-01-03') == {}
+def gone(days, name='ためしバス', z=Q):
+    keep = F.get, F.time.sleep; F.time.sleep = lambda n: None
+    F.get = lambda u, *a: z if u == 'g' else json.dumps({'features': [{'geometry': {'coordinates': [139, 35]}}] * 3} if u == 's' else {'stopTimes': [{'tripId': f'x_jp-{name}_1', 'place': {'departure': d}} for d in days]}).encode()
+    try: return F.absent({}, 'ためしバス', Y, '2027-01-02')
+    finally: F.get, F.time.sleep = keep
+assert not gone(['2027-01-04T00:00:00Z']) and gone([]) and gone(['2027-03-13T20:00:00Z']) and gone(['2027-01-04T00:00:00Z'], 'よそのバス') and not gone([], z=pack(trips='route_id,service_id,trip_id\n', stop_times='trip_id,stop_id\n', stops='stop_id,stop_lat,stop_lon\n'))
 print('問題なし')

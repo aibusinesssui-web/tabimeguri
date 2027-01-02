@@ -100,6 +100,8 @@ function needsExtra(type: number, agency: string, kind: string, name: string): b
 }
 const safeColor = (c?: string) => (c && /^[0-9a-f]{6}$/i.test(c) && !/^f{6}$/i.test(c) ? `#${c.toLowerCase()}` : '#51657a');
 
+/** 富山の市内電車。元のデータではバスという種類になっている */
+const toyamaTram = (agency: string, line = '') => agency.startsWith('富山地方鉄道') && /^市内軌道線|^富山港線|^環状線$/.test(line);
 function toLeg(l: RawLeg, find: Finder | null): RailLeg {
   const stop = (s: RawStop, t: string): RailStop => ({ name: bare(s.name ?? ''), lat: s.lat, lon: s.lon, t: Date.parse(t) });
   const from = stop(l.from, l.startTime); const to = stop(l.to, l.endTime); const walk = l.mode === 'WALK'; const drawn = l.legGeometry?.points ? thin(unpack(l.legGeometry.points, l.legGeometry.precision)) : [];
@@ -107,7 +109,7 @@ function toLeg(l: RawLeg, find: Finder | null): RailLeg {
   if (walk) return { ...base, line: '', sub: '', head: '', color: '', icon: 'walk', paid: false, agency: '', fast: false, mid: [] };
   const mid = (l.intermediateStops ?? []).map((s) => stop(s, s.departure ?? s.arrival ?? l.startTime));
   const sign = (l.headsign ?? '').normalize('NFKC'); const kind = /^【(.+?)】/.exec(sign)?.[1] ?? ''; const head = sign.replace(/【[^】]*】|\([^()]*\)/g, '').replace(/\s+/g, ' ').trim(); const agency = (l.agencyName ?? '').replace(/株式会社|有限会社/g, '').trim(); const type = l.routeType ?? 0;
-  const short = (l.routeShortName ?? '').trim(); const name = /^\d{4,}$/.test(short) || l.routeLongName ? '' : trainName(short, l.from.name ?? ''); const icon = /BUS|COACH/.test(l.mode) && type !== 900 && !/電車|電鉄/.test(agency) ? 'bus' : l.mode === 'FERRY' ? 'ferry' : 'train';
+  const short = (l.routeShortName ?? '').trim(); const name = /^\d{4,}$/.test(short) || l.routeLongName ? '' : trainName(short, l.from.name ?? ''); const icon = /BUS|COACH/.test(l.mode) && type !== 900 && !/電車/.test(agency) && !toyamaTram(agency, l.routeLongName) ? 'bus' : l.mode === 'FERRY' ? 'ferry' : 'train';
   let line = (l.routeLongName ?? '').trim(); let sub = kind.replace(/^有料/, '');
   if (icon !== 'train') { line = [agency, name].filter(Boolean).join(' ') || (icon === 'bus' ? 'バス' : '船'); }
   else if (!line) {
@@ -272,7 +274,7 @@ export function readBoard(d: { stopTimes?: RawTime[] }, find: Finder | null): Bo
   const by = new Map<string, Board>();
   for (const s of d.stopTimes ?? []) {
     const at = s.place?.departure; if (!at || !s.place || !s.tripTo || s.cancelled || bare(s.tripTo.name ?? '') === bare(s.place.name ?? '')) continue; const t = Date.parse(at); if (!Number.isFinite(t)) continue;
-    const l = toLeg({ mode: s.mode ?? '', from: s.place, to: s.tripTo, startTime: at, endTime: at, headsign: s.headsign, routeColor: s.routeColor, routeType: s.routeType, agencyName: s.agencyName, routeShortName: s.routeShortName, routeLongName: s.routeLongName }, find);
+    const l = toLeg({ mode: s.mode ?? '', from: s.place, to: s.tripTo, startTime: at, endTime: at, headsign: s.headsign, routeColor: s.routeColor, routeType: s.routeType, agencyName: s.agencyName, routeShortName: s.routeShortName, routeLongName: s.routeLongName }, find); if (l.icon === 'bus') continue;
     const named = /\d+号$/.test(l.line); const line = named ? l.line.replace(/\s*\d+号$/, '') : l.line; const head = l.head || l.to.name; const key = `${line}|${l.sub}|${head}`; const old = by.get(key);
     if (old) { if (!old.times.includes(t)) old.times.push(t); } else by.set(key, { key, line, sub: l.sub, head, color: l.color, agency: l.agency, times: [t] });
   }
@@ -282,7 +284,8 @@ const boards = new Map<string, { at: number; list: Board[] }>();
 /** この駅からこれから出る電車。2分以内に調べたものは使い回す */
 export async function board(p: LatLon): Promise<Board[]> {
   const k = spot(p); const old = boards.get(k); if (old && Date.now() - old.at < 2 * MIN) return old.list;
-  const q = new URLSearchParams({ center: spot(p), radius: '260', time: new Date().toISOString().slice(0, 16) + ':00Z', n: '60', language: 'ja', mode: TRAINS });
+  const toyama = Math.abs(p.lat - 36.71) < 0.06 && Math.abs(p.lon - 137.22) < 0.05;  // 市内電車がバスという種類で入っている
+  const q = new URLSearchParams({ center: spot(p), radius: '260', time: new Date().toISOString().slice(0, 16) + ':00Z', n: toyama ? '150' : '60', language: 'ja', mode: toyama ? `${TRAINS},BUS` : TRAINS });
   const r = await fetch(`https://api.transitous.org/api/v5/stoptimes?${q}`, { signal: AbortSignal.timeout(20_000), credentials: 'omit' }); if (!r.ok) throw new Error(String(r.status));
   const list = readBoard((await r.json()) as { stopTimes?: RawTime[] }, await loadFinder()); boards.set(k, { at: Date.now(), list }); return list;
 }

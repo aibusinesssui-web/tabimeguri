@@ -26,6 +26,11 @@ describe('路線の名前', () => {
     expect(trainName('Ｄみやこ路快速605号', '京都')).toBe('みやこ路快速'); expect(trainName('Ｅ快速201号', '京都')).toBe('快速'); expect(trainName('（新快速）3号', '大阪')).toBe('新快速'); expect(trainName('のぞみ23号', '東京')).toBe('のぞみ23号'); expect(trainName('ひのとり　６２１列車', '')).toBe('ひのとり 621列車');
     expect(trainName('はしだて7号（京都―夕日ヶ浦木津温泉）%0a（夕日ヶ浦木津温泉―豊岡(兵庫県)）', '京都')).toBe('はしだて7号'); expect(trainName('（ＪＲ難波―奈良）%0aＤみやこ路快速604号（奈良―京都）', '奈良')).toBe('みやこ路快速');
   });
+  it('会社名に電鉄とあってもバスはバス。富山の市内電車は、バスという種類でも電車', () => {
+    const bus = (agencyName: string, routeLongName?: string) => one(leg(P.京都, P.大阪, '10:00', '10:30', { mode: 'BUS', routeType: 3, agencyName, routeLongName })).icon;
+    expect(['京王電鉄バス株式会社', '熊本電鉄バス', '広島電鉄'].map((a) => bus(a, '3号線'))).toEqual(['bus', 'bus', 'bus']); expect(bus('富山地方鉄道株式会社', '下赤江(米田)線')).toBe('bus');
+    expect(['市内軌道線', '富山港線（南富山）', '環状線'].map((l) => bus('富山地方鉄道株式会社', l))).toEqual(['train', 'train', 'train']);
+  });
   it('新幹線と有料の種別、無料の特急を分ける', () => {
     expect(one(leg(P.京都, P.新大阪, '10:08', '10:22', { routeType: 101, routeShortName: 'のぞみ327号' }))).toMatchObject({ line: 'のぞみ327号', sub: '新幹線', paid: true });
     expect(one(leg(at('新宿', 35.69, 139.7), at('小田原', 35.25, 139.15), '10:00', '11:10', { agencyName: '小田急電鉄', routeLongName: '小田急小田原線', routeShortName: 'OH', headsign: '【有料特急】箱根湯本' }))).toMatchObject({ line: '小田急小田原線', sub: '特急', head: '箱根湯本', paid: true });

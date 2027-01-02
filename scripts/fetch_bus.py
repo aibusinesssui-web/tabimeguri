@@ -10,7 +10,7 @@
 """
 import csv, datetime as dt, io, json, pathlib, re, ssl, subprocess, sys, time, urllib.error, urllib.parse, urllib.request, zipfile
 import feed_guard, rail_hand
-from collections import defaultdict
+from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 
 UA = {'User-Agent': 'data-build/1.0', 'Accept': '*/*'}; REPO = 'https://api.gtfs-data.jp/v2'; HERE = pathlib.Path(__file__).resolve().parent
@@ -70,24 +70,69 @@ def tune(b, s, today):
         for n in sorted(t): o.writestr(zipfile.ZipInfo(n, (2020, 1, 1, 0, 0, 0)), t[n], zipfile.ZIP_DEFLATED)
     return f.getvalue()
 
+ELSE = {'hirosakicity~kounan-tetsudou'}   # 経路検索に、別のデータ(全国の鉄道)から同じ便が出ているもの
+
+def spans(files, today):
+    """版ごとの使う期間。始まりが遅い版を優先し、それが終わって元の版がまだ有効なら、元の版に戻す(年末だけの版など)"""
+    day = lambda x, n: (dt.date.fromisoformat(x) + dt.timedelta(n)).isoformat(); live = [x for x in files if x['to_date'] >= today and x['from_date'] <= x['to_date']]
+    cuts = sorted({max(today, x['from_date']) for x in live} | {day(x['to_date'], 1) for x in live}); out = []
+    for a, b in zip(cuts, cuts[1:]):
+        if not (on := [x for x in live if x['from_date'] <= a <= x['to_date']]): continue
+        x = max(on, key=lambda x: (x['from_date'], x['rid'])); e = day(b, -1)
+        if out and out[-1][0] is x and day(out[-1][2], 1) == a: out[-1][2] = e
+        else: out.append([x, a, e])
+    return out
+
+def runs(b, a, e):
+    """a から e までに走る便の停留所ごとの数 {停留所: 便数}"""
+    z = zipfile.ZipFile(io.BytesIO(b)); R = lambda n: csv.DictReader(io.StringIO(z.read(n).decode('utf-8-sig'))) if n in z.namelist() else []
+    cal = list(R('calendar.txt')); ex = list(R('calendar_dates.txt')); on = set(); d = dt.date.fromisoformat(a)
+    while d.isoformat() <= e:
+        k = d.strftime('%Y%m%d'); w = ('monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday')[d.weekday()]
+        on |= ({r['service_id'] for r in cal if r[w] == '1' and r['start_date'] <= k <= r['end_date']} - {r['service_id'] for r in ex if r['date'] == k and r['exception_type'] == '2'}) | {r['service_id'] for r in ex if r['date'] == k and r['exception_type'] == '1'}
+        d += dt.timedelta(1)
+    trips = {r['trip_id'] for r in R('trips.txt') if r['service_id'] in on}; n = Counter(r['stop_id'] for r in R('stop_times.txt') if r['trip_id'] in trips)
+    return {s: (c, r['stop_lat'], r['stop_lon']) for r in R('stops.txt') if (c := n[s := r['stop_id']]) and r.get('stop_lat')}
+
+def seen(name, lat, lon, a, e):
+    """経路検索(Transitous)で、その停留所に a から e までの便が、そのデータから出ているか。便の番号にデータの名前が入っている"""
+    q = urllib.parse.urlencode({'center': f'{lat},{lon}', 'radius': 60, 'n': 60, 'time': f'{(dt.date.fromisoformat(a) - dt.timedelta(1)).isoformat()}T20:00:00Z'}); time.sleep(.3)
+    return any(f'_jp-{name}_' in (x.get('tripId') or '') and (x['place'].get('departure') or x['place'].get('arrival') or '9')[:10] <= e for x in json.loads(get(f'https://api.transitous.org/api/v5/stoptimes?{q}')).get('stopTimes', []))
+
+def absent(f, name, files, today):
+    """一覧にはあるのに、経路検索にいま(または1週間後に)便が出ていないデータか。自分のファイルに便がある期間だけで比べる"""
+    day = lambda n: (dt.date.fromisoformat(today) + dt.timedelta(n)).isoformat()
+    for a, e in ((day(1), day(4)), (day(8), day(11))):
+        if not (x := next((x for x, p, q in spans(files, today) if p <= a <= q), None)): continue
+        if (g := [p for p in json.loads(get(x['stop_url'])).get('features', []) if p.get('geometry')]) and any(seen(name, *p['geometry']['coordinates'][1::-1], a, e) for p in (g[len(g) // 3], g[len(g) * 2 // 3])): continue
+        busy = sorted(runs(mend(get(x['gtfs_url'])), a, e).values(), reverse=True)   # 便の多い停留所で見直す
+        if busy and not any(seen(name, *p[1:], a, e) for p in (busy[0], busy[len(busy) // 8], busy[len(busy) // 4])): return True
+    return False
+
 def shared(work, today):
-    """GTFSデータリポジトリにあって、Transitous にないもの"""
-    known = {s.get('mdb-id', '') for s in json.loads(get(KNOWN))['sources']}; feeds = json.loads(get(f'{REPO}/feeds'))['body']
+    """GTFSデータリポジトリにあって、Transitous にないもの。一覧にあっても便が出てこなければ、出てくるようになるまで足す"""
+    known = {s.get('mdb-id', ''): s.get('name', '') for s in json.loads(get(KNOWN))['sources']}; feeds = json.loads(get(f'{REPO}/feeds'))['body']
     if len(known) < 300 or len(feeds) < 300: raise SystemExit(f'一覧が短すぎます {len(known)} {len(feeds)}')
-    gaps = set(json.loads((HERE / 'transitous_gaps.json').read_text(encoding='utf-8')))  # 一覧にはあるのに、経路検索に停留所が1つも入っていないもの
-    miss = [f for f in feeds if (f"jbda-{f['organization_id']}-{f['feed_id']}" not in known or f"{f['organization_id']}~{f['feed_id']}" in gaps) and not f['feed_is_discontinued'] and f['feed_license'] in FREE and (f['latest_feed_end_date'] or '') >= today]
+    gaps = set(json.loads((HERE / 'transitous_gaps.json').read_text(encoding='utf-8')))  # 確かめられなかったときに、足すほうへ倒すもの
+    use = [f for f in feeds if not f['feed_is_discontinued'] and f['feed_license'] in FREE]; lost, fail = [], []
     def one(f):
-        o, n = f['organization_id'], f['feed_id']; d = json.loads(get(f'{REPO}/organizations/{o}/feeds/{n}'))['body']
-        l = sorted((x for x in d['gtfs_files'] if (x['rid'] == 'current' or x['rid'].startswith('next')) and x['to_date'] >= today), key=lambda x: (x['from_date'], x['rid'])); out = []
-        for i, x in enumerate(l):
-            end = x['to_date']
-            if i + 1 < len(l): end = min(end, (dt.date.fromisoformat(l[i + 1]['from_date']) - dt.timedelta(1)).isoformat())
-            if end < max(today, x['from_date']): continue
-            name = re.sub(r'[^\w\-]', '_', f'{o}__{n}__{x["rid"]}') + '.zip'; b = get(x['gtfs_url']); (work / name).write_bytes(mend(b) if f'{o}~{n}' in gaps else b)
-            out.append({'file': name, 'name': f['feed_name'], 'org': f['organization_name'], 'license': f['feed_license'], 'url': u if re.match('https?://', u := f.get('organization_web_url') or '') else 'https://gtfs-data.jp/', 'at': today, 'from': x['from_date'], 'to': end, **({'book': 1} if 'デマンド' in f['feed_name'] else {})})
+        o, n = f['organization_id'], f['feed_id']; d = json.loads(get(f'{REPO}/organizations/{o}/feeds/{n}'))['body']; out = []; had = known.get(f'jbda-{o}-{n}')
+        files = [x for x in d['gtfs_files'] if x['rid'] == 'current' or x['rid'].startswith('next')]
+        if f'{o}~{n}' in ELSE: return out
+        if had is not None:
+            try: gone = absent(f, had, files, today)
+            except Exception as e: fail.append(f'{o}~{n} {e!r}'[:120]); gone = f'{o}~{n}' in gaps
+            if not gone: return out
+            lost.append(f'{o}~{n}')
+        for i, (x, a, e) in enumerate(l := spans(files, today)):
+            name = re.sub(r'[^\w\-]', '_', f'{o}__{n}__{x["rid"]}') + (f'_{i}' if any(y is x for y, *_ in l[:i]) else '') + '.zip'; b = get(x['gtfs_url']); (work / name).write_bytes(b if had is None else mend(b))
+            out.append({'file': name, 'name': f['feed_name'], 'org': f['organization_name'], 'license': f['feed_license'], 'url': u if re.match('https?://', u := f.get('organization_web_url') or '') else 'https://gtfs-data.jp/', 'at': today, 'from': a if a > today else x["from_date"], 'to': e, **({'book': 1} if 'デマンド' in f['feed_name'] else {})})
         return out
-    with ThreadPoolExecutor(3) as e: got = [x for l in e.map(one, miss) for x in l]
-    print(f'リポジトリ {len(feeds)} Transitousにない {len(miss)} 取得 {len(got)}'); return got
+    with ThreadPoolExecutor(6) as e: got = [x for l in e.map(one, use) for x in l]
+    print(f'リポジトリ {len(feeds)} 取得 {len(got)} 一覧にあるのに便が出ない {len(lost)} {sorted(lost)} 確かめられない {len(fail)}')
+    if fail: print('::warning::経路検索にあるか確かめられなかったデータ', len(fail), *fail[:5])
+    if len(lost) > 60: raise SystemExit(f'便が出ないデータが多すぎます {len(lost)}。経路検索のほうの不調かもしれません')
+    return got
 
 def scattered(work, today, keep):
     """会社や都道府県のページで公開されているもの。同じ配布元へは1つずつ順に取りに行く"""
@@ -146,6 +191,13 @@ def scattered(work, today, keep):
                         if not e or e > (dt.date.fromisoformat(today) + dt.timedelta(60)).isoformat(): break
                         day = (dt.date.fromisoformat(e) + dt.timedelta(1)).strftime('%Y%m%d'); time.sleep(.2)
                 except Exception: pass  # 次の版はないことの方が多い
+            # 年末年始だけの短い版に差し替わる所は、終わった翌日から、直前に出ていたふだんの版(then)に戻す
+            if s.get('then') and end and end < (dt.date.fromisoformat(today) + dt.timedelta(14)).isoformat() and not later:
+                try:
+                    c = get(s['then'], 2, 60); f = (read(zipfile.ZipFile(io.BytesIO(c)), 'feed_info.txt') or [{}])[0]; a, e = iso(f.get('feed_start_date')), iso(f.get('feed_end_date'))
+                    if a and e and e > end and a >= (dt.date.fromisoformat(today) - dt.timedelta(60)).isoformat():
+                        x = {'file': f'{name[:-4]}__then.zip', **row, 'from': max(today, (dt.date.fromisoformat(end) + dt.timedelta(1)).isoformat()), 'to': e}; (work / x['file']).write_bytes(c); later.append(x)
+                except Exception as e: print('  ふだんの版が取れない', s['name'], str(e)[:60])
             if end and end < today: print('  期限切れ', s['name'], end)
             else: (work / name).write_bytes(b); out.append({'file': name, **row, **({'to': end} if end else {})})
             out += later
@@ -160,5 +212,8 @@ def main():
     with ThreadPoolExecutor(2) as e: a = e.submit(shared, work, today); b = e.submit(scattered, work, today, pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else None); got = a.result() + b.result()
     feed_guard.guard(work, got, today, pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else None)
     got += rail_hand.add(work, today)
+    shut = {x['name'] for x in got if x.get('closed')}  # 公開しない側と同じ名前だと、点検が混ざったものとみて止まる
+    for x in got:
+        if not x.get('closed') and x['name'] in shut: x['name'] += '(公開データ)'
     (work / 'feeds.json').write_text(json.dumps({'date': today, 'feeds': got}, ensure_ascii=False, indent=1), encoding='utf-8')
 if __name__ == '__main__': main()
