@@ -1,7 +1,7 @@
 // バスの便をさがす計算。scripts/build_bus.py が作った小さなファイルを、必要なぶんだけ読んで使う
 const MIN = 60_000; const JST = 9 * 3_600_000; const DAY = 86_400_000;
 /** 読みこむまとまりの上限。無料枠の計算時間に収めるため、歩く距離の短いものから使う */
-const MOST = 60; /** ケーブルカーの駅まで歩く距離(m)の上限。バス停よりも遠くまで歩く */ const FOOT = 1800;
+const MOST = 250; /** ケーブルカーの駅まで歩く距離(m)の上限。バス停よりも遠くまで歩く */ const FOOT = 1800;
 
 export const metres = (a, b) => Math.hypot((a.lon - b.lon) * 111_320 * Math.cos(((a.lat + b.lat) / 2) * (Math.PI / 180)), (a.lat - b.lat) * 110_950);
 export function unpack(s) {

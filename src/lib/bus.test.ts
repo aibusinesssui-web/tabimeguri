@@ -34,6 +34,11 @@ describe('バスの便をさがす', () => {
     expect(d.trips.map((t: number[]) => t[1])).toEqual([T('10:00'), T('11:00')]); const [a, b] = d.trips.map((t: number[]) => d.ways[t[0]!]);
     expect([a.r, a.y, a.m, a.n.length, a.k]).toEqual(['山線', 500, '2', 4, undefined]); expect([b.r, b.y, b.k]).toEqual(['予約便', null, 1]); expect(d.feeds).toEqual([{ n: '山の町バス', o: '山の町', a: '2027-01-05' }]);
   });
+  it('時刻表が切り替わる日に、終わる版のまとまりが多くても、始まる版の便が落ちない', async () => {
+    const o = DATA['p/0.json'] as { d: string; p: object[] }; const old = Array.from({ length: 80 }, () => ({ ...o.p[0], s: ['0000000', '0000000'] }));  // 前の日で終わった版
+    const two: Record<string, unknown> = { ...DATA, 'p/0.json': { d: o.d, p: [...old, o.p[0]] }, 't/350_1350.json': [['駅前', 135, 35, old.concat([{} as never]).flatMap((_, i) => [i, 0])]], 't/351_1350.json': [['寺', 135, 35.1, old.concat([{} as never]).flatMap((_, i) => [i, 3])]] };
+    const d = await direct(async (p: string) => two[p] ?? null, { from: at(35), to: at(35.1), t0: T('08:30'), t1: T('10:30') }); expect(d.trips.map((t: number[]) => t[1])).toEqual([T('09:00'), T('10:00')]);
+  });
   it('着く時刻で頼むと、それまでに着く便だけにする', async () => {
     const d = await direct(load, { from: at(35), to: at(35.1), t0: T('07:00'), t1: T('10:45'), by: 'arr' }); expect(d.trips.map((t: number[]) => t[1])).toEqual([T('09:00'), T('10:00')]);
   });
